@@ -18,11 +18,12 @@ import { destinationFor, DESTINATIONS } from '../../core/scoring';
 import type { PartyController, PartyView } from '../../services/partyController';
 import { normalizeRoomCode } from '../../services/partyController';
 import { h } from '../dom';
-import { BODY_COLOR } from '../space/pixels';
+import { BODY_COLOR, bodyDataUrl } from '../space/pixels';
 import { PartyScene } from '../space/partyScene';
 import { rocketColor, rocketDataUrl } from '../space/rockets';
 import { LiveBoxes } from './liveBox';
 import { ufoDeliver } from './ufo';
+import { fancyInput } from '../typeFx';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -56,6 +57,50 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   const scene = new PartyScene(canvas);
   const live = new LiveBoxes(liveLayer, (id) => scene.rocketNoseCss(id));
   let shownPrompt = '';
+  let between = false;
+  let inputTurn = -1;
+  let finaleRunning = false;
+  const clearInput = () => {
+    if (!gameEls) return;
+    gameEls.input.value = '';
+    gameEls.syncInput();
+  };
+  const lastPlanet = (p: { answers?: { points: number }[] }) => {
+    const a = p.answers?.at(-1);
+    const d = a ? destinationFor(pointsToShare(a.points)) : null;
+    return d ? h('img', { class: 'tag-planet', src: bodyDataUrl(d.id, 8), alt: d.name }) : null;
+  };
+  /** Points mode: a card sweeps in for each new round. */
+  const roundCard = (round: number, of: number) => {
+    const last = round === of;
+    const el = h(
+      'div',
+      { class: `round-card${last ? ' final' : ''}` },
+      h('span', { class: 'eyebrow' }, last ? 'Final round' : `Round ${round} of ${of}`),
+      h('b', {}, last ? 'Last chance!' : `Round ${round}`),
+      h('span', { class: 'round-sub' }, 'New prompt incoming…'),
+    );
+    // Wait for the last answer's box to finish, then hold until the new prompt lands.
+    window.setTimeout(() => {
+      layer.append(el);
+      window.setTimeout(() => el.remove(), 2400);
+    }, 1200);
+  };
+  /** Points mode: the planet a good answer reached, big in the middle. */
+  const planetBurst = (id: (typeof DESTINATIONS)[number]['id'], points: number) => {
+    const d = DESTINATIONS.find((x) => x.id === id)!;
+    const el = h(
+      'div',
+      { class: 'planet-burst', style: `--c:${BODY_COLOR[id]}` },
+      h('img', { src: bodyDataUrl(id, 22), alt: '' }),
+      h('b', {}, d.name),
+      h('span', {}, `+${points}`),
+    );
+    // Just above the name tags, clear of the live boxes over the rockets.
+    el.style.top = `${baselineCss() - 12}px`;
+    layer.append(el);
+    window.setTimeout(() => el.remove(), 2400);
+  };
   let toastedRound = 1;
 
   let ctl: PartyController | null = null;
@@ -80,6 +125,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     notice: HTMLElement;
     status: HTMLElement;
     cardWrap: HTMLElement;
+    syncInput: () => void;
     strike: HTMLElement;
   } | null = null;
 
@@ -252,7 +298,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         if (from === 'lobby' || from === 'menu') void launchSequence(s);
       } else if (s.phase === 'finished') {
         updateGame(s);
-        resultsTimer = window.setTimeout(() => results(), 2600);
+        if (s.settings.mode === 'points') void finale(s);
+        else resultsTimer = window.setTimeout(() => results(), 2600);
       }
     } else if (s.phase === 'lobby') {
       lobby(s);
@@ -282,7 +329,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         },
         h('span', { class: 'tag-name' }, p.name + (p.id === s.hostId ? ' ★' : '')),
         s.phase === 'lobby' || pointsMode ? null : h('span', { class: 'tag-hearts' }, hearts || '✕'),
-        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score)),
+        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, lastPlanet(p), rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score)),
       );
     });
     tags.replaceChildren(...nodes);
@@ -421,6 +468,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       maxlength: 60,
       'aria-label': 'Your answer',
     });
+    const fancy = fancyInput(input);
     const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
     const status = h('p', { class: 'party-status' }, '');
     const answer = h(
@@ -434,7 +482,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         },
       },
       notice,
-      h('div', { class: 'answer-row' }, input, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch')),
+      h('div', { class: 'answer-row' }, fancy.wrap, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch')),
     );
     input.addEventListener('input', () => ctl?.typing(input.value));
     const strike = h('p', { class: 'strike-note' }, '');
@@ -450,7 +498,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       ),
     );
     shownPrompt = '';
-    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status, cardWrap, strike };
+    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status, cardWrap, strike, syncInput: fancy.sync };
     show(
       h(
         'main',
@@ -476,7 +524,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const cur = currentPlayerId(s);
     const curP = cur ? playerById(s, cur) : undefined;
     const me = playerById(s, view!.me);
-    const myTurn = cur === view!.me && !launching && s.phase === 'playing';
+    between = s.phase === 'playing' && !launching && (ctl?.now() ?? 0) < s.turnStartedAt;
+    const myTurn = cur === view!.me && !launching && !between && s.phase === 'playing';
 
     const promptText = launching ? '' : (q?.prompt ?? '');
     if (promptText !== shownPrompt) {
@@ -484,8 +533,9 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       if (promptText) ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
       else gameEls.prompt.textContent = '';
     }
-    if (s.phase === 'playing' && !launching && cur && curP) live.turn(cur, s.turnStartedAt, rocketColor(curP.color).main);
-    else live.hide();
+    // During the breather between turns, leave the last box to finish its animation.
+    if (s.phase === 'playing' && !launching && !between && cur && curP) live.turn(cur, s.turnStartedAt, rocketColor(curP.color).main);
+    else if (!between) live.hide();
     const striker = s.strike ? playerById(s, s.strike.by) : undefined;
     gameEls.strike.textContent =
       striker && s.phase === 'playing' && !launching
@@ -507,14 +557,25 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         }),
     );
     if (curP) {
-      gameEls.banner.textContent = myTurn ? 'Your turn!' : `${curP.name}’s turn`;
+      const text = between
+        ? `Next up: ${curP.id === view!.me ? 'you!' : curP.name}`
+        : myTurn
+          ? 'Your turn!'
+          : `${curP.name}’s turn`;
+      if (gameEls.banner.textContent !== text) {
+        gameEls.banner.textContent = text;
+        gameEls.banner.classList.remove('sweep');
+        void gameEls.banner.offsetWidth;
+        gameEls.banner.classList.add('sweep');
+      }
       gameEls.banner.style.color = rocketColor(curP.color).main;
     }
-    const wasHidden = gameEls.answer.hidden;
     gameEls.answer.hidden = !myTurn;
     gameEls.answer.querySelectorAll('input,button').forEach((el) => ((el as HTMLInputElement).disabled = !myTurn));
-    if (myTurn && wasHidden) {
-      gameEls.input.value = '';
+    // A fresh turn for me (even back-to-back across rounds): start with an empty box.
+    if (myTurn && inputTurn !== s.turnStartedAt) {
+      inputTurn = s.turnStartedAt;
+      clearInput();
       gameEls.input.focus({ preventScroll: true });
       navigator.vibrate?.(60);
     }
@@ -522,6 +583,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     if (launching) status = 'Launching…';
     else if (!me || me.spectator) status = 'Spectating';
     else if (me.eliminated) status = 'Your rocket is gone. Spectating';
+    else if (between) status = '';
     else if (!myTurn && curP) status = `Get ready. Watch ${curP.name}…`;
     gameEls.status.textContent = status;
     gameEls.status.hidden = !status;
@@ -533,9 +595,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     if (!s || !gameEls || !ctl) return;
     const now = ctl.now();
     const left = Math.min(s.turnMs, turnRemainingMs(s, now));
-    gameEls.secs.textContent = launching ? '' : String(Math.ceil(left / 1000));
-    gameEls.bar.style.transform = `scaleX(${launching ? 1 : left / s.turnMs})`;
-    gameEls.banner.parentElement!.classList.toggle('urgent', !launching && left <= 3000);
+    const waiting = s.phase === 'playing' && !launching && now < s.turnStartedAt;
+    if (waiting !== between) updateGame(s);
+    gameEls.secs.textContent = launching || waiting ? '' : String(Math.ceil(left / 1000));
+    gameEls.bar.style.transform = `scaleX(${launching || waiting ? 1 : left / s.turnMs})`;
+    gameEls.banner.parentElement!.classList.toggle('urgent', !launching && !waiting && left <= 3000);
+    gameEls.banner.parentElement!.classList.toggle('between', waiting);
     if (launching && Date.now() >= launchEndsAt) {
       launching = false;
       updateGame(s);
@@ -580,7 +645,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         scene.boost(e.playerId);
         const d = destinationFor(pointsToShare(e.points));
         // The answer shows on the player's live box, so no toast here.
-        live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a');
+        live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a', d ? bodyDataUrl(d.id, 14) : undefined);
+        if (e.playerId === view?.me) clearInput();
+        if (d && s.settings.mode === 'points') {
+          scene.flyby(e.playerId, d.id, DESTINATIONS.findIndex((x) => x.id === d.id));
+          planetBurst(d.id, e.points);
+        }
         break;
       }
       case 'heart-lost':
@@ -599,9 +669,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         break;
       case 'prompt':
         if (s.settings.mode === 'points') {
-          if (s.round !== toastedRound && s.round > 1) {
-            toast(s.round === s.settings.rounds ? 'Final round!' : `Round ${s.round} of ${s.settings.rounds}`, '#3ee7ff', s.round === s.settings.rounds);
-          } else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
+          if (s.round !== toastedRound && s.round > 1) roundCard(s.round, s.settings.rounds); else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
           toastedRound = s.round;
         } else if (e.number > 1) toast('New prompt!', '#3ee7ff');
         break;
@@ -616,6 +684,35 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   }
 
   // ---------- Results ----------
+
+  async function finale(s: PartyState) {
+    if (finaleRunning) return;
+    finaleRunning = true;
+    live.clear();
+    tags.classList.add('hidden');
+    layer.classList.add('finale');
+    const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
+    const caption = h('div', { class: 'finale-caption' }, 'The race is over…');
+    layer.append(caption);
+    const say = (text: string, color = '#fff') => {
+      caption.textContent = text;
+      caption.style.color = color;
+      caption.classList.remove('show');
+      void caption.offsetWidth;
+      caption.classList.add('show');
+    };
+    const done = scene.finale(s.winnerId);
+    say('The race is over…');
+    window.setTimeout(() => say('A black hole tears open!', '#c9a2ff'), 1300);
+    window.setTimeout(() => say(winner ? `Only ${winner.name} has the fuel to escape…` : 'Nobody escapes…', winner ? rocketColor(winner.color).main : '#fff'), 3000);
+    window.setTimeout(() => say(winner ? `${winner.name} escapes!` : '', winner ? rocketColor(winner.color).main : '#fff'), 4700);
+    await done;
+    caption.remove();
+    layer.classList.remove('finale');
+    tags.classList.remove('hidden');
+    finaleRunning = false;
+    results();
+  }
 
   function winSub(s: PartyState, ranked: ReturnType<typeof standings>) {
     const you = s.winnerId === view?.me;
@@ -665,6 +762,16 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
                   { class: 'result-meta' },
                   p.rarest ? `Rarest: ${p.rarest.canonical} (+${p.rarest.points})` : 'No answers',
                 ),
+                s.settings.mode === 'points' && p.answers?.length
+                  ? h(
+                      'div',
+                      { class: 'planet-trail' },
+                      ...p.answers.map((a) => {
+                        const d = destinationFor(pointsToShare(a.points));
+                        return d ? h('img', { src: bodyDataUrl(d.id, 10), alt: d.name, title: `${a.canonical}: ${d.name} +${a.points}` }) : null;
+                      }),
+                    )
+                  : null,
               ),
               h('span', { class: 'result-pts' }, String(p.score)),
             ),

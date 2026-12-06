@@ -56,6 +56,7 @@ interface RocketView {
 }
 
 interface Drifter {
+  alpha?: number;
   id: BodyId;
   x: number;
   y: number;
@@ -193,6 +194,9 @@ export class PartyScene {
   }
 
   setGround() {
+    this.finaleAt = -1;
+    this.escaped = false;
+    this.finaleResolve = null;
     this.mode = 'ground';
     this.altitude = 0;
     this.groundDrop = 0;
@@ -300,6 +304,175 @@ export class PartyScene {
     r.out = true;
   }
 
+
+  /** Points mode: a good answer's planet sweeps past the rocket. */
+  flyby(id: string, planet: BodyId, tier: number) {
+    const r = this.rockets.get(id);
+    if (!r) return;
+    const left = r.x > this.W / 2;
+    const radius = 10 + tier * 2.6;
+    this.drifters.push({
+      id: planet,
+      x: left ? Math.max(radius * 0.6, r.x - this.W * 0.32) : Math.min(this.W - radius * 0.6, r.x + this.W * 0.32),
+      y: -radius - 10,
+      r: radius,
+      speed: 1.6,
+      alpha: 1,
+    });
+    this.boostK = Math.min(1, 0.55 + tier * 0.06);
+  }
+
+  /**
+   * The race is over: a black hole opens behind the fleet and swallows every
+   * rocket but the winner, who fires everything and escapes. ~7 s.
+   */
+  finale(winnerId: string | null): Promise<void> {
+    this.finaleAt = this.t;
+    this.finaleWinner = winnerId ?? '';
+    this.swallowed.clear();
+    return new Promise((resolve) => {
+      this.finaleResolve = resolve;
+    });
+  }
+
+  private finaleAt = -1;
+  private finaleWinner = '';
+  private finaleResolve: (() => void) | null = null;
+  private swallowed = new Set<string>();
+  private escaped = false;
+  private boostK = 0;
+
+  private finaleOrder(id: string) {
+    return this.order.filter((x) => x !== this.finaleWinner).indexOf(id);
+  }
+
+  private holePos() {
+    return { x: this.W / 2, y: this.H * 1.0 };
+  }
+
+  private holeR() {
+    const e = this.t - this.finaleAt;
+    const max = Math.min(this.W * 0.24, this.H * 0.14);
+    const grow = smoother(e / 1600);
+    const collapse = 1 - smoother((e - 5300) / 900);
+    return max * grow * collapse + Math.sin(this.t * 0.01) * 0.6 * grow * collapse;
+  }
+
+  private updateFinale(dt: number) {
+    const e = this.t - this.finaleAt;
+    const hole = this.holePos();
+    // Everything slows as the hole takes hold, then calms after.
+    this.speed = lerp(CRUISE_SPEED, 0.08, smoother(e / 1500));
+    if (e > 900 && e < 5200) this.quake = Math.max(this.quake, 0.25 + 0.35 * Math.sin(Math.PI * clamp01((e - 900) / 4300)));
+    // Debris and light streaming into the hole.
+    const R = this.holeR();
+    if (R > 2 && e < 5200 && Math.random() < dt * 0.06) {
+      const a = Math.PI + Math.random() * Math.PI;
+      const d = R * (3 + Math.random() * 2);
+      this.particles.push(
+        particle({
+          kind: 'ember',
+          x: hole.x + Math.cos(a) * d,
+          y: hole.y + Math.sin(a) * d * 0.6,
+          vx: -Math.cos(a) * 0.05 + Math.sin(a) * 0.03,
+          vy: -Math.sin(a) * 0.03,
+          size: 0.8 + Math.random(),
+          max: 1100,
+          color: Math.random() < 0.5 ? '#ff9a4a' : '#b98cff',
+        }),
+      );
+    }
+    for (const r of this.rockets.values()) {
+      if (r.id === this.finaleWinner || this.swallowed.has(r.id)) continue;
+      if (this.pose(r).gone) {
+        this.swallowed.add(r.id);
+        this.flash = Math.max(this.flash, 0.35);
+        this.shockwaves.push({ x: hole.x, y: hole.y - R * 0.3, at: this.t, s: 0.35 });
+      }
+    }
+    const winner = this.rockets.get(this.finaleWinner);
+    if (winner && !this.escaped && e > 4400) {
+      this.escaped = true;
+      this.flash = 0.8;
+      this.shockwaves.push({ x: winner.x, y: 0, at: this.t, s: 0.8 });
+    }
+    if (e > 3200 && e < 4600 && winner) this.boost(winner.id);
+    if (e > 5900 && e - dt <= 5900) {
+      this.flash = 0.6;
+      this.shockwaves.push({ x: hole.x, y: hole.y, at: this.t, s: 1 });
+    }
+    if (e >= 7000 && this.finaleResolve) {
+      const done = this.finaleResolve;
+      this.finaleResolve = null;
+      done();
+    }
+  }
+
+  private drawHole() {
+    const { ctx } = this;
+    const R = this.holeR();
+    if (R < 0.5) return;
+    const { x, y } = this.holePos();
+    const e = this.t - this.finaleAt;
+    glow(ctx, x, y, R * 4.5, '#8a5cff', 0.35);
+    glow(ctx, x, y, R * 3, '#ff6a3c', 0.4);
+    const disk = (half: 'back' | 'front') => {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.beginPath();
+      if (half === 'back') ctx.rect(-R * 5, -R * 5, R * 10, R * 5);
+      else ctx.rect(-R * 5, 0, R * 10, R * 5);
+      ctx.clip();
+      ctx.scale(1, 0.32);
+      const g = ctx.createRadialGradient(0, 0, R * 1.25, 0, 0, R * 3.4);
+      g.addColorStop(0, 'rgba(255,250,230,0.95)');
+      g.addColorStop(0.15, 'rgba(255,200,110,0.9)');
+      g.addColorStop(0.45, 'rgba(255,110,70,0.6)');
+      g.addColorStop(0.8, 'rgba(160,60,200,0.25)');
+      g.addColorStop(1, 'rgba(100,40,180,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(0, 0, R * 3.4, 0, Math.PI * 2);
+      ctx.arc(0, 0, R * 1.25, 0, Math.PI * 2, true);
+      ctx.fill('evenodd');
+      // Swirling streaks.
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.lineCap = 'round';
+      for (let i = 0; i < 22; i++) {
+        const rr = R * (1.4 + ((i * 0.37) % 1) * 1.9);
+        const a = i * 2.4 + (e * 0.004 * R * 1.6) / rr;
+        const inBack = Math.sin(a) < 0;
+        if ((half === 'back') !== inBack) continue;
+        ctx.strokeStyle = `rgba(255,${180 + (i % 3) * 25},140,${0.35 + (i % 4) * 0.12})`;
+        ctx.lineWidth = Math.max(0.5, R * 0.07);
+        ctx.beginPath();
+        ctx.arc(0, 0, rr, a, a + 0.5);
+        ctx.stroke();
+      }
+      ctx.restore();
+    };
+    disk('back');
+    // Lensed ring and the shadow.
+    const lens = ctx.createRadialGradient(x, y, R, x, y, R * 1.7);
+    lens.addColorStop(0, 'rgba(255,240,210,0.9)');
+    lens.addColorStop(0.3, 'rgba(255,170,100,0.45)');
+    lens.addColorStop(1, 'rgba(160,60,200,0)');
+    ctx.fillStyle = lens;
+    ctx.beginPath();
+    ctx.arc(x, y, R * 1.7, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#000';
+    ctx.beginPath();
+    ctx.arc(x, y, R, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,230,190,0.9)';
+    ctx.lineWidth = Math.max(0.4, R * 0.05);
+    ctx.beginPath();
+    ctx.arc(x, y, R * 1.03, 0, Math.PI * 2);
+    ctx.stroke();
+    disk('front');
+  }
+
   // ---------- Layout ----------
 
   private resize() {
@@ -375,7 +548,43 @@ export class PartyScene {
       cy += Math.cos(this.t * 0.13) * k * 1.2 * s;
       angle += Math.sin(this.t * 0.09) * 0.1 * k;
     }
-    return { cx, cy, angle, s };
+    // Finale: losers spiral into the black hole; the winner breaks free.
+    let sx = 1;
+    let sy = 1;
+    let gone = false;
+    let pull = 0;
+    if (this.finaleAt >= 0) {
+      const e = this.t - this.finaleAt;
+      const hole = this.holePos();
+      if (r.id === this.finaleWinner) {
+        const tug = smoother((e - 1200) / 1800) * (1 - smoother((e - 3000) / 300));
+        cy += tug * 10 + Math.sin(this.t * 0.09) * tug * 1.2;
+        cx += Math.sin(this.t * 0.13) * tug * 1.4;
+        const go = easeInCubic(clamp01((e - 3300) / 1300));
+        cy -= go * (this.H + 80);
+        sy = 1 + go * 2.2;
+        sx = 1 - go * 0.35;
+        gone = e > 4700;
+      } else {
+        const start = 1300 + this.finaleOrder(r.id) * 260;
+        const u = clamp01((e - start) / 2300);
+        pull = u;
+        if (u > 0) {
+          const k = u * u;
+          const a0 = Math.atan2(cy - hole.y, cx - hole.x);
+          const d0 = Math.hypot(cx - hole.x, cy - hole.y);
+          const a = a0 + k * 4.2;
+          const d = d0 * (1 - k);
+          cx = hole.x + Math.cos(a) * d;
+          cy = hole.y + Math.sin(a) * d;
+          angle += k * 9 + Math.sin(this.t * 0.08) * (1 - k) * 0.2;
+          sx = Math.max(0.05, (1 - k) * (1 - k * 0.5));
+          sy = Math.max(0.05, (1 - k) * (1 + k * 2.5));
+        }
+        gone = u >= 1;
+      }
+    }
+    return { cx, cy, angle, s, sx, sy, gone, pull };
   }
 
   private nozzle(r: RocketView) {
@@ -391,14 +600,16 @@ export class PartyScene {
     this.last = ts;
     this.t += dt;
     this.update(dt);
-    this.travel += this.speed * dt + dt * 0.01;
-    const view = { travel: this.travel, speed: this.speed, visibility: 0.45 + 0.55 * this.altitude };
+    this.travel += (this.speed + this.boostK * 1.1) * dt + dt * 0.01;
+    const view = { travel: this.travel, speed: this.speed + this.boostK * 1.1, visibility: 0.45 + 0.55 * this.altitude };
     this.cosmos.update(dt, view);
     this.draw(view);
     this.raf = requestAnimationFrame((n) => this.frame(n));
   }
 
   private update(dt: number) {
+    if (this.finaleAt >= 0) this.updateFinale(dt);
+    this.boostK = Math.max(0, this.boostK - dt * 0.0006);
     for (const r of this.rockets.values()) {
       r.x += (r.targetX - r.x) * (1 - Math.pow(0.99, dt));
       r.activeK += ((r.active ? 1 : 0) - r.activeK) * (1 - Math.pow(0.994, dt));
@@ -494,6 +705,7 @@ export class PartyScene {
     const flow = this.speed / this.scale;
     for (const r of this.rockets.values()) {
       if (r.out && (r.explodedAt === null || this.t >= r.explodedAt)) continue;
+      if (this.finaleAt >= 0 && this.pose(r).gone) continue;
       const n = this.nozzle(r);
       // Billowing smoke from the pad during ignition and the first climb.
       if (this.mode === 'liftoff' && e < 1900) {
@@ -646,7 +858,8 @@ export class PartyScene {
     ctx.imageSmoothingEnabled = false;
 
     this.drawSky();
-    for (const d of this.drifters) drawPlanet(ctx, d.id, d.x, d.y, d.r, k, 0.7);
+    for (const d of this.drifters) drawPlanet(ctx, d.id, d.x, d.y, d.r, k, d.alpha ?? 0.7);
+    if (this.finaleAt >= 0) this.drawHole();
     this.drawRocks();
     this.drawGround();
     this.drawSpeedLines();
@@ -659,6 +872,7 @@ export class PartyScene {
       if (!r) continue;
       const exploded = r.explodedAt !== null && this.t >= r.explodedAt;
       if (exploded || (r.out && r.explodedAt === null)) continue;
+      if (this.finaleAt >= 0 && this.pose(r).gone) continue;
       this.drawRocket(r);
     }
 
@@ -700,9 +914,15 @@ export class PartyScene {
     ctx.save();
     ctx.translate(p.cx, p.cy);
     ctx.rotate(p.angle);
+    ctx.scale(p.sx, p.sy);
     const w = ROCKET_W * p.s;
     const h = ROCKET_H * p.s;
     ctx.drawImage(sprite, -w / 2, -h / 2, w, h);
+    if (p.pull > 0) {
+      ctx.globalAlpha = Math.min(0.85, p.pull * 1.4);
+      ctx.drawImage(tinted(sprite, `r${r.color}`, '#9b5cff'), -w / 2, -h / 2, w, h);
+      ctx.globalAlpha = 1;
+    }
     // Red flash after losing a heart.
     const hs = this.t - r.hitAt;
     if (hs < 700) {

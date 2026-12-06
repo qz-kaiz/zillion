@@ -2,6 +2,7 @@
 // The UI only reads and drives a GameSession; it never touches scoring
 // rules, matching or data sources directly.
 
+import { fancyInput } from './typeFx';
 import type { Answer, Question } from '../core/model';
 import { DESTINATIONS, destinationFor, destinationIndex } from '../core/scoring';
 import type { GameSession } from '../core/session';
@@ -148,7 +149,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       },
       h('div', { class: 'timer' }, secs, h('div', { class: 'timer-track' }, bar)),
       notice,
-      h('div', { class: 'answer-row' }, input, submitBtn),
+      h('div', { class: 'answer-row' }, fancyInput(input).wrap, submitBtn),
     );
 
     show(

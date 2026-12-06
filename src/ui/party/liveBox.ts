@@ -70,7 +70,7 @@ class Box {
   }
 
   /** End of this box: a success burst or a time-out fizzle, then it goes. */
-  finish(kind: 'success' | 'timeout' | 'fade', label = '', canonical?: string, accent?: string) {
+  finish(kind: 'success' | 'timeout' | 'fade', label = '', canonical?: string, accent?: string, icon?: string) {
     if (this.finished) return;
     this.finished = true;
     window.clearTimeout(this.flashTimer);
@@ -82,6 +82,7 @@ class Box {
     }
     if (accent) this.card.style.setProperty('--accent', accent);
     this.tag.textContent = label;
+    if (icon) this.tag.prepend(h('img', { class: 'live-planet', src: icon, alt: '' }));
     this.fit();
     void this.card.offsetWidth;
     this.card.classList.add(kind);
@@ -162,8 +163,8 @@ export class LiveBoxes {
     else b.flash('repeat', by ? `↺ Already said by ${by}` : '↺ Already said');
   }
 
-  success(playerId: string, canonical: string, label: string, accent: string) {
-    this.find(playerId)?.finish('success', label, canonical, accent);
+  success(playerId: string, canonical: string, label: string, accent: string, icon?: string) {
+    this.find(playerId)?.finish('success', label, canonical, accent, icon);
   }
 
   timeout(playerId: string) {

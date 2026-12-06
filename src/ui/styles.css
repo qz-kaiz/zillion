@@ -66,6 +66,8 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  /* Text that normally animates in from hidden: show it straight away. */
+  .party-prompt .pc, .finale-caption.show { opacity: 1 !important; }
 }
 
 .spacer { flex: 1; }
@@ -454,7 +456,8 @@ body {
   border: 0;
   color: var(--ink-soft);
   cursor: pointer;
-  padding: 8px 4px;
+  padding: 12px 8px;
+  margin: -4px -4px;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -500,7 +503,7 @@ body {
 .settings-box[open] { background: rgb(14 10 40 / 0.96); max-height: 52vh; overflow-y: auto; }
 .rocket-tags { transition: opacity 0.2s; }
 body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
-.settings-box summary { cursor: pointer; font-weight: 600; color: var(--cyan); list-style: none; }
+.settings-box summary { cursor: pointer; font-weight: 600; color: var(--cyan); list-style: none; padding: 12px 0; margin: -12px 0; }
 .settings-box summary::before { content: '▸ '; }
 .settings-box[open] summary::before { content: '▾ '; }
 .settings { display: grid; gap: 8px; margin-top: 10px; }
@@ -518,6 +521,9 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
   cursor: pointer;
 }
 .step:disabled { opacity: 0.35; cursor: default; }
+/* A bigger invisible tap area around the small stepper buttons. */
+.step { position: relative; flex-shrink: 0; }
+.step::after { content: ''; position: absolute; inset: -4px -6px; }
 .step-val { min-width: 4.5em; text-align: center; font-family: var(--font-num); font-size: 0.8rem; color: var(--gold); }
 .liftoff-btn { font-size: 1.35rem; padding: 18px; }
 .waiting { margin: 0; text-align: center; color: var(--ink-soft); padding: 14px; }

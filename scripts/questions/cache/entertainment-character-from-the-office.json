@@ -1,0 +1,286 @@
+{
+ "id": "entertainment-character-from-the-office",
+ "fetchedAt": "2026-12-06T10:03:31.514Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Michael Scott",
+   "aliases": [
+    "Michael"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Dwight Schrute",
+   "aliases": [
+    "Dwight"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Jim Halpert",
+   "aliases": [
+    "Jim"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pam Beesly",
+   "aliases": [
+    "Pam",
+    "Pam Halpert"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Andy Bernard",
+   "aliases": [
+    "Andy"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Kevin Malone",
+   "aliases": [
+    "Kevin"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Angela Martin",
+   "aliases": [
+    "Angela"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Oscar Martinez",
+   "aliases": [
+    "Oscar"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Stanley Hudson",
+   "aliases": [
+    "Stanley"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Ryan Howard",
+   "aliases": [
+    "Ryan"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Kelly Kapoor",
+   "aliases": [
+    "Kelly"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Creed Bratton",
+   "aliases": [
+    "Creed"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Meredith Palmer",
+   "aliases": [
+    "Meredith"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Phyllis Vance",
+   "aliases": [
+    "Phyllis"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Toby Flenderson",
+   "aliases": [
+    "Toby"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Erin Hannon",
+   "aliases": [
+    "Erin"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Darryl Philbin",
+   "aliases": [
+    "Darryl"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Jan Levinson",
+   "aliases": [
+    "Jan"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Holly Flax",
+   "aliases": [
+    "Holly"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Gabe Lewis",
+   "aliases": [
+    "Gabe"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Robert California",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nellie Bertram",
+   "aliases": [
+    "Nellie"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Karen Filippelli",
+   "aliases": [
+    "Karen"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Roy Anderson",
+   "aliases": [
+    "Roy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "David Wallace",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Todd Packer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mose Schrute",
+   "aliases": [
+    "Mose"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Clark Green",
+   "aliases": [
+    "Clark"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pete Miller",
+   "aliases": [
+    "Pete"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Deangelo Vickers",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bob Vance",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Hank Tate",
+   "aliases": [
+    "Hank"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nate Nickerson",
+   "aliases": [
+    "Nate"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Cathy Simms",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Charles Miner",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Jo Bennett",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Prison Mike",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  }
+ ]
+}

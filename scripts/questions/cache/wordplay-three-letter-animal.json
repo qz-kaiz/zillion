@@ -1,0 +1,235 @@
+{
+ "id": "wordplay-three-letter-animal",
+ "fetchedAt": "2026-12-06T10:03:51.783Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Cat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Dog",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Cow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pig",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Rat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Bat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Ant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Fox",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Owl",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Bee",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Hen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Elk",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Emu",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Yak",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Ape",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Gnu",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Eel",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Ram",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Ewe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Doe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cod",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Hog",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Kid",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Kit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pug",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ass",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Boa",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Asp",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Jay",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Koi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cub",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pup",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Roo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Tit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Auk",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Gar",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bug",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

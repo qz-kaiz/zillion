@@ -1,0 +1,256 @@
+{
+ "id": "entertainment-nba-team",
+ "fetchedAt": "2026-12-06T10:02:56.312Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Atlanta Hawks",
+   "aliases": [
+    "Hawks"
+   ],
+   "wiki": "Atlanta Hawks",
+   "popularity": 56896
+  },
+  {
+   "name": "Boston Celtics",
+   "aliases": [
+    "Celtics"
+   ],
+   "wiki": "Boston Celtics",
+   "popularity": 113384
+  },
+  {
+   "name": "Brooklyn Nets",
+   "aliases": [
+    "Nets"
+   ],
+   "wiki": "Brooklyn Nets",
+   "popularity": 79568
+  },
+  {
+   "name": "Charlotte Hornets",
+   "aliases": [
+    "Hornets"
+   ],
+   "wiki": "Charlotte Hornets",
+   "popularity": 82807
+  },
+  {
+   "name": "Chicago Bulls",
+   "aliases": [
+    "Bulls"
+   ],
+   "wiki": "Chicago Bulls",
+   "popularity": 93826
+  },
+  {
+   "name": "Cleveland Cavaliers",
+   "aliases": [
+    "Cavaliers",
+    "Cavs"
+   ],
+   "wiki": "Cleveland Cavaliers",
+   "popularity": 64428
+  },
+  {
+   "name": "Dallas Mavericks",
+   "aliases": [
+    "Mavericks",
+    "Mavs"
+   ],
+   "wiki": "Dallas Mavericks",
+   "popularity": 82042
+  },
+  {
+   "name": "Denver Nuggets",
+   "aliases": [
+    "Nuggets"
+   ],
+   "wiki": "Denver Nuggets",
+   "popularity": 55274
+  },
+  {
+   "name": "Detroit Pistons",
+   "aliases": [
+    "Pistons"
+   ],
+   "wiki": "Detroit Pistons",
+   "popularity": 68123
+  },
+  {
+   "name": "Golden State Warriors",
+   "aliases": [
+    "Warriors",
+    "GSW"
+   ],
+   "wiki": "Golden State Warriors",
+   "popularity": 148426
+  },
+  {
+   "name": "Houston Rockets",
+   "aliases": [
+    "Rockets"
+   ],
+   "wiki": "Houston Rockets",
+   "popularity": 61945
+  },
+  {
+   "name": "Indiana Pacers",
+   "aliases": [
+    "Pacers"
+   ],
+   "wiki": "Indiana Pacers",
+   "popularity": 47323
+  },
+  {
+   "name": "Los Angeles Clippers",
+   "aliases": [
+    "Clippers",
+    "LA Clippers"
+   ],
+   "wiki": "Los Angeles Clippers",
+   "popularity": 76279
+  },
+  {
+   "name": "Los Angeles Lakers",
+   "aliases": [
+    "Lakers",
+    "LA Lakers"
+   ],
+   "wiki": "Los Angeles Lakers",
+   "popularity": 171968
+  },
+  {
+   "name": "Memphis Grizzlies",
+   "aliases": [
+    "Grizzlies"
+   ],
+   "wiki": "Memphis Grizzlies",
+   "popularity": 63317
+  },
+  {
+   "name": "Miami Heat",
+   "aliases": [
+    "Heat"
+   ],
+   "wiki": "Miami Heat",
+   "popularity": 86968
+  },
+  {
+   "name": "Milwaukee Bucks",
+   "aliases": [
+    "Bucks"
+   ],
+   "wiki": "Milwaukee Bucks",
+   "popularity": 78558
+  },
+  {
+   "name": "Minnesota Timberwolves",
+   "aliases": [
+    "Timberwolves",
+    "Wolves"
+   ],
+   "wiki": "Minnesota Timberwolves",
+   "popularity": 75589
+  },
+  {
+   "name": "New Orleans Pelicans",
+   "aliases": [
+    "Pelicans"
+   ],
+   "wiki": "New Orleans Pelicans",
+   "popularity": 60817
+  },
+  {
+   "name": "New York Knicks",
+   "aliases": [
+    "Knicks"
+   ],
+   "wiki": "New York Knicks",
+   "popularity": 147399
+  },
+  {
+   "name": "Oklahoma City Thunder",
+   "aliases": [
+    "Thunder",
+    "OKC"
+   ],
+   "wiki": "Oklahoma City Thunder",
+   "popularity": 77622
+  },
+  {
+   "name": "Orlando Magic",
+   "aliases": [
+    "Magic"
+   ],
+   "wiki": "Orlando Magic",
+   "popularity": 48273
+  },
+  {
+   "name": "Philadelphia 76ers",
+   "aliases": [
+    "76ers",
+    "Sixers"
+   ],
+   "wiki": "Philadelphia 76ers",
+   "popularity": 146674
+  },
+  {
+   "name": "Phoenix Suns",
+   "aliases": [
+    "Suns"
+   ],
+   "wiki": "Phoenix Suns",
+   "popularity": 46489
+  },
+  {
+   "name": "Portland Trail Blazers",
+   "aliases": [
+    "Trail Blazers",
+    "Blazers"
+   ],
+   "wiki": "Portland Trail Blazers",
+   "popularity": 78090
+  },
+  {
+   "name": "Sacramento Kings",
+   "aliases": [
+    "Kings"
+   ],
+   "wiki": "Sacramento Kings",
+   "popularity": 80631
+  },
+  {
+   "name": "San Antonio Spurs",
+   "aliases": [
+    "Spurs"
+   ],
+   "wiki": "San Antonio Spurs",
+   "popularity": 84974
+  },
+  {
+   "name": "Toronto Raptors",
+   "aliases": [
+    "Raptors"
+   ],
+   "wiki": "Toronto Raptors",
+   "popularity": 69007
+  },
+  {
+   "name": "Utah Jazz",
+   "aliases": [
+    "Jazz"
+   ],
+   "wiki": "Utah Jazz",
+   "popularity": 59689
+  },
+  {
+   "name": "Washington Wizards",
+   "aliases": [
+    "Wizards"
+   ],
+   "wiki": "Washington Wizards",
+   "popularity": 81243
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "id": "landmarks-theme-park",
+ "fetchedAt": "2026-12-06T10:04:29.707Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Disneyland",
+   "aliases": [],
+   "wiki": "Disneyland",
+   "popularity": 68595
+  },
+  {
+   "name": "Magic Kingdom",
+   "aliases": [],
+   "wiki": "Magic Kingdom",
+   "popularity": 25591
+  },
+  {
+   "name": "Walt Disney World",
+   "aliases": [
+    "Disney World"
+   ],
+   "wiki": "Walt Disney World",
+   "popularity": 72912
+  },
+  {
+   "name": "Epcot",
+   "aliases": [],
+   "wiki": "Epcot",
+   "popularity": 43500
+  },
+  {
+   "name": "Disney's Hollywood Studios",
+   "aliases": [
+    "Hollywood Studios"
+   ],
+   "wiki": "Disney's Hollywood Studios",
+   "popularity": 23249
+  },
+  {
+   "name": "Disney's Animal Kingdom",
+   "aliases": [
+    "Animal Kingdom"
+   ],
+   "wiki": "Disney's Animal Kingdom",
+   "popularity": 17061
+  },
+  {
+   "name": "Disney California Adventure",
+   "aliases": [
+    "California Adventure"
+   ],
+   "wiki": "Disney California Adventure",
+   "popularity": 17960
+  },
+  {
+   "name": "Tokyo Disneyland",
+   "aliases": [],
+   "wiki": "Tokyo Disneyland",
+   "popularity": 23545
+  },
+  {
+   "name": "Tokyo DisneySea",
+   "aliases": [
+    "DisneySea"
+   ],
+   "wiki": "Tokyo DisneySea",
+   "popularity": 16817
+  },
+  {
+   "name": "Disneyland Paris",
+   "aliases": [],
+   "wiki": "Disneyland Paris",
+   "popularity": 27329
+  },
+  {
+   "name": "Hong Kong Disneyland",
+   "aliases": [],
+   "wiki": "Hong Kong Disneyland",
+   "popularity": 18714
+  },
+  {
+   "name": "Shanghai Disneyland",
+   "aliases": [],
+   "wiki": "Shanghai Disneyland",
+   "popularity": 14871
+  },
+  {
+   "name": "Universal Studios Hollywood",
+   "aliases": [],
+   "wiki": "Universal Studios Hollywood",
+   "popularity": 27055
+  },
+  {
+   "name": "Universal Studios Florida",
+   "aliases": [],
+   "wiki": "Universal Studios Florida",
+   "popularity": 23734
+  },
+  {
+   "name": "Universal Islands of Adventure",
+   "aliases": [
+    "Islands of Adventure"
+   ],
+   "wiki": "Universal Islands of Adventure",
+   "popularity": 15531
+  },
+  {
+   "name": "Universal Epic Universe",
+   "aliases": [
+    "Epic Universe"
+   ],
+   "wiki": "Universal Epic Universe",
+   "popularity": 22711
+  },
+  {
+   "name": "Universal Studios Japan",
+   "aliases": [],
+   "wiki": "Universal Studios Japan",
+   "popularity": 16440
+  },
+  {
+   "name": "Universal Studios Singapore",
+   "aliases": [],
+   "wiki": "Universal Studios Singapore",
+   "popularity": 30416
+  },
+  {
+   "name": "Six Flags Magic Mountain",
+   "aliases": [
+    "Magic Mountain"
+   ],
+   "wiki": "Six Flags Magic Mountain",
+   "popularity": 22499
+  },
+  {
+   "name": "Six Flags Great Adventure",
+   "aliases": [
+    "Great Adventure"
+   ],
+   "wiki": "Six Flags Great Adventure",
+   "popularity": 15868
+  },
+  {
+   "name": "Six Flags",
+   "aliases": [],
+   "wiki": "Six Flags",
+   "popularity": 64358
+  },
+  {
+   "name": "Cedar Point",
+   "aliases": [],
+   "wiki": "Cedar Point",
+   "popularity": 27182
+  },
+  {
+   "name": "Knott's Berry Farm",
+   "aliases": [
+    "Knotts Berry Farm"
+   ],
+   "wiki": "Knott's Berry Farm",
+   "popularity": 29390
+  },
+  {
+   "name": "SeaWorld",
+   "aliases": [],
+   "wiki": "SeaWorld",
+   "popularity": 18026
+  },
+  {
+   "name": "Busch Gardens Tampa Bay",
+   "aliases": [
+    "Busch Gardens"
+   ],
+   "wiki": "Busch Gardens Tampa Bay",
+   "popularity": 8072
+  },
+  {
+   "name": "Kings Island",
+   "aliases": [],
+   "wiki": "Kings Island",
+   "popularity": 15712
+  },
+  {
+   "name": "Kings Dominion",
+   "aliases": [],
+   "wiki": "Kings Dominion",
+   "popularity": 10365
+  },
+  {
+   "name": "Dollywood",
+   "aliases": [],
+   "wiki": "Dollywood",
+   "popularity": 39947
+  },
+  {
+   "name": "Hersheypark",
+   "aliases": [
+    "Hershey Park"
+   ],
+   "wiki": "Hersheypark",
+   "popularity": 14994
+  },
+  {
+   "name": "Legoland",
+   "aliases": [],
+   "wiki": "Legoland",
+   "popularity": 12507
+  },
+  {
+   "name": "Lotte World",
+   "aliases": [],
+   "wiki": "Lotte World",
+   "popularity": 16466
+  },
+  {
+   "name": "Everland",
+   "aliases": [],
+   "wiki": "Everland",
+   "popularity": 4536
+  },
+  {
+   "name": "Europa-Park",
+   "aliases": [
+    "Europa Park"
+   ],
+   "wiki": "Europa-Park",
+   "popularity": 12974
+  },
+  {
+   "name": "Efteling",
+   "aliases": [],
+   "wiki": "Efteling",
+   "popularity": 11650
+  },
+  {
+   "name": "Tivoli Gardens",
+   "aliases": [
+    "Tivoli"
+   ],
+   "wiki": "Tivoli Gardens",
+   "popularity": 14590
+  },
+  {
+   "name": "PortAventura World",
+   "aliases": [
+    "PortAventura"
+   ],
+   "wiki": "PortAventura World",
+   "popularity": 5301
+  },
+  {
+   "name": "Alton Towers",
+   "aliases": [],
+   "wiki": "Alton Towers Resort",
+   "popularity": 769
+  },
+  {
+   "name": "Ferrari World",
+   "aliases": [],
+   "wiki": "Ferrari World",
+   "popularity": 5405
+  },
+  {
+   "name": "Coney Island",
+   "aliases": [],
+   "wiki": "Coney Island",
+   "popularity": 40860
+  },
+  {
+   "name": "Santa Cruz Beach Boardwalk",
+   "aliases": [],
+   "wiki": "Santa Cruz Beach Boardwalk",
+   "popularity": 3061
+  },
+  {
+   "name": "Wet 'n' Wild Hawaii",
+   "aliases": [
+    "Wet n Wild Hawaii"
+   ],
+   "wiki": "Wet'n'Wild Hawaii",
+   "popularity": 482
+  },
+  {
+   "name": "Sea Life Park",
+   "aliases": [],
+   "wiki": "Sea Life Park Hawaii",
+   "popularity": 777
+  },
+  {
+   "name": "Ocean Park",
+   "aliases": [],
+   "wiki": "Ocean Park Hong Kong",
+   "popularity": 27740
+  },
+  {
+   "name": "Fuji-Q Highland",
+   "aliases": [
+    "Fuji Q"
+   ],
+   "wiki": "Fuji-Q Highland",
+   "popularity": 4801
+  },
+  {
+   "name": "Gardaland",
+   "aliases": [],
+   "wiki": "Gardaland",
+   "popularity": 3409
+  },
+  {
+   "name": "Silver Dollar City",
+   "aliases": [],
+   "wiki": "Silver Dollar City",
+   "popularity": 10879
+  },
+  {
+   "name": "Carowinds",
+   "aliases": [],
+   "wiki": "Carowinds",
+   "popularity": 12066
+  },
+  {
+   "name": "Great Wolf Lodge",
+   "aliases": [],
+   "wiki": "Great Wolf Resorts",
+   "popularity": 13859
+  }
+ ]
+}

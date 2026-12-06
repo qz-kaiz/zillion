@@ -1,0 +1,96 @@
+Item level data (referential and full versions)
+
+A. category: category name presented to participants
+
+B. category.member: member concept produced by participants for that category
+
+C. domain: whether category is abstract or concrete
+
+D. prod.freq: production frequency (number of participants who named a particular member concept within its category)
+
+E. prod.freq.percent: production frequency expressed as a percentage (i.e. divided by total number of participants)
+
+F. mean.rank: mean ordinal position of the category member within its category
+
+G. first.rank.frequency: number of participants who named the category member first within its category
+
+H. first.rank.freq.percent: first rank frequency expressed as a percentage (i.e. divided by total number of participants)
+
+I. weighted rank: the production frequency of a given member concept in its category weighted by the ordinal rank position in which each individual  participant named it 
+
+J. mean.RT: mean response time (across all participants) of the category member when named as a first response
+ 
+K. typicality: typicality rating
+	
+L. wordfreq.SUBTLEXUK: zipf frequency
+
+M. word.length: number of letters
+
+N. AoA.Kuperman: age of acquisition
+
+O. concreteness.Brysbaert: concreteness rating
+ 
+
+
+
+Category level data (referential and full versions)
+
+A. category: category name presented to participants
+
+B. domain: whether category is abstract or concrete
+
+C. category.size: number of unique category members (produced by more than one participant) that were named for a given category
+
+D. mean.number.responses: average number of responses produced by each participant per category (total number of non-idiosyncratic participant responses for the category divided by the total number of participants)
+
+E. openness: extent to which category responses were closed (i.e., each participant listed the same, fixed set of members) or open (i.e., each participant listed a completely different set of members); 1-(mean number responses/category size)
+
+F. mean.RT: mean response time of first responses
+
+G. idiosyncratic.members: number of idiosyncratic category members produced for the category
+
+H. mean.typicality: mean typicality rating for the category
+
+I. mean.wordfreq.SUBTLEXUK: mean zipf frequency of all category members
+
+J. mean.word.length: mean word length (number of letters) of all category members
+
+K. mean.AoA.Kuperman: mean age of acquisition of all category members
+
+L. mean.concreteness.Brysbaert: mean concreteness rating of all category members
+
+
+
+
+
+Trial level data
+
+A. category: category name presented to participants
+
+B. category.member: member concept produced by participants for that category
+
+C. domain: whether category was abstract or concrete
+
+D. response_code: numerical code (between 1-17707) for each individual participant response
+ 
+E. participant: anonymised participant code
+
+F. trial: trial number
+
+G. list: stimuli list presented to the participant
+
+H. rank: ordinal rank of the participant response
+
+I. prod.freq: production frequency (number of participants who named a particular member concept within its category)
+
+J. mean.rank: mean ordinal position the category member within its category
+
+K. first.rank.frequency: number of participants who named the category member first within its category 
+
+L. typicality: typicality rating
+
+M. trial.RT: response time of naming the category member (available for first responses only)
+
+N. participant.sex: biological sex of the participant, M = male; F = female
+
+O: participant.age: participant age in years at time of data collection

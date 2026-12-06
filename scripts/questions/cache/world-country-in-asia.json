@@ -1,0 +1,331 @@
+{
+ "id": "world-country-in-asia",
+ "fetchedAt": "2026-12-06T10:03:34.842Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Afghanistan",
+   "aliases": [],
+   "wiki": "Afghanistan",
+   "popularity": 353112
+  },
+  {
+   "name": "Armenia",
+   "aliases": [],
+   "wiki": "Armenia",
+   "popularity": 309178
+  },
+  {
+   "name": "Azerbaijan",
+   "aliases": [],
+   "wiki": "Azerbaijan",
+   "popularity": 375693
+  },
+  {
+   "name": "Bahrain",
+   "aliases": [],
+   "wiki": "Bahrain",
+   "popularity": 184780
+  },
+  {
+   "name": "Bangladesh",
+   "aliases": [],
+   "wiki": "Bangladesh",
+   "popularity": 392835
+  },
+  {
+   "name": "Bhutan",
+   "aliases": [],
+   "wiki": "Bhutan",
+   "popularity": 205381
+  },
+  {
+   "name": "Brunei",
+   "aliases": [],
+   "wiki": "Brunei",
+   "popularity": 211443
+  },
+  {
+   "name": "Cambodia",
+   "aliases": [],
+   "wiki": "Cambodia",
+   "popularity": 218033
+  },
+  {
+   "name": "China",
+   "aliases": [
+    "PRC"
+   ],
+   "wiki": "China",
+   "popularity": 714801
+  },
+  {
+   "name": "Cyprus",
+   "aliases": [],
+   "wiki": "Cyprus",
+   "popularity": 297653
+  },
+  {
+   "name": "Georgia",
+   "aliases": [],
+   "wiki": "Georgia (country)",
+   "popularity": 339551
+  },
+  {
+   "name": "India",
+   "aliases": [],
+   "wiki": "India",
+   "popularity": 791443
+  },
+  {
+   "name": "Indonesia",
+   "aliases": [],
+   "wiki": "Indonesia",
+   "popularity": 450075
+  },
+  {
+   "name": "Iran",
+   "aliases": [
+    "Persia"
+   ],
+   "wiki": "Iran",
+   "popularity": 425298
+  },
+  {
+   "name": "Iraq",
+   "aliases": [],
+   "wiki": "Iraq",
+   "popularity": 197934
+  },
+  {
+   "name": "Israel",
+   "aliases": [],
+   "wiki": "Israel",
+   "popularity": 723249
+  },
+  {
+   "name": "Japan",
+   "aliases": [],
+   "wiki": "Japan",
+   "popularity": 579837
+  },
+  {
+   "name": "Jordan",
+   "aliases": [],
+   "wiki": "Jordan",
+   "popularity": 232235
+  },
+  {
+   "name": "Kazakhstan",
+   "aliases": [],
+   "wiki": "Kazakhstan",
+   "popularity": 360472
+  },
+  {
+   "name": "Kuwait",
+   "aliases": [],
+   "wiki": "Kuwait",
+   "popularity": 153813
+  },
+  {
+   "name": "Kyrgyzstan",
+   "aliases": [],
+   "wiki": "Kyrgyzstan",
+   "popularity": 250768
+  },
+  {
+   "name": "Laos",
+   "aliases": [],
+   "wiki": "Laos",
+   "popularity": 188414
+  },
+  {
+   "name": "Lebanon",
+   "aliases": [],
+   "wiki": "Lebanon",
+   "popularity": 228967
+  },
+  {
+   "name": "Malaysia",
+   "aliases": [],
+   "wiki": "Malaysia",
+   "popularity": 342448
+  },
+  {
+   "name": "Maldives",
+   "aliases": [],
+   "wiki": "Maldives",
+   "popularity": 239785
+  },
+  {
+   "name": "Mongolia",
+   "aliases": [],
+   "wiki": "Mongolia",
+   "popularity": 256670
+  },
+  {
+   "name": "Myanmar",
+   "aliases": [
+    "Burma"
+   ],
+   "wiki": "Myanmar",
+   "popularity": 360494
+  },
+  {
+   "name": "Nepal",
+   "aliases": [],
+   "wiki": "Nepal",
+   "popularity": 236522
+  },
+  {
+   "name": "North Korea",
+   "aliases": [
+    "DPRK"
+   ],
+   "wiki": "North Korea",
+   "popularity": 498998
+  },
+  {
+   "name": "Oman",
+   "aliases": [],
+   "wiki": "Oman",
+   "popularity": 213065
+  },
+  {
+   "name": "Pakistan",
+   "aliases": [],
+   "wiki": "Pakistan",
+   "popularity": 390927
+  },
+  {
+   "name": "Palestine",
+   "aliases": [
+    "State of Palestine"
+   ],
+   "wiki": "Palestine",
+   "popularity": 335338
+  },
+  {
+   "name": "Philippines",
+   "aliases": [
+    "the Philippines"
+   ],
+   "wiki": "Philippines",
+   "popularity": 456679
+  },
+  {
+   "name": "Qatar",
+   "aliases": [],
+   "wiki": "Qatar",
+   "popularity": 186882
+  },
+  {
+   "name": "Russia",
+   "aliases": [],
+   "wiki": "Russia",
+   "popularity": 624967
+  },
+  {
+   "name": "Saudi Arabia",
+   "aliases": [],
+   "wiki": "Saudi Arabia",
+   "popularity": 373103
+  },
+  {
+   "name": "Singapore",
+   "aliases": [],
+   "wiki": "Singapore",
+   "popularity": 591997
+  },
+  {
+   "name": "South Korea",
+   "aliases": [
+    "Korea",
+    "Republic of Korea"
+   ],
+   "wiki": "South Korea",
+   "popularity": 336809
+  },
+  {
+   "name": "Sri Lanka",
+   "aliases": [],
+   "wiki": "Sri Lanka",
+   "popularity": 336116
+  },
+  {
+   "name": "Syria",
+   "aliases": [],
+   "wiki": "Syria",
+   "popularity": 239608
+  },
+  {
+   "name": "Taiwan",
+   "aliases": [],
+   "wiki": "Taiwan",
+   "popularity": 492402
+  },
+  {
+   "name": "Tajikistan",
+   "aliases": [],
+   "wiki": "Tajikistan",
+   "popularity": 158158
+  },
+  {
+   "name": "Thailand",
+   "aliases": [],
+   "wiki": "Thailand",
+   "popularity": 307326
+  },
+  {
+   "name": "Timor-Leste",
+   "aliases": [
+    "East Timor"
+   ],
+   "wiki": "Timor-Leste",
+   "popularity": 178935
+  },
+  {
+   "name": "Turkey",
+   "aliases": [
+    "Turkiye",
+    "Türkiye"
+   ],
+   "wiki": "Turkey",
+   "popularity": 474475
+  },
+  {
+   "name": "Turkmenistan",
+   "aliases": [],
+   "wiki": "Turkmenistan",
+   "popularity": 218152
+  },
+  {
+   "name": "United Arab Emirates",
+   "aliases": [
+    "UAE"
+   ],
+   "wiki": "United Arab Emirates",
+   "popularity": 384917
+  },
+  {
+   "name": "Uzbekistan",
+   "aliases": [],
+   "wiki": "Uzbekistan",
+   "popularity": 287011
+  },
+  {
+   "name": "Vietnam",
+   "aliases": [
+    "Viet Nam"
+   ],
+   "wiki": "Vietnam",
+   "popularity": 370202
+  },
+  {
+   "name": "Yemen",
+   "aliases": [],
+   "wiki": "Yemen",
+   "popularity": 291616
+  }
+ ]
+}

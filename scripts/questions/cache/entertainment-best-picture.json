@@ -1,0 +1,295 @@
+{
+ "id": "entertainment-best-picture",
+ "fetchedAt": "2026-12-06T10:03:22.953Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Hamlet",
+   "aliases": [],
+   "wiki": "Hamlet (1948 film)",
+   "popularity": 8466
+  },
+  {
+   "name": "Kramer vs. Kramer",
+   "aliases": [],
+   "wiki": "Kramer vs. Kramer",
+   "popularity": 86654
+  },
+  {
+   "name": "All About Eve",
+   "aliases": [],
+   "wiki": "All About Eve",
+   "popularity": 45899
+  },
+  {
+   "name": "The Sound of Music",
+   "aliases": [],
+   "wiki": "The Sound of Music (film)",
+   "popularity": 236266
+  },
+  {
+   "name": "Midnight Cowboy",
+   "aliases": [],
+   "wiki": "Midnight Cowboy",
+   "popularity": 108863
+  },
+  {
+   "name": "My Fair Lady",
+   "aliases": [],
+   "wiki": "My Fair Lady (film)",
+   "popularity": 52337
+  },
+  {
+   "name": "Rebecca",
+   "aliases": [],
+   "wiki": "Rebecca (1940 film)",
+   "popularity": 62359
+  },
+  {
+   "name": "From Here to Eternity",
+   "aliases": [],
+   "wiki": "From Here to Eternity",
+   "popularity": 53333
+  },
+  {
+   "name": "Casablanca",
+   "aliases": [],
+   "wiki": "Casablanca (film)",
+   "popularity": 155254
+  },
+  {
+   "name": "The Silence of the Lambs",
+   "aliases": [],
+   "wiki": "The Silence of the Lambs (film)",
+   "popularity": 323608
+  },
+  {
+   "name": "Oliver!",
+   "aliases": [],
+   "wiki": "Oliver! (film)",
+   "popularity": 41828
+  },
+  {
+   "name": "The Bridge on the River Kwai",
+   "aliases": [],
+   "wiki": "The Bridge on the River Kwai",
+   "popularity": 112993
+  },
+  {
+   "name": "It Happened One Night",
+   "aliases": [],
+   "wiki": "It Happened One Night",
+   "popularity": 35468
+  },
+  {
+   "name": "On the Waterfront",
+   "aliases": [],
+   "wiki": "On the Waterfront",
+   "popularity": 91352
+  },
+  {
+   "name": "The Last Emperor",
+   "aliases": [],
+   "wiki": "The Last Emperor",
+   "popularity": 79351
+  },
+  {
+   "name": "A Man for All Seasons",
+   "aliases": [],
+   "wiki": "A Man for All Seasons (1966 film)",
+   "popularity": 39620
+  },
+  {
+   "name": "The French Connection",
+   "aliases": [],
+   "wiki": "The French Connection (film)",
+   "popularity": 65717
+  },
+  {
+   "name": "Lawrence of Arabia",
+   "aliases": [],
+   "wiki": "Lawrence of Arabia (film)",
+   "popularity": 165723
+  },
+  {
+   "name": "Marty",
+   "aliases": [],
+   "wiki": "Marty (film)",
+   "popularity": 51788
+  },
+  {
+   "name": "The Lost Weekend",
+   "aliases": [],
+   "wiki": "The Lost Weekend",
+   "popularity": 14293
+  },
+  {
+   "name": "How Green Was My Valley",
+   "aliases": [],
+   "wiki": "How Green Was My Valley (film)",
+   "popularity": 23047
+  },
+  {
+   "name": "Grand Hotel",
+   "aliases": [],
+   "wiki": "Grand Hotel (1932 film)",
+   "popularity": 27149
+  },
+  {
+   "name": "Cimarron",
+   "aliases": [],
+   "wiki": "Cimarron (1931 film)",
+   "popularity": 14598
+  },
+  {
+   "name": "The Apartment",
+   "aliases": [],
+   "wiki": "The Apartment",
+   "popularity": 40722
+  },
+  {
+   "name": "Wings",
+   "aliases": [],
+   "wiki": "Wings (1927 film)",
+   "popularity": 19515
+  },
+  {
+   "name": "All Quiet on the Western Front",
+   "aliases": [],
+   "wiki": "All Quiet on the Western Front (1930 film)",
+   "popularity": 36873
+  },
+  {
+   "name": "West Side Story",
+   "aliases": [],
+   "wiki": "West Side Story (1961 film)",
+   "popularity": 58873
+  },
+  {
+   "name": "Tom Jones",
+   "aliases": [],
+   "wiki": "Tom Jones (1963 film)",
+   "popularity": 14216
+  },
+  {
+   "name": "Mutiny on the Bounty",
+   "aliases": [],
+   "wiki": "Mutiny on the Bounty (1935 film)",
+   "popularity": 10878
+  },
+  {
+   "name": "The Broadway Melody",
+   "aliases": [],
+   "wiki": "The Broadway Melody",
+   "popularity": 6482
+  },
+  {
+   "name": "Going My Way",
+   "aliases": [],
+   "wiki": "Going My Way",
+   "popularity": 16288
+  },
+  {
+   "name": "The Great Ziegfeld",
+   "aliases": [],
+   "wiki": "The Great Ziegfeld",
+   "popularity": 6773
+  },
+  {
+   "name": "Mrs. Miniver",
+   "aliases": [],
+   "wiki": "Mrs. Miniver",
+   "popularity": 14936
+  },
+  {
+   "name": "Schindler's List",
+   "aliases": [],
+   "wiki": "Schindler's List",
+   "popularity": 170368
+  },
+  {
+   "name": "Gigi",
+   "aliases": [],
+   "wiki": "Gigi (1958 film)",
+   "popularity": 20579
+  },
+  {
+   "name": "In the Heat of the Night",
+   "aliases": [],
+   "wiki": "In the Heat of the Night (film)",
+   "popularity": 41617
+  },
+  {
+   "name": "You Can't Take It With You",
+   "aliases": [],
+   "wiki": "You Can't Take It with You (film)",
+   "popularity": 22011
+  },
+  {
+   "name": "The Greatest Show on Earth",
+   "aliases": [],
+   "wiki": "The Greatest Show on Earth (film)",
+   "popularity": 18535
+  },
+  {
+   "name": "The Best Years of Our Lives",
+   "aliases": [],
+   "wiki": "The Best Years of Our Lives",
+   "popularity": 59442
+  },
+  {
+   "name": "Around the World in 80 Days",
+   "aliases": [],
+   "wiki": "Around the World in 80 Days (1956 film)",
+   "popularity": 18454
+  },
+  {
+   "name": "The Life of Emile Zola",
+   "aliases": [],
+   "wiki": "The Life of Emile Zola",
+   "popularity": 3980
+  },
+  {
+   "name": "An American in Paris",
+   "aliases": [],
+   "wiki": "An American in Paris (film)",
+   "popularity": 20830
+  },
+  {
+   "name": "Cavalcade",
+   "aliases": [],
+   "wiki": "Cavalcade (1933 film)",
+   "popularity": 4520
+  },
+  {
+   "name": "All the King's Men",
+   "aliases": [],
+   "wiki": "All the King's Men (1949 film)",
+   "popularity": 10719
+  },
+  {
+   "name": "Gentleman's Agreement",
+   "aliases": [],
+   "wiki": "Gentleman's Agreement",
+   "popularity": 14415
+  },
+  {
+   "name": "Parasite",
+   "aliases": [],
+   "wiki": "Parasite (2019 film)",
+   "popularity": 179616
+  },
+  {
+   "name": "Everything Everywhere All at Once",
+   "aliases": [],
+   "wiki": "Everything Everywhere All at Once",
+   "popularity": 207334
+  },
+  {
+   "name": "One Battle After Another",
+   "aliases": [],
+   "wiki": "One Battle After Another",
+   "popularity": 349136
+  }
+ ]
+}

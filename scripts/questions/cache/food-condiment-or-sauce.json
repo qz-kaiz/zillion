@@ -1,0 +1,339 @@
+{
+ "id": "food-condiment-or-sauce",
+ "fetchedAt": "2026-12-06T10:02:40.736Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Ketchup",
+   "aliases": [
+    "catsup"
+   ],
+   "wiki": "Ketchup",
+   "popularity": 43958
+  },
+  {
+   "name": "Mustard",
+   "aliases": [
+    "yellow mustard"
+   ],
+   "wiki": "Mustard (condiment)",
+   "popularity": 47690
+  },
+  {
+   "name": "Mayonnaise",
+   "aliases": [
+    "mayo"
+   ],
+   "wiki": "Mayonnaise",
+   "popularity": 39547
+  },
+  {
+   "name": "Ranch",
+   "aliases": [
+    "ranch dressing"
+   ],
+   "wiki": "Ranch dressing",
+   "popularity": 66988
+  },
+  {
+   "name": "Barbecue sauce",
+   "aliases": [
+    "BBQ sauce",
+    "bbq"
+   ],
+   "wiki": "Barbecue sauce",
+   "popularity": 11512
+  },
+  {
+   "name": "Hot sauce",
+   "aliases": [],
+   "wiki": "Hot sauce",
+   "popularity": 9163
+  },
+  {
+   "name": "Sriracha",
+   "aliases": [],
+   "wiki": "Sriracha",
+   "popularity": 48628
+  },
+  {
+   "name": "Soy sauce",
+   "aliases": [
+    "shoyu"
+   ],
+   "wiki": "Soy sauce",
+   "popularity": 28833
+  },
+  {
+   "name": "Teriyaki sauce",
+   "aliases": [
+    "teriyaki"
+   ],
+   "wiki": "Teriyaki",
+   "popularity": 17925
+  },
+  {
+   "name": "Tabasco",
+   "aliases": [
+    "Tabasco sauce"
+   ],
+   "wiki": "Tabasco sauce",
+   "popularity": 25654
+  },
+  {
+   "name": "Salsa",
+   "aliases": [],
+   "wiki": "Salsa (food)",
+   "popularity": 9454
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [
+    "guac"
+   ],
+   "wiki": "Guacamole",
+   "popularity": 29398
+  },
+  {
+   "name": "Relish",
+   "aliases": [],
+   "wiki": "Relish",
+   "popularity": 10881
+  },
+  {
+   "name": "Hummus",
+   "aliases": [],
+   "wiki": "Hummus",
+   "popularity": 50878
+  },
+  {
+   "name": "Tartar sauce",
+   "aliases": [],
+   "wiki": "Tartar sauce",
+   "popularity": 23850
+  },
+  {
+   "name": "Honey mustard",
+   "aliases": [],
+   "wiki": "Mustard (condiment)",
+   "popularity": 47690
+  },
+  {
+   "name": "Sweet chili sauce",
+   "aliases": [
+    "sweet chili",
+    "sweet chilli"
+   ],
+   "wiki": "Sweet chili sauce",
+   "popularity": 3604
+  },
+  {
+   "name": "Hoisin sauce",
+   "aliases": [
+    "hoisin"
+   ],
+   "wiki": "Hoisin sauce",
+   "popularity": 27882
+  },
+  {
+   "name": "Oyster sauce",
+   "aliases": [],
+   "wiki": "Oyster sauce",
+   "popularity": 14022
+  },
+  {
+   "name": "Fish sauce",
+   "aliases": [],
+   "wiki": "Fish sauce",
+   "popularity": 16550
+  },
+  {
+   "name": "Worcestershire sauce",
+   "aliases": [
+    "worcestershire"
+   ],
+   "wiki": "Worcestershire sauce",
+   "popularity": 72746
+  },
+  {
+   "name": "Pesto",
+   "aliases": [],
+   "wiki": "Pesto",
+   "popularity": 25404
+  },
+  {
+   "name": "Marinara",
+   "aliases": [
+    "marinara sauce",
+    "tomato sauce"
+   ],
+   "wiki": "Marinara sauce",
+   "popularity": 13660
+  },
+  {
+   "name": "Alfredo sauce",
+   "aliases": [
+    "alfredo"
+   ],
+   "wiki": "Fettuccine Alfredo",
+   "popularity": 40341
+  },
+  {
+   "name": "Gravy",
+   "aliases": [],
+   "wiki": "Gravy",
+   "popularity": 23532
+  },
+  {
+   "name": "Hollandaise sauce",
+   "aliases": [
+    "hollandaise"
+   ],
+   "wiki": "Hollandaise sauce",
+   "popularity": 28106
+  },
+  {
+   "name": "Tzatziki",
+   "aliases": [],
+   "wiki": "Tzatziki",
+   "popularity": 26739
+  },
+  {
+   "name": "Aioli",
+   "aliases": [],
+   "wiki": "Aioli",
+   "popularity": 23973
+  },
+  {
+   "name": "Chimichurri",
+   "aliases": [],
+   "wiki": "Chimichurri",
+   "popularity": 65669
+  },
+  {
+   "name": "Buffalo sauce",
+   "aliases": [
+    "buffalo"
+   ],
+   "wiki": "Buffalo wing",
+   "popularity": 27905
+  },
+  {
+   "name": "Thousand Island dressing",
+   "aliases": [
+    "thousand island"
+   ],
+   "wiki": "Thousand Island dressing",
+   "popularity": 22608
+  },
+  {
+   "name": "Vinegar",
+   "aliases": [],
+   "wiki": "Vinegar",
+   "popularity": 42897
+  },
+  {
+   "name": "Balsamic vinegar",
+   "aliases": [
+    "balsamic"
+   ],
+   "wiki": "Balsamic vinegar",
+   "popularity": 18356
+  },
+  {
+   "name": "Olive oil",
+   "aliases": [],
+   "wiki": "Olive oil",
+   "popularity": 31542
+  },
+  {
+   "name": "Sour cream",
+   "aliases": [],
+   "wiki": "Sour cream",
+   "popularity": 16484
+  },
+  {
+   "name": "Cocktail sauce",
+   "aliases": [],
+   "wiki": "Cocktail sauce",
+   "popularity": 6216
+  },
+  {
+   "name": "Ponzu",
+   "aliases": [],
+   "wiki": "Ponzu",
+   "popularity": 10635
+  },
+  {
+   "name": "Gochujang",
+   "aliases": [],
+   "wiki": "Gochujang",
+   "popularity": 34932
+  },
+  {
+   "name": "Chili oil",
+   "aliases": [
+    "chili crisp",
+    "chilli oil"
+   ],
+   "wiki": "Chili oil",
+   "popularity": 7144
+  },
+  {
+   "name": "Tahini",
+   "aliases": [],
+   "wiki": "Tahini",
+   "popularity": 36131
+  },
+  {
+   "name": "Maple syrup",
+   "aliases": [
+    "syrup"
+   ],
+   "wiki": "Maple syrup",
+   "popularity": 33011
+  },
+  {
+   "name": "Wasabi",
+   "aliases": [],
+   "wiki": "Wasabi",
+   "popularity": 55523
+  },
+  {
+   "name": "Kewpie mayo",
+   "aliases": [
+    "Kewpie"
+   ],
+   "wiki": "Kewpie (mayonnaise)",
+   "popularity": 14762
+  },
+  {
+   "name": "Furikake",
+   "aliases": [],
+   "wiki": "Furikake",
+   "popularity": 26957
+  },
+  {
+   "name": "Aloha shoyu",
+   "aliases": [],
+   "wiki": "Aloha shoyu",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Chick-fil-A sauce",
+   "aliases": [],
+   "wiki": "Chick-fil-A sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Big Mac sauce",
+   "aliases": [
+    "special sauce"
+   ],
+   "wiki": "Big Mac",
+   "popularity": 24549
+  }
+ ]
+}

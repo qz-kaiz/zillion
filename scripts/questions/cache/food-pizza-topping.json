@@ -1,0 +1,312 @@
+{
+ "id": "food-pizza-topping",
+ "fetchedAt": "2026-12-06T10:02:24.389Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Pepperoni",
+   "aliases": [],
+   "wiki": "Pepperoni",
+   "popularity": 27479
+  },
+  {
+   "name": "Cheese",
+   "aliases": [
+    "mozzarella"
+   ],
+   "wiki": "Mozzarella",
+   "popularity": 23294
+  },
+  {
+   "name": "Sausage",
+   "aliases": [
+    "Italian sausage"
+   ],
+   "wiki": "Italian sausage",
+   "popularity": 5408
+  },
+  {
+   "name": "Mushrooms",
+   "aliases": [
+    "mushroom"
+   ],
+   "wiki": "Edible mushroom",
+   "popularity": 27074
+  },
+  {
+   "name": "Onions",
+   "aliases": [
+    "onion"
+   ],
+   "wiki": "Onion",
+   "popularity": 49477
+  },
+  {
+   "name": "Green peppers",
+   "aliases": [
+    "bell peppers",
+    "peppers",
+    "green pepper",
+    "bell pepper"
+   ],
+   "wiki": "Bell pepper",
+   "popularity": 35437
+  },
+  {
+   "name": "Black olives",
+   "aliases": [
+    "olives",
+    "olive"
+   ],
+   "wiki": "Olive",
+   "popularity": 42073
+  },
+  {
+   "name": "Pineapple",
+   "aliases": [],
+   "wiki": "Pineapple",
+   "popularity": 59934
+  },
+  {
+   "name": "Ham",
+   "aliases": [],
+   "wiki": "Ham",
+   "popularity": 26425
+  },
+  {
+   "name": "Bacon",
+   "aliases": [],
+   "wiki": "Bacon",
+   "popularity": 33966
+  },
+  {
+   "name": "Chicken",
+   "aliases": [],
+   "wiki": "Chicken",
+   "popularity": 116823
+  },
+  {
+   "name": "Anchovies",
+   "aliases": [
+    "anchovy"
+   ],
+   "wiki": "Anchovies as food",
+   "popularity": 7762
+  },
+  {
+   "name": "Jalapeños",
+   "aliases": [
+    "jalapenos",
+    "jalapeno"
+   ],
+   "wiki": "Jalapeño",
+   "popularity": 32649
+  },
+  {
+   "name": "Spinach",
+   "aliases": [],
+   "wiki": "Spinach",
+   "popularity": 23127
+  },
+  {
+   "name": "Tomatoes",
+   "aliases": [
+    "tomato"
+   ],
+   "wiki": "Tomato",
+   "popularity": 88286
+  },
+  {
+   "name": "Basil",
+   "aliases": [],
+   "wiki": "Basil",
+   "popularity": 32445
+  },
+  {
+   "name": "Garlic",
+   "aliases": [],
+   "wiki": "Garlic",
+   "popularity": 39438
+  },
+  {
+   "name": "Ground beef",
+   "aliases": [
+    "beef",
+    "hamburger"
+   ],
+   "wiki": "Ground beef",
+   "popularity": 8276
+  },
+  {
+   "name": "Salami",
+   "aliases": [],
+   "wiki": "Salami",
+   "popularity": 25025
+  },
+  {
+   "name": "Meatballs",
+   "aliases": [
+    "meatball"
+   ],
+   "wiki": "Meatball",
+   "popularity": 13908
+  },
+  {
+   "name": "Canadian bacon",
+   "aliases": [
+    "back bacon"
+   ],
+   "wiki": "Back bacon",
+   "popularity": 8599
+  },
+  {
+   "name": "Artichoke",
+   "aliases": [
+    "artichoke hearts"
+   ],
+   "wiki": "Artichoke",
+   "popularity": 45113
+  },
+  {
+   "name": "Feta",
+   "aliases": [
+    "feta cheese"
+   ],
+   "wiki": "Feta",
+   "popularity": 19005
+  },
+  {
+   "name": "Parmesan",
+   "aliases": [
+    "parmesan cheese"
+   ],
+   "wiki": "Parmesan",
+   "popularity": 38318
+  },
+  {
+   "name": "Ricotta",
+   "aliases": [],
+   "wiki": "Ricotta",
+   "popularity": 18981
+  },
+  {
+   "name": "Arugula",
+   "aliases": [
+    "rocket"
+   ],
+   "wiki": "Eruca vesicaria",
+   "popularity": 1016
+  },
+  {
+   "name": "Prosciutto",
+   "aliases": [],
+   "wiki": "Prosciutto",
+   "popularity": 37518
+  },
+  {
+   "name": "Banana peppers",
+   "aliases": [
+    "banana pepper"
+   ],
+   "wiki": "Banana pepper",
+   "popularity": 9578
+  },
+  {
+   "name": "Red onion",
+   "aliases": [],
+   "wiki": "Red onion",
+   "popularity": 7666
+  },
+  {
+   "name": "Sun-dried tomatoes",
+   "aliases": [
+    "sun dried tomatoes"
+   ],
+   "wiki": "Sun-dried tomato",
+   "popularity": 3714
+  },
+  {
+   "name": "Corn",
+   "aliases": [
+    "sweetcorn"
+   ],
+   "wiki": "Maize",
+   "popularity": 89662
+  },
+  {
+   "name": "Eggplant",
+   "aliases": [
+    "aubergine"
+   ],
+   "wiki": "Eggplant",
+   "popularity": 55751
+  },
+  {
+   "name": "Shrimp",
+   "aliases": [],
+   "wiki": "Shrimp",
+   "popularity": 38621
+  },
+  {
+   "name": "Barbecue chicken",
+   "aliases": [
+    "BBQ chicken"
+   ],
+   "wiki": "Barbecue chicken",
+   "popularity": 1876
+  },
+  {
+   "name": "Spam",
+   "aliases": [],
+   "wiki": "Spam",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kalua pig",
+   "aliases": [
+    "kalua pork"
+   ],
+   "wiki": "Kālua",
+   "popularity": 2690
+  },
+  {
+   "name": "Hot honey",
+   "aliases": [
+    "honey"
+   ],
+   "wiki": "Honey",
+   "popularity": 49512
+  },
+  {
+   "name": "Egg",
+   "aliases": [],
+   "wiki": "Eggs as food",
+   "popularity": 26607
+  },
+  {
+   "name": "Broccoli",
+   "aliases": [],
+   "wiki": "Broccoli",
+   "popularity": 54189
+  },
+  {
+   "name": "Zucchini",
+   "aliases": [],
+   "wiki": "Zucchini",
+   "popularity": 37611
+  },
+  {
+   "name": "Pesto",
+   "aliases": [],
+   "wiki": "Pesto",
+   "popularity": 25404
+  },
+  {
+   "name": "Buffalo chicken",
+   "aliases": [],
+   "wiki": "Buffalo wing",
+   "popularity": 27905
+  }
+ ]
+}

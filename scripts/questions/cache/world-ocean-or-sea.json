@@ -1,0 +1,279 @@
+{
+ "id": "world-ocean-or-sea",
+ "fetchedAt": "2026-12-06T10:03:42.044Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Pacific Ocean",
+   "aliases": [
+    "Pacific"
+   ],
+   "wiki": "Pacific Ocean",
+   "popularity": 133968
+  },
+  {
+   "name": "Atlantic Ocean",
+   "aliases": [
+    "Atlantic"
+   ],
+   "wiki": "Atlantic Ocean",
+   "popularity": 116879
+  },
+  {
+   "name": "Indian Ocean",
+   "aliases": [],
+   "wiki": "Indian Ocean",
+   "popularity": 62188
+  },
+  {
+   "name": "Arctic Ocean",
+   "aliases": [
+    "Arctic"
+   ],
+   "wiki": "Arctic Ocean",
+   "popularity": 37663
+  },
+  {
+   "name": "Southern Ocean",
+   "aliases": [
+    "Antarctic Ocean"
+   ],
+   "wiki": "Southern Ocean",
+   "popularity": 41425
+  },
+  {
+   "name": "Mediterranean Sea",
+   "aliases": [
+    "Mediterranean"
+   ],
+   "wiki": "Mediterranean Sea",
+   "popularity": 103784
+  },
+  {
+   "name": "Caribbean Sea",
+   "aliases": [
+    "Caribbean"
+   ],
+   "wiki": "Caribbean Sea",
+   "popularity": 30228
+  },
+  {
+   "name": "Red Sea",
+   "aliases": [],
+   "wiki": "Red Sea",
+   "popularity": 64870
+  },
+  {
+   "name": "Black Sea",
+   "aliases": [],
+   "wiki": "Black Sea",
+   "popularity": 86622
+  },
+  {
+   "name": "Dead Sea",
+   "aliases": [],
+   "wiki": "Dead Sea",
+   "popularity": 76336
+  },
+  {
+   "name": "Caspian Sea",
+   "aliases": [],
+   "wiki": "Caspian Sea",
+   "popularity": 116891
+  },
+  {
+   "name": "North Sea",
+   "aliases": [],
+   "wiki": "North Sea",
+   "popularity": 44628
+  },
+  {
+   "name": "Baltic Sea",
+   "aliases": [],
+   "wiki": "Baltic Sea",
+   "popularity": 47456
+  },
+  {
+   "name": "South China Sea",
+   "aliases": [],
+   "wiki": "South China Sea",
+   "popularity": 24102
+  },
+  {
+   "name": "East China Sea",
+   "aliases": [],
+   "wiki": "East China Sea",
+   "popularity": 8731
+  },
+  {
+   "name": "Sea of Japan",
+   "aliases": [
+    "East Sea"
+   ],
+   "wiki": "Sea of Japan",
+   "popularity": 20131
+  },
+  {
+   "name": "Arabian Sea",
+   "aliases": [],
+   "wiki": "Arabian Sea",
+   "popularity": 26311
+  },
+  {
+   "name": "Bering Sea",
+   "aliases": [],
+   "wiki": "Bering Sea",
+   "popularity": 18836
+  },
+  {
+   "name": "Coral Sea",
+   "aliases": [],
+   "wiki": "Coral Sea",
+   "popularity": 11840
+  },
+  {
+   "name": "Tasman Sea",
+   "aliases": [],
+   "wiki": "Tasman Sea",
+   "popularity": 11071
+  },
+  {
+   "name": "Philippine Sea",
+   "aliases": [],
+   "wiki": "Philippine Sea",
+   "popularity": 9796
+  },
+  {
+   "name": "Aegean Sea",
+   "aliases": [],
+   "wiki": "Aegean Sea",
+   "popularity": 38957
+  },
+  {
+   "name": "Adriatic Sea",
+   "aliases": [],
+   "wiki": "Adriatic Sea",
+   "popularity": 31541
+  },
+  {
+   "name": "Ionian Sea",
+   "aliases": [],
+   "wiki": "Ionian Sea",
+   "popularity": 15606
+  },
+  {
+   "name": "Tyrrhenian Sea",
+   "aliases": [],
+   "wiki": "Tyrrhenian Sea",
+   "popularity": 19096
+  },
+  {
+   "name": "Sargasso Sea",
+   "aliases": [],
+   "wiki": "Sargasso Sea",
+   "popularity": 84593
+  },
+  {
+   "name": "Gulf of Mexico",
+   "aliases": [],
+   "wiki": "Gulf of Mexico",
+   "popularity": 127422
+  },
+  {
+   "name": "Persian Gulf",
+   "aliases": [],
+   "wiki": "Persian Gulf",
+   "popularity": 36618
+  },
+  {
+   "name": "Yellow Sea",
+   "aliases": [],
+   "wiki": "Yellow Sea",
+   "popularity": 14484
+  },
+  {
+   "name": "Salton Sea",
+   "aliases": [],
+   "wiki": "Salton Sea",
+   "popularity": 75074
+  },
+  {
+   "name": "Sea of Okhotsk",
+   "aliases": [],
+   "wiki": "Sea of Okhotsk",
+   "popularity": 13033
+  },
+  {
+   "name": "Barents Sea",
+   "aliases": [],
+   "wiki": "Barents Sea",
+   "popularity": 18449
+  },
+  {
+   "name": "Norwegian Sea",
+   "aliases": [],
+   "wiki": "Norwegian Sea",
+   "popularity": 6494
+  },
+  {
+   "name": "Irish Sea",
+   "aliases": [],
+   "wiki": "Irish Sea",
+   "popularity": 15757
+  },
+  {
+   "name": "Celtic Sea",
+   "aliases": [],
+   "wiki": "Celtic Sea",
+   "popularity": 9798
+  },
+  {
+   "name": "Weddell Sea",
+   "aliases": [],
+   "wiki": "Weddell Sea",
+   "popularity": 7460
+  },
+  {
+   "name": "Ross Sea",
+   "aliases": [],
+   "wiki": "Ross Sea",
+   "popularity": 4783
+  },
+  {
+   "name": "Labrador Sea",
+   "aliases": [],
+   "wiki": "Labrador Sea",
+   "popularity": 3837
+  },
+  {
+   "name": "Bay of Bengal",
+   "aliases": [],
+   "wiki": "Bay of Bengal",
+   "popularity": 36344
+  },
+  {
+   "name": "Sea of Galilee",
+   "aliases": [],
+   "wiki": "Sea of Galilee",
+   "popularity": 38950
+  },
+  {
+   "name": "Aral Sea",
+   "aliases": [],
+   "wiki": "Aral Sea",
+   "popularity": 70113
+  },
+  {
+   "name": "Java Sea",
+   "aliases": [],
+   "wiki": "Java Sea",
+   "popularity": 3995
+  },
+  {
+   "name": "Andaman Sea",
+   "aliases": [],
+   "wiki": "Andaman Sea",
+   "popularity": 11261
+  }
+ ]
+}

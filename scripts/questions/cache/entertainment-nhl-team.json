@@ -1,0 +1,268 @@
+{
+ "id": "entertainment-nhl-team",
+ "fetchedAt": "2026-12-06T10:02:58.702Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Anaheim Ducks",
+   "aliases": [
+    "Ducks"
+   ],
+   "wiki": "Anaheim Ducks",
+   "popularity": 78652
+  },
+  {
+   "name": "Boston Bruins",
+   "aliases": [
+    "Bruins"
+   ],
+   "wiki": "Boston Bruins",
+   "popularity": 62570
+  },
+  {
+   "name": "Buffalo Sabres",
+   "aliases": [
+    "Sabres"
+   ],
+   "wiki": "Buffalo Sabres",
+   "popularity": 36164
+  },
+  {
+   "name": "Calgary Flames",
+   "aliases": [
+    "Flames"
+   ],
+   "wiki": "Calgary Flames",
+   "popularity": 48708
+  },
+  {
+   "name": "Carolina Hurricanes",
+   "aliases": [
+    "Hurricanes",
+    "Canes"
+   ],
+   "wiki": "Carolina Hurricanes",
+   "popularity": 65004
+  },
+  {
+   "name": "Chicago Blackhawks",
+   "aliases": [
+    "Blackhawks"
+   ],
+   "wiki": "Chicago Blackhawks",
+   "popularity": 60374
+  },
+  {
+   "name": "Colorado Avalanche",
+   "aliases": [
+    "Avalanche",
+    "Avs"
+   ],
+   "wiki": "Colorado Avalanche",
+   "popularity": 49009
+  },
+  {
+   "name": "Columbus Blue Jackets",
+   "aliases": [
+    "Blue Jackets"
+   ],
+   "wiki": "Columbus Blue Jackets",
+   "popularity": 55024
+  },
+  {
+   "name": "Dallas Stars",
+   "aliases": [
+    "Stars"
+   ],
+   "wiki": "Dallas Stars",
+   "popularity": 38717
+  },
+  {
+   "name": "Detroit Red Wings",
+   "aliases": [
+    "Red Wings"
+   ],
+   "wiki": "Detroit Red Wings",
+   "popularity": 66815
+  },
+  {
+   "name": "Edmonton Oilers",
+   "aliases": [
+    "Oilers"
+   ],
+   "wiki": "Edmonton Oilers",
+   "popularity": 72115
+  },
+  {
+   "name": "Florida Panthers",
+   "aliases": [],
+   "wiki": "Florida Panthers",
+   "popularity": 56137
+  },
+  {
+   "name": "Los Angeles Kings",
+   "aliases": [
+    "LA Kings"
+   ],
+   "wiki": "Los Angeles Kings",
+   "popularity": 46336
+  },
+  {
+   "name": "Minnesota Wild",
+   "aliases": [
+    "Wild"
+   ],
+   "wiki": "Minnesota Wild",
+   "popularity": 50245
+  },
+  {
+   "name": "Montreal Canadiens",
+   "aliases": [
+    "Canadiens",
+    "Habs"
+   ],
+   "wiki": "Montreal Canadiens",
+   "popularity": 99859
+  },
+  {
+   "name": "Nashville Predators",
+   "aliases": [
+    "Predators",
+    "Preds"
+   ],
+   "wiki": "Nashville Predators",
+   "popularity": 38159
+  },
+  {
+   "name": "New Jersey Devils",
+   "aliases": [
+    "Devils"
+   ],
+   "wiki": "New Jersey Devils",
+   "popularity": 62089
+  },
+  {
+   "name": "New York Islanders",
+   "aliases": [
+    "Islanders"
+   ],
+   "wiki": "New York Islanders",
+   "popularity": 55219
+  },
+  {
+   "name": "New York Rangers",
+   "aliases": [],
+   "wiki": "New York Rangers",
+   "popularity": 61563
+  },
+  {
+   "name": "Ottawa Senators",
+   "aliases": [
+    "Senators",
+    "Sens"
+   ],
+   "wiki": "Ottawa Senators",
+   "popularity": 47643
+  },
+  {
+   "name": "Philadelphia Flyers",
+   "aliases": [
+    "Flyers"
+   ],
+   "wiki": "Philadelphia Flyers",
+   "popularity": 44006
+  },
+  {
+   "name": "Pittsburgh Penguins",
+   "aliases": [
+    "Penguins",
+    "Pens"
+   ],
+   "wiki": "Pittsburgh Penguins",
+   "popularity": 52494
+  },
+  {
+   "name": "San Jose Sharks",
+   "aliases": [
+    "Sharks"
+   ],
+   "wiki": "San Jose Sharks",
+   "popularity": 60670
+  },
+  {
+   "name": "Seattle Kraken",
+   "aliases": [
+    "Kraken"
+   ],
+   "wiki": "Seattle Kraken",
+   "popularity": 66310
+  },
+  {
+   "name": "St. Louis Blues",
+   "aliases": [
+    "St Louis Blues",
+    "Blues"
+   ],
+   "wiki": "St. Louis Blues",
+   "popularity": 39274
+  },
+  {
+   "name": "Tampa Bay Lightning",
+   "aliases": [
+    "Lightning",
+    "Bolts"
+   ],
+   "wiki": "Tampa Bay Lightning",
+   "popularity": 44364
+  },
+  {
+   "name": "Toronto Maple Leafs",
+   "aliases": [
+    "Maple Leafs",
+    "Leafs"
+   ],
+   "wiki": "Toronto Maple Leafs",
+   "popularity": 77244
+  },
+  {
+   "name": "Utah Mammoth",
+   "aliases": [
+    "Mammoth",
+    "Utah Hockey Club"
+   ],
+   "wiki": "Utah Mammoth",
+   "popularity": 110015
+  },
+  {
+   "name": "Vancouver Canucks",
+   "aliases": [
+    "Canucks"
+   ],
+   "wiki": "Vancouver Canucks",
+   "popularity": 54212
+  },
+  {
+   "name": "Vegas Golden Knights",
+   "aliases": [
+    "Golden Knights"
+   ],
+   "wiki": "Vegas Golden Knights",
+   "popularity": 67427
+  },
+  {
+   "name": "Washington Capitals",
+   "aliases": [
+    "Capitals",
+    "Caps"
+   ],
+   "wiki": "Washington Capitals",
+   "popularity": 37349
+  },
+  {
+   "name": "Winnipeg Jets",
+   "aliases": [],
+   "wiki": "Winnipeg Jets",
+   "popularity": 72813
+  }
+ ]
+}

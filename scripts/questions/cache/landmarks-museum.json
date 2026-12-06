@@ -1,0 +1,317 @@
+{
+ "id": "landmarks-museum",
+ "fetchedAt": "2026-12-06T10:04:28.551Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Louvre",
+   "aliases": [
+    "the Louvre",
+    "Louvre Museum"
+   ],
+   "wiki": "Louvre",
+   "popularity": 71459
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "aliases": [
+    "the Met",
+    "Met Museum"
+   ],
+   "wiki": "Metropolitan Museum of Art",
+   "popularity": 54941
+  },
+  {
+   "name": "British Museum",
+   "aliases": [],
+   "wiki": "British Museum",
+   "popularity": 45723
+  },
+  {
+   "name": "Smithsonian",
+   "aliases": [
+    "Smithsonian Institution"
+   ],
+   "wiki": "Smithsonian Institution",
+   "popularity": 39315
+  },
+  {
+   "name": "Museum of Modern Art",
+   "aliases": [
+    "MoMA"
+   ],
+   "wiki": "Museum of Modern Art",
+   "popularity": 30513
+  },
+  {
+   "name": "American Museum of Natural History",
+   "aliases": [
+    "Natural History Museum"
+   ],
+   "wiki": "American Museum of Natural History",
+   "popularity": 23658
+  },
+  {
+   "name": "Vatican Museums",
+   "aliases": [
+    "Vatican Museum"
+   ],
+   "wiki": "Vatican Museums",
+   "popularity": 13998
+  },
+  {
+   "name": "Uffizi",
+   "aliases": [
+    "Uffizi Gallery"
+   ],
+   "wiki": "Uffizi",
+   "popularity": 20199
+  },
+  {
+   "name": "Prado",
+   "aliases": [
+    "Museo del Prado"
+   ],
+   "wiki": "Museo del Prado",
+   "popularity": 24967
+  },
+  {
+   "name": "Rijksmuseum",
+   "aliases": [],
+   "wiki": "Rijksmuseum",
+   "popularity": 16427
+  },
+  {
+   "name": "Van Gogh Museum",
+   "aliases": [],
+   "wiki": "Van Gogh Museum",
+   "popularity": 7731
+  },
+  {
+   "name": "Hermitage",
+   "aliases": [
+    "State Hermitage Museum"
+   ],
+   "wiki": "Hermitage Museum",
+   "popularity": 22210
+  },
+  {
+   "name": "Musée d'Orsay",
+   "aliases": [
+    "Musee d'Orsay",
+    "Orsay"
+   ],
+   "wiki": "Musée d'Orsay",
+   "popularity": 25160
+  },
+  {
+   "name": "Guggenheim Museum",
+   "aliases": [
+    "Guggenheim"
+   ],
+   "wiki": "Solomon R. Guggenheim Museum",
+   "popularity": 34824
+  },
+  {
+   "name": "Guggenheim Museum Bilbao",
+   "aliases": [
+    "Guggenheim Bilbao"
+   ],
+   "wiki": "Guggenheim Museum Bilbao",
+   "popularity": 21802
+  },
+  {
+   "name": "Tate Modern",
+   "aliases": [],
+   "wiki": "Tate Modern",
+   "popularity": 17960
+  },
+  {
+   "name": "National Gallery",
+   "aliases": [],
+   "wiki": "National Gallery",
+   "popularity": 17398
+  },
+  {
+   "name": "Centre Pompidou",
+   "aliases": [
+    "Pompidou"
+   ],
+   "wiki": "Centre Pompidou",
+   "popularity": 15587
+  },
+  {
+   "name": "National Air and Space Museum",
+   "aliases": [
+    "Air and Space Museum"
+   ],
+   "wiki": "National Air and Space Museum",
+   "popularity": 16888
+  },
+  {
+   "name": "National Museum of Natural History",
+   "aliases": [],
+   "wiki": "National Museum of Natural History",
+   "popularity": 8735
+  },
+  {
+   "name": "Art Institute of Chicago",
+   "aliases": [],
+   "wiki": "Art Institute of Chicago",
+   "popularity": 17735
+  },
+  {
+   "name": "Getty Center",
+   "aliases": [
+    "the Getty",
+    "Getty Museum"
+   ],
+   "wiki": "Getty Center",
+   "popularity": 12381
+  },
+  {
+   "name": "Field Museum",
+   "aliases": [
+    "Field Museum of Natural History"
+   ],
+   "wiki": "Field Museum of Natural History",
+   "popularity": 12123
+  },
+  {
+   "name": "Museum of Science and Industry",
+   "aliases": [],
+   "wiki": "Museum of Science and Industry (Chicago)",
+   "popularity": 10257
+  },
+  {
+   "name": "Natural History Museum, London",
+   "aliases": [],
+   "wiki": "Natural History Museum, London",
+   "popularity": 22078
+  },
+  {
+   "name": "Egyptian Museum",
+   "aliases": [
+    "Cairo Museum"
+   ],
+   "wiki": "Egyptian Museum",
+   "popularity": 10455
+  },
+  {
+   "name": "Grand Egyptian Museum",
+   "aliases": [],
+   "wiki": "Grand Egyptian Museum",
+   "popularity": 22170
+  },
+  {
+   "name": "Acropolis Museum",
+   "aliases": [],
+   "wiki": "Acropolis Museum",
+   "popularity": 4423
+  },
+  {
+   "name": "Anne Frank House",
+   "aliases": [],
+   "wiki": "Anne Frank House",
+   "popularity": 18475
+  },
+  {
+   "name": "Holocaust Memorial Museum",
+   "aliases": [
+    "United States Holocaust Memorial Museum"
+   ],
+   "wiki": "List of Holocaust memorials and museums",
+   "popularity": 2761
+  },
+  {
+   "name": "National Museum of African American History and Culture",
+   "aliases": [
+    "African American History Museum"
+   ],
+   "wiki": "National Museum of African American History and Culture",
+   "popularity": 6414
+  },
+  {
+   "name": "Rock and Roll Hall of Fame",
+   "aliases": [
+    "Rock Hall"
+   ],
+   "wiki": "Rock and Roll Hall of Fame",
+   "popularity": 100311
+  },
+  {
+   "name": "Pro Football Hall of Fame",
+   "aliases": [],
+   "wiki": "Pro Football Hall of Fame",
+   "popularity": 35378
+  },
+  {
+   "name": "Baseball Hall of Fame",
+   "aliases": [
+    "National Baseball Hall of Fame and Museum"
+   ],
+   "wiki": "National Baseball Hall of Fame and Museum",
+   "popularity": 19411
+  },
+  {
+   "name": "Bishop Museum",
+   "aliases": [],
+   "wiki": "Bishop Museum",
+   "popularity": 2261
+  },
+  {
+   "name": "Honolulu Museum of Art",
+   "aliases": [
+    "HoMA"
+   ],
+   "wiki": "Honolulu Museum of Art",
+   "popularity": 1686
+  },
+  {
+   "name": "Pearl Harbor Aviation Museum",
+   "aliases": [],
+   "wiki": "Pearl Harbor Aviation Museum",
+   "popularity": 758
+  },
+  {
+   "name": "Madame Tussauds",
+   "aliases": [],
+   "wiki": "Madame Tussauds",
+   "popularity": 34414
+  },
+  {
+   "name": "Exploratorium",
+   "aliases": [],
+   "wiki": "Exploratorium",
+   "popularity": 4013
+  },
+  {
+   "name": "Museum of Ice Cream",
+   "aliases": [],
+   "wiki": "Museum of Ice Cream",
+   "popularity": 1605
+  },
+  {
+   "name": "Victoria and Albert Museum",
+   "aliases": [
+    "V&A"
+   ],
+   "wiki": "Victoria and Albert Museum",
+   "popularity": 28922
+  },
+  {
+   "name": "Palace Museum",
+   "aliases": [
+    "Forbidden City"
+   ],
+   "wiki": "Forbidden City",
+   "popularity": 94492
+  },
+  {
+   "name": "Tokyo National Museum",
+   "aliases": [],
+   "wiki": "Tokyo National Museum",
+   "popularity": 6030
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "landmarks-in-london",
+ "fetchedAt": "2026-12-06T10:04:21.229Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Big Ben",
+   "aliases": [
+    "Elizabeth Tower"
+   ],
+   "wiki": "Big Ben",
+   "popularity": 100462
+  },
+  {
+   "name": "Tower Bridge",
+   "aliases": [],
+   "wiki": "Tower Bridge",
+   "popularity": 45352
+  },
+  {
+   "name": "Tower of London",
+   "aliases": [],
+   "wiki": "Tower of London",
+   "popularity": 88250
+  },
+  {
+   "name": "Buckingham Palace",
+   "aliases": [],
+   "wiki": "Buckingham Palace",
+   "popularity": 78489
+  },
+  {
+   "name": "London Eye",
+   "aliases": [],
+   "wiki": "London Eye",
+   "popularity": 45769
+  },
+  {
+   "name": "Westminster Abbey",
+   "aliases": [],
+   "wiki": "Westminster Abbey",
+   "popularity": 83221
+  },
+  {
+   "name": "Palace of Westminster",
+   "aliases": [
+    "Houses of Parliament",
+    "Parliament"
+   ],
+   "wiki": "Palace of Westminster",
+   "popularity": 64242
+  },
+  {
+   "name": "British Museum",
+   "aliases": [],
+   "wiki": "British Museum",
+   "popularity": 45723
+  },
+  {
+   "name": "St Paul's Cathedral",
+   "aliases": [
+    "St. Paul's Cathedral"
+   ],
+   "wiki": "St Paul's Cathedral",
+   "popularity": 70698
+  },
+  {
+   "name": "Trafalgar Square",
+   "aliases": [],
+   "wiki": "Trafalgar Square",
+   "popularity": 32694
+  },
+  {
+   "name": "Piccadilly Circus",
+   "aliases": [],
+   "wiki": "Piccadilly Circus",
+   "popularity": 26522
+  },
+  {
+   "name": "The Shard",
+   "aliases": [
+    "Shard"
+   ],
+   "wiki": "The Shard",
+   "popularity": 48809
+  },
+  {
+   "name": "Hyde Park",
+   "aliases": [],
+   "wiki": "Hyde Park, London",
+   "popularity": 20489
+  },
+  {
+   "name": "Covent Garden",
+   "aliases": [],
+   "wiki": "Covent Garden",
+   "popularity": 17415
+  },
+  {
+   "name": "Camden Market",
+   "aliases": [
+    "Camden"
+   ],
+   "wiki": "Camden Market",
+   "popularity": 4417
+  },
+  {
+   "name": "Tate Modern",
+   "aliases": [],
+   "wiki": "Tate Modern",
+   "popularity": 17960
+  },
+  {
+   "name": "Natural History Museum",
+   "aliases": [],
+   "wiki": "Natural History Museum, London",
+   "popularity": 22078
+  },
+  {
+   "name": "Abbey Road",
+   "aliases": [],
+   "wiki": "Abbey Road",
+   "popularity": 189315
+  },
+  {
+   "name": "10 Downing Street",
+   "aliases": [
+    "Downing Street",
+    "Number 10"
+   ],
+   "wiki": "10 Downing Street",
+   "popularity": 46786
+  },
+  {
+   "name": "London Bridge",
+   "aliases": [],
+   "wiki": "London Bridge",
+   "popularity": 58570
+  },
+  {
+   "name": "Millennium Bridge",
+   "aliases": [],
+   "wiki": "Millennium Bridge, London",
+   "popularity": 12170
+  },
+  {
+   "name": "Kensington Palace",
+   "aliases": [],
+   "wiki": "Kensington Palace",
+   "popularity": 35072
+  },
+  {
+   "name": "Madame Tussauds",
+   "aliases": [],
+   "wiki": "Madame Tussauds",
+   "popularity": 34414
+  },
+  {
+   "name": "Wembley Stadium",
+   "aliases": [
+    "Wembley"
+   ],
+   "wiki": "Wembley Stadium",
+   "popularity": 105952
+  },
+  {
+   "name": "Shakespeare's Globe",
+   "aliases": [
+    "Globe Theatre"
+   ],
+   "wiki": "Shakespeare's Globe",
+   "popularity": 17383
+  },
+  {
+   "name": "The Gherkin",
+   "aliases": [
+    "Gherkin",
+    "30 St Mary Axe"
+   ],
+   "wiki": "The Gherkin",
+   "popularity": 33708
+  },
+  {
+   "name": "Harrods",
+   "aliases": [],
+   "wiki": "Harrods",
+   "popularity": 42768
+  },
+  {
+   "name": "Borough Market",
+   "aliases": [],
+   "wiki": "Borough Market",
+   "popularity": 6248
+  },
+  {
+   "name": "Oxford Street",
+   "aliases": [],
+   "wiki": "Oxford Street",
+   "popularity": 18154
+  },
+  {
+   "name": "Notting Hill",
+   "aliases": [],
+   "wiki": "Notting Hill",
+   "popularity": 20947
+  },
+  {
+   "name": "Kew Gardens",
+   "aliases": [],
+   "wiki": "Kew Gardens",
+   "popularity": 17129
+  },
+  {
+   "name": "Greenwich",
+   "aliases": [],
+   "wiki": "Royal Observatory, Greenwich",
+   "popularity": 9775
+  },
+  {
+   "name": "Platform 9¾",
+   "aliases": [
+    "Platform 9 3/4",
+    "Kings Cross"
+   ],
+   "wiki": "London King's Cross railway station",
+   "popularity": 16120
+  },
+  {
+   "name": "Thames",
+   "aliases": [
+    "River Thames"
+   ],
+   "wiki": "River Thames",
+   "popularity": 55559
+  }
+ ]
+}

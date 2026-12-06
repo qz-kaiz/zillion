@@ -1,0 +1,271 @@
+{
+ "id": "entertainment-nfl-team",
+ "fetchedAt": "2026-12-06T10:02:55.114Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Arizona Cardinals",
+   "aliases": [
+    "Cardinals"
+   ],
+   "wiki": "Arizona Cardinals",
+   "popularity": 143441
+  },
+  {
+   "name": "Atlanta Falcons",
+   "aliases": [
+    "Falcons"
+   ],
+   "wiki": "Atlanta Falcons",
+   "popularity": 110580
+  },
+  {
+   "name": "Baltimore Ravens",
+   "aliases": [
+    "Ravens"
+   ],
+   "wiki": "Baltimore Ravens",
+   "popularity": 146528
+  },
+  {
+   "name": "Buffalo Bills",
+   "aliases": [
+    "Bills"
+   ],
+   "wiki": "Buffalo Bills",
+   "popularity": 181589
+  },
+  {
+   "name": "Carolina Panthers",
+   "aliases": [
+    "Panthers"
+   ],
+   "wiki": "Carolina Panthers",
+   "popularity": 105608
+  },
+  {
+   "name": "Chicago Bears",
+   "aliases": [
+    "Bears"
+   ],
+   "wiki": "Chicago Bears",
+   "popularity": 202126
+  },
+  {
+   "name": "Cincinnati Bengals",
+   "aliases": [
+    "Bengals"
+   ],
+   "wiki": "Cincinnati Bengals",
+   "popularity": 105207
+  },
+  {
+   "name": "Cleveland Browns",
+   "aliases": [
+    "Browns"
+   ],
+   "wiki": "Cleveland Browns",
+   "popularity": 152016
+  },
+  {
+   "name": "Dallas Cowboys",
+   "aliases": [
+    "Cowboys"
+   ],
+   "wiki": "Dallas Cowboys",
+   "popularity": 199067
+  },
+  {
+   "name": "Denver Broncos",
+   "aliases": [
+    "Broncos"
+   ],
+   "wiki": "Denver Broncos",
+   "popularity": 118078
+  },
+  {
+   "name": "Detroit Lions",
+   "aliases": [
+    "Lions"
+   ],
+   "wiki": "Detroit Lions",
+   "popularity": 148045
+  },
+  {
+   "name": "Green Bay Packers",
+   "aliases": [
+    "Packers"
+   ],
+   "wiki": "Green Bay Packers",
+   "popularity": 203911
+  },
+  {
+   "name": "Houston Texans",
+   "aliases": [
+    "Texans"
+   ],
+   "wiki": "Houston Texans",
+   "popularity": 97138
+  },
+  {
+   "name": "Indianapolis Colts",
+   "aliases": [
+    "Colts"
+   ],
+   "wiki": "Indianapolis Colts",
+   "popularity": 118920
+  },
+  {
+   "name": "Jacksonville Jaguars",
+   "aliases": [
+    "Jaguars",
+    "Jags"
+   ],
+   "wiki": "Jacksonville Jaguars",
+   "popularity": 135872
+  },
+  {
+   "name": "Kansas City Chiefs",
+   "aliases": [
+    "Chiefs"
+   ],
+   "wiki": "Kansas City Chiefs",
+   "popularity": 166086
+  },
+  {
+   "name": "Las Vegas Raiders",
+   "aliases": [
+    "Raiders",
+    "Oakland Raiders"
+   ],
+   "wiki": "Las Vegas Raiders",
+   "popularity": 197285
+  },
+  {
+   "name": "Los Angeles Chargers",
+   "aliases": [
+    "Chargers",
+    "LA Chargers"
+   ],
+   "wiki": "Los Angeles Chargers",
+   "popularity": 142475
+  },
+  {
+   "name": "Los Angeles Rams",
+   "aliases": [
+    "Rams",
+    "LA Rams"
+   ],
+   "wiki": "Los Angeles Rams",
+   "popularity": 168566
+  },
+  {
+   "name": "Miami Dolphins",
+   "aliases": [
+    "Dolphins"
+   ],
+   "wiki": "Miami Dolphins",
+   "popularity": 111155
+  },
+  {
+   "name": "Minnesota Vikings",
+   "aliases": [
+    "Vikings"
+   ],
+   "wiki": "Minnesota Vikings",
+   "popularity": 175639
+  },
+  {
+   "name": "New England Patriots",
+   "aliases": [
+    "Patriots",
+    "Pats"
+   ],
+   "wiki": "New England Patriots",
+   "popularity": 170976
+  },
+  {
+   "name": "New Orleans Saints",
+   "aliases": [
+    "Saints"
+   ],
+   "wiki": "New Orleans Saints",
+   "popularity": 91050
+  },
+  {
+   "name": "New York Giants",
+   "aliases": [
+    "Giants"
+   ],
+   "wiki": "New York Giants",
+   "popularity": 175993
+  },
+  {
+   "name": "New York Jets",
+   "aliases": [
+    "Jets"
+   ],
+   "wiki": "New York Jets",
+   "popularity": 115270
+  },
+  {
+   "name": "Philadelphia Eagles",
+   "aliases": [
+    "Eagles"
+   ],
+   "wiki": "Philadelphia Eagles",
+   "popularity": 177780
+  },
+  {
+   "name": "Pittsburgh Steelers",
+   "aliases": [
+    "Steelers"
+   ],
+   "wiki": "Pittsburgh Steelers",
+   "popularity": 178434
+  },
+  {
+   "name": "San Francisco 49ers",
+   "aliases": [
+    "49ers",
+    "Niners",
+    "Forty Niners"
+   ],
+   "wiki": "San Francisco 49ers",
+   "popularity": 229352
+  },
+  {
+   "name": "Seattle Seahawks",
+   "aliases": [
+    "Seahawks"
+   ],
+   "wiki": "Seattle Seahawks",
+   "popularity": 167207
+  },
+  {
+   "name": "Tampa Bay Buccaneers",
+   "aliases": [
+    "Buccaneers",
+    "Bucs"
+   ],
+   "wiki": "Tampa Bay Buccaneers",
+   "popularity": 128459
+  },
+  {
+   "name": "Tennessee Titans",
+   "aliases": [
+    "Titans"
+   ],
+   "wiki": "Tennessee Titans",
+   "popularity": 106325
+  },
+  {
+   "name": "Washington Commanders",
+   "aliases": [
+    "Commanders"
+   ],
+   "wiki": "Washington Commanders",
+   "popularity": 215055
+  }
+ ]
+}

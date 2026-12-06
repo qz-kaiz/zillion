@@ -2,796 +2,4516 @@
   "genre": "food",
   "questions": [
     {
-      "id": "q009",
-      "prompt": "Name a vegetable that grows underground.",
+      "id": "food-pizza-topping",
+      "prompt": "Name a pizza topping.",
       "tags": [
         "genre:food",
-        "category:food"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "potato",
-          "canonical": "Potato",
-          "aliases": []
+          "id": "pepperoni",
+          "canonical": "Pepperoni",
+          "aliases": [],
+          "popularity": 27479
         },
         {
-          "id": "carrot",
-          "canonical": "Carrot",
-          "aliases": []
+          "id": "cheese",
+          "canonical": "Cheese",
+          "aliases": [
+            "mozzarella"
+          ],
+          "popularity": 23294
         },
         {
-          "id": "onion",
-          "canonical": "Onion",
-          "aliases": []
+          "id": "sausage",
+          "canonical": "Sausage",
+          "aliases": [
+            "Italian sausage"
+          ],
+          "popularity": 5408
+        },
+        {
+          "id": "mushrooms",
+          "canonical": "Mushrooms",
+          "aliases": [
+            "mushroom"
+          ],
+          "popularity": 27074
+        },
+        {
+          "id": "onions",
+          "canonical": "Onions",
+          "aliases": [
+            "onion"
+          ],
+          "popularity": 49477
+        },
+        {
+          "id": "green-peppers",
+          "canonical": "Green peppers",
+          "aliases": [
+            "bell peppers",
+            "peppers",
+            "green pepper",
+            "bell pepper"
+          ],
+          "popularity": 35437
+        },
+        {
+          "id": "black-olives",
+          "canonical": "Black olives",
+          "aliases": [
+            "olives",
+            "olive"
+          ],
+          "popularity": 42073
+        },
+        {
+          "id": "pineapple",
+          "canonical": "Pineapple",
+          "aliases": [],
+          "popularity": 59934
+        },
+        {
+          "id": "ham",
+          "canonical": "Ham",
+          "aliases": [],
+          "popularity": 26425
+        },
+        {
+          "id": "bacon",
+          "canonical": "Bacon",
+          "aliases": [],
+          "popularity": 33966
+        },
+        {
+          "id": "chicken",
+          "canonical": "Chicken",
+          "aliases": [],
+          "popularity": 116823
+        },
+        {
+          "id": "anchovies",
+          "canonical": "Anchovies",
+          "aliases": [
+            "anchovy"
+          ],
+          "popularity": 7762
+        },
+        {
+          "id": "jalapenos",
+          "canonical": "Jalapeños",
+          "aliases": [
+            "jalapeno"
+          ],
+          "popularity": 32649
+        },
+        {
+          "id": "spinach",
+          "canonical": "Spinach",
+          "aliases": [],
+          "popularity": 23127
+        },
+        {
+          "id": "tomatoes",
+          "canonical": "Tomatoes",
+          "aliases": [
+            "tomato"
+          ],
+          "popularity": 88286
+        },
+        {
+          "id": "basil",
+          "canonical": "Basil",
+          "aliases": [],
+          "popularity": 32445
         },
         {
           "id": "garlic",
           "canonical": "Garlic",
-          "aliases": []
+          "aliases": [],
+          "popularity": 39438
         },
         {
-          "id": "beet",
-          "canonical": "Beet",
+          "id": "ground-beef",
+          "canonical": "Ground beef",
           "aliases": [
-            "Beetroot"
-          ]
+            "beef",
+            "hamburger"
+          ],
+          "popularity": 8276
         },
         {
-          "id": "radish",
-          "canonical": "Radish",
-          "aliases": []
+          "id": "salami",
+          "canonical": "Salami",
+          "aliases": [],
+          "popularity": 25025
         },
         {
-          "id": "turnip",
-          "canonical": "Turnip",
-          "aliases": []
-        },
-        {
-          "id": "parsnip",
-          "canonical": "Parsnip",
-          "aliases": []
-        },
-        {
-          "id": "sweet-potato",
-          "canonical": "Sweet potato",
+          "id": "meatballs",
+          "canonical": "Meatballs",
           "aliases": [
-            "Yam"
-          ]
+            "meatball"
+          ],
+          "popularity": 13908
         },
         {
-          "id": "ginger",
-          "canonical": "Ginger",
-          "aliases": []
-        },
-        {
-          "id": "turmeric",
-          "canonical": "Turmeric",
-          "aliases": []
-        },
-        {
-          "id": "cassava",
-          "canonical": "Cassava",
+          "id": "canadian-bacon",
+          "canonical": "Canadian bacon",
           "aliases": [
-            "Yuca",
-            "Manioc"
-          ]
+            "back bacon"
+          ],
+          "popularity": 8599
         },
         {
-          "id": "rutabaga",
-          "canonical": "Rutabaga",
+          "id": "artichoke",
+          "canonical": "Artichoke",
           "aliases": [
-            "Swede"
-          ]
+            "artichoke hearts"
+          ],
+          "popularity": 45113
         },
         {
-          "id": "celeriac",
-          "canonical": "Celeriac",
-          "aliases": []
-        },
-        {
-          "id": "horseradish",
-          "canonical": "Horseradish",
-          "aliases": []
-        },
-        {
-          "id": "jicama",
-          "canonical": "Jicama",
-          "aliases": []
-        },
-        {
-          "id": "taro",
-          "canonical": "Taro",
-          "aliases": []
-        },
-        {
-          "id": "leek",
-          "canonical": "Leek",
-          "aliases": []
-        },
-        {
-          "id": "shallot",
-          "canonical": "Shallot",
-          "aliases": []
-        },
-        {
-          "id": "jerusalem-artichoke",
-          "canonical": "Jerusalem artichoke",
+          "id": "feta",
+          "canonical": "Feta",
           "aliases": [
-            "Sunchoke"
-          ]
-        },
-        {
-          "id": "daikon",
-          "canonical": "Daikon",
-          "aliases": []
-        },
-        {
-          "id": "salsify",
-          "canonical": "Salsify",
-          "aliases": []
-        },
-        {
-          "id": "burdock",
-          "canonical": "Burdock",
-          "aliases": []
-        },
-        {
-          "id": "water-chestnut",
-          "canonical": "Water chestnut",
-          "aliases": []
-        },
-        {
-          "id": "kohlrabi",
-          "canonical": "Kohlrabi",
-          "aliases": []
-        },
-        {
-          "id": "peanut",
-          "canonical": "Peanut",
-          "aliases": [
-            "Groundnut"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "q013",
-      "prompt": "Name a herb used in cooking.",
-      "tags": [
-        "genre:food",
-        "category:food"
-      ],
-      "timeLimitSec": 25,
-      "validAnswers": [
-        {
-          "id": "basil",
-          "canonical": "Basil",
-          "aliases": []
-        },
-        {
-          "id": "oregano",
-          "canonical": "Oregano",
-          "aliases": []
-        },
-        {
-          "id": "thyme",
-          "canonical": "Thyme",
-          "aliases": []
-        },
-        {
-          "id": "rosemary",
-          "canonical": "Rosemary",
-          "aliases": []
-        },
-        {
-          "id": "parsley",
-          "canonical": "Parsley",
-          "aliases": []
-        },
-        {
-          "id": "cilantro",
-          "canonical": "Cilantro",
-          "aliases": [
-            "Coriander"
-          ]
-        },
-        {
-          "id": "mint",
-          "canonical": "Mint",
-          "aliases": []
-        },
-        {
-          "id": "sage",
-          "canonical": "Sage",
-          "aliases": []
-        },
-        {
-          "id": "dill",
-          "canonical": "Dill",
-          "aliases": []
-        },
-        {
-          "id": "chives",
-          "canonical": "Chives",
-          "aliases": []
-        },
-        {
-          "id": "tarragon",
-          "canonical": "Tarragon",
-          "aliases": []
-        },
-        {
-          "id": "bay-leaf",
-          "canonical": "Bay leaf",
-          "aliases": [
-            "Bay"
-          ]
-        },
-        {
-          "id": "marjoram",
-          "canonical": "Marjoram",
-          "aliases": []
-        },
-        {
-          "id": "lemongrass",
-          "canonical": "Lemongrass",
-          "aliases": []
-        },
-        {
-          "id": "chervil",
-          "canonical": "Chervil",
-          "aliases": []
-        },
-        {
-          "id": "lovage",
-          "canonical": "Lovage",
-          "aliases": []
-        },
-        {
-          "id": "fennel",
-          "canonical": "Fennel",
-          "aliases": []
-        },
-        {
-          "id": "savory",
-          "canonical": "Savory",
-          "aliases": []
-        },
-        {
-          "id": "sorrel",
-          "canonical": "Sorrel",
-          "aliases": []
-        },
-        {
-          "id": "lemon-balm",
-          "canonical": "Lemon balm",
-          "aliases": []
-        },
-        {
-          "id": "curry-leaf",
-          "canonical": "Curry leaf",
-          "aliases": [
-            "Curry leaves"
-          ]
-        },
-        {
-          "id": "shiso",
-          "canonical": "Shiso",
-          "aliases": [
-            "Perilla"
-          ]
-        },
-        {
-          "id": "epazote",
-          "canonical": "Epazote",
-          "aliases": []
-        },
-        {
-          "id": "fenugreek",
-          "canonical": "Fenugreek",
-          "aliases": []
-        },
-        {
-          "id": "borage",
-          "canonical": "Borage",
-          "aliases": []
-        },
-        {
-          "id": "kaffir-lime-leaf",
-          "canonical": "Kaffir lime leaf",
-          "aliases": [
-            "Makrut lime leaf"
-          ]
-        },
-        {
-          "id": "thai-basil",
-          "canonical": "Thai basil",
-          "aliases": []
-        }
-      ]
-    },
-    {
-      "id": "q014",
-      "prompt": "Name a type of cheese.",
-      "tags": [
-        "genre:food",
-        "category:food"
-      ],
-      "timeLimitSec": 25,
-      "validAnswers": [
-        {
-          "id": "cheddar",
-          "canonical": "Cheddar",
-          "aliases": []
-        },
-        {
-          "id": "mozzarella",
-          "canonical": "Mozzarella",
-          "aliases": []
+            "feta cheese"
+          ],
+          "popularity": 19005
         },
         {
           "id": "parmesan",
           "canonical": "Parmesan",
           "aliases": [
-            "Parmigiano Reggiano"
-          ]
-        },
-        {
-          "id": "brie",
-          "canonical": "Brie",
-          "aliases": []
-        },
-        {
-          "id": "camembert",
-          "canonical": "Camembert",
-          "aliases": []
-        },
-        {
-          "id": "gouda",
-          "canonical": "Gouda",
-          "aliases": []
-        },
-        {
-          "id": "edam",
-          "canonical": "Edam",
-          "aliases": []
-        },
-        {
-          "id": "feta",
-          "canonical": "Feta",
-          "aliases": []
-        },
-        {
-          "id": "swiss",
-          "canonical": "Swiss",
-          "aliases": [
-            "Emmental",
-            "Emmentaler"
-          ]
-        },
-        {
-          "id": "gruyere",
-          "canonical": "Gruyere",
-          "aliases": []
-        },
-        {
-          "id": "roquefort",
-          "canonical": "Roquefort",
-          "aliases": []
-        },
-        {
-          "id": "gorgonzola",
-          "canonical": "Gorgonzola",
-          "aliases": []
-        },
-        {
-          "id": "stilton",
-          "canonical": "Stilton",
-          "aliases": []
-        },
-        {
-          "id": "blue-cheese",
-          "canonical": "Blue cheese",
-          "aliases": []
+            "parmesan cheese"
+          ],
+          "popularity": 38318
         },
         {
           "id": "ricotta",
           "canonical": "Ricotta",
-          "aliases": []
+          "aliases": [],
+          "popularity": 18981
         },
         {
-          "id": "mascarpone",
-          "canonical": "Mascarpone",
-          "aliases": []
-        },
-        {
-          "id": "cream-cheese",
-          "canonical": "Cream cheese",
-          "aliases": []
-        },
-        {
-          "id": "cottage-cheese",
-          "canonical": "Cottage cheese",
-          "aliases": []
-        },
-        {
-          "id": "halloumi",
-          "canonical": "Halloumi",
-          "aliases": []
-        },
-        {
-          "id": "manchego",
-          "canonical": "Manchego",
-          "aliases": []
-        },
-        {
-          "id": "pecorino",
-          "canonical": "Pecorino",
-          "aliases": []
-        },
-        {
-          "id": "provolone",
-          "canonical": "Provolone",
-          "aliases": []
-        },
-        {
-          "id": "monterey-jack",
-          "canonical": "Monterey Jack",
+          "id": "arugula",
+          "canonical": "Arugula",
           "aliases": [
-            "Jack"
-          ]
+            "rocket"
+          ],
+          "popularity": 1016
         },
         {
-          "id": "colby",
-          "canonical": "Colby",
-          "aliases": []
+          "id": "prosciutto",
+          "canonical": "Prosciutto",
+          "aliases": [],
+          "popularity": 37518
         },
         {
-          "id": "pepper-jack",
-          "canonical": "Pepper Jack",
-          "aliases": []
-        },
-        {
-          "id": "havarti",
-          "canonical": "Havarti",
-          "aliases": []
-        },
-        {
-          "id": "muenster",
-          "canonical": "Muenster",
+          "id": "banana-peppers",
+          "canonical": "Banana peppers",
           "aliases": [
-            "Munster"
-          ]
+            "banana pepper"
+          ],
+          "popularity": 9578
         },
         {
-          "id": "gjetost",
-          "canonical": "Gjetost",
+          "id": "red-onion",
+          "canonical": "Red onion",
+          "aliases": [],
+          "popularity": 7666
+        },
+        {
+          "id": "sun-dried-tomatoes",
+          "canonical": "Sun-dried tomatoes",
+          "aliases": [],
+          "popularity": 3714
+        },
+        {
+          "id": "corn",
+          "canonical": "Corn",
           "aliases": [
-            "Brunost"
-          ]
+            "sweetcorn"
+          ],
+          "popularity": 89662
         },
         {
-          "id": "paneer",
-          "canonical": "Paneer",
-          "aliases": []
-        },
-        {
-          "id": "burrata",
-          "canonical": "Burrata",
-          "aliases": []
-        },
-        {
-          "id": "asiago",
-          "canonical": "Asiago",
-          "aliases": []
-        },
-        {
-          "id": "fontina",
-          "canonical": "Fontina",
-          "aliases": []
-        },
-        {
-          "id": "taleggio",
-          "canonical": "Taleggio",
-          "aliases": []
-        },
-        {
-          "id": "comte",
-          "canonical": "Comte",
-          "aliases": []
-        },
-        {
-          "id": "raclette",
-          "canonical": "Raclette",
-          "aliases": []
-        },
-        {
-          "id": "jarlsberg",
-          "canonical": "Jarlsberg",
-          "aliases": []
-        },
-        {
-          "id": "wensleydale",
-          "canonical": "Wensleydale",
-          "aliases": []
-        },
-        {
-          "id": "red-leicester",
-          "canonical": "Red Leicester",
-          "aliases": []
-        },
-        {
-          "id": "double-gloucester",
-          "canonical": "Double Gloucester",
-          "aliases": []
-        },
-        {
-          "id": "lancashire",
-          "canonical": "Lancashire",
-          "aliases": []
-        },
-        {
-          "id": "caerphilly",
-          "canonical": "Caerphilly",
-          "aliases": []
-        },
-        {
-          "id": "goat-cheese",
-          "canonical": "Goat cheese",
+          "id": "eggplant",
+          "canonical": "Eggplant",
           "aliases": [
-            "Chevre"
-          ]
+            "aubergine"
+          ],
+          "popularity": 55751
         },
         {
-          "id": "queso-fresco",
-          "canonical": "Queso fresco",
+          "id": "shrimp",
+          "canonical": "Shrimp",
+          "aliases": [],
+          "popularity": 38621
+        },
+        {
+          "id": "barbecue-chicken",
+          "canonical": "Barbecue chicken",
+          "aliases": [
+            "BBQ chicken"
+          ],
+          "popularity": 1876
+        },
+        {
+          "id": "spam",
+          "canonical": "Spam",
           "aliases": []
         },
         {
-          "id": "cotija",
-          "canonical": "Cotija",
-          "aliases": []
+          "id": "kalua-pig",
+          "canonical": "Kalua pig",
+          "aliases": [
+            "kalua pork"
+          ],
+          "popularity": 2690
         },
         {
-          "id": "oaxaca",
-          "canonical": "Oaxaca",
-          "aliases": []
+          "id": "hot-honey",
+          "canonical": "Hot honey",
+          "aliases": [
+            "honey"
+          ],
+          "popularity": 49512
         },
         {
-          "id": "american-cheese",
-          "canonical": "American cheese",
-          "aliases": []
+          "id": "egg",
+          "canonical": "Egg",
+          "aliases": [],
+          "popularity": 26607
         },
         {
-          "id": "limburger",
-          "canonical": "Limburger",
-          "aliases": []
+          "id": "broccoli",
+          "canonical": "Broccoli",
+          "aliases": [],
+          "popularity": 54189
         },
         {
-          "id": "reblochon",
-          "canonical": "Reblochon",
-          "aliases": []
+          "id": "zucchini",
+          "canonical": "Zucchini",
+          "aliases": [],
+          "popularity": 37611
         },
         {
-          "id": "boursin",
-          "canonical": "Boursin",
-          "aliases": []
+          "id": "pesto",
+          "canonical": "Pesto",
+          "aliases": [],
+          "popularity": 25404
         },
         {
-          "id": "leerdammer",
-          "canonical": "Leerdammer",
-          "aliases": []
-        },
-        {
-          "id": "grana-padano",
-          "canonical": "Grana Padano",
-          "aliases": []
-        },
-        {
-          "id": "labneh",
-          "canonical": "Labneh",
-          "aliases": []
-        },
-        {
-          "id": "stracciatella",
-          "canonical": "Stracciatella",
-          "aliases": []
-        },
-        {
-          "id": "tilsit",
-          "canonical": "Tilsit",
-          "aliases": []
-        },
-        {
-          "id": "port-salut",
-          "canonical": "Port Salut",
-          "aliases": []
+          "id": "buffalo-chicken",
+          "canonical": "Buffalo chicken",
+          "aliases": [],
+          "popularity": 27905
         }
       ]
     },
     {
-      "id": "q020",
-      "prompt": "Name a fruit that is red on the outside when ripe.",
+      "id": "food-fast-food-chain",
+      "prompt": "Name a fast-food chain.",
       "tags": [
         "genre:food",
-        "category:food"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "apple",
-          "canonical": "Apple",
+          "id": "mcdonald-s",
+          "canonical": "McDonald's",
+          "aliases": [
+            "McDonalds",
+            "McD's",
+            "Mickey D's"
+          ],
+          "popularity": 182082
+        },
+        {
+          "id": "burger-king",
+          "canonical": "Burger King",
+          "aliases": [
+            "BK"
+          ],
+          "popularity": 74434
+        },
+        {
+          "id": "wendy-s",
+          "canonical": "Wendy's",
+          "aliases": [
+            "Wendys"
+          ],
+          "popularity": 59340
+        },
+        {
+          "id": "taco-bell",
+          "canonical": "Taco Bell",
+          "aliases": [],
+          "popularity": 59545
+        },
+        {
+          "id": "kfc",
+          "canonical": "KFC",
+          "aliases": [
+            "Kentucky Fried Chicken"
+          ],
+          "popularity": 96019
+        },
+        {
+          "id": "subway",
+          "canonical": "Subway",
+          "aliases": [],
+          "popularity": 42213
+        },
+        {
+          "id": "chick-fil-a",
+          "canonical": "Chick-fil-A",
+          "aliases": [
+            "Chickfila"
+          ],
+          "popularity": 83292
+        },
+        {
+          "id": "popeyes",
+          "canonical": "Popeyes",
+          "aliases": [
+            "Popeyes Louisiana Kitchen"
+          ],
+          "popularity": 41416
+        },
+        {
+          "id": "in-n-out-burger",
+          "canonical": "In-N-Out Burger",
+          "aliases": [
+            "In-N-Out",
+            "In N Out"
+          ],
+          "popularity": 57604
+        },
+        {
+          "id": "five-guys",
+          "canonical": "Five Guys",
+          "aliases": [],
+          "popularity": 33684
+        },
+        {
+          "id": "shake-shack",
+          "canonical": "Shake Shack",
+          "aliases": [],
+          "popularity": 29422
+        },
+        {
+          "id": "chipotle",
+          "canonical": "Chipotle",
+          "aliases": [
+            "Chipotle Mexican Grill"
+          ],
+          "popularity": 27267
+        },
+        {
+          "id": "panda-express",
+          "canonical": "Panda Express",
+          "aliases": [],
+          "popularity": 28786
+        },
+        {
+          "id": "domino-s",
+          "canonical": "Domino's",
+          "aliases": [
+            "Dominos",
+            "Domino's Pizza"
+          ],
+          "popularity": 36650
+        },
+        {
+          "id": "pizza-hut",
+          "canonical": "Pizza Hut",
+          "aliases": [],
+          "popularity": 59091
+        },
+        {
+          "id": "papa-john-s",
+          "canonical": "Papa John's",
+          "aliases": [
+            "Papa Johns"
+          ],
+          "popularity": 45032
+        },
+        {
+          "id": "little-caesars",
+          "canonical": "Little Caesars",
+          "aliases": [
+            "Little Caesar's"
+          ],
+          "popularity": 28024
+        },
+        {
+          "id": "arby-s",
+          "canonical": "Arby's",
+          "aliases": [
+            "Arbys"
+          ],
+          "popularity": 25226
+        },
+        {
+          "id": "sonic",
+          "canonical": "Sonic",
+          "aliases": [
+            "Sonic Drive-In"
+          ]
+        },
+        {
+          "id": "carl-s-jr",
+          "canonical": "Carl's Jr.",
+          "aliases": [
+            "Carls Jr"
+          ],
+          "popularity": 18521
+        },
+        {
+          "id": "hardee-s",
+          "canonical": "Hardee's",
+          "aliases": [
+            "Hardees"
+          ],
+          "popularity": 20086
+        },
+        {
+          "id": "jack-in-the-box",
+          "canonical": "Jack in the Box",
+          "aliases": [
+            "JITB"
+          ],
+          "popularity": 24347
+        },
+        {
+          "id": "whataburger",
+          "canonical": "Whataburger",
+          "aliases": [],
+          "popularity": 30288
+        },
+        {
+          "id": "del-taco",
+          "canonical": "Del Taco",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "raising-cane-s",
+          "canonical": "Raising Cane's",
+          "aliases": [
+            "Raising Canes",
+            "Canes"
+          ],
+          "popularity": 49794
+        },
+        {
+          "id": "dairy-queen",
+          "canonical": "Dairy Queen",
+          "aliases": [
+            "DQ"
+          ],
+          "popularity": 36526
+        },
+        {
+          "id": "culver-s",
+          "canonical": "Culver's",
+          "aliases": [
+            "Culvers"
+          ],
+          "popularity": 29239
+        },
+        {
+          "id": "white-castle",
+          "canonical": "White Castle",
           "aliases": []
+        },
+        {
+          "id": "krystal",
+          "canonical": "Krystal",
+          "aliases": [],
+          "popularity": 7192
+        },
+        {
+          "id": "wingstop",
+          "canonical": "Wingstop",
+          "aliases": [],
+          "popularity": 24928
+        },
+        {
+          "id": "panera-bread",
+          "canonical": "Panera Bread",
+          "aliases": [
+            "Panera"
+          ],
+          "popularity": 18741
+        },
+        {
+          "id": "starbucks",
+          "canonical": "Starbucks",
+          "aliases": [],
+          "popularity": 109561
+        },
+        {
+          "id": "dunkin",
+          "canonical": "Dunkin'",
+          "aliases": [
+            "Dunkin Donuts",
+            "Dunkin' Donuts"
+          ],
+          "popularity": 46719
+        },
+        {
+          "id": "tim-hortons",
+          "canonical": "Tim Hortons",
+          "aliases": [
+            "Tim Horton's"
+          ],
+          "popularity": 54256
+        },
+        {
+          "id": "jollibee",
+          "canonical": "Jollibee",
+          "aliases": [],
+          "popularity": 63858
+        },
+        {
+          "id": "zippy-s",
+          "canonical": "Zippy's",
+          "aliases": [
+            "Zippys"
+          ],
+          "popularity": 1834
+        },
+        {
+          "id": "l-and-l-hawaiian-barbecue",
+          "canonical": "L&L Hawaiian Barbecue",
+          "aliases": [
+            "L&L",
+            "L and L",
+            "L&L Drive-Inn"
+          ],
+          "popularity": 2540
+        },
+        {
+          "id": "teriyaki-madness",
+          "canonical": "Teriyaki Madness",
+          "aliases": []
+        },
+        {
+          "id": "qdoba",
+          "canonical": "Qdoba",
+          "aliases": [],
+          "popularity": 9876
+        },
+        {
+          "id": "el-pollo-loco",
+          "canonical": "El Pollo Loco",
+          "aliases": [],
+          "popularity": 5580
+        },
+        {
+          "id": "church-s-texas-chicken",
+          "canonical": "Church's Texas Chicken",
+          "aliases": [
+            "Church's Chicken",
+            "Churchs"
+          ],
+          "popularity": 20544
+        },
+        {
+          "id": "bojangles",
+          "canonical": "Bojangles",
+          "aliases": []
+        },
+        {
+          "id": "long-john-silver-s",
+          "canonical": "Long John Silver's",
+          "aliases": [
+            "Long John Silvers"
+          ],
+          "popularity": 16856
+        },
+        {
+          "id": "jimmy-john-s",
+          "canonical": "Jimmy John's",
+          "aliases": [
+            "Jimmy Johns"
+          ],
+          "popularity": 16137
+        },
+        {
+          "id": "jersey-mike-s",
+          "canonical": "Jersey Mike's",
+          "aliases": [
+            "Jersey Mikes"
+          ],
+          "popularity": 26561
+        },
+        {
+          "id": "firehouse-subs",
+          "canonical": "Firehouse Subs",
+          "aliases": [],
+          "popularity": 15173
+        },
+        {
+          "id": "wienerschnitzel",
+          "canonical": "Wienerschnitzel",
+          "aliases": [],
+          "popularity": 12638
+        },
+        {
+          "id": "steak-n-shake",
+          "canonical": "Steak n Shake",
+          "aliases": [],
+          "popularity": 16706
+        },
+        {
+          "id": "checkers",
+          "canonical": "Checkers",
+          "aliases": [
+            "Rally's"
+          ],
+          "popularity": 14078
+        },
+        {
+          "id": "smashburger",
+          "canonical": "Smashburger",
+          "aliases": [],
+          "popularity": 19642
+        },
+        {
+          "id": "freddy-s",
+          "canonical": "Freddy's",
+          "aliases": [
+            "Freddys"
+          ],
+          "popularity": 11034
+        },
+        {
+          "id": "mos-burger",
+          "canonical": "Mos Burger",
+          "aliases": [],
+          "popularity": 5967
+        },
+        {
+          "id": "yoshinoya",
+          "canonical": "Yoshinoya",
+          "aliases": [],
+          "popularity": 7135
+        },
+        {
+          "id": "pieology",
+          "canonical": "Pieology",
+          "aliases": [],
+          "popularity": 1381
+        },
+        {
+          "id": "blaze-pizza",
+          "canonical": "Blaze Pizza",
+          "aliases": [],
+          "popularity": 4829
+        },
+        {
+          "id": "sbarro",
+          "canonical": "Sbarro",
+          "aliases": [],
+          "popularity": 11579
+        },
+        {
+          "id": "auntie-anne-s",
+          "canonical": "Auntie Anne's",
+          "aliases": [
+            "Auntie Annes"
+          ],
+          "popularity": 10418
+        },
+        {
+          "id": "cinnabon",
+          "canonical": "Cinnabon",
+          "aliases": [],
+          "popularity": 12677
+        },
+        {
+          "id": "krispy-kreme",
+          "canonical": "Krispy Kreme",
+          "aliases": [],
+          "popularity": 29360
+        }
+      ]
+    },
+    {
+      "id": "food-breakfast-food",
+      "prompt": "Name a breakfast food.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "pancakes",
+          "canonical": "Pancakes",
+          "aliases": [
+            "pancake"
+          ],
+          "popularity": 34233
+        },
+        {
+          "id": "waffles",
+          "canonical": "Waffles",
+          "aliases": [
+            "waffle"
+          ],
+          "popularity": 24572
+        },
+        {
+          "id": "eggs",
+          "canonical": "Eggs",
+          "aliases": [
+            "egg",
+            "scrambled eggs",
+            "fried eggs"
+          ],
+          "popularity": 26607
+        },
+        {
+          "id": "bacon",
+          "canonical": "Bacon",
+          "aliases": [],
+          "popularity": 33966
+        },
+        {
+          "id": "sausage",
+          "canonical": "Sausage",
+          "aliases": [],
+          "popularity": 33167
+        },
+        {
+          "id": "toast",
+          "canonical": "Toast",
+          "aliases": []
+        },
+        {
+          "id": "french-toast",
+          "canonical": "French toast",
+          "aliases": [],
+          "popularity": 29395
+        },
+        {
+          "id": "cereal",
+          "canonical": "Cereal",
+          "aliases": [
+            "breakfast cereal"
+          ],
+          "popularity": 15071
+        },
+        {
+          "id": "oatmeal",
+          "canonical": "Oatmeal",
+          "aliases": [
+            "porridge",
+            "oats"
+          ],
+          "popularity": 37340
+        },
+        {
+          "id": "bagel",
+          "canonical": "Bagel",
+          "aliases": [
+            "bagels"
+          ],
+          "popularity": 42108
+        },
+        {
+          "id": "muffin",
+          "canonical": "Muffin",
+          "aliases": [
+            "muffins"
+          ],
+          "popularity": 11010
+        },
+        {
+          "id": "croissant",
+          "canonical": "Croissant",
+          "aliases": [
+            "croissants"
+          ],
+          "popularity": 46832
+        },
+        {
+          "id": "omelette",
+          "canonical": "Omelette",
+          "aliases": [
+            "omelet"
+          ],
+          "popularity": 19350
+        },
+        {
+          "id": "hash-browns",
+          "canonical": "Hash browns",
+          "aliases": [
+            "hashbrowns",
+            "hash brown"
+          ],
+          "popularity": 35672
+        },
+        {
+          "id": "yogurt",
+          "canonical": "Yogurt",
+          "aliases": [
+            "yoghurt",
+            "greek yogurt"
+          ],
+          "popularity": 38633
+        },
+        {
+          "id": "granola",
+          "canonical": "Granola",
+          "aliases": [],
+          "popularity": 16032
+        },
+        {
+          "id": "fruit",
+          "canonical": "Fruit",
+          "aliases": [],
+          "popularity": 84099
+        },
+        {
+          "id": "banana",
+          "canonical": "Banana",
+          "aliases": [],
+          "popularity": 109741
+        },
+        {
+          "id": "smoothie",
+          "canonical": "Smoothie",
+          "aliases": [],
+          "popularity": 8547
+        },
+        {
+          "id": "breakfast-burrito",
+          "canonical": "Breakfast burrito",
+          "aliases": [],
+          "popularity": 7363
+        },
+        {
+          "id": "biscuits-and-gravy",
+          "canonical": "Biscuits and gravy",
+          "aliases": [
+            "biscuits"
+          ],
+          "popularity": 17319
+        },
+        {
+          "id": "eggs-benedict",
+          "canonical": "Eggs Benedict",
+          "aliases": [],
+          "popularity": 41302
+        },
+        {
+          "id": "avocado-toast",
+          "canonical": "Avocado toast",
+          "aliases": [],
+          "popularity": 7631
+        },
+        {
+          "id": "donut",
+          "canonical": "Donut",
+          "aliases": [
+            "doughnut",
+            "donuts"
+          ],
+          "popularity": 40320
+        },
+        {
+          "id": "crepes",
+          "canonical": "Crepes",
+          "aliases": [
+            "crepe",
+            "crêpe"
+          ],
+          "popularity": 25619
+        },
+        {
+          "id": "grits",
+          "canonical": "Grits",
+          "aliases": [],
+          "popularity": 51958
+        },
+        {
+          "id": "cinnamon-roll",
+          "canonical": "Cinnamon roll",
+          "aliases": [
+            "cinnamon rolls",
+            "cinnabon"
+          ],
+          "popularity": 29940
+        },
+        {
+          "id": "spam-musubi",
+          "canonical": "Spam musubi",
+          "aliases": [
+            "musubi"
+          ],
+          "popularity": 17057
+        },
+        {
+          "id": "loco-moco",
+          "canonical": "Loco moco",
+          "aliases": [],
+          "popularity": 11379
+        },
+        {
+          "id": "portuguese-sausage",
+          "canonical": "Portuguese sausage",
+          "aliases": [],
+          "popularity": 5889
+        },
+        {
+          "id": "breakfast-sandwich",
+          "canonical": "Breakfast sandwich",
+          "aliases": [
+            "egg sandwich",
+            "Egg McMuffin"
+          ],
+          "popularity": 5099
+        },
+        {
+          "id": "quiche",
+          "canonical": "Quiche",
+          "aliases": [],
+          "popularity": 20291
+        },
+        {
+          "id": "chilaquiles",
+          "canonical": "Chilaquiles",
+          "aliases": [],
+          "popularity": 25681
+        },
+        {
+          "id": "huevos-rancheros",
+          "canonical": "Huevos rancheros",
+          "aliases": [],
+          "popularity": 23307
+        },
+        {
+          "id": "shakshuka",
+          "canonical": "Shakshuka",
+          "aliases": [],
+          "popularity": 79380
+        },
+        {
+          "id": "congee",
+          "canonical": "Congee",
+          "aliases": [
+            "jook",
+            "rice porridge"
+          ],
+          "popularity": 34817
+        },
+        {
+          "id": "malasada",
+          "canonical": "Malasada",
+          "aliases": [
+            "malasadas"
+          ],
+          "popularity": 6287
+        },
+        {
+          "id": "pop-tarts",
+          "canonical": "Pop-Tarts",
+          "aliases": [
+            "poptart"
+          ],
+          "popularity": 16735
+        },
+        {
+          "id": "coffee",
+          "canonical": "Coffee",
+          "aliases": [],
+          "popularity": 127050
+        },
+        {
+          "id": "orange-juice",
+          "canonical": "Orange juice",
+          "aliases": [
+            "OJ"
+          ],
+          "popularity": 11679
+        },
+        {
+          "id": "scone",
+          "canonical": "Scone",
+          "aliases": [
+            "scones"
+          ],
+          "popularity": 30887
+        },
+        {
+          "id": "corned-beef-hash",
+          "canonical": "Corned beef hash",
+          "aliases": [
+            "hash"
+          ],
+          "popularity": 10452
+        },
+        {
+          "id": "fried-rice",
+          "canonical": "Fried rice",
+          "aliases": [],
+          "popularity": 17693
+        },
+        {
+          "id": "acai-bowl",
+          "canonical": "Acai bowl",
+          "aliases": [],
+          "popularity": 23903
+        },
+        {
+          "id": "chicken-and-waffles",
+          "canonical": "Chicken and waffles",
+          "aliases": [],
+          "popularity": 11953
+        }
+      ]
+    },
+    {
+      "id": "food-ice-cream-flavor",
+      "prompt": "Name a flavor of ice cream.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "vanilla",
+          "canonical": "Vanilla",
+          "aliases": [],
+          "popularity": 4104
+        },
+        {
+          "id": "chocolate",
+          "canonical": "Chocolate",
+          "aliases": [],
+          "popularity": 2945
         },
         {
           "id": "strawberry",
           "canonical": "Strawberry",
-          "aliases": []
+          "aliases": [],
+          "popularity": 2063
         },
         {
-          "id": "cherry",
-          "canonical": "Cherry",
-          "aliases": []
-        },
-        {
-          "id": "raspberry",
-          "canonical": "Raspberry",
-          "aliases": []
-        },
-        {
-          "id": "tomato",
-          "canonical": "Tomato",
-          "aliases": []
-        },
-        {
-          "id": "watermelon",
-          "canonical": "Watermelon",
-          "aliases": []
-        },
-        {
-          "id": "pomegranate",
-          "canonical": "Pomegranate",
-          "aliases": []
-        },
-        {
-          "id": "cranberry",
-          "canonical": "Cranberry",
-          "aliases": []
-        },
-        {
-          "id": "red-currant",
-          "canonical": "Red currant",
+          "id": "mint-chocolate-chip",
+          "canonical": "Mint chocolate chip",
           "aliases": [
-            "Redcurrant"
+            "mint chip",
+            "mint"
+          ],
+          "popularity": 3483
+        },
+        {
+          "id": "cookies-and-cream",
+          "canonical": "Cookies and cream",
+          "aliases": [
+            "cookies n cream",
+            "cookies & cream",
+            "oreo"
+          ],
+          "popularity": 4364
+        },
+        {
+          "id": "cookie-dough",
+          "canonical": "Cookie dough",
+          "aliases": [
+            "chocolate chip cookie dough"
+          ],
+          "popularity": 1549
+        },
+        {
+          "id": "rocky-road",
+          "canonical": "Rocky road",
+          "aliases": [],
+          "popularity": 8895
+        },
+        {
+          "id": "butter-pecan",
+          "canonical": "Butter pecan",
+          "aliases": [],
+          "popularity": 3005
+        },
+        {
+          "id": "neapolitan",
+          "canonical": "Neapolitan",
+          "aliases": [],
+          "popularity": 17625
+        },
+        {
+          "id": "pistachio",
+          "canonical": "Pistachio",
+          "aliases": [],
+          "popularity": 1654
+        },
+        {
+          "id": "coffee",
+          "canonical": "Coffee",
+          "aliases": [],
+          "popularity": 547
+        },
+        {
+          "id": "salted-caramel",
+          "canonical": "Salted caramel",
+          "aliases": [
+            "caramel"
+          ],
+          "popularity": 20278
+        },
+        {
+          "id": "chocolate-chip",
+          "canonical": "Chocolate chip",
+          "aliases": []
+        },
+        {
+          "id": "moose-tracks",
+          "canonical": "Moose tracks",
+          "aliases": [],
+          "popularity": 3240
+        },
+        {
+          "id": "birthday-cake",
+          "canonical": "Birthday cake",
+          "aliases": [
+            "cake batter"
           ]
         },
         {
-          "id": "lychee",
-          "canonical": "Lychee",
-          "aliases": [
-            "Litchi"
-          ]
-        },
-        {
-          "id": "rambutan",
-          "canonical": "Rambutan",
+          "id": "cotton-candy",
+          "canonical": "Cotton candy",
           "aliases": []
         },
         {
-          "id": "dragon-fruit",
-          "canonical": "Dragon fruit",
+          "id": "rainbow-sherbet",
+          "canonical": "Rainbow sherbet",
           "aliases": [
-            "Pitaya"
+            "sherbet"
           ]
         },
         {
-          "id": "red-grape",
-          "canonical": "Red grape",
+          "id": "green-tea",
+          "canonical": "Green tea",
           "aliases": [
-            "Grape"
-          ]
+            "matcha"
+          ],
+          "popularity": 2258
         },
         {
-          "id": "plum",
-          "canonical": "Plum",
-          "aliases": []
-        },
-        {
-          "id": "goji-berry",
-          "canonical": "Goji berry",
-          "aliases": [
-            "Goji",
-            "Wolfberry"
-          ]
-        },
-        {
-          "id": "red-pepper",
-          "canonical": "Red pepper",
-          "aliases": [
-            "Bell pepper"
-          ]
-        },
-        {
-          "id": "chili",
-          "canonical": "Chili",
-          "aliases": [
-            "Chili pepper"
-          ]
+          "id": "ube",
+          "canonical": "Ube",
+          "aliases": [],
+          "popularity": 44984
         },
         {
           "id": "mango",
           "canonical": "Mango",
-          "aliases": []
+          "aliases": [],
+          "popularity": 51562
         },
         {
-          "id": "peach",
-          "canonical": "Peach",
-          "aliases": []
+          "id": "coconut",
+          "canonical": "Coconut",
+          "aliases": [],
+          "popularity": 58431
         },
         {
-          "id": "nectarine",
-          "canonical": "Nectarine",
-          "aliases": []
+          "id": "banana",
+          "canonical": "Banana",
+          "aliases": [],
+          "popularity": 109741
         },
         {
-          "id": "lingonberry",
-          "canonical": "Lingonberry",
-          "aliases": []
+          "id": "peanut-butter",
+          "canonical": "Peanut butter",
+          "aliases": [],
+          "popularity": 32745
         },
         {
-          "id": "rose-hip",
-          "canonical": "Rose hip",
+          "id": "black-cherry",
+          "canonical": "Black cherry",
           "aliases": [
-            "Rosehip"
+            "cherry"
+          ],
+          "popularity": 35908
+        },
+        {
+          "id": "butterscotch",
+          "canonical": "Butterscotch",
+          "aliases": [],
+          "popularity": 19786
+        },
+        {
+          "id": "tutti-frutti",
+          "canonical": "Tutti frutti",
+          "aliases": [],
+          "popularity": 10976
+        },
+        {
+          "id": "spumoni",
+          "canonical": "Spumoni",
+          "aliases": [],
+          "popularity": 12218
+        },
+        {
+          "id": "stracciatella",
+          "canonical": "Stracciatella",
+          "aliases": [],
+          "popularity": 12458
+        },
+        {
+          "id": "dulce-de-leche",
+          "canonical": "Dulce de leche",
+          "aliases": [],
+          "popularity": 31945
+        },
+        {
+          "id": "rum-raisin",
+          "canonical": "Rum raisin",
+          "aliases": [
+            "rum and raisin"
+          ],
+          "popularity": 1944
+        },
+        {
+          "id": "french-vanilla",
+          "canonical": "French vanilla",
+          "aliases": [],
+          "popularity": 41388
+        },
+        {
+          "id": "pralines-and-cream",
+          "canonical": "Pralines and cream",
+          "aliases": [
+            "praline"
           ]
         },
         {
-          "id": "acerola",
-          "canonical": "Acerola",
+          "id": "cherry-garcia",
+          "canonical": "Cherry Garcia",
+          "aliases": [],
+          "popularity": 955
+        },
+        {
+          "id": "chunky-monkey",
+          "canonical": "Chunky Monkey",
           "aliases": []
         },
         {
-          "id": "barberry",
-          "canonical": "Barberry",
+          "id": "phish-food",
+          "canonical": "Phish Food",
           "aliases": []
         },
         {
-          "id": "prickly-pear",
-          "canonical": "Prickly pear",
-          "aliases": []
+          "id": "black-sesame",
+          "canonical": "Black sesame",
+          "aliases": [],
+          "popularity": 39965
         },
         {
-          "id": "mulberry",
-          "canonical": "Mulberry",
-          "aliases": []
+          "id": "lychee",
+          "canonical": "Lychee",
+          "aliases": [],
+          "popularity": 44471
         },
         {
-          "id": "blood-orange",
-          "canonical": "Blood orange",
-          "aliases": []
+          "id": "haupia",
+          "canonical": "Haupia",
+          "aliases": [],
+          "popularity": 3014
         },
         {
-          "id": "cloudberry",
-          "canonical": "Cloudberry",
-          "aliases": []
+          "id": "kona-coffee",
+          "canonical": "Kona coffee",
+          "aliases": [],
+          "popularity": 3227
         },
         {
-          "id": "salmonberry",
-          "canonical": "Salmonberry",
-          "aliases": []
-        },
-        {
-          "id": "jujube",
-          "canonical": "Jujube",
-          "aliases": []
-        },
-        {
-          "id": "pitanga",
-          "canonical": "Pitanga",
+          "id": "bubblegum",
+          "canonical": "Bubblegum",
           "aliases": [
-            "Surinam cherry"
+            "bubble gum"
+          ],
+          "popularity": 12569
+        },
+        {
+          "id": "superman",
+          "canonical": "Superman",
+          "aliases": [],
+          "popularity": 8523
+        },
+        {
+          "id": "pumpkin",
+          "canonical": "Pumpkin",
+          "aliases": [],
+          "popularity": 87697
+        },
+        {
+          "id": "lavender",
+          "canonical": "Lavender",
+          "aliases": [],
+          "popularity": 24571
+        },
+        {
+          "id": "honey-lavender",
+          "canonical": "Honey lavender",
+          "aliases": []
+        },
+        {
+          "id": "red-bean",
+          "canonical": "Red bean",
+          "aliases": []
+        },
+        {
+          "id": "taro",
+          "canonical": "Taro",
+          "aliases": [],
+          "popularity": 70075
+        }
+      ]
+    },
+    {
+      "id": "food-candy",
+      "prompt": "Name a candy.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "snickers",
+          "canonical": "Snickers",
+          "aliases": [],
+          "popularity": 35874
+        },
+        {
+          "id": "skittles",
+          "canonical": "Skittles",
+          "aliases": []
+        },
+        {
+          "id": "m-and-m-s",
+          "canonical": "M&M's",
+          "aliases": [
+            "M&Ms",
+            "MnMs",
+            "M and Ms"
+          ],
+          "popularity": 60240
+        },
+        {
+          "id": "reese-s-peanut-butter-cups",
+          "canonical": "Reese's Peanut Butter Cups",
+          "aliases": [
+            "Reeses",
+            "Reese's",
+            "Reese's Cups"
+          ],
+          "popularity": 33760
+        },
+        {
+          "id": "kit-kat",
+          "canonical": "Kit Kat",
+          "aliases": [
+            "KitKat"
+          ],
+          "popularity": 30955
+        },
+        {
+          "id": "twix",
+          "canonical": "Twix",
+          "aliases": [],
+          "popularity": 23573
+        },
+        {
+          "id": "hershey-bar",
+          "canonical": "Hershey bar",
+          "aliases": [
+            "Hershey's",
+            "Hersheys"
+          ],
+          "popularity": 10983
+        },
+        {
+          "id": "starburst",
+          "canonical": "Starburst",
+          "aliases": [],
+          "popularity": 16121
+        },
+        {
+          "id": "sour-patch-kids",
+          "canonical": "Sour Patch Kids",
+          "aliases": [],
+          "popularity": 15729
+        },
+        {
+          "id": "swedish-fish",
+          "canonical": "Swedish Fish",
+          "aliases": [],
+          "popularity": 17224
+        },
+        {
+          "id": "twizzlers",
+          "canonical": "Twizzlers",
+          "aliases": [],
+          "popularity": 12428
+        },
+        {
+          "id": "nerds",
+          "canonical": "Nerds",
+          "aliases": [],
+          "popularity": 18318
+        },
+        {
+          "id": "milky-way",
+          "canonical": "Milky Way",
+          "aliases": [],
+          "popularity": 31071
+        },
+        {
+          "id": "3-musketeers",
+          "canonical": "3 Musketeers",
+          "aliases": [
+            "Three Musketeers"
+          ],
+          "popularity": 34709
+        },
+        {
+          "id": "butterfinger",
+          "canonical": "Butterfinger",
+          "aliases": [],
+          "popularity": 25010
+        },
+        {
+          "id": "baby-ruth",
+          "canonical": "Baby Ruth",
+          "aliases": [],
+          "popularity": 17208
+        },
+        {
+          "id": "almond-joy",
+          "canonical": "Almond Joy",
+          "aliases": [],
+          "popularity": 8851
+        },
+        {
+          "id": "mounds",
+          "canonical": "Mounds",
+          "aliases": [],
+          "popularity": 7447
+        },
+        {
+          "id": "jolly-rancher",
+          "canonical": "Jolly Rancher",
+          "aliases": [],
+          "popularity": 14291
+        },
+        {
+          "id": "laffy-taffy",
+          "canonical": "Laffy Taffy",
+          "aliases": [],
+          "popularity": 5393
+        },
+        {
+          "id": "airheads",
+          "canonical": "Airheads",
+          "aliases": [],
+          "popularity": 22231
+        },
+        {
+          "id": "warheads",
+          "canonical": "Warheads",
+          "aliases": [
+            "Warheads candy"
+          ],
+          "popularity": 6589
+        },
+        {
+          "id": "hi-chew",
+          "canonical": "Hi-Chew",
+          "aliases": [],
+          "popularity": 8469
+        },
+        {
+          "id": "haribo",
+          "canonical": "Haribo",
+          "aliases": [
+            "gummy bears"
+          ],
+          "popularity": 39105
+        },
+        {
+          "id": "gummy-worms",
+          "canonical": "Gummy worms",
+          "aliases": [
+            "gummy worm"
+          ],
+          "popularity": 2538
+        },
+        {
+          "id": "tootsie-roll",
+          "canonical": "Tootsie Roll",
+          "aliases": [],
+          "popularity": 30382
+        },
+        {
+          "id": "tootsie-pop",
+          "canonical": "Tootsie Pop",
+          "aliases": [],
+          "popularity": 10719
+        },
+        {
+          "id": "dum-dums",
+          "canonical": "Dum Dums",
+          "aliases": [],
+          "popularity": 6113
+        },
+        {
+          "id": "blow-pop",
+          "canonical": "Blow Pop",
+          "aliases": [],
+          "popularity": 2783
+        },
+        {
+          "id": "life-savers",
+          "canonical": "Life Savers",
+          "aliases": [
+            "Lifesavers"
+          ],
+          "popularity": 10650
+        },
+        {
+          "id": "jelly-belly",
+          "canonical": "Jelly Belly",
+          "aliases": [
+            "jelly beans"
+          ],
+          "popularity": 7834
+        },
+        {
+          "id": "candy-corn",
+          "canonical": "Candy corn",
+          "aliases": [],
+          "popularity": 66013
+        },
+        {
+          "id": "peeps",
+          "canonical": "Peeps",
+          "aliases": [],
+          "popularity": 5688
+        },
+        {
+          "id": "hershey-s-kisses",
+          "canonical": "Hershey's Kisses",
+          "aliases": [
+            "Kisses",
+            "Hershey Kisses"
+          ],
+          "popularity": 9299
+        },
+        {
+          "id": "lindt",
+          "canonical": "Lindt",
+          "aliases": [
+            "Lindor"
+          ],
+          "popularity": 24558
+        },
+        {
+          "id": "ferrero-rocher",
+          "canonical": "Ferrero Rocher",
+          "aliases": [],
+          "popularity": 42750
+        },
+        {
+          "id": "toblerone",
+          "canonical": "Toblerone",
+          "aliases": [],
+          "popularity": 48641
+        },
+        {
+          "id": "kinder-bueno",
+          "canonical": "Kinder Bueno",
+          "aliases": [
+            "Kinder"
+          ],
+          "popularity": 15804
+        },
+        {
+          "id": "mike-and-ike",
+          "canonical": "Mike and Ike",
+          "aliases": [
+            "Mike & Ike"
+          ],
+          "popularity": 8257
+        },
+        {
+          "id": "junior-mints",
+          "canonical": "Junior Mints",
+          "aliases": [],
+          "popularity": 3113
+        },
+        {
+          "id": "milk-duds",
+          "canonical": "Milk Duds",
+          "aliases": [],
+          "popularity": 9163
+        },
+        {
+          "id": "whoppers",
+          "canonical": "Whoppers",
+          "aliases": []
+        },
+        {
+          "id": "rolo",
+          "canonical": "Rolo",
+          "aliases": [],
+          "popularity": 7485
+        },
+        {
+          "id": "payday",
+          "canonical": "PayDay",
+          "aliases": []
+        },
+        {
+          "id": "heath-bar",
+          "canonical": "Heath bar",
+          "aliases": [
+            "Heath"
+          ],
+          "popularity": 8789
+        },
+        {
+          "id": "york-peppermint-pattie",
+          "canonical": "York Peppermint Pattie",
+          "aliases": [
+            "York"
+          ],
+          "popularity": 6028
+        },
+        {
+          "id": "pop-rocks",
+          "canonical": "Pop Rocks",
+          "aliases": [],
+          "popularity": 10415
+        },
+        {
+          "id": "ring-pop",
+          "canonical": "Ring Pop",
+          "aliases": [],
+          "popularity": 3109
+        },
+        {
+          "id": "push-pop",
+          "canonical": "Push Pop",
+          "aliases": [],
+          "popularity": 1869
+        },
+        {
+          "id": "fun-dip",
+          "canonical": "Fun Dip",
+          "aliases": [],
+          "popularity": 5029
+        },
+        {
+          "id": "pocky",
+          "canonical": "Pocky",
+          "aliases": [],
+          "popularity": 12461
+        },
+        {
+          "id": "pez",
+          "canonical": "Pez",
+          "aliases": [],
+          "popularity": 10713
+        },
+        {
+          "id": "smarties",
+          "canonical": "Smarties",
+          "aliases": [],
+          "popularity": 15349
+        },
+        {
+          "id": "sweet-tarts",
+          "canonical": "Sweet Tarts",
+          "aliases": [
+            "SweeTarts"
+          ],
+          "popularity": 6101
+        },
+        {
+          "id": "werther-s-original",
+          "canonical": "Werther's Original",
+          "aliases": [
+            "Werthers"
+          ],
+          "popularity": 13816
+        },
+        {
+          "id": "cotton-candy",
+          "canonical": "Cotton candy",
+          "aliases": [],
+          "popularity": 14397
+        },
+        {
+          "id": "lollipop",
+          "canonical": "Lollipop",
+          "aliases": [],
+          "popularity": 20162
+        },
+        {
+          "id": "caramel",
+          "canonical": "Caramel",
+          "aliases": [],
+          "popularity": 20278
+        },
+        {
+          "id": "fudge",
+          "canonical": "Fudge",
+          "aliases": [],
+          "popularity": 19545
+        },
+        {
+          "id": "rock-candy",
+          "canonical": "Rock candy",
+          "aliases": [],
+          "popularity": 10443
+        },
+        {
+          "id": "li-hing-mui",
+          "canonical": "Li hing mui",
+          "aliases": [
+            "li hing"
+          ],
+          "popularity": 7237
+        },
+        {
+          "id": "white-rabbit",
+          "canonical": "White Rabbit",
+          "aliases": [
+            "White Rabbit candy"
+          ],
+          "popularity": 16852
+        }
+      ]
+    },
+    {
+      "id": "food-condiment-or-sauce",
+      "prompt": "Name a condiment or sauce.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "ketchup",
+          "canonical": "Ketchup",
+          "aliases": [
+            "catsup"
+          ],
+          "popularity": 43958
+        },
+        {
+          "id": "mustard",
+          "canonical": "Mustard",
+          "aliases": [
+            "yellow mustard"
+          ],
+          "popularity": 47690
+        },
+        {
+          "id": "mayonnaise",
+          "canonical": "Mayonnaise",
+          "aliases": [
+            "mayo"
+          ],
+          "popularity": 39547
+        },
+        {
+          "id": "ranch",
+          "canonical": "Ranch",
+          "aliases": [
+            "ranch dressing"
+          ],
+          "popularity": 66988
+        },
+        {
+          "id": "barbecue-sauce",
+          "canonical": "Barbecue sauce",
+          "aliases": [
+            "BBQ sauce",
+            "bbq"
+          ],
+          "popularity": 11512
+        },
+        {
+          "id": "hot-sauce",
+          "canonical": "Hot sauce",
+          "aliases": [],
+          "popularity": 9163
+        },
+        {
+          "id": "sriracha",
+          "canonical": "Sriracha",
+          "aliases": [],
+          "popularity": 48628
+        },
+        {
+          "id": "soy-sauce",
+          "canonical": "Soy sauce",
+          "aliases": [
+            "shoyu"
+          ],
+          "popularity": 28833
+        },
+        {
+          "id": "teriyaki-sauce",
+          "canonical": "Teriyaki sauce",
+          "aliases": [
+            "teriyaki"
+          ],
+          "popularity": 17925
+        },
+        {
+          "id": "tabasco",
+          "canonical": "Tabasco",
+          "aliases": [
+            "Tabasco sauce"
+          ],
+          "popularity": 25654
+        },
+        {
+          "id": "salsa",
+          "canonical": "Salsa",
+          "aliases": [],
+          "popularity": 9454
+        },
+        {
+          "id": "guacamole",
+          "canonical": "Guacamole",
+          "aliases": [
+            "guac"
+          ],
+          "popularity": 29398
+        },
+        {
+          "id": "relish",
+          "canonical": "Relish",
+          "aliases": [],
+          "popularity": 10881
+        },
+        {
+          "id": "hummus",
+          "canonical": "Hummus",
+          "aliases": [],
+          "popularity": 50878
+        },
+        {
+          "id": "tartar-sauce",
+          "canonical": "Tartar sauce",
+          "aliases": [],
+          "popularity": 23850
+        },
+        {
+          "id": "honey-mustard",
+          "canonical": "Honey mustard",
+          "aliases": [],
+          "popularity": 47690
+        },
+        {
+          "id": "sweet-chili-sauce",
+          "canonical": "Sweet chili sauce",
+          "aliases": [
+            "sweet chili",
+            "sweet chilli"
+          ],
+          "popularity": 3604
+        },
+        {
+          "id": "hoisin-sauce",
+          "canonical": "Hoisin sauce",
+          "aliases": [
+            "hoisin"
+          ],
+          "popularity": 27882
+        },
+        {
+          "id": "oyster-sauce",
+          "canonical": "Oyster sauce",
+          "aliases": [],
+          "popularity": 14022
+        },
+        {
+          "id": "fish-sauce",
+          "canonical": "Fish sauce",
+          "aliases": [],
+          "popularity": 16550
+        },
+        {
+          "id": "worcestershire-sauce",
+          "canonical": "Worcestershire sauce",
+          "aliases": [
+            "worcestershire"
+          ],
+          "popularity": 72746
+        },
+        {
+          "id": "pesto",
+          "canonical": "Pesto",
+          "aliases": [],
+          "popularity": 25404
+        },
+        {
+          "id": "marinara",
+          "canonical": "Marinara",
+          "aliases": [
+            "marinara sauce",
+            "tomato sauce"
+          ],
+          "popularity": 13660
+        },
+        {
+          "id": "alfredo-sauce",
+          "canonical": "Alfredo sauce",
+          "aliases": [
+            "alfredo"
+          ],
+          "popularity": 40341
+        },
+        {
+          "id": "gravy",
+          "canonical": "Gravy",
+          "aliases": [],
+          "popularity": 23532
+        },
+        {
+          "id": "hollandaise-sauce",
+          "canonical": "Hollandaise sauce",
+          "aliases": [
+            "hollandaise"
+          ],
+          "popularity": 28106
+        },
+        {
+          "id": "tzatziki",
+          "canonical": "Tzatziki",
+          "aliases": [],
+          "popularity": 26739
+        },
+        {
+          "id": "aioli",
+          "canonical": "Aioli",
+          "aliases": [],
+          "popularity": 23973
+        },
+        {
+          "id": "chimichurri",
+          "canonical": "Chimichurri",
+          "aliases": [],
+          "popularity": 65669
+        },
+        {
+          "id": "buffalo-sauce",
+          "canonical": "Buffalo sauce",
+          "aliases": [
+            "buffalo"
+          ],
+          "popularity": 27905
+        },
+        {
+          "id": "thousand-island-dressing",
+          "canonical": "Thousand Island dressing",
+          "aliases": [
+            "thousand island"
+          ],
+          "popularity": 22608
+        },
+        {
+          "id": "vinegar",
+          "canonical": "Vinegar",
+          "aliases": [],
+          "popularity": 42897
+        },
+        {
+          "id": "balsamic-vinegar",
+          "canonical": "Balsamic vinegar",
+          "aliases": [
+            "balsamic"
+          ],
+          "popularity": 18356
+        },
+        {
+          "id": "olive-oil",
+          "canonical": "Olive oil",
+          "aliases": [],
+          "popularity": 31542
+        },
+        {
+          "id": "sour-cream",
+          "canonical": "Sour cream",
+          "aliases": [],
+          "popularity": 16484
+        },
+        {
+          "id": "cocktail-sauce",
+          "canonical": "Cocktail sauce",
+          "aliases": [],
+          "popularity": 6216
+        },
+        {
+          "id": "ponzu",
+          "canonical": "Ponzu",
+          "aliases": [],
+          "popularity": 10635
+        },
+        {
+          "id": "gochujang",
+          "canonical": "Gochujang",
+          "aliases": [],
+          "popularity": 34932
+        },
+        {
+          "id": "chili-oil",
+          "canonical": "Chili oil",
+          "aliases": [
+            "chili crisp",
+            "chilli oil"
+          ],
+          "popularity": 7144
+        },
+        {
+          "id": "tahini",
+          "canonical": "Tahini",
+          "aliases": [],
+          "popularity": 36131
+        },
+        {
+          "id": "maple-syrup",
+          "canonical": "Maple syrup",
+          "aliases": [
+            "syrup"
+          ],
+          "popularity": 33011
+        },
+        {
+          "id": "wasabi",
+          "canonical": "Wasabi",
+          "aliases": [],
+          "popularity": 55523
+        },
+        {
+          "id": "kewpie-mayo",
+          "canonical": "Kewpie mayo",
+          "aliases": [
+            "Kewpie"
+          ],
+          "popularity": 14762
+        },
+        {
+          "id": "furikake",
+          "canonical": "Furikake",
+          "aliases": [],
+          "popularity": 26957
+        },
+        {
+          "id": "aloha-shoyu",
+          "canonical": "Aloha shoyu",
+          "aliases": []
+        },
+        {
+          "id": "chick-fil-a-sauce",
+          "canonical": "Chick-fil-A sauce",
+          "aliases": []
+        },
+        {
+          "id": "big-mac-sauce",
+          "canonical": "Big Mac sauce",
+          "aliases": [
+            "special sauce"
+          ],
+          "popularity": 24549
+        }
+      ]
+    },
+    {
+      "id": "food-breakfast-cereal",
+      "prompt": "Name a breakfast cereal.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "cheerios",
+          "canonical": "Cheerios",
+          "aliases": [],
+          "popularity": 9554
+        },
+        {
+          "id": "frosted-flakes",
+          "canonical": "Frosted Flakes",
+          "aliases": [],
+          "popularity": 7139
+        },
+        {
+          "id": "froot-loops",
+          "canonical": "Froot Loops",
+          "aliases": [
+            "Fruit Loops"
+          ],
+          "popularity": 9491
+        },
+        {
+          "id": "lucky-charms",
+          "canonical": "Lucky Charms",
+          "aliases": [],
+          "popularity": 10695
+        },
+        {
+          "id": "cinnamon-toast-crunch",
+          "canonical": "Cinnamon Toast Crunch",
+          "aliases": [
+            "CTC"
+          ],
+          "popularity": 6451
+        },
+        {
+          "id": "cap-n-crunch",
+          "canonical": "Cap'n Crunch",
+          "aliases": [
+            "Captain Crunch",
+            "Capn Crunch"
+          ],
+          "popularity": 11604
+        },
+        {
+          "id": "corn-flakes",
+          "canonical": "Corn Flakes",
+          "aliases": [
+            "cornflakes"
+          ],
+          "popularity": 20630
+        },
+        {
+          "id": "rice-krispies",
+          "canonical": "Rice Krispies",
+          "aliases": [],
+          "popularity": 13222
+        },
+        {
+          "id": "cocoa-puffs",
+          "canonical": "Cocoa Puffs",
+          "aliases": [],
+          "popularity": 5934
+        },
+        {
+          "id": "apple-jacks",
+          "canonical": "Apple Jacks",
+          "aliases": [],
+          "popularity": 4959
+        },
+        {
+          "id": "honey-nut-cheerios",
+          "canonical": "Honey Nut Cheerios",
+          "aliases": [],
+          "popularity": 4363
+        },
+        {
+          "id": "raisin-bran",
+          "canonical": "Raisin Bran",
+          "aliases": [],
+          "popularity": 3361
+        },
+        {
+          "id": "special-k",
+          "canonical": "Special K",
+          "aliases": [],
+          "popularity": 4260
+        },
+        {
+          "id": "fruity-pebbles",
+          "canonical": "Fruity Pebbles",
+          "aliases": [
+            "Pebbles"
+          ],
+          "popularity": 5645
+        },
+        {
+          "id": "cocoa-pebbles",
+          "canonical": "Cocoa Pebbles",
+          "aliases": [],
+          "popularity": 5645
+        },
+        {
+          "id": "trix",
+          "canonical": "Trix",
+          "aliases": [],
+          "popularity": 5910
+        },
+        {
+          "id": "reese-s-puffs",
+          "canonical": "Reese's Puffs",
+          "aliases": [
+            "Reeses Puffs"
+          ],
+          "popularity": 3033
+        },
+        {
+          "id": "honey-bunches-of-oats",
+          "canonical": "Honey Bunches of Oats",
+          "aliases": [],
+          "popularity": 1871
+        },
+        {
+          "id": "golden-grahams",
+          "canonical": "Golden Grahams",
+          "aliases": [],
+          "popularity": 2727
+        },
+        {
+          "id": "cookie-crisp",
+          "canonical": "Cookie Crisp",
+          "aliases": [],
+          "popularity": 5105
+        },
+        {
+          "id": "frosted-mini-wheats",
+          "canonical": "Frosted Mini-Wheats",
+          "aliases": [
+            "Mini Wheats",
+            "Mini-Wheats"
+          ],
+          "popularity": 3418
+        },
+        {
+          "id": "kix",
+          "canonical": "Kix",
+          "aliases": [],
+          "popularity": 3933
+        },
+        {
+          "id": "chex",
+          "canonical": "Chex",
+          "aliases": [],
+          "popularity": 4115
+        },
+        {
+          "id": "corn-pops",
+          "canonical": "Corn Pops",
+          "aliases": [],
+          "popularity": 4378
+        },
+        {
+          "id": "cocoa-krispies",
+          "canonical": "Cocoa Krispies",
+          "aliases": [],
+          "popularity": 4900
+        },
+        {
+          "id": "count-chocula",
+          "canonical": "Count Chocula",
+          "aliases": [],
+          "popularity": 19530
+        },
+        {
+          "id": "honey-smacks",
+          "canonical": "Honey Smacks",
+          "aliases": [
+            "Smacks"
+          ],
+          "popularity": 8421
+        },
+        {
+          "id": "life",
+          "canonical": "Life",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "wheaties",
+          "canonical": "Wheaties",
+          "aliases": [],
+          "popularity": 5021
+        },
+        {
+          "id": "grape-nuts",
+          "canonical": "Grape-Nuts",
+          "aliases": [],
+          "popularity": 31052
+        },
+        {
+          "id": "shredded-wheat",
+          "canonical": "Shredded Wheat",
+          "aliases": [],
+          "popularity": 6494
+        },
+        {
+          "id": "cracklin-oat-bran",
+          "canonical": "Cracklin' Oat Bran",
+          "aliases": [],
+          "popularity": 1367
+        },
+        {
+          "id": "golden-crisp",
+          "canonical": "Golden Crisp",
+          "aliases": [],
+          "popularity": 4341
+        },
+        {
+          "id": "crunch-berries",
+          "canonical": "Crunch Berries",
+          "aliases": [
+            "Cap'n Crunch's Crunch Berries"
+          ],
+          "popularity": 11604
+        },
+        {
+          "id": "krave",
+          "canonical": "Krave",
+          "aliases": []
+        },
+        {
+          "id": "corn-chex",
+          "canonical": "Corn Chex",
+          "aliases": [],
+          "popularity": 4115
+        },
+        {
+          "id": "rice-chex",
+          "canonical": "Rice Chex",
+          "aliases": [],
+          "popularity": 4115
+        },
+        {
+          "id": "basic-4",
+          "canonical": "Basic 4",
+          "aliases": []
+        },
+        {
+          "id": "kashi",
+          "canonical": "Kashi",
+          "aliases": []
+        },
+        {
+          "id": "granola",
+          "canonical": "Granola",
+          "aliases": [],
+          "popularity": 16032
+        },
+        {
+          "id": "muesli",
+          "canonical": "Muesli",
+          "aliases": [],
+          "popularity": 34819
+        },
+        {
+          "id": "weetabix",
+          "canonical": "Weetabix",
+          "aliases": [],
+          "popularity": 19253
+        },
+        {
+          "id": "coco-pops",
+          "canonical": "Coco Pops",
+          "aliases": [],
+          "popularity": 4900
+        },
+        {
+          "id": "oreo-o-s",
+          "canonical": "Oreo O's",
+          "aliases": [
+            "Oreo Os"
+          ],
+          "popularity": 2747
+        },
+        {
+          "id": "honeycomb",
+          "canonical": "Honeycomb",
+          "aliases": [],
+          "popularity": 2715
+        },
+        {
+          "id": "french-toast-crunch",
+          "canonical": "French Toast Crunch",
+          "aliases": [],
+          "popularity": 1972
+        },
+        {
+          "id": "waffle-crisp",
+          "canonical": "Waffle Crisp",
+          "aliases": [],
+          "popularity": 1223
+        }
+      ]
+    },
+    {
+      "id": "food-pasta",
+      "prompt": "Name a type of pasta.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "spaghetti",
+          "canonical": "Spaghetti",
+          "aliases": [],
+          "popularity": 25731
+        },
+        {
+          "id": "penne",
+          "canonical": "Penne",
+          "aliases": [],
+          "popularity": 8357
+        },
+        {
+          "id": "macaroni",
+          "canonical": "Macaroni",
+          "aliases": [
+            "elbow macaroni",
+            "mac"
+          ],
+          "popularity": 18919
+        },
+        {
+          "id": "fettuccine",
+          "canonical": "Fettuccine",
+          "aliases": [
+            "fettucine",
+            "fettuccini"
+          ],
+          "popularity": 12445
+        },
+        {
+          "id": "linguine",
+          "canonical": "Linguine",
+          "aliases": [
+            "linguini"
+          ],
+          "popularity": 10523
+        },
+        {
+          "id": "lasagna",
+          "canonical": "Lasagna",
+          "aliases": [
+            "lasagne"
+          ],
+          "popularity": 35399
+        },
+        {
+          "id": "ravioli",
+          "canonical": "Ravioli",
+          "aliases": [],
+          "popularity": 13376
+        },
+        {
+          "id": "rigatoni",
+          "canonical": "Rigatoni",
+          "aliases": [],
+          "popularity": 10987
+        },
+        {
+          "id": "farfalle",
+          "canonical": "Farfalle",
+          "aliases": [
+            "bow tie",
+            "bowtie",
+            "bow ties"
+          ],
+          "popularity": 6110
+        },
+        {
+          "id": "fusilli",
+          "canonical": "Fusilli",
+          "aliases": [
+            "rotini",
+            "spirals"
+          ],
+          "popularity": 8760
+        },
+        {
+          "id": "tortellini",
+          "canonical": "Tortellini",
+          "aliases": [],
+          "popularity": 12625
+        },
+        {
+          "id": "orzo",
+          "canonical": "Orzo",
+          "aliases": [],
+          "popularity": 26629
+        },
+        {
+          "id": "gnocchi",
+          "canonical": "Gnocchi",
+          "aliases": [],
+          "popularity": 44425
+        },
+        {
+          "id": "angel-hair",
+          "canonical": "Angel hair",
+          "aliases": [
+            "capellini"
           ]
+        },
+        {
+          "id": "ziti",
+          "canonical": "Ziti",
+          "aliases": [],
+          "popularity": 10715
+        },
+        {
+          "id": "orecchiette",
+          "canonical": "Orecchiette",
+          "aliases": [],
+          "popularity": 19644
+        },
+        {
+          "id": "pappardelle",
+          "canonical": "Pappardelle",
+          "aliases": [],
+          "popularity": 9706
+        },
+        {
+          "id": "tagliatelle",
+          "canonical": "Tagliatelle",
+          "aliases": [],
+          "popularity": 13506
+        },
+        {
+          "id": "bucatini",
+          "canonical": "Bucatini",
+          "aliases": [],
+          "popularity": 14730
+        },
+        {
+          "id": "conchiglie",
+          "canonical": "Conchiglie",
+          "aliases": [
+            "shells",
+            "pasta shells",
+            "shell pasta"
+          ],
+          "popularity": 5288
+        },
+        {
+          "id": "manicotti",
+          "canonical": "Manicotti",
+          "aliases": [],
+          "popularity": 15842
+        },
+        {
+          "id": "cannelloni",
+          "canonical": "Cannelloni",
+          "aliases": [],
+          "popularity": 7993
+        },
+        {
+          "id": "vermicelli",
+          "canonical": "Vermicelli",
+          "aliases": [],
+          "popularity": 25037
+        },
+        {
+          "id": "ditalini",
+          "canonical": "Ditalini",
+          "aliases": [],
+          "popularity": 3392
+        },
+        {
+          "id": "cavatappi",
+          "canonical": "Cavatappi",
+          "aliases": [],
+          "popularity": 12446
+        },
+        {
+          "id": "gemelli",
+          "canonical": "Gemelli",
+          "aliases": []
+        },
+        {
+          "id": "radiatori",
+          "canonical": "Radiatori",
+          "aliases": [],
+          "popularity": 5645
+        },
+        {
+          "id": "rotelle",
+          "canonical": "Rotelle",
+          "aliases": [
+            "wagon wheels",
+            "ruote"
+          ],
+          "popularity": 3631
+        },
+        {
+          "id": "campanelle",
+          "canonical": "Campanelle",
+          "aliases": [],
+          "popularity": 3701
+        },
+        {
+          "id": "tortelloni",
+          "canonical": "Tortelloni",
+          "aliases": [],
+          "popularity": 3248
+        },
+        {
+          "id": "paccheri",
+          "canonical": "Paccheri",
+          "aliases": [],
+          "popularity": 6391
+        },
+        {
+          "id": "mafaldine",
+          "canonical": "Mafaldine",
+          "aliases": [],
+          "popularity": 7395
+        },
+        {
+          "id": "stelline",
+          "canonical": "Stelline",
+          "aliases": [
+            "stars"
+          ],
+          "popularity": 1020
+        },
+        {
+          "id": "agnolotti",
+          "canonical": "Agnolotti",
+          "aliases": [],
+          "popularity": 8473
+        },
+        {
+          "id": "cavatelli",
+          "canonical": "Cavatelli",
+          "aliases": [],
+          "popularity": 5006
+        },
+        {
+          "id": "strozzapreti",
+          "canonical": "Strozzapreti",
+          "aliases": [],
+          "popularity": 4482
+        },
+        {
+          "id": "ramen",
+          "canonical": "Ramen",
+          "aliases": [],
+          "popularity": 65958
+        },
+        {
+          "id": "udon",
+          "canonical": "Udon",
+          "aliases": [],
+          "popularity": 26212
+        },
+        {
+          "id": "soba",
+          "canonical": "Soba",
+          "aliases": [],
+          "popularity": 19606
+        },
+        {
+          "id": "saimin",
+          "canonical": "Saimin",
+          "aliases": [],
+          "popularity": 4687
+        },
+        {
+          "id": "lo-mein",
+          "canonical": "Lo mein",
+          "aliases": [],
+          "popularity": 16701
+        },
+        {
+          "id": "egg-noodles",
+          "canonical": "Egg noodles",
+          "aliases": [],
+          "popularity": 15549
+        }
+      ]
+    },
+    {
+      "id": "food-dessert",
+      "prompt": "Name a dessert.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "ice-cream",
+          "canonical": "Ice cream",
+          "aliases": [],
+          "popularity": 101336
+        },
+        {
+          "id": "cake",
+          "canonical": "Cake",
+          "aliases": [],
+          "popularity": 31384
+        },
+        {
+          "id": "cheesecake",
+          "canonical": "Cheesecake",
+          "aliases": [],
+          "popularity": 35093
+        },
+        {
+          "id": "brownie",
+          "canonical": "Brownie",
+          "aliases": [
+            "brownies"
+          ],
+          "popularity": 15765
+        },
+        {
+          "id": "cookie",
+          "canonical": "Cookie",
+          "aliases": [
+            "cookies",
+            "chocolate chip cookie"
+          ],
+          "popularity": 37901
+        },
+        {
+          "id": "pie",
+          "canonical": "Pie",
+          "aliases": [],
+          "popularity": 22926
+        },
+        {
+          "id": "apple-pie",
+          "canonical": "Apple pie",
+          "aliases": [],
+          "popularity": 25061
+        },
+        {
+          "id": "pumpkin-pie",
+          "canonical": "Pumpkin pie",
+          "aliases": [],
+          "popularity": 25328
+        },
+        {
+          "id": "tiramisu",
+          "canonical": "Tiramisu",
+          "aliases": [],
+          "popularity": 86977
+        },
+        {
+          "id": "creme-brulee",
+          "canonical": "Crème brûlée",
+          "aliases": [],
+          "popularity": 26629
+        },
+        {
+          "id": "pudding",
+          "canonical": "Pudding",
+          "aliases": [],
+          "popularity": 27678
+        },
+        {
+          "id": "mochi",
+          "canonical": "Mochi",
+          "aliases": [],
+          "popularity": 43906
+        },
+        {
+          "id": "shave-ice",
+          "canonical": "Shave ice",
+          "aliases": [
+            "shaved ice"
+          ],
+          "popularity": 1963
+        },
+        {
+          "id": "malasada",
+          "canonical": "Malasada",
+          "aliases": [
+            "malasadas"
+          ],
+          "popularity": 6287
+        },
+        {
+          "id": "haupia",
+          "canonical": "Haupia",
+          "aliases": [],
+          "popularity": 3014
+        },
+        {
+          "id": "butter-mochi",
+          "canonical": "Butter mochi",
+          "aliases": [],
+          "popularity": 2414
+        },
+        {
+          "id": "cupcake",
+          "canonical": "Cupcake",
+          "aliases": [
+            "cupcakes"
+          ],
+          "popularity": 10554
+        },
+        {
+          "id": "donut",
+          "canonical": "Donut",
+          "aliases": [
+            "doughnut"
+          ],
+          "popularity": 40320
+        },
+        {
+          "id": "churro",
+          "canonical": "Churro",
+          "aliases": [
+            "churros"
+          ],
+          "popularity": 31022
+        },
+        {
+          "id": "flan",
+          "canonical": "Flan",
+          "aliases": []
+        },
+        {
+          "id": "panna-cotta",
+          "canonical": "Panna cotta",
+          "aliases": [],
+          "popularity": 35147
+        },
+        {
+          "id": "sundae",
+          "canonical": "Sundae",
+          "aliases": [],
+          "popularity": 11981
+        },
+        {
+          "id": "banana-split",
+          "canonical": "Banana split",
+          "aliases": [],
+          "popularity": 11698
+        },
+        {
+          "id": "milkshake",
+          "canonical": "Milkshake",
+          "aliases": [],
+          "popularity": 14778
+        },
+        {
+          "id": "gelato",
+          "canonical": "Gelato",
+          "aliases": [],
+          "popularity": 27709
+        },
+        {
+          "id": "frozen-yogurt",
+          "canonical": "Frozen yogurt",
+          "aliases": [
+            "froyo"
+          ],
+          "popularity": 103196
+        },
+        {
+          "id": "macaron",
+          "canonical": "Macaron",
+          "aliases": [
+            "macarons"
+          ],
+          "popularity": 23216
+        },
+        {
+          "id": "eclair",
+          "canonical": "Éclair",
+          "aliases": [
+            "eclairs"
+          ],
+          "popularity": 18191
+        },
+        {
+          "id": "cannoli",
+          "canonical": "Cannoli",
+          "aliases": [],
+          "popularity": 27351
+        },
+        {
+          "id": "baklava",
+          "canonical": "Baklava",
+          "aliases": [],
+          "popularity": 75224
+        },
+        {
+          "id": "mousse",
+          "canonical": "Mousse",
+          "aliases": [
+            "chocolate mousse"
+          ],
+          "popularity": 10191
+        },
+        {
+          "id": "pavlova",
+          "canonical": "Pavlova",
+          "aliases": [],
+          "popularity": 50121
+        },
+        {
+          "id": "trifle",
+          "canonical": "Trifle",
+          "aliases": [],
+          "popularity": 20828
+        },
+        {
+          "id": "cobbler",
+          "canonical": "Cobbler",
+          "aliases": []
+        },
+        {
+          "id": "crepe",
+          "canonical": "Crêpe",
+          "aliases": [
+            "crepes"
+          ],
+          "popularity": 25619
+        },
+        {
+          "id": "lava-cake",
+          "canonical": "Lava cake",
+          "aliases": [
+            "molten chocolate cake",
+            "chocolate lava cake"
+          ],
+          "popularity": 7719
+        },
+        {
+          "id": "carrot-cake",
+          "canonical": "Carrot cake",
+          "aliases": [],
+          "popularity": 15953
+        },
+        {
+          "id": "red-velvet-cake",
+          "canonical": "Red velvet cake",
+          "aliases": [
+            "red velvet"
+          ],
+          "popularity": 35780
+        },
+        {
+          "id": "tres-leches-cake",
+          "canonical": "Tres leches cake",
+          "aliases": [
+            "tres leches"
+          ],
+          "popularity": 69382
+        },
+        {
+          "id": "key-lime-pie",
+          "canonical": "Key lime pie",
+          "aliases": [],
+          "popularity": 18072
+        },
+        {
+          "id": "lemon-bar",
+          "canonical": "Lemon bar",
+          "aliases": [
+            "lemon bars"
+          ],
+          "popularity": 2287
+        },
+        {
+          "id": "s-mores",
+          "canonical": "S'mores",
+          "aliases": [
+            "smores",
+            "smore"
+          ],
+          "popularity": 25636
+        },
+        {
+          "id": "popsicle",
+          "canonical": "Popsicle",
+          "aliases": [
+            "ice pop"
+          ],
+          "popularity": 10158
+        },
+        {
+          "id": "fudge",
+          "canonical": "Fudge",
+          "aliases": [],
+          "popularity": 19545
+        },
+        {
+          "id": "halo-halo",
+          "canonical": "Halo-halo",
+          "aliases": [],
+          "popularity": 14359
+        },
+        {
+          "id": "leche-flan",
+          "canonical": "Leche flan",
+          "aliases": [],
+          "popularity": 22830
+        },
+        {
+          "id": "chocolate-covered-strawberries",
+          "canonical": "Chocolate covered strawberries",
+          "aliases": []
+        },
+        {
+          "id": "bread-pudding",
+          "canonical": "Bread pudding",
+          "aliases": [],
+          "popularity": 21144
+        },
+        {
+          "id": "strawberry-shortcake",
+          "canonical": "Strawberry shortcake",
+          "aliases": []
+        },
+        {
+          "id": "coco-puffs",
+          "canonical": "Coco puffs",
+          "aliases": [
+            "Liliha coco puff"
+          ]
+        },
+        {
+          "id": "dobash-cake",
+          "canonical": "Dobash cake",
+          "aliases": [
+            "dobash"
+          ],
+          "popularity": 3205
+        },
+        {
+          "id": "waffle",
+          "canonical": "Waffle",
+          "aliases": [],
+          "popularity": 24572
+        },
+        {
+          "id": "funnel-cake",
+          "canonical": "Funnel cake",
+          "aliases": [],
+          "popularity": 10429
+        }
+      ]
+    },
+    {
+      "id": "food-soda",
+      "prompt": "Name a soda or soft drink brand.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "coca-cola",
+          "canonical": "Coca-Cola",
+          "aliases": [
+            "Coke"
+          ],
+          "popularity": 146116
+        },
+        {
+          "id": "pepsi",
+          "canonical": "Pepsi",
+          "aliases": [],
+          "popularity": 75383
+        },
+        {
+          "id": "sprite",
+          "canonical": "Sprite",
+          "aliases": [],
+          "popularity": 22833
+        },
+        {
+          "id": "dr-pepper",
+          "canonical": "Dr Pepper",
+          "aliases": [],
+          "popularity": 88622
+        },
+        {
+          "id": "mountain-dew",
+          "canonical": "Mountain Dew",
+          "aliases": [
+            "Mtn Dew"
+          ],
+          "popularity": 40057
+        },
+        {
+          "id": "fanta",
+          "canonical": "Fanta",
+          "aliases": [],
+          "popularity": 47901
+        },
+        {
+          "id": "7-up",
+          "canonical": "7 Up",
+          "aliases": [
+            "7Up",
+            "Seven Up"
+          ],
+          "popularity": 34749
+        },
+        {
+          "id": "diet-coke",
+          "canonical": "Diet Coke",
+          "aliases": [],
+          "popularity": 21342
+        },
+        {
+          "id": "coke-zero",
+          "canonical": "Coke Zero",
+          "aliases": [
+            "Coca-Cola Zero Sugar"
+          ],
+          "popularity": 19265
+        },
+        {
+          "id": "pepsi-max",
+          "canonical": "Pepsi Max",
+          "aliases": [
+            "Pepsi Zero Sugar"
+          ],
+          "popularity": 10182
+        },
+        {
+          "id": "root-beer",
+          "canonical": "Root beer",
+          "aliases": [],
+          "popularity": 49785
+        },
+        {
+          "id": "a-and-w-root-beer",
+          "canonical": "A&W Root Beer",
+          "aliases": [
+            "A&W"
+          ],
+          "popularity": 13759
+        },
+        {
+          "id": "barq-s",
+          "canonical": "Barq's",
+          "aliases": [
+            "Barqs"
+          ],
+          "popularity": 8933
+        },
+        {
+          "id": "mug-root-beer",
+          "canonical": "Mug Root Beer",
+          "aliases": [
+            "Mug"
+          ],
+          "popularity": 6404
+        },
+        {
+          "id": "canada-dry",
+          "canonical": "Canada Dry",
+          "aliases": [],
+          "popularity": 16158
+        },
+        {
+          "id": "schweppes",
+          "canonical": "Schweppes",
+          "aliases": [],
+          "popularity": 21428
+        },
+        {
+          "id": "ginger-ale",
+          "canonical": "Ginger ale",
+          "aliases": [],
+          "popularity": 17899
+        },
+        {
+          "id": "sunkist",
+          "canonical": "Sunkist",
+          "aliases": [],
+          "popularity": 8610
+        },
+        {
+          "id": "crush",
+          "canonical": "Crush",
+          "aliases": [],
+          "popularity": 7991
+        },
+        {
+          "id": "squirt",
+          "canonical": "Squirt",
+          "aliases": [],
+          "popularity": 8856
+        },
+        {
+          "id": "fresca",
+          "canonical": "Fresca",
+          "aliases": [],
+          "popularity": 12381
+        },
+        {
+          "id": "sierra-mist",
+          "canonical": "Sierra Mist",
+          "aliases": [
+            "Starry"
+          ],
+          "popularity": 15141
+        },
+        {
+          "id": "mello-yello",
+          "canonical": "Mello Yello",
+          "aliases": [],
+          "popularity": 12547
+        },
+        {
+          "id": "big-red",
+          "canonical": "Big Red",
+          "aliases": [],
+          "popularity": 11634
+        },
+        {
+          "id": "jarritos",
+          "canonical": "Jarritos",
+          "aliases": [],
+          "popularity": 9466
+        },
+        {
+          "id": "ramune",
+          "canonical": "Ramune",
+          "aliases": [],
+          "popularity": 22096
+        },
+        {
+          "id": "red-bull",
+          "canonical": "Red Bull",
+          "aliases": [],
+          "popularity": 111902
+        },
+        {
+          "id": "monster",
+          "canonical": "Monster",
+          "aliases": [
+            "Monster Energy"
+          ],
+          "popularity": 67873
+        },
+        {
+          "id": "olipop",
+          "canonical": "Olipop",
+          "aliases": [],
+          "popularity": 9080
+        },
+        {
+          "id": "poppi",
+          "canonical": "Poppi",
+          "aliases": [],
+          "popularity": 698
+        },
+        {
+          "id": "cactus-cooler",
+          "canonical": "Cactus Cooler",
+          "aliases": [],
+          "popularity": 4132
+        },
+        {
+          "id": "shasta",
+          "canonical": "Shasta",
+          "aliases": [],
+          "popularity": 5941
+        },
+        {
+          "id": "faygo",
+          "canonical": "Faygo",
+          "aliases": [],
+          "popularity": 17475
+        },
+        {
+          "id": "rc-cola",
+          "canonical": "RC Cola",
+          "aliases": [
+            "Royal Crown"
+          ],
+          "popularity": 31988
+        },
+        {
+          "id": "vernors",
+          "canonical": "Vernors",
+          "aliases": [],
+          "popularity": 7592
+        },
+        {
+          "id": "cheerwine",
+          "canonical": "Cheerwine",
+          "aliases": [],
+          "popularity": 10286
+        },
+        {
+          "id": "inca-kola",
+          "canonical": "Inca Kola",
+          "aliases": [],
+          "popularity": 10530
+        },
+        {
+          "id": "irn-bru",
+          "canonical": "Irn-Bru",
+          "aliases": [],
+          "popularity": 43518
+        },
+        {
+          "id": "tab",
+          "canonical": "Tab",
+          "aliases": [],
+          "popularity": 25763
+        },
+        {
+          "id": "surge",
+          "canonical": "Surge",
+          "aliases": [],
+          "popularity": 9025
+        },
+        {
+          "id": "hawaiian-sun",
+          "canonical": "Hawaiian Sun",
+          "aliases": []
+        },
+        {
+          "id": "la-croix",
+          "canonical": "La Croix",
+          "aliases": [
+            "LaCroix"
+          ]
+        },
+        {
+          "id": "calpico",
+          "canonical": "Calpico",
+          "aliases": [],
+          "popularity": 14181
+        },
+        {
+          "id": "orangina",
+          "canonical": "Orangina",
+          "aliases": [],
+          "popularity": 11403
+        }
+      ]
+    },
+    {
+      "id": "food-hawaiian-dish",
+      "prompt": "Name a Hawaiian dish.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "poke",
+          "canonical": "Poke",
+          "aliases": [],
+          "popularity": 29177
+        },
+        {
+          "id": "kalua-pig",
+          "canonical": "Kalua pig",
+          "aliases": [
+            "kalua pork",
+            "kalua"
+          ],
+          "popularity": 2690
+        },
+        {
+          "id": "laulau",
+          "canonical": "Laulau",
+          "aliases": [
+            "lau lau"
+          ],
+          "popularity": 3049
+        },
+        {
+          "id": "loco-moco",
+          "canonical": "Loco moco",
+          "aliases": [],
+          "popularity": 11379
+        },
+        {
+          "id": "spam-musubi",
+          "canonical": "Spam musubi",
+          "aliases": [
+            "musubi"
+          ],
+          "popularity": 17057
+        },
+        {
+          "id": "poi",
+          "canonical": "Poi",
+          "aliases": []
+        },
+        {
+          "id": "lomi-lomi-salmon",
+          "canonical": "Lomi-lomi salmon",
+          "aliases": [
+            "lomi salmon"
+          ],
+          "popularity": 1698
+        },
+        {
+          "id": "haupia",
+          "canonical": "Haupia",
+          "aliases": [],
+          "popularity": 3014
+        },
+        {
+          "id": "chicken-long-rice",
+          "canonical": "Chicken long rice",
+          "aliases": [
+            "long rice"
+          ],
+          "popularity": 15546
+        },
+        {
+          "id": "plate-lunch",
+          "canonical": "Plate lunch",
+          "aliases": [],
+          "popularity": 4139
+        },
+        {
+          "id": "saimin",
+          "canonical": "Saimin",
+          "aliases": [],
+          "popularity": 4687
+        },
+        {
+          "id": "huli-huli-chicken",
+          "canonical": "Huli-huli chicken",
+          "aliases": [
+            "huli huli"
+          ],
+          "popularity": 2356
+        },
+        {
+          "id": "shave-ice",
+          "canonical": "Shave ice",
+          "aliases": [
+            "shaved ice"
+          ],
+          "popularity": 1963
+        },
+        {
+          "id": "malasada",
+          "canonical": "Malasada",
+          "aliases": [
+            "malasadas"
+          ],
+          "popularity": 6287
+        },
+        {
+          "id": "garlic-shrimp",
+          "canonical": "Garlic shrimp",
+          "aliases": [
+            "shrimp truck"
+          ],
+          "popularity": 11779
+        },
+        {
+          "id": "mac-salad",
+          "canonical": "Mac salad",
+          "aliases": [
+            "macaroni salad"
+          ],
+          "popularity": 5891
+        },
+        {
+          "id": "squid-luau",
+          "canonical": "Squid luau",
+          "aliases": [
+            "luau"
+          ],
+          "popularity": 3049
+        },
+        {
+          "id": "pipikaula",
+          "canonical": "Pipikaula",
+          "aliases": [],
+          "popularity": 583
+        },
+        {
+          "id": "poi-mochi",
+          "canonical": "Poi mochi",
+          "aliases": [],
+          "popularity": 5837
+        },
+        {
+          "id": "butter-mochi",
+          "canonical": "Butter mochi",
+          "aliases": [],
+          "popularity": 2414
+        },
+        {
+          "id": "manapua",
+          "canonical": "Manapua",
+          "aliases": [
+            "char siu bao",
+            "bao"
+          ],
+          "popularity": 4644
+        },
+        {
+          "id": "spam-fried-rice",
+          "canonical": "Spam fried rice",
+          "aliases": [
+            "fried rice"
+          ],
+          "popularity": 17693
+        },
+        {
+          "id": "teriyaki-beef",
+          "canonical": "Teriyaki beef",
+          "aliases": [
+            "teri beef"
+          ],
+          "popularity": 17925
+        },
+        {
+          "id": "kalbi",
+          "canonical": "Kalbi",
+          "aliases": [
+            "galbi"
+          ],
+          "popularity": 7887
+        },
+        {
+          "id": "chicken-katsu",
+          "canonical": "Chicken katsu",
+          "aliases": [
+            "katsu"
+          ],
+          "popularity": 19755
+        },
+        {
+          "id": "mochiko-chicken",
+          "canonical": "Mochiko chicken",
+          "aliases": []
+        },
+        {
+          "id": "pastele",
+          "canonical": "Pastele",
+          "aliases": [
+            "pasteles"
+          ],
+          "popularity": 8406
+        },
+        {
+          "id": "opihi",
+          "canonical": "Opihi",
+          "aliases": []
+        },
+        {
+          "id": "tako-poke",
+          "canonical": "Tako poke",
+          "aliases": []
+        },
+        {
+          "id": "ahi-poke",
+          "canonical": "Ahi poke",
+          "aliases": [],
+          "popularity": 29177
+        },
+        {
+          "id": "kulolo",
+          "canonical": "Kulolo",
+          "aliases": [],
+          "popularity": 809
+        },
+        {
+          "id": "sweet-potato",
+          "canonical": "Sweet potato",
+          "aliases": [
+            "Okinawan sweet potato"
+          ],
+          "popularity": 73333
+        },
+        {
+          "id": "portuguese-bean-soup",
+          "canonical": "Portuguese bean soup",
+          "aliases": []
+        },
+        {
+          "id": "oxtail-soup",
+          "canonical": "Oxtail soup",
+          "aliases": [],
+          "popularity": 5956
+        },
+        {
+          "id": "beef-stew",
+          "canonical": "Beef stew",
+          "aliases": [],
+          "popularity": 18940
+        },
+        {
+          "id": "lumpia",
+          "canonical": "Lumpia",
+          "aliases": [],
+          "popularity": 13365
+        },
+        {
+          "id": "chili-and-rice",
+          "canonical": "Chili and rice",
+          "aliases": [
+            "chili rice"
+          ]
+        },
+        {
+          "id": "andagi",
+          "canonical": "Andagi",
+          "aliases": [],
+          "popularity": 4316
+        },
+        {
+          "id": "li-hing-mango",
+          "canonical": "Li hing mango",
+          "aliases": []
+        },
+        {
+          "id": "kalo",
+          "canonical": "Kalo",
+          "aliases": [
+            "taro"
+          ],
+          "popularity": 70075
+        },
+        {
+          "id": "hawaiian-pizza",
+          "canonical": "Hawaiian pizza",
+          "aliases": [],
+          "popularity": 22994
+        }
+      ]
+    },
+    {
+      "id": "food-dish-from-japan",
+      "prompt": "Name a dish from Japan.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "sushi",
+          "canonical": "Sushi",
+          "aliases": [],
+          "popularity": 87672
+        },
+        {
+          "id": "ramen",
+          "canonical": "Ramen",
+          "aliases": [],
+          "popularity": 65958
+        },
+        {
+          "id": "tempura",
+          "canonical": "Tempura",
+          "aliases": [],
+          "popularity": 20785
+        },
+        {
+          "id": "sashimi",
+          "canonical": "Sashimi",
+          "aliases": [],
+          "popularity": 23076
+        },
+        {
+          "id": "udon",
+          "canonical": "Udon",
+          "aliases": [],
+          "popularity": 26212
+        },
+        {
+          "id": "soba",
+          "canonical": "Soba",
+          "aliases": [],
+          "popularity": 19606
+        },
+        {
+          "id": "teriyaki",
+          "canonical": "Teriyaki",
+          "aliases": [],
+          "popularity": 17925
+        },
+        {
+          "id": "tonkatsu",
+          "canonical": "Tonkatsu",
+          "aliases": [
+            "katsu"
+          ],
+          "popularity": 19755
+        },
+        {
+          "id": "miso-soup",
+          "canonical": "Miso soup",
+          "aliases": [
+            "miso"
+          ],
+          "popularity": 24077
+        },
+        {
+          "id": "onigiri",
+          "canonical": "Onigiri",
+          "aliases": [
+            "rice ball"
+          ],
+          "popularity": 28852
+        },
+        {
+          "id": "takoyaki",
+          "canonical": "Takoyaki",
+          "aliases": [],
+          "popularity": 34005
+        },
+        {
+          "id": "okonomiyaki",
+          "canonical": "Okonomiyaki",
+          "aliases": [],
+          "popularity": 45872
+        },
+        {
+          "id": "yakitori",
+          "canonical": "Yakitori",
+          "aliases": [],
+          "popularity": 13895
+        },
+        {
+          "id": "gyoza",
+          "canonical": "Gyoza",
+          "aliases": [
+            "potstickers"
+          ],
+          "popularity": 25797
+        },
+        {
+          "id": "donburi",
+          "canonical": "Donburi",
+          "aliases": [],
+          "popularity": 12411
+        },
+        {
+          "id": "katsudon",
+          "canonical": "Katsudon",
+          "aliases": [],
+          "popularity": 6498
+        },
+        {
+          "id": "gyudon",
+          "canonical": "Gyudon",
+          "aliases": [
+            "beef bowl"
+          ],
+          "popularity": 9561
+        },
+        {
+          "id": "oyakodon",
+          "canonical": "Oyakodon",
+          "aliases": [],
+          "popularity": 13851
+        },
+        {
+          "id": "curry-rice",
+          "canonical": "Curry rice",
+          "aliases": [
+            "Japanese curry"
+          ],
+          "popularity": 24413
+        },
+        {
+          "id": "mochi",
+          "canonical": "Mochi",
+          "aliases": [],
+          "popularity": 43906
+        },
+        {
+          "id": "edamame",
+          "canonical": "Edamame",
+          "aliases": [],
+          "popularity": 73274
+        },
+        {
+          "id": "shabu-shabu",
+          "canonical": "Shabu-shabu",
+          "aliases": [],
+          "popularity": 15494
+        },
+        {
+          "id": "sukiyaki",
+          "canonical": "Sukiyaki",
+          "aliases": [],
+          "popularity": 19324
+        },
+        {
+          "id": "unagi",
+          "canonical": "Unagi",
+          "aliases": [
+            "eel"
+          ],
+          "popularity": 11312
+        },
+        {
+          "id": "yakisoba",
+          "canonical": "Yakisoba",
+          "aliases": [],
+          "popularity": 19043
+        },
+        {
+          "id": "natto",
+          "canonical": "Natto",
+          "aliases": [],
+          "popularity": 31578
+        },
+        {
+          "id": "karaage",
+          "canonical": "Karaage",
+          "aliases": [],
+          "popularity": 14803
+        },
+        {
+          "id": "omurice",
+          "canonical": "Omurice",
+          "aliases": [],
+          "popularity": 15248
+        },
+        {
+          "id": "tamagoyaki",
+          "canonical": "Tamagoyaki",
+          "aliases": [],
+          "popularity": 9611
+        },
+        {
+          "id": "dango",
+          "canonical": "Dango",
+          "aliases": [],
+          "popularity": 19129
+        },
+        {
+          "id": "taiyaki",
+          "canonical": "Taiyaki",
+          "aliases": [],
+          "popularity": 23397
+        },
+        {
+          "id": "dorayaki",
+          "canonical": "Dorayaki",
+          "aliases": [],
+          "popularity": 9270
+        },
+        {
+          "id": "bento",
+          "canonical": "Bento",
+          "aliases": [],
+          "popularity": 17765
+        },
+        {
+          "id": "wagyu",
+          "canonical": "Wagyu",
+          "aliases": [],
+          "popularity": 69776
+        },
+        {
+          "id": "matcha",
+          "canonical": "Matcha",
+          "aliases": [],
+          "popularity": 95792
+        },
+        {
+          "id": "chawanmushi",
+          "canonical": "Chawanmushi",
+          "aliases": [],
+          "popularity": 11303
+        },
+        {
+          "id": "oden",
+          "canonical": "Oden",
+          "aliases": [],
+          "popularity": 17653
+        },
+        {
+          "id": "hand-roll",
+          "canonical": "Hand roll",
+          "aliases": [
+            "temaki"
+          ],
+          "popularity": 87672
+        },
+        {
+          "id": "kaiseki",
+          "canonical": "Kaiseki",
+          "aliases": [],
+          "popularity": 14396
+        },
+        {
+          "id": "nikujaga",
+          "canonical": "Nikujaga",
+          "aliases": [],
+          "popularity": 4588
+        }
+      ]
+    },
+    {
+      "id": "food-dish-from-mexico",
+      "prompt": "Name a dish from Mexico.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "tacos",
+          "canonical": "Tacos",
+          "aliases": [
+            "taco"
+          ],
+          "popularity": 39652
+        },
+        {
+          "id": "burritos",
+          "canonical": "Burritos",
+          "aliases": [
+            "burrito"
+          ],
+          "popularity": 32798
+        },
+        {
+          "id": "enchiladas",
+          "canonical": "Enchiladas",
+          "aliases": [
+            "enchilada"
+          ],
+          "popularity": 35585
+        },
+        {
+          "id": "quesadilla",
+          "canonical": "Quesadilla",
+          "aliases": [
+            "quesadillas"
+          ],
+          "popularity": 22733
+        },
+        {
+          "id": "nachos",
+          "canonical": "Nachos",
+          "aliases": [],
+          "popularity": 27551
+        },
+        {
+          "id": "tamales",
+          "canonical": "Tamales",
+          "aliases": [
+            "tamale"
+          ],
+          "popularity": 41473
+        },
+        {
+          "id": "guacamole",
+          "canonical": "Guacamole",
+          "aliases": [
+            "guac"
+          ],
+          "popularity": 29398
+        },
+        {
+          "id": "salsa",
+          "canonical": "Salsa",
+          "aliases": [],
+          "popularity": 9454
+        },
+        {
+          "id": "churros",
+          "canonical": "Churros",
+          "aliases": [
+            "churro"
+          ],
+          "popularity": 31022
+        },
+        {
+          "id": "pozole",
+          "canonical": "Pozole",
+          "aliases": [
+            "posole"
+          ],
+          "popularity": 45146
+        },
+        {
+          "id": "mole",
+          "canonical": "Mole",
+          "aliases": [],
+          "popularity": 37705
+        },
+        {
+          "id": "chilaquiles",
+          "canonical": "Chilaquiles",
+          "aliases": [],
+          "popularity": 25681
+        },
+        {
+          "id": "elote",
+          "canonical": "Elote",
+          "aliases": [
+            "Mexican street corn"
+          ],
+          "popularity": 9790
+        },
+        {
+          "id": "tostadas",
+          "canonical": "Tostadas",
+          "aliases": [
+            "tostada"
+          ]
+        },
+        {
+          "id": "fajitas",
+          "canonical": "Fajitas",
+          "aliases": [
+            "fajita"
+          ],
+          "popularity": 21991
+        },
+        {
+          "id": "chimichanga",
+          "canonical": "Chimichanga",
+          "aliases": [],
+          "popularity": 23932
+        },
+        {
+          "id": "carne-asada",
+          "canonical": "Carne asada",
+          "aliases": [],
+          "popularity": 19370
+        },
+        {
+          "id": "al-pastor",
+          "canonical": "Al pastor",
+          "aliases": [
+            "tacos al pastor"
+          ],
+          "popularity": 37053
+        },
+        {
+          "id": "carnitas",
+          "canonical": "Carnitas",
+          "aliases": [],
+          "popularity": 16646
+        },
+        {
+          "id": "birria",
+          "canonical": "Birria",
+          "aliases": [],
+          "popularity": 47057
+        },
+        {
+          "id": "menudo",
+          "canonical": "Menudo",
+          "aliases": [],
+          "popularity": 23486
+        },
+        {
+          "id": "huevos-rancheros",
+          "canonical": "Huevos rancheros",
+          "aliases": [],
+          "popularity": 23307
+        },
+        {
+          "id": "sopes",
+          "canonical": "Sopes",
+          "aliases": [
+            "sope"
+          ],
+          "popularity": 7488
+        },
+        {
+          "id": "flautas",
+          "canonical": "Flautas",
+          "aliases": [
+            "taquitos"
+          ],
+          "popularity": 11822
+        },
+        {
+          "id": "chiles-rellenos",
+          "canonical": "Chiles rellenos",
+          "aliases": [
+            "chile relleno"
+          ],
+          "popularity": 14624
+        },
+        {
+          "id": "tortilla-soup",
+          "canonical": "Tortilla soup",
+          "aliases": [],
+          "popularity": 3637
+        },
+        {
+          "id": "ceviche",
+          "canonical": "Ceviche",
+          "aliases": [],
+          "popularity": 55906
+        },
+        {
+          "id": "pico-de-gallo",
+          "canonical": "Pico de gallo",
+          "aliases": [],
+          "popularity": 37775
+        },
+        {
+          "id": "queso",
+          "canonical": "Queso",
+          "aliases": [
+            "queso dip"
+          ],
+          "popularity": 7162
+        },
+        {
+          "id": "tres-leches-cake",
+          "canonical": "Tres leches cake",
+          "aliases": [
+            "tres leches"
+          ],
+          "popularity": 69382
+        },
+        {
+          "id": "flan",
+          "canonical": "Flan",
+          "aliases": []
+        },
+        {
+          "id": "horchata",
+          "canonical": "Horchata",
+          "aliases": [],
+          "popularity": 44648
+        },
+        {
+          "id": "gorditas",
+          "canonical": "Gorditas",
+          "aliases": [
+            "gordita"
+          ],
+          "popularity": 8150
+        },
+        {
+          "id": "torta",
+          "canonical": "Torta",
+          "aliases": []
+        },
+        {
+          "id": "tlayuda",
+          "canonical": "Tlayuda",
+          "aliases": [],
+          "popularity": 8316
+        },
+        {
+          "id": "cochinita-pibil",
+          "canonical": "Cochinita pibil",
+          "aliases": [],
+          "popularity": 11488
+        },
+        {
+          "id": "barbacoa",
+          "canonical": "Barbacoa",
+          "aliases": [],
+          "popularity": 26443
+        },
+        {
+          "id": "huaraches",
+          "canonical": "Huaraches",
+          "aliases": [],
+          "popularity": 14273
+        },
+        {
+          "id": "esquites",
+          "canonical": "Esquites",
+          "aliases": [],
+          "popularity": 4037
+        }
+      ]
+    },
+    {
+      "id": "food-dish-from-italy",
+      "prompt": "Name a dish from Italy.",
+      "tags": [
+        "genre:food",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "pizza",
+          "canonical": "Pizza",
+          "aliases": [],
+          "popularity": 91488
+        },
+        {
+          "id": "spaghetti",
+          "canonical": "Spaghetti",
+          "aliases": [],
+          "popularity": 25731
+        },
+        {
+          "id": "lasagna",
+          "canonical": "Lasagna",
+          "aliases": [
+            "lasagne"
+          ],
+          "popularity": 35399
+        },
+        {
+          "id": "risotto",
+          "canonical": "Risotto",
+          "aliases": [],
+          "popularity": 35673
+        },
+        {
+          "id": "ravioli",
+          "canonical": "Ravioli",
+          "aliases": [],
+          "popularity": 13376
+        },
+        {
+          "id": "gnocchi",
+          "canonical": "Gnocchi",
+          "aliases": [],
+          "popularity": 44425
+        },
+        {
+          "id": "carbonara",
+          "canonical": "Carbonara",
+          "aliases": [
+            "spaghetti carbonara"
+          ],
+          "popularity": 54131
+        },
+        {
+          "id": "fettuccine-alfredo",
+          "canonical": "Fettuccine Alfredo",
+          "aliases": [
+            "alfredo"
+          ],
+          "popularity": 40341
+        },
+        {
+          "id": "tiramisu",
+          "canonical": "Tiramisu",
+          "aliases": [],
+          "popularity": 86977
+        },
+        {
+          "id": "gelato",
+          "canonical": "Gelato",
+          "aliases": [],
+          "popularity": 27709
+        },
+        {
+          "id": "cannoli",
+          "canonical": "Cannoli",
+          "aliases": [],
+          "popularity": 27351
+        },
+        {
+          "id": "bruschetta",
+          "canonical": "Bruschetta",
+          "aliases": [],
+          "popularity": 24306
+        },
+        {
+          "id": "caprese-salad",
+          "canonical": "Caprese salad",
+          "aliases": [
+            "caprese"
+          ],
+          "popularity": 13075
+        },
+        {
+          "id": "minestrone",
+          "canonical": "Minestrone",
+          "aliases": [],
+          "popularity": 37300
+        },
+        {
+          "id": "pesto",
+          "canonical": "Pesto",
+          "aliases": [],
+          "popularity": 25404
+        },
+        {
+          "id": "osso-buco",
+          "canonical": "Osso buco",
+          "aliases": [],
+          "popularity": 45714
+        },
+        {
+          "id": "chicken-parmesan",
+          "canonical": "Chicken parmesan",
+          "aliases": [
+            "chicken parm",
+            "chicken parmigiana"
+          ],
+          "popularity": 12319
+        },
+        {
+          "id": "arancini",
+          "canonical": "Arancini",
+          "aliases": [],
+          "popularity": 23527
+        },
+        {
+          "id": "focaccia",
+          "canonical": "Focaccia",
+          "aliases": [],
+          "popularity": 25548
+        },
+        {
+          "id": "calzone",
+          "canonical": "Calzone",
+          "aliases": [],
+          "popularity": 23884
+        },
+        {
+          "id": "panna-cotta",
+          "canonical": "Panna cotta",
+          "aliases": [],
+          "popularity": 35147
+        },
+        {
+          "id": "polenta",
+          "canonical": "Polenta",
+          "aliases": [],
+          "popularity": 62029
+        },
+        {
+          "id": "prosciutto",
+          "canonical": "Prosciutto",
+          "aliases": [],
+          "popularity": 37518
+        },
+        {
+          "id": "bolognese",
+          "canonical": "Bolognese",
+          "aliases": [
+            "spaghetti bolognese"
+          ],
+          "popularity": 52145
+        },
+        {
+          "id": "cacio-e-pepe",
+          "canonical": "Cacio e pepe",
+          "aliases": [],
+          "popularity": 25015
+        },
+        {
+          "id": "penne-alla-vodka",
+          "canonical": "Penne alla vodka",
+          "aliases": [
+            "vodka pasta"
+          ],
+          "popularity": 14030
+        },
+        {
+          "id": "margherita-pizza",
+          "canonical": "Margherita pizza",
+          "aliases": [
+            "pizza margherita"
+          ],
+          "popularity": 37796
+        },
+        {
+          "id": "biscotti",
+          "canonical": "Biscotti",
+          "aliases": [],
+          "popularity": 14306
+        },
+        {
+          "id": "antipasto",
+          "canonical": "Antipasto",
+          "aliases": [],
+          "popularity": 12792
+        },
+        {
+          "id": "ciabatta",
+          "canonical": "Ciabatta",
+          "aliases": [],
+          "popularity": 16276
+        },
+        {
+          "id": "panettone",
+          "canonical": "Panettone",
+          "aliases": [],
+          "popularity": 42702
+        },
+        {
+          "id": "saltimbocca",
+          "canonical": "Saltimbocca",
+          "aliases": [],
+          "popularity": 7960
+        },
+        {
+          "id": "carpaccio",
+          "canonical": "Carpaccio",
+          "aliases": [],
+          "popularity": 19049
+        },
+        {
+          "id": "stromboli",
+          "canonical": "Stromboli",
+          "aliases": [],
+          "popularity": 15283
+        },
+        {
+          "id": "tortellini",
+          "canonical": "Tortellini",
+          "aliases": [],
+          "popularity": 12625
+        },
+        {
+          "id": "affogato",
+          "canonical": "Affogato",
+          "aliases": [],
+          "popularity": 29807
+        },
+        {
+          "id": "cacciatore",
+          "canonical": "Cacciatore",
+          "aliases": [
+            "chicken cacciatore"
+          ],
+          "popularity": 19349
+        },
+        {
+          "id": "limoncello",
+          "canonical": "Limoncello",
+          "aliases": [],
+          "popularity": 30347
+        },
+        {
+          "id": "espresso",
+          "canonical": "Espresso",
+          "aliases": [],
+          "popularity": 42473
         }
       ]
     }

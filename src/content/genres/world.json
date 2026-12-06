@@ -2,72 +2,83 @@
   "genre": "world",
   "questions": [
     {
-      "id": "q001",
+      "id": "world-country-in-africa",
       "prompt": "Name a country in Africa.",
       "tags": [
         "genre:world",
-        "category:geography"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
           "id": "algeria",
           "canonical": "Algeria",
-          "aliases": []
+          "aliases": [],
+          "popularity": 237838
         },
         {
           "id": "angola",
           "canonical": "Angola",
-          "aliases": []
+          "aliases": [],
+          "popularity": 152539
         },
         {
           "id": "benin",
           "canonical": "Benin",
-          "aliases": []
+          "aliases": [],
+          "popularity": 145563
         },
         {
           "id": "botswana",
           "canonical": "Botswana",
-          "aliases": []
+          "aliases": [],
+          "popularity": 134906
         },
         {
           "id": "burkina-faso",
           "canonical": "Burkina Faso",
-          "aliases": []
+          "aliases": [],
+          "popularity": 253391
         },
         {
           "id": "burundi",
           "canonical": "Burundi",
-          "aliases": []
+          "aliases": [],
+          "popularity": 117325
         },
         {
           "id": "cabo-verde",
           "canonical": "Cabo Verde",
           "aliases": [
             "Cape Verde"
-          ]
+          ],
+          "popularity": 215380
         },
         {
           "id": "cameroon",
           "canonical": "Cameroon",
-          "aliases": []
+          "aliases": [],
+          "popularity": 140774
         },
         {
           "id": "central-african-republic",
           "canonical": "Central African Republic",
           "aliases": [
             "CAR"
-          ]
+          ],
+          "popularity": 123397
         },
         {
           "id": "chad",
           "canonical": "Chad",
-          "aliases": []
+          "aliases": [],
+          "popularity": 118923
         },
         {
           "id": "comoros",
           "canonical": "Comoros",
-          "aliases": []
+          "aliases": [],
+          "popularity": 108245
         },
         {
           "id": "democratic-republic-of-the-congo",
@@ -77,7 +88,8 @@
             "DR Congo",
             "Congo-Kinshasa",
             "Zaire"
-          ]
+          ],
+          "popularity": 276153
         },
         {
           "id": "republic-of-the-congo",
@@ -85,653 +97,3410 @@
           "aliases": [
             "Congo",
             "Congo-Brazzaville"
-          ]
+          ],
+          "popularity": 93724
         },
         {
           "id": "djibouti",
           "canonical": "Djibouti",
-          "aliases": []
+          "aliases": [],
+          "popularity": 147129
         },
         {
           "id": "egypt",
           "canonical": "Egypt",
-          "aliases": []
+          "aliases": [],
+          "popularity": 387343
         },
         {
           "id": "equatorial-guinea",
           "canonical": "Equatorial Guinea",
-          "aliases": []
+          "aliases": [],
+          "popularity": 152557
         },
         {
           "id": "eritrea",
           "canonical": "Eritrea",
-          "aliases": []
+          "aliases": [],
+          "popularity": 257706
         },
         {
           "id": "eswatini",
           "canonical": "Eswatini",
           "aliases": [
             "Swaziland"
-          ]
+          ],
+          "popularity": 221504
         },
         {
           "id": "ethiopia",
           "canonical": "Ethiopia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 292554
         },
         {
           "id": "gabon",
           "canonical": "Gabon",
-          "aliases": []
+          "aliases": [],
+          "popularity": 99160
         },
         {
           "id": "gambia",
           "canonical": "Gambia",
           "aliases": [
             "The Gambia"
-          ]
+          ],
+          "popularity": 131064
         },
         {
           "id": "ghana",
           "canonical": "Ghana",
-          "aliases": []
+          "aliases": [],
+          "popularity": 201621
         },
         {
           "id": "guinea",
           "canonical": "Guinea",
-          "aliases": []
+          "aliases": [],
+          "popularity": 105559
         },
         {
           "id": "guinea-bissau",
           "canonical": "Guinea-Bissau",
-          "aliases": []
+          "aliases": [],
+          "popularity": 82530
         },
         {
           "id": "ivory-coast",
           "canonical": "Ivory Coast",
           "aliases": [
             "Cote d'Ivoire"
-          ]
+          ],
+          "popularity": 135377
         },
         {
           "id": "kenya",
           "canonical": "Kenya",
-          "aliases": []
+          "aliases": [],
+          "popularity": 181469
         },
         {
           "id": "lesotho",
           "canonical": "Lesotho",
-          "aliases": []
+          "aliases": [],
+          "popularity": 121249
         },
         {
           "id": "liberia",
           "canonical": "Liberia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 196927
         },
         {
           "id": "libya",
           "canonical": "Libya",
-          "aliases": []
+          "aliases": [],
+          "popularity": 199378
         },
         {
           "id": "madagascar",
           "canonical": "Madagascar",
-          "aliases": []
+          "aliases": [],
+          "popularity": 207400
         },
         {
           "id": "malawi",
           "canonical": "Malawi",
-          "aliases": []
+          "aliases": [],
+          "popularity": 102936
         },
         {
           "id": "mali",
           "canonical": "Mali",
-          "aliases": []
+          "aliases": [],
+          "popularity": 130093
         },
         {
           "id": "mauritania",
           "canonical": "Mauritania",
-          "aliases": []
+          "aliases": [],
+          "popularity": 180402
         },
         {
           "id": "mauritius",
           "canonical": "Mauritius",
-          "aliases": []
+          "aliases": [],
+          "popularity": 356250
         },
         {
           "id": "morocco",
           "canonical": "Morocco",
-          "aliases": []
+          "aliases": [],
+          "popularity": 275772
         },
         {
           "id": "mozambique",
           "canonical": "Mozambique",
-          "aliases": []
+          "aliases": [],
+          "popularity": 149701
         },
         {
           "id": "namibia",
           "canonical": "Namibia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 181318
         },
         {
           "id": "niger",
           "canonical": "Niger",
-          "aliases": []
+          "aliases": [],
+          "popularity": 122725
         },
         {
           "id": "nigeria",
           "canonical": "Nigeria",
-          "aliases": []
+          "aliases": [],
+          "popularity": 294531
         },
         {
           "id": "rwanda",
           "canonical": "Rwanda",
-          "aliases": []
+          "aliases": [],
+          "popularity": 230544
         },
         {
           "id": "sao-tome-and-principe",
           "canonical": "Sao Tome and Principe",
           "aliases": [
             "Sao Tome"
-          ]
+          ],
+          "popularity": 90248
         },
         {
           "id": "senegal",
           "canonical": "Senegal",
-          "aliases": []
+          "aliases": [],
+          "popularity": 150282
         },
         {
           "id": "seychelles",
           "canonical": "Seychelles",
-          "aliases": []
+          "aliases": [],
+          "popularity": 209277
         },
         {
           "id": "sierra-leone",
           "canonical": "Sierra Leone",
-          "aliases": []
+          "aliases": [],
+          "popularity": 141283
         },
         {
           "id": "somalia",
           "canonical": "Somalia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 231227
         },
         {
           "id": "south-africa",
           "canonical": "South Africa",
           "aliases": [
             "RSA"
-          ]
+          ],
+          "popularity": 390699
         },
         {
           "id": "south-sudan",
           "canonical": "South Sudan",
-          "aliases": []
+          "aliases": [],
+          "popularity": 150801
         },
         {
           "id": "sudan",
           "canonical": "Sudan",
-          "aliases": []
+          "aliases": [],
+          "popularity": 183125
         },
         {
           "id": "tanzania",
           "canonical": "Tanzania",
-          "aliases": []
+          "aliases": [],
+          "popularity": 225185
         },
         {
           "id": "togo",
           "canonical": "Togo",
-          "aliases": []
+          "aliases": [],
+          "popularity": 88678
         },
         {
           "id": "tunisia",
           "canonical": "Tunisia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 167812
         },
         {
           "id": "uganda",
           "canonical": "Uganda",
-          "aliases": []
+          "aliases": [],
+          "popularity": 173453
         },
         {
           "id": "zambia",
           "canonical": "Zambia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 113645
         },
         {
           "id": "zimbabwe",
           "canonical": "Zimbabwe",
-          "aliases": []
+          "aliases": [],
+          "popularity": 205374
         }
       ]
     },
     {
-      "id": "q002",
-      "prompt": "Name a capital city in Europe.",
+      "id": "world-country-in-asia",
+      "prompt": "Name a country in Asia.",
       "tags": [
         "genre:world",
-        "category:geography"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "amsterdam",
-          "canonical": "Amsterdam",
-          "aliases": []
+          "id": "afghanistan",
+          "canonical": "Afghanistan",
+          "aliases": [],
+          "popularity": 353112
         },
         {
-          "id": "andorra-la-vella",
-          "canonical": "Andorra la Vella",
-          "aliases": []
+          "id": "armenia",
+          "canonical": "Armenia",
+          "aliases": [],
+          "popularity": 309178
         },
         {
-          "id": "athens",
-          "canonical": "Athens",
-          "aliases": []
+          "id": "azerbaijan",
+          "canonical": "Azerbaijan",
+          "aliases": [],
+          "popularity": 375693
         },
         {
-          "id": "belgrade",
-          "canonical": "Belgrade",
-          "aliases": []
+          "id": "bahrain",
+          "canonical": "Bahrain",
+          "aliases": [],
+          "popularity": 184780
         },
         {
-          "id": "berlin",
-          "canonical": "Berlin",
-          "aliases": []
+          "id": "bangladesh",
+          "canonical": "Bangladesh",
+          "aliases": [],
+          "popularity": 392835
         },
         {
-          "id": "bern",
-          "canonical": "Bern",
+          "id": "bhutan",
+          "canonical": "Bhutan",
+          "aliases": [],
+          "popularity": 205381
+        },
+        {
+          "id": "brunei",
+          "canonical": "Brunei",
+          "aliases": [],
+          "popularity": 211443
+        },
+        {
+          "id": "cambodia",
+          "canonical": "Cambodia",
+          "aliases": [],
+          "popularity": 218033
+        },
+        {
+          "id": "china",
+          "canonical": "China",
           "aliases": [
-            "Berne"
-          ]
+            "PRC"
+          ],
+          "popularity": 714801
         },
         {
-          "id": "bratislava",
-          "canonical": "Bratislava",
-          "aliases": []
+          "id": "cyprus",
+          "canonical": "Cyprus",
+          "aliases": [],
+          "popularity": 297653
         },
         {
-          "id": "brussels",
-          "canonical": "Brussels",
-          "aliases": []
+          "id": "georgia",
+          "canonical": "Georgia",
+          "aliases": [],
+          "popularity": 339551
         },
         {
-          "id": "bucharest",
-          "canonical": "Bucharest",
-          "aliases": []
+          "id": "india",
+          "canonical": "India",
+          "aliases": [],
+          "popularity": 791443
         },
         {
-          "id": "budapest",
-          "canonical": "Budapest",
-          "aliases": []
+          "id": "indonesia",
+          "canonical": "Indonesia",
+          "aliases": [],
+          "popularity": 450075
         },
         {
-          "id": "chisinau",
-          "canonical": "Chisinau",
-          "aliases": []
-        },
-        {
-          "id": "copenhagen",
-          "canonical": "Copenhagen",
-          "aliases": []
-        },
-        {
-          "id": "dublin",
-          "canonical": "Dublin",
-          "aliases": []
-        },
-        {
-          "id": "helsinki",
-          "canonical": "Helsinki",
-          "aliases": []
-        },
-        {
-          "id": "kyiv",
-          "canonical": "Kyiv",
+          "id": "iran",
+          "canonical": "Iran",
           "aliases": [
-            "Kiev"
-          ]
+            "Persia"
+          ],
+          "popularity": 425298
         },
         {
-          "id": "lisbon",
-          "canonical": "Lisbon",
-          "aliases": []
+          "id": "iraq",
+          "canonical": "Iraq",
+          "aliases": [],
+          "popularity": 197934
         },
         {
-          "id": "ljubljana",
-          "canonical": "Ljubljana",
-          "aliases": []
+          "id": "israel",
+          "canonical": "Israel",
+          "aliases": [],
+          "popularity": 723249
         },
         {
-          "id": "london",
-          "canonical": "London",
-          "aliases": []
+          "id": "japan",
+          "canonical": "Japan",
+          "aliases": [],
+          "popularity": 579837
+        },
+        {
+          "id": "jordan",
+          "canonical": "Jordan",
+          "aliases": [],
+          "popularity": 232235
+        },
+        {
+          "id": "kazakhstan",
+          "canonical": "Kazakhstan",
+          "aliases": [],
+          "popularity": 360472
+        },
+        {
+          "id": "kuwait",
+          "canonical": "Kuwait",
+          "aliases": [],
+          "popularity": 153813
+        },
+        {
+          "id": "kyrgyzstan",
+          "canonical": "Kyrgyzstan",
+          "aliases": [],
+          "popularity": 250768
+        },
+        {
+          "id": "laos",
+          "canonical": "Laos",
+          "aliases": [],
+          "popularity": 188414
+        },
+        {
+          "id": "lebanon",
+          "canonical": "Lebanon",
+          "aliases": [],
+          "popularity": 228967
+        },
+        {
+          "id": "malaysia",
+          "canonical": "Malaysia",
+          "aliases": [],
+          "popularity": 342448
+        },
+        {
+          "id": "maldives",
+          "canonical": "Maldives",
+          "aliases": [],
+          "popularity": 239785
+        },
+        {
+          "id": "mongolia",
+          "canonical": "Mongolia",
+          "aliases": [],
+          "popularity": 256670
+        },
+        {
+          "id": "myanmar",
+          "canonical": "Myanmar",
+          "aliases": [
+            "Burma"
+          ],
+          "popularity": 360494
+        },
+        {
+          "id": "nepal",
+          "canonical": "Nepal",
+          "aliases": [],
+          "popularity": 236522
+        },
+        {
+          "id": "north-korea",
+          "canonical": "North Korea",
+          "aliases": [
+            "DPRK"
+          ],
+          "popularity": 498998
+        },
+        {
+          "id": "oman",
+          "canonical": "Oman",
+          "aliases": [],
+          "popularity": 213065
+        },
+        {
+          "id": "pakistan",
+          "canonical": "Pakistan",
+          "aliases": [],
+          "popularity": 390927
+        },
+        {
+          "id": "palestine",
+          "canonical": "Palestine",
+          "aliases": [
+            "State of Palestine"
+          ],
+          "popularity": 335338
+        },
+        {
+          "id": "philippines",
+          "canonical": "Philippines",
+          "aliases": [
+            "the Philippines"
+          ],
+          "popularity": 456679
+        },
+        {
+          "id": "qatar",
+          "canonical": "Qatar",
+          "aliases": [],
+          "popularity": 186882
+        },
+        {
+          "id": "russia",
+          "canonical": "Russia",
+          "aliases": [],
+          "popularity": 624967
+        },
+        {
+          "id": "saudi-arabia",
+          "canonical": "Saudi Arabia",
+          "aliases": [],
+          "popularity": 373103
+        },
+        {
+          "id": "singapore",
+          "canonical": "Singapore",
+          "aliases": [],
+          "popularity": 591997
+        },
+        {
+          "id": "south-korea",
+          "canonical": "South Korea",
+          "aliases": [
+            "Korea",
+            "Republic of Korea"
+          ],
+          "popularity": 336809
+        },
+        {
+          "id": "sri-lanka",
+          "canonical": "Sri Lanka",
+          "aliases": [],
+          "popularity": 336116
+        },
+        {
+          "id": "syria",
+          "canonical": "Syria",
+          "aliases": [],
+          "popularity": 239608
+        },
+        {
+          "id": "taiwan",
+          "canonical": "Taiwan",
+          "aliases": [],
+          "popularity": 492402
+        },
+        {
+          "id": "tajikistan",
+          "canonical": "Tajikistan",
+          "aliases": [],
+          "popularity": 158158
+        },
+        {
+          "id": "thailand",
+          "canonical": "Thailand",
+          "aliases": [],
+          "popularity": 307326
+        },
+        {
+          "id": "timor-leste",
+          "canonical": "Timor-Leste",
+          "aliases": [
+            "East Timor"
+          ],
+          "popularity": 178935
+        },
+        {
+          "id": "turkey",
+          "canonical": "Turkey",
+          "aliases": [
+            "Turkiye",
+            "Türkiye"
+          ],
+          "popularity": 474475
+        },
+        {
+          "id": "turkmenistan",
+          "canonical": "Turkmenistan",
+          "aliases": [],
+          "popularity": 218152
+        },
+        {
+          "id": "united-arab-emirates",
+          "canonical": "United Arab Emirates",
+          "aliases": [
+            "UAE"
+          ],
+          "popularity": 384917
+        },
+        {
+          "id": "uzbekistan",
+          "canonical": "Uzbekistan",
+          "aliases": [],
+          "popularity": 287011
+        },
+        {
+          "id": "vietnam",
+          "canonical": "Vietnam",
+          "aliases": [
+            "Viet Nam"
+          ],
+          "popularity": 370202
+        },
+        {
+          "id": "yemen",
+          "canonical": "Yemen",
+          "aliases": [],
+          "popularity": 291616
+        }
+      ]
+    },
+    {
+      "id": "world-country-in-europe",
+      "prompt": "Name a country in Europe.",
+      "tags": [
+        "genre:world",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "albania",
+          "canonical": "Albania",
+          "aliases": [],
+          "popularity": 356152
+        },
+        {
+          "id": "andorra",
+          "canonical": "Andorra",
+          "aliases": [],
+          "popularity": 202267
+        },
+        {
+          "id": "austria",
+          "canonical": "Austria",
+          "aliases": [],
+          "popularity": 263792
+        },
+        {
+          "id": "belarus",
+          "canonical": "Belarus",
+          "aliases": [],
+          "popularity": 237400
+        },
+        {
+          "id": "belgium",
+          "canonical": "Belgium",
+          "aliases": [],
+          "popularity": 259025
+        },
+        {
+          "id": "bosnia-and-herzegovina",
+          "canonical": "Bosnia and Herzegovina",
+          "aliases": [
+            "Bosnia"
+          ],
+          "popularity": 241347
+        },
+        {
+          "id": "bulgaria",
+          "canonical": "Bulgaria",
+          "aliases": [],
+          "popularity": 244874
+        },
+        {
+          "id": "croatia",
+          "canonical": "Croatia",
+          "aliases": [],
+          "popularity": 238278
+        },
+        {
+          "id": "czech-republic",
+          "canonical": "Czech Republic",
+          "aliases": [
+            "Czechia"
+          ],
+          "popularity": 340559
+        },
+        {
+          "id": "denmark",
+          "canonical": "Denmark",
+          "aliases": [],
+          "popularity": 242128
+        },
+        {
+          "id": "england",
+          "canonical": "England",
+          "aliases": [],
+          "popularity": 345975
+        },
+        {
+          "id": "estonia",
+          "canonical": "Estonia",
+          "aliases": [],
+          "popularity": 221862
+        },
+        {
+          "id": "finland",
+          "canonical": "Finland",
+          "aliases": [],
+          "popularity": 263900
+        },
+        {
+          "id": "france",
+          "canonical": "France",
+          "aliases": [],
+          "popularity": 547228
+        },
+        {
+          "id": "germany",
+          "canonical": "Germany",
+          "aliases": [],
+          "popularity": 512393
+        },
+        {
+          "id": "greece",
+          "canonical": "Greece",
+          "aliases": [],
+          "popularity": 267660
+        },
+        {
+          "id": "hungary",
+          "canonical": "Hungary",
+          "aliases": [],
+          "popularity": 229996
+        },
+        {
+          "id": "iceland",
+          "canonical": "Iceland",
+          "aliases": [],
+          "popularity": 234310
+        },
+        {
+          "id": "ireland",
+          "canonical": "Ireland",
+          "aliases": [
+            "Republic of Ireland"
+          ],
+          "popularity": 214827
+        },
+        {
+          "id": "italy",
+          "canonical": "Italy",
+          "aliases": [],
+          "popularity": 366229
+        },
+        {
+          "id": "kosovo",
+          "canonical": "Kosovo",
+          "aliases": [],
+          "popularity": 286472
+        },
+        {
+          "id": "latvia",
+          "canonical": "Latvia",
+          "aliases": [],
+          "popularity": 202599
+        },
+        {
+          "id": "liechtenstein",
+          "canonical": "Liechtenstein",
+          "aliases": [],
+          "popularity": 285751
+        },
+        {
+          "id": "lithuania",
+          "canonical": "Lithuania",
+          "aliases": [],
+          "popularity": 243251
         },
         {
           "id": "luxembourg",
           "canonical": "Luxembourg",
-          "aliases": [
-            "Luxembourg City"
-          ]
+          "aliases": [],
+          "popularity": 232303
         },
         {
-          "id": "madrid",
-          "canonical": "Madrid",
-          "aliases": []
+          "id": "malta",
+          "canonical": "Malta",
+          "aliases": [],
+          "popularity": 295033
         },
         {
-          "id": "minsk",
-          "canonical": "Minsk",
-          "aliases": []
+          "id": "moldova",
+          "canonical": "Moldova",
+          "aliases": [],
+          "popularity": 198856
         },
         {
           "id": "monaco",
           "canonical": "Monaco",
-          "aliases": []
+          "aliases": [],
+          "popularity": 287732
         },
         {
-          "id": "moscow",
-          "canonical": "Moscow",
-          "aliases": []
+          "id": "montenegro",
+          "canonical": "Montenegro",
+          "aliases": [],
+          "popularity": 249115
         },
         {
-          "id": "nicosia",
-          "canonical": "Nicosia",
-          "aliases": []
+          "id": "netherlands",
+          "canonical": "Netherlands",
+          "aliases": [
+            "Holland",
+            "the Netherlands"
+          ],
+          "popularity": 368269
         },
         {
-          "id": "oslo",
-          "canonical": "Oslo",
-          "aliases": []
+          "id": "north-macedonia",
+          "canonical": "North Macedonia",
+          "aliases": [
+            "Macedonia"
+          ],
+          "popularity": 216676
         },
         {
-          "id": "paris",
-          "canonical": "Paris",
-          "aliases": []
+          "id": "norway",
+          "canonical": "Norway",
+          "aliases": [],
+          "popularity": 273941
         },
         {
-          "id": "podgorica",
-          "canonical": "Podgorica",
-          "aliases": []
+          "id": "poland",
+          "canonical": "Poland",
+          "aliases": [],
+          "popularity": 424931
         },
         {
-          "id": "prague",
-          "canonical": "Prague",
-          "aliases": []
+          "id": "portugal",
+          "canonical": "Portugal",
+          "aliases": [],
+          "popularity": 272565
         },
         {
-          "id": "reykjavik",
-          "canonical": "Reykjavik",
-          "aliases": []
-        },
-        {
-          "id": "riga",
-          "canonical": "Riga",
-          "aliases": []
-        },
-        {
-          "id": "rome",
-          "canonical": "Rome",
-          "aliases": []
+          "id": "romania",
+          "canonical": "Romania",
+          "aliases": [],
+          "popularity": 268682
         },
         {
           "id": "san-marino",
           "canonical": "San Marino",
-          "aliases": []
+          "aliases": [],
+          "popularity": 194544
         },
         {
-          "id": "sarajevo",
-          "canonical": "Sarajevo",
-          "aliases": []
+          "id": "scotland",
+          "canonical": "Scotland",
+          "aliases": [],
+          "popularity": 247358
         },
         {
-          "id": "skopje",
-          "canonical": "Skopje",
-          "aliases": []
+          "id": "serbia",
+          "canonical": "Serbia",
+          "aliases": [],
+          "popularity": 378719
         },
         {
-          "id": "sofia",
-          "canonical": "Sofia",
-          "aliases": []
+          "id": "slovakia",
+          "canonical": "Slovakia",
+          "aliases": [],
+          "popularity": 204321
         },
         {
-          "id": "stockholm",
-          "canonical": "Stockholm",
-          "aliases": []
+          "id": "slovenia",
+          "canonical": "Slovenia",
+          "aliases": [],
+          "popularity": 223697
         },
         {
-          "id": "tallinn",
-          "canonical": "Tallinn",
-          "aliases": []
+          "id": "spain",
+          "canonical": "Spain",
+          "aliases": [],
+          "popularity": 450521
         },
         {
-          "id": "tirana",
-          "canonical": "Tirana",
-          "aliases": []
+          "id": "sweden",
+          "canonical": "Sweden",
+          "aliases": [],
+          "popularity": 289590
         },
         {
-          "id": "vaduz",
-          "canonical": "Vaduz",
-          "aliases": []
+          "id": "switzerland",
+          "canonical": "Switzerland",
+          "aliases": [],
+          "popularity": 325465
         },
         {
-          "id": "valletta",
-          "canonical": "Valletta",
-          "aliases": []
+          "id": "ukraine",
+          "canonical": "Ukraine",
+          "aliases": [],
+          "popularity": 344561
+        },
+        {
+          "id": "united-kingdom",
+          "canonical": "United Kingdom",
+          "aliases": [
+            "UK",
+            "Great Britain",
+            "Britain"
+          ],
+          "popularity": 897148
         },
         {
           "id": "vatican-city",
           "canonical": "Vatican City",
           "aliases": [
-            "Vatican"
-          ]
+            "Vatican",
+            "Holy See"
+          ],
+          "popularity": 212472
         },
         {
-          "id": "vienna",
-          "canonical": "Vienna",
-          "aliases": []
-        },
-        {
-          "id": "vilnius",
-          "canonical": "Vilnius",
-          "aliases": []
-        },
-        {
-          "id": "warsaw",
-          "canonical": "Warsaw",
-          "aliases": []
-        },
-        {
-          "id": "zagreb",
-          "canonical": "Zagreb",
-          "aliases": []
+          "id": "wales",
+          "canonical": "Wales",
+          "aliases": [],
+          "popularity": 201184
         }
       ]
     },
     {
-      "id": "q006",
-      "prompt": "Name a month that has 31 days.",
+      "id": "world-language",
+      "prompt": "Name a language.",
       "tags": [
         "genre:world",
-        "category:general"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "january",
-          "canonical": "January",
-          "aliases": [
-            "Jan"
-          ]
+          "id": "english",
+          "canonical": "English",
+          "aliases": [],
+          "popularity": 441209
         },
         {
-          "id": "march",
-          "canonical": "March",
-          "aliases": [
-            "Mar"
-          ]
+          "id": "spanish",
+          "canonical": "Spanish",
+          "aliases": [],
+          "popularity": 165624
         },
         {
-          "id": "may",
-          "canonical": "May",
-          "aliases": []
+          "id": "french",
+          "canonical": "French",
+          "aliases": [],
+          "popularity": 148717
         },
         {
-          "id": "july",
-          "canonical": "July",
-          "aliases": [
-            "Jul"
-          ]
+          "id": "german",
+          "canonical": "German",
+          "aliases": [],
+          "popularity": 134201
         },
         {
-          "id": "august",
-          "canonical": "August",
+          "id": "chinese",
+          "canonical": "Chinese",
           "aliases": [
-            "Aug"
-          ]
+            "Mandarin",
+            "Mandarin Chinese"
+          ],
+          "popularity": 91060
         },
         {
-          "id": "october",
-          "canonical": "October",
-          "aliases": [
-            "Oct"
-          ]
+          "id": "cantonese",
+          "canonical": "Cantonese",
+          "aliases": [],
+          "popularity": 67794
         },
         {
-          "id": "december",
-          "canonical": "December",
+          "id": "japanese",
+          "canonical": "Japanese",
+          "aliases": [],
+          "popularity": 162713
+        },
+        {
+          "id": "korean",
+          "canonical": "Korean",
+          "aliases": [],
+          "popularity": 92353
+        },
+        {
+          "id": "italian",
+          "canonical": "Italian",
+          "aliases": [],
+          "popularity": 74615
+        },
+        {
+          "id": "portuguese",
+          "canonical": "Portuguese",
+          "aliases": [],
+          "popularity": 72916
+        },
+        {
+          "id": "russian",
+          "canonical": "Russian",
+          "aliases": [],
+          "popularity": 124208
+        },
+        {
+          "id": "arabic",
+          "canonical": "Arabic",
+          "aliases": [],
+          "popularity": 92531
+        },
+        {
+          "id": "hindi",
+          "canonical": "Hindi",
+          "aliases": [],
+          "popularity": 132714
+        },
+        {
+          "id": "bengali",
+          "canonical": "Bengali",
+          "aliases": [],
+          "popularity": 85732
+        },
+        {
+          "id": "urdu",
+          "canonical": "Urdu",
+          "aliases": [],
+          "popularity": 88906
+        },
+        {
+          "id": "punjabi",
+          "canonical": "Punjabi",
+          "aliases": [],
+          "popularity": 48723
+        },
+        {
+          "id": "tamil",
+          "canonical": "Tamil",
+          "aliases": [],
+          "popularity": 133454
+        },
+        {
+          "id": "telugu",
+          "canonical": "Telugu",
+          "aliases": [],
+          "popularity": 86650
+        },
+        {
+          "id": "vietnamese",
+          "canonical": "Vietnamese",
+          "aliases": [],
+          "popularity": 55935
+        },
+        {
+          "id": "thai",
+          "canonical": "Thai",
+          "aliases": [],
+          "popularity": 46266
+        },
+        {
+          "id": "tagalog",
+          "canonical": "Tagalog",
           "aliases": [
-            "Dec"
-          ]
+            "Filipino"
+          ],
+          "popularity": 70585
+        },
+        {
+          "id": "ilocano",
+          "canonical": "Ilocano",
+          "aliases": [],
+          "popularity": 11322
+        },
+        {
+          "id": "indonesian",
+          "canonical": "Indonesian",
+          "aliases": [],
+          "popularity": 58497
+        },
+        {
+          "id": "malay",
+          "canonical": "Malay",
+          "aliases": [],
+          "popularity": 50901
+        },
+        {
+          "id": "turkish",
+          "canonical": "Turkish",
+          "aliases": [],
+          "popularity": 60081
+        },
+        {
+          "id": "persian",
+          "canonical": "Persian",
+          "aliases": [
+            "Farsi"
+          ],
+          "popularity": 107621
+        },
+        {
+          "id": "hebrew",
+          "canonical": "Hebrew",
+          "aliases": [],
+          "popularity": 100301
+        },
+        {
+          "id": "greek",
+          "canonical": "Greek",
+          "aliases": [],
+          "popularity": 115395
+        },
+        {
+          "id": "latin",
+          "canonical": "Latin",
+          "aliases": [],
+          "popularity": 126127
+        },
+        {
+          "id": "dutch",
+          "canonical": "Dutch",
+          "aliases": [],
+          "popularity": 80890
+        },
+        {
+          "id": "swedish",
+          "canonical": "Swedish",
+          "aliases": [],
+          "popularity": 39330
+        },
+        {
+          "id": "norwegian",
+          "canonical": "Norwegian",
+          "aliases": [],
+          "popularity": 30653
+        },
+        {
+          "id": "danish",
+          "canonical": "Danish",
+          "aliases": [],
+          "popularity": 32982
+        },
+        {
+          "id": "finnish",
+          "canonical": "Finnish",
+          "aliases": [],
+          "popularity": 47119
+        },
+        {
+          "id": "polish",
+          "canonical": "Polish",
+          "aliases": [],
+          "popularity": 52126
+        },
+        {
+          "id": "ukrainian",
+          "canonical": "Ukrainian",
+          "aliases": [],
+          "popularity": 45839
+        },
+        {
+          "id": "czech",
+          "canonical": "Czech",
+          "aliases": [],
+          "popularity": 37780
+        },
+        {
+          "id": "hungarian",
+          "canonical": "Hungarian",
+          "aliases": [],
+          "popularity": 55548
+        },
+        {
+          "id": "romanian",
+          "canonical": "Romanian",
+          "aliases": [],
+          "popularity": 51867
+        },
+        {
+          "id": "swahili",
+          "canonical": "Swahili",
+          "aliases": [],
+          "popularity": 47368
+        },
+        {
+          "id": "zulu",
+          "canonical": "Zulu",
+          "aliases": [],
+          "popularity": 24510
+        },
+        {
+          "id": "amharic",
+          "canonical": "Amharic",
+          "aliases": [],
+          "popularity": 55613
+        },
+        {
+          "id": "hawaiian",
+          "canonical": "Hawaiian",
+          "aliases": [],
+          "popularity": 35867
+        },
+        {
+          "id": "samoan",
+          "canonical": "Samoan",
+          "aliases": [],
+          "popularity": 11690
+        },
+        {
+          "id": "tongan",
+          "canonical": "Tongan",
+          "aliases": [],
+          "popularity": 7465
+        },
+        {
+          "id": "maori",
+          "canonical": "Maori",
+          "aliases": [],
+          "popularity": 40094
+        },
+        {
+          "id": "irish",
+          "canonical": "Irish",
+          "aliases": [
+            "Gaelic"
+          ],
+          "popularity": 91129
+        },
+        {
+          "id": "welsh",
+          "canonical": "Welsh",
+          "aliases": [],
+          "popularity": 77463
+        },
+        {
+          "id": "icelandic",
+          "canonical": "Icelandic",
+          "aliases": [],
+          "popularity": 29915
+        },
+        {
+          "id": "yiddish",
+          "canonical": "Yiddish",
+          "aliases": [],
+          "popularity": 83796
+        },
+        {
+          "id": "sanskrit",
+          "canonical": "Sanskrit",
+          "aliases": [],
+          "popularity": 110112
+        },
+        {
+          "id": "esperanto",
+          "canonical": "Esperanto",
+          "aliases": [],
+          "popularity": 117848
+        },
+        {
+          "id": "klingon",
+          "canonical": "Klingon",
+          "aliases": [],
+          "popularity": 17241
+        },
+        {
+          "id": "american-sign-language",
+          "canonical": "American Sign Language",
+          "aliases": [
+            "ASL",
+            "sign language"
+          ],
+          "popularity": 23207
+        },
+        {
+          "id": "navajo",
+          "canonical": "Navajo",
+          "aliases": [],
+          "popularity": 29285
+        },
+        {
+          "id": "cherokee",
+          "canonical": "Cherokee",
+          "aliases": [],
+          "popularity": 22650
+        },
+        {
+          "id": "afrikaans",
+          "canonical": "Afrikaans",
+          "aliases": [],
+          "popularity": 77319
+        },
+        {
+          "id": "croatian",
+          "canonical": "Croatian",
+          "aliases": [],
+          "popularity": 24749
+        },
+        {
+          "id": "serbian",
+          "canonical": "Serbian",
+          "aliases": [],
+          "popularity": 35511
         }
       ]
     },
     {
-      "id": "q007",
-      "prompt": "Name a US state with more than one word in its name.",
+      "id": "world-currency",
+      "prompt": "Name a currency.",
       "tags": [
         "genre:world",
-        "category:geography"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
+        {
+          "id": "us-dollar",
+          "canonical": "US dollar",
+          "aliases": [
+            "dollar",
+            "American dollar",
+            "USD"
+          ],
+          "popularity": 138273
+        },
+        {
+          "id": "euro",
+          "canonical": "Euro",
+          "aliases": [],
+          "popularity": 111001
+        },
+        {
+          "id": "japanese-yen",
+          "canonical": "Japanese yen",
+          "aliases": [
+            "yen"
+          ],
+          "popularity": 50141
+        },
+        {
+          "id": "pound-sterling",
+          "canonical": "Pound sterling",
+          "aliases": [
+            "pound",
+            "British pound",
+            "GBP"
+          ],
+          "popularity": 96462
+        },
+        {
+          "id": "chinese-yuan",
+          "canonical": "Chinese yuan",
+          "aliases": [
+            "yuan",
+            "renminbi",
+            "RMB"
+          ],
+          "popularity": 72954
+        },
+        {
+          "id": "indian-rupee",
+          "canonical": "Indian rupee",
+          "aliases": [
+            "rupee"
+          ],
+          "popularity": 55072
+        },
+        {
+          "id": "swiss-franc",
+          "canonical": "Swiss franc",
+          "aliases": [
+            "franc"
+          ],
+          "popularity": 31535
+        },
+        {
+          "id": "canadian-dollar",
+          "canonical": "Canadian dollar",
+          "aliases": [],
+          "popularity": 39397
+        },
+        {
+          "id": "australian-dollar",
+          "canonical": "Australian dollar",
+          "aliases": [],
+          "popularity": 27562
+        },
+        {
+          "id": "mexican-peso",
+          "canonical": "Mexican peso",
+          "aliases": [
+            "peso"
+          ],
+          "popularity": 24740
+        },
+        {
+          "id": "south-korean-won",
+          "canonical": "South Korean won",
+          "aliases": [
+            "won",
+            "Korean won"
+          ],
+          "popularity": 32881
+        },
+        {
+          "id": "russian-ruble",
+          "canonical": "Russian ruble",
+          "aliases": [
+            "ruble",
+            "rouble"
+          ],
+          "popularity": 32339
+        },
+        {
+          "id": "brazilian-real",
+          "canonical": "Brazilian real",
+          "aliases": [
+            "real"
+          ],
+          "popularity": 26832
+        },
+        {
+          "id": "bitcoin",
+          "canonical": "Bitcoin",
+          "aliases": [],
+          "popularity": 211090
+        },
+        {
+          "id": "ethereum",
+          "canonical": "Ethereum",
+          "aliases": [],
+          "popularity": 37201
+        },
+        {
+          "id": "dogecoin",
+          "canonical": "Dogecoin",
+          "aliases": [],
+          "popularity": 16667
+        },
+        {
+          "id": "philippine-peso",
+          "canonical": "Philippine peso",
+          "aliases": [],
+          "popularity": 19120
+        },
+        {
+          "id": "thai-baht",
+          "canonical": "Thai baht",
+          "aliases": [
+            "baht"
+          ],
+          "popularity": 23135
+        },
+        {
+          "id": "vietnamese-dong",
+          "canonical": "Vietnamese dong",
+          "aliases": [
+            "dong",
+            "đồng"
+          ],
+          "popularity": 24056
+        },
+        {
+          "id": "indonesian-rupiah",
+          "canonical": "Indonesian rupiah",
+          "aliases": [
+            "rupiah"
+          ],
+          "popularity": 26553
+        },
+        {
+          "id": "turkish-lira",
+          "canonical": "Turkish lira",
+          "aliases": [
+            "lira"
+          ],
+          "popularity": 22565
+        },
+        {
+          "id": "israeli-new-shekel",
+          "canonical": "Israeli new shekel",
+          "aliases": [
+            "shekel",
+            "shekels"
+          ],
+          "popularity": 36405
+        },
+        {
+          "id": "saudi-riyal",
+          "canonical": "Saudi riyal",
+          "aliases": [
+            "riyal"
+          ],
+          "popularity": 21623
+        },
+        {
+          "id": "uae-dirham",
+          "canonical": "UAE dirham",
+          "aliases": [
+            "dirham"
+          ],
+          "popularity": 28791
+        },
+        {
+          "id": "south-african-rand",
+          "canonical": "South African rand",
+          "aliases": [
+            "rand"
+          ],
+          "popularity": 21889
+        },
+        {
+          "id": "hong-kong-dollar",
+          "canonical": "Hong Kong dollar",
+          "aliases": [],
+          "popularity": 17705
+        },
+        {
+          "id": "singapore-dollar",
+          "canonical": "Singapore dollar",
+          "aliases": [],
+          "popularity": 17557
+        },
+        {
+          "id": "new-zealand-dollar",
+          "canonical": "New Zealand dollar",
+          "aliases": [],
+          "popularity": 18453
+        },
+        {
+          "id": "swedish-krona",
+          "canonical": "Swedish krona",
+          "aliases": [
+            "krona"
+          ],
+          "popularity": 24659
+        },
+        {
+          "id": "norwegian-krone",
+          "canonical": "Norwegian krone",
+          "aliases": [
+            "krone"
+          ],
+          "popularity": 13198
+        },
+        {
+          "id": "danish-krone",
+          "canonical": "Danish krone",
+          "aliases": [],
+          "popularity": 15134
+        },
+        {
+          "id": "polish-z-oty",
+          "canonical": "Polish złoty",
+          "aliases": [
+            "zloty",
+            "złoty"
+          ],
+          "popularity": 28648
+        },
+        {
+          "id": "egyptian-pound",
+          "canonical": "Egyptian pound",
+          "aliases": [],
+          "popularity": 19157
+        },
+        {
+          "id": "nigerian-naira",
+          "canonical": "Nigerian naira",
+          "aliases": [
+            "naira"
+          ],
+          "popularity": 16585
+        },
+        {
+          "id": "argentine-peso",
+          "canonical": "Argentine peso",
+          "aliases": [],
+          "popularity": 13811
+        },
+        {
+          "id": "deutsche-mark",
+          "canonical": "Deutsche Mark",
+          "aliases": [
+            "deutschmark",
+            "mark"
+          ],
+          "popularity": 24961
+        },
+        {
+          "id": "italian-lira",
+          "canonical": "Italian lira",
+          "aliases": [],
+          "popularity": 16551
+        },
+        {
+          "id": "peseta",
+          "canonical": "Peseta",
+          "aliases": [
+            "Spanish peseta"
+          ],
+          "popularity": 24458
+        },
+        {
+          "id": "drachma",
+          "canonical": "Drachma",
+          "aliases": [
+            "Greek drachma"
+          ]
+        },
+        {
+          "id": "french-franc",
+          "canonical": "French franc",
+          "aliases": [],
+          "popularity": 21006
+        },
+        {
+          "id": "kenyan-shilling",
+          "canonical": "Kenyan shilling",
+          "aliases": [
+            "shilling"
+          ],
+          "popularity": 7377
+        },
+        {
+          "id": "malaysian-ringgit",
+          "canonical": "Malaysian ringgit",
+          "aliases": [
+            "ringgit"
+          ],
+          "popularity": 18929
+        },
+        {
+          "id": "pakistani-rupee",
+          "canonical": "Pakistani rupee",
+          "aliases": [],
+          "popularity": 15663
+        },
+        {
+          "id": "iranian-rial",
+          "canonical": "Iranian rial",
+          "aliases": [
+            "rial"
+          ],
+          "popularity": 20101
+        }
+      ]
+    },
+    {
+      "id": "world-australian-animal",
+      "prompt": "Name an animal native to Australia.",
+      "tags": [
+        "genre:world",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "kangaroo",
+          "canonical": "Kangaroo",
+          "aliases": [],
+          "popularity": 90652
+        },
+        {
+          "id": "koala",
+          "canonical": "Koala",
+          "aliases": [],
+          "popularity": 83800
+        },
+        {
+          "id": "wombat",
+          "canonical": "Wombat",
+          "aliases": [],
+          "popularity": 67743
+        },
+        {
+          "id": "platypus",
+          "canonical": "Platypus",
+          "aliases": [],
+          "popularity": 134293
+        },
+        {
+          "id": "echidna",
+          "canonical": "Echidna",
+          "aliases": [],
+          "popularity": 83954
+        },
+        {
+          "id": "emu",
+          "canonical": "Emu",
+          "aliases": [],
+          "popularity": 66314
+        },
+        {
+          "id": "wallaby",
+          "canonical": "Wallaby",
+          "aliases": [],
+          "popularity": 39438
+        },
+        {
+          "id": "tasmanian-devil",
+          "canonical": "Tasmanian devil",
+          "aliases": [],
+          "popularity": 92434
+        },
+        {
+          "id": "dingo",
+          "canonical": "Dingo",
+          "aliases": [],
+          "popularity": 98311
+        },
+        {
+          "id": "kookaburra",
+          "canonical": "Kookaburra",
+          "aliases": [],
+          "popularity": 40197
+        },
+        {
+          "id": "quokka",
+          "canonical": "Quokka",
+          "aliases": [],
+          "popularity": 96348
+        },
+        {
+          "id": "cassowary",
+          "canonical": "Cassowary",
+          "aliases": [
+            "Southern cassowary"
+          ],
+          "popularity": 109875
+        },
+        {
+          "id": "sugar-glider",
+          "canonical": "Sugar glider",
+          "aliases": [],
+          "popularity": 43913
+        },
+        {
+          "id": "possum",
+          "canonical": "Possum",
+          "aliases": [
+            "opossum"
+          ],
+          "popularity": 16809
+        },
+        {
+          "id": "bilby",
+          "canonical": "Bilby",
+          "aliases": [],
+          "popularity": 6323
+        },
+        {
+          "id": "numbat",
+          "canonical": "Numbat",
+          "aliases": [],
+          "popularity": 20755
+        },
+        {
+          "id": "quoll",
+          "canonical": "Quoll",
+          "aliases": [],
+          "popularity": 15127
+        },
+        {
+          "id": "bandicoot",
+          "canonical": "Bandicoot",
+          "aliases": [],
+          "popularity": 25171
+        },
+        {
+          "id": "thylacine",
+          "canonical": "Thylacine",
+          "aliases": [
+            "Tasmanian tiger"
+          ],
+          "popularity": 109129
+        },
+        {
+          "id": "cockatoo",
+          "canonical": "Cockatoo",
+          "aliases": [],
+          "popularity": 32641
+        },
+        {
+          "id": "budgerigar",
+          "canonical": "Budgerigar",
+          "aliases": [
+            "budgie",
+            "parakeet"
+          ],
+          "popularity": 49217
+        },
+        {
+          "id": "galah",
+          "canonical": "Galah",
+          "aliases": [],
+          "popularity": 16499
+        },
+        {
+          "id": "lyrebird",
+          "canonical": "Lyrebird",
+          "aliases": [],
+          "popularity": 17062
+        },
+        {
+          "id": "frilled-lizard",
+          "canonical": "Frilled lizard",
+          "aliases": [
+            "frilled-neck lizard"
+          ],
+          "popularity": 13931
+        },
+        {
+          "id": "thorny-devil",
+          "canonical": "Thorny devil",
+          "aliases": [],
+          "popularity": 13916
+        },
+        {
+          "id": "saltwater-crocodile",
+          "canonical": "Saltwater crocodile",
+          "aliases": [
+            "crocodile",
+            "croc"
+          ],
+          "popularity": 104922
+        },
+        {
+          "id": "funnel-web-spider",
+          "canonical": "Funnel-web spider",
+          "aliases": [
+            "funnel web"
+          ],
+          "popularity": 25051
+        },
+        {
+          "id": "redback-spider",
+          "canonical": "Redback spider",
+          "aliases": [
+            "redback"
+          ],
+          "popularity": 32528
+        },
+        {
+          "id": "taipan",
+          "canonical": "Taipan",
+          "aliases": [
+            "inland taipan"
+          ],
+          "popularity": 12581
+        },
+        {
+          "id": "box-jellyfish",
+          "canonical": "Box jellyfish",
+          "aliases": [],
+          "popularity": 43130
+        },
+        {
+          "id": "great-white-shark",
+          "canonical": "Great white shark",
+          "aliases": [
+            "shark"
+          ],
+          "popularity": 157911
+        },
+        {
+          "id": "bearded-dragon",
+          "canonical": "Bearded dragon",
+          "aliases": [],
+          "popularity": 20545
+        },
+        {
+          "id": "blue-ringed-octopus",
+          "canonical": "Blue-ringed octopus",
+          "aliases": [],
+          "popularity": 92439
+        },
+        {
+          "id": "huntsman-spider",
+          "canonical": "Huntsman spider",
+          "aliases": [],
+          "popularity": 69148
+        },
+        {
+          "id": "tree-kangaroo",
+          "canonical": "Tree kangaroo",
+          "aliases": [],
+          "popularity": 21828
+        },
+        {
+          "id": "black-swan",
+          "canonical": "Black swan",
+          "aliases": [],
+          "popularity": 21407
+        },
+        {
+          "id": "goanna",
+          "canonical": "Goanna",
+          "aliases": [],
+          "popularity": 14646
+        },
+        {
+          "id": "flying-fox",
+          "canonical": "Flying fox",
+          "aliases": [
+            "fruit bat"
+          ],
+          "popularity": 29935
+        },
+        {
+          "id": "cane-toad",
+          "canonical": "Cane toad",
+          "aliases": [],
+          "popularity": 37164
+        },
+        {
+          "id": "dugong",
+          "canonical": "Dugong",
+          "aliases": [],
+          "popularity": 83156
+        },
+        {
+          "id": "rainbow-lorikeet",
+          "canonical": "Rainbow lorikeet",
+          "aliases": [
+            "lorikeet"
+          ],
+          "popularity": 18930
+        }
+      ]
+    },
+    {
+      "id": "world-ocean-or-sea",
+      "prompt": "Name an ocean or sea.",
+      "tags": [
+        "genre:world",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "pacific-ocean",
+          "canonical": "Pacific Ocean",
+          "aliases": [
+            "Pacific"
+          ],
+          "popularity": 133968
+        },
+        {
+          "id": "atlantic-ocean",
+          "canonical": "Atlantic Ocean",
+          "aliases": [
+            "Atlantic"
+          ],
+          "popularity": 116879
+        },
+        {
+          "id": "indian-ocean",
+          "canonical": "Indian Ocean",
+          "aliases": [],
+          "popularity": 62188
+        },
+        {
+          "id": "arctic-ocean",
+          "canonical": "Arctic Ocean",
+          "aliases": [
+            "Arctic"
+          ],
+          "popularity": 37663
+        },
+        {
+          "id": "southern-ocean",
+          "canonical": "Southern Ocean",
+          "aliases": [
+            "Antarctic Ocean"
+          ],
+          "popularity": 41425
+        },
+        {
+          "id": "mediterranean-sea",
+          "canonical": "Mediterranean Sea",
+          "aliases": [
+            "Mediterranean"
+          ],
+          "popularity": 103784
+        },
+        {
+          "id": "caribbean-sea",
+          "canonical": "Caribbean Sea",
+          "aliases": [
+            "Caribbean"
+          ],
+          "popularity": 30228
+        },
+        {
+          "id": "red-sea",
+          "canonical": "Red Sea",
+          "aliases": [],
+          "popularity": 64870
+        },
+        {
+          "id": "black-sea",
+          "canonical": "Black Sea",
+          "aliases": [],
+          "popularity": 86622
+        },
+        {
+          "id": "dead-sea",
+          "canonical": "Dead Sea",
+          "aliases": [],
+          "popularity": 76336
+        },
+        {
+          "id": "caspian-sea",
+          "canonical": "Caspian Sea",
+          "aliases": [],
+          "popularity": 116891
+        },
+        {
+          "id": "north-sea",
+          "canonical": "North Sea",
+          "aliases": [],
+          "popularity": 44628
+        },
+        {
+          "id": "baltic-sea",
+          "canonical": "Baltic Sea",
+          "aliases": [],
+          "popularity": 47456
+        },
+        {
+          "id": "south-china-sea",
+          "canonical": "South China Sea",
+          "aliases": [],
+          "popularity": 24102
+        },
+        {
+          "id": "east-china-sea",
+          "canonical": "East China Sea",
+          "aliases": [],
+          "popularity": 8731
+        },
+        {
+          "id": "sea-of-japan",
+          "canonical": "Sea of Japan",
+          "aliases": [
+            "East Sea"
+          ],
+          "popularity": 20131
+        },
+        {
+          "id": "arabian-sea",
+          "canonical": "Arabian Sea",
+          "aliases": [],
+          "popularity": 26311
+        },
+        {
+          "id": "bering-sea",
+          "canonical": "Bering Sea",
+          "aliases": [],
+          "popularity": 18836
+        },
+        {
+          "id": "coral-sea",
+          "canonical": "Coral Sea",
+          "aliases": [],
+          "popularity": 11840
+        },
+        {
+          "id": "tasman-sea",
+          "canonical": "Tasman Sea",
+          "aliases": [],
+          "popularity": 11071
+        },
+        {
+          "id": "philippine-sea",
+          "canonical": "Philippine Sea",
+          "aliases": [],
+          "popularity": 9796
+        },
+        {
+          "id": "aegean-sea",
+          "canonical": "Aegean Sea",
+          "aliases": [],
+          "popularity": 38957
+        },
+        {
+          "id": "adriatic-sea",
+          "canonical": "Adriatic Sea",
+          "aliases": [],
+          "popularity": 31541
+        },
+        {
+          "id": "ionian-sea",
+          "canonical": "Ionian Sea",
+          "aliases": [],
+          "popularity": 15606
+        },
+        {
+          "id": "tyrrhenian-sea",
+          "canonical": "Tyrrhenian Sea",
+          "aliases": [],
+          "popularity": 19096
+        },
+        {
+          "id": "sargasso-sea",
+          "canonical": "Sargasso Sea",
+          "aliases": [],
+          "popularity": 84593
+        },
+        {
+          "id": "gulf-of-mexico",
+          "canonical": "Gulf of Mexico",
+          "aliases": [],
+          "popularity": 127422
+        },
+        {
+          "id": "persian-gulf",
+          "canonical": "Persian Gulf",
+          "aliases": [],
+          "popularity": 36618
+        },
+        {
+          "id": "yellow-sea",
+          "canonical": "Yellow Sea",
+          "aliases": [],
+          "popularity": 14484
+        },
+        {
+          "id": "salton-sea",
+          "canonical": "Salton Sea",
+          "aliases": [],
+          "popularity": 75074
+        },
+        {
+          "id": "sea-of-okhotsk",
+          "canonical": "Sea of Okhotsk",
+          "aliases": [],
+          "popularity": 13033
+        },
+        {
+          "id": "barents-sea",
+          "canonical": "Barents Sea",
+          "aliases": [],
+          "popularity": 18449
+        },
+        {
+          "id": "norwegian-sea",
+          "canonical": "Norwegian Sea",
+          "aliases": [],
+          "popularity": 6494
+        },
+        {
+          "id": "irish-sea",
+          "canonical": "Irish Sea",
+          "aliases": [],
+          "popularity": 15757
+        },
+        {
+          "id": "celtic-sea",
+          "canonical": "Celtic Sea",
+          "aliases": [],
+          "popularity": 9798
+        },
+        {
+          "id": "weddell-sea",
+          "canonical": "Weddell Sea",
+          "aliases": [],
+          "popularity": 7460
+        },
+        {
+          "id": "ross-sea",
+          "canonical": "Ross Sea",
+          "aliases": [],
+          "popularity": 4783
+        },
+        {
+          "id": "labrador-sea",
+          "canonical": "Labrador Sea",
+          "aliases": [],
+          "popularity": 3837
+        },
+        {
+          "id": "bay-of-bengal",
+          "canonical": "Bay of Bengal",
+          "aliases": [],
+          "popularity": 36344
+        },
+        {
+          "id": "sea-of-galilee",
+          "canonical": "Sea of Galilee",
+          "aliases": [],
+          "popularity": 38950
+        },
+        {
+          "id": "aral-sea",
+          "canonical": "Aral Sea",
+          "aliases": [],
+          "popularity": 70113
+        },
+        {
+          "id": "java-sea",
+          "canonical": "Java Sea",
+          "aliases": [],
+          "popularity": 3995
+        },
+        {
+          "id": "andaman-sea",
+          "canonical": "Andaman Sea",
+          "aliases": [],
+          "popularity": 11261
+        }
+      ]
+    },
+    {
+      "id": "world-island-nation",
+      "prompt": "Name an island nation.",
+      "tags": [
+        "genre:world",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "japan",
+          "canonical": "Japan",
+          "aliases": [],
+          "popularity": 579837
+        },
+        {
+          "id": "philippines",
+          "canonical": "Philippines",
+          "aliases": [
+            "the Philippines"
+          ],
+          "popularity": 456679
+        },
+        {
+          "id": "indonesia",
+          "canonical": "Indonesia",
+          "aliases": [],
+          "popularity": 450075
+        },
+        {
+          "id": "new-zealand",
+          "canonical": "New Zealand",
+          "aliases": [],
+          "popularity": 442266
+        },
+        {
+          "id": "iceland",
+          "canonical": "Iceland",
+          "aliases": [],
+          "popularity": 234310
+        },
+        {
+          "id": "united-kingdom",
+          "canonical": "United Kingdom",
+          "aliases": [
+            "UK",
+            "Great Britain",
+            "Britain"
+          ],
+          "popularity": 897148
+        },
+        {
+          "id": "ireland",
+          "canonical": "Ireland",
+          "aliases": [
+            "Republic of Ireland"
+          ],
+          "popularity": 214827
+        },
+        {
+          "id": "madagascar",
+          "canonical": "Madagascar",
+          "aliases": [],
+          "popularity": 207400
+        },
+        {
+          "id": "sri-lanka",
+          "canonical": "Sri Lanka",
+          "aliases": [],
+          "popularity": 336116
+        },
+        {
+          "id": "cuba",
+          "canonical": "Cuba",
+          "aliases": [],
+          "popularity": 223920
+        },
+        {
+          "id": "jamaica",
+          "canonical": "Jamaica",
+          "aliases": [],
+          "popularity": 180073
+        },
+        {
+          "id": "haiti",
+          "canonical": "Haiti",
+          "aliases": [],
+          "popularity": 274222
+        },
+        {
+          "id": "dominican-republic",
+          "canonical": "Dominican Republic",
+          "aliases": [],
+          "popularity": 228809
+        },
+        {
+          "id": "bahamas",
+          "canonical": "Bahamas",
+          "aliases": [
+            "the Bahamas"
+          ],
+          "popularity": 200649
+        },
+        {
+          "id": "barbados",
+          "canonical": "Barbados",
+          "aliases": [],
+          "popularity": 155407
+        },
+        {
+          "id": "trinidad-and-tobago",
+          "canonical": "Trinidad and Tobago",
+          "aliases": [
+            "Trinidad"
+          ],
+          "popularity": 177875
+        },
+        {
+          "id": "fiji",
+          "canonical": "Fiji",
+          "aliases": [],
+          "popularity": 210769
+        },
+        {
+          "id": "samoa",
+          "canonical": "Samoa",
+          "aliases": [],
+          "popularity": 161192
+        },
+        {
+          "id": "tonga",
+          "canonical": "Tonga",
+          "aliases": [],
+          "popularity": 153363
+        },
+        {
+          "id": "tuvalu",
+          "canonical": "Tuvalu",
+          "aliases": [],
+          "popularity": 116558
+        },
+        {
+          "id": "kiribati",
+          "canonical": "Kiribati",
+          "aliases": [],
+          "popularity": 196673
+        },
+        {
+          "id": "nauru",
+          "canonical": "Nauru",
+          "aliases": [],
+          "popularity": 169544
+        },
+        {
+          "id": "palau",
+          "canonical": "Palau",
+          "aliases": [],
+          "popularity": 132550
+        },
+        {
+          "id": "marshall-islands",
+          "canonical": "Marshall Islands",
+          "aliases": [],
+          "popularity": 113539
+        },
+        {
+          "id": "federated-states-of-micronesia",
+          "canonical": "Federated States of Micronesia",
+          "aliases": [
+            "Micronesia"
+          ],
+          "popularity": 74962
+        },
+        {
+          "id": "solomon-islands",
+          "canonical": "Solomon Islands",
+          "aliases": [],
+          "popularity": 108411
+        },
+        {
+          "id": "vanuatu",
+          "canonical": "Vanuatu",
+          "aliases": [],
+          "popularity": 164780
+        },
+        {
+          "id": "papua-new-guinea",
+          "canonical": "Papua New Guinea",
+          "aliases": [
+            "PNG"
+          ],
+          "popularity": 232587
+        },
+        {
+          "id": "maldives",
+          "canonical": "Maldives",
+          "aliases": [],
+          "popularity": 239785
+        },
+        {
+          "id": "mauritius",
+          "canonical": "Mauritius",
+          "aliases": [],
+          "popularity": 356250
+        },
+        {
+          "id": "seychelles",
+          "canonical": "Seychelles",
+          "aliases": [],
+          "popularity": 209277
+        },
+        {
+          "id": "comoros",
+          "canonical": "Comoros",
+          "aliases": [],
+          "popularity": 108245
+        },
+        {
+          "id": "cabo-verde",
+          "canonical": "Cabo Verde",
+          "aliases": [
+            "Cape Verde"
+          ],
+          "popularity": 215380
+        },
+        {
+          "id": "sao-tome-and-principe",
+          "canonical": "Sao Tome and Principe",
+          "aliases": [
+            "Sao Tome"
+          ],
+          "popularity": 90248
+        },
+        {
+          "id": "malta",
+          "canonical": "Malta",
+          "aliases": [],
+          "popularity": 295033
+        },
+        {
+          "id": "cyprus",
+          "canonical": "Cyprus",
+          "aliases": [],
+          "popularity": 297653
+        },
+        {
+          "id": "singapore",
+          "canonical": "Singapore",
+          "aliases": [],
+          "popularity": 591997
+        },
+        {
+          "id": "taiwan",
+          "canonical": "Taiwan",
+          "aliases": [],
+          "popularity": 492402
+        },
+        {
+          "id": "bahrain",
+          "canonical": "Bahrain",
+          "aliases": [],
+          "popularity": 184780
+        },
+        {
+          "id": "brunei",
+          "canonical": "Brunei",
+          "aliases": [],
+          "popularity": 211443
+        },
+        {
+          "id": "timor-leste",
+          "canonical": "Timor-Leste",
+          "aliases": [
+            "East Timor"
+          ],
+          "popularity": 178935
+        },
+        {
+          "id": "saint-lucia",
+          "canonical": "Saint Lucia",
+          "aliases": [
+            "St Lucia"
+          ],
+          "popularity": 122722
+        },
+        {
+          "id": "grenada",
+          "canonical": "Grenada",
+          "aliases": [],
+          "popularity": 131466
+        },
+        {
+          "id": "dominica",
+          "canonical": "Dominica",
+          "aliases": [],
+          "popularity": 106313
+        },
+        {
+          "id": "antigua-and-barbuda",
+          "canonical": "Antigua and Barbuda",
+          "aliases": [
+            "Antigua"
+          ],
+          "popularity": 94368
+        },
+        {
+          "id": "saint-kitts-and-nevis",
+          "canonical": "Saint Kitts and Nevis",
+          "aliases": [
+            "St Kitts"
+          ],
+          "popularity": 105144
+        },
+        {
+          "id": "saint-vincent-and-the-grenadines",
+          "canonical": "Saint Vincent and the Grenadines",
+          "aliases": [
+            "St Vincent"
+          ],
+          "popularity": 82079
+        },
+        {
+          "id": "australia",
+          "canonical": "Australia",
+          "aliases": [],
+          "popularity": 563527
+        }
+      ]
+    },
+    {
+      "id": "world-olympic-host-country",
+      "prompt": "Name a country that has hosted the Olympics.",
+      "tags": [
+        "genre:world",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "united-states",
+          "canonical": "United States",
+          "aliases": [
+            "USA",
+            "US",
+            "America"
+          ],
+          "popularity": 1826733
+        },
+        {
+          "id": "france",
+          "canonical": "France",
+          "aliases": [],
+          "popularity": 547228
+        },
+        {
+          "id": "greece",
+          "canonical": "Greece",
+          "aliases": [],
+          "popularity": 267660
+        },
+        {
+          "id": "united-kingdom",
+          "canonical": "United Kingdom",
+          "aliases": [
+            "UK",
+            "Great Britain",
+            "England",
+            "Britain"
+          ],
+          "popularity": 897148
+        },
+        {
+          "id": "sweden",
+          "canonical": "Sweden",
+          "aliases": [],
+          "popularity": 289590
+        },
+        {
+          "id": "belgium",
+          "canonical": "Belgium",
+          "aliases": [],
+          "popularity": 259025
+        },
+        {
+          "id": "netherlands",
+          "canonical": "Netherlands",
+          "aliases": [
+            "Holland"
+          ],
+          "popularity": 368269
+        },
+        {
+          "id": "germany",
+          "canonical": "Germany",
+          "aliases": [
+            "West Germany"
+          ],
+          "popularity": 512393
+        },
+        {
+          "id": "finland",
+          "canonical": "Finland",
+          "aliases": [],
+          "popularity": 263900
+        },
+        {
+          "id": "australia",
+          "canonical": "Australia",
+          "aliases": [],
+          "popularity": 563527
+        },
+        {
+          "id": "italy",
+          "canonical": "Italy",
+          "aliases": [],
+          "popularity": 366229
+        },
+        {
+          "id": "japan",
+          "canonical": "Japan",
+          "aliases": [],
+          "popularity": 579837
+        },
+        {
+          "id": "mexico",
+          "canonical": "Mexico",
+          "aliases": [],
+          "popularity": 415170
+        },
+        {
+          "id": "canada",
+          "canonical": "Canada",
+          "aliases": [],
+          "popularity": 601401
+        },
+        {
+          "id": "soviet-union",
+          "canonical": "Soviet Union",
+          "aliases": [
+            "USSR",
+            "Russia"
+          ],
+          "popularity": 532398
+        },
+        {
+          "id": "south-korea",
+          "canonical": "South Korea",
+          "aliases": [
+            "Korea"
+          ],
+          "popularity": 336809
+        },
+        {
+          "id": "spain",
+          "canonical": "Spain",
+          "aliases": [],
+          "popularity": 450521
+        },
+        {
+          "id": "china",
+          "canonical": "China",
+          "aliases": [],
+          "popularity": 714801
+        },
+        {
+          "id": "brazil",
+          "canonical": "Brazil",
+          "aliases": [],
+          "popularity": 515272
+        },
+        {
+          "id": "switzerland",
+          "canonical": "Switzerland",
+          "aliases": [],
+          "popularity": 325465
+        },
+        {
+          "id": "norway",
+          "canonical": "Norway",
+          "aliases": [],
+          "popularity": 273941
+        },
+        {
+          "id": "austria",
+          "canonical": "Austria",
+          "aliases": [],
+          "popularity": 263792
+        },
+        {
+          "id": "yugoslavia",
+          "canonical": "Yugoslavia",
+          "aliases": [
+            "Bosnia",
+            "Bosnia and Herzegovina"
+          ],
+          "popularity": 206410
+        }
+      ]
+    },
+    {
+      "id": "world-us-state",
+      "prompt": "Name a US state.",
+      "tags": [
+        "genre:world",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "alabama",
+          "canonical": "Alabama",
+          "aliases": [],
+          "popularity": 159492
+        },
+        {
+          "id": "alaska",
+          "canonical": "Alaska",
+          "aliases": [],
+          "popularity": 344262
+        },
+        {
+          "id": "arizona",
+          "canonical": "Arizona",
+          "aliases": [],
+          "popularity": 147124
+        },
+        {
+          "id": "arkansas",
+          "canonical": "Arkansas",
+          "aliases": [],
+          "popularity": 118747
+        },
+        {
+          "id": "california",
+          "canonical": "California",
+          "aliases": [],
+          "popularity": 418831
+        },
+        {
+          "id": "colorado",
+          "canonical": "Colorado",
+          "aliases": [],
+          "popularity": 153227
+        },
+        {
+          "id": "connecticut",
+          "canonical": "Connecticut",
+          "aliases": [],
+          "popularity": 150820
+        },
+        {
+          "id": "delaware",
+          "canonical": "Delaware",
+          "aliases": [],
+          "popularity": 116131
+        },
+        {
+          "id": "florida",
+          "canonical": "Florida",
+          "aliases": [],
+          "popularity": 269552
+        },
+        {
+          "id": "georgia",
+          "canonical": "Georgia",
+          "aliases": [],
+          "popularity": 214867
+        },
+        {
+          "id": "hawaii",
+          "canonical": "Hawaii",
+          "aliases": [
+            "Hawai'i"
+          ],
+          "popularity": 354345
+        },
+        {
+          "id": "idaho",
+          "canonical": "Idaho",
+          "aliases": [],
+          "popularity": 110142
+        },
+        {
+          "id": "illinois",
+          "canonical": "Illinois",
+          "aliases": [],
+          "popularity": 155038
+        },
+        {
+          "id": "indiana",
+          "canonical": "Indiana",
+          "aliases": [],
+          "popularity": 123193
+        },
+        {
+          "id": "iowa",
+          "canonical": "Iowa",
+          "aliases": [],
+          "popularity": 147063
+        },
+        {
+          "id": "kansas",
+          "canonical": "Kansas",
+          "aliases": [],
+          "popularity": 159198
+        },
+        {
+          "id": "kentucky",
+          "canonical": "Kentucky",
+          "aliases": [],
+          "popularity": 137305
+        },
+        {
+          "id": "louisiana",
+          "canonical": "Louisiana",
+          "aliases": [],
+          "popularity": 148441
+        },
+        {
+          "id": "maine",
+          "canonical": "Maine",
+          "aliases": [],
+          "popularity": 158785
+        },
+        {
+          "id": "maryland",
+          "canonical": "Maryland",
+          "aliases": [],
+          "popularity": 148742
+        },
+        {
+          "id": "massachusetts",
+          "canonical": "Massachusetts",
+          "aliases": [],
+          "popularity": 204779
+        },
+        {
+          "id": "michigan",
+          "canonical": "Michigan",
+          "aliases": [],
+          "popularity": 261833
+        },
+        {
+          "id": "minnesota",
+          "canonical": "Minnesota",
+          "aliases": [],
+          "popularity": 186449
+        },
+        {
+          "id": "mississippi",
+          "canonical": "Mississippi",
+          "aliases": [],
+          "popularity": 271326
+        },
+        {
+          "id": "missouri",
+          "canonical": "Missouri",
+          "aliases": [],
+          "popularity": 158635
+        },
+        {
+          "id": "montana",
+          "canonical": "Montana",
+          "aliases": [],
+          "popularity": 151724
+        },
+        {
+          "id": "nebraska",
+          "canonical": "Nebraska",
+          "aliases": [],
+          "popularity": 124918
+        },
+        {
+          "id": "nevada",
+          "canonical": "Nevada",
+          "aliases": [],
+          "popularity": 115818
+        },
         {
           "id": "new-hampshire",
           "canonical": "New Hampshire",
-          "aliases": []
+          "aliases": [],
+          "popularity": 132057
         },
         {
           "id": "new-jersey",
           "canonical": "New Jersey",
-          "aliases": []
+          "aliases": [],
+          "popularity": 186797
         },
         {
           "id": "new-mexico",
           "canonical": "New Mexico",
-          "aliases": []
+          "aliases": [],
+          "popularity": 173844
         },
         {
           "id": "new-york",
           "canonical": "New York",
-          "aliases": []
+          "aliases": [],
+          "popularity": 222702
         },
         {
           "id": "north-carolina",
           "canonical": "North Carolina",
-          "aliases": []
+          "aliases": [],
+          "popularity": 191738
         },
         {
           "id": "north-dakota",
           "canonical": "North Dakota",
-          "aliases": []
+          "aliases": [],
+          "popularity": 83114
+        },
+        {
+          "id": "ohio",
+          "canonical": "Ohio",
+          "aliases": [],
+          "popularity": 221762
+        },
+        {
+          "id": "oklahoma",
+          "canonical": "Oklahoma",
+          "aliases": [],
+          "popularity": 137592
+        },
+        {
+          "id": "oregon",
+          "canonical": "Oregon",
+          "aliases": [],
+          "popularity": 144094
+        },
+        {
+          "id": "pennsylvania",
+          "canonical": "Pennsylvania",
+          "aliases": [],
+          "popularity": 227721
         },
         {
           "id": "rhode-island",
           "canonical": "Rhode Island",
-          "aliases": []
+          "aliases": [],
+          "popularity": 137334
         },
         {
           "id": "south-carolina",
           "canonical": "South Carolina",
-          "aliases": []
+          "aliases": [],
+          "popularity": 125770
         },
         {
           "id": "south-dakota",
           "canonical": "South Dakota",
-          "aliases": []
+          "aliases": [],
+          "popularity": 83064
+        },
+        {
+          "id": "tennessee",
+          "canonical": "Tennessee",
+          "aliases": [],
+          "popularity": 150327
+        },
+        {
+          "id": "texas",
+          "canonical": "Texas",
+          "aliases": [],
+          "popularity": 420190
+        },
+        {
+          "id": "utah",
+          "canonical": "Utah",
+          "aliases": [],
+          "popularity": 145001
+        },
+        {
+          "id": "vermont",
+          "canonical": "Vermont",
+          "aliases": [],
+          "popularity": 145941
+        },
+        {
+          "id": "virginia",
+          "canonical": "Virginia",
+          "aliases": [],
+          "popularity": 162077
+        },
+        {
+          "id": "washington",
+          "canonical": "Washington",
+          "aliases": [
+            "Washington State"
+          ],
+          "popularity": 182344
         },
         {
           "id": "west-virginia",
           "canonical": "West Virginia",
-          "aliases": []
+          "aliases": [],
+          "popularity": 126860
+        },
+        {
+          "id": "wisconsin",
+          "canonical": "Wisconsin",
+          "aliases": [],
+          "popularity": 171476
+        },
+        {
+          "id": "wyoming",
+          "canonical": "Wyoming",
+          "aliases": [],
+          "popularity": 169235
         }
       ]
     },
     {
-      "id": "q021",
-      "prompt": "Name an Ivy League school.",
+      "id": "world-olympic-sport",
+      "prompt": "Name an Olympic sport.",
       "tags": [
         "genre:world",
-        "category:education"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "harvard",
-          "canonical": "Harvard",
-          "aliases": [
-            "Harvard University"
-          ]
+          "id": "swimming",
+          "canonical": "Swimming",
+          "aliases": [],
+          "popularity": 5887
         },
         {
-          "id": "yale",
-          "canonical": "Yale",
+          "id": "athletics",
+          "canonical": "Athletics",
           "aliases": [
-            "Yale University"
-          ]
+            "track and field",
+            "track"
+          ],
+          "popularity": 28961
         },
         {
-          "id": "princeton",
-          "canonical": "Princeton",
-          "aliases": [
-            "Princeton University"
-          ]
+          "id": "gymnastics",
+          "canonical": "Gymnastics",
+          "aliases": [],
+          "popularity": 21797
         },
         {
-          "id": "columbia",
-          "canonical": "Columbia",
-          "aliases": [
-            "Columbia University"
-          ]
+          "id": "basketball",
+          "canonical": "Basketball",
+          "aliases": [],
+          "popularity": 127458
         },
         {
-          "id": "university-of-pennsylvania",
-          "canonical": "University of Pennsylvania",
+          "id": "soccer",
+          "canonical": "Soccer",
           "aliases": [
-            "UPenn",
-            "Penn"
-          ]
+            "football",
+            "association football"
+          ],
+          "popularity": 223898
         },
         {
-          "id": "brown",
-          "canonical": "Brown",
-          "aliases": [
-            "Brown University"
-          ]
+          "id": "volleyball",
+          "canonical": "Volleyball",
+          "aliases": [],
+          "popularity": 61596
         },
         {
-          "id": "dartmouth",
-          "canonical": "Dartmouth",
-          "aliases": [
-            "Dartmouth College"
-          ]
+          "id": "beach-volleyball",
+          "canonical": "Beach volleyball",
+          "aliases": [],
+          "popularity": 9123
         },
         {
-          "id": "cornell",
-          "canonical": "Cornell",
+          "id": "tennis",
+          "canonical": "Tennis",
+          "aliases": [],
+          "popularity": 44294
+        },
+        {
+          "id": "table-tennis",
+          "canonical": "Table tennis",
           "aliases": [
-            "Cornell University"
-          ]
+            "ping pong"
+          ],
+          "popularity": 32734
+        },
+        {
+          "id": "badminton",
+          "canonical": "Badminton",
+          "aliases": [],
+          "popularity": 55695
+        },
+        {
+          "id": "boxing",
+          "canonical": "Boxing",
+          "aliases": [],
+          "popularity": 51988
+        },
+        {
+          "id": "wrestling",
+          "canonical": "Wrestling",
+          "aliases": [],
+          "popularity": 33738
+        },
+        {
+          "id": "judo",
+          "canonical": "Judo",
+          "aliases": [],
+          "popularity": 49922
+        },
+        {
+          "id": "taekwondo",
+          "canonical": "Taekwondo",
+          "aliases": [],
+          "popularity": 66314
+        },
+        {
+          "id": "fencing",
+          "canonical": "Fencing",
+          "aliases": [],
+          "popularity": 33560
+        },
+        {
+          "id": "archery",
+          "canonical": "Archery",
+          "aliases": [],
+          "popularity": 17822
+        },
+        {
+          "id": "shooting",
+          "canonical": "Shooting",
+          "aliases": [],
+          "popularity": 9686
+        },
+        {
+          "id": "cycling",
+          "canonical": "Cycling",
+          "aliases": [],
+          "popularity": 25401
+        },
+        {
+          "id": "bmx",
+          "canonical": "BMX",
+          "aliases": [],
+          "popularity": 8193
+        },
+        {
+          "id": "mountain-biking",
+          "canonical": "Mountain biking",
+          "aliases": [
+            "mountain bike"
+          ],
+          "popularity": 5871
+        },
+        {
+          "id": "rowing",
+          "canonical": "Rowing",
+          "aliases": [],
+          "popularity": 14498
+        },
+        {
+          "id": "canoeing",
+          "canonical": "Canoeing",
+          "aliases": [
+            "kayaking",
+            "canoe",
+            "kayak"
+          ],
+          "popularity": 10338
+        },
+        {
+          "id": "sailing",
+          "canonical": "Sailing",
+          "aliases": [],
+          "popularity": 4003
+        },
+        {
+          "id": "diving",
+          "canonical": "Diving",
+          "aliases": [],
+          "popularity": 7363
+        },
+        {
+          "id": "water-polo",
+          "canonical": "Water polo",
+          "aliases": [],
+          "popularity": 19595
+        },
+        {
+          "id": "artistic-swimming",
+          "canonical": "Artistic swimming",
+          "aliases": [
+            "synchronized swimming"
+          ],
+          "popularity": 4059
+        },
+        {
+          "id": "equestrian",
+          "canonical": "Equestrian",
+          "aliases": [
+            "horse riding",
+            "equestrianism"
+          ],
+          "popularity": 30908
+        },
+        {
+          "id": "weightlifting",
+          "canonical": "Weightlifting",
+          "aliases": [
+            "weight lifting"
+          ],
+          "popularity": 16018
+        },
+        {
+          "id": "handball",
+          "canonical": "Handball",
+          "aliases": [],
+          "popularity": 28062
+        },
+        {
+          "id": "field-hockey",
+          "canonical": "Field hockey",
+          "aliases": [
+            "hockey"
+          ],
+          "popularity": 27711
+        },
+        {
+          "id": "rugby-sevens",
+          "canonical": "Rugby sevens",
+          "aliases": [
+            "rugby"
+          ],
+          "popularity": 9931
+        },
+        {
+          "id": "golf",
+          "canonical": "Golf",
+          "aliases": [],
+          "popularity": 38548
+        },
+        {
+          "id": "triathlon",
+          "canonical": "Triathlon",
+          "aliases": [],
+          "popularity": 25869
+        },
+        {
+          "id": "modern-pentathlon",
+          "canonical": "Modern pentathlon",
+          "aliases": [
+            "pentathlon"
+          ],
+          "popularity": 20005
+        },
+        {
+          "id": "skateboarding",
+          "canonical": "Skateboarding",
+          "aliases": [],
+          "popularity": 17243
+        },
+        {
+          "id": "surfing",
+          "canonical": "Surfing",
+          "aliases": [],
+          "popularity": 19906
+        },
+        {
+          "id": "sport-climbing",
+          "canonical": "Sport climbing",
+          "aliases": [
+            "climbing",
+            "rock climbing"
+          ],
+          "popularity": 4247
+        },
+        {
+          "id": "breaking",
+          "canonical": "Breaking",
+          "aliases": [
+            "breakdancing"
+          ],
+          "popularity": 16567
+        },
+        {
+          "id": "marathon",
+          "canonical": "Marathon",
+          "aliases": [],
+          "popularity": 89965
+        },
+        {
+          "id": "decathlon",
+          "canonical": "Decathlon",
+          "aliases": [],
+          "popularity": 43555
+        },
+        {
+          "id": "ice-hockey",
+          "canonical": "Ice hockey",
+          "aliases": [],
+          "popularity": 68643
+        },
+        {
+          "id": "figure-skating",
+          "canonical": "Figure skating",
+          "aliases": [],
+          "popularity": 23683
+        },
+        {
+          "id": "speed-skating",
+          "canonical": "Speed skating",
+          "aliases": [],
+          "popularity": 5490
+        },
+        {
+          "id": "alpine-skiing",
+          "canonical": "Alpine skiing",
+          "aliases": [
+            "skiing"
+          ],
+          "popularity": 8514
+        },
+        {
+          "id": "cross-country-skiing",
+          "canonical": "Cross-country skiing",
+          "aliases": [],
+          "popularity": 5827
+        },
+        {
+          "id": "ski-jumping",
+          "canonical": "Ski jumping",
+          "aliases": [],
+          "popularity": 5764
+        },
+        {
+          "id": "snowboarding",
+          "canonical": "Snowboarding",
+          "aliases": [],
+          "popularity": 10394
+        },
+        {
+          "id": "bobsleigh",
+          "canonical": "Bobsleigh",
+          "aliases": [
+            "bobsled"
+          ],
+          "popularity": 10024
+        },
+        {
+          "id": "luge",
+          "canonical": "Luge",
+          "aliases": [],
+          "popularity": 8952
+        },
+        {
+          "id": "skeleton",
+          "canonical": "Skeleton",
+          "aliases": [],
+          "popularity": 16440
+        },
+        {
+          "id": "curling",
+          "canonical": "Curling",
+          "aliases": [],
+          "popularity": 31354
+        },
+        {
+          "id": "biathlon",
+          "canonical": "Biathlon",
+          "aliases": [],
+          "popularity": 15280
+        },
+        {
+          "id": "freestyle-skiing",
+          "canonical": "Freestyle skiing",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "baseball",
+          "canonical": "Baseball",
+          "aliases": [],
+          "popularity": 84291
+        },
+        {
+          "id": "softball",
+          "canonical": "Softball",
+          "aliases": [],
+          "popularity": 21410
+        },
+        {
+          "id": "karate",
+          "canonical": "Karate",
+          "aliases": [],
+          "popularity": 46342
+        },
+        {
+          "id": "lacrosse",
+          "canonical": "Lacrosse",
+          "aliases": [],
+          "popularity": 70046
+        },
+        {
+          "id": "cricket",
+          "canonical": "Cricket",
+          "aliases": [],
+          "popularity": 163289
+        },
+        {
+          "id": "flag-football",
+          "canonical": "Flag football",
+          "aliases": [],
+          "popularity": 19032
         }
       ]
     }

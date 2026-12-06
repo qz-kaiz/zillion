@@ -1,0 +1,337 @@
+{
+ "id": "food-breakfast-food",
+ "fetchedAt": "2026-12-06T10:02:27.524Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Pancakes",
+   "aliases": [
+    "pancake"
+   ],
+   "wiki": "Pancake",
+   "popularity": 34233
+  },
+  {
+   "name": "Waffles",
+   "aliases": [
+    "waffle"
+   ],
+   "wiki": "Waffle",
+   "popularity": 24572
+  },
+  {
+   "name": "Eggs",
+   "aliases": [
+    "egg",
+    "scrambled eggs",
+    "fried eggs"
+   ],
+   "wiki": "Eggs as food",
+   "popularity": 26607
+  },
+  {
+   "name": "Bacon",
+   "aliases": [],
+   "wiki": "Bacon",
+   "popularity": 33966
+  },
+  {
+   "name": "Sausage",
+   "aliases": [],
+   "wiki": "Sausage",
+   "popularity": 33167
+  },
+  {
+   "name": "Toast",
+   "aliases": [],
+   "wiki": "Toast",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "French toast",
+   "aliases": [],
+   "wiki": "French toast",
+   "popularity": 29395
+  },
+  {
+   "name": "Cereal",
+   "aliases": [
+    "breakfast cereal"
+   ],
+   "wiki": "Breakfast cereal",
+   "popularity": 15071
+  },
+  {
+   "name": "Oatmeal",
+   "aliases": [
+    "porridge",
+    "oats"
+   ],
+   "wiki": "Porridge",
+   "popularity": 37340
+  },
+  {
+   "name": "Bagel",
+   "aliases": [
+    "bagels"
+   ],
+   "wiki": "Bagel",
+   "popularity": 42108
+  },
+  {
+   "name": "Muffin",
+   "aliases": [
+    "muffins"
+   ],
+   "wiki": "Muffin",
+   "popularity": 11010
+  },
+  {
+   "name": "Croissant",
+   "aliases": [
+    "croissants"
+   ],
+   "wiki": "Croissant",
+   "popularity": 46832
+  },
+  {
+   "name": "Omelette",
+   "aliases": [
+    "omelet"
+   ],
+   "wiki": "Omelette",
+   "popularity": 19350
+  },
+  {
+   "name": "Hash browns",
+   "aliases": [
+    "hashbrowns",
+    "hash brown"
+   ],
+   "wiki": "Hash browns",
+   "popularity": 35672
+  },
+  {
+   "name": "Yogurt",
+   "aliases": [
+    "yoghurt",
+    "greek yogurt"
+   ],
+   "wiki": "Yogurt",
+   "popularity": 38633
+  },
+  {
+   "name": "Granola",
+   "aliases": [],
+   "wiki": "Granola",
+   "popularity": 16032
+  },
+  {
+   "name": "Fruit",
+   "aliases": [],
+   "wiki": "Fruit",
+   "popularity": 84099
+  },
+  {
+   "name": "Banana",
+   "aliases": [],
+   "wiki": "Banana",
+   "popularity": 109741
+  },
+  {
+   "name": "Smoothie",
+   "aliases": [],
+   "wiki": "Smoothie",
+   "popularity": 8547
+  },
+  {
+   "name": "Breakfast burrito",
+   "aliases": [],
+   "wiki": "Breakfast burrito",
+   "popularity": 7363
+  },
+  {
+   "name": "Biscuits and gravy",
+   "aliases": [
+    "biscuits"
+   ],
+   "wiki": "Biscuits and gravy",
+   "popularity": 17319
+  },
+  {
+   "name": "Eggs Benedict",
+   "aliases": [],
+   "wiki": "Eggs Benedict",
+   "popularity": 41302
+  },
+  {
+   "name": "Avocado toast",
+   "aliases": [],
+   "wiki": "Avocado toast",
+   "popularity": 7631
+  },
+  {
+   "name": "Donut",
+   "aliases": [
+    "doughnut",
+    "donuts"
+   ],
+   "wiki": "Doughnut",
+   "popularity": 40320
+  },
+  {
+   "name": "Crepes",
+   "aliases": [
+    "crepe",
+    "crêpe"
+   ],
+   "wiki": "Crêpe",
+   "popularity": 25619
+  },
+  {
+   "name": "Grits",
+   "aliases": [],
+   "wiki": "Grits",
+   "popularity": 51958
+  },
+  {
+   "name": "Cinnamon roll",
+   "aliases": [
+    "cinnamon rolls",
+    "cinnabon"
+   ],
+   "wiki": "Cinnamon roll",
+   "popularity": 29940
+  },
+  {
+   "name": "Spam musubi",
+   "aliases": [
+    "musubi"
+   ],
+   "wiki": "Spam musubi",
+   "popularity": 17057
+  },
+  {
+   "name": "Loco moco",
+   "aliases": [],
+   "wiki": "Loco moco",
+   "popularity": 11379
+  },
+  {
+   "name": "Portuguese sausage",
+   "aliases": [],
+   "wiki": "Linguiça",
+   "popularity": 5889
+  },
+  {
+   "name": "Breakfast sandwich",
+   "aliases": [
+    "egg sandwich",
+    "Egg McMuffin"
+   ],
+   "wiki": "Breakfast sandwich",
+   "popularity": 5099
+  },
+  {
+   "name": "Quiche",
+   "aliases": [],
+   "wiki": "Quiche",
+   "popularity": 20291
+  },
+  {
+   "name": "Chilaquiles",
+   "aliases": [],
+   "wiki": "Chilaquiles",
+   "popularity": 25681
+  },
+  {
+   "name": "Huevos rancheros",
+   "aliases": [],
+   "wiki": "Huevos rancheros",
+   "popularity": 23307
+  },
+  {
+   "name": "Shakshuka",
+   "aliases": [],
+   "wiki": "Shakshouka",
+   "popularity": 79380
+  },
+  {
+   "name": "Congee",
+   "aliases": [
+    "jook",
+    "rice porridge"
+   ],
+   "wiki": "Congee",
+   "popularity": 34817
+  },
+  {
+   "name": "Malasada",
+   "aliases": [
+    "malasadas"
+   ],
+   "wiki": "Malassada",
+   "popularity": 6287
+  },
+  {
+   "name": "Pop-Tarts",
+   "aliases": [
+    "pop tarts",
+    "poptart"
+   ],
+   "wiki": "Pop-Tarts",
+   "popularity": 16735
+  },
+  {
+   "name": "Coffee",
+   "aliases": [],
+   "wiki": "Coffee",
+   "popularity": 127050
+  },
+  {
+   "name": "Orange juice",
+   "aliases": [
+    "OJ"
+   ],
+   "wiki": "Orange juice",
+   "popularity": 11679
+  },
+  {
+   "name": "Scone",
+   "aliases": [
+    "scones"
+   ],
+   "wiki": "Scone",
+   "popularity": 30887
+  },
+  {
+   "name": "Corned beef hash",
+   "aliases": [
+    "hash"
+   ],
+   "wiki": "Hash (food)",
+   "popularity": 10452
+  },
+  {
+   "name": "Fried rice",
+   "aliases": [],
+   "wiki": "Fried rice",
+   "popularity": 17693
+  },
+  {
+   "name": "Acai bowl",
+   "aliases": [
+    "açaí bowl"
+   ],
+   "wiki": "Açai bowl",
+   "popularity": 23903
+  },
+  {
+   "name": "Chicken and waffles",
+   "aliases": [],
+   "wiki": "Chicken and waffles",
+   "popularity": 11953
+  }
+ ]
+}

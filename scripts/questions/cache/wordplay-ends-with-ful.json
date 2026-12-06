@@ -1,0 +1,643 @@
+{
+ "id": "wordplay-ends-with-ful",
+ "fetchedAt": "2026-12-06T10:03:51.782Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "wistful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.719554
+  },
+  {
+   "name": "baleful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.313454
+  },
+  {
+   "name": "doleful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.31477
+  },
+  {
+   "name": "beautiful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 49.557927
+  },
+  {
+   "name": "artful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.774653
+  },
+  {
+   "name": "bashful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.386462
+  },
+  {
+   "name": "spiteful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.480701
+  },
+  {
+   "name": "sorrowful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.096931
+  },
+  {
+   "name": "deceitful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.797259
+  },
+  {
+   "name": "playful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.09879
+  },
+  {
+   "name": "powerful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 48.806927
+  },
+  {
+   "name": "pitiful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.658533
+  },
+  {
+   "name": "dreadful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.120786
+  },
+  {
+   "name": "joyful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.185022
+  },
+  {
+   "name": "rueful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.319166
+  },
+  {
+   "name": "cheerful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.055682
+  },
+  {
+   "name": "delightful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.380322
+  },
+  {
+   "name": "thoughtful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.789137
+  },
+  {
+   "name": "insightful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.40654
+  },
+  {
+   "name": "scornful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.764545
+  },
+  {
+   "name": "mournful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.156307
+  },
+  {
+   "name": "lustful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.42525
+  },
+  {
+   "name": "harmful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.172801
+  },
+  {
+   "name": "disdainful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.428092
+  },
+  {
+   "name": "awful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.152046
+  },
+  {
+   "name": "mindful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.494663
+  },
+  {
+   "name": "resentful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.335918
+  },
+  {
+   "name": "distrustful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.501326
+  },
+  {
+   "name": "grateful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.577862
+  },
+  {
+   "name": "meaningful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 13.944945
+  },
+  {
+   "name": "useful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 74.584632
+  },
+  {
+   "name": "wonderful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 22.158095
+  },
+  {
+   "name": "peaceful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.834342
+  },
+  {
+   "name": "fanciful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.499792
+  },
+  {
+   "name": "careful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 31.983768
+  },
+  {
+   "name": "fearful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.167446
+  },
+  {
+   "name": "blissful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.859597
+  },
+  {
+   "name": "hopeful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.391766
+  },
+  {
+   "name": "tearful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.723506
+  },
+  {
+   "name": "shameful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.867342
+  },
+  {
+   "name": "wilful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.705339
+  },
+  {
+   "name": "painful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 15.534905
+  },
+  {
+   "name": "forceful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.703853
+  },
+  {
+   "name": "tasteful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.410103
+  },
+  {
+   "name": "bountiful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.69644
+  },
+  {
+   "name": "frightful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.726237
+  },
+  {
+   "name": "skillful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.302644
+  },
+  {
+   "name": "distasteful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.119109
+  },
+  {
+   "name": "dutiful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.7484
+  },
+  {
+   "name": "tactful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.657986
+  },
+  {
+   "name": "doubtful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.068291
+  },
+  {
+   "name": "disgraceful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.947581
+  },
+  {
+   "name": "helpful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 25.081598
+  },
+  {
+   "name": "successful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 63.123418
+  },
+  {
+   "name": "graceful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.719693
+  },
+  {
+   "name": "hateful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.233231
+  },
+  {
+   "name": "hurtful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.709688
+  },
+  {
+   "name": "purposeful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.9591
+  },
+  {
+   "name": "resourceful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.089451
+  },
+  {
+   "name": "fruitful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.507755
+  },
+  {
+   "name": "willful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.959809
+  },
+  {
+   "name": "masterful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.852739
+  },
+  {
+   "name": "sinful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.812263
+  },
+  {
+   "name": "boastful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.393225
+  },
+  {
+   "name": "merciful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.068846
+  },
+  {
+   "name": "faithful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.095682
+  },
+  {
+   "name": "fateful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.468726
+  },
+  {
+   "name": "skilful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.571876
+  },
+  {
+   "name": "plentiful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.038771
+  },
+  {
+   "name": "unsuccessful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.330463
+  },
+  {
+   "name": "unmindful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.344369
+  },
+  {
+   "name": "unlawful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.423827
+  },
+  {
+   "name": "truthful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.778522
+  },
+  {
+   "name": "vengeful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.626702
+  },
+  {
+   "name": "wrathful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.32072
+  },
+  {
+   "name": "colorful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.81363
+  },
+  {
+   "name": "youthful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.533965
+  },
+  {
+   "name": "thankful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.854697
+  },
+  {
+   "name": "fitful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.484467
+  },
+  {
+   "name": "wasteful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.601249
+  },
+  {
+   "name": "disrespectful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.600377
+  },
+  {
+   "name": "gainful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.418626
+  },
+  {
+   "name": "worshipful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.367122
+  },
+  {
+   "name": "healthful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.862126
+  },
+  {
+   "name": "restful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.6428
+  },
+  {
+   "name": "eventful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.680481
+  },
+  {
+   "name": "needful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.867314
+  },
+  {
+   "name": "respectful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.594871
+  },
+  {
+   "name": "stressful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.021168
+  },
+  {
+   "name": "lawful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.955398
+  },
+  {
+   "name": "wrongful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.96
+  },
+  {
+   "name": "wishful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.994205
+  },
+  {
+   "name": "handful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.166744
+  },
+  {
+   "name": "unfaithful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.90339
+  },
+  {
+   "name": "ungrateful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.007777
+  },
+  {
+   "name": "rightful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.725821
+  },
+  {
+   "name": "watchful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.662992
+  },
+  {
+   "name": "forgetful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.571266
+  },
+  {
+   "name": "mouthful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.858491
+  },
+  {
+   "name": "uneventful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.858364
+  },
+  {
+   "name": "ful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.625267
+  },
+  {
+   "name": "colourful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.217273
+  },
+  {
+   "name": "neglectful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.319368
+  },
+  {
+   "name": "unhelpful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.547736
+  },
+  {
+   "name": "spoonful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.467926
+  },
+  {
+   "name": "teaspoonful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.314536
+  }
+ ]
+}

@@ -1,0 +1,807 @@
+{
+ "id": "science-number-1-to-100",
+ "fetchedAt": "2026-12-06T10:05:15.990Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "1",
+   "aliases": [
+    "one"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "2",
+   "aliases": [
+    "two"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "3",
+   "aliases": [
+    "three"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "4",
+   "aliases": [
+    "four"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "5",
+   "aliases": [
+    "five"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "6",
+   "aliases": [
+    "six"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "7",
+   "aliases": [
+    "seven"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "8",
+   "aliases": [
+    "eight"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "9",
+   "aliases": [
+    "nine"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "10",
+   "aliases": [
+    "ten"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "11",
+   "aliases": [
+    "eleven"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "12",
+   "aliases": [
+    "twelve"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "13",
+   "aliases": [
+    "thirteen"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "14",
+   "aliases": [
+    "fourteen"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "15",
+   "aliases": [
+    "fifteen"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "16",
+   "aliases": [
+    "sixteen"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "17",
+   "aliases": [
+    "seventeen"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "18",
+   "aliases": [
+    "eighteen"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "19",
+   "aliases": [
+    "nineteen"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "20",
+   "aliases": [
+    "twenty"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "21",
+   "aliases": [
+    "twenty one"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "22",
+   "aliases": [
+    "twenty two"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "23",
+   "aliases": [
+    "twenty three"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "24",
+   "aliases": [
+    "twenty four"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "25",
+   "aliases": [
+    "twenty five"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "26",
+   "aliases": [
+    "twenty six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "27",
+   "aliases": [
+    "twenty seven"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "28",
+   "aliases": [
+    "twenty eight"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "29",
+   "aliases": [
+    "twenty nine"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "30",
+   "aliases": [
+    "thirty"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "31",
+   "aliases": [
+    "thirty one"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "32",
+   "aliases": [
+    "thirty two"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "33",
+   "aliases": [
+    "thirty three"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "34",
+   "aliases": [
+    "thirty four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "35",
+   "aliases": [
+    "thirty five"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "36",
+   "aliases": [
+    "thirty six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "37",
+   "aliases": [
+    "thirty seven"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "38",
+   "aliases": [
+    "thirty eight"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "39",
+   "aliases": [
+    "thirty nine"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "40",
+   "aliases": [
+    "forty"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "41",
+   "aliases": [
+    "forty one"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "42",
+   "aliases": [
+    "forty two"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "43",
+   "aliases": [
+    "forty three"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "44",
+   "aliases": [
+    "forty four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "45",
+   "aliases": [
+    "forty five"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "46",
+   "aliases": [
+    "forty six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "47",
+   "aliases": [
+    "forty seven"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "48",
+   "aliases": [
+    "forty eight"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "49",
+   "aliases": [
+    "forty nine"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "50",
+   "aliases": [
+    "fifty"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "51",
+   "aliases": [
+    "fifty one"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "52",
+   "aliases": [
+    "fifty two"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "53",
+   "aliases": [
+    "fifty three"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "54",
+   "aliases": [
+    "fifty four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "55",
+   "aliases": [
+    "fifty five"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "56",
+   "aliases": [
+    "fifty six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "57",
+   "aliases": [
+    "fifty seven"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "58",
+   "aliases": [
+    "fifty eight"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "59",
+   "aliases": [
+    "fifty nine"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "60",
+   "aliases": [
+    "sixty"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "61",
+   "aliases": [
+    "sixty one"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "62",
+   "aliases": [
+    "sixty two"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "63",
+   "aliases": [
+    "sixty three"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "64",
+   "aliases": [
+    "sixty four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "65",
+   "aliases": [
+    "sixty five"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "66",
+   "aliases": [
+    "sixty six"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "67",
+   "aliases": [
+    "sixty seven"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "68",
+   "aliases": [
+    "sixty eight"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "69",
+   "aliases": [
+    "sixty nine"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "70",
+   "aliases": [
+    "seventy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "71",
+   "aliases": [
+    "seventy one"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "72",
+   "aliases": [
+    "seventy two"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "73",
+   "aliases": [
+    "seventy three"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "74",
+   "aliases": [
+    "seventy four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "75",
+   "aliases": [
+    "seventy five"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "76",
+   "aliases": [
+    "seventy six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "77",
+   "aliases": [
+    "seventy seven"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "78",
+   "aliases": [
+    "seventy eight"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "79",
+   "aliases": [
+    "seventy nine"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "80",
+   "aliases": [
+    "eighty"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "81",
+   "aliases": [
+    "eighty one"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "82",
+   "aliases": [
+    "eighty two"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "83",
+   "aliases": [
+    "eighty three"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "84",
+   "aliases": [
+    "eighty four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "85",
+   "aliases": [
+    "eighty five"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "86",
+   "aliases": [
+    "eighty six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "87",
+   "aliases": [
+    "eighty seven"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "88",
+   "aliases": [
+    "eighty eight"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "89",
+   "aliases": [
+    "eighty nine"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "90",
+   "aliases": [
+    "ninety"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "91",
+   "aliases": [
+    "ninety one"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "92",
+   "aliases": [
+    "ninety two"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "93",
+   "aliases": [
+    "ninety three"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "94",
+   "aliases": [
+    "ninety four"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "95",
+   "aliases": [
+    "ninety five"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "96",
+   "aliases": [
+    "ninety six"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "97",
+   "aliases": [
+    "ninety seven"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "98",
+   "aliases": [
+    "ninety eight"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "99",
+   "aliases": [
+    "ninety nine"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "100",
+   "aliases": [
+    "one hundred"
+   ],
+   "wiki": null,
+   "popularity": 5
+  }
+ ]
+}

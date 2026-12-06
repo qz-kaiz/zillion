@@ -1,0 +1,231 @@
+{
+ "id": "entertainment-character-from-spongebob-squarepants",
+ "fetchedAt": "2026-12-06T10:03:31.515Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "SpongeBob SquarePants",
+   "aliases": [
+    "SpongeBob",
+    "Spongebob"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Patrick Star",
+   "aliases": [
+    "Patrick"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Squidward Tentacles",
+   "aliases": [
+    "Squidward"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Mr. Krabs",
+   "aliases": [
+    "Mr Krabs",
+    "Eugene Krabs"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sandy Cheeks",
+   "aliases": [
+    "Sandy"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Plankton",
+   "aliases": [
+    "Sheldon Plankton"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Gary",
+   "aliases": [
+    "Gary the Snail"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Mrs. Puff",
+   "aliases": [
+    "Mrs Puff"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pearl Krabs",
+   "aliases": [
+    "Pearl"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Karen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Larry the Lobster",
+   "aliases": [
+    "Larry"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mermaid Man",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Barnacle Boy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Patchy the Pirate",
+   "aliases": [
+    "Patchy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Flying Dutchman",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "King Neptune",
+   "aliases": [
+    "Neptune"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Squilliam Fancyson",
+   "aliases": [
+    "Squilliam"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Bubble Bass",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Man Ray",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dirty Bubble",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Old Man Jenkins",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "DoodleBob",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mystery the Seahorse",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Fred",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Kevin the Sea Cucumber",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Painty the Pirate",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Potty the Parrot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nat Peterson",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Purple Doctor Fish",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Hash-Slinging Slasher",
+   "aliases": [
+    "Hash Slinging Slasher"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Rock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Mr. Puff",
+   "aliases": [
+    "Puff"
+   ],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

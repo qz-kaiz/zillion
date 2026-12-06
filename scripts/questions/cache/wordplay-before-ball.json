@@ -1,0 +1,384 @@
+{
+ "id": "wordplay-before-ball",
+ "fetchedAt": "2026-12-06T10:03:51.782Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Basket",
+   "aliases": [
+    "basketball"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Foot",
+   "aliases": [
+    "football"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Base",
+   "aliases": [
+    "baseball"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Soft",
+   "aliases": [
+    "softball"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Volley",
+   "aliases": [
+    "volleyball"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Snow",
+   "aliases": [
+    "snowball"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Eye",
+   "aliases": [
+    "eyeball"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Meat",
+   "aliases": [
+    "meatball"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Dodge",
+   "aliases": [
+    "dodgeball"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Hand",
+   "aliases": [
+    "handball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fire",
+   "aliases": [
+    "fireball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "pinball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Gum",
+   "aliases": [
+    "gumball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Paint",
+   "aliases": [
+    "paintball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Kick",
+   "aliases": [
+    "kickball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Beach",
+   "aliases": [
+    "beach ball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Bowling",
+   "aliases": [
+    "bowling ball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Golf",
+   "aliases": [
+    "golf ball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Tennis",
+   "aliases": [
+    "tennis ball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Cotton",
+   "aliases": [
+    "cotton ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Disco",
+   "aliases": [
+    "disco ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pickle",
+   "aliases": [
+    "pickleball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Hair",
+   "aliases": [
+    "hairball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Odd",
+   "aliases": [
+    "oddball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Screw",
+   "aliases": [
+    "screwball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Curve",
+   "aliases": [
+    "curveball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fast",
+   "aliases": [
+    "fastball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Butter",
+   "aliases": [
+    "butterball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Moth",
+   "aliases": [
+    "mothball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Puff",
+   "aliases": [
+    "puffball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Masquerade",
+   "aliases": [
+    "masquerade ball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Wrecking",
+   "aliases": [
+    "wrecking ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Crystal",
+   "aliases": [
+    "crystal ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Rice",
+   "aliases": [
+    "rice ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Stress",
+   "aliases": [
+    "stress ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cannon",
+   "aliases": [
+    "cannonball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dragon",
+   "aliases": [
+    "dragon ball"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Poke",
+   "aliases": [
+    "Pokeball",
+    "Poké Ball"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fur",
+   "aliases": [
+    "furball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Spit",
+   "aliases": [
+    "spitball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Air",
+   "aliases": [
+    "airball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "High",
+   "aliases": [
+    "highball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Low",
+   "aliases": [
+    "lowball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hard",
+   "aliases": [
+    "hardball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Cheese",
+   "aliases": [
+    "cheese ball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Matzo",
+   "aliases": [
+    "matzo ball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bocce",
+   "aliases": [
+    "bocce ball"
+   ],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

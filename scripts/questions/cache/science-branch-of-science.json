@@ -1,0 +1,296 @@
+{
+ "id": "science-branch-of-science",
+ "fetchedAt": "2026-12-06T10:05:08.903Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Biology",
+   "aliases": [],
+   "wiki": "Biology",
+   "popularity": 73199
+  },
+  {
+   "name": "Chemistry",
+   "aliases": [],
+   "wiki": "Chemistry",
+   "popularity": 59417
+  },
+  {
+   "name": "Physics",
+   "aliases": [],
+   "wiki": "Physics",
+   "popularity": 100428
+  },
+  {
+   "name": "Astronomy",
+   "aliases": [],
+   "wiki": "Astronomy",
+   "popularity": 49664
+  },
+  {
+   "name": "Geology",
+   "aliases": [],
+   "wiki": "Geology",
+   "popularity": 20783
+  },
+  {
+   "name": "Ecology",
+   "aliases": [],
+   "wiki": "Ecology",
+   "popularity": 22161
+  },
+  {
+   "name": "Zoology",
+   "aliases": [],
+   "wiki": "Zoology",
+   "popularity": 18585
+  },
+  {
+   "name": "Botany",
+   "aliases": [],
+   "wiki": "Botany",
+   "popularity": 23560
+  },
+  {
+   "name": "Genetics",
+   "aliases": [],
+   "wiki": "Genetics",
+   "popularity": 25986
+  },
+  {
+   "name": "Psychology",
+   "aliases": [],
+   "wiki": "Psychology",
+   "popularity": 113061
+  },
+  {
+   "name": "Neuroscience",
+   "aliases": [],
+   "wiki": "Neuroscience",
+   "popularity": 25700
+  },
+  {
+   "name": "Anatomy",
+   "aliases": [],
+   "wiki": "Anatomy",
+   "popularity": 29991
+  },
+  {
+   "name": "Physiology",
+   "aliases": [],
+   "wiki": "Physiology",
+   "popularity": 26297
+  },
+  {
+   "name": "Microbiology",
+   "aliases": [],
+   "wiki": "Microbiology",
+   "popularity": 9462
+  },
+  {
+   "name": "Biochemistry",
+   "aliases": [],
+   "wiki": "Biochemistry",
+   "popularity": 22151
+  },
+  {
+   "name": "Meteorology",
+   "aliases": [],
+   "wiki": "Meteorology",
+   "popularity": 16085
+  },
+  {
+   "name": "Oceanography",
+   "aliases": [],
+   "wiki": "Oceanography",
+   "popularity": 10152
+  },
+  {
+   "name": "Paleontology",
+   "aliases": [
+    "palaeontology"
+   ],
+   "wiki": "Paleontology",
+   "popularity": 22860
+  },
+  {
+   "name": "Astrophysics",
+   "aliases": [],
+   "wiki": "Astrophysics",
+   "popularity": 22393
+  },
+  {
+   "name": "Quantum mechanics",
+   "aliases": [
+    "quantum physics"
+   ],
+   "wiki": "Quantum mechanics",
+   "popularity": 115687
+  },
+  {
+   "name": "Thermodynamics",
+   "aliases": [],
+   "wiki": "Thermodynamics",
+   "popularity": 32300
+  },
+  {
+   "name": "Organic chemistry",
+   "aliases": [],
+   "wiki": "Organic chemistry",
+   "popularity": 25585
+  },
+  {
+   "name": "Earth science",
+   "aliases": [
+    "earth sciences"
+   ],
+   "wiki": "Earth science",
+   "popularity": 10080
+  },
+  {
+   "name": "Environmental science",
+   "aliases": [],
+   "wiki": "Environmental science",
+   "popularity": 7371
+  },
+  {
+   "name": "Marine biology",
+   "aliases": [],
+   "wiki": "Marine biology",
+   "popularity": 11808
+  },
+  {
+   "name": "Entomology",
+   "aliases": [],
+   "wiki": "Entomology",
+   "popularity": 21324
+  },
+  {
+   "name": "Seismology",
+   "aliases": [],
+   "wiki": "Seismology",
+   "popularity": 5872
+  },
+  {
+   "name": "Volcanology",
+   "aliases": [
+    "vulcanology"
+   ],
+   "wiki": "Volcanology",
+   "popularity": 1810
+  },
+  {
+   "name": "Immunology",
+   "aliases": [],
+   "wiki": "Immunology",
+   "popularity": 7372
+  },
+  {
+   "name": "Virology",
+   "aliases": [],
+   "wiki": "Virology",
+   "popularity": 6523
+  },
+  {
+   "name": "Anthropology",
+   "aliases": [],
+   "wiki": "Anthropology",
+   "popularity": 66487
+  },
+  {
+   "name": "Archaeology",
+   "aliases": [
+    "archeology"
+   ],
+   "wiki": "Archaeology",
+   "popularity": 28194
+  },
+  {
+   "name": "Sociology",
+   "aliases": [],
+   "wiki": "Sociology",
+   "popularity": 48334
+  },
+  {
+   "name": "Mycology",
+   "aliases": [],
+   "wiki": "Mycology",
+   "popularity": 10387
+  },
+  {
+   "name": "Ornithology",
+   "aliases": [],
+   "wiki": "Ornithology",
+   "popularity": 19385
+  },
+  {
+   "name": "Herpetology",
+   "aliases": [],
+   "wiki": "Herpetology",
+   "popularity": 11113
+  },
+  {
+   "name": "Ichthyology",
+   "aliases": [],
+   "wiki": "Ichthyology",
+   "popularity": 6649
+  },
+  {
+   "name": "Cosmology",
+   "aliases": [],
+   "wiki": "Cosmology",
+   "popularity": 25074
+  },
+  {
+   "name": "Pharmacology",
+   "aliases": [],
+   "wiki": "Pharmacology",
+   "popularity": 14078
+  },
+  {
+   "name": "Nuclear physics",
+   "aliases": [],
+   "wiki": "Nuclear physics",
+   "popularity": 11408
+  },
+  {
+   "name": "Computer science",
+   "aliases": [],
+   "wiki": "Computer science",
+   "popularity": 60212
+  },
+  {
+   "name": "Mathematics",
+   "aliases": [
+    "math",
+    "maths"
+   ],
+   "wiki": "Mathematics",
+   "popularity": 188200
+  },
+  {
+   "name": "Optics",
+   "aliases": [],
+   "wiki": "Optics",
+   "popularity": 15983
+  },
+  {
+   "name": "Mechanics",
+   "aliases": [],
+   "wiki": "Mechanics",
+   "popularity": 10516
+  },
+  {
+   "name": "Hydrology",
+   "aliases": [],
+   "wiki": "Hydrology",
+   "popularity": 6895
+  },
+  {
+   "name": "Epidemiology",
+   "aliases": [],
+   "wiki": "Epidemiology",
+   "popularity": 210187
+  }
+ ]
+}

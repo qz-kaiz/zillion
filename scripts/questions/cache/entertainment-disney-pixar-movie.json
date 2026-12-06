@@ -1,0 +1,508 @@
+{
+ "id": "entertainment-disney-pixar-movie",
+ "fetchedAt": "2026-12-06T10:03:10.707Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Snow White and the Seven Dwarfs",
+   "aliases": [
+    "Snow White"
+   ],
+   "wiki": "Snow White and the Seven Dwarfs (film)",
+   "popularity": 53674
+  },
+  {
+   "name": "Pinocchio",
+   "aliases": [],
+   "wiki": "Pinocchio (1940 film)",
+   "popularity": 57532
+  },
+  {
+   "name": "Fantasia",
+   "aliases": [],
+   "wiki": "Fantasia (1940 film)",
+   "popularity": 81384
+  },
+  {
+   "name": "Dumbo",
+   "aliases": [],
+   "wiki": "Dumbo",
+   "popularity": 44177
+  },
+  {
+   "name": "Bambi",
+   "aliases": [],
+   "wiki": "Bambi",
+   "popularity": 72171
+  },
+  {
+   "name": "Cinderella",
+   "aliases": [],
+   "wiki": "Cinderella (1950 film)",
+   "popularity": 48722
+  },
+  {
+   "name": "Alice in Wonderland",
+   "aliases": [],
+   "wiki": "Alice in Wonderland (1951 film)",
+   "popularity": 41084
+  },
+  {
+   "name": "Peter Pan",
+   "aliases": [],
+   "wiki": "Peter Pan (1953 film)",
+   "popularity": 46340
+  },
+  {
+   "name": "Lady and the Tramp",
+   "aliases": [],
+   "wiki": "Lady and the Tramp",
+   "popularity": 49423
+  },
+  {
+   "name": "Sleeping Beauty",
+   "aliases": [],
+   "wiki": "Sleeping Beauty (1959 film)",
+   "popularity": 57101
+  },
+  {
+   "name": "101 Dalmatians",
+   "aliases": [
+    "One Hundred and One Dalmatians"
+   ],
+   "wiki": "101 Dalmatians",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "The Jungle Book",
+   "aliases": [
+    "Jungle Book"
+   ],
+   "wiki": "The Jungle Book (1967 film)",
+   "popularity": 76830
+  },
+  {
+   "name": "The Aristocats",
+   "aliases": [
+    "Aristocats"
+   ],
+   "wiki": "The Aristocats",
+   "popularity": 59220
+  },
+  {
+   "name": "Robin Hood",
+   "aliases": [],
+   "wiki": "Robin Hood (1973 film)",
+   "popularity": 47669
+  },
+  {
+   "name": "The Little Mermaid",
+   "aliases": [
+    "Little Mermaid"
+   ],
+   "wiki": "The Little Mermaid (1989 film)",
+   "popularity": 91764
+  },
+  {
+   "name": "Beauty and the Beast",
+   "aliases": [],
+   "wiki": "Beauty and the Beast (1991 film)",
+   "popularity": 112033
+  },
+  {
+   "name": "Aladdin",
+   "aliases": [],
+   "wiki": "Aladdin (1992 Disney film)",
+   "popularity": 101594
+  },
+  {
+   "name": "The Lion King",
+   "aliases": [
+    "Lion King"
+   ],
+   "wiki": "The Lion King",
+   "popularity": 161072
+  },
+  {
+   "name": "Pocahontas",
+   "aliases": [],
+   "wiki": "Pocahontas (1995 film)",
+   "popularity": 68207
+  },
+  {
+   "name": "The Hunchback of Notre Dame",
+   "aliases": [
+    "Hunchback of Notre Dame"
+   ],
+   "wiki": "The Hunchback of Notre Dame (1996 film)",
+   "popularity": 103032
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "wiki": "Hercules (1997 film)",
+   "popularity": 86296
+  },
+  {
+   "name": "Mulan",
+   "aliases": [],
+   "wiki": "Mulan (1998 film)",
+   "popularity": 91189
+  },
+  {
+   "name": "Tarzan",
+   "aliases": [],
+   "wiki": "Tarzan (1999 film)",
+   "popularity": 81764
+  },
+  {
+   "name": "The Emperor's New Groove",
+   "aliases": [
+    "Emperors New Groove"
+   ],
+   "wiki": "The Emperor's New Groove",
+   "popularity": 85364
+  },
+  {
+   "name": "Atlantis: The Lost Empire",
+   "aliases": [
+    "Atlantis"
+   ],
+   "wiki": "Atlantis: The Lost Empire",
+   "popularity": 76757
+  },
+  {
+   "name": "Lilo & Stitch",
+   "aliases": [
+    "Lilo and Stitch"
+   ],
+   "wiki": "Lilo & Stitch",
+   "popularity": 81675
+  },
+  {
+   "name": "Treasure Planet",
+   "aliases": [],
+   "wiki": "Treasure Planet",
+   "popularity": 78309
+  },
+  {
+   "name": "Brother Bear",
+   "aliases": [],
+   "wiki": "Brother Bear",
+   "popularity": 51039
+  },
+  {
+   "name": "Chicken Little",
+   "aliases": [],
+   "wiki": "Chicken Little (2005 film)",
+   "popularity": 51048
+  },
+  {
+   "name": "Meet the Robinsons",
+   "aliases": [],
+   "wiki": "Meet the Robinsons",
+   "popularity": 73526
+  },
+  {
+   "name": "Bolt",
+   "aliases": [],
+   "wiki": "Bolt (2008 film)",
+   "popularity": 41582
+  },
+  {
+   "name": "The Princess and the Frog",
+   "aliases": [
+    "Princess and the Frog"
+   ],
+   "wiki": "The Princess and the Frog",
+   "popularity": 85723
+  },
+  {
+   "name": "Tangled",
+   "aliases": [],
+   "wiki": "Tangled",
+   "popularity": 89493
+  },
+  {
+   "name": "Winnie the Pooh",
+   "aliases": [],
+   "wiki": "Winnie the Pooh (2011 film)",
+   "popularity": 28003
+  },
+  {
+   "name": "Wreck-It Ralph",
+   "aliases": [
+    "Wreck It Ralph"
+   ],
+   "wiki": "Wreck-It Ralph",
+   "popularity": 68809
+  },
+  {
+   "name": "Frozen",
+   "aliases": [],
+   "wiki": "Frozen (2013 film)",
+   "popularity": 130443
+  },
+  {
+   "name": "Big Hero 6",
+   "aliases": [],
+   "wiki": "Big Hero 6 (film)",
+   "popularity": 81220
+  },
+  {
+   "name": "Zootopia",
+   "aliases": [],
+   "wiki": "Zootopia",
+   "popularity": 89387
+  },
+  {
+   "name": "Moana",
+   "aliases": [],
+   "wiki": "Moana (2016 film)",
+   "popularity": 142862
+  },
+  {
+   "name": "Ralph Breaks the Internet",
+   "aliases": [],
+   "wiki": "Ralph Breaks the Internet",
+   "popularity": 53042
+  },
+  {
+   "name": "Frozen II",
+   "aliases": [
+    "Frozen 2"
+   ],
+   "wiki": "Frozen 2",
+   "popularity": 76728
+  },
+  {
+   "name": "Raya and the Last Dragon",
+   "aliases": [],
+   "wiki": "Raya and the Last Dragon",
+   "popularity": 58100
+  },
+  {
+   "name": "Encanto",
+   "aliases": [],
+   "wiki": "Encanto",
+   "popularity": 109461
+  },
+  {
+   "name": "Strange World",
+   "aliases": [],
+   "wiki": "Strange World",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Wish",
+   "aliases": [],
+   "wiki": "Wish (film)",
+   "popularity": 73650
+  },
+  {
+   "name": "Moana 2",
+   "aliases": [],
+   "wiki": "Moana 2",
+   "popularity": 96392
+  },
+  {
+   "name": "Zootopia 2",
+   "aliases": [],
+   "wiki": "Zootopia 2",
+   "popularity": 169714
+  },
+  {
+   "name": "Toy Story",
+   "aliases": [],
+   "wiki": "Toy Story",
+   "popularity": 140014
+  },
+  {
+   "name": "Toy Story 2",
+   "aliases": [],
+   "wiki": "Toy Story 2",
+   "popularity": 70454
+  },
+  {
+   "name": "Toy Story 3",
+   "aliases": [],
+   "wiki": "Toy Story 3",
+   "popularity": 135861
+  },
+  {
+   "name": "Toy Story 4",
+   "aliases": [],
+   "wiki": "Toy Story 4",
+   "popularity": 90528
+  },
+  {
+   "name": "A Bug's Life",
+   "aliases": [
+    "A Bugs Life"
+   ],
+   "wiki": "A Bug's Life",
+   "popularity": 83387
+  },
+  {
+   "name": "Monsters, Inc.",
+   "aliases": [
+    "Monsters Inc"
+   ],
+   "wiki": "Monsters, Inc.",
+   "popularity": 130900
+  },
+  {
+   "name": "Monsters University",
+   "aliases": [],
+   "wiki": "Monsters University",
+   "popularity": 63772
+  },
+  {
+   "name": "Finding Nemo",
+   "aliases": [],
+   "wiki": "Finding Nemo",
+   "popularity": 101854
+  },
+  {
+   "name": "Finding Dory",
+   "aliases": [],
+   "wiki": "Finding Dory",
+   "popularity": 51917
+  },
+  {
+   "name": "The Incredibles",
+   "aliases": [
+    "Incredibles"
+   ],
+   "wiki": "The Incredibles",
+   "popularity": 109229
+  },
+  {
+   "name": "Incredibles 2",
+   "aliases": [],
+   "wiki": "Incredibles 2",
+   "popularity": 63642
+  },
+  {
+   "name": "Cars",
+   "aliases": [],
+   "wiki": "Cars (film)",
+   "popularity": 143246
+  },
+  {
+   "name": "Cars 2",
+   "aliases": [],
+   "wiki": "Cars 2",
+   "popularity": 63239
+  },
+  {
+   "name": "Cars 3",
+   "aliases": [],
+   "wiki": "Cars 3",
+   "popularity": 53962
+  },
+  {
+   "name": "Ratatouille",
+   "aliases": [],
+   "wiki": "Ratatouille (film)",
+   "popularity": 130897
+  },
+  {
+   "name": "WALL-E",
+   "aliases": [
+    "Wall-E",
+    "Walle"
+   ],
+   "wiki": "WALL-E",
+   "popularity": 95874
+  },
+  {
+   "name": "Up",
+   "aliases": [],
+   "wiki": "Up (2009 film)",
+   "popularity": 98072
+  },
+  {
+   "name": "Brave",
+   "aliases": [],
+   "wiki": "Brave (2012 film)",
+   "popularity": 74492
+  },
+  {
+   "name": "Inside Out",
+   "aliases": [],
+   "wiki": "Inside Out",
+   "popularity": 73875
+  },
+  {
+   "name": "Inside Out 2",
+   "aliases": [],
+   "wiki": "Inside Out 2",
+   "popularity": 90910
+  },
+  {
+   "name": "The Good Dinosaur",
+   "aliases": [
+    "Good Dinosaur"
+   ],
+   "wiki": "The Good Dinosaur",
+   "popularity": 47102
+  },
+  {
+   "name": "Coco",
+   "aliases": [],
+   "wiki": "Coco (2017 film)",
+   "popularity": 196637
+  },
+  {
+   "name": "Onward",
+   "aliases": [],
+   "wiki": "Onward (film)",
+   "popularity": 53975
+  },
+  {
+   "name": "Soul",
+   "aliases": [],
+   "wiki": "Soul (2020 film)",
+   "popularity": 72441
+  },
+  {
+   "name": "Luca",
+   "aliases": [],
+   "wiki": "Luca (2021 film)",
+   "popularity": 63916
+  },
+  {
+   "name": "Turning Red",
+   "aliases": [],
+   "wiki": "Turning Red",
+   "popularity": 59132
+  },
+  {
+   "name": "Lightyear",
+   "aliases": [],
+   "wiki": "Lightyear (film)",
+   "popularity": 49832
+  },
+  {
+   "name": "Elemental",
+   "aliases": [],
+   "wiki": "Elemental (2023 film)",
+   "popularity": 69401
+  },
+  {
+   "name": "Elio",
+   "aliases": [],
+   "wiki": "Elio (film)",
+   "popularity": 75227
+  },
+  {
+   "name": "Hoppers",
+   "aliases": [],
+   "wiki": "Hoppers (film)",
+   "popularity": 145979
+  }
+ ]
+}

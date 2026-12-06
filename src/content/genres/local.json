@@ -1,4 +1,1470 @@
 {
   "genre": "local",
-  "questions": []
+  "questions": [
+    {
+      "id": "local-class-you-can-take-at-punahou",
+      "prompt": "Name a class you can take at Punahou.",
+      "tags": [
+        "genre:local",
+        "source:hand-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "arts-and-letters",
+          "canonical": "Arts & Letters",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "black-and-white-film-photography",
+          "canonical": "Black & White Film Photography",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ceramics-wheel-throwing",
+          "canonical": "Ceramics Wheel Throwing",
+          "aliases": [
+            "Ceramics Wheel Throwing II",
+            "Ceramics Wheel Throwing 2"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "color-digital-photography",
+          "canonical": "Color Digital Photography",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "digital-3d-modeling-and-animation",
+          "canonical": "Digital 3D Modeling & Animation",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "digital-art",
+          "canonical": "Digital Art",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "drawing",
+          "canonical": "Drawing",
+          "aliases": [
+            "Drawing I",
+            "Drawing 1",
+            "Drawing II",
+            "Drawing 2"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "glass-blowing",
+          "canonical": "Glass Blowing",
+          "aliases": [
+            "Glass Blowing I",
+            "Glass Blowing 1",
+            "Glass Blowing II",
+            "Glass Blowing 2"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "independent-art-studio",
+          "canonical": "Independent Art Studio",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-artist-practice",
+          "canonical": "Introduction to Artist Practice",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-ceramics-handbuilding",
+          "canonical": "Introduction to Ceramics: Handbuilding",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "introduction-to-ceramics-wheel-throwing",
+          "canonical": "Introduction to Ceramics: Wheel Throwing",
+          "aliases": [
+            "Introduction to Ceramics: Wheel Throwing I",
+            "Introduction to Ceramics: Wheel Throwing 1"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "life-drawing",
+          "canonical": "Life Drawing",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "metals-and-jewelry",
+          "canonical": "Metals & Jewelry",
+          "aliases": [
+            "Metals & Jewelry I",
+            "Metals & Jewelry 1",
+            "Metals & Jewelry II",
+            "Metals & Jewelry 2"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "painting",
+          "canonical": "Painting",
+          "aliases": [
+            "Painting I",
+            "Painting 1",
+            "Painting II",
+            "Painting 2"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "photography",
+          "canonical": "Photography",
+          "aliases": [
+            "Photography II",
+            "Photography 2"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "printmaking",
+          "canonical": "Printmaking",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sculpture",
+          "canonical": "Sculpture",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "studio-art",
+          "canonical": "Studio Art",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "videography",
+          "canonical": "Videography",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "windows-and-mirrors-narrative-glass-sculpture",
+          "canonical": "Windows & Mirrors: Narrative Glass Sculpture",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "advanced-placement-computer-science-a",
+          "canonical": "Advanced Placement Computer Science A",
+          "aliases": [
+            "AP CSA",
+            "AP Comp Sci A"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "advanced-placement-computer-science-principles",
+          "canonical": "Advanced Placement Computer Science Principles",
+          "aliases": [
+            "AP CSP",
+            "AP Comp Sci Principles"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "advanced-projects-in-computer-science",
+          "canonical": "Advanced Projects in Computer Science",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "advanced-virtual-worlds-xr",
+          "canonical": "Advanced Virtual Worlds: XR",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "circular-economy",
+          "canonical": "Circular Economy",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "engineering-and-robotics",
+          "canonical": "Engineering & Robotics",
+          "aliases": [
+            "Engineering & Robotics I",
+            "Engineering & Robotics 1",
+            "Engineering & Robotics II",
+            "Engineering & Robotics 2"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "engineering-iii-advanced-interactive-robotics",
+          "canonical": "Engineering III: Advanced Interactive Robotics",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "engineering-iii-industrial-design-and-fabrication",
+          "canonical": "Engineering III: Industrial Design & Fabrication",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "engineering-iv-electric-vehicle-team",
+          "canonical": "Engineering IV: Electric Vehicle Team",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "engineering-v-a",
+          "canonical": "Engineering V-A",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "engineering-v-b-advanced-engineering-lab",
+          "canonical": "Engineering V-B: Advanced Engineering Lab",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-programming",
+          "canonical": "Introduction to Programming",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "physics-and-engineering",
+          "canonical": "Physics & Engineering",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "understanding-ai-from-concepts-to-creation",
+          "canonical": "Understanding AI: From Concepts to Creation",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "virtual-worlds-game-development",
+          "canonical": "Virtual Worlds: Game Development",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "american-lit-american-voices",
+          "canonical": "American Lit: American Voices",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "american-lit-gender-and-sexuality-in-american-lit",
+          "canonical": "American Lit: Gender & Sexuality in American Lit",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "american-lit-jazz-age",
+          "canonical": "American Lit: Jazz Age",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "american-lit-nature",
+          "canonical": "American Lit: Nature",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "american-lit-the-short-story",
+          "canonical": "American Lit: The Short Story",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "bias-in-america",
+          "canonical": "Bias In America",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "buddhist-philosophy-and-game-of-go",
+          "canonical": "Buddhist Philosophy & Game of Go",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "creative-nonfiction-and-scientific-storytelling",
+          "canonical": "Creative Nonfiction & Scientific Storytelling",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "creative-writing",
+          "canonical": "Creative Writing",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "crime-and-punishment",
+          "canonical": "Crime & Punishment",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ideas-in-western-literature",
+          "canonical": "Ideas in Western Literature",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "identity-and-culture",
+          "canonical": "Identity & Culture",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ka-punahou-the-stories-of-our-community",
+          "canonical": "Ka Punahou: The Stories of our Community",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "magical-realism",
+          "canonical": "Magical Realism",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "science-fiction",
+          "canonical": "Science Fiction",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "script-to-screen-english-through-filmmaking",
+          "canonical": "Script to Screen: English through Filmmaking",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "senior-english-honors",
+          "canonical": "Senior English Honors",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "words-r-us",
+          "canonical": "Words R Us",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "writing-with-clarity-and-grace",
+          "canonical": "Writing with Clarity & Grace",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "cook-your-heritage",
+          "canonical": "Cook Your Heritage",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ethnic-studies-honors-advanced-topics-in-hawaiian-and-pacific-history",
+          "canonical": "Ethnic Studies Honors: Advanced Topics in Hawaiian & Pacific History",
+          "aliases": [
+            "Ethnic Studies Honors",
+            "Ethnic Studies"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "filipinos-in-hawai-i-connections-through-storytelling",
+          "canonical": "Filipinos in Hawai‘i: Connections Through Storytelling",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "gender-in",
+          "canonical": "Gender In...",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "glass-revolution-transforming-glass-from-refuse-to-resource-on-o-ahu",
+          "canonical": "Glass Revolution: Transforming Glass from Refuse to Resource on O‘ahu",
+          "aliases": [
+            "Glass Revolution"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "global-leadership",
+          "canonical": "Global Leadership",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "he-wa-a-he-moku-he-moku-he-wa-a-voyaging",
+          "canonical": "He wa‘a he moku, he moku he wa‘a (Voyaging)",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "modern-china-an-environmental-history",
+          "canonical": "Modern China: An Environmental History",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "nahoakukui-students-who-guide",
+          "canonical": "Nāhoakukui Students Who Guide",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "queer-ya-historical-fiction",
+          "canonical": "Queer YA Historical Fiction",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "science-and-ethics",
+          "canonical": "Science & Ethics",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "software-development-studio",
+          "canonical": "Software Development Studio",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "think-global-act-local-online",
+          "canonical": "Think Global, Act Local (Online)",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "travel-culture-and-religion-of-bhutan",
+          "canonical": "Travel: Culture & Religion of Bhutan",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "travel-grand-tetons-and-yellowstone-national-parks",
+          "canonical": "Travel: Grand Tetons & Yellowstone National Parks",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "travel-healthcare-and-culture-in-thailand",
+          "canonical": "Travel: Healthcare & Culture in Thailand",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "what-makes-a-home",
+          "canonical": "What Makes a Home",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-calculus-ab",
+          "canonical": "AP Calculus AB",
+          "aliases": [
+            "AP Calc AB",
+            "Calc AB"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "ap-calculus-bc",
+          "canonical": "AP Calculus BC",
+          "aliases": [
+            "AP Calc BC",
+            "Calc BC"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "ap-statistics",
+          "canonical": "AP Statistics",
+          "aliases": [
+            "AP Stats",
+            "Stats"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "advanced-pre-calculus",
+          "canonical": "Advanced Pre-Calculus",
+          "aliases": [
+            "Adv Pre-Calc",
+            "Adv Precalc"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "algebra-ii-trig",
+          "canonical": "Algebra II/Trig",
+          "aliases": [
+            "Algebra 2",
+            "Alg 2",
+            "Algebra II",
+            "Algebra 2/Trig",
+            "Algebra II/Trig (BCP)",
+            "Algebra II/Trigonometry"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "applied-math-money-management",
+          "canonical": "Applied Math: Money Management",
+          "aliases": [
+            "Money Management"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "differential-calculus",
+          "canonical": "Differential Calculus",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "pre-calculus",
+          "canonical": "Pre-Calculus",
+          "aliases": [
+            "Precalc",
+            "Pre-calc",
+            "Pre-Calculus (BCP)"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "pre-calculus-with-limits",
+          "canonical": "Pre-Calculus with Limits",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "academy-chorus",
+          "canonical": "Academy Chorus",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "beginning-guitar",
+          "canonical": "Beginning Guitar",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "chorale",
+          "canonical": "Chorale",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "classic-guitar-ensemble",
+          "canonical": "Classic Guitar Ensemble",
+          "aliases": [
+            "Classic Guitar Ensemble I",
+            "Classic Guitar Ensemble 1",
+            "Classic Guitar Ensemble II",
+            "Classic Guitar Ensemble 2",
+            "Classic Guitar Ensemble III",
+            "Classic Guitar Ensemble 3"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "concert-band",
+          "canonical": "Concert Band",
+          "aliases": [
+            "Concert Band I",
+            "Concert Band 1",
+            "Concert Band II",
+            "Concert Band 2"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "concert-orchestra",
+          "canonical": "Concert Orchestra",
+          "aliases": [
+            "Concert Orchestra I",
+            "Concert Orchestra 1",
+            "Concert Orchestra II",
+            "Concert Orchestra 2"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "creative-music-studio",
+          "canonical": "Creative Music Studio",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "hawaiian-music-ensemble",
+          "canonical": "Hawaiian Music Ensemble",
+          "aliases": [
+            "Hawaiian Music Ensemble I",
+            "Hawaiian Music Ensemble 1",
+            "Hawaiian Music Ensemble II",
+            "Hawaiian Music Ensemble 2"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-creative-music-studio",
+          "canonical": "Introduction to Creative Music Studio",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "marching-band",
+          "canonical": "Marching Band",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "symphony-orchestra",
+          "canonical": "Symphony Orchestra",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "the-rhythm-inside",
+          "canonical": "The Rhythm Inside",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "wind-ensemble",
+          "canonical": "Wind Ensemble",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "wind-symphony",
+          "canonical": "Wind Symphony",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "business-organizations-and-society",
+          "canonical": "Business, Organizations & Society",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "hawaiian-voyaging-na-kelamoku",
+          "canonical": "Hawaiian Voyaging, Nā Kelamoku",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "after-school-physical-education-aspe",
+          "canonical": "After-School Physical Education (ASPE)",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "in-school-physical-education-ispe",
+          "canonical": "In-School Physical Education (ISPE)",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-psychology",
+          "canonical": "AP Psychology",
+          "aliases": [
+            "AP Psych"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "performance-psychology",
+          "canonical": "Performance Psychology",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "positive-psychology",
+          "canonical": "Positive Psychology",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ap-biology",
+          "canonical": "AP Biology",
+          "aliases": [
+            "AP Bio"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "ap-chemistry",
+          "canonical": "AP Chemistry",
+          "aliases": [
+            "AP Chem"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "ap-environmental-science",
+          "canonical": "AP Environmental Science",
+          "aliases": [
+            "APES",
+            "AP Enviro"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "ap-physics-1",
+          "canonical": "AP Physics 1",
+          "aliases": [
+            "AP Physics I",
+            "AP Phys 1"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "ap-physics-1-and-2",
+          "canonical": "AP Physics 1 & 2",
+          "aliases": [
+            "AP Physics I & II",
+            "AP Physics I and II"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "ap-physics-c",
+          "canonical": "AP Physics C",
+          "aliases": [
+            "AP Phys C"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "anatomy-and-physiology-major-systems",
+          "canonical": "Anatomy & Physiology: Major Systems",
+          "aliases": [
+            "Anatomy",
+            "A&P"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "anatomy-and-physiology-minor-systems",
+          "canonical": "Anatomy & Physiology: Minor Systems",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "applied-chemistry-culinary-chemistry",
+          "canonical": "Applied Chemistry: Culinary Chemistry",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "biology-and-geology-of-the-hawaiian-islands",
+          "canonical": "Biology & Geology of the Hawaiian Islands",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "chemistry",
+          "canonical": "Chemistry",
+          "aliases": [
+            "Chem"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "chemistry-honors",
+          "canonical": "Chemistry Honors",
+          "aliases": [
+            "Chem Honors",
+            "Honors Chem"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "environmental-problem-solving",
+          "canonical": "Environmental Problem Solving",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "marine-biology",
+          "canonical": "Marine Biology",
+          "aliases": [
+            "Marine Bio"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "neuroscience-of-learning",
+          "canonical": "Neuroscience of Learning",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ornithology",
+          "canonical": "Ornithology",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "principles-of-physics",
+          "canonical": "Principles of Physics",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "research-experiences-in-science",
+          "canonical": "Research Experiences in Science",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ap-art-history",
+          "canonical": "AP Art History",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-european-history",
+          "canonical": "AP European History",
+          "aliases": [
+            "APEH",
+            "AP Euro"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "ap-us-government-and-politics",
+          "canonical": "AP US Government & Politics",
+          "aliases": [
+            "AP Gov"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "anthropology",
+          "canonical": "Anthropology",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "economics",
+          "canonical": "Economics",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "european-history",
+          "canonical": "European History",
+          "aliases": [
+            "Euro",
+            "Euro History"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "european-history-honors",
+          "canonical": "European History Honors",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "european-history-through-philosophy",
+          "canonical": "European History through Philosophy",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "character-portrayal",
+          "canonical": "Character Portrayal",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "senior-theatre-project",
+          "canonical": "Senior Theatre Project",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "the-art-of-theatre",
+          "canonical": "The Art of Theatre",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "theatre-production",
+          "canonical": "Theatre Production",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "theatre-production-musical",
+          "canonical": "Theatre Production: Musical",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "theatre-technology-and-design",
+          "canonical": "Theatre Technology & Design",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "advanced-heritage-japanese",
+          "canonical": "Advanced Heritage Japanese",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "french",
+          "canonical": "French",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "hawaiian",
+          "canonical": "Hawaiian",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "heritage-chinese",
+          "canonical": "Heritage Chinese",
+          "aliases": [
+            "Heritage Chinese I",
+            "Heritage Chinese 1"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "intermediate-heritage-japanese",
+          "canonical": "Intermediate Heritage Japanese",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "japanese",
+          "canonical": "Japanese",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "mandarin-chinese",
+          "canonical": "Mandarin Chinese",
+          "aliases": [
+            "Chinese",
+            "Mandarin"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "spanish",
+          "canonical": "Spanish",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "geometry",
+          "canonical": "Geometry",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "algebra-1",
+          "canonical": "Algebra 1",
+          "aliases": [
+            "Algebra I",
+            "Alg 1",
+            "Algebra"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "fit",
+          "canonical": "FIT",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "indoor-sports",
+          "canonical": "Indoor Sports",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "lifetime-fitness",
+          "canonical": "Lifetime Fitness",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "outdoor-sports",
+          "canonical": "Outdoor Sports",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "physical-exercise-through-play-pep",
+          "canonical": "Physical Exercise Through Play (PEP)",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "racquet-sports",
+          "canonical": "Racquet Sports",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "strength-training",
+          "canonical": "Strength Training",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "yoga",
+          "canonical": "Yoga",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "biology",
+          "canonical": "Biology",
+          "aliases": [
+            "Bio"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "physics",
+          "canonical": "Physics",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "asian-history",
+          "canonical": "Asian History",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "global-sustainability-by-design",
+          "canonical": "Global Sustainability by Design",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "introduction-to-social-studies",
+          "canonical": "Introduction to Social Studies",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "senior-capstone",
+          "canonical": "Senior Capstone",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "u-s-history",
+          "canonical": "U.S. History",
+          "aliases": [
+            "US History"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "world-civilizations",
+          "canonical": "World Civilizations",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "american-literature",
+          "canonical": "American Literature",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "senior-wellness",
+          "canonical": "Senior Wellness",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "aspe-fencing",
+          "canonical": "ASPE: Fencing",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "aspe-hiking",
+          "canonical": "ASPE: Hiking",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "aspe-pickleball",
+          "canonical": "ASPE: Pickleball",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "basic-yoga-plus",
+          "canonical": "Basic Yoga Plus",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-african-american-studies",
+          "canonical": "AP African American Studies",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-comparative-government-and-politics",
+          "canonical": "AP Comparative Government & Politics",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-human-geography",
+          "canonical": "AP Human Geography",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-macroeconomics",
+          "canonical": "AP Macroeconomics",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ap-microeconomics",
+          "canonical": "AP Microeconomics",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "abnormal-psychology",
+          "canonical": "Abnormal Psychology",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "applying-philosophy-to-global-issues",
+          "canonical": "Applying Philosophy to Global Issues",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "arabic-language-through-culture",
+          "canonical": "Arabic Language Through Culture",
+          "aliases": [
+            "Arabic Language Through Culture I",
+            "Arabic Language Through Culture 1",
+            "Arabic Language Through Culture II",
+            "Arabic Language Through Culture 2",
+            "Arabic Language Through Culture III",
+            "Arabic Language Through Culture 3"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "architecture",
+          "canonical": "Architecture",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "arts-entrepreneurship",
+          "canonical": "Arts Entrepreneurship",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "biochemistry-medicine-drugs-and-addiction",
+          "canonical": "Biochemistry: Medicine, Drugs & Addiction",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "bioethics",
+          "canonical": "Bioethics",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "business-problem-solving",
+          "canonical": "Business Problem Solving",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "capitalism-past-present-and-future",
+          "canonical": "Capitalism: Past, Present & Future",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "climate-action-and-sustainability",
+          "canonical": "Climate Action & Sustainability",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "college-essay-workshop",
+          "canonical": "College Essay Workshop",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "computer-science-i-computational-thinking",
+          "canonical": "Computer Science I: Computational Thinking",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "computer-science-ii-analyzing-data-with-python",
+          "canonical": "Computer Science II: Analyzing Data With Python",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "computer-science-ii-game-design-and-development",
+          "canonical": "Computer Science II: Game Design & Development",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "cybersecurity",
+          "canonical": "Cybersecurity",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "data-visualization",
+          "canonical": "Data Visualization",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "developmental-psychology",
+          "canonical": "Developmental Psychology",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "discourse-across-difference",
+          "canonical": "Discourse Across Difference",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "entrepreneurship-in-a-global-context",
+          "canonical": "Entrepreneurship In A Global Context",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "game-theory",
+          "canonical": "Game Theory",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "genocide-and-human-rights",
+          "canonical": "Genocide & Human Rights",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "global-health",
+          "canonical": "Global Health",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "graphic-design",
+          "canonical": "Graphic Design",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "health-and-fitness",
+          "canonical": "Health & Fitness",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "international-relations",
+          "canonical": "International Relations",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-blockchain-and-cryptocurrency",
+          "canonical": "Introduction To Blockchain & Cryptocurrency",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-legal-thinking",
+          "canonical": "Introduction To Legal Thinking",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-psychology",
+          "canonical": "Introduction To Psychology",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-artificial-intelligence",
+          "canonical": "Introduction to Artificial Intelligence",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-branding-and-marketing",
+          "canonical": "Introduction to Branding & Marketing",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "introduction-to-organic-chemistry",
+          "canonical": "Introduction to Organic Chemistry",
+          "aliases": [
+            "Introduction to Organic Chemistry I",
+            "Introduction to Organic Chemistry 1",
+            "Introduction to Organic Chemistry II",
+            "Introduction to Organic Chemistry 2"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "investing",
+          "canonical": "Investing",
+          "aliases": [
+            "Investing I",
+            "Investing 1",
+            "Investing II",
+            "Investing 2"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "japanese-language-through-culture",
+          "canonical": "Japanese Language Through Culture",
+          "aliases": [
+            "Japanese Language Through Culture I",
+            "Japanese Language Through Culture 1",
+            "Japanese Language Through Culture II",
+            "Japanese Language Through Culture 2",
+            "Japanese Language Through Culture III",
+            "Japanese Language Through Culture 3"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "linear-algebra",
+          "canonical": "Linear Algebra",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "medical-problem-solving",
+          "canonical": "Medical Problem Solving",
+          "aliases": [
+            "Medical Problem Solving I",
+            "Medical Problem Solving 1",
+            "Medical Problem Solving II",
+            "Medical Problem Solving 2"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "multivariable-calculus-i-vector-and-differential-calculus",
+          "canonical": "Multivariable Calculus I: Vector & Differential Calculus",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "multivariable-calculus-ii-integral-calculus",
+          "canonical": "Multivariable Calculus II: Integral Calculus",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "neuropsychology",
+          "canonical": "Neuropsychology",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "number-theory",
+          "canonical": "Number Theory",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "prisons-and-criminal-justice-systems",
+          "canonical": "Prisons & Criminal Justice Systems",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "problem-solving-with-engineering-and-design",
+          "canonical": "Problem Solving With Engineering & Design",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "social-psychology",
+          "canonical": "Social Psychology",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "vibe-coding-code-create-and-launch-with-ai",
+          "canonical": "Vibe Coding: Code, Create & Launch with AI",
+          "aliases": [],
+          "popularity": 1
+        }
+      ]
+    }
+  ]
 }

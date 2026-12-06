@@ -10,12 +10,16 @@
 import type { AnswerId, Question, RarityStats } from './model';
 import { DESTINATIONS, destinationIndex } from './scoring';
 
-/** Weight for each step of a 1-5 hand rating: each step is about 3x likelier. */
-export const HAND_RATING_WEIGHTS = [1, 3, 10, 30, 100] as const;
+/**
+ * Weight for each step of a hand rating: 1-5, each step about 3x likelier,
+ * plus 6 for the two or three answers nearly everyone gives first. Without a
+ * few clear favourites, a long list has no common answers at all.
+ */
+export const HAND_RATING_WEIGHTS = [1, 3, 10, 30, 100, 2000] as const;
 
-/** Maps a 1-5 hand rating to a popularity score. Out-of-range ratings are clamped. */
+/** Maps a 1-6 hand rating to a popularity score. Out-of-range ratings are clamped. */
 export function handRatingToPopularity(rating: number): number {
-  const i = Math.min(5, Math.max(1, Math.round(rating))) - 1;
+  const i = Math.min(HAND_RATING_WEIGHTS.length, Math.max(1, Math.round(rating))) - 1;
   return HAND_RATING_WEIGHTS[i]!;
 }
 

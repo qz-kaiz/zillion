@@ -23,10 +23,10 @@ const q = (pops: (number | undefined)[]): Question => ({
 });
 
 describe('handRatingToPopularity', () => {
-  it('maps 1-5 to roughly 3x steps and clamps', () => {
-    expect([1, 2, 3, 4, 5].map(handRatingToPopularity)).toEqual([1, 3, 10, 30, 100]);
+  it('maps 1-5 to roughly 3x steps, 6 to a clear favourite, and clamps', () => {
+    expect([1, 2, 3, 4, 5, 6].map(handRatingToPopularity)).toEqual([1, 3, 10, 30, 100, 2000]);
     expect(handRatingToPopularity(0)).toBe(1);
-    expect(handRatingToPopularity(9)).toBe(100);
+    expect(handRatingToPopularity(9)).toBe(2000);
   });
 });
 

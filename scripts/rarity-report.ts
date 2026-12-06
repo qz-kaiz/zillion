@@ -1,6 +1,5 @@
 // Prints how each question's estimated answers spread across the planet tiers.
 // Run with: npm run rarity-report [-- --alpha 1.2] [-- --only-problems]
-declare const process: { argv: string[] };
 import { questionBank } from '../src/content';
 import { genreOf } from '../src/core/genre';
 import { hasPopularity, tierSpread } from '../src/core/popularity';
@@ -12,7 +11,7 @@ const alpha = alphaAt >= 0 ? Number(args[alphaAt + 1]) : 1;
 const onlyProblems = args.includes('--only-problems');
 
 const head = DESTINATIONS.map((d) => d.name.slice(0, 3).padStart(4)).join('');
-console.log(`alpha ${alpha}\n${'question'.padEnd(10)}${'genre'.padEnd(15)}${'n'.padStart(4)}${'top'.padStart(5)}${head}  problems`);
+console.log(`alpha ${alpha}\n${'question'.padEnd(38)}${'genre'.padEnd(15)}${'n'.padStart(4)}${'top'.padStart(5)}${head}  problems`);
 let failing = 0;
 for (const q of questionBank.questions) {
   const t = tierSpread(q, alpha);
@@ -22,7 +21,7 @@ for (const q of questionBank.questions) {
   const tiers = t.perTier.map((n) => String(n).padStart(4)).join('');
   const top = hasPopularity(q) ? `${Math.round(t.topShare * 100)}%`.padStart(5) : '    -';
   console.log(
-    `${q.id.padEnd(10)}${(genreOf(q) ?? '?').padEnd(15)}${String(t.answers).padStart(4)}${top}${tiers}  ${problems.join('; ')}`,
+    `${q.id.padEnd(38)}${(genreOf(q) ?? '?').padEnd(15)}${String(t.answers).padStart(4)}${top}${tiers}  ${problems.join('; ')}`,
   );
 }
 console.log(`\n${questionBank.questions.length} questions, ${failing} with problems`);

@@ -1,6 +1,6 @@
 {
  "id": "food-hawaiian-dish",
- "fetchedAt": "2026-12-06T12:02:23.526Z",
+ "fetchedAt": "2026-12-06T12:13:54.673Z",
  "popularity": "hand",
  "answers": [
   {
@@ -126,7 +126,7 @@
     "macaroni salad"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "Squid luau",
@@ -169,7 +169,7 @@
     "fried rice"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Teriyaki beef",
@@ -199,7 +199,7 @@
    "name": "Mochiko chicken",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Pastele",
@@ -233,7 +233,7 @@
    "name": "Kulolo",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Okinawan sweet potato",
@@ -269,7 +269,7 @@
    "name": "Lumpia",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Chili and rice",
@@ -285,7 +285,7 @@
     "sata andagi"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Li hing mango",
@@ -386,12 +386,6 @@
    "popularity": 2
   },
   {
-   "name": "Lau lau",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Pork laulau",
    "aliases": [],
    "wiki": null,
@@ -402,12 +396,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Mochiko chicken",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Garlic chicken",
@@ -488,12 +476,6 @@
    "popularity": 1
   },
   {
-   "name": "Spam fried rice",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Kimchi fried rice",
    "aliases": [],
    "wiki": null,
@@ -528,12 +510,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 3
-  },
-  {
-   "name": "Lumpia",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   },
   {
    "name": "Pancit",
@@ -932,12 +908,6 @@
    "popularity": 4
   },
   {
-   "name": "Andagi",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Shave ice with azuki beans",
    "aliases": [],
    "wiki": null,
@@ -986,12 +956,6 @@
    "popularity": 2
   },
   {
-   "name": "Kulolo",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Kalo chips",
    "aliases": [],
    "wiki": null,
@@ -1023,30 +987,6 @@
   },
   {
    "name": "Luau stew",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Squid lu'au",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Haupia",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Poi",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Opihi",
    "aliases": [],
    "wiki": null,
    "popularity": 2
@@ -1178,12 +1118,6 @@
    "popularity": 1
   },
   {
-   "name": "Pipi kaula",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Beef jerky",
    "aliases": [],
    "wiki": null,
@@ -1200,12 +1134,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 3
-  },
-  {
-   "name": "Mac salad",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
   },
   {
    "name": "Macaroni salad",

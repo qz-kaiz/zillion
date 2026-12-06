@@ -1,6 +1,6 @@
 {
  "id": "entertainment-song-by-taylor-swift",
- "fetchedAt": "2026-12-06T12:03:16.277Z",
+ "fetchedAt": "2026-12-06T12:13:54.675Z",
  "popularity": "hand",
  "answers": [
   {
@@ -173,7 +173,7 @@
    "name": "Exile",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Betty",
@@ -309,7 +309,7 @@
    "name": "Tim McGraw",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Out of the Woods",
@@ -400,12 +400,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Tim McGraw",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Stay Stay Stay",
@@ -556,12 +550,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Is It Over Now",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "...Ready for It?",
@@ -1150,12 +1138,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Exile",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Highway Don't Care",

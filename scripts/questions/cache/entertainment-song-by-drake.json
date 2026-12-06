@@ -1,6 +1,6 @@
 {
  "id": "entertainment-song-by-drake",
- "fetchedAt": "2026-12-06T12:03:16.278Z",
+ "fetchedAt": "2026-12-06T12:13:54.676Z",
  "popularity": "hand",
  "answers": [
   {
@@ -9,7 +9,7 @@
     "Gods Plan"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 6
   },
   {
    "name": "Hotline Bling",
@@ -29,7 +29,7 @@
     "Kiki"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "Started from the Bottom",
@@ -37,19 +37,19 @@
     "Started From The Bottom"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "Nice for What",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "Passionfruit",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "Hold On, We're Going Home",
@@ -63,7 +63,7 @@
    "name": "Best I Ever Had",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "Marvins Room",
@@ -71,7 +71,7 @@
     "Marvin's Room"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "Take Care",
@@ -83,7 +83,7 @@
    "name": "Headlines",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Nonstop",
@@ -143,25 +143,25 @@
    "name": "Work",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Sicko Mode",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "Family Matters",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Push Ups",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "First Person Shooter",
@@ -187,7 +187,7 @@
    "name": "Forever",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Energy",
@@ -199,7 +199,7 @@
    "name": "Know Yourself",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Back to Back",
@@ -304,12 +304,6 @@
    "popularity": 2
   },
   {
-   "name": "Forever",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Find Your Love",
    "aliases": [],
    "wiki": null,
@@ -332,12 +326,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Over",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   },
   {
    "name": "Furthest Thing",
@@ -390,18 +378,6 @@
    "popularity": 2
   },
   {
-   "name": "Know Yourself",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Energy",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Legend",
    "aliases": [],
    "wiki": null,
@@ -436,12 +412,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Back to Back",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Charged Up",
@@ -498,12 +468,6 @@
    "popularity": 1
   },
   {
-   "name": "Fake Love",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Portland",
    "aliases": [],
    "wiki": null,
@@ -546,12 +510,6 @@
    "popularity": 1
   },
   {
-   "name": "Teenage Fever",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Elevate",
    "aliases": [],
    "wiki": null,
@@ -582,12 +540,6 @@
    "popularity": 1
   },
   {
-   "name": "Nonstop",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "I'm Upset",
    "aliases": [],
    "wiki": null,
@@ -604,12 +556,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Money in the Grave",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   },
   {
    "name": "War",
@@ -702,28 +648,10 @@
    "popularity": 2
   },
   {
-   "name": "Massive",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Calling My Name",
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Jimmy Cooks",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Rich Flex",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Spin Bout U",
@@ -756,19 +684,7 @@
    "popularity": 1
   },
   {
-   "name": "Search & Rescue",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "8am in Charlotte",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Slime You Out",
    "aliases": [],
    "wiki": null,
    "popularity": 2
@@ -852,12 +768,6 @@
    "popularity": 1
   },
   {
-   "name": "Nokia",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Gimme a Hug",
    "aliases": [],
    "wiki": null,
@@ -894,46 +804,16 @@
    "popularity": 1
   },
   {
-   "name": "Hold On, We're Going Home",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Over My Dead Body",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
    "name": "What's Next",
    "aliases": [],
    "wiki": null,
    "popularity": 2
   },
   {
-   "name": "Wants and Needs",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Laugh Now Cry Later",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Mr. Right Now",
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Way 2 Sexy",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Popstar",
@@ -958,120 +838,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Hotline Bling",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Started from the Bottom",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Headlines",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Take Care",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Best I Ever Had",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Marvins Room",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Passionfruit",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "One Dance",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "In My Feelings",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "God's Plan",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Nice for What",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Toosie Slide",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Sicko Mode",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Family Matters",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Push Ups",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "First Person Shooter",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Life Is Good",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Work",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Controlla",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   },
   {
    "name": "For Free",
@@ -1138,12 +904,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Headlines",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   }
  ]
 }

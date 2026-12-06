@@ -1,13 +1,13 @@
 {
  "id": "entertainment-song-by-bruno-mars",
- "fetchedAt": "2026-12-06T12:03:16.278Z",
+ "fetchedAt": "2026-12-06T12:13:54.675Z",
  "popularity": "hand",
  "answers": [
   {
    "name": "Uptown Funk",
    "aliases": [],
    "wiki": null,
-   "popularity": 5
+   "popularity": 6
   },
   {
    "name": "Just the Way You Are",
@@ -19,25 +19,25 @@
    "name": "24K Magic",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "Grenade",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "Locked Out of Heaven",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "When I Was Your Man",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "Treasure",
@@ -57,7 +57,7 @@
    "name": "Marry You",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "The Lazy Song",
@@ -106,7 +106,7 @@
    "name": "Talking to the Moon",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 4
   },
   {
    "name": "It Will Rain",
@@ -124,7 +124,7 @@
    "name": "Runaway Baby",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Gorilla",
@@ -142,13 +142,13 @@
    "name": "Chunky",
    "aliases": [],
    "wiki": null,
-   "popularity": 1
+   "popularity": 2
   },
   {
    "name": "Calling All My Lovelies",
    "aliases": [],
    "wiki": null,
-   "popularity": 1
+   "popularity": 2
   },
   {
    "name": "Smokin Out the Window",
@@ -192,43 +192,7 @@
    "name": "Too Good to Say Goodbye",
    "aliases": [],
    "wiki": null,
-   "popularity": 1
-  },
-  {
-   "name": "Just the Way You Are",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Grenade",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Treasure",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Versace on the Floor",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Finesse",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Calling All My Lovelies",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
+   "popularity": 2
   },
   {
    "name": "Perm",
@@ -238,18 +202,6 @@
   },
   {
    "name": "Straight Up & Down",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
-   "name": "Too Good to Say Goodbye",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
-   "name": "Chunky",
    "aliases": [],
    "wiki": null,
    "popularity": 1
@@ -279,12 +231,6 @@
    "popularity": 1
   },
   {
-   "name": "Moonshine",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
    "name": "Our First Time",
    "aliases": [],
    "wiki": null,
@@ -303,36 +249,6 @@
    "popularity": 1
   },
   {
-   "name": "Liquor Store Blues",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
-   "name": "Runaway Baby",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Count on Me",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Talking to the Moon",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "It Will Rain",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Young Wild & Free",
    "aliases": [],
    "wiki": null,
@@ -343,18 +259,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Billionaire",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Nothin' on You",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Wavin' Flag",
@@ -373,24 +277,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Leave the Door Open",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Skate",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Smokin Out the Window",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Fly as Me",
@@ -429,18 +315,6 @@
    "popularity": 1
   },
   {
-   "name": "APT.",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Die with a Smile",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
    "name": "Please Me",
    "aliases": [],
    "wiki": null,
@@ -459,64 +333,10 @@
    "popularity": 1
   },
   {
-   "name": "Uptown Funk",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
    "name": "Thinking 'Bout You",
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Locked Out of Heaven",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "When I Was Your Man",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Gorilla",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "That's What I Like",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "24K Magic",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Marry You",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "The Lazy Song",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Young Girls",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   },
   {
    "name": "Rest of My Life",

@@ -1,6 +1,6 @@
 {
  "id": "wordplay-before-ball",
- "fetchedAt": "2026-12-06T12:04:53.223Z",
+ "fetchedAt": "2026-12-06T12:13:54.679Z",
  "popularity": "hand",
  "answers": [
   {
@@ -9,7 +9,7 @@
     "basketball"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 6
   },
   {
    "name": "Foot",
@@ -17,7 +17,7 @@
     "football"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 6
   },
   {
    "name": "Base",
@@ -25,7 +25,7 @@
     "baseball"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 6
   },
   {
    "name": "Soft",
@@ -33,7 +33,7 @@
     "softball"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 4
   },
   {
    "name": "Volley",
@@ -41,7 +41,7 @@
     "volleyball"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 5
   },
   {
    "name": "Snow",
@@ -73,7 +73,7 @@
     "dodgeball"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 4
   },
   {
    "name": "Hand",
@@ -81,7 +81,7 @@
     "handball"
    ],
    "wiki": null,
-   "popularity": 5
+   "popularity": 3
   },
   {
    "name": "Fire",
@@ -89,7 +89,7 @@
     "fireball"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "Pin",
@@ -97,7 +97,7 @@
     "pinball"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "Gum",
@@ -105,7 +105,7 @@
     "gumball"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "Paint",
@@ -113,7 +113,7 @@
     "paintball"
    ],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "Kick",
@@ -161,7 +161,7 @@
     "cotton ball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Disco",
@@ -169,7 +169,7 @@
     "disco ball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Pickle",
@@ -185,7 +185,7 @@
     "hairball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Odd",
@@ -193,7 +193,7 @@
     "oddball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Screw",
@@ -201,7 +201,7 @@
     "screwball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Curve",
@@ -209,7 +209,7 @@
     "curveball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Fast",
@@ -217,7 +217,7 @@
     "fastball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Butter",
@@ -225,7 +225,7 @@
     "butterball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 1
   },
   {
    "name": "Moth",
@@ -233,7 +233,7 @@
     "mothball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 1
   },
   {
    "name": "Puff",
@@ -241,7 +241,7 @@
     "puffball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 1
   },
   {
    "name": "Masquerade",
@@ -265,7 +265,7 @@
     "crystal ball"
    ],
    "wiki": null,
-   "popularity": 1
+   "popularity": 2
   },
   {
    "name": "Rice",
@@ -281,7 +281,7 @@
     "stress ball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Cannon",
@@ -289,7 +289,7 @@
     "cannonball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Dragon",
@@ -314,7 +314,7 @@
     "furball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Spit",
@@ -322,7 +322,7 @@
     "spitball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Air",
@@ -330,7 +330,7 @@
     "airball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "High",
@@ -338,7 +338,7 @@
     "highball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Low",
@@ -346,7 +346,7 @@
     "lowball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Hard",
@@ -354,7 +354,7 @@
     "hardball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Cheese",
@@ -362,7 +362,7 @@
     "cheese ball"
    ],
    "wiki": null,
-   "popularity": 3
+   "popularity": 1
   },
   {
    "name": "Matzo",
@@ -370,7 +370,7 @@
     "matzo ball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Bocce",
@@ -378,7 +378,7 @@
     "bocce ball"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Wiffle",
@@ -429,18 +429,6 @@
    "popularity": 2
   },
   {
-   "name": "Beach",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Golf",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Cue",
    "aliases": [],
    "wiki": null,
@@ -471,46 +459,16 @@
    "popularity": 2
   },
   {
-   "name": "Wrecking",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Disco",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Mirror",
    "aliases": [],
    "wiki": null,
    "popularity": 2
   },
   {
-   "name": "Crystal",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
    "name": "Magic 8",
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Fur",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Hair",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Dust",
@@ -525,24 +483,6 @@
    "popularity": 1
   },
   {
-   "name": "Cotton",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Moth",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Gum",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
    "name": "Rum",
    "aliases": [],
    "wiki": null,
@@ -555,28 +495,10 @@
    "popularity": 2
   },
   {
-   "name": "Matzo",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Matzah",
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Cheese",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Rice",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
   },
   {
    "name": "Cake",
@@ -609,43 +531,13 @@
    "popularity": 2
   },
   {
-   "name": "Cannon",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Musket",
    "aliases": [],
    "wiki": null,
    "popularity": 2
   },
   {
-   "name": "Paint",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
    "name": "Mud",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Fire",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Snow",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Dragon",
    "aliases": [],
    "wiki": null,
    "popularity": 2
@@ -705,37 +597,7 @@
    "popularity": 1
   },
   {
-   "name": "Odd",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Screw",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Curve",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Fast",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Knuckle",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Spit",
    "aliases": [],
    "wiki": null,
    "popularity": 2
@@ -813,66 +675,6 @@
    "popularity": 1
   },
   {
-   "name": "Hard",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Soft",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Low",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "High",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Air",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Butter",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Puff",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Pin",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Bowling",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Bocce",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Stability",
    "aliases": [],
    "wiki": null,
@@ -885,76 +687,10 @@
    "popularity": 2
   },
   {
-   "name": "Stress",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
    "name": "Hamster",
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Crystal",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
-   "name": "Dodge",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Hand",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Foot",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Basket",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Base",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 5
-  },
-  {
-   "name": "Volley",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Eye",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Meat",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
-  },
-  {
-   "name": "Kick",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Skee",

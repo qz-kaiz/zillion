@@ -18,7 +18,9 @@ export function withExtras(spec: QuestionSpec, extras: string[] | undefined): Qu
   const answers = [...(spec.answers ?? [])];
   for (const entry of extras) {
     if (!entry.startsWith('=')) {
-      answers.push(entry);
+      // Skip a name the spec already has: its own rating and title stay.
+      const name = key(parseAnswer(entry).name);
+      if (!answers.some((a) => key(parseAnswer(a).name) === name)) answers.push(entry);
       continue;
     }
     const [target, ...aliases] = entry.slice(1).split('|').map((s) => s.trim());

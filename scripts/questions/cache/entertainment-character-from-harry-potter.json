@@ -1,6 +1,6 @@
 {
  "id": "entertainment-character-from-harry-potter",
- "fetchedAt": "2026-12-06T12:03:53.499Z",
+ "fetchedAt": "2026-12-06T12:13:54.678Z",
  "popularity": "hand",
  "answers": [
   {
@@ -195,7 +195,7 @@
    "name": "Hedwig",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "Peter Pettigrew",
@@ -503,12 +503,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Hedwig",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
   },
   {
    "name": "Nagini",

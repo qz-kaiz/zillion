@@ -4694,7 +4694,7 @@
           "aliases": [
             "basketball"
           ],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "foot",
@@ -4702,7 +4702,7 @@
           "aliases": [
             "football"
           ],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "base",
@@ -4710,7 +4710,7 @@
           "aliases": [
             "baseball"
           ],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "soft",
@@ -4718,7 +4718,7 @@
           "aliases": [
             "softball"
           ],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "volley",
@@ -4726,7 +4726,7 @@
           "aliases": [
             "volleyball"
           ],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "snow",
@@ -4758,7 +4758,7 @@
           "aliases": [
             "dodgeball"
           ],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "hand",
@@ -4766,7 +4766,7 @@
           "aliases": [
             "handball"
           ],
-          "popularity": 100
+          "popularity": 10
         },
         {
           "id": "fire",
@@ -4774,7 +4774,7 @@
           "aliases": [
             "fireball"
           ],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "pin",
@@ -4782,7 +4782,7 @@
           "aliases": [
             "pinball"
           ],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "gum",
@@ -4790,7 +4790,7 @@
           "aliases": [
             "gumball"
           ],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "paint",
@@ -4798,7 +4798,7 @@
           "aliases": [
             "paintball"
           ],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "kick",
@@ -4846,7 +4846,7 @@
           "aliases": [
             "cotton ball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "disco",
@@ -4854,7 +4854,7 @@
           "aliases": [
             "disco ball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "pickle",
@@ -4870,7 +4870,7 @@
           "aliases": [
             "hairball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "odd",
@@ -4878,7 +4878,7 @@
           "aliases": [
             "oddball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "screw",
@@ -4886,7 +4886,7 @@
           "aliases": [
             "screwball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "curve",
@@ -4894,7 +4894,7 @@
           "aliases": [
             "curveball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "fast",
@@ -4902,7 +4902,7 @@
           "aliases": [
             "fastball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "butter",
@@ -4910,7 +4910,7 @@
           "aliases": [
             "butterball"
           ],
-          "popularity": 10
+          "popularity": 1
         },
         {
           "id": "moth",
@@ -4918,7 +4918,7 @@
           "aliases": [
             "mothball"
           ],
-          "popularity": 10
+          "popularity": 1
         },
         {
           "id": "puff",
@@ -4926,7 +4926,7 @@
           "aliases": [
             "puffball"
           ],
-          "popularity": 10
+          "popularity": 1
         },
         {
           "id": "masquerade",
@@ -4950,7 +4950,7 @@
           "aliases": [
             "crystal ball"
           ],
-          "popularity": 1
+          "popularity": 3
         },
         {
           "id": "rice",
@@ -4966,7 +4966,7 @@
           "aliases": [
             "stress ball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "cannon",
@@ -4974,7 +4974,7 @@
           "aliases": [
             "cannonball"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "dragon",
@@ -4999,7 +4999,7 @@
           "aliases": [
             "furball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "spit",
@@ -5007,7 +5007,7 @@
           "aliases": [
             "spitball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "air",
@@ -5015,7 +5015,7 @@
           "aliases": [
             "airball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "high",
@@ -5023,7 +5023,7 @@
           "aliases": [
             "highball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "low",
@@ -5031,7 +5031,7 @@
           "aliases": [
             "lowball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "hard",
@@ -5039,7 +5039,7 @@
           "aliases": [
             "hardball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "cheese",
@@ -5047,7 +5047,7 @@
           "aliases": [
             "cheese ball"
           ],
-          "popularity": 10
+          "popularity": 1
         },
         {
           "id": "matzo",
@@ -5055,7 +5055,7 @@
           "aliases": [
             "matzo ball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "bocce",
@@ -5063,7 +5063,7 @@
           "aliases": [
             "bocce ball"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "wiffle",
@@ -6412,13 +6412,13 @@
           "id": "cat",
           "canonical": "Cat",
           "aliases": [],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "dog",
           "canonical": "Dog",
           "aliases": [],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "cow",
@@ -6442,67 +6442,67 @@
           "id": "bat",
           "canonical": "Bat",
           "aliases": [],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "ant",
           "canonical": "Ant",
           "aliases": [],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "fox",
           "canonical": "Fox",
           "aliases": [],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "owl",
           "canonical": "Owl",
           "aliases": [],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "bee",
           "canonical": "Bee",
           "aliases": [],
-          "popularity": 100
+          "popularity": 30
         },
         {
           "id": "hen",
           "canonical": "Hen",
           "aliases": [],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "elk",
           "canonical": "Elk",
           "aliases": [],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "emu",
           "canonical": "Emu",
           "aliases": [],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "yak",
           "canonical": "Yak",
           "aliases": [],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "ape",
           "canonical": "Ape",
           "aliases": [],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "gnu",
           "canonical": "Gnu",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "eel",
@@ -6520,7 +6520,7 @@
           "id": "ewe",
           "canonical": "Ewe",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "doe",
@@ -6532,7 +6532,7 @@
           "id": "cod",
           "canonical": "Cod",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "fly",
@@ -6544,7 +6544,7 @@
           "id": "hog",
           "canonical": "Hog",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "kid",
@@ -6556,7 +6556,7 @@
           "id": "kit",
           "canonical": "Kit",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "pug",
@@ -6568,7 +6568,7 @@
           "id": "ass",
           "canonical": "Ass",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "boa",
@@ -6580,7 +6580,7 @@
           "id": "asp",
           "canonical": "Asp",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "jay",
@@ -6592,25 +6592,25 @@
           "id": "koi",
           "canonical": "Koi",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "cub",
           "canonical": "Cub",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "pup",
           "canonical": "Pup",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "roo",
           "canonical": "Roo",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "tit",
@@ -6628,13 +6628,13 @@
           "id": "gar",
           "canonical": "Gar",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "bug",
           "canonical": "Bug",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "kea",

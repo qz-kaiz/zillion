@@ -1,6 +1,6 @@
 {
  "id": "entertainment-character-from-spongebob-squarepants",
- "fetchedAt": "2026-12-06T12:03:53.499Z",
+ "fetchedAt": "2026-12-06T12:13:54.678Z",
  "popularity": "hand",
  "answers": [
   {
@@ -196,7 +196,7 @@
    "name": "Fred",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Kevin the Sea Cucumber",
@@ -413,14 +413,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Fred",
-   "aliases": [
-    "My leg guy"
-   ],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Tom",

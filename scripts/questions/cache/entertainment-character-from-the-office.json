@@ -1,6 +1,6 @@
 {
  "id": "entertainment-character-from-the-office",
- "fetchedAt": "2026-12-06T12:03:53.497Z",
+ "fetchedAt": "2026-12-06T12:13:54.677Z",
  "popularity": "hand",
  "answers": [
   {
@@ -310,7 +310,7 @@
    "name": "Prison Mike",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Cece Halpert",
@@ -416,12 +416,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 2
-  },
-  {
-   "name": "Prison Mike",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Ronni",

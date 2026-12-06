@@ -1,6 +1,6 @@
 {
  "id": "wordplay-compound-fire",
- "fetchedAt": "2026-12-06T12:04:53.224Z",
+ "fetchedAt": "2026-12-06T12:13:54.679Z",
  "popularity": "hand",
  "answers": [
   {
@@ -356,12 +356,6 @@
    "popularity": 1
   },
   {
-   "name": "Fire pit",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Fire ring",
    "aliases": [],
    "wiki": null,
@@ -387,12 +381,6 @@
   },
   {
    "name": "Fire watch",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 1
-  },
-  {
-   "name": "Fire starter",
    "aliases": [],
    "wiki": null,
    "popularity": 1

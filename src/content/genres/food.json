@@ -10283,7 +10283,7 @@
           "aliases": [
             "macaroni salad"
           ],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "squid-luau",
@@ -10326,7 +10326,7 @@
           "aliases": [
             "fried rice"
           ],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "teriyaki-beef",
@@ -10356,7 +10356,7 @@
           "id": "mochiko-chicken",
           "canonical": "Mochiko chicken",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "pastele",
@@ -10390,7 +10390,7 @@
           "id": "kulolo",
           "canonical": "Kulolo",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "okinawan-sweet-potato",
@@ -10426,7 +10426,7 @@
           "id": "lumpia",
           "canonical": "Lumpia",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "chili-and-rice",
@@ -10442,7 +10442,7 @@
           "aliases": [
             "sata andagi"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "li-hing-mango",

@@ -38,7 +38,7 @@ export const DESTINATIONS = [
   { id: 'jupiter', name: 'Jupiter', minShare: 0.013, points: 50 },
   { id: 'saturn', name: 'Saturn', minShare: 0.008, points: 60 },
   { id: 'uranus', name: 'Uranus', minShare: 0.0045, points: 70 },
-  { id: 'neptune', name: 'Neptune', minShare: 0.0015, points: 85 },
+  { id: 'neptune', name: 'Neptune', minShare: 0.0008, points: 85 },
   { id: 'pluto', name: 'Pluto', minShare: 0, points: 100 },
 ] as const;
 

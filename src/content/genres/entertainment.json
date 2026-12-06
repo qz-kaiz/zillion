@@ -3126,7 +3126,7 @@
           "id": "exile",
           "canonical": "Exile",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "betty",
@@ -3258,7 +3258,7 @@
           "id": "tim-mcgraw",
           "canonical": "Tim McGraw",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "out-of-the-woods",
@@ -4157,7 +4157,7 @@
           "id": "uptown-funk",
           "canonical": "Uptown Funk",
           "aliases": [],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "just-the-way-you-are",
@@ -4169,25 +4169,25 @@
           "id": "24k-magic",
           "canonical": "24K Magic",
           "aliases": [],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "grenade",
           "canonical": "Grenade",
           "aliases": [],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "locked-out-of-heaven",
           "canonical": "Locked Out of Heaven",
           "aliases": [],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "when-i-was-your-man",
           "canonical": "When I Was Your Man",
           "aliases": [],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "treasure",
@@ -4205,7 +4205,7 @@
           "id": "marry-you",
           "canonical": "Marry You",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "the-lazy-song",
@@ -4247,7 +4247,7 @@
           "id": "talking-to-the-moon",
           "canonical": "Talking to the Moon",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "it-will-rain",
@@ -4265,7 +4265,7 @@
           "id": "runaway-baby",
           "canonical": "Runaway Baby",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "gorilla",
@@ -4283,13 +4283,13 @@
           "id": "chunky",
           "canonical": "Chunky",
           "aliases": [],
-          "popularity": 1
+          "popularity": 3
         },
         {
           "id": "calling-all-my-lovelies",
           "canonical": "Calling All My Lovelies",
           "aliases": [],
-          "popularity": 1
+          "popularity": 3
         },
         {
           "id": "smokin-out-the-window",
@@ -4331,7 +4331,7 @@
           "id": "too-good-to-say-goodbye",
           "canonical": "Too Good to Say Goodbye",
           "aliases": [],
-          "popularity": 1
+          "popularity": 3
         },
         {
           "id": "perm",
@@ -4522,7 +4522,7 @@
           "id": "god-s-plan",
           "canonical": "God's Plan",
           "aliases": [],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "hotline-bling",
@@ -4542,25 +4542,25 @@
           "aliases": [
             "Kiki"
           ],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "started-from-the-bottom",
           "canonical": "Started from the Bottom",
           "aliases": [],
-          "popularity": 30
+          "popularity": 100
         },
         {
           "id": "nice-for-what",
           "canonical": "Nice for What",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "passionfruit",
           "canonical": "Passionfruit",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "hold-on-we-re-going-home",
@@ -4572,13 +4572,13 @@
           "id": "best-i-ever-had",
           "canonical": "Best I Ever Had",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "marvins-room",
           "canonical": "Marvins Room",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "take-care",
@@ -4590,7 +4590,7 @@
           "id": "headlines",
           "canonical": "Headlines",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "nonstop",
@@ -4650,25 +4650,25 @@
           "id": "work",
           "canonical": "Work",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "sicko-mode",
           "canonical": "Sicko Mode",
           "aliases": [],
-          "popularity": 10
+          "popularity": 30
         },
         {
           "id": "family-matters",
           "canonical": "Family Matters",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "push-ups",
           "canonical": "Push Ups",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "first-person-shooter",
@@ -4692,7 +4692,7 @@
           "id": "forever",
           "canonical": "Forever",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "energy",
@@ -4704,7 +4704,7 @@
           "id": "know-yourself",
           "canonical": "Know Yourself",
           "aliases": [],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "back-to-back",
@@ -8138,7 +8138,7 @@
           "id": "mario",
           "canonical": "Mario",
           "aliases": [],
-          "popularity": 100
+          "popularity": 2000
         },
         {
           "id": "luigi",
@@ -8316,7 +8316,7 @@
           "id": "captain-falcon",
           "canonical": "Captain Falcon",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "ness",
@@ -8396,7 +8396,7 @@
           "id": "captain-toad",
           "canonical": "Captain Toad",
           "aliases": [],
-          "popularity": 10
+          "popularity": 1
         },
         {
           "id": "olimar",
@@ -8416,7 +8416,7 @@
           "id": "ike",
           "canonical": "Ike",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "lucina",
@@ -8434,13 +8434,13 @@
           "id": "little-mac",
           "canonical": "Little Mac",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "pac-man",
           "canonical": "Pac-Man",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "sonic",
@@ -8452,7 +8452,7 @@
           "id": "tingle",
           "canonical": "Tingle",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "navi",
@@ -8476,13 +8476,13 @@
           "id": "cranky-kong",
           "canonical": "Cranky Kong",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "funky-kong",
           "canonical": "Funky Kong",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "petey-piranha",
@@ -8502,7 +8502,7 @@
           "id": "kamek",
           "canonical": "Kamek",
           "aliases": [],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "ridley",
@@ -8522,7 +8522,7 @@
           "aliases": [
             "E Gadd"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "nabbit",
@@ -13394,7 +13394,7 @@
           "id": "prison-mike",
           "canonical": "Prison Mike",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "cece-halpert",
@@ -13911,7 +13911,7 @@
             "Pete",
             "Pete"
           ],
-          "popularity": 3
+          "popularity": 1
         },
         {
           "id": "ugly-naked-guy",
@@ -14450,7 +14450,7 @@
           "id": "hedwig",
           "canonical": "Hedwig",
           "aliases": [],
-          "popularity": 30
+          "popularity": 10
         },
         {
           "id": "peter-pettigrew",
@@ -15726,7 +15726,7 @@
           "id": "fred",
           "canonical": "Fred",
           "aliases": [],
-          "popularity": 10
+          "popularity": 3
         },
         {
           "id": "kevin-the-sea-cucumber",

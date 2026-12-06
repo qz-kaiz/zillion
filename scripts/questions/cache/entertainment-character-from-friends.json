@@ -1,6 +1,6 @@
 {
  "id": "entertainment-character-from-friends",
- "fetchedAt": "2026-12-06T12:03:53.498Z",
+ "fetchedAt": "2026-12-06T12:13:54.677Z",
  "popularity": "hand",
  "answers": [
   {
@@ -292,7 +292,7 @@
     "Pete"
    ],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Ugly Naked Guy",
@@ -332,12 +332,6 @@
   },
   {
    "name": "Elizabeth Stevens",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
-   "name": "Paul Stevens",
    "aliases": [],
    "wiki": null,
    "popularity": 2
@@ -429,12 +423,6 @@
    "popularity": 1
   },
   {
-   "name": "Mona",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Elizabeth",
    "aliases": [],
    "wiki": null,
@@ -469,18 +457,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Ugly Naked Guy",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
-  },
-  {
-   "name": "Gunther",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 4
   },
   {
    "name": "Gina Tribbiani",
@@ -593,12 +569,6 @@
    "popularity": 2
   },
   {
-   "name": "Pete Becker",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 2
-  },
-  {
    "name": "Tim Burke",
    "aliases": [],
    "wiki": null,
@@ -609,12 +579,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
-  },
-  {
-   "name": "Carol Willick",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 3
   },
   {
    "name": "Mr. Geller",

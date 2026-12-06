@@ -43,14 +43,13 @@ export function hasPopularity(question: Question): boolean {
 }
 
 /**
- * Estimated share (0..1) for each valid answer. Answers without a score get the
- * smallest score in the question, so they count as deep cuts rather than
- * impossible. Returns an empty map when no answer has a score.
+ * Estimated share (0..1) for each valid answer. Answers without a score get
+ * unscoredFloor(), so they count as deep cuts rather than impossible. Returns an empty map when no answer has a score.
  */
 export function estimatedShares(question: Question, alpha = fitAlpha(question)): Record<AnswerId, number> {
   const known = question.validAnswers.map((a) => a.popularity).filter(isUsable);
   if (known.length === 0) return {};
-  const floor = Math.min(...known);
+  const floor = unscoredFloor(known);
   const weights = question.validAnswers.map((a) =>
     Math.pow(isUsable(a.popularity) ? a.popularity : floor, alpha),
   );
@@ -60,6 +59,17 @@ export function estimatedShares(question: Question, alpha = fitAlpha(question)):
     shares[a.id] = weights[i]! / sum;
   });
   return shares;
+}
+
+/**
+ * Score for an answer with no data (no Wikipedia page found, say): the 10th
+ * percentile of the scored answers. A missing page is more often a naming
+ * mismatch than a sign that nobody would say it, so it shouldn't land on Pluto
+ * by default, but it still counts as a deep cut.
+ */
+export function unscoredFloor(known: number[]): number {
+  const sorted = [...known].sort((a, b) => a - b);
+  return sorted[Math.floor((sorted.length - 1) * 0.1)]!;
 }
 
 /**

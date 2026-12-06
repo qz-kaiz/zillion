@@ -421,7 +421,7 @@ function finish(s: PartyState): PartyState {
 }
 
 /** Someone left the room (closed the tab, lost connection for good). */
-export function leaveParty(state: PartyState, id: PlayerId, now: number, prompts: PromptSource): PartyState {
+export function leaveParty(state: PartyState, id: PlayerId, now: number, _prompts?: PromptSource): PartyState {
   const p = playerById(state, id);
   if (!p) return state;
   let s = state;

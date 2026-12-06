@@ -1,0 +1,917 @@
+{
+  "genre": "science-math",
+  "questions": [
+    {
+      "id": "q003",
+      "prompt": "Name a chemical element whose symbol is a single letter.",
+      "tags": [
+        "genre:science-math",
+        "category:science"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "hydrogen",
+          "canonical": "Hydrogen",
+          "aliases": [
+            "H"
+          ]
+        },
+        {
+          "id": "boron",
+          "canonical": "Boron",
+          "aliases": [
+            "B"
+          ]
+        },
+        {
+          "id": "carbon",
+          "canonical": "Carbon",
+          "aliases": [
+            "C"
+          ]
+        },
+        {
+          "id": "nitrogen",
+          "canonical": "Nitrogen",
+          "aliases": [
+            "N"
+          ]
+        },
+        {
+          "id": "oxygen",
+          "canonical": "Oxygen",
+          "aliases": [
+            "O"
+          ]
+        },
+        {
+          "id": "fluorine",
+          "canonical": "Fluorine",
+          "aliases": [
+            "F"
+          ]
+        },
+        {
+          "id": "phosphorus",
+          "canonical": "Phosphorus",
+          "aliases": [
+            "P"
+          ]
+        },
+        {
+          "id": "sulfur",
+          "canonical": "Sulfur",
+          "aliases": [
+            "S",
+            "Sulphur"
+          ]
+        },
+        {
+          "id": "potassium",
+          "canonical": "Potassium",
+          "aliases": [
+            "K"
+          ]
+        },
+        {
+          "id": "vanadium",
+          "canonical": "Vanadium",
+          "aliases": [
+            "V"
+          ]
+        },
+        {
+          "id": "yttrium",
+          "canonical": "Yttrium",
+          "aliases": [
+            "Y"
+          ]
+        },
+        {
+          "id": "iodine",
+          "canonical": "Iodine",
+          "aliases": [
+            "I"
+          ]
+        },
+        {
+          "id": "tungsten",
+          "canonical": "Tungsten",
+          "aliases": [
+            "W",
+            "Wolfram"
+          ]
+        },
+        {
+          "id": "uranium",
+          "canonical": "Uranium",
+          "aliases": [
+            "U"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q008",
+      "prompt": "Name a bird that cannot fly.",
+      "tags": [
+        "genre:science-math",
+        "category:nature"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "ostrich",
+          "canonical": "Ostrich",
+          "aliases": []
+        },
+        {
+          "id": "emu",
+          "canonical": "Emu",
+          "aliases": []
+        },
+        {
+          "id": "penguin",
+          "canonical": "Penguin",
+          "aliases": []
+        },
+        {
+          "id": "kiwi",
+          "canonical": "Kiwi",
+          "aliases": []
+        },
+        {
+          "id": "cassowary",
+          "canonical": "Cassowary",
+          "aliases": []
+        },
+        {
+          "id": "rhea",
+          "canonical": "Rhea",
+          "aliases": []
+        },
+        {
+          "id": "kakapo",
+          "canonical": "Kakapo",
+          "aliases": []
+        },
+        {
+          "id": "dodo",
+          "canonical": "Dodo",
+          "aliases": []
+        },
+        {
+          "id": "takahe",
+          "canonical": "Takahe",
+          "aliases": []
+        },
+        {
+          "id": "moa",
+          "canonical": "Moa",
+          "aliases": []
+        },
+        {
+          "id": "great-auk",
+          "canonical": "Great auk",
+          "aliases": []
+        },
+        {
+          "id": "weka",
+          "canonical": "Weka",
+          "aliases": []
+        },
+        {
+          "id": "steamer-duck",
+          "canonical": "Steamer duck",
+          "aliases": []
+        },
+        {
+          "id": "flightless-cormorant",
+          "canonical": "Flightless cormorant",
+          "aliases": [
+            "Galapagos cormorant"
+          ]
+        },
+        {
+          "id": "elephant-bird",
+          "canonical": "Elephant bird",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q012",
+      "prompt": "Name a breed of dog.",
+      "tags": [
+        "genre:science-math",
+        "category:nature"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "labrador-retriever",
+          "canonical": "Labrador Retriever",
+          "aliases": [
+            "Labrador",
+            "Lab"
+          ]
+        },
+        {
+          "id": "golden-retriever",
+          "canonical": "Golden Retriever",
+          "aliases": []
+        },
+        {
+          "id": "german-shepherd",
+          "canonical": "German Shepherd",
+          "aliases": [
+            "Alsatian"
+          ]
+        },
+        {
+          "id": "bulldog",
+          "canonical": "Bulldog",
+          "aliases": [
+            "English Bulldog"
+          ]
+        },
+        {
+          "id": "french-bulldog",
+          "canonical": "French Bulldog",
+          "aliases": [
+            "Frenchie"
+          ]
+        },
+        {
+          "id": "poodle",
+          "canonical": "Poodle",
+          "aliases": []
+        },
+        {
+          "id": "beagle",
+          "canonical": "Beagle",
+          "aliases": []
+        },
+        {
+          "id": "rottweiler",
+          "canonical": "Rottweiler",
+          "aliases": []
+        },
+        {
+          "id": "dachshund",
+          "canonical": "Dachshund",
+          "aliases": [
+            "Sausage dog"
+          ]
+        },
+        {
+          "id": "boxer",
+          "canonical": "Boxer",
+          "aliases": []
+        },
+        {
+          "id": "chihuahua",
+          "canonical": "Chihuahua",
+          "aliases": []
+        },
+        {
+          "id": "pug",
+          "canonical": "Pug",
+          "aliases": []
+        },
+        {
+          "id": "shih-tzu",
+          "canonical": "Shih Tzu",
+          "aliases": []
+        },
+        {
+          "id": "siberian-husky",
+          "canonical": "Siberian Husky",
+          "aliases": [
+            "Husky"
+          ]
+        },
+        {
+          "id": "great-dane",
+          "canonical": "Great Dane",
+          "aliases": []
+        },
+        {
+          "id": "doberman",
+          "canonical": "Doberman",
+          "aliases": [
+            "Doberman Pinscher"
+          ]
+        },
+        {
+          "id": "border-collie",
+          "canonical": "Border Collie",
+          "aliases": []
+        },
+        {
+          "id": "collie",
+          "canonical": "Collie",
+          "aliases": [
+            "Rough Collie"
+          ]
+        },
+        {
+          "id": "corgi",
+          "canonical": "Corgi",
+          "aliases": [
+            "Welsh Corgi"
+          ]
+        },
+        {
+          "id": "yorkshire-terrier",
+          "canonical": "Yorkshire Terrier",
+          "aliases": [
+            "Yorkie"
+          ]
+        },
+        {
+          "id": "pomeranian",
+          "canonical": "Pomeranian",
+          "aliases": []
+        },
+        {
+          "id": "dalmatian",
+          "canonical": "Dalmatian",
+          "aliases": []
+        },
+        {
+          "id": "greyhound",
+          "canonical": "Greyhound",
+          "aliases": []
+        },
+        {
+          "id": "whippet",
+          "canonical": "Whippet",
+          "aliases": []
+        },
+        {
+          "id": "saint-bernard",
+          "canonical": "Saint Bernard",
+          "aliases": [
+            "St Bernard"
+          ]
+        },
+        {
+          "id": "bernese-mountain-dog",
+          "canonical": "Bernese Mountain Dog",
+          "aliases": []
+        },
+        {
+          "id": "cocker-spaniel",
+          "canonical": "Cocker Spaniel",
+          "aliases": []
+        },
+        {
+          "id": "springer-spaniel",
+          "canonical": "Springer Spaniel",
+          "aliases": []
+        },
+        {
+          "id": "cavalier-king-charles-spaniel",
+          "canonical": "Cavalier King Charles Spaniel",
+          "aliases": [
+            "Cavalier"
+          ]
+        },
+        {
+          "id": "basset-hound",
+          "canonical": "Basset Hound",
+          "aliases": []
+        },
+        {
+          "id": "bloodhound",
+          "canonical": "Bloodhound",
+          "aliases": []
+        },
+        {
+          "id": "akita",
+          "canonical": "Akita",
+          "aliases": []
+        },
+        {
+          "id": "shiba-inu",
+          "canonical": "Shiba Inu",
+          "aliases": [
+            "Shiba"
+          ]
+        },
+        {
+          "id": "chow-chow",
+          "canonical": "Chow Chow",
+          "aliases": []
+        },
+        {
+          "id": "shar-pei",
+          "canonical": "Shar Pei",
+          "aliases": []
+        },
+        {
+          "id": "maltese",
+          "canonical": "Maltese",
+          "aliases": []
+        },
+        {
+          "id": "bichon-frise",
+          "canonical": "Bichon Frise",
+          "aliases": []
+        },
+        {
+          "id": "schnauzer",
+          "canonical": "Schnauzer",
+          "aliases": []
+        },
+        {
+          "id": "pit-bull",
+          "canonical": "Pit Bull",
+          "aliases": [
+            "American Pit Bull Terrier"
+          ]
+        },
+        {
+          "id": "staffordshire-bull-terrier",
+          "canonical": "Staffordshire Bull Terrier",
+          "aliases": [
+            "Staffy"
+          ]
+        },
+        {
+          "id": "jack-russell-terrier",
+          "canonical": "Jack Russell Terrier",
+          "aliases": [
+            "Jack Russell"
+          ]
+        },
+        {
+          "id": "bull-terrier",
+          "canonical": "Bull Terrier",
+          "aliases": []
+        },
+        {
+          "id": "west-highland-terrier",
+          "canonical": "West Highland Terrier",
+          "aliases": [
+            "Westie"
+          ]
+        },
+        {
+          "id": "scottish-terrier",
+          "canonical": "Scottish Terrier",
+          "aliases": [
+            "Scottie"
+          ]
+        },
+        {
+          "id": "airedale-terrier",
+          "canonical": "Airedale Terrier",
+          "aliases": []
+        },
+        {
+          "id": "newfoundland",
+          "canonical": "Newfoundland",
+          "aliases": []
+        },
+        {
+          "id": "mastiff",
+          "canonical": "Mastiff",
+          "aliases": []
+        },
+        {
+          "id": "weimaraner",
+          "canonical": "Weimaraner",
+          "aliases": []
+        },
+        {
+          "id": "vizsla",
+          "canonical": "Vizsla",
+          "aliases": []
+        },
+        {
+          "id": "pointer",
+          "canonical": "Pointer",
+          "aliases": []
+        },
+        {
+          "id": "setter",
+          "canonical": "Setter",
+          "aliases": [
+            "Irish Setter"
+          ]
+        },
+        {
+          "id": "afghan-hound",
+          "canonical": "Afghan Hound",
+          "aliases": []
+        },
+        {
+          "id": "irish-wolfhound",
+          "canonical": "Irish Wolfhound",
+          "aliases": []
+        },
+        {
+          "id": "samoyed",
+          "canonical": "Samoyed",
+          "aliases": []
+        },
+        {
+          "id": "alaskan-malamute",
+          "canonical": "Alaskan Malamute",
+          "aliases": [
+            "Malamute"
+          ]
+        },
+        {
+          "id": "australian-shepherd",
+          "canonical": "Australian Shepherd",
+          "aliases": [
+            "Aussie"
+          ]
+        },
+        {
+          "id": "basenji",
+          "canonical": "Basenji",
+          "aliases": []
+        },
+        {
+          "id": "papillon",
+          "canonical": "Papillon",
+          "aliases": []
+        },
+        {
+          "id": "lhasa-apso",
+          "canonical": "Lhasa Apso",
+          "aliases": []
+        },
+        {
+          "id": "pekingese",
+          "canonical": "Pekingese",
+          "aliases": []
+        },
+        {
+          "id": "borzoi",
+          "canonical": "Borzoi",
+          "aliases": []
+        },
+        {
+          "id": "saluki",
+          "canonical": "Saluki",
+          "aliases": []
+        },
+        {
+          "id": "rhodesian-ridgeback",
+          "canonical": "Rhodesian Ridgeback",
+          "aliases": []
+        },
+        {
+          "id": "shetland-sheepdog",
+          "canonical": "Shetland Sheepdog",
+          "aliases": [
+            "Sheltie"
+          ]
+        },
+        {
+          "id": "old-english-sheepdog",
+          "canonical": "Old English Sheepdog",
+          "aliases": []
+        },
+        {
+          "id": "labradoodle",
+          "canonical": "Labradoodle",
+          "aliases": []
+        },
+        {
+          "id": "cockapoo",
+          "canonical": "Cockapoo",
+          "aliases": []
+        },
+        {
+          "id": "havanese",
+          "canonical": "Havanese",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q015",
+      "prompt": "Name a polygon (a flat shape with straight sides).",
+      "tags": [
+        "genre:science-math",
+        "category:math"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "triangle",
+          "canonical": "Triangle",
+          "aliases": []
+        },
+        {
+          "id": "square",
+          "canonical": "Square",
+          "aliases": []
+        },
+        {
+          "id": "rectangle",
+          "canonical": "Rectangle",
+          "aliases": []
+        },
+        {
+          "id": "rhombus",
+          "canonical": "Rhombus",
+          "aliases": [
+            "Diamond"
+          ]
+        },
+        {
+          "id": "parallelogram",
+          "canonical": "Parallelogram",
+          "aliases": []
+        },
+        {
+          "id": "trapezoid",
+          "canonical": "Trapezoid",
+          "aliases": [
+            "Trapezium"
+          ]
+        },
+        {
+          "id": "kite",
+          "canonical": "Kite",
+          "aliases": []
+        },
+        {
+          "id": "quadrilateral",
+          "canonical": "Quadrilateral",
+          "aliases": []
+        },
+        {
+          "id": "pentagon",
+          "canonical": "Pentagon",
+          "aliases": []
+        },
+        {
+          "id": "hexagon",
+          "canonical": "Hexagon",
+          "aliases": []
+        },
+        {
+          "id": "heptagon",
+          "canonical": "Heptagon",
+          "aliases": [
+            "Septagon"
+          ]
+        },
+        {
+          "id": "octagon",
+          "canonical": "Octagon",
+          "aliases": []
+        },
+        {
+          "id": "nonagon",
+          "canonical": "Nonagon",
+          "aliases": [
+            "Enneagon"
+          ]
+        },
+        {
+          "id": "decagon",
+          "canonical": "Decagon",
+          "aliases": []
+        },
+        {
+          "id": "hendecagon",
+          "canonical": "Hendecagon",
+          "aliases": [
+            "Undecagon"
+          ]
+        },
+        {
+          "id": "dodecagon",
+          "canonical": "Dodecagon",
+          "aliases": []
+        },
+        {
+          "id": "icosagon",
+          "canonical": "Icosagon",
+          "aliases": []
+        },
+        {
+          "id": "pentagram",
+          "canonical": "Pentagram",
+          "aliases": []
+        },
+        {
+          "id": "hexagram",
+          "canonical": "Hexagram",
+          "aliases": []
+        },
+        {
+          "id": "star-polygon",
+          "canonical": "Star polygon",
+          "aliases": []
+        },
+        {
+          "id": "chiliagon",
+          "canonical": "Chiliagon",
+          "aliases": []
+        },
+        {
+          "id": "myriagon",
+          "canonical": "Myriagon",
+          "aliases": []
+        },
+        {
+          "id": "megagon",
+          "canonical": "Megagon",
+          "aliases": []
+        },
+        {
+          "id": "tridecagon",
+          "canonical": "Tridecagon",
+          "aliases": []
+        },
+        {
+          "id": "tetradecagon",
+          "canonical": "Tetradecagon",
+          "aliases": []
+        },
+        {
+          "id": "pentadecagon",
+          "canonical": "Pentadecagon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q019",
+      "prompt": "Name a mammal that lives in the ocean.",
+      "tags": [
+        "genre:science-math",
+        "category:nature"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "whale",
+          "canonical": "Whale",
+          "aliases": []
+        },
+        {
+          "id": "blue-whale",
+          "canonical": "Blue whale",
+          "aliases": []
+        },
+        {
+          "id": "humpback-whale",
+          "canonical": "Humpback whale",
+          "aliases": []
+        },
+        {
+          "id": "sperm-whale",
+          "canonical": "Sperm whale",
+          "aliases": []
+        },
+        {
+          "id": "orca",
+          "canonical": "Orca",
+          "aliases": [
+            "Killer whale"
+          ]
+        },
+        {
+          "id": "beluga",
+          "canonical": "Beluga",
+          "aliases": []
+        },
+        {
+          "id": "narwhal",
+          "canonical": "Narwhal",
+          "aliases": []
+        },
+        {
+          "id": "dolphin",
+          "canonical": "Dolphin",
+          "aliases": []
+        },
+        {
+          "id": "bottlenose-dolphin",
+          "canonical": "Bottlenose dolphin",
+          "aliases": []
+        },
+        {
+          "id": "porpoise",
+          "canonical": "Porpoise",
+          "aliases": []
+        },
+        {
+          "id": "seal",
+          "canonical": "Seal",
+          "aliases": []
+        },
+        {
+          "id": "sea-lion",
+          "canonical": "Sea lion",
+          "aliases": []
+        },
+        {
+          "id": "walrus",
+          "canonical": "Walrus",
+          "aliases": []
+        },
+        {
+          "id": "manatee",
+          "canonical": "Manatee",
+          "aliases": [
+            "Sea cow"
+          ]
+        },
+        {
+          "id": "dugong",
+          "canonical": "Dugong",
+          "aliases": []
+        },
+        {
+          "id": "sea-otter",
+          "canonical": "Sea otter",
+          "aliases": [
+            "Otter"
+          ]
+        },
+        {
+          "id": "polar-bear",
+          "canonical": "Polar bear",
+          "aliases": []
+        },
+        {
+          "id": "fur-seal",
+          "canonical": "Fur seal",
+          "aliases": []
+        },
+        {
+          "id": "elephant-seal",
+          "canonical": "Elephant seal",
+          "aliases": []
+        },
+        {
+          "id": "leopard-seal",
+          "canonical": "Leopard seal",
+          "aliases": []
+        },
+        {
+          "id": "gray-whale",
+          "canonical": "Gray whale",
+          "aliases": [
+            "Grey whale"
+          ]
+        },
+        {
+          "id": "minke-whale",
+          "canonical": "Minke whale",
+          "aliases": []
+        },
+        {
+          "id": "fin-whale",
+          "canonical": "Fin whale",
+          "aliases": []
+        },
+        {
+          "id": "right-whale",
+          "canonical": "Right whale",
+          "aliases": []
+        },
+        {
+          "id": "bowhead-whale",
+          "canonical": "Bowhead whale",
+          "aliases": []
+        },
+        {
+          "id": "pilot-whale",
+          "canonical": "Pilot whale",
+          "aliases": []
+        },
+        {
+          "id": "vaquita",
+          "canonical": "Vaquita",
+          "aliases": []
+        },
+        {
+          "id": "monk-seal",
+          "canonical": "Monk seal",
+          "aliases": []
+        },
+        {
+          "id": "harbor-seal",
+          "canonical": "Harbor seal",
+          "aliases": [
+            "Harbour seal"
+          ]
+        }
+      ]
+    }
+  ]
+}

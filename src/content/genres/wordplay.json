@@ -1,0 +1,522 @@
+{
+  "genre": "wordplay",
+  "questions": [
+    {
+      "id": "q004",
+      "prompt": "Name a letter of the Greek alphabet.",
+      "tags": [
+        "genre:wordplay",
+        "category:language"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "alpha",
+          "canonical": "Alpha",
+          "aliases": []
+        },
+        {
+          "id": "beta",
+          "canonical": "Beta",
+          "aliases": []
+        },
+        {
+          "id": "gamma",
+          "canonical": "Gamma",
+          "aliases": []
+        },
+        {
+          "id": "delta",
+          "canonical": "Delta",
+          "aliases": []
+        },
+        {
+          "id": "epsilon",
+          "canonical": "Epsilon",
+          "aliases": []
+        },
+        {
+          "id": "zeta",
+          "canonical": "Zeta",
+          "aliases": []
+        },
+        {
+          "id": "eta",
+          "canonical": "Eta",
+          "aliases": []
+        },
+        {
+          "id": "theta",
+          "canonical": "Theta",
+          "aliases": []
+        },
+        {
+          "id": "iota",
+          "canonical": "Iota",
+          "aliases": []
+        },
+        {
+          "id": "kappa",
+          "canonical": "Kappa",
+          "aliases": []
+        },
+        {
+          "id": "lambda",
+          "canonical": "Lambda",
+          "aliases": []
+        },
+        {
+          "id": "mu",
+          "canonical": "Mu",
+          "aliases": []
+        },
+        {
+          "id": "nu",
+          "canonical": "Nu",
+          "aliases": []
+        },
+        {
+          "id": "xi",
+          "canonical": "Xi",
+          "aliases": []
+        },
+        {
+          "id": "omicron",
+          "canonical": "Omicron",
+          "aliases": []
+        },
+        {
+          "id": "pi",
+          "canonical": "Pi",
+          "aliases": []
+        },
+        {
+          "id": "rho",
+          "canonical": "Rho",
+          "aliases": []
+        },
+        {
+          "id": "sigma",
+          "canonical": "Sigma",
+          "aliases": []
+        },
+        {
+          "id": "tau",
+          "canonical": "Tau",
+          "aliases": []
+        },
+        {
+          "id": "upsilon",
+          "canonical": "Upsilon",
+          "aliases": []
+        },
+        {
+          "id": "phi",
+          "canonical": "Phi",
+          "aliases": []
+        },
+        {
+          "id": "chi",
+          "canonical": "Chi",
+          "aliases": []
+        },
+        {
+          "id": "psi",
+          "canonical": "Psi",
+          "aliases": []
+        },
+        {
+          "id": "omega",
+          "canonical": "Omega",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "prompt": "Name a part of the human body with exactly three letters.",
+      "tags": [
+        "genre:wordplay",
+        "category:general"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "arm",
+          "canonical": "Arm",
+          "aliases": []
+        },
+        {
+          "id": "leg",
+          "canonical": "Leg",
+          "aliases": []
+        },
+        {
+          "id": "ear",
+          "canonical": "Ear",
+          "aliases": []
+        },
+        {
+          "id": "eye",
+          "canonical": "Eye",
+          "aliases": []
+        },
+        {
+          "id": "hip",
+          "canonical": "Hip",
+          "aliases": []
+        },
+        {
+          "id": "lip",
+          "canonical": "Lip",
+          "aliases": []
+        },
+        {
+          "id": "toe",
+          "canonical": "Toe",
+          "aliases": []
+        },
+        {
+          "id": "rib",
+          "canonical": "Rib",
+          "aliases": []
+        },
+        {
+          "id": "jaw",
+          "canonical": "Jaw",
+          "aliases": []
+        },
+        {
+          "id": "gum",
+          "canonical": "Gum",
+          "aliases": []
+        },
+        {
+          "id": "lid",
+          "canonical": "Lid",
+          "aliases": [
+            "Eyelid"
+          ]
+        },
+        {
+          "id": "shin",
+          "canonical": "Shin",
+          "aliases": []
+        },
+        {
+          "id": "gut",
+          "canonical": "Gut",
+          "aliases": []
+        },
+        {
+          "id": "sac",
+          "canonical": "Sac",
+          "aliases": []
+        },
+        {
+          "id": "abs",
+          "canonical": "Abs",
+          "aliases": []
+        },
+        {
+          "id": "bum",
+          "canonical": "Bum",
+          "aliases": []
+        },
+        {
+          "id": "fat",
+          "canonical": "Fat",
+          "aliases": []
+        },
+        {
+          "id": "lap",
+          "canonical": "Lap",
+          "aliases": []
+        },
+        {
+          "id": "pec",
+          "canonical": "Pec",
+          "aliases": []
+        },
+        {
+          "id": "pit",
+          "canonical": "Pit",
+          "aliases": [
+            "Armpit"
+          ]
+        },
+        {
+          "id": "nod",
+          "canonical": "Nod",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q017",
+      "prompt": "Name a word that rhymes with “cat”.",
+      "tags": [
+        "genre:wordplay",
+        "category:language"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "bat",
+          "canonical": "Bat",
+          "aliases": []
+        },
+        {
+          "id": "hat",
+          "canonical": "Hat",
+          "aliases": []
+        },
+        {
+          "id": "mat",
+          "canonical": "Mat",
+          "aliases": []
+        },
+        {
+          "id": "rat",
+          "canonical": "Rat",
+          "aliases": []
+        },
+        {
+          "id": "sat",
+          "canonical": "Sat",
+          "aliases": []
+        },
+        {
+          "id": "fat",
+          "canonical": "Fat",
+          "aliases": []
+        },
+        {
+          "id": "pat",
+          "canonical": "Pat",
+          "aliases": []
+        },
+        {
+          "id": "vat",
+          "canonical": "Vat",
+          "aliases": []
+        },
+        {
+          "id": "chat",
+          "canonical": "Chat",
+          "aliases": []
+        },
+        {
+          "id": "flat",
+          "canonical": "Flat",
+          "aliases": []
+        },
+        {
+          "id": "that",
+          "canonical": "That",
+          "aliases": []
+        },
+        {
+          "id": "brat",
+          "canonical": "Brat",
+          "aliases": []
+        },
+        {
+          "id": "spat",
+          "canonical": "Spat",
+          "aliases": []
+        },
+        {
+          "id": "gnat",
+          "canonical": "Gnat",
+          "aliases": []
+        },
+        {
+          "id": "slat",
+          "canonical": "Slat",
+          "aliases": []
+        },
+        {
+          "id": "splat",
+          "canonical": "Splat",
+          "aliases": []
+        },
+        {
+          "id": "scat",
+          "canonical": "Scat",
+          "aliases": []
+        },
+        {
+          "id": "drat",
+          "canonical": "Drat",
+          "aliases": []
+        },
+        {
+          "id": "tat",
+          "canonical": "Tat",
+          "aliases": []
+        },
+        {
+          "id": "nat",
+          "canonical": "Nat",
+          "aliases": []
+        },
+        {
+          "id": "combat",
+          "canonical": "Combat",
+          "aliases": []
+        },
+        {
+          "id": "acrobat",
+          "canonical": "Acrobat",
+          "aliases": []
+        },
+        {
+          "id": "diplomat",
+          "canonical": "Diplomat",
+          "aliases": []
+        },
+        {
+          "id": "thermostat",
+          "canonical": "Thermostat",
+          "aliases": []
+        },
+        {
+          "id": "format",
+          "canonical": "Format",
+          "aliases": []
+        },
+        {
+          "id": "habitat",
+          "canonical": "Habitat",
+          "aliases": []
+        },
+        {
+          "id": "doormat",
+          "canonical": "Doormat",
+          "aliases": []
+        },
+        {
+          "id": "wombat",
+          "canonical": "Wombat",
+          "aliases": []
+        },
+        {
+          "id": "democrat",
+          "canonical": "Democrat",
+          "aliases": []
+        },
+        {
+          "id": "bureaucrat",
+          "canonical": "Bureaucrat",
+          "aliases": []
+        },
+        {
+          "id": "aristocrat",
+          "canonical": "Aristocrat",
+          "aliases": []
+        },
+        {
+          "id": "autocrat",
+          "canonical": "Autocrat",
+          "aliases": []
+        },
+        {
+          "id": "copycat",
+          "canonical": "Copycat",
+          "aliases": []
+        },
+        {
+          "id": "laundromat",
+          "canonical": "Laundromat",
+          "aliases": []
+        },
+        {
+          "id": "chitchat",
+          "canonical": "Chitchat",
+          "aliases": []
+        },
+        {
+          "id": "caveat",
+          "canonical": "Caveat",
+          "aliases": []
+        },
+        {
+          "id": "cravat",
+          "canonical": "Cravat",
+          "aliases": []
+        },
+        {
+          "id": "begat",
+          "canonical": "Begat",
+          "aliases": []
+        },
+        {
+          "id": "hazmat",
+          "canonical": "Hazmat",
+          "aliases": []
+        },
+        {
+          "id": "fiat",
+          "canonical": "Fiat",
+          "aliases": []
+        },
+        {
+          "id": "tomcat",
+          "canonical": "Tomcat",
+          "aliases": []
+        },
+        {
+          "id": "bobcat",
+          "canonical": "Bobcat",
+          "aliases": []
+        },
+        {
+          "id": "muskrat",
+          "canonical": "Muskrat",
+          "aliases": []
+        },
+        {
+          "id": "nonfat",
+          "canonical": "Nonfat",
+          "aliases": []
+        },
+        {
+          "id": "ziggurat",
+          "canonical": "Ziggurat",
+          "aliases": []
+        },
+        {
+          "id": "stat",
+          "canonical": "Stat",
+          "aliases": []
+        },
+        {
+          "id": "pussycat",
+          "canonical": "Pussycat",
+          "aliases": []
+        },
+        {
+          "id": "polecat",
+          "canonical": "Polecat",
+          "aliases": []
+        },
+        {
+          "id": "wildcat",
+          "canonical": "Wildcat",
+          "aliases": []
+        },
+        {
+          "id": "hellcat",
+          "canonical": "Hellcat",
+          "aliases": []
+        },
+        {
+          "id": "fatcat",
+          "canonical": "Fatcat",
+          "aliases": []
+        }
+      ]
+    }
+  ]
+}

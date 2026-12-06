@@ -31,7 +31,8 @@ create table if not exists public.answer_counts (
 create or replace function public.bump_answer_count() returns trigger
 language plpgsql security definer set search_path = public as $$
 begin
-  if new.answer_id is not null then
+  -- Party answers are kept for review but never count toward rarity.
+  if new.answer_id is not null and new.mode in ('solo', 'daily') then
     insert into public.answer_counts (question_id, answer_id, count)
     values (new.question_id, new.answer_id, 1)
     on conflict (question_id, answer_id) do update set count = answer_counts.count + 1;
@@ -57,7 +58,9 @@ language sql stable security definer set search_path = public as $$
   where question_id = p_question_id;
 $$;
 
--- Store one answer. A player can answer each question once per day per mode.
+-- Store one answer. A player's valid answer counts once per question per day
+-- per mode; invalid attempts are always stored (for review) and never block
+-- a later valid answer. In party mode each distinct answer is stored once.
 create or replace function public.submit_answer(
   p_player_id uuid,
   p_question_id text,
@@ -67,14 +70,16 @@ create or replace function public.submit_answer(
 ) returns void
 language plpgsql security definer set search_path = public as $$
 begin
-  if exists (
+  if nullif(p_answer_id, '') is not null and exists (
     select 1 from public.answers
     where player_id = p_player_id
       and question_id = p_question_id
       and mode = p_mode
       and play_date = (now() at time zone 'utc')::date
+      and answer_id is not null
+      and (p_mode <> 'party' or answer_id = p_answer_id)
   ) then
-    return;  -- already answered today: ignore quietly
+    return;  -- already counted today: ignore quietly
   end if;
 
   insert into public.answers (player_id, question_id, answer_id, raw, mode)

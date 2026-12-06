@@ -6,17 +6,28 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { allSpecs } from './specs';
 import { parseAnswer, type CacheFile, type CachedAnswer, type QuestionSpec } from './spec';
 
-const UA = 'ZillionTriviaQuestionBuilder/1.0 (private trivia game; contact via GitHub repo)';
+const UA = 'ZillionTriviaQuestionBuilder/1.0 (private trivia game; https://github.com/qz-kaiz/zillion)';
 const CACHE = 'scripts/questions/cache';
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/** Minimum gap between requests to one host, to stay under rate limits. */
+const GAP_MS: Record<string, number> = { 'en.wikipedia.org': 1200, 'query.wikidata.org': 2000, 'api.datamuse.com': 120 };
+const lastCall = new Map<string, number>();
+
 async function getJson(url: string, init: RequestInit = {}): Promise<unknown> {
+  const host = new URL(url).host;
   for (let attempt = 1; ; attempt++) {
+    const wait = (lastCall.get(host) ?? 0) + (GAP_MS[host] ?? 200) - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastCall.set(host, Date.now());
     const res = await fetch(url, { ...init, headers: { 'User-Agent': UA, Accept: 'application/json', ...init.headers } });
     if (res.ok) return res.json();
-    if (attempt >= 4 || (res.status < 500 && res.status !== 429)) {
+    if (attempt >= 7 || (res.status < 500 && res.status !== 429)) {
       throw new Error(`${res.status} ${res.statusText} for ${url.slice(0, 200)}`);
     }
-    await new Promise((r) => setTimeout(r, 1500 * attempt));
+    const retryAfter = Number(res.headers.get('retry-after'));
+    await sleep(Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : 5000 * attempt);
   }
 }
 
@@ -166,7 +177,9 @@ async function main() {
       console.error(`${spec.id}: FAILED ${(err as Error).message}`);
     }
   }
-  if (failed) process.exitCode = 1;
+  // Keep what worked: the build skips questions without a cache file.
+  if (failed) console.error(`${failed} questions failed; rerun the action to retry them`);
+  if (failed > allSpecs.length / 2) process.exitCode = 1;
 }
 
 if (process.argv[1]?.includes('fetch')) void main();

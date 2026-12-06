@@ -134,7 +134,7 @@ export const entertainment: QuestionSpec[] = [
   {
     id: 'entertainment-best-picture', genre: g, prompt: 'Name a movie that won the Oscar for Best Picture.', popularity: 'pageviews',
     wikidata: `SELECT ?item ?itemLabel ?article WHERE {
-      ?item p:P166 ?award. ?award ps:P166 wd:Q102427.
+      ?item p:P166 ?award. ?award ps:P166 wd:Q102427. ?item wdt:P31 wd:Q11424.
       OPTIONAL { ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>. }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }`,
   },

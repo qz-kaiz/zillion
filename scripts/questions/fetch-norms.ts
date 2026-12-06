@@ -44,5 +44,19 @@ async function walk(url: string, depth = 0): Promise<void> {
   }
 }
 
+/** Walks a project's own files, then its components (the data may live in either). */
+async function walkNode(id: string, depth = 0): Promise<void> {
+  console.log(`node ${id}`);
+  await walk(`https://api.osf.io/v2/nodes/${id}/files/osfstorage/`);
+  if (depth >= 2) return;
+  const res = await fetch(`https://api.osf.io/v2/nodes/${id}/children/`, { headers: { 'User-Agent': UA } });
+  if (!res.ok) return;
+  const body = (await res.json()) as { data: { id: string; attributes: { title: string } }[] };
+  for (const child of body.data) {
+    console.log(`component ${child.id}: ${child.attributes.title}`);
+    await walkNode(child.id, depth + 1);
+  }
+}
+
 mkdirSync(OUT, { recursive: true });
-await walk('https://api.osf.io/v2/nodes/jgcu6/files/osfstorage/');
+await walkNode('jgcu6');

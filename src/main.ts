@@ -1,4 +1,16 @@
-// Entry point: wires core logic, services and UI together.
-// UI arrives in step 3; for now this just proves the build works.
-const app = document.querySelector<HTMLDivElement>('#app');
-if (app) app.textContent = 'Zillion';
+// Composition root: the only place that knows which concrete pieces are used.
+import { questionBank } from './content';
+import { pickQuestions } from './core/round';
+import { createGameSession } from './core/session';
+import { createFakeRarityProvider } from './services/fakeRarity';
+import { mountApp } from './ui/app';
+import './ui/styles.css';
+
+const questions = questionBank.questions;
+const rarity = createFakeRarityProvider(questions);
+const player = { id: 'local', displayName: 'You' };
+
+const root = document.querySelector<HTMLElement>('#app')!;
+mountApp(root, () =>
+  createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity }),
+);

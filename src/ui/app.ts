@@ -1,18 +1,25 @@
-// Screen flow: start → question → reveal → … → end.
-// The UI only reads and drives a GameSession; it never touches scoring,
-// matching or data sources directly.
+// Screen flow: start → question → launch → reveal → … → results.
+// The UI only reads and drives a GameSession; it never touches scoring
+// rules, matching or data sources directly.
 
 import type { Answer, Question } from '../core/model';
+import { DESTINATIONS, destinationFor, destinationIndex } from '../core/scoring';
 import type { GameSession } from '../core/session';
-import { rarityTier } from '../core/scoring';
 import { h } from './dom';
-import { oddsText, percentText, TIER_LABEL } from './format';
+import { oddsText, percentText } from './format';
+import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
+import { SpaceScene } from './space/scene';
 
 export type SessionFactory = () => GameSession;
 
 const TICK_MS = 100;
 
 export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
+  const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
+  const layer = h('div', { class: 'layer' });
+  root.replaceChildren(canvas, layer);
+  const scene = new SpaceScene(canvas);
+
   let session: GameSession = newSession();
   let timer: number | undefined;
 
@@ -23,39 +30,57 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
 
   const show = (screen: HTMLElement) => {
     stopTimer();
-    root.replaceChildren(screen);
-    screen.querySelector<HTMLElement>('[autofocus]')?.focus();
+    layer.replaceChildren(screen);
+    screen.querySelector<HTMLElement>('[autofocus]')?.focus({ preventScroll: true });
   };
+
+  const planetImg = (id: BodyId, r = 10, cls = 'planet-icon') =>
+    h('img', { class: cls, src: bodyDataUrl(id, r), alt: '' });
 
   // ---------- Start ----------
   function startScreen(): HTMLElement {
+    scene.setDrift();
     const go = () => {
       session.start();
       questionScreen();
     };
+    const orbit = h(
+      'div',
+      { class: 'orbit-strip', 'aria-hidden': 'true' },
+      ...DESTINATIONS.map((d) => planetImg(d.id, 7)),
+    );
     return h(
       'main',
       { class: 'screen start' },
       h(
         'div',
-        { class: 'start-card' },
-        h('p', { class: 'eyebrow' }, 'Today’s round'),
-        h('h1', { class: 'logo' }, 'Zillion'),
-        h('p', { class: 'tagline' }, 'Give the answer nobody else thinks of.'),
+        { class: 'panel start-card' },
+        h('p', { class: 'eyebrow' }, 'Mission briefing'),
+        h('h1', { class: 'logo' }, 'ZILLION'),
+        h('p', { class: 'tagline' }, 'Give the answer nobody else thinks of. The rarer it is, the farther you fly.'),
+        orbit,
         h(
-          'ol',
-          { class: 'rules' },
-          h('li', {}, h('b', {}, '7 questions,'), ' 25 seconds each.'),
-          h('li', {}, h('b', {}, 'Any valid answer counts.'), ' Typos are forgiven.'),
-          h('li', {}, h('b', {}, 'The rarer it is,'), ' the more it pays.'),
+          'div',
+          { class: 'scale' },
+          h('span', {}, 'Common'),
+          h('span', { class: 'scale-line' }),
+          h('span', {}, 'One in a zillion'),
         ),
-        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Start round'),
+        h(
+          'ul',
+          { class: 'rules' },
+          h('li', {}, '7 questions, 25 seconds each'),
+          h('li', {}, 'Any valid answer launches. Typos are forgiven.'),
+          h('li', {}, 'Common answers reach the Moon. Rare ones reach Pluto.'),
+        ),
+        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Launch mission'),
       ),
     );
   }
 
   // ---------- Question ----------
   function questionScreen(): void {
+    scene.setPad();
     const q = session.currentQuestion()!;
     const index = session.round.currentIndex;
     const limitMs = q.timeLimitSec * 1000;
@@ -72,8 +97,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
       'aria-label': 'Your answer',
       autofocus: true,
     });
-    const submitBtn = h('button', { class: 'btn btn-primary', type: 'submit' }, 'Lock in');
-    const secs = h('span', { class: 'timer-secs', 'aria-live': 'off' }, String(q.timeLimitSec));
+    const submitBtn = h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch');
+    const secs = h('span', { class: 'timer-secs' }, String(q.timeLimitSec));
     const bar = h('div', { class: 'timer-fill' });
 
     let done = false;
@@ -83,7 +108,9 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
       stopTimer();
       input.disabled = true;
       submitBtn.disabled = true;
+      input.blur();
       const answer = raw === null ? await session.timeout() : await session.submit(raw);
+      await launchSequence(answer);
       revealScreen(q, answer);
     };
 
@@ -108,11 +135,12 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
         hud(index),
         h(
           'section',
-          { class: 'prompt-card', 'aria-live': 'polite' },
+          { class: 'panel prompt-card', 'aria-live': 'polite' },
           h('p', { class: 'eyebrow' }, `Question ${index + 1} of ${session.round.questionIds.length}`),
           h('h2', { class: 'prompt' }, q.prompt),
-          h('p', { class: 'hint' }, 'Rarer answers score more'),
+          h('p', { class: 'hint' }, 'Rarer answers fly farther'),
         ),
+        h('div', { class: 'spacer' }),
         form,
       ),
     );
@@ -128,9 +156,35 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
     timer = window.setInterval(tick, TICK_MS);
   }
 
-  // ---------- Reveal (after each answer) ----------
+  // ---------- Launch ----------
+  async function launchSequence(answer: Answer): Promise<void> {
+    const dest = destinationIndex(answer.share);
+    const label = h('p', { class: 'ticker-main' }, dest < 0 ? 'Ignition…' : 'Liftoff!');
+    const sub = h('p', { class: 'ticker-sub' }, 'Tap to skip');
+    show(
+      h(
+        'main',
+        { class: 'screen launching', onclick: () => scene.skip() },
+        hud(session.round.currentIndex, true),
+        h('div', { class: 'ticker' }, label, sub),
+      ),
+    );
+    await scene.launch({
+      destination: dest,
+      onPass: (id) => {
+        const d = DESTINATIONS.find((x) => x.id === id)!;
+        label.textContent = `Passing ${d.name}`;
+        label.style.color = BODY_COLOR[id];
+        label.classList.remove('pop');
+        void label.offsetWidth;
+        label.classList.add('pop');
+      },
+    });
+  }
+
+  // ---------- Reveal ----------
   function revealScreen(q: Question, answer: Answer): void {
-    const tier = rarityTier(answer.share);
+    const dest = destinationFor(answer.share);
     const odds = oddsText(answer.share);
     const matched = q.validAnswers.find((a) => a.id === answer.matchedAnswerId);
     const isLast = session.round.status === 'finished';
@@ -147,44 +201,49 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
     const popular = h('ul', { class: 'popular' });
     void session.topAnswers(q.id, 3).then((top) => {
       popular.replaceChildren(
-        ...top.map((t) =>
-          h(
+        ...top.map((t) => {
+          const td = destinationFor(t.share)!;
+          return h(
             'li',
             { class: t.answerId === answer.matchedAnswerId ? 'mine' : '' },
-            h('span', {}, t.canonical),
+            planetImg(td.id, 5, 'planet-dot'),
+            h('span', { class: 'name' }, t.canonical),
             h('span', { class: 'pct' }, percentText(t.share)),
-          ),
-        ),
+          );
+        }),
       );
     });
+
+    const title = dest
+      ? h('p', { class: 'landed', style: `--body:${BODY_COLOR[dest.id]}` }, 'Landed on ', h('b', {}, dest.name))
+      : h('p', { class: 'landed failed' }, blank ? 'Out of time' : 'Failed to launch');
+
+    let detail: string;
+    if (dest) detail = odds === 'Nobody else' ? 'Nobody else said this' : `${odds} players said this`;
+    else detail = blank ? 'No answer given' : 'Not a valid answer';
+    const counted =
+      matched && matched.canonical.toLowerCase() !== answer.raw.trim().toLowerCase()
+        ? `Counted as ${matched.canonical} · `
+        : '';
 
     show(
       h(
         'main',
         { class: 'screen reveal' },
         hud(session.round.currentIndex, true),
+        h('div', { class: 'spacer' }),
         h(
           'section',
-          { class: `ticket tier-${tier}` },
-          h('p', { class: 'eyebrow' }, q.prompt),
-          h('p', { class: 'your-answer' }, blank ? 'Time’s up' : `“${answer.raw.trim()}”`),
-          matched && matched.canonical.toLowerCase() !== answer.raw.trim().toLowerCase()
-            ? h('p', { class: 'matched' }, `Counted as ${matched.canonical}`)
-            : null,
+          { class: 'panel ticket' },
+          title,
           h(
             'div',
-            { class: 'stamp', 'aria-label': TIER_LABEL[tier] },
-            h('span', { class: 'stamp-tier' }, TIER_LABEL[tier]),
-            odds ? h('span', { class: 'stamp-odds' }, odds) : null,
+            { class: 'answer-line' },
+            h('p', { class: 'your-answer' }, blank ? '—' : `“${answer.raw.trim()}”`),
+            h('p', { class: 'points' }, `+${answer.points}`),
           ),
-          h('div', { class: 'perf', 'aria-hidden': 'true' }),
-          h('p', { class: 'points' }, `+${answer.points}`, h('small', {}, ' pts')),
-          h(
-            'div',
-            { class: 'popular-wrap' },
-            h('p', { class: 'eyebrow' }, 'Most said'),
-            popular,
-          ),
+          h('p', { class: 'detail' }, counted + detail),
+          h('div', { class: 'popular-wrap' }, h('p', { class: 'eyebrow' }, 'Most said'), popular),
         ),
         h(
           'div',
@@ -192,34 +251,36 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
           h(
             'button',
             { class: 'btn btn-primary', onclick: next, autofocus: true },
-            isLast ? 'See results' : 'Next question',
+            isLast ? 'Mission report' : 'Next question',
           ),
         ),
       ),
     );
   }
 
-  // ---------- End ----------
+  // ---------- Results ----------
   function endScreen(): void {
+    scene.setDrift();
     const total = session.totalScore();
     const answers = session.round.answers;
+    const farthest = answers.reduce((m, a) => Math.max(m, destinationIndex(a.share)), -1);
+
     const rows = answers.map((a, i) => {
       const q = session.questionById(a.questionId);
-      const tier = rarityTier(a.share);
+      const d = destinationFor(a.share);
       return h(
         'li',
-        { class: `result tier-${tier}` },
-        h('span', { class: 'result-num' }, String(i + 1)),
+        { class: 'result' },
+        d ? planetImg(d.id, 12, 'result-planet') : h('span', { class: 'result-planet none' }, '×'),
         h(
           'div',
           { class: 'result-body' },
-          h('p', { class: 'result-prompt' }, q?.prompt ?? ''),
+          h('p', { class: 'result-prompt' }, `${i + 1}. ${q?.prompt ?? ''}`),
           h('p', { class: 'result-answer' }, a.raw.trim() || '—'),
           h(
             'p',
-            { class: 'result-meta' },
-            h('span', { class: 'chip' }, TIER_LABEL[tier]),
-            a.share !== null ? ` ${oddsText(a.share)}` : '',
+            { class: 'result-meta', style: d ? `color:${BODY_COLOR[d.id]}` : '' },
+            d ? `${d.name} · ${oddsText(a.share)}` : 'No launch',
           ),
         ),
         h('span', { class: 'result-pts' }, String(a.points)),
@@ -237,16 +298,24 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
         { class: 'screen end' },
         h(
           'section',
-          { class: 'total-card' },
-          h('p', { class: 'eyebrow' }, 'Final score'),
+          { class: 'panel total-card' },
+          h('p', { class: 'eyebrow' }, 'Mission report'),
           h('p', { class: 'total' }, String(total)),
-          h('p', { class: 'total-sub' }, `out of ${answers.length * 100}`),
+          h('p', { class: 'total-sub' }, `points out of ${answers.length * 100}`),
+          farthest >= 0
+            ? h(
+                'p',
+                { class: 'farthest' },
+                planetImg(DESTINATIONS[farthest]!.id, 8, 'planet-dot'),
+                ` Farthest reach: ${DESTINATIONS[farthest]!.name}`,
+              )
+            : null,
         ),
         h('ol', { class: 'results' }, ...rows),
         h(
           'div',
           { class: 'bottom-bar' },
-          h('button', { class: 'btn btn-primary', onclick: again, autofocus: true }, 'Play again'),
+          h('button', { class: 'btn btn-primary', onclick: again, autofocus: true }, 'Fly again'),
         ),
       ),
     );
@@ -257,15 +326,18 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
     const total = session.round.questionIds.length;
     const pips = Array.from({ length: total }, (_, i) => {
       const a = session.round.answers[i];
-      const state = a ? `done tier-${rarityTier(a.share)}` : i === index && !answered ? 'now' : '';
-      return h('span', { class: `pip ${state}` });
+      if (a) {
+        const d = destinationFor(a.share);
+        return h('span', { class: 'pip done', style: `--c:${d ? BODY_COLOR[d.id] : '#4a4f6b'}` });
+      }
+      return h('span', { class: `pip ${i === index && !answered ? 'now' : ''}` });
     });
     return h(
       'header',
       { class: 'hud' },
-      h('span', { class: 'hud-logo' }, 'Zillion'),
+      h('span', { class: 'hud-logo' }, 'ZILLION'),
       h('div', { class: 'pips', 'aria-label': `Question ${index + 1} of ${total}` }, ...pips),
-      h('span', { class: 'hud-score' }, String(session.totalScore()), h('small', {}, ' pts')),
+      h('span', { class: 'hud-score' }, String(session.totalScore()), h('small', {}, ' PTS')),
     );
   }
 

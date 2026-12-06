@@ -1,14 +1,3 @@
-import type { RarityTier } from '../core/scoring';
-
-export const TIER_LABEL: Record<RarityTier, string> = {
-  invalid: 'No match',
-  common: 'Common',
-  uncommon: 'Uncommon',
-  rare: 'Rare',
-  'ultra-rare': 'Ultra rare',
-  unique: 'One of a kind',
-};
-
 /** "1 in 214" style odds for a share; null for invalid. */
 export function oddsText(share: number | null): string | null {
   if (share === null) return null;

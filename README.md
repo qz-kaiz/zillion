@@ -1,0 +1,33 @@
+# Zillion
+
+A browser-based trivia game where the **rarest valid answer wins**. Each round has 7 open-ended
+questions with about 25 seconds each. Type any valid answer, and the fewer other players who gave
+the same one, the more points you score.
+
+## Develop
+
+```sh
+npm install
+npm run dev        # local dev server
+npm test           # unit tests (Vitest)
+npm run build      # type-check + production build
+```
+
+## Layout
+
+```
+src/
+  core/       pure game logic: model, normalize, match, scoring, round (no DOM, no network)
+  services/   adapters to the outside world, e.g. RarityProvider (fake now, Supabase in Phase 2)
+  ui/         screens and components; talks to core and services only through main.ts
+  content/    questions.json (question bank with valid answers and aliases)
+  main.ts     composition root
+tests/        Vitest unit tests
+```
+
+## Roadmap
+
+1. Single-player round with local fake rarity data
+2. Real backend (Supabase) storing answer counts and computing rarity
+3. Daily mode: same 7 questions for everyone, one play per day
+4. Party mode: rooms, shared timer, up to ~10 players

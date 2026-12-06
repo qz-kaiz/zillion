@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { questionBank } from '../src/content';
+import type { Question } from '../src/core/model';
+import legacy from './fixtures/legacyQuestions.json';
+
+// Fixed questions from the first bank, so these tests don't change with content.
+const questionBank = legacy as { questions: Question[] };
 import { createFakeRarityProvider, fakeStatsFor } from '../src/services/fakeRarity';
 import { shareOf } from '../src/core/scoring';
 

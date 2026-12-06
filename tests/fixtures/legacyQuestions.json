@@ -1,0 +1,804 @@
+{
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Name a country in Africa.",
+      "tags": [
+        "genre:world",
+        "category:geography"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "algeria",
+          "canonical": "Algeria",
+          "aliases": []
+        },
+        {
+          "id": "angola",
+          "canonical": "Angola",
+          "aliases": []
+        },
+        {
+          "id": "benin",
+          "canonical": "Benin",
+          "aliases": []
+        },
+        {
+          "id": "botswana",
+          "canonical": "Botswana",
+          "aliases": []
+        },
+        {
+          "id": "burkina-faso",
+          "canonical": "Burkina Faso",
+          "aliases": []
+        },
+        {
+          "id": "burundi",
+          "canonical": "Burundi",
+          "aliases": []
+        },
+        {
+          "id": "cabo-verde",
+          "canonical": "Cabo Verde",
+          "aliases": [
+            "Cape Verde"
+          ]
+        },
+        {
+          "id": "cameroon",
+          "canonical": "Cameroon",
+          "aliases": []
+        },
+        {
+          "id": "central-african-republic",
+          "canonical": "Central African Republic",
+          "aliases": [
+            "CAR"
+          ]
+        },
+        {
+          "id": "chad",
+          "canonical": "Chad",
+          "aliases": []
+        },
+        {
+          "id": "comoros",
+          "canonical": "Comoros",
+          "aliases": []
+        },
+        {
+          "id": "democratic-republic-of-the-congo",
+          "canonical": "Democratic Republic of the Congo",
+          "aliases": [
+            "DRC",
+            "DR Congo",
+            "Congo-Kinshasa",
+            "Zaire"
+          ]
+        },
+        {
+          "id": "republic-of-the-congo",
+          "canonical": "Republic of the Congo",
+          "aliases": [
+            "Congo",
+            "Congo-Brazzaville"
+          ]
+        },
+        {
+          "id": "djibouti",
+          "canonical": "Djibouti",
+          "aliases": []
+        },
+        {
+          "id": "egypt",
+          "canonical": "Egypt",
+          "aliases": []
+        },
+        {
+          "id": "equatorial-guinea",
+          "canonical": "Equatorial Guinea",
+          "aliases": []
+        },
+        {
+          "id": "eritrea",
+          "canonical": "Eritrea",
+          "aliases": []
+        },
+        {
+          "id": "eswatini",
+          "canonical": "Eswatini",
+          "aliases": [
+            "Swaziland"
+          ]
+        },
+        {
+          "id": "ethiopia",
+          "canonical": "Ethiopia",
+          "aliases": []
+        },
+        {
+          "id": "gabon",
+          "canonical": "Gabon",
+          "aliases": []
+        },
+        {
+          "id": "gambia",
+          "canonical": "Gambia",
+          "aliases": [
+            "The Gambia"
+          ]
+        },
+        {
+          "id": "ghana",
+          "canonical": "Ghana",
+          "aliases": []
+        },
+        {
+          "id": "guinea",
+          "canonical": "Guinea",
+          "aliases": []
+        },
+        {
+          "id": "guinea-bissau",
+          "canonical": "Guinea-Bissau",
+          "aliases": []
+        },
+        {
+          "id": "ivory-coast",
+          "canonical": "Ivory Coast",
+          "aliases": [
+            "Cote d'Ivoire"
+          ]
+        },
+        {
+          "id": "kenya",
+          "canonical": "Kenya",
+          "aliases": []
+        },
+        {
+          "id": "lesotho",
+          "canonical": "Lesotho",
+          "aliases": []
+        },
+        {
+          "id": "liberia",
+          "canonical": "Liberia",
+          "aliases": []
+        },
+        {
+          "id": "libya",
+          "canonical": "Libya",
+          "aliases": []
+        },
+        {
+          "id": "madagascar",
+          "canonical": "Madagascar",
+          "aliases": []
+        },
+        {
+          "id": "malawi",
+          "canonical": "Malawi",
+          "aliases": []
+        },
+        {
+          "id": "mali",
+          "canonical": "Mali",
+          "aliases": []
+        },
+        {
+          "id": "mauritania",
+          "canonical": "Mauritania",
+          "aliases": []
+        },
+        {
+          "id": "mauritius",
+          "canonical": "Mauritius",
+          "aliases": []
+        },
+        {
+          "id": "morocco",
+          "canonical": "Morocco",
+          "aliases": []
+        },
+        {
+          "id": "mozambique",
+          "canonical": "Mozambique",
+          "aliases": []
+        },
+        {
+          "id": "namibia",
+          "canonical": "Namibia",
+          "aliases": []
+        },
+        {
+          "id": "niger",
+          "canonical": "Niger",
+          "aliases": []
+        },
+        {
+          "id": "nigeria",
+          "canonical": "Nigeria",
+          "aliases": []
+        },
+        {
+          "id": "rwanda",
+          "canonical": "Rwanda",
+          "aliases": []
+        },
+        {
+          "id": "sao-tome-and-principe",
+          "canonical": "Sao Tome and Principe",
+          "aliases": [
+            "Sao Tome"
+          ]
+        },
+        {
+          "id": "senegal",
+          "canonical": "Senegal",
+          "aliases": []
+        },
+        {
+          "id": "seychelles",
+          "canonical": "Seychelles",
+          "aliases": []
+        },
+        {
+          "id": "sierra-leone",
+          "canonical": "Sierra Leone",
+          "aliases": []
+        },
+        {
+          "id": "somalia",
+          "canonical": "Somalia",
+          "aliases": []
+        },
+        {
+          "id": "south-africa",
+          "canonical": "South Africa",
+          "aliases": [
+            "RSA"
+          ]
+        },
+        {
+          "id": "south-sudan",
+          "canonical": "South Sudan",
+          "aliases": []
+        },
+        {
+          "id": "sudan",
+          "canonical": "Sudan",
+          "aliases": []
+        },
+        {
+          "id": "tanzania",
+          "canonical": "Tanzania",
+          "aliases": []
+        },
+        {
+          "id": "togo",
+          "canonical": "Togo",
+          "aliases": []
+        },
+        {
+          "id": "tunisia",
+          "canonical": "Tunisia",
+          "aliases": []
+        },
+        {
+          "id": "uganda",
+          "canonical": "Uganda",
+          "aliases": []
+        },
+        {
+          "id": "zambia",
+          "canonical": "Zambia",
+          "aliases": []
+        },
+        {
+          "id": "zimbabwe",
+          "canonical": "Zimbabwe",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q004",
+      "prompt": "Name a letter of the Greek alphabet.",
+      "tags": [
+        "genre:wordplay",
+        "category:language"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "alpha",
+          "canonical": "Alpha",
+          "aliases": []
+        },
+        {
+          "id": "beta",
+          "canonical": "Beta",
+          "aliases": []
+        },
+        {
+          "id": "gamma",
+          "canonical": "Gamma",
+          "aliases": []
+        },
+        {
+          "id": "delta",
+          "canonical": "Delta",
+          "aliases": []
+        },
+        {
+          "id": "epsilon",
+          "canonical": "Epsilon",
+          "aliases": []
+        },
+        {
+          "id": "zeta",
+          "canonical": "Zeta",
+          "aliases": []
+        },
+        {
+          "id": "eta",
+          "canonical": "Eta",
+          "aliases": []
+        },
+        {
+          "id": "theta",
+          "canonical": "Theta",
+          "aliases": []
+        },
+        {
+          "id": "iota",
+          "canonical": "Iota",
+          "aliases": []
+        },
+        {
+          "id": "kappa",
+          "canonical": "Kappa",
+          "aliases": []
+        },
+        {
+          "id": "lambda",
+          "canonical": "Lambda",
+          "aliases": []
+        },
+        {
+          "id": "mu",
+          "canonical": "Mu",
+          "aliases": []
+        },
+        {
+          "id": "nu",
+          "canonical": "Nu",
+          "aliases": []
+        },
+        {
+          "id": "xi",
+          "canonical": "Xi",
+          "aliases": []
+        },
+        {
+          "id": "omicron",
+          "canonical": "Omicron",
+          "aliases": []
+        },
+        {
+          "id": "pi",
+          "canonical": "Pi",
+          "aliases": []
+        },
+        {
+          "id": "rho",
+          "canonical": "Rho",
+          "aliases": []
+        },
+        {
+          "id": "sigma",
+          "canonical": "Sigma",
+          "aliases": []
+        },
+        {
+          "id": "tau",
+          "canonical": "Tau",
+          "aliases": []
+        },
+        {
+          "id": "upsilon",
+          "canonical": "Upsilon",
+          "aliases": []
+        },
+        {
+          "id": "phi",
+          "canonical": "Phi",
+          "aliases": []
+        },
+        {
+          "id": "chi",
+          "canonical": "Chi",
+          "aliases": []
+        },
+        {
+          "id": "psi",
+          "canonical": "Psi",
+          "aliases": []
+        },
+        {
+          "id": "omega",
+          "canonical": "Omega",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q007",
+      "prompt": "Name a US state with more than one word in its name.",
+      "tags": [
+        "genre:world",
+        "category:geography"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "new-hampshire",
+          "canonical": "New Hampshire",
+          "aliases": []
+        },
+        {
+          "id": "new-jersey",
+          "canonical": "New Jersey",
+          "aliases": []
+        },
+        {
+          "id": "new-mexico",
+          "canonical": "New Mexico",
+          "aliases": []
+        },
+        {
+          "id": "new-york",
+          "canonical": "New York",
+          "aliases": []
+        },
+        {
+          "id": "north-carolina",
+          "canonical": "North Carolina",
+          "aliases": []
+        },
+        {
+          "id": "north-dakota",
+          "canonical": "North Dakota",
+          "aliases": []
+        },
+        {
+          "id": "rhode-island",
+          "canonical": "Rhode Island",
+          "aliases": []
+        },
+        {
+          "id": "south-carolina",
+          "canonical": "South Carolina",
+          "aliases": []
+        },
+        {
+          "id": "south-dakota",
+          "canonical": "South Dakota",
+          "aliases": []
+        },
+        {
+          "id": "west-virginia",
+          "canonical": "West Virginia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q016",
+      "prompt": "Name a part of the human body with exactly three letters.",
+      "tags": [
+        "genre:wordplay",
+        "category:general"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "arm",
+          "canonical": "Arm",
+          "aliases": []
+        },
+        {
+          "id": "leg",
+          "canonical": "Leg",
+          "aliases": []
+        },
+        {
+          "id": "ear",
+          "canonical": "Ear",
+          "aliases": []
+        },
+        {
+          "id": "eye",
+          "canonical": "Eye",
+          "aliases": []
+        },
+        {
+          "id": "hip",
+          "canonical": "Hip",
+          "aliases": []
+        },
+        {
+          "id": "lip",
+          "canonical": "Lip",
+          "aliases": []
+        },
+        {
+          "id": "toe",
+          "canonical": "Toe",
+          "aliases": []
+        },
+        {
+          "id": "rib",
+          "canonical": "Rib",
+          "aliases": []
+        },
+        {
+          "id": "jaw",
+          "canonical": "Jaw",
+          "aliases": []
+        },
+        {
+          "id": "gum",
+          "canonical": "Gum",
+          "aliases": []
+        },
+        {
+          "id": "lid",
+          "canonical": "Lid",
+          "aliases": [
+            "Eyelid"
+          ]
+        },
+        {
+          "id": "shin",
+          "canonical": "Shin",
+          "aliases": []
+        },
+        {
+          "id": "gut",
+          "canonical": "Gut",
+          "aliases": []
+        },
+        {
+          "id": "sac",
+          "canonical": "Sac",
+          "aliases": []
+        },
+        {
+          "id": "abs",
+          "canonical": "Abs",
+          "aliases": []
+        },
+        {
+          "id": "bum",
+          "canonical": "Bum",
+          "aliases": []
+        },
+        {
+          "id": "fat",
+          "canonical": "Fat",
+          "aliases": []
+        },
+        {
+          "id": "lap",
+          "canonical": "Lap",
+          "aliases": []
+        },
+        {
+          "id": "pec",
+          "canonical": "Pec",
+          "aliases": []
+        },
+        {
+          "id": "pit",
+          "canonical": "Pit",
+          "aliases": [
+            "Armpit"
+          ]
+        },
+        {
+          "id": "nod",
+          "canonical": "Nod",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "q020",
+      "prompt": "Name a fruit that is red on the outside when ripe.",
+      "tags": [
+        "genre:food",
+        "category:food"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "apple",
+          "canonical": "Apple",
+          "aliases": []
+        },
+        {
+          "id": "strawberry",
+          "canonical": "Strawberry",
+          "aliases": []
+        },
+        {
+          "id": "cherry",
+          "canonical": "Cherry",
+          "aliases": []
+        },
+        {
+          "id": "raspberry",
+          "canonical": "Raspberry",
+          "aliases": []
+        },
+        {
+          "id": "tomato",
+          "canonical": "Tomato",
+          "aliases": []
+        },
+        {
+          "id": "watermelon",
+          "canonical": "Watermelon",
+          "aliases": []
+        },
+        {
+          "id": "pomegranate",
+          "canonical": "Pomegranate",
+          "aliases": []
+        },
+        {
+          "id": "cranberry",
+          "canonical": "Cranberry",
+          "aliases": []
+        },
+        {
+          "id": "red-currant",
+          "canonical": "Red currant",
+          "aliases": [
+            "Redcurrant"
+          ]
+        },
+        {
+          "id": "lychee",
+          "canonical": "Lychee",
+          "aliases": [
+            "Litchi"
+          ]
+        },
+        {
+          "id": "rambutan",
+          "canonical": "Rambutan",
+          "aliases": []
+        },
+        {
+          "id": "dragon-fruit",
+          "canonical": "Dragon fruit",
+          "aliases": [
+            "Pitaya"
+          ]
+        },
+        {
+          "id": "red-grape",
+          "canonical": "Red grape",
+          "aliases": [
+            "Grape"
+          ]
+        },
+        {
+          "id": "plum",
+          "canonical": "Plum",
+          "aliases": []
+        },
+        {
+          "id": "goji-berry",
+          "canonical": "Goji berry",
+          "aliases": [
+            "Goji",
+            "Wolfberry"
+          ]
+        },
+        {
+          "id": "red-pepper",
+          "canonical": "Red pepper",
+          "aliases": [
+            "Bell pepper"
+          ]
+        },
+        {
+          "id": "chili",
+          "canonical": "Chili",
+          "aliases": [
+            "Chili pepper"
+          ]
+        },
+        {
+          "id": "mango",
+          "canonical": "Mango",
+          "aliases": []
+        },
+        {
+          "id": "peach",
+          "canonical": "Peach",
+          "aliases": []
+        },
+        {
+          "id": "nectarine",
+          "canonical": "Nectarine",
+          "aliases": []
+        },
+        {
+          "id": "lingonberry",
+          "canonical": "Lingonberry",
+          "aliases": []
+        },
+        {
+          "id": "rose-hip",
+          "canonical": "Rose hip",
+          "aliases": [
+            "Rosehip"
+          ]
+        },
+        {
+          "id": "acerola",
+          "canonical": "Acerola",
+          "aliases": []
+        },
+        {
+          "id": "barberry",
+          "canonical": "Barberry",
+          "aliases": []
+        },
+        {
+          "id": "prickly-pear",
+          "canonical": "Prickly pear",
+          "aliases": []
+        },
+        {
+          "id": "mulberry",
+          "canonical": "Mulberry",
+          "aliases": []
+        },
+        {
+          "id": "blood-orange",
+          "canonical": "Blood orange",
+          "aliases": []
+        },
+        {
+          "id": "cloudberry",
+          "canonical": "Cloudberry",
+          "aliases": []
+        },
+        {
+          "id": "salmonberry",
+          "canonical": "Salmonberry",
+          "aliases": []
+        },
+        {
+          "id": "jujube",
+          "canonical": "Jujube",
+          "aliases": []
+        },
+        {
+          "id": "pitanga",
+          "canonical": "Pitanga",
+          "aliases": [
+            "Surinam cherry"
+          ]
+        }
+      ]
+    }
+  ]
+}

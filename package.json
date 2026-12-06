@@ -11,7 +11,10 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "rarity-report": "tsx scripts/rarity-report.ts",
-    "build:hand": "tsx scripts/questions/build-hand-rated.ts"
+    "build:hand": "tsx scripts/questions/build-hand-rated.ts",
+    "questions:fetch": "tsx scripts/questions/fetch.ts",
+    "questions:norms": "tsx scripts/questions/fetch-norms.ts",
+    "questions:build": "tsx scripts/questions/build.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

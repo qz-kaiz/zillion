@@ -1,6 +1,7 @@
 // Composition root: the only place that knows which concrete pieces are used.
 import { SUPABASE_KEY, SUPABASE_URL } from './config';
-import { questionBank } from './content';
+import type { Question } from './core/model';
+import type { RarityProvider } from './services/rarity';
 import { pickQuestions } from './core/round';
 import { createGameSession } from './core/session';
 import { createBlendedRarityProvider } from './services/blendedRarity';
@@ -14,12 +15,17 @@ import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
 import './ui/styles.css';
 
-const questions = questionBank.questions;
-// Until a question has a few hundred real answers, the popularity estimate fills in.
-const prior = createPopularityRarityProvider(questions);
+// The question bank is most of the code by size, so it loads in its own file
+// while the start screen is already up. Nothing needs it until a game starts.
 const real = createSupabaseRarityProvider({ url: SUPABASE_URL, key: SUPABASE_KEY });
-const rarity = createBlendedRarityProvider(real, prior, {
-  onError: (err) => console.warn('[zillion] rarity backend unavailable, using estimates', err),
+const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider }> = import('./content').then(({ questionBank }) => {
+  const questions = questionBank.questions;
+  // Until a question has a few hundred real answers, the popularity estimate fills in.
+  const prior = createPopularityRarityProvider(questions);
+  const rarity = createBlendedRarityProvider(real, prior, {
+    onError: (err) => console.warn('[zillion] rarity backend unavailable, using estimates', err),
+  });
+  return { questions, rarity };
 });
 const player = localPlayer();
 
@@ -32,12 +38,16 @@ let stopSolo: (() => void) | null = null;
 function solo() {
   stopSolo = mountApp(
     root,
-    () => createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity, mode: 'solo' }),
-    { onParty: party },
+    async () => {
+      const { questions, rarity } = await content;
+      return createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity, mode: 'solo' });
+    },
+    { onParty: () => void party() },
   );
 }
 
-function party() {
+async function party() {
+  const { questions, rarity } = await content;
   stopSolo?.();
   stopSolo = null;
   mountParty(root, {

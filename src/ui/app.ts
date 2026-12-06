@@ -12,7 +12,7 @@ import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
 
-export type SessionFactory = () => GameSession;
+export type SessionFactory = () => GameSession | Promise<GameSession>;
 
 const TICK_MS = 100;
 
@@ -26,7 +26,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   root.replaceChildren(canvas, layer);
   const scene = new SpaceScene(canvas);
 
-  let session: GameSession = newSession();
+  let session!: GameSession;
+  let pending: Promise<GameSession> | null = Promise.resolve(newSession());
   let timer: number | undefined;
 
   const stopTimer = () => {
@@ -46,7 +47,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Start ----------
   function startScreen(): HTMLElement {
     scene.setDrift();
-    const go = () => {
+    const go = async () => {
+      if (pending) {
+        session = await pending;
+        pending = null;
+      }
       session.start();
       questionScreen();
     };
@@ -314,7 +319,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     });
 
     const again = () => {
-      session = newSession();
+      pending = Promise.resolve(newSession());
       show(startScreen());
     };
 

@@ -15,7 +15,7 @@ const zipf = (n: number, s = 1.1): Question => ({
 
 describe('tierSpread', () => {
   it('passes a long-tailed question with enough answers', () => {
-    const t = tierSpread(zipf(120));
+    const t = tierSpread(zipf(120), 1);
     expect(t.problems).toEqual([]);
     expect(t.perTier.reduce((a, b) => a + b, 0)).toBe(120);
   });
@@ -26,11 +26,11 @@ describe('tierSpread', () => {
 
   it('flags a flat question where nothing is common', () => {
     const flat = zipf(200, 0);
-    expect(tierSpread(flat).problems.join()).toMatch(/too flat/);
+    expect(tierSpread(flat, 1).problems.join()).toMatch(/too flat/);
   });
 
   it('flags one answer swamping the rest', () => {
-    expect(tierSpread(zipf(40, 3)).problems.join()).toMatch(/swamps/);
+    expect(tierSpread(zipf(40, 3), 1).problems.join()).toMatch(/swamps/);
   });
 });
 

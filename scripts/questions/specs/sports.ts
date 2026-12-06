@@ -3,7 +3,7 @@ import type { QuestionSpec } from '../spec';
 const g = 'entertainment' as const;
 
 /** "Full name|aliases" -> answer with the team article as its Wikipedia title. */
-const teams = (list: string[]) => list.map((t) => `${t}@${t.split('|')[0]}`);
+const teams = (list: string[]) => list.map((t) => (t.includes('@') ? t : `${t}@${t.split('|')[0]}`));
 
 /** FBS programs: "School|aliases~Nickname"; Wikipedia title is "<School> <Nickname> football". */
 const fbs = (list: string[]) => {
@@ -13,7 +13,8 @@ const fbs = (list: string[]) => {
     const school = names.split('|')[0]!;
     // A nickname alone only counts when one school uses it.
     const unique = nicks.filter((n) => n === nick).length === 1;
-    return `${names}|${school} ${nick}${unique ? `|${nick}` : ''}@${school} ${nick} football`;
+    const wiki = school === 'Miami (OH)' ? 'Miami RedHawks football' : `${school} ${nick} football`;
+    return `${names}|${school} ${nick}${unique ? `|${nick}` : ''}@${wiki}`;
   });
 };
 
@@ -43,7 +44,7 @@ export const sports: QuestionSpec[] = [
     answers: teams(['Arizona Diamondbacks|Diamondbacks|D-backs', 'Atlanta Braves|Braves', 'Baltimore Orioles|Orioles|O\'s', 'Boston Red Sox|Red Sox', 'Chicago Cubs|Cubs',
       'Chicago White Sox|White Sox', 'Cincinnati Reds|Reds', 'Cleveland Guardians|Guardians|Cleveland Indians', 'Colorado Rockies|Rockies', 'Detroit Tigers|Tigers',
       'Houston Astros|Astros', 'Kansas City Royals|Royals', 'Los Angeles Angels|Angels', 'Los Angeles Dodgers|Dodgers|LA Dodgers', 'Miami Marlins|Marlins',
-      'Milwaukee Brewers|Brewers', 'Minnesota Twins|Twins', 'New York Mets|Mets', 'New York Yankees|Yankees', 'Athletics|A\'s|Oakland Athletics|Oakland A\'s',
+      'Milwaukee Brewers|Brewers', 'Minnesota Twins|Twins', 'New York Mets|Mets', 'New York Yankees|Yankees', 'Athletics|A\'s|Oakland Athletics|Oakland A\'s@Oakland Athletics',
       'Philadelphia Phillies|Phillies', 'Pittsburgh Pirates|Pirates', 'San Diego Padres|Padres', 'San Francisco Giants|SF Giants', 'Seattle Mariners|Mariners',
       'St. Louis Cardinals|St Louis Cardinals', 'Tampa Bay Rays|Rays', 'Texas Rangers@Texas Rangers (baseball)', 'Toronto Blue Jays|Blue Jays', 'Washington Nationals|Nationals|Nats']),
   },
@@ -80,7 +81,7 @@ export const sports: QuestionSpec[] = [
       'South Alabama~Jaguars', 'Louisiana|Louisiana-Lafayette|UL Lafayette~Ragin\' Cajuns', 'Louisiana Tech~Bulldogs', 'Southern Miss|Southern Mississippi~Golden Eagles',
       'Arkansas State~Red Wolves', 'Texas State~Bobcats', 'Liberty~Flames', 'Western Kentucky|WKU~Hilltoppers', 'Middle Tennessee|MTSU~Blue Raiders', 'Jacksonville State~Gamecocks',
       'Sam Houston|Sam Houston State~Bearkats', 'New Mexico State~Aggies', 'UTEP~Miners', 'FIU|Florida International~Panthers', 'Kennesaw State~Owls', 'Toledo~Rockets',
-      'Ohio|Ohio University~Bobcats', 'Miami (OH)|Miami of Ohio|Miami University~RedHawks', 'Bowling Green~Falcons', 'Kent State~Golden Flashes', 'Akron~Zips', 'Buffalo~Bulls',
+      'Ohio|Ohio University~Bobcats', 'Miami (OH)|Miami of Ohio|Miami University|Miami RedHawks~RedHawks', 'Bowling Green~Falcons', 'Kent State~Golden Flashes', 'Akron~Zips', 'Buffalo~Bulls',
       'Northern Illinois|NIU~Huskies', 'Western Michigan~Broncos', 'Central Michigan~Chippewas', 'Eastern Michigan~Eagles', 'Ball State~Cardinals', 'UConn|Connecticut~Huskies',
       'UMass|Massachusetts~Minutemen', 'Delaware~Fightin\' Blue Hens', 'Missouri State~Bears',
     ]),

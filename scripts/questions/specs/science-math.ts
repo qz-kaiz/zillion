@@ -162,7 +162,7 @@ export const scienceMath: QuestionSpec[] = [
   {
     id: 'science-weather', genre: g, prompt: 'Name a type of weather or natural disaster.', popularity: 'pageviews',
     answers: [
-      'Rain', 'Snow', 'Hail', 'Sleet', 'Fog', 'Wind', 'Thunderstorm|thunder|storm', 'Lightning', 'Tornado|twister', 'Hurricane|typhoon|cyclone@Tropical cyclone',
+      'Rain', 'Snow', 'Hail', 'Sleet@Ice pellets', 'Fog', 'Wind', 'Thunderstorm|thunder|storm', 'Lightning', 'Tornado|twister', 'Hurricane|typhoon|cyclone@Tropical cyclone',
       'Blizzard', 'Earthquake', 'Tsunami|tidal wave', 'Flood|flooding', 'Drought', 'Wildfire|forest fire|bushfire', 'Volcanic eruption|eruption|volcano',
       'Avalanche', 'Landslide|mudslide', 'Heat wave|heatwave', 'Monsoon', 'Sandstorm|dust storm@Dust storm', 'Ice storm', 'Drizzle',
       'Sunshine|sunny|sun', 'Cloud|clouds|cloudy', 'Rainbow', 'Frost', 'Dew', 'Smog', 'Waterspout', 'Sinkhole',  'Mist', 'Humidity',
@@ -179,13 +179,5 @@ export const scienceMath: QuestionSpec[] = [
   {
     id: 'science-perfect-square-under-500', genre: g, prompt: 'Name a perfect square under 500.', popularity: 'hand',
     answers: squares.map((s) => `${s}${s <= 100 ? `|${numberWord(s)}` : ''}#${squareRatings[s] ?? 1}`),
-  },
-  {
-    id: 'science-3d-shape', genre: g, prompt: 'Name a 3D shape.', popularity: 'hand',
-    answers: [
-      'Cube#6', 'Sphere|ball#5', 'Cone#5', 'Cylinder#5', 'Pyramid|square pyramid#5', 'Prism|triangular prism|rectangular prism#4',
-      'Cuboid|rectangular box|box#3', 'Tetrahedron#3', 'Octahedron#2', 'Dodecahedron#2', 'Icosahedron#2', 'Torus|donut|doughnut#2',
-      'Hemisphere#2', 'Ellipsoid|ovoid#1', 'Hexagonal prism#2', 'Pentagonal prism#1', 'Triangular pyramid#2', 'Frustum#1', 'Möbius strip|Mobius strip#1',
-    ],
   },
 ];

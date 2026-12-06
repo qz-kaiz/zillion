@@ -1,10 +1,10 @@
 import type { Question, QuestionId, RarityStats } from '../core/model';
-import { estimatedStats, hasPopularity } from '../core/popularity';
-import { POPULARITY_ALPHA } from '../config';
+import { estimatedStats, fitAlpha, hasPopularity } from '../core/popularity';
 import { fakeStatsFor } from './fakeRarity';
 import type { RarityProvider } from './rarity';
 
 export interface PopularityRarityOptions {
+  /** Fixed alpha for every question. Leave out to fit one per question (see core/popularity.ts). */
   alpha?: number;
 }
 
@@ -17,7 +17,6 @@ export function createPopularityRarityProvider(
   questions: readonly Question[],
   opts: PopularityRarityOptions = {},
 ): RarityProvider {
-  const alpha = opts.alpha ?? POPULARITY_ALPHA;
   const byId = new Map<QuestionId, Question>(questions.map((q) => [q.id, q]));
   const cache = new Map<QuestionId, RarityStats>();
 
@@ -27,7 +26,7 @@ export function createPopularityRarityProvider(
       if (!stats) {
         const q = byId.get(questionId);
         if (!q) stats = { questionId, counts: {}, total: 0 };
-        else stats = hasPopularity(q) ? estimatedStats(q, alpha) : fakeStatsFor(q);
+        else stats = hasPopularity(q) ? estimatedStats(q, opts.alpha ?? fitAlpha(q)) : fakeStatsFor(q);
         cache.set(questionId, stats);
       }
       return stats;

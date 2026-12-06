@@ -22,7 +22,7 @@ export const landmarks: QuestionSpec[] = [
     answers: [
       'Acadia', 'American Samoa@National Park of American Samoa', 'Arches', 'Badlands', 'Big Bend', 'Biscayne', 'Black Canyon of the Gunnison',
       'Bryce Canyon', 'Canyonlands', 'Capitol Reef', 'Carlsbad Caverns', 'Channel Islands', 'Congaree', 'Crater Lake', 'Cuyahoga Valley',
-      'Death Valley', 'Denali', 'Dry Tortugas', 'Everglades', 'Gates of the Arctic', 'Gateway Arch', 'Glacier', 'Glacier Bay',
+      'Death Valley', 'Denali', 'Dry Tortugas', 'Everglades', 'Gates of the Arctic', 'Gateway Arch', 'Glacier@Glacier National Park (U.S.)', 'Glacier Bay',
       'Grand Canyon', 'Grand Teton|Tetons', 'Great Basin', 'Great Sand Dunes@Great Sand Dunes National Park and Preserve', 'Great Smoky Mountains|Smoky Mountains|Smokies',
       'Guadalupe Mountains', 'Haleakalā|Haleakala', 'Hawaiʻi Volcanoes|Hawaii Volcanoes|Volcanoes@Hawaiʻi Volcanoes National Park', 'Hot Springs', 'Indiana Dunes', 'Isle Royale',
       'Joshua Tree', 'Katmai@Katmai National Park and Preserve', 'Kenai Fjords', 'Kings Canyon', 'Kobuk Valley', 'Lake Clark', 'Lassen Volcanic',
@@ -36,9 +36,9 @@ export const landmarks: QuestionSpec[] = [
   {
     id: 'landmarks-oahu', genre: g, prompt: 'Name a landmark on Oahu.', popularity: 'pageviews',
     answers: [
-      'Diamond Head|Le\'ahi|Leahi', 'Pearl Harbor|Pearl Harbor National Memorial', 'USS Arizona Memorial|Arizona Memorial', 'ʻIolani Palace|Iolani Palace',
+      'Diamond Head|Le\'ahi|Leahi@Diamond Head, Hawaii', 'Pearl Harbor|Pearl Harbor National Memorial', 'USS Arizona Memorial|Arizona Memorial', 'ʻIolani Palace|Iolani Palace',
       'Hanauma Bay', 'Waikīkī|Waikiki|Waikiki Beach@Waikiki', 'Duke Kahanamoku statue|Duke statue@Statue of Duke Kahanamoku', 'Aloha Tower', 'King Kamehameha statue|Kamehameha statue@Kamehameha Statue',
-      'Nuʻuanu Pali Lookout|Pali Lookout|Pali@Nuʻuanu Pali', 'Koko Head|Koko Crater|Koko Head stairs@Koko Head', 'Makapuʻu Point|Makapuu Lighthouse|Makapuu@Makapuʻu Point', 'Byodo-In Temple|Byodo-In|Byodo In',
+      'Nuʻuanu Pali Lookout|Pali Lookout|Pali@Nuʻuanu Pali', 'Koko Head|Koko Crater|Koko Head stairs@Koko Head', 'Makapuʻu Point|Makapuu Lighthouse|Makapuu@Makapuʻu Point', 'Byodo-In Temple|Byodo-In|Byodo In@Byodo-In Temple',
       'Polynesian Cultural Center|PCC', 'Dole Plantation', 'Kualoa Ranch', 'Waimea Valley', 'Waimea Bay', 'Banzai Pipeline|Pipeline|Pipe@Banzai Pipeline',
       'Sunset Beach@Sunset Beach, Hawaii', 'Haleʻiwa|Haleiwa', 'Lanikai Beach|Lanikai', 'Kailua Beach', 'Ala Moana Center|Ala Moana|Ala Moana mall@Ala Moana Center',
       'Bishop Museum', 'Honolulu Zoo', 'Punchbowl|National Memorial Cemetery of the Pacific@National Memorial Cemetery of the Pacific', 'Chinatown@Chinatown, Honolulu',
@@ -55,7 +55,7 @@ export const landmarks: QuestionSpec[] = [
       'Wall Street', 'Charging Bull|Wall Street Bull', 'High Line', 'Madison Square Garden|MSG', 'Yankee Stadium', 'Broadway@Broadway theatre', 'Fifth Avenue|5th Avenue',
       'Flatiron Building', 'Coney Island', 'Ellis Island', 'Washington Square Park|Washington Square Arch', "St. Patrick's Cathedral|St Patrick's Cathedral@St. Patrick's Cathedral (Manhattan)",
       'Radio City Music Hall|Radio City', 'United Nations Headquarters|UN headquarters|United Nations', 'Bryant Park', 'Carnegie Hall', 'Lincoln Center',
-      'Summit One Vanderbilt', 'Hudson Yards', 'The Vessel|Vessel@Vessel (structure)', 'Staten Island Ferry', 'Chinatown@Chinatown, Manhattan', 'Little Italy@Little Italy, Manhattan',
+      'Summit One Vanderbilt', 'Hudson Yards@Hudson Yards, Manhattan', 'The Vessel|Vessel@Vessel (structure)', 'Staten Island Ferry', 'Chinatown@Chinatown, Manhattan', 'Little Italy@Little Italy, Manhattan',
     ],
     Paris: [
       'Eiffel Tower', 'Louvre|the Louvre|Louvre Museum@Louvre', 'Arc de Triomphe', 'Notre-Dame de Paris|Notre Dame|Notre-Dame Cathedral', 'Sacré-Cœur|Sacre Coeur@Sacré-Cœur, Paris',
@@ -97,7 +97,7 @@ export const landmarks: QuestionSpec[] = [
       'Canton Tower', 'Marina Bay Sands', 'The Gherkin|Gherkin|30 St Mary Axe@30 St Mary Axe', 'Flatiron Building', 'Transamerica Pyramid', 'John Hancock Center|875 North Michigan Avenue@875 North Michigan Avenue',
       'Trump Tower', 'Central Park Tower', 'Salesforce Tower', 'Wilshire Grand Center', 'Torre Agbar|Torre Glòries@Torre Glòries', 'Turning Torso',
       'Eiffel Tower', 'Leaning Tower of Pisa|Tower of Pisa', 'Big Ben|Elizabeth Tower', 'Stratosphere|The Strat@The Strat', 'International Commerce Centre|ICC@International Commerce Centre',
-      'Bank of China Tower', 'Lakhta Center', 'Q1 Tower|Q1', 'Burj Azizi',
+      'Bank of China Tower@Bank of China Tower (Hong Kong)', 'Lakhta Center', 'Q1 Tower|Q1', 'Burj Azizi',
     ],
   },
   {
@@ -119,7 +119,7 @@ export const landmarks: QuestionSpec[] = [
     answers: [
       'Mount Everest|Everest', 'K2', 'Mount Kilimanjaro|Kilimanjaro', 'Mount Fuji|Fuji|Fujisan', 'Matterhorn', 'Mont Blanc', 'Denali|Mount McKinley',
       'Mount Rainier|Rainier', 'Mount St. Helens|Mount Saint Helens|St Helens', 'Mount Vesuvius|Vesuvius', 'Mount Etna|Etna', 'Krakatoa', 'Mauna Kea', 'Mauna Loa',
-      'Kīlauea|Kilauea', 'Haleakalā|Haleakala', 'Diamond Head|Le\'ahi|Leahi', 'Mount Olympus', 'Mount Sinai', 'Table Mountain', 'Sugarloaf Mountain|Sugarloaf',
+      'Kīlauea|Kilauea', 'Haleakalā|Haleakala', 'Diamond Head|Le\'ahi|Leahi@Diamond Head, Hawaii', 'Mount Olympus', 'Mount Sinai', 'Table Mountain', 'Sugarloaf Mountain|Sugarloaf',
       'Aconcagua', 'Mount Elbrus|Elbrus', 'Mount Kosciuszko|Kosciuszko', 'Vinson Massif', 'Mount Whitney', 'Pikes Peak', 'Half Dome', 'El Capitan',
       'Mount Rushmore', 'Ben Nevis', 'Eiger', 'Kangchenjunga', 'Lhotse', 'Makalu', 'Annapurna', 'Nanga Parbat', 'Mount Kenya',
       'Popocatépetl|Popocatepetl', 'Cotopaxi', 'Chimborazo', 'Mount Pinatubo|Pinatubo', 'Mount Mayon|Mayon', 'Eyjafjallajökull|Eyjafjallajokull',

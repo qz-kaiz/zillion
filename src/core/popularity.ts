@@ -3,9 +3,12 @@
 // share_i = p_i^alpha / sum_j p_j^alpha
 //
 // alpha sets how steeply popularity falls off: 1 keeps the raw ratios, above 1
-// lets the favourites take more of the share, below 1 flattens it. It is tuned
-// per source against real "name a member of this category" data
-// (see docs in the prompt plan).
+// lets the favourites take more of the share, below 1 flattens it. Popularity
+// scales differ wildly (pageviews span 10,000x, hand ratings 2,000x), so alpha
+// is fitted per question: the favourite answer gets TARGET_TOP_SHARE, the
+// share a typical favourite gets when people name members of a category
+// (see scripts/questions/calibrate-norms.ts). The score only decides the order
+// and the gaps between answers.
 
 import type { AnswerId, Question, RarityStats } from './model';
 import { DESTINATIONS, destinationIndex } from './scoring';
@@ -23,6 +26,17 @@ export function handRatingToPopularity(rating: number): number {
   return HAND_RATING_WEIGHTS[i]!;
 }
 
+/**
+ * Share the favourite answer should get: the geometric mean of the median top
+ * share among people's first answers (45%) and among everything they listed
+ * (12%) in Banks & Connell's 117-category norms. Players in this game also
+ * steer away from obvious answers, so the truth sits between those two.
+ */
+export const TARGET_TOP_SHARE = 0.234;
+
+/** Fitting never pushes the favourite above this share just to deepen the tail. */
+const MAX_FITTED_TOP_SHARE = 0.45;
+
 /** True when at least one valid answer carries a popularity score. */
 export function hasPopularity(question: Question): boolean {
   return question.validAnswers.some((a) => isUsable(a.popularity));
@@ -33,7 +47,7 @@ export function hasPopularity(question: Question): boolean {
  * smallest score in the question, so they count as deep cuts rather than
  * impossible. Returns an empty map when no answer has a score.
  */
-export function estimatedShares(question: Question, alpha = 1): Record<AnswerId, number> {
+export function estimatedShares(question: Question, alpha = fitAlpha(question)): Record<AnswerId, number> {
   const known = question.validAnswers.map((a) => a.popularity).filter(isUsable);
   if (known.length === 0) return {};
   const floor = Math.min(...known);
@@ -52,11 +66,36 @@ export function estimatedShares(question: Question, alpha = 1): Record<AnswerId,
  * The estimate as RarityStats, as if `players` people had answered, so it can
  * be blended with real counts. Counts may be fractional.
  */
-export function estimatedStats(question: Question, alpha = 1, players = 1000): RarityStats {
+export function estimatedStats(question: Question, alpha = fitAlpha(question), players = 1000): RarityStats {
   const shares = estimatedShares(question, alpha);
   const counts: Record<AnswerId, number> = {};
   for (const [id, share] of Object.entries(shares)) counts[id] = share * players;
   return { questionId: question.id, counts, total: Object.keys(shares).length ? players : 0 };
+}
+
+const topShare = (q: Question, alpha: number) => Math.max(0, ...Object.values(estimatedShares(q, alpha)));
+const deepCuts = (q: Question, alpha: number) =>
+  Object.values(estimatedShares(q, alpha)).filter((s) => destinationIndex(s) >= DEEP_TIER).length;
+
+/**
+ * The alpha that gives the favourite answer TARGET_TOP_SHARE, raised (up to a
+ * favourite of MAX_FITTED_TOP_SHARE) when needed so at least
+ * TIER_RULES.minDeepCuts answers reach Uranus or beyond. 1 when nothing is scored.
+ */
+export function fitAlpha(question: Question, target = TARGET_TOP_SHARE): number {
+  if (!hasPopularity(question)) return 1;
+  let lo = 0.01;
+  let hi = 10;
+  for (let i = 0; i < 50; i++) {
+    const mid = (lo + hi) / 2;
+    if (topShare(question, mid) < target) lo = mid;
+    else hi = mid;
+  }
+  let alpha = (lo + hi) / 2;
+  while (deepCuts(question, alpha) < TIER_RULES.minDeepCuts && topShare(question, alpha * 1.05) < MAX_FITTED_TOP_SHARE) {
+    alpha *= 1.05;
+  }
+  return alpha;
 }
 
 function isUsable(p: number | undefined): p is number {
@@ -80,18 +119,21 @@ export const TIER_RULES = {
   maxTopShare: 0.6,
   /** At least this many answers on the Moon or Mercury. */
   minCommon: 1,
-  /** At least this many answers on Neptune or Pluto. */
+  /** At least this many answers on Uranus, Neptune or Pluto. */
   minDeepCuts: 5,
 } as const;
 
+/** Index of Uranus in DESTINATIONS: the first "deep cut" tier. */
+const DEEP_TIER = DESTINATIONS.findIndex((d) => d.id === 'uranus');
+
 /** Checks a question's estimated shares against TIER_RULES. */
-export function tierSpread(question: Question, alpha = 1): TierSpread {
+export function tierSpread(question: Question, alpha = fitAlpha(question)): TierSpread {
   const shares = Object.values(estimatedShares(question, alpha));
   const perTier = DESTINATIONS.map(() => 0);
   for (const s of shares) perTier[destinationIndex(s)]! += 1;
   const topShare = shares.length ? Math.max(...shares) : 0;
   const common = perTier[0]! + perTier[1]!;
-  const deep = perTier[perTier.length - 1]! + perTier[perTier.length - 2]!;
+  const deep = perTier.slice(DEEP_TIER).reduce((a, b) => a + b, 0);
   const r = TIER_RULES;
   const problems: string[] = [];
   if (shares.length === 0) problems.push('no popularity scores');
@@ -103,7 +145,7 @@ export function tierSpread(question: Question, alpha = 1): TierSpread {
     problems.push(`top answer ${pct(topShare)} (swamps the rest, max ${pct(r.maxTopShare)})`);
   if (shares.length && common < r.minCommon) problems.push('no answer lands on the Moon or Mercury');
   if (shares.length && deep < r.minDeepCuts)
-    problems.push(`only ${deep} answers reach Neptune or Pluto (need ${r.minDeepCuts})`);
+    problems.push(`only ${deep} answers reach Uranus or beyond (need ${r.minDeepCuts})`);
   return { answers: question.validAnswers.length, topShare, perTier, problems };
 }
 

@@ -11,11 +11,19 @@ export interface ValidAnswer {
   id: AnswerId;
   canonical: string;
   aliases: string[];
+  /**
+   * How likely a typical player is to give this answer, on any positive scale
+   * (Wikipedia pageviews, word frequency, or a 1-5 hand rating mapped by
+   * handRatingToPopularity). Only ratios within one question matter.
+   * Leave out when unknown.
+   */
+  popularity?: number;
 }
 
 export interface Question {
   id: QuestionId;
   prompt: string;
+  /** Free-form labels. Exactly one is `genre:<GenreId>` (see core/genre.ts). */
   tags: string[];
   timeLimitSec: number;
   validAnswers: ValidAnswer[];

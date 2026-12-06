@@ -12,7 +12,11 @@ export type RoomMessage =
   | { t: 'lobby'; from: string }
   | { t: 'bye'; from: string }
   | { t: 'state'; from: string; state: PartyState; hostNow: number }
-  | { t: 'notice'; from: string; to: string; text: string };
+  | { t: 'notice'; from: string; to: string; text: string }
+  /** What the current player is typing, live (throttled). */
+  | { t: 'typing'; from: string; text: string; turnSeq: number }
+  /** The referee rejected an answer: everyone sees it on the player's rocket. */
+  | { t: 'verdict'; from: string; player: string; kind: 'invalid' | 'repeat'; raw: string; by?: string };
 
 export interface RoomTransport {
   /** Connect to a room. Resolves once messages can be sent. */

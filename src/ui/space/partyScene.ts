@@ -151,6 +151,15 @@ export class PartyScene {
     return this.order.map((id) => ({ id, x: (this.rockets.get(id)?.targetX ?? this.W / 2) * this.scale }));
   }
 
+  /** Screen position (CSS px) of a rocket's nose this frame, for overlays. */
+  rocketNoseCss(id: string): { x: number; y: number } | null {
+    const r = this.rockets.get(id);
+    if (!r) return null;
+    const p = this.pose(r);
+    const h = (ROCKET_H * p.s) / 2;
+    return { x: (p.cx + Math.sin(p.angle) * h) * this.scale, y: (p.cy - Math.cos(p.angle) * h) * this.scale };
+  }
+
   setRockets(list: SceneRocket[]) {
     const ids = list.map((r) => r.id);
     for (const id of [...this.rockets.keys()]) if (!ids.includes(id)) this.rockets.delete(id);

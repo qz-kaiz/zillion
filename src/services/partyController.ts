@@ -24,6 +24,14 @@ import { pointsFor, shareOf } from '../core/scoring';
 import type { RarityProvider } from './rarity';
 import type { RoomMessage, RoomTransport } from './room';
 
+export interface Verdict {
+  player: string;
+  kind: 'invalid' | 'repeat';
+  raw: string;
+  /** For a repeat: who said it first. */
+  by?: string;
+}
+
 export interface PartyView {
   state: PartyState | null;
   me: string;
@@ -78,6 +86,11 @@ export class PartyController {
   private clockOffset = 0;
   private listeners: ((v: PartyView) => void)[] = [];
   private noticeListeners: ((text: string) => void)[] = [];
+  private typingListeners: ((playerId: string, text: string, turnSeq: number) => void)[] = [];
+  private verdictListeners: ((v: Verdict) => void)[] = [];
+  private typingTimer: number | undefined;
+  private typingSentAt = 0;
+  private typingPending: string | null = null;
   private timer: number | undefined;
   private hello: number | undefined;
   private present = new Set<string>();
@@ -112,6 +125,14 @@ export class PartyController {
   }
   onNotice(cb: (text: string) => void) {
     this.noticeListeners.push(cb);
+  }
+  /** Live text the current player is typing (including your own). */
+  onTyping(cb: (playerId: string, text: string, turnSeq: number) => void) {
+    this.typingListeners.push(cb);
+  }
+  /** A rejected answer (invalid or already said), for everyone to see. */
+  onVerdict(cb: (v: Verdict) => void) {
+    this.verdictListeners.push(cb);
   }
 
   private view(): PartyView {
@@ -204,6 +225,24 @@ export class PartyController {
     else this.send({ t: 'answer', from: this.me, raw, turnSeq: this.state.turnStartedAt });
   }
 
+  /** Share what you are typing on your turn; sent at most every 90 ms. */
+  typing(text: string) {
+    if (!this.state) return;
+    const turnSeq = this.state.turnStartedAt;
+    this.typingListeners.forEach((cb) => cb(this.me, text, turnSeq));
+    this.typingPending = text;
+    const flush = () => {
+      this.typingTimer = undefined;
+      if (this.typingPending === null || !this.state) return;
+      this.typingSentAt = Date.now();
+      this.send({ t: 'typing', from: this.me, text: this.typingPending.slice(0, 60), turnSeq: this.state.turnStartedAt });
+      this.typingPending = null;
+    };
+    const wait = 90 - (Date.now() - this.typingSentAt);
+    if (wait <= 0) flush();
+    else if (this.typingTimer === undefined) this.typingTimer = window.setTimeout(flush, wait);
+  }
+
   setSettings(changes: Partial<PartySettings>) {
     if (!this.isHost || !this.state) return;
     this.apply(updateSettings(this.state, changes));
@@ -255,6 +294,14 @@ export class PartyController {
     }
     if (m.t === 'notice') {
       if (m.to === this.me) this.notice(m.text);
+      return;
+    }
+    if (m.t === 'typing') {
+      this.typingListeners.forEach((cb) => cb(m.from, m.text, m.turnSeq));
+      return;
+    }
+    if (m.t === 'verdict') {
+      this.verdictListeners.forEach((cb) => cb({ player: m.player, kind: m.kind, raw: m.raw, by: m.by }));
       return;
     }
     if (!this.isHost || !this.state) return;
@@ -386,6 +433,12 @@ export class PartyController {
       text = by?.id === from ? 'You already said that!' : `Already said by ${by?.name ?? 'someone'}!`;
     }
     if (!text) return;
+    if (outcome.kind === 'invalid' || outcome.kind === 'repeat') {
+      const by = outcome.kind === 'repeat' ? playerById(this.state, outcome.by)?.name : undefined;
+      const v: Verdict = { player: from, kind: outcome.kind, raw, by };
+      this.verdictListeners.forEach((cb) => cb(v));
+      this.send({ t: 'verdict', from: this.me, ...v });
+    }
     if (from === this.me) this.notice(text);
     else this.send({ t: 'notice', from: this.me, to: from, text });
   }

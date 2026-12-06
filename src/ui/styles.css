@@ -229,7 +229,7 @@ body {
 .hint { margin: 0; color: var(--ink-soft); font-size: 0.95rem; }
 .hint::before { content: '▲ '; color: var(--magenta); }
 
-.answer-bar { position: sticky; bottom: 0; display: grid; gap: 10px; padding-top: 10px; }
+.answer-bar { position: sticky; bottom: 0; display: grid; gap: 10px; padding: 10px 0 26px; }
 
 .timer { display: grid; grid-template-columns: 2.4ch 1fr; align-items: center; gap: 10px; }
 .timer-secs {
@@ -342,7 +342,7 @@ body {
 .popular .pct { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .planet-dot { width: auto; height: 16px; justify-self: center; }
 
-.bottom-bar { position: sticky; bottom: 0; display: grid; padding: 14px 0 max(2px, env(safe-area-inset-bottom)); }
+.bottom-bar { position: sticky; bottom: 0; display: grid; padding: 14px 0 calc(26px + env(safe-area-inset-bottom)); }
 
 /* ---------- Results ---------- */
 
@@ -936,19 +936,19 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 /* ---------- QZ trademark ---------- */
 .qz-mark {
   position: fixed;
-  right: calc(8px + env(safe-area-inset-right));
-  bottom: calc(6px + env(safe-area-inset-bottom));
+  left: calc(10px + env(safe-area-inset-left));
+  bottom: calc(8px + env(safe-area-inset-bottom));
   z-index: 4;
   pointer-events: none;
   user-select: none;
   font-family: 'Press Start 2P', var(--font-pixel);
-  font-size: 9px;
+  font-size: 18px;
   line-height: 1;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   color: transparent;
   background: linear-gradient(180deg, #fff 0%, var(--cyan) 45%, var(--violet) 100%);
   -webkit-background-clip: text;
   background-clip: text;
-  filter: drop-shadow(1px 1px 0 #000) drop-shadow(0 0 4px rgb(138 92 255 / 0.55));
+  filter: drop-shadow(2px 2px 0 #000) drop-shadow(0 0 6px rgb(138 92 255 / 0.55));
   opacity: 0.5;
 }

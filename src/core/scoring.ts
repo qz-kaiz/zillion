@@ -32,14 +32,33 @@ export function totalScore(answers: readonly Answer[]): number {
   return answers.reduce((sum, a) => sum + a.points, 0);
 }
 
-export type RarityTier = 'invalid' | 'common' | 'uncommon' | 'rare' | 'ultra-rare' | 'unique';
+/**
+ * Where an answer "lands" in the solar system. The rarer the answer, the
+ * farther from the Sun it travels. Ordered from most common to rarest.
+ */
+export const DESTINATIONS = [
+  { id: 'moon', name: 'Moon', minShare: 0.25 },
+  { id: 'mercury', name: 'Mercury', minShare: 0.15 },
+  { id: 'venus', name: 'Venus', minShare: 0.09 },
+  { id: 'mars', name: 'Mars', minShare: 0.05 },
+  { id: 'jupiter', name: 'Jupiter', minShare: 0.025 },
+  { id: 'saturn', name: 'Saturn', minShare: 0.012 },
+  { id: 'uranus', name: 'Uranus', minShare: 0.006 },
+  { id: 'neptune', name: 'Neptune', minShare: 0.0025 },
+  { id: 'pluto', name: 'Pluto', minShare: 0 },
+] as const;
 
-/** Label for the end screen, based on how many players shared the answer. */
-export function rarityTier(share: number | null): RarityTier {
-  if (share === null) return 'invalid';
-  if (share === 0) return 'unique';
-  if (share < 0.01) return 'ultra-rare';
-  if (share < 0.05) return 'rare';
-  if (share < 0.2) return 'uncommon';
-  return 'common';
+export type DestinationId = (typeof DESTINATIONS)[number]['id'];
+export type Destination = (typeof DESTINATIONS)[number];
+
+/** The destination for a share, or null for an invalid answer (no launch). */
+export function destinationFor(share: number | null): Destination | null {
+  if (share === null) return null;
+  return DESTINATIONS.find((d) => share >= d.minShare) ?? DESTINATIONS[DESTINATIONS.length - 1]!;
+}
+
+/** 0 for the Moon up to 8 for Pluto; -1 for invalid. */
+export function destinationIndex(share: number | null): number {
+  const d = destinationFor(share);
+  return d ? DESTINATIONS.indexOf(d) : -1;
 }

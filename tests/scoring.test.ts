@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import type { Answer, RarityStats } from '../src/core/model';
-import { MIN_VALID_POINTS, pointsFor, rarityTier, shareOf, totalScore } from '../src/core/scoring';
+import {
+  destinationFor,
+  destinationIndex,
+  MIN_VALID_POINTS,
+  pointsFor,
+  shareOf,
+  totalScore,
+} from '../src/core/scoring';
 
 const stats: RarityStats = { questionId: 'q', counts: { a: 50, b: 10, c: 1 }, total: 100 };
 
@@ -49,13 +56,29 @@ describe('totalScore', () => {
   });
 });
 
-describe('rarityTier', () => {
-  it('labels shares', () => {
-    expect(rarityTier(null)).toBe('invalid');
-    expect(rarityTier(0)).toBe('unique');
-    expect(rarityTier(0.005)).toBe('ultra-rare');
-    expect(rarityTier(0.03)).toBe('rare');
-    expect(rarityTier(0.1)).toBe('uncommon');
-    expect(rarityTier(0.5)).toBe('common');
+describe('destinationFor', () => {
+  it('sends common answers to the Moon and rare ones out to Pluto', () => {
+    expect(destinationFor(null)).toBeNull();
+    expect(destinationFor(0.6)!.id).toBe('moon');
+    expect(destinationFor(0.25)!.id).toBe('moon');
+    expect(destinationFor(0.2)!.id).toBe('mercury');
+    expect(destinationFor(0.1)!.id).toBe('venus');
+    expect(destinationFor(0.06)!.id).toBe('mars');
+    expect(destinationFor(0.03)!.id).toBe('jupiter');
+    expect(destinationFor(0.015)!.id).toBe('saturn');
+    expect(destinationFor(0.008)!.id).toBe('uranus');
+    expect(destinationFor(0.003)!.id).toBe('neptune');
+    expect(destinationFor(0.001)!.id).toBe('pluto');
+    expect(destinationFor(0)!.id).toBe('pluto');
+  });
+
+  it('never sends a rarer answer to a closer destination', () => {
+    let last = Infinity;
+    for (let s = 0; s <= 1; s += 0.001) {
+      const i = destinationIndex(s);
+      expect(i).toBeLessThanOrEqual(last);
+      last = i;
+    }
+    expect(destinationIndex(null)).toBe(-1);
   });
 });

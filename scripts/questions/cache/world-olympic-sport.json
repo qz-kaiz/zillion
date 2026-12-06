@@ -1,6 +1,6 @@
 {
  "id": "world-olympic-sport",
- "fetchedAt": "2026-12-06T10:03:49.217Z",
+ "fetchedAt": "2026-12-06T10:10:26.938Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -81,7 +81,7 @@
    "name": "Wrestling",
    "aliases": [],
    "wiki": "Wrestling",
-   "popularity": 33738
+   "popularity": 33208
   },
   {
    "name": "Judo",
@@ -93,7 +93,7 @@
    "name": "Taekwondo",
    "aliases": [],
    "wiki": "Taekwondo",
-   "popularity": 66314
+   "popularity": 64998
   },
   {
    "name": "Fencing",
@@ -105,7 +105,7 @@
    "name": "Archery",
    "aliases": [],
    "wiki": "Archery",
-   "popularity": 17822
+   "popularity": 17533
   },
   {
    "name": "Shooting",
@@ -117,7 +117,7 @@
    "name": "Cycling",
    "aliases": [],
    "wiki": "Cycling",
-   "popularity": 25401
+   "popularity": 25092
   },
   {
    "name": "BMX",
@@ -131,13 +131,13 @@
     "mountain bike"
    ],
    "wiki": "Mountain biking",
-   "popularity": 5871
+   "popularity": 5796
   },
   {
    "name": "Rowing",
    "aliases": [],
    "wiki": "Rowing (sport)",
-   "popularity": 14498
+   "popularity": 14300
   },
   {
    "name": "Canoeing",
@@ -153,19 +153,19 @@
    "name": "Sailing",
    "aliases": [],
    "wiki": "Sailing (sport)",
-   "popularity": 4003
+   "popularity": 3942
   },
   {
    "name": "Diving",
    "aliases": [],
    "wiki": "Diving (sport)",
-   "popularity": 7363
+   "popularity": 7271
   },
   {
    "name": "Water polo",
    "aliases": [],
    "wiki": "Water polo",
-   "popularity": 19595
+   "popularity": 19275
   },
   {
    "name": "Artistic swimming",
@@ -173,7 +173,7 @@
     "synchronized swimming"
    ],
    "wiki": "Synchronised swimming",
-   "popularity": 4059
+   "popularity": 4007
   },
   {
    "name": "Equestrian",
@@ -182,7 +182,7 @@
     "equestrianism"
    ],
    "wiki": "Equestrianism",
-   "popularity": 30908
+   "popularity": 31372
   },
   {
    "name": "Weightlifting",
@@ -190,13 +190,13 @@
     "weight lifting"
    ],
    "wiki": "Olympic weightlifting",
-   "popularity": 16018
+   "popularity": 15801
   },
   {
    "name": "Handball",
    "aliases": [],
    "wiki": "Handball",
-   "popularity": 28062
+   "popularity": 28512
   },
   {
    "name": "Field hockey",
@@ -212,7 +212,7 @@
     "rugby"
    ],
    "wiki": "Rugby sevens",
-   "popularity": 9931
+   "popularity": 9629
   },
   {
    "name": "Golf",
@@ -224,7 +224,7 @@
    "name": "Triathlon",
    "aliases": [],
    "wiki": "Triathlon",
-   "popularity": 25869
+   "popularity": 26230
   },
   {
    "name": "Modern pentathlon",
@@ -238,13 +238,13 @@
    "name": "Skateboarding",
    "aliases": [],
    "wiki": "Skateboarding",
-   "popularity": 17243
+   "popularity": 17013
   },
   {
    "name": "Surfing",
    "aliases": [],
    "wiki": "Surfing",
-   "popularity": 19906
+   "popularity": 19673
   },
   {
    "name": "Sport climbing",
@@ -261,7 +261,7 @@
     "breakdancing"
    ],
    "wiki": "Breakdancing",
-   "popularity": 16567
+   "popularity": 16359
   },
   {
    "name": "Marathon",
@@ -331,13 +331,13 @@
    "name": "Luge",
    "aliases": [],
    "wiki": "Luge",
-   "popularity": 8952
+   "popularity": 9104
   },
   {
    "name": "Skeleton",
    "aliases": [],
    "wiki": "Skeleton (sport)",
-   "popularity": 16440
+   "popularity": 16088
   },
   {
    "name": "Curling",
@@ -349,7 +349,7 @@
    "name": "Biathlon",
    "aliases": [],
    "wiki": "Biathlon",
-   "popularity": 15280
+   "popularity": 15676
   },
   {
    "name": "Freestyle skiing",
@@ -379,7 +379,7 @@
    "name": "Lacrosse",
    "aliases": [],
    "wiki": "Lacrosse",
-   "popularity": 70046
+   "popularity": 69153
   },
   {
    "name": "Cricket",
@@ -391,7 +391,7 @@
    "name": "Flag football",
    "aliases": [],
    "wiki": "Flag football",
-   "popularity": 19032
+   "popularity": 18821
   }
  ]
 }

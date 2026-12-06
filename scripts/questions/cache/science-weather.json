@@ -1,6 +1,6 @@
 {
  "id": "science-weather",
- "fetchedAt": "2026-12-06T10:05:15.990Z",
+ "fetchedAt": "2026-12-06T10:11:43.321Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -24,9 +24,8 @@
   {
    "name": "Sleet",
    "aliases": [],
-   "wiki": "Sleet",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Ice pellets",
+   "popularity": 3824
   },
   {
    "name": "Fog",
@@ -164,7 +163,7 @@
    "name": "Ice storm",
    "aliases": [],
    "wiki": "Ice storm",
-   "popularity": 4360
+   "popularity": 4428
   },
   {
    "name": "Drizzle",
@@ -179,7 +178,7 @@
     "sun"
    ],
    "wiki": "Sunlight",
-   "popularity": 17963
+   "popularity": 18218
   },
   {
    "name": "Cloud",
@@ -212,7 +211,7 @@
    "name": "Smog",
    "aliases": [],
    "wiki": "Smog",
-   "popularity": 12230
+   "popularity": 12400
   },
   {
    "name": "Waterspout",
@@ -230,7 +229,7 @@
    "name": "Mist",
    "aliases": [],
    "wiki": "Mist",
-   "popularity": 8597
+   "popularity": 8757
   },
   {
    "name": "Humidity",

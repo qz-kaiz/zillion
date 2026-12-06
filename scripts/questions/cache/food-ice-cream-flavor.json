@@ -1,6 +1,6 @@
 {
  "id": "food-ice-cream-flavor",
- "fetchedAt": "2026-12-06T10:02:29.974Z",
+ "fetchedAt": "2026-12-06T10:09:22.551Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -58,13 +58,13 @@
    "name": "Butter pecan",
    "aliases": [],
    "wiki": "Butter pecan",
-   "popularity": 3005
+   "popularity": 3055
   },
   {
    "name": "Neapolitan",
    "aliases": [],
    "wiki": "Neapolitan ice cream",
-   "popularity": 17625
+   "popularity": 17334
   },
   {
    "name": "Pistachio",
@@ -120,9 +120,8 @@
    "aliases": [
     "sherbet"
    ],
-   "wiki": "Sherbet",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Sherbet (frozen dessert)",
+   "popularity": 13345
   },
   {
    "name": "Green tea",
@@ -130,7 +129,7 @@
     "matcha"
    ],
    "wiki": "Green tea ice cream",
-   "popularity": 2258
+   "popularity": 2226
   },
   {
    "name": "Ube",
@@ -186,13 +185,13 @@
    "name": "Spumoni",
    "aliases": [],
    "wiki": "Spumoni",
-   "popularity": 12218
+   "popularity": 11999
   },
   {
    "name": "Stracciatella",
    "aliases": [],
    "wiki": "Stracciatella (ice cream)",
-   "popularity": 12458
+   "popularity": 12294
   },
   {
    "name": "Dulce de leche",
@@ -247,7 +246,7 @@
    "name": "Black sesame",
    "aliases": [],
    "wiki": "Sesame",
-   "popularity": 39965
+   "popularity": 40580
   },
   {
    "name": "Lychee",

@@ -1,6 +1,6 @@
 {
  "id": "world-currency",
- "fetchedAt": "2026-12-06T10:03:39.629Z",
+ "fetchedAt": "2026-12-06T10:10:18.695Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -11,7 +11,7 @@
     "USD"
    ],
    "wiki": "United States dollar",
-   "popularity": 138273
+   "popularity": 136318
   },
   {
    "name": "Euro",
@@ -35,7 +35,7 @@
     "GBP"
    ],
    "wiki": "Pound sterling",
-   "popularity": 96462
+   "popularity": 95122
   },
   {
    "name": "Chinese yuan",
@@ -45,7 +45,7 @@
     "RMB"
    ],
    "wiki": "Renminbi",
-   "popularity": 72954
+   "popularity": 71918
   },
   {
    "name": "Indian rupee",
@@ -90,7 +90,7 @@
     "Korean won"
    ],
    "wiki": "South Korean won",
-   "popularity": 32881
+   "popularity": 33343
   },
   {
    "name": "Russian ruble",
@@ -107,7 +107,7 @@
     "real"
    ],
    "wiki": "Brazilian real",
-   "popularity": 26832
+   "popularity": 27146
   },
   {
    "name": "Bitcoin",
@@ -131,7 +131,7 @@
    "name": "Philippine peso",
    "aliases": [],
    "wiki": "Philippine peso",
-   "popularity": 19120
+   "popularity": 18871
   },
   {
    "name": "Thai baht",
@@ -139,7 +139,7 @@
     "baht"
    ],
    "wiki": "Thai baht",
-   "popularity": 23135
+   "popularity": 22776
   },
   {
    "name": "Vietnamese dong",
@@ -148,7 +148,7 @@
     "đồng"
    ],
    "wiki": "Vietnamese đồng",
-   "popularity": 24056
+   "popularity": 24412
   },
   {
    "name": "Indonesian rupiah",
@@ -173,7 +173,7 @@
     "shekels"
    ],
    "wiki": "Israeli new shekel",
-   "popularity": 36405
+   "popularity": 36841
   },
   {
    "name": "Saudi riyal",
@@ -203,7 +203,7 @@
    "name": "Hong Kong dollar",
    "aliases": [],
    "wiki": "Hong Kong dollar",
-   "popularity": 17705
+   "popularity": 17354
   },
   {
    "name": "Singapore dollar",
@@ -215,7 +215,7 @@
    "name": "New Zealand dollar",
    "aliases": [],
    "wiki": "New Zealand dollar",
-   "popularity": 18453
+   "popularity": 18248
   },
   {
    "name": "Swedish krona",
@@ -223,7 +223,7 @@
     "krona"
    ],
    "wiki": "Swedish krona",
-   "popularity": 24659
+   "popularity": 25021
   },
   {
    "name": "Norwegian krone",
@@ -252,7 +252,7 @@
    "name": "Egyptian pound",
    "aliases": [],
    "wiki": "Egyptian pound",
-   "popularity": 19157
+   "popularity": 19399
   },
   {
    "name": "Nigerian naira",
@@ -260,7 +260,7 @@
     "naira"
    ],
    "wiki": "Nigerian naira",
-   "popularity": 16585
+   "popularity": 16739
   },
   {
    "name": "Argentine peso",
@@ -275,13 +275,13 @@
     "mark"
    ],
    "wiki": "Deutsche Mark",
-   "popularity": 24961
+   "popularity": 25331
   },
   {
    "name": "Italian lira",
    "aliases": [],
    "wiki": "Italian lira",
-   "popularity": 16551
+   "popularity": 16275
   },
   {
    "name": "Peseta",
@@ -289,7 +289,7 @@
     "Spanish peseta"
    ],
    "wiki": "Spanish peseta",
-   "popularity": 24458
+   "popularity": 24272
   },
   {
    "name": "Drachma",
@@ -312,7 +312,7 @@
     "shilling"
    ],
    "wiki": "Kenyan shilling",
-   "popularity": 7377
+   "popularity": 7466
   },
   {
    "name": "Malaysian ringgit",
@@ -326,7 +326,7 @@
    "name": "Pakistani rupee",
    "aliases": [],
    "wiki": "Pakistani rupee",
-   "popularity": 15663
+   "popularity": 15893
   },
   {
    "name": "Iranian rial",

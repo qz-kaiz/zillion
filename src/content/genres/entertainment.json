@@ -16,7 +16,7 @@
           "aliases": [
             "Cardinals"
           ],
-          "popularity": 143441
+          "popularity": 141993
         },
         {
           "id": "atlanta-falcons",
@@ -32,7 +32,7 @@
           "aliases": [
             "Ravens"
           ],
-          "popularity": 146528
+          "popularity": 145478
         },
         {
           "id": "buffalo-bills",
@@ -48,7 +48,7 @@
           "aliases": [
             "Panthers"
           ],
-          "popularity": 105608
+          "popularity": 103979
         },
         {
           "id": "chicago-bears",
@@ -88,7 +88,7 @@
           "aliases": [
             "Broncos"
           ],
-          "popularity": 118078
+          "popularity": 119413
         },
         {
           "id": "detroit-lions",
@@ -104,7 +104,7 @@
           "aliases": [
             "Packers"
           ],
-          "popularity": 203911
+          "popularity": 202243
         },
         {
           "id": "houston-texans",
@@ -112,7 +112,7 @@
           "aliases": [
             "Texans"
           ],
-          "popularity": 97138
+          "popularity": 96224
         },
         {
           "id": "indianapolis-colts",
@@ -129,7 +129,7 @@
             "Jaguars",
             "Jags"
           ],
-          "popularity": 135872
+          "popularity": 134617
         },
         {
           "id": "kansas-city-chiefs",
@@ -146,7 +146,7 @@
             "Raiders",
             "Oakland Raiders"
           ],
-          "popularity": 197285
+          "popularity": 195106
         },
         {
           "id": "los-angeles-chargers",
@@ -155,7 +155,7 @@
             "Chargers",
             "LA Chargers"
           ],
-          "popularity": 142475
+          "popularity": 141428
         },
         {
           "id": "los-angeles-rams",
@@ -205,7 +205,7 @@
           "aliases": [
             "Giants"
           ],
-          "popularity": 175993
+          "popularity": 173934
         },
         {
           "id": "new-york-jets",
@@ -221,7 +221,7 @@
           "aliases": [
             "Eagles"
           ],
-          "popularity": 177780
+          "popularity": 176067
         },
         {
           "id": "pittsburgh-steelers",
@@ -229,7 +229,7 @@
           "aliases": [
             "Steelers"
           ],
-          "popularity": 178434
+          "popularity": 176894
         },
         {
           "id": "san-francisco-49ers",
@@ -247,7 +247,7 @@
           "aliases": [
             "Seahawks"
           ],
-          "popularity": 167207
+          "popularity": 165521
         },
         {
           "id": "tampa-bay-buccaneers",
@@ -264,7 +264,7 @@
           "aliases": [
             "Titans"
           ],
-          "popularity": 106325
+          "popularity": 105310
         },
         {
           "id": "washington-commanders",
@@ -577,7 +577,7 @@
           "aliases": [
             "Red Sox"
           ],
-          "popularity": 89480
+          "popularity": 88697
         },
         {
           "id": "chicago-cubs",
@@ -601,7 +601,7 @@
           "aliases": [
             "Reds"
           ],
-          "popularity": 46060
+          "popularity": 45575
         },
         {
           "id": "cleveland-guardians",
@@ -618,7 +618,7 @@
           "aliases": [
             "Rockies"
           ],
-          "popularity": 37514
+          "popularity": 37229
         },
         {
           "id": "detroit-tigers",
@@ -626,7 +626,7 @@
           "aliases": [
             "Tigers"
           ],
-          "popularity": 44716
+          "popularity": 44222
         },
         {
           "id": "houston-astros",
@@ -675,7 +675,7 @@
           "aliases": [
             "Brewers"
           ],
-          "popularity": 868880
+          "popularity": 869728
         },
         {
           "id": "minnesota-twins",
@@ -683,7 +683,7 @@
           "aliases": [
             "Twins"
           ],
-          "popularity": 42638
+          "popularity": 42273
         },
         {
           "id": "new-york-mets",
@@ -691,7 +691,7 @@
           "aliases": [
             "Mets"
           ],
-          "popularity": 79092
+          "popularity": 78205
         },
         {
           "id": "new-york-yankees",
@@ -699,7 +699,7 @@
           "aliases": [
             "Yankees"
           ],
-          "popularity": 151670
+          "popularity": 150320
         },
         {
           "id": "athletics",
@@ -708,7 +708,8 @@
             "A's",
             "Oakland Athletics",
             "Oakland A's"
-          ]
+          ],
+          "popularity": 64490
         },
         {
           "id": "philadelphia-phillies",
@@ -732,7 +733,7 @@
           "aliases": [
             "Padres"
           ],
-          "popularity": 76704
+          "popularity": 76172
         },
         {
           "id": "san-francisco-giants",
@@ -740,7 +741,7 @@
           "aliases": [
             "SF Giants"
           ],
-          "popularity": 55592
+          "popularity": 55042
         },
         {
           "id": "seattle-mariners",
@@ -767,7 +768,8 @@
         {
           "id": "texas-rangers",
           "canonical": "Texas Rangers",
-          "aliases": []
+          "aliases": [],
+          "popularity": 46760
         },
         {
           "id": "toronto-blue-jays",
@@ -784,7 +786,7 @@
             "Nationals",
             "Nats"
           ],
-          "popularity": 38632
+          "popularity": 38250
         }
       ]
     },
@@ -803,7 +805,7 @@
           "aliases": [
             "Ducks"
           ],
-          "popularity": 78652
+          "popularity": 77243
         },
         {
           "id": "boston-bruins",
@@ -811,7 +813,7 @@
           "aliases": [
             "Bruins"
           ],
-          "popularity": 62570
+          "popularity": 61441
         },
         {
           "id": "buffalo-sabres",
@@ -827,7 +829,7 @@
           "aliases": [
             "Flames"
           ],
-          "popularity": 48708
+          "popularity": 47851
         },
         {
           "id": "carolina-hurricanes",
@@ -836,7 +838,7 @@
             "Hurricanes",
             "Canes"
           ],
-          "popularity": 65004
+          "popularity": 63930
         },
         {
           "id": "chicago-blackhawks",
@@ -844,7 +846,7 @@
           "aliases": [
             "Blackhawks"
           ],
-          "popularity": 60374
+          "popularity": 59512
         },
         {
           "id": "colorado-avalanche",
@@ -853,7 +855,7 @@
             "Avalanche",
             "Avs"
           ],
-          "popularity": 49009
+          "popularity": 48382
         },
         {
           "id": "columbus-blue-jackets",
@@ -869,7 +871,7 @@
           "aliases": [
             "Stars"
           ],
-          "popularity": 38717
+          "popularity": 38204
         },
         {
           "id": "detroit-red-wings",
@@ -885,13 +887,13 @@
           "aliases": [
             "Oilers"
           ],
-          "popularity": 72115
+          "popularity": 71206
         },
         {
           "id": "florida-panthers",
           "canonical": "Florida Panthers",
           "aliases": [],
-          "popularity": 56137
+          "popularity": 55212
         },
         {
           "id": "los-angeles-kings",
@@ -899,7 +901,7 @@
           "aliases": [
             "LA Kings"
           ],
-          "popularity": 46336
+          "popularity": 45753
         },
         {
           "id": "minnesota-wild",
@@ -907,7 +909,7 @@
           "aliases": [
             "Wild"
           ],
-          "popularity": 50245
+          "popularity": 49551
         },
         {
           "id": "montreal-canadiens",
@@ -925,7 +927,7 @@
             "Predators",
             "Preds"
           ],
-          "popularity": 38159
+          "popularity": 37495
         },
         {
           "id": "new-jersey-devils",
@@ -933,7 +935,7 @@
           "aliases": [
             "Devils"
           ],
-          "popularity": 62089
+          "popularity": 61226
         },
         {
           "id": "new-york-islanders",
@@ -941,13 +943,13 @@
           "aliases": [
             "Islanders"
           ],
-          "popularity": 55219
+          "popularity": 54121
         },
         {
           "id": "new-york-rangers",
           "canonical": "New York Rangers",
           "aliases": [],
-          "popularity": 61563
+          "popularity": 60624
         },
         {
           "id": "ottawa-senators",
@@ -956,7 +958,7 @@
             "Senators",
             "Sens"
           ],
-          "popularity": 47643
+          "popularity": 47003
         },
         {
           "id": "philadelphia-flyers",
@@ -964,7 +966,7 @@
           "aliases": [
             "Flyers"
           ],
-          "popularity": 44006
+          "popularity": 43471
         },
         {
           "id": "pittsburgh-penguins",
@@ -973,7 +975,7 @@
             "Penguins",
             "Pens"
           ],
-          "popularity": 52494
+          "popularity": 51552
         },
         {
           "id": "san-jose-sharks",
@@ -981,7 +983,7 @@
           "aliases": [
             "Sharks"
           ],
-          "popularity": 60670
+          "popularity": 59685
         },
         {
           "id": "seattle-kraken",
@@ -989,7 +991,7 @@
           "aliases": [
             "Kraken"
           ],
-          "popularity": 66310
+          "popularity": 65373
         },
         {
           "id": "st-louis-blues",
@@ -997,7 +999,7 @@
           "aliases": [
             "Blues"
           ],
-          "popularity": 39274
+          "popularity": 38541
         },
         {
           "id": "tampa-bay-lightning",
@@ -1006,7 +1008,7 @@
             "Lightning",
             "Bolts"
           ],
-          "popularity": 44364
+          "popularity": 43857
         },
         {
           "id": "toronto-maple-leafs",
@@ -1024,7 +1026,7 @@
             "Mammoth",
             "Utah Hockey Club"
           ],
-          "popularity": 110015
+          "popularity": 109041
         },
         {
           "id": "vancouver-canucks",
@@ -1040,7 +1042,7 @@
           "aliases": [
             "Golden Knights"
           ],
-          "popularity": 67427
+          "popularity": 66724
         },
         {
           "id": "washington-capitals",
@@ -1055,7 +1057,7 @@
           "id": "winnipeg-jets",
           "canonical": "Winnipeg Jets",
           "aliases": [],
-          "popularity": 72813
+          "popularity": 72056
         }
       ]
     },
@@ -1076,7 +1078,7 @@
             "Alabama Crimson Tide",
             "Crimson Tide"
           ],
-          "popularity": 145596
+          "popularity": 142976
         },
         {
           "id": "georgia",
@@ -1124,7 +1126,7 @@
             "Louisiana State",
             "LSU Tigers"
           ],
-          "popularity": 77325
+          "popularity": 76255
         },
         {
           "id": "clemson",
@@ -1132,7 +1134,7 @@
           "aliases": [
             "Clemson Tigers"
           ],
-          "popularity": 54219
+          "popularity": 53262
         },
         {
           "id": "notre-dame",
@@ -1150,7 +1152,7 @@
             "Southern California",
             "USC Trojans"
           ],
-          "popularity": 65397
+          "popularity": 64412
         },
         {
           "id": "oregon",
@@ -1159,7 +1161,7 @@
             "Oregon Ducks",
             "Ducks"
           ],
-          "popularity": 55050
+          "popularity": 53280
         },
         {
           "id": "florida",
@@ -1169,7 +1171,7 @@
             "Florida Gators",
             "Gators"
           ],
-          "popularity": 67831
+          "popularity": 66457
         },
         {
           "id": "oklahoma",
@@ -1179,7 +1181,7 @@
             "Oklahoma Sooners",
             "Sooners"
           ],
-          "popularity": 64752
+          "popularity": 63723
         },
         {
           "id": "penn-state",
@@ -1188,7 +1190,7 @@
             "Penn State Nittany Lions",
             "Nittany Lions"
           ],
-          "popularity": 48099
+          "popularity": 47423
         },
         {
           "id": "tennessee",
@@ -1197,7 +1199,7 @@
             "Tennessee Volunteers",
             "Volunteers"
           ],
-          "popularity": 66933
+          "popularity": 65793
         },
         {
           "id": "auburn",
@@ -1225,7 +1227,7 @@
             "Florida State Seminoles",
             "Seminoles"
           ],
-          "popularity": 62576
+          "popularity": 61037
         },
         {
           "id": "miami",
@@ -1254,7 +1256,7 @@
             "Iowa Hawkeyes",
             "Hawkeyes"
           ],
-          "popularity": 41952
+          "popularity": 41164
         },
         {
           "id": "nebraska",
@@ -1263,7 +1265,7 @@
             "Nebraska Cornhuskers",
             "Cornhuskers"
           ],
-          "popularity": 60929
+          "popularity": 59991
         },
         {
           "id": "washington",
@@ -1272,7 +1274,7 @@
             "UW",
             "Washington Huskies"
           ],
-          "popularity": 50900
+          "popularity": 49888
         },
         {
           "id": "ucla",
@@ -1281,7 +1283,7 @@
             "UCLA Bruins",
             "Bruins"
           ],
-          "popularity": 72185
+          "popularity": 70992
         },
         {
           "id": "stanford",
@@ -1290,7 +1292,7 @@
             "Stanford Cardinal",
             "Cardinal"
           ],
-          "popularity": 41669
+          "popularity": 41144
         },
         {
           "id": "utah",
@@ -1316,7 +1318,7 @@
           "aliases": [
             "Mississippi State Bulldogs"
           ],
-          "popularity": 27802
+          "popularity": 27480
         },
         {
           "id": "arkansas",
@@ -1333,7 +1335,7 @@
           "aliases": [
             "South Carolina Gamecocks"
           ],
-          "popularity": 42423
+          "popularity": 41517
         },
         {
           "id": "kentucky",
@@ -1341,7 +1343,7 @@
           "aliases": [
             "Kentucky Wildcats"
           ],
-          "popularity": 42938
+          "popularity": 42546
         },
         {
           "id": "missouri",
@@ -1350,7 +1352,7 @@
             "Mizzou",
             "Missouri Tigers"
           ],
-          "popularity": 31437
+          "popularity": 30971
         },
         {
           "id": "vanderbilt",
@@ -1360,7 +1362,7 @@
             "Vanderbilt Commodores",
             "Commodores"
           ],
-          "popularity": 28294
+          "popularity": 27961
         },
         {
           "id": "oklahoma-state",
@@ -1368,7 +1370,7 @@
           "aliases": [
             "Oklahoma State Cowboys"
           ],
-          "popularity": 32481
+          "popularity": 32011
         },
         {
           "id": "tcu",
@@ -1377,7 +1379,7 @@
             "TCU Horned Frogs",
             "Horned Frogs"
           ],
-          "popularity": 34787
+          "popularity": 33655
         },
         {
           "id": "baylor",
@@ -1385,7 +1387,7 @@
           "aliases": [
             "Baylor Bears"
           ],
-          "popularity": 28989
+          "popularity": 28492
         },
         {
           "id": "texas-tech",
@@ -1403,7 +1405,7 @@
             "K-State",
             "Kansas State Wildcats"
           ],
-          "popularity": 16555
+          "popularity": 16251
         },
         {
           "id": "kansas",
@@ -1421,7 +1423,7 @@
             "Iowa State Cyclones",
             "Cyclones"
           ],
-          "popularity": 22145
+          "popularity": 21654
         },
         {
           "id": "west-virginia",
@@ -1429,7 +1431,7 @@
           "aliases": [
             "West Virginia Mountaineers"
           ],
-          "popularity": 33387
+          "popularity": 32725
         },
         {
           "id": "byu",
@@ -1447,7 +1449,7 @@
             "Cincinnati Bearcats",
             "Bearcats"
           ],
-          "popularity": 29138
+          "popularity": 28486
         },
         {
           "id": "houston",
@@ -1455,7 +1457,7 @@
           "aliases": [
             "Houston Cougars"
           ],
-          "popularity": 23839
+          "popularity": 23446
         },
         {
           "id": "ucf",
@@ -1473,7 +1475,7 @@
           "aliases": [
             "Arizona Wildcats"
           ],
-          "popularity": 26672
+          "popularity": 26341
         },
         {
           "id": "arizona-state",
@@ -1483,7 +1485,7 @@
             "Arizona State Sun Devils",
             "Sun Devils"
           ],
-          "popularity": 24843
+          "popularity": 24434
         },
         {
           "id": "colorado",
@@ -1492,7 +1494,7 @@
             "Colorado Buffaloes",
             "Buffaloes"
           ],
-          "popularity": 45280
+          "popularity": 44507
         },
         {
           "id": "michigan-state",
@@ -1500,7 +1502,7 @@
           "aliases": [
             "Michigan State Spartans"
           ],
-          "popularity": 38972
+          "popularity": 38489
         },
         {
           "id": "minnesota",
@@ -1509,7 +1511,7 @@
             "Minnesota Golden Gophers",
             "Golden Gophers"
           ],
-          "popularity": 32524
+          "popularity": 32133
         },
         {
           "id": "illinois",
@@ -1518,7 +1520,7 @@
             "Illinois Fighting Illini",
             "Fighting Illini"
           ],
-          "popularity": 24132
+          "popularity": 23810
         },
         {
           "id": "northwestern",
@@ -1526,7 +1528,7 @@
           "aliases": [
             "Northwestern Wildcats"
           ],
-          "popularity": 52757
+          "popularity": 51591
         },
         {
           "id": "purdue",
@@ -1535,7 +1537,7 @@
             "Purdue Boilermakers",
             "Boilermakers"
           ],
-          "popularity": 35709
+          "popularity": 35159
         },
         {
           "id": "indiana",
@@ -1544,7 +1546,7 @@
             "Indiana Hoosiers",
             "Hoosiers"
           ],
-          "popularity": 68140
+          "popularity": 66703
         },
         {
           "id": "maryland",
@@ -1553,7 +1555,7 @@
             "Maryland Terrapins",
             "Terrapins"
           ],
-          "popularity": 29887
+          "popularity": 29374
         },
         {
           "id": "rutgers",
@@ -1562,7 +1564,7 @@
             "Rutgers Scarlet Knights",
             "Scarlet Knights"
           ],
-          "popularity": 25679
+          "popularity": 25281
         },
         {
           "id": "virginia-tech",
@@ -1571,7 +1573,7 @@
             "Virginia Tech Hokies",
             "Hokies"
           ],
-          "popularity": 26176
+          "popularity": 25686
         },
         {
           "id": "virginia",
@@ -1581,7 +1583,7 @@
             "Virginia Cavaliers",
             "Cavaliers"
           ],
-          "popularity": 15494
+          "popularity": 15174
         },
         {
           "id": "north-carolina",
@@ -1591,7 +1593,7 @@
             "North Carolina Tar Heels",
             "Tar Heels"
           ],
-          "popularity": 45015
+          "popularity": 43955
         },
         {
           "id": "nc-state",
@@ -1609,7 +1611,7 @@
             "Duke Blue Devils",
             "Blue Devils"
           ],
-          "popularity": 21763
+          "popularity": 21165
         },
         {
           "id": "wake-forest",
@@ -1635,7 +1637,7 @@
           "aliases": [
             "Louisville Cardinals"
           ],
-          "popularity": 23101
+          "popularity": 22759
         },
         {
           "id": "pittsburgh",
@@ -1653,7 +1655,7 @@
             "Syracuse Orange",
             "Orange"
           ],
-          "popularity": 24926
+          "popularity": 24514
         },
         {
           "id": "boston-college",
@@ -1662,7 +1664,7 @@
             "BC",
             "Boston College Eagles"
           ],
-          "popularity": 20820
+          "popularity": 20386
         },
         {
           "id": "california",
@@ -1673,7 +1675,7 @@
             "California Golden Bears",
             "Golden Bears"
           ],
-          "popularity": 58086
+          "popularity": 57142
         },
         {
           "id": "smu",
@@ -1683,7 +1685,7 @@
             "SMU Mustangs",
             "Mustangs"
           ],
-          "popularity": 52469
+          "popularity": 51929
         },
         {
           "id": "oregon-state",
@@ -1701,7 +1703,7 @@
             "Wazzu",
             "Washington State Cougars"
           ],
-          "popularity": 23238
+          "popularity": 22290
         },
         {
           "id": "boise-state",
@@ -1721,7 +1723,7 @@
             "Hawaii Rainbow Warriors",
             "Rainbow Warriors"
           ],
-          "popularity": 22506
+          "popularity": 22155
         },
         {
           "id": "san-diego-state",
@@ -1731,7 +1733,7 @@
             "San Diego State Aztecs",
             "Aztecs"
           ],
-          "popularity": 13793
+          "popularity": 13147
         },
         {
           "id": "fresno-state",
@@ -1739,7 +1741,7 @@
           "aliases": [
             "Fresno State Bulldogs"
           ],
-          "popularity": 17070
+          "popularity": 16766
         },
         {
           "id": "san-jose-state",
@@ -1748,7 +1750,7 @@
             "SJSU",
             "San Jose State Spartans"
           ],
-          "popularity": 8839
+          "popularity": 8686
         },
         {
           "id": "unlv",
@@ -1756,7 +1758,7 @@
           "aliases": [
             "UNLV Rebels"
           ],
-          "popularity": 15456
+          "popularity": 15175
         },
         {
           "id": "nevada",
@@ -1773,7 +1775,7 @@
           "aliases": [
             "Wyoming Cowboys"
           ],
-          "popularity": 30085
+          "popularity": 29525
         },
         {
           "id": "air-force",
@@ -1798,7 +1800,7 @@
           "aliases": [
             "Utah State Aggies"
           ],
-          "popularity": 16395
+          "popularity": 15949
         },
         {
           "id": "new-mexico",
@@ -1817,7 +1819,7 @@
             "Army Black Knights",
             "Black Knights"
           ],
-          "popularity": 27722
+          "popularity": 27288
         },
         {
           "id": "navy",
@@ -1826,7 +1828,7 @@
             "Navy Midshipmen",
             "Midshipmen"
           ],
-          "popularity": 28591
+          "popularity": 28247
         },
         {
           "id": "memphis",
@@ -1834,7 +1836,7 @@
           "aliases": [
             "Memphis Tigers"
           ],
-          "popularity": 17450
+          "popularity": 17190
         },
         {
           "id": "tulane",
@@ -1843,7 +1845,7 @@
             "Tulane Green Wave",
             "Green Wave"
           ],
-          "popularity": 28045
+          "popularity": 27639
         },
         {
           "id": "tulsa",
@@ -1852,7 +1854,7 @@
             "Tulsa Golden Hurricane",
             "Golden Hurricane"
           ],
-          "popularity": 10864
+          "popularity": 10649
         },
         {
           "id": "south-florida",
@@ -1861,7 +1863,7 @@
             "USF",
             "South Florida Bulls"
           ],
-          "popularity": 25622
+          "popularity": 25333
         },
         {
           "id": "east-carolina",
@@ -1871,7 +1873,7 @@
             "East Carolina Pirates",
             "Pirates"
           ],
-          "popularity": 15528
+          "popularity": 15245
         },
         {
           "id": "temple",
@@ -1879,7 +1881,7 @@
           "aliases": [
             "Temple Owls"
           ],
-          "popularity": 18359
+          "popularity": 18117
         },
         {
           "id": "rice",
@@ -1896,7 +1898,7 @@
             "UTSA Roadrunners",
             "Roadrunners"
           ],
-          "popularity": 25083
+          "popularity": 24241
         },
         {
           "id": "north-texas",
@@ -1906,7 +1908,7 @@
             "North Texas Mean Green",
             "Mean Green"
           ],
-          "popularity": 19848
+          "popularity": 19154
         },
         {
           "id": "charlotte",
@@ -1924,7 +1926,7 @@
             "FAU",
             "Florida Atlantic Owls"
           ],
-          "popularity": 18159
+          "popularity": 18481
         },
         {
           "id": "uab",
@@ -1933,7 +1935,7 @@
             "UAB Blazers",
             "Blazers"
           ],
-          "popularity": 16291
+          "popularity": 15969
         },
         {
           "id": "marshall",
@@ -1951,7 +1953,7 @@
             "App State",
             "Appalachian State Mountaineers"
           ],
-          "popularity": 19418
+          "popularity": 19004
         },
         {
           "id": "coastal-carolina",
@@ -1960,7 +1962,7 @@
             "Coastal Carolina Chanticleers",
             "Chanticleers"
           ],
-          "popularity": 12280
+          "popularity": 12056
         },
         {
           "id": "james-madison",
@@ -2004,7 +2006,7 @@
           "aliases": [
             "Troy Trojans"
           ],
-          "popularity": 14709
+          "popularity": 14477
         },
         {
           "id": "south-alabama",
@@ -2013,7 +2015,7 @@
             "South Alabama Jaguars",
             "Jaguars"
           ],
-          "popularity": 9396
+          "popularity": 8891
         },
         {
           "id": "louisiana",
@@ -2042,7 +2044,7 @@
             "Southern Miss Golden Eagles",
             "Golden Eagles"
           ],
-          "popularity": 12698
+          "popularity": 12513
         },
         {
           "id": "arkansas-state",
@@ -2051,7 +2053,7 @@
             "Arkansas State Red Wolves",
             "Red Wolves"
           ],
-          "popularity": 11743
+          "popularity": 11562
         },
         {
           "id": "texas-state",
@@ -2059,7 +2061,7 @@
           "aliases": [
             "Texas State Bobcats"
           ],
-          "popularity": 20491
+          "popularity": 20130
         },
         {
           "id": "liberty",
@@ -2068,7 +2070,7 @@
             "Liberty Flames",
             "Flames"
           ],
-          "popularity": 24885
+          "popularity": 23219
         },
         {
           "id": "western-kentucky",
@@ -2078,7 +2080,7 @@
             "Western Kentucky Hilltoppers",
             "Hilltoppers"
           ],
-          "popularity": 10995
+          "popularity": 10829
         },
         {
           "id": "middle-tennessee",
@@ -2106,7 +2108,7 @@
             "Sam Houston Bearkats",
             "Bearkats"
           ],
-          "popularity": 16214
+          "popularity": 16036
         },
         {
           "id": "new-mexico-state",
@@ -2114,7 +2116,7 @@
           "aliases": [
             "New Mexico State Aggies"
           ],
-          "popularity": 13886
+          "popularity": 13114
         },
         {
           "id": "utep",
@@ -2123,7 +2125,7 @@
             "UTEP Miners",
             "Miners"
           ],
-          "popularity": 15460
+          "popularity": 15222
         },
         {
           "id": "fiu",
@@ -2132,7 +2134,7 @@
             "Florida International",
             "FIU Panthers"
           ],
-          "popularity": 12365
+          "popularity": 12143
         },
         {
           "id": "kennesaw-state",
@@ -2140,7 +2142,7 @@
           "aliases": [
             "Kennesaw State Owls"
           ],
-          "popularity": 12566
+          "popularity": 12342
         },
         {
           "id": "toledo",
@@ -2158,7 +2160,7 @@
             "Ohio University",
             "Ohio Bobcats"
           ],
-          "popularity": 13347
+          "popularity": 12992
         },
         {
           "id": "miami-oh",
@@ -2166,9 +2168,11 @@
           "aliases": [
             "Miami of Ohio",
             "Miami University",
+            "Miami RedHawks",
             "Miami (OH) RedHawks",
             "RedHawks"
-          ]
+          ],
+          "popularity": 15337
         },
         {
           "id": "bowling-green",
@@ -2176,7 +2180,7 @@
           "aliases": [
             "Bowling Green Falcons"
           ],
-          "popularity": 19277
+          "popularity": 18947
         },
         {
           "id": "kent-state",
@@ -2185,7 +2189,7 @@
             "Kent State Golden Flashes",
             "Golden Flashes"
           ],
-          "popularity": 18197
+          "popularity": 17962
         },
         {
           "id": "akron",
@@ -2194,7 +2198,7 @@
             "Akron Zips",
             "Zips"
           ],
-          "popularity": 12512
+          "popularity": 12196
         },
         {
           "id": "buffalo",
@@ -2202,7 +2206,7 @@
           "aliases": [
             "Buffalo Bulls"
           ],
-          "popularity": 17022
+          "popularity": 14838
         },
         {
           "id": "northern-illinois",
@@ -2211,7 +2215,7 @@
             "NIU",
             "Northern Illinois Huskies"
           ],
-          "popularity": 16777
+          "popularity": 16462
         },
         {
           "id": "western-michigan",
@@ -2219,7 +2223,7 @@
           "aliases": [
             "Western Michigan Broncos"
           ],
-          "popularity": 14498
+          "popularity": 14211
         },
         {
           "id": "central-michigan",
@@ -2228,7 +2232,7 @@
             "Central Michigan Chippewas",
             "Chippewas"
           ],
-          "popularity": 10314
+          "popularity": 10127
         },
         {
           "id": "eastern-michigan",
@@ -2236,7 +2240,7 @@
           "aliases": [
             "Eastern Michigan Eagles"
           ],
-          "popularity": 12837
+          "popularity": 12569
         },
         {
           "id": "ball-state",
@@ -2244,7 +2248,7 @@
           "aliases": [
             "Ball State Cardinals"
           ],
-          "popularity": 12131
+          "popularity": 11959
         },
         {
           "id": "uconn",
@@ -2253,7 +2257,7 @@
             "Connecticut",
             "UConn Huskies"
           ],
-          "popularity": 21587
+          "popularity": 21200
         },
         {
           "id": "umass",
@@ -2263,7 +2267,7 @@
             "UMass Minutemen",
             "Minutemen"
           ],
-          "popularity": 13450
+          "popularity": 13242
         },
         {
           "id": "delaware",
@@ -2280,7 +2284,7 @@
           "aliases": [
             "Missouri State Bears"
           ],
-          "popularity": 8441
+          "popularity": 8326
         }
       ]
     },
@@ -2299,7 +2303,7 @@
           "aliases": [
             "Snow White"
           ],
-          "popularity": 53674
+          "popularity": 52852
         },
         {
           "id": "pinocchio",
@@ -2329,7 +2333,7 @@
           "id": "cinderella",
           "canonical": "Cinderella",
           "aliases": [],
-          "popularity": 48722
+          "popularity": 47871
         },
         {
           "id": "alice-in-wonderland",
@@ -2341,26 +2345,27 @@
           "id": "peter-pan",
           "canonical": "Peter Pan",
           "aliases": [],
-          "popularity": 46340
+          "popularity": 45647
         },
         {
           "id": "lady-and-the-tramp",
           "canonical": "Lady and the Tramp",
           "aliases": [],
-          "popularity": 49423
+          "popularity": 48599
         },
         {
           "id": "sleeping-beauty",
           "canonical": "Sleeping Beauty",
           "aliases": [],
-          "popularity": 57101
+          "popularity": 56057
         },
         {
           "id": "101-dalmatians",
           "canonical": "101 Dalmatians",
           "aliases": [
             "One Hundred and One Dalmatians"
-          ]
+          ],
+          "popularity": 65449
         },
         {
           "id": "the-jungle-book",
@@ -2368,7 +2373,7 @@
           "aliases": [
             "Jungle Book"
           ],
-          "popularity": 76830
+          "popularity": 75619
         },
         {
           "id": "the-aristocats",
@@ -2376,13 +2381,13 @@
           "aliases": [
             "Aristocats"
           ],
-          "popularity": 59220
+          "popularity": 58204
         },
         {
           "id": "robin-hood",
           "canonical": "Robin Hood",
           "aliases": [],
-          "popularity": 47669
+          "popularity": 46847
         },
         {
           "id": "the-little-mermaid",
@@ -2424,13 +2429,13 @@
           "aliases": [
             "Hunchback of Notre Dame"
           ],
-          "popularity": 103032
+          "popularity": 100809
         },
         {
           "id": "hercules",
           "canonical": "Hercules",
           "aliases": [],
-          "popularity": 86296
+          "popularity": 84930
         },
         {
           "id": "mulan",
@@ -2442,7 +2447,7 @@
           "id": "tarzan",
           "canonical": "Tarzan",
           "aliases": [],
-          "popularity": 81764
+          "popularity": 80306
         },
         {
           "id": "the-emperor-s-new-groove",
@@ -2466,25 +2471,25 @@
           "aliases": [
             "Lilo and Stitch"
           ],
-          "popularity": 81675
+          "popularity": 80190
         },
         {
           "id": "treasure-planet",
           "canonical": "Treasure Planet",
           "aliases": [],
-          "popularity": 78309
+          "popularity": 76732
         },
         {
           "id": "brother-bear",
           "canonical": "Brother Bear",
           "aliases": [],
-          "popularity": 51039
+          "popularity": 50161
         },
         {
           "id": "chicken-little",
           "canonical": "Chicken Little",
           "aliases": [],
-          "popularity": 51048
+          "popularity": 50187
         },
         {
           "id": "meet-the-robinsons",
@@ -2496,7 +2501,7 @@
           "id": "bolt",
           "canonical": "Bolt",
           "aliases": [],
-          "popularity": 41582
+          "popularity": 40836
         },
         {
           "id": "the-princess-and-the-frog",
@@ -2504,7 +2509,7 @@
           "aliases": [
             "Princess and the Frog"
           ],
-          "popularity": 85723
+          "popularity": 84323
         },
         {
           "id": "tangled",
@@ -2516,13 +2521,13 @@
           "id": "winnie-the-pooh",
           "canonical": "Winnie the Pooh",
           "aliases": [],
-          "popularity": 28003
+          "popularity": 27540
         },
         {
           "id": "wreck-it-ralph",
           "canonical": "Wreck-It Ralph",
           "aliases": [],
-          "popularity": 68809
+          "popularity": 67822
         },
         {
           "id": "frozen",
@@ -2552,7 +2557,7 @@
           "id": "ralph-breaks-the-internet",
           "canonical": "Ralph Breaks the Internet",
           "aliases": [],
-          "popularity": 53042
+          "popularity": 52139
         },
         {
           "id": "frozen-ii",
@@ -2566,7 +2571,7 @@
           "id": "raya-and-the-last-dragon",
           "canonical": "Raya and the Last Dragon",
           "aliases": [],
-          "popularity": 58100
+          "popularity": 56872
         },
         {
           "id": "encanto",
@@ -2577,7 +2582,8 @@
         {
           "id": "strange-world",
           "canonical": "Strange World",
-          "aliases": []
+          "aliases": [],
+          "popularity": 44655
         },
         {
           "id": "wish",
@@ -2595,7 +2601,7 @@
           "id": "zootopia-2",
           "canonical": "Zootopia 2",
           "aliases": [],
-          "popularity": 169714
+          "popularity": 166715
         },
         {
           "id": "toy-story",
@@ -2735,7 +2741,7 @@
           "id": "coco",
           "canonical": "Coco",
           "aliases": [],
-          "popularity": 196637
+          "popularity": 198435
         },
         {
           "id": "onward",
@@ -3611,7 +3617,7 @@
             "The Hulk",
             "Bruce Banner"
           ],
-          "popularity": 83312
+          "popularity": 81980
         },
         {
           "id": "black-widow",
@@ -3635,7 +3641,7 @@
           "aliases": [
             "T'Challa"
           ],
-          "popularity": 36736
+          "popularity": 37475
         },
         {
           "id": "doctor-strange",
@@ -3644,7 +3650,7 @@
             "Dr Strange",
             "Dr. Strange"
           ],
-          "popularity": 51696
+          "popularity": 52746
         },
         {
           "id": "wolverine",
@@ -3652,7 +3658,7 @@
           "aliases": [
             "Logan"
           ],
-          "popularity": 83255
+          "popularity": 81857
         },
         {
           "id": "deadpool",
@@ -3667,13 +3673,13 @@
             "Antman",
             "Scott Lang"
           ],
-          "popularity": 12808
+          "popularity": 12535
         },
         {
           "id": "wasp",
           "canonical": "Wasp",
           "aliases": [],
-          "popularity": 23181
+          "popularity": 22807
         },
         {
           "id": "captain-marvel",
@@ -3696,14 +3702,15 @@
           "id": "vision",
           "canonical": "Vision",
           "aliases": [],
-          "popularity": 106526
+          "popularity": 105614
         },
         {
           "id": "falcon",
           "canonical": "Falcon",
           "aliases": [
             "Sam Wilson"
-          ]
+          ],
+          "popularity": 40130
         },
         {
           "id": "winter-soldier",
@@ -3721,7 +3728,7 @@
             "Starlord",
             "Peter Quill"
           ],
-          "popularity": 21321
+          "popularity": 20886
         },
         {
           "id": "groot",
@@ -3741,7 +3748,7 @@
           "id": "gamora",
           "canonical": "Gamora",
           "aliases": [],
-          "popularity": 14681
+          "popularity": 14382
         },
         {
           "id": "drax",
@@ -3749,19 +3756,19 @@
           "aliases": [
             "Drax the Destroyer"
           ],
-          "popularity": 12151
+          "popularity": 11917
         },
         {
           "id": "mantis",
           "canonical": "Mantis",
           "aliases": [],
-          "popularity": 12088
+          "popularity": 11891
         },
         {
           "id": "storm",
           "canonical": "Storm",
           "aliases": [],
-          "popularity": 44224
+          "popularity": 43266
         },
         {
           "id": "cyclops",
@@ -3775,7 +3782,7 @@
           "aliases": [
             "Phoenix"
           ],
-          "popularity": 212768
+          "popularity": 208220
         },
         {
           "id": "professor-x",
@@ -3784,19 +3791,19 @@
             "Charles Xavier",
             "Professor Xavier"
           ],
-          "popularity": 64111
+          "popularity": 63239
         },
         {
           "id": "beast",
           "canonical": "Beast",
           "aliases": [],
-          "popularity": 38673
+          "popularity": 39465
         },
         {
           "id": "rogue",
           "canonical": "Rogue",
           "aliases": [],
-          "popularity": 109164
+          "popularity": 107115
         },
         {
           "id": "gambit",
@@ -3814,19 +3821,19 @@
           "id": "iceman",
           "canonical": "Iceman",
           "aliases": [],
-          "popularity": 36069
+          "popularity": 35384
         },
         {
           "id": "colossus",
           "canonical": "Colossus",
           "aliases": [],
-          "popularity": 26784
+          "popularity": 26199
         },
         {
           "id": "daredevil",
           "canonical": "Daredevil",
           "aliases": [],
-          "popularity": 40137
+          "popularity": 39522
         },
         {
           "id": "punisher",
@@ -3834,25 +3841,25 @@
           "aliases": [
             "The Punisher"
           ],
-          "popularity": 84331
+          "popularity": 82942
         },
         {
           "id": "luke-cage",
           "canonical": "Luke Cage",
           "aliases": [],
-          "popularity": 30433
+          "popularity": 29811
         },
         {
           "id": "jessica-jones",
           "canonical": "Jessica Jones",
           "aliases": [],
-          "popularity": 32700
+          "popularity": 32092
         },
         {
           "id": "iron-fist",
           "canonical": "Iron Fist",
           "aliases": [],
-          "popularity": 21324
+          "popularity": 20954
         },
         {
           "id": "moon-knight",
@@ -3866,25 +3873,25 @@
           "aliases": [
             "Kamala Khan"
           ],
-          "popularity": 27825
+          "popularity": 27217
         },
         {
           "id": "she-hulk",
           "canonical": "She-Hulk",
           "aliases": [],
-          "popularity": 26277
+          "popularity": 25821
         },
         {
           "id": "shang-chi",
           "canonical": "Shang-Chi",
           "aliases": [],
-          "popularity": 36790
+          "popularity": 35491
         },
         {
           "id": "silver-surfer",
           "canonical": "Silver Surfer",
           "aliases": [],
-          "popularity": 47392
+          "popularity": 46300
         },
         {
           "id": "mister-fantastic",
@@ -3909,7 +3916,7 @@
           "aliases": [
             "Johnny Storm"
           ],
-          "popularity": 41242
+          "popularity": 41983
         },
         {
           "id": "the-thing",
@@ -3918,7 +3925,7 @@
             "Thing",
             "Ben Grimm"
           ],
-          "popularity": 30999
+          "popularity": 30223
         },
         {
           "id": "ghost-rider",
@@ -3936,13 +3943,13 @@
           "id": "nick-fury",
           "canonical": "Nick Fury",
           "aliases": [],
-          "popularity": 21378
+          "popularity": 20966
         },
         {
           "id": "miles-morales",
           "canonical": "Miles Morales",
           "aliases": [],
-          "popularity": 61235
+          "popularity": 59391
         },
         {
           "id": "spider-gwen",
@@ -3963,13 +3970,13 @@
           "id": "squirrel-girl",
           "canonical": "Squirrel Girl",
           "aliases": [],
-          "popularity": 22764
+          "popularity": 22319
         },
         {
           "id": "nova",
           "canonical": "Nova",
           "aliases": [],
-          "popularity": 25304
+          "popularity": 24868
         },
         {
           "id": "adam-warlock",
@@ -3981,7 +3988,7 @@
           "id": "sentry",
           "canonical": "Sentry",
           "aliases": [],
-          "popularity": 135362
+          "popularity": 129651
         },
         {
           "id": "yelena-belova",
@@ -3995,7 +4002,7 @@
           "id": "america-chavez",
           "canonical": "America Chavez",
           "aliases": [],
-          "popularity": 38415
+          "popularity": 37566
         },
         {
           "id": "echo",
@@ -4026,7 +4033,7 @@
           "aliases": [
             "Incredible Hulk"
           ],
-          "popularity": 122472
+          "popularity": 120021
         },
         {
           "id": "iron-man-2",
@@ -4038,7 +4045,7 @@
           "id": "thor",
           "canonical": "Thor",
           "aliases": [],
-          "popularity": 106606
+          "popularity": 104348
         },
         {
           "id": "captain-america-the-first-avenger",
@@ -4060,7 +4067,7 @@
           "id": "iron-man-3",
           "canonical": "Iron Man 3",
           "aliases": [],
-          "popularity": 94286
+          "popularity": 92247
         },
         {
           "id": "thor-the-dark-world",
@@ -4068,7 +4075,7 @@
           "aliases": [
             "The Dark World"
           ],
-          "popularity": 78328
+          "popularity": 76634
         },
         {
           "id": "captain-america-the-winter-soldier",
@@ -4119,7 +4126,7 @@
           "aliases": [
             "Guardians 2"
           ],
-          "popularity": 77718
+          "popularity": 75962
         },
         {
           "id": "spider-man-homecoming",
@@ -4135,7 +4142,7 @@
           "aliases": [
             "Ragnarok"
           ],
-          "popularity": 110659
+          "popularity": 112877
         },
         {
           "id": "black-panther",
@@ -4183,7 +4190,7 @@
           "id": "black-widow",
           "canonical": "Black Widow",
           "aliases": [],
-          "popularity": 155783
+          "popularity": 159381
         },
         {
           "id": "shang-chi-and-the-legend-of-the-ten-rings",
@@ -4197,7 +4204,7 @@
           "id": "eternals",
           "canonical": "Eternals",
           "aliases": [],
-          "popularity": 171649
+          "popularity": 175740
         },
         {
           "id": "spider-man-no-way-home",
@@ -4221,7 +4228,7 @@
           "aliases": [
             "Love and Thunder"
           ],
-          "popularity": 177355
+          "popularity": 173527
         },
         {
           "id": "black-panther-wakanda-forever",
@@ -4251,7 +4258,7 @@
           "id": "the-marvels",
           "canonical": "The Marvels",
           "aliases": [],
-          "popularity": 186724
+          "popularity": 182157
         },
         {
           "id": "deadpool-and-wolverine",
@@ -4267,13 +4274,13 @@
           "aliases": [
             "Brave New World"
           ],
-          "popularity": 220069
+          "popularity": 214423
         },
         {
           "id": "thunderbolts",
           "canonical": "Thunderbolts*",
           "aliases": [],
-          "popularity": 393683
+          "popularity": 380978
         },
         {
           "id": "the-fantastic-four-first-steps",
@@ -6155,7 +6162,8 @@
         {
           "id": "usher",
           "canonical": "Usher",
-          "aliases": []
+          "aliases": [],
+          "popularity": 137161
         },
         {
           "id": "kendrick-lamar",
@@ -6218,7 +6226,7 @@
           "id": "mary-j-blige",
           "canonical": "Mary J. Blige",
           "aliases": [],
-          "popularity": 102495
+          "popularity": 104448
         },
         {
           "id": "lady-gaga",
@@ -6350,7 +6358,7 @@
           "id": "aerosmith",
           "canonical": "Aerosmith",
           "aliases": [],
-          "popularity": 149671
+          "popularity": 147731
         },
         {
           "id": "nsync",
@@ -6407,7 +6415,8 @@
         {
           "id": "sting",
           "canonical": "Sting",
-          "aliases": []
+          "aliases": [],
+          "popularity": 215100
         },
         {
           "id": "shania-twain",
@@ -6430,7 +6439,8 @@
         {
           "id": "tom-jones",
           "canonical": "Tom Jones",
-          "aliases": []
+          "aliases": [],
+          "popularity": 264211
         },
         {
           "id": "nelly",
@@ -6463,13 +6473,13 @@
           "id": "ludacris",
           "canonical": "Ludacris",
           "aliases": [],
-          "popularity": 105439
+          "popularity": 103531
         },
         {
           "id": "lil-jon",
           "canonical": "Lil Jon",
           "aliases": [],
-          "popularity": 83810
+          "popularity": 82638
         },
         {
           "id": "toni-braxton",
@@ -6481,7 +6491,7 @@
           "id": "boyz-ii-men",
           "canonical": "Boyz II Men",
           "aliases": [],
-          "popularity": 71911
+          "popularity": 68906
         },
         {
           "id": "smokey-robinson",
@@ -6517,7 +6527,7 @@
           "id": "pink",
           "canonical": "Pink",
           "aliases": [],
-          "popularity": 249927
+          "popularity": 242556
         },
         {
           "id": "jessie-j",
@@ -6529,7 +6539,7 @@
           "id": "chris-stapleton",
           "canonical": "Chris Stapleton",
           "aliases": [],
-          "popularity": 113542
+          "popularity": 112376
         }
       ]
     },
@@ -6543,52 +6553,28 @@
       "timeLimitSec": 25,
       "validAnswers": [
         {
+          "id": "midnight-cowboy",
+          "canonical": "Midnight Cowboy",
+          "aliases": [],
+          "popularity": 106284
+        },
+        {
           "id": "hamlet",
           "canonical": "Hamlet",
           "aliases": [],
-          "popularity": 8466
-        },
-        {
-          "id": "kramer-vs-kramer",
-          "canonical": "Kramer vs. Kramer",
-          "aliases": [],
-          "popularity": 86654
-        },
-        {
-          "id": "all-about-eve",
-          "canonical": "All About Eve",
-          "aliases": [],
-          "popularity": 45899
+          "popularity": 8586
         },
         {
           "id": "the-sound-of-music",
           "canonical": "The Sound of Music",
           "aliases": [],
-          "popularity": 236266
+          "popularity": 232246
         },
         {
-          "id": "midnight-cowboy",
-          "canonical": "Midnight Cowboy",
+          "id": "the-bridge-on-the-river-kwai",
+          "canonical": "The Bridge on the River Kwai",
           "aliases": [],
-          "popularity": 108863
-        },
-        {
-          "id": "my-fair-lady",
-          "canonical": "My Fair Lady",
-          "aliases": [],
-          "popularity": 52337
-        },
-        {
-          "id": "rebecca",
-          "canonical": "Rebecca",
-          "aliases": [],
-          "popularity": 62359
-        },
-        {
-          "id": "from-here-to-eternity",
-          "canonical": "From Here to Eternity",
-          "aliases": [],
-          "popularity": 53333
+          "popularity": 111918
         },
         {
           "id": "casablanca",
@@ -6609,16 +6595,46 @@
           "popularity": 41828
         },
         {
-          "id": "the-bridge-on-the-river-kwai",
-          "canonical": "The Bridge on the River Kwai",
+          "id": "one-battle-after-another",
+          "canonical": "One Battle After Another",
           "aliases": [],
-          "popularity": 112993
+          "popularity": 349136
+        },
+        {
+          "id": "kramer-vs-kramer",
+          "canonical": "Kramer vs. Kramer",
+          "aliases": [],
+          "popularity": 86654
+        },
+        {
+          "id": "all-about-eve",
+          "canonical": "All About Eve",
+          "aliases": [],
+          "popularity": 45073
+        },
+        {
+          "id": "my-fair-lady",
+          "canonical": "My Fair Lady",
+          "aliases": [],
+          "popularity": 52337
+        },
+        {
+          "id": "rebecca",
+          "canonical": "Rebecca",
+          "aliases": [],
+          "popularity": 61586
+        },
+        {
+          "id": "from-here-to-eternity",
+          "canonical": "From Here to Eternity",
+          "aliases": [],
+          "popularity": 53333
         },
         {
           "id": "it-happened-one-night",
           "canonical": "It Happened One Night",
           "aliases": [],
-          "popularity": 35468
+          "popularity": 34858
         },
         {
           "id": "on-the-waterfront",
@@ -6633,22 +6649,34 @@
           "popularity": 79351
         },
         {
+          "id": "parasite",
+          "canonical": "Parasite",
+          "aliases": [],
+          "popularity": 179616
+        },
+        {
+          "id": "everything-everywhere-all-at-once",
+          "canonical": "Everything Everywhere All at Once",
+          "aliases": [],
+          "popularity": 207334
+        },
+        {
           "id": "a-man-for-all-seasons",
           "canonical": "A Man for All Seasons",
           "aliases": [],
-          "popularity": 39620
+          "popularity": 39171
         },
         {
           "id": "the-french-connection",
           "canonical": "The French Connection",
           "aliases": [],
-          "popularity": 65717
+          "popularity": 64577
         },
         {
           "id": "lawrence-of-arabia",
           "canonical": "Lawrence of Arabia",
           "aliases": [],
-          "popularity": 165723
+          "popularity": 163349
         },
         {
           "id": "marty",
@@ -6666,7 +6694,7 @@
           "id": "how-green-was-my-valley",
           "canonical": "How Green Was My Valley",
           "aliases": [],
-          "popularity": 23047
+          "popularity": 22717
         },
         {
           "id": "grand-hotel",
@@ -6678,13 +6706,13 @@
           "id": "cimarron",
           "canonical": "Cimarron",
           "aliases": [],
-          "popularity": 14598
+          "popularity": 14389
         },
         {
           "id": "the-apartment",
           "canonical": "The Apartment",
           "aliases": [],
-          "popularity": 40722
+          "popularity": 39608
         },
         {
           "id": "wings",
@@ -6696,7 +6724,7 @@
           "id": "all-quiet-on-the-western-front",
           "canonical": "All Quiet on the Western Front",
           "aliases": [],
-          "popularity": 36873
+          "popularity": 36330
         },
         {
           "id": "west-side-story",
@@ -6720,13 +6748,13 @@
           "id": "the-broadway-melody",
           "canonical": "The Broadway Melody",
           "aliases": [],
-          "popularity": 6482
+          "popularity": 6335
         },
         {
           "id": "going-my-way",
           "canonical": "Going My Way",
           "aliases": [],
-          "popularity": 16288
+          "popularity": 15706
         },
         {
           "id": "the-great-ziegfeld",
@@ -6738,7 +6766,7 @@
           "id": "mrs-miniver",
           "canonical": "Mrs. Miniver",
           "aliases": [],
-          "popularity": 14936
+          "popularity": 15151
         },
         {
           "id": "schindler-s-list",
@@ -6750,13 +6778,13 @@
           "id": "gigi",
           "canonical": "Gigi",
           "aliases": [],
-          "popularity": 20579
+          "popularity": 20258
         },
         {
           "id": "in-the-heat-of-the-night",
           "canonical": "In the Heat of the Night",
           "aliases": [],
-          "popularity": 41617
+          "popularity": 43471
         },
         {
           "id": "you-can-t-take-it-with-you",
@@ -6768,13 +6796,13 @@
           "id": "the-greatest-show-on-earth",
           "canonical": "The Greatest Show on Earth",
           "aliases": [],
-          "popularity": 18535
+          "popularity": 18232
         },
         {
           "id": "the-best-years-of-our-lives",
           "canonical": "The Best Years of Our Lives",
           "aliases": [],
-          "popularity": 59442
+          "popularity": 58903
         },
         {
           "id": "around-the-world-in-80-days",
@@ -6792,43 +6820,25 @@
           "id": "an-american-in-paris",
           "canonical": "An American in Paris",
           "aliases": [],
-          "popularity": 20830
+          "popularity": 20512
         },
         {
           "id": "cavalcade",
           "canonical": "Cavalcade",
           "aliases": [],
-          "popularity": 4520
+          "popularity": 4426
         },
         {
           "id": "all-the-king-s-men",
           "canonical": "All the King's Men",
           "aliases": [],
-          "popularity": 10719
+          "popularity": 10947
         },
         {
           "id": "gentleman-s-agreement",
           "canonical": "Gentleman's Agreement",
           "aliases": [],
-          "popularity": 14415
-        },
-        {
-          "id": "parasite",
-          "canonical": "Parasite",
-          "aliases": [],
-          "popularity": 179616
-        },
-        {
-          "id": "everything-everywhere-all-at-once",
-          "canonical": "Everything Everywhere All at Once",
-          "aliases": [],
-          "popularity": 207334
-        },
-        {
-          "id": "one-battle-after-another",
-          "canonical": "One Battle After Another",
-          "aliases": [],
-          "popularity": 349136
+          "popularity": 14175
         }
       ]
     },
@@ -6887,7 +6897,7 @@
           "aliases": [
             "Candyland"
           ],
-          "popularity": 11847
+          "popularity": 12050
         },
         {
           "id": "chutes-and-ladders",
@@ -6901,7 +6911,7 @@
           "id": "sorry",
           "canonical": "Sorry!",
           "aliases": [],
-          "popularity": 11545
+          "popularity": 11333
         },
         {
           "id": "trouble",
@@ -6942,7 +6952,7 @@
             "Life",
             "Game of Life"
           ],
-          "popularity": 19019
+          "popularity": 18796
         },
         {
           "id": "risk",
@@ -6980,13 +6990,13 @@
           "id": "exploding-kittens",
           "canonical": "Exploding Kittens",
           "aliases": [],
-          "popularity": 9616
+          "popularity": 9403
         },
         {
           "id": "cards-against-humanity",
           "canonical": "Cards Against Humanity",
           "aliases": [],
-          "popularity": 15522
+          "popularity": 15129
         },
         {
           "id": "apples-to-apples",
@@ -7010,13 +7020,13 @@
           "id": "go-fish",
           "canonical": "Go Fish",
           "aliases": [],
-          "popularity": 12145
+          "popularity": 12360
         },
         {
           "id": "old-maid",
           "canonical": "Old Maid",
           "aliases": [],
-          "popularity": 6760
+          "popularity": 6650
         },
         {
           "id": "war",
@@ -7030,7 +7040,7 @@
           "aliases": [
             "Klondike"
           ],
-          "popularity": 38207
+          "popularity": 37576
         },
         {
           "id": "spades",
@@ -7062,13 +7072,13 @@
           "aliases": [
             "Crazy 8s"
           ],
-          "popularity": 11751
+          "popularity": 11545
         },
         {
           "id": "speed",
           "canonical": "Speed",
           "aliases": [],
-          "popularity": 7478
+          "popularity": 7351
         },
         {
           "id": "egyptian-ratscrew",
@@ -7123,13 +7133,13 @@
           "id": "boggle",
           "canonical": "Boggle",
           "aliases": [],
-          "popularity": 8303
+          "popularity": 8191
         },
         {
           "id": "pictionary",
           "canonical": "Pictionary",
           "aliases": [],
-          "popularity": 6840
+          "popularity": 6724
         },
         {
           "id": "trivial-pursuit",
@@ -7141,7 +7151,7 @@
           "id": "guess-who",
           "canonical": "Guess Who?",
           "aliases": [],
-          "popularity": 8896
+          "popularity": 9019
         },
         {
           "id": "mouse-trap",
@@ -7153,7 +7163,7 @@
           "id": "hungry-hungry-hippos",
           "canonical": "Hungry Hungry Hippos",
           "aliases": [],
-          "popularity": 7328
+          "popularity": 7235
         },
         {
           "id": "stratego",
@@ -7182,7 +7192,7 @@
             "Pokemon cards",
             "Pokemon TCG"
           ],
-          "popularity": 48034
+          "popularity": 47266
         },
         {
           "id": "magic-the-gathering",
@@ -7191,7 +7201,7 @@
             "Magic",
             "MTG"
           ],
-          "popularity": 81726
+          "popularity": 80566
         },
         {
           "id": "yu-gi-oh",
@@ -7205,7 +7215,7 @@
           "id": "phase-10",
           "canonical": "Phase 10",
           "aliases": [],
-          "popularity": 5735
+          "popularity": 5621
         },
         {
           "id": "skip-bo",
@@ -7217,7 +7227,7 @@
           "id": "taboo",
           "canonical": "Taboo",
           "aliases": [],
-          "popularity": 5798
+          "popularity": 5708
         },
         {
           "id": "sushi-go",
@@ -7235,13 +7245,13 @@
           "id": "bananagrams",
           "canonical": "Bananagrams",
           "aliases": [],
-          "popularity": 9782
+          "popularity": 9657
         },
         {
           "id": "wingspan",
           "canonical": "Wingspan",
           "aliases": [],
-          "popularity": 9733
+          "popularity": 9912
         },
         {
           "id": "splendor",
@@ -7356,7 +7366,7 @@
           "id": "threads",
           "canonical": "Threads",
           "aliases": [],
-          "popularity": 41976
+          "popularity": 41381
         },
         {
           "id": "bereal",
@@ -7364,13 +7374,13 @@
           "aliases": [
             "Be Real"
           ],
-          "popularity": 18667
+          "popularity": 18371
         },
         {
           "id": "tumblr",
           "canonical": "Tumblr",
           "aliases": [],
-          "popularity": 61104
+          "popularity": 60174
         },
         {
           "id": "telegram",
@@ -7394,32 +7404,33 @@
           "id": "bluesky",
           "canonical": "Bluesky",
           "aliases": [],
-          "popularity": 59506
+          "popularity": 58713
         },
         {
           "id": "messenger",
           "canonical": "Messenger",
           "aliases": [
             "Facebook Messenger"
-          ]
+          ],
+          "popularity": 91185
         },
         {
           "id": "vine",
           "canonical": "Vine",
           "aliases": [],
-          "popularity": 40064
+          "popularity": 39499
         },
         {
           "id": "myspace",
           "canonical": "Myspace",
           "aliases": [],
-          "popularity": 61216
+          "popularity": 60074
         },
         {
           "id": "clubhouse",
           "canonical": "Clubhouse",
           "aliases": [],
-          "popularity": 9090
+          "popularity": 8946
         },
         {
           "id": "google",
@@ -7427,7 +7438,7 @@
           "aliases": [
             "Google Plus"
           ],
-          "popularity": 45668
+          "popularity": 45176
         },
         {
           "id": "musical-ly",
@@ -7441,13 +7452,13 @@
           "id": "line",
           "canonical": "Line",
           "aliases": [],
-          "popularity": 16941
+          "popularity": 16635
         },
         {
           "id": "kik",
           "canonical": "Kik",
           "aliases": [],
-          "popularity": 10285
+          "popularity": 10127
         },
         {
           "id": "vsco",
@@ -7465,7 +7476,7 @@
           "id": "mastodon",
           "canonical": "Mastodon",
           "aliases": [],
-          "popularity": 21862
+          "popularity": 21462
         },
         {
           "id": "truth-social",
@@ -7477,13 +7488,13 @@
           "id": "quora",
           "canonical": "Quora",
           "aliases": [],
-          "popularity": 25159
+          "popularity": 24764
         },
         {
           "id": "nextdoor",
           "canonical": "Nextdoor",
           "aliases": [],
-          "popularity": 10780
+          "popularity": 10498
         },
         {
           "id": "yik-yak",
@@ -7497,7 +7508,7 @@
           "aliases": [
             "Sina Weibo"
           ],
-          "popularity": 15390
+          "popularity": 15144
         },
         {
           "id": "xiaohongshu",
@@ -7506,25 +7517,25 @@
             "RedNote",
             "Red Note"
           ],
-          "popularity": 4533
+          "popularity": 4310
         },
         {
           "id": "kuaishou",
           "canonical": "Kuaishou",
           "aliases": [],
-          "popularity": 7759
+          "popularity": 7631
         },
         {
           "id": "douyin",
           "canonical": "Douyin",
           "aliases": [],
-          "popularity": 12214
+          "popularity": 11685
         },
         {
           "id": "strava",
           "canonical": "Strava",
           "aliases": [],
-          "popularity": 14028
+          "popularity": 13848
         },
         {
           "id": "letterboxd",
@@ -7536,7 +7547,7 @@
           "id": "goodreads",
           "canonical": "Goodreads",
           "aliases": [],
-          "popularity": 15727
+          "popularity": 15514
         },
         {
           "id": "roblox",
@@ -7548,7 +7559,7 @@
           "id": "signal",
           "canonical": "Signal",
           "aliases": [],
-          "popularity": 59578
+          "popularity": 58656
         },
         {
           "id": "gas",

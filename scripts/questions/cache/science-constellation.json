@@ -1,6 +1,6 @@
 {
  "id": "science-constellation",
- "fetchedAt": "2026-12-06T10:05:14.791Z",
+ "fetchedAt": "2026-12-06T10:11:42.057Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -31,7 +31,7 @@
     "the Big Dipper"
    ],
    "wiki": "Big Dipper",
-   "popularity": 31614
+   "popularity": 31221
   },
   {
    "name": "Little Dipper",
@@ -69,19 +69,19 @@
    "name": "Gemini",
    "aliases": [],
    "wiki": "Gemini (constellation)",
-   "popularity": 23120
+   "popularity": 22746
   },
   {
    "name": "Cancer",
    "aliases": [],
    "wiki": "Cancer (constellation)",
-   "popularity": 10967
+   "popularity": 10842
   },
   {
    "name": "Virgo",
    "aliases": [],
    "wiki": "Virgo (constellation)",
-   "popularity": 16537
+   "popularity": 16324
   },
   {
    "name": "Libra",
@@ -93,7 +93,7 @@
    "name": "Sagittarius",
    "aliases": [],
    "wiki": "Sagittarius (constellation)",
-   "popularity": 27076
+   "popularity": 26636
   },
   {
    "name": "Capricornus",
@@ -113,7 +113,7 @@
    "name": "Pisces",
    "aliases": [],
    "wiki": "Pisces (constellation)",
-   "popularity": 10996
+   "popularity": 10842
   },
   {
    "name": "Aries",
@@ -181,13 +181,13 @@
     "Southern Cross"
    ],
    "wiki": "Crux",
-   "popularity": 24255
+   "popularity": 24584
   },
   {
    "name": "Canis Major",
    "aliases": [],
    "wiki": "Canis Major",
-   "popularity": 16394
+   "popularity": 16105
   },
   {
    "name": "Canis Minor",
@@ -213,7 +213,7 @@
    "name": "Auriga",
    "aliases": [],
    "wiki": "Auriga",
-   "popularity": 7615
+   "popularity": 7511
   },
   {
    "name": "Corona Borealis",
@@ -225,13 +225,13 @@
    "name": "Hydra",
    "aliases": [],
    "wiki": "Hydra (constellation)",
-   "popularity": 9071
+   "popularity": 8937
   },
   {
    "name": "Lupus",
    "aliases": [],
    "wiki": "Lupus (constellation)",
-   "popularity": 3989
+   "popularity": 4073
   },
   {
    "name": "Ophiuchus",
@@ -255,7 +255,7 @@
    "name": "Lepus",
    "aliases": [],
    "wiki": "Lepus (constellation)",
-   "popularity": 5027
+   "popularity": 4948
   },
   {
    "name": "Columba",
@@ -285,7 +285,7 @@
    "name": "Carina",
    "aliases": [],
    "wiki": "Carina (constellation)",
-   "popularity": 8672
+   "popularity": 8536
   },
   {
    "name": "Vela",
@@ -297,19 +297,19 @@
    "name": "Puppis",
    "aliases": [],
    "wiki": "Puppis",
-   "popularity": 3837
+   "popularity": 3748
   },
   {
    "name": "Eridanus",
    "aliases": [],
    "wiki": "Eridanus",
-   "popularity": 8068
+   "popularity": 7906
   },
   {
    "name": "Cetus",
    "aliases": [],
    "wiki": "Cetus (constellation)",
-   "popularity": 14552
+   "popularity": 14330
   },
   {
    "name": "Triangulum",
@@ -321,13 +321,13 @@
    "name": "Lynx",
    "aliases": [],
    "wiki": "Lynx (constellation)",
-   "popularity": 4093
+   "popularity": 4042
   },
   {
    "name": "Camelopardalis",
    "aliases": [],
    "wiki": "Camelopardalis",
-   "popularity": 8802
+   "popularity": 8691
   },
   {
    "name": "Corvus",

@@ -1,6 +1,6 @@
 {
  "id": "world-olympic-host-country",
- "fetchedAt": "2026-12-06T10:03:44.436Z",
+ "fetchedAt": "2026-12-06T10:10:23.376Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -23,7 +23,7 @@
    "name": "Greece",
    "aliases": [],
    "wiki": "Greece",
-   "popularity": 267660
+   "popularity": 271453
   },
   {
    "name": "United Kingdom",
@@ -127,7 +127,7 @@
    "name": "China",
    "aliases": [],
    "wiki": "China",
-   "popularity": 714801
+   "popularity": 726042
   },
   {
    "name": "Brazil",
@@ -160,7 +160,7 @@
     "Bosnia and Herzegovina"
    ],
    "wiki": "Yugoslavia",
-   "popularity": 206410
+   "popularity": 202283
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-london",
- "fetchedAt": "2026-12-06T10:04:21.229Z",
+ "fetchedAt": "2026-12-06T10:10:57.882Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -15,7 +15,7 @@
    "name": "Tower Bridge",
    "aliases": [],
    "wiki": "Tower Bridge",
-   "popularity": 45352
+   "popularity": 45952
   },
   {
    "name": "Tower of London",
@@ -33,7 +33,7 @@
    "name": "London Eye",
    "aliases": [],
    "wiki": "London Eye",
-   "popularity": 45769
+   "popularity": 46336
   },
   {
    "name": "Westminster Abbey",
@@ -62,7 +62,7 @@
     "St. Paul's Cathedral"
    ],
    "wiki": "St Paul's Cathedral",
-   "popularity": 70698
+   "popularity": 69644
   },
   {
    "name": "Trafalgar Square",
@@ -88,7 +88,7 @@
    "name": "Hyde Park",
    "aliases": [],
    "wiki": "Hyde Park, London",
-   "popularity": 20489
+   "popularity": 20857
   },
   {
    "name": "Covent Garden",
@@ -102,19 +102,19 @@
     "Camden"
    ],
    "wiki": "Camden Market",
-   "popularity": 4417
+   "popularity": 4479
   },
   {
    "name": "Tate Modern",
    "aliases": [],
    "wiki": "Tate Modern",
-   "popularity": 17960
+   "popularity": 17673
   },
   {
    "name": "Natural History Museum",
    "aliases": [],
    "wiki": "Natural History Museum, London",
-   "popularity": 22078
+   "popularity": 21749
   },
   {
    "name": "Abbey Road",
@@ -147,13 +147,13 @@
    "name": "Kensington Palace",
    "aliases": [],
    "wiki": "Kensington Palace",
-   "popularity": 35072
+   "popularity": 34606
   },
   {
    "name": "Madame Tussauds",
    "aliases": [],
    "wiki": "Madame Tussauds",
-   "popularity": 34414
+   "popularity": 34927
   },
   {
    "name": "Wembley Stadium",
@@ -161,7 +161,7 @@
     "Wembley"
    ],
    "wiki": "Wembley Stadium",
-   "popularity": 105952
+   "popularity": 104870
   },
   {
    "name": "Shakespeare's Globe",
@@ -184,31 +184,31 @@
    "name": "Harrods",
    "aliases": [],
    "wiki": "Harrods",
-   "popularity": 42768
+   "popularity": 43497
   },
   {
    "name": "Borough Market",
    "aliases": [],
    "wiki": "Borough Market",
-   "popularity": 6248
+   "popularity": 6334
   },
   {
    "name": "Oxford Street",
    "aliases": [],
    "wiki": "Oxford Street",
-   "popularity": 18154
+   "popularity": 17985
   },
   {
    "name": "Notting Hill",
    "aliases": [],
    "wiki": "Notting Hill",
-   "popularity": 20947
+   "popularity": 20552
   },
   {
    "name": "Kew Gardens",
    "aliases": [],
    "wiki": "Kew Gardens",
-   "popularity": 17129
+   "popularity": 16871
   },
   {
    "name": "Greenwich",
@@ -223,7 +223,7 @@
     "Kings Cross"
    ],
    "wiki": "London King's Cross railway station",
-   "popularity": 16120
+   "popularity": 15902
   },
   {
    "name": "Thames",

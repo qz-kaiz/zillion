@@ -1,55 +1,31 @@
 {
  "id": "entertainment-best-picture",
- "fetchedAt": "2026-12-06T10:03:22.953Z",
+ "fetchedAt": "2026-12-06T10:10:06.755Z",
  "popularity": "pageviews",
  "answers": [
+  {
+   "name": "Midnight Cowboy",
+   "aliases": [],
+   "wiki": "Midnight Cowboy",
+   "popularity": 106284
+  },
   {
    "name": "Hamlet",
    "aliases": [],
    "wiki": "Hamlet (1948 film)",
-   "popularity": 8466
-  },
-  {
-   "name": "Kramer vs. Kramer",
-   "aliases": [],
-   "wiki": "Kramer vs. Kramer",
-   "popularity": 86654
-  },
-  {
-   "name": "All About Eve",
-   "aliases": [],
-   "wiki": "All About Eve",
-   "popularity": 45899
+   "popularity": 8586
   },
   {
    "name": "The Sound of Music",
    "aliases": [],
    "wiki": "The Sound of Music (film)",
-   "popularity": 236266
+   "popularity": 232246
   },
   {
-   "name": "Midnight Cowboy",
+   "name": "The Bridge on the River Kwai",
    "aliases": [],
-   "wiki": "Midnight Cowboy",
-   "popularity": 108863
-  },
-  {
-   "name": "My Fair Lady",
-   "aliases": [],
-   "wiki": "My Fair Lady (film)",
-   "popularity": 52337
-  },
-  {
-   "name": "Rebecca",
-   "aliases": [],
-   "wiki": "Rebecca (1940 film)",
-   "popularity": 62359
-  },
-  {
-   "name": "From Here to Eternity",
-   "aliases": [],
-   "wiki": "From Here to Eternity",
-   "popularity": 53333
+   "wiki": "The Bridge on the River Kwai",
+   "popularity": 111918
   },
   {
    "name": "Casablanca",
@@ -70,16 +46,46 @@
    "popularity": 41828
   },
   {
-   "name": "The Bridge on the River Kwai",
+   "name": "One Battle After Another",
    "aliases": [],
-   "wiki": "The Bridge on the River Kwai",
-   "popularity": 112993
+   "wiki": "One Battle After Another",
+   "popularity": 349136
+  },
+  {
+   "name": "Kramer vs. Kramer",
+   "aliases": [],
+   "wiki": "Kramer vs. Kramer",
+   "popularity": 86654
+  },
+  {
+   "name": "All About Eve",
+   "aliases": [],
+   "wiki": "All About Eve",
+   "popularity": 45073
+  },
+  {
+   "name": "My Fair Lady",
+   "aliases": [],
+   "wiki": "My Fair Lady (film)",
+   "popularity": 52337
+  },
+  {
+   "name": "Rebecca",
+   "aliases": [],
+   "wiki": "Rebecca (1940 film)",
+   "popularity": 61586
+  },
+  {
+   "name": "From Here to Eternity",
+   "aliases": [],
+   "wiki": "From Here to Eternity",
+   "popularity": 53333
   },
   {
    "name": "It Happened One Night",
    "aliases": [],
    "wiki": "It Happened One Night",
-   "popularity": 35468
+   "popularity": 34858
   },
   {
    "name": "On the Waterfront",
@@ -94,22 +100,34 @@
    "popularity": 79351
   },
   {
+   "name": "Parasite",
+   "aliases": [],
+   "wiki": "Parasite (2019 film)",
+   "popularity": 179616
+  },
+  {
+   "name": "Everything Everywhere All at Once",
+   "aliases": [],
+   "wiki": "Everything Everywhere All at Once",
+   "popularity": 207334
+  },
+  {
    "name": "A Man for All Seasons",
    "aliases": [],
    "wiki": "A Man for All Seasons (1966 film)",
-   "popularity": 39620
+   "popularity": 39171
   },
   {
    "name": "The French Connection",
    "aliases": [],
    "wiki": "The French Connection (film)",
-   "popularity": 65717
+   "popularity": 64577
   },
   {
    "name": "Lawrence of Arabia",
    "aliases": [],
    "wiki": "Lawrence of Arabia (film)",
-   "popularity": 165723
+   "popularity": 163349
   },
   {
    "name": "Marty",
@@ -127,7 +145,7 @@
    "name": "How Green Was My Valley",
    "aliases": [],
    "wiki": "How Green Was My Valley (film)",
-   "popularity": 23047
+   "popularity": 22717
   },
   {
    "name": "Grand Hotel",
@@ -139,13 +157,13 @@
    "name": "Cimarron",
    "aliases": [],
    "wiki": "Cimarron (1931 film)",
-   "popularity": 14598
+   "popularity": 14389
   },
   {
    "name": "The Apartment",
    "aliases": [],
    "wiki": "The Apartment",
-   "popularity": 40722
+   "popularity": 39608
   },
   {
    "name": "Wings",
@@ -157,7 +175,7 @@
    "name": "All Quiet on the Western Front",
    "aliases": [],
    "wiki": "All Quiet on the Western Front (1930 film)",
-   "popularity": 36873
+   "popularity": 36330
   },
   {
    "name": "West Side Story",
@@ -181,13 +199,13 @@
    "name": "The Broadway Melody",
    "aliases": [],
    "wiki": "The Broadway Melody",
-   "popularity": 6482
+   "popularity": 6335
   },
   {
    "name": "Going My Way",
    "aliases": [],
    "wiki": "Going My Way",
-   "popularity": 16288
+   "popularity": 15706
   },
   {
    "name": "The Great Ziegfeld",
@@ -199,7 +217,7 @@
    "name": "Mrs. Miniver",
    "aliases": [],
    "wiki": "Mrs. Miniver",
-   "popularity": 14936
+   "popularity": 15151
   },
   {
    "name": "Schindler's List",
@@ -211,13 +229,13 @@
    "name": "Gigi",
    "aliases": [],
    "wiki": "Gigi (1958 film)",
-   "popularity": 20579
+   "popularity": 20258
   },
   {
    "name": "In the Heat of the Night",
    "aliases": [],
    "wiki": "In the Heat of the Night (film)",
-   "popularity": 41617
+   "popularity": 43471
   },
   {
    "name": "You Can't Take It With You",
@@ -229,13 +247,13 @@
    "name": "The Greatest Show on Earth",
    "aliases": [],
    "wiki": "The Greatest Show on Earth (film)",
-   "popularity": 18535
+   "popularity": 18232
   },
   {
    "name": "The Best Years of Our Lives",
    "aliases": [],
    "wiki": "The Best Years of Our Lives",
-   "popularity": 59442
+   "popularity": 58903
   },
   {
    "name": "Around the World in 80 Days",
@@ -253,43 +271,25 @@
    "name": "An American in Paris",
    "aliases": [],
    "wiki": "An American in Paris (film)",
-   "popularity": 20830
+   "popularity": 20512
   },
   {
    "name": "Cavalcade",
    "aliases": [],
    "wiki": "Cavalcade (1933 film)",
-   "popularity": 4520
+   "popularity": 4426
   },
   {
    "name": "All the King's Men",
    "aliases": [],
    "wiki": "All the King's Men (1949 film)",
-   "popularity": 10719
+   "popularity": 10947
   },
   {
    "name": "Gentleman's Agreement",
    "aliases": [],
    "wiki": "Gentleman's Agreement",
-   "popularity": 14415
-  },
-  {
-   "name": "Parasite",
-   "aliases": [],
-   "wiki": "Parasite (2019 film)",
-   "popularity": 179616
-  },
-  {
-   "name": "Everything Everywhere All at Once",
-   "aliases": [],
-   "wiki": "Everything Everywhere All at Once",
-   "popularity": 207334
-  },
-  {
-   "name": "One Battle After Another",
-   "aliases": [],
-   "wiki": "One Battle After Another",
-   "popularity": 349136
+   "popularity": 14175
   }
  ]
 }

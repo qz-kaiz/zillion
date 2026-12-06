@@ -1,6 +1,6 @@
 {
  "id": "food-pizza-topping",
- "fetchedAt": "2026-12-06T10:02:24.389Z",
+ "fetchedAt": "2026-12-06T10:09:15.221Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -100,7 +100,7 @@
     "jalapeno"
    ],
    "wiki": "Jalapeño",
-   "popularity": 32649
+   "popularity": 33059
   },
   {
    "name": "Spinach",
@@ -141,7 +141,7 @@
    "name": "Salami",
    "aliases": [],
    "wiki": "Salami",
-   "popularity": 25025
+   "popularity": 25446
   },
   {
    "name": "Meatballs",
@@ -187,7 +187,7 @@
    "name": "Ricotta",
    "aliases": [],
    "wiki": "Ricotta",
-   "popularity": 18981
+   "popularity": 19286
   },
   {
    "name": "Arugula",
@@ -258,9 +258,8 @@
   {
    "name": "Spam",
    "aliases": [],
-   "wiki": "Spam",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Spam (food)",
+   "popularity": 71331
   },
   {
    "name": "Kalua pig",
@@ -268,7 +267,7 @@
     "kalua pork"
    ],
    "wiki": "Kālua",
-   "popularity": 2690
+   "popularity": 2654
   },
   {
    "name": "Hot honey",
@@ -294,7 +293,7 @@
    "name": "Zucchini",
    "aliases": [],
    "wiki": "Zucchini",
-   "popularity": 37611
+   "popularity": 38081
   },
   {
    "name": "Pesto",

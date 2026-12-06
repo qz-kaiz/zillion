@@ -1,6 +1,6 @@
 {
  "id": "science-bone",
- "fetchedAt": "2026-12-06T10:04:54.467Z",
+ "fetchedAt": "2026-12-06T10:11:28.848Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -24,7 +24,7 @@
    "name": "Fibula",
    "aliases": [],
    "wiki": "Fibula",
-   "popularity": 38922
+   "popularity": 39342
   },
   {
    "name": "Humerus",
@@ -32,7 +32,7 @@
     "funny bone"
    ],
    "wiki": "Humerus",
-   "popularity": 17547
+   "popularity": 17326
   },
   {
    "name": "Radius",
@@ -44,7 +44,7 @@
    "name": "Ulna",
    "aliases": [],
    "wiki": "Ulna",
-   "popularity": 10756
+   "popularity": 10628
   },
   {
    "name": "Skull",
@@ -68,7 +68,7 @@
     "jaw"
    ],
    "wiki": "Mandible",
-   "popularity": 15485
+   "popularity": 15277
   },
   {
    "name": "Maxilla",
@@ -83,7 +83,7 @@
     "collar bone"
    ],
    "wiki": "Clavicle",
-   "popularity": 30993
+   "popularity": 30559
   },
   {
    "name": "Scapula",
@@ -91,7 +91,7 @@
     "shoulder blade"
    ],
    "wiki": "Scapula",
-   "popularity": 25240
+   "popularity": 25636
   },
   {
    "name": "Sternum",
@@ -136,7 +136,7 @@
     "knee cap"
    ],
    "wiki": "Patella",
-   "popularity": 14974
+   "popularity": 14789
   },
   {
    "name": "Coccyx",
@@ -145,7 +145,7 @@
     "tail bone"
    ],
    "wiki": "Coccyx",
-   "popularity": 21480
+   "popularity": 21809
   },
   {
    "name": "Sacrum",
@@ -179,7 +179,7 @@
     "finger bones"
    ],
    "wiki": "Phalanx bone",
-   "popularity": 19098
+   "popularity": 18889
   },
   {
    "name": "Tarsal bones",
@@ -222,7 +222,7 @@
     "stirrup"
    ],
    "wiki": "Stapes",
-   "popularity": 10011
+   "popularity": 9840
   },
   {
    "name": "Incus",
@@ -312,7 +312,7 @@
     "ethmoid"
    ],
    "wiki": "Ethmoid bone",
-   "popularity": 5311
+   "popularity": 5240
   },
   {
    "name": "Scaphoid bone",

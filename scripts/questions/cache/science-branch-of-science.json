@@ -1,6 +1,6 @@
 {
  "id": "science-branch-of-science",
- "fetchedAt": "2026-12-06T10:05:08.903Z",
+ "fetchedAt": "2026-12-06T10:11:34.919Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -13,7 +13,7 @@
    "name": "Chemistry",
    "aliases": [],
    "wiki": "Chemistry",
-   "popularity": 59417
+   "popularity": 60200
   },
   {
    "name": "Physics",
@@ -31,13 +31,13 @@
    "name": "Geology",
    "aliases": [],
    "wiki": "Geology",
-   "popularity": 20783
+   "popularity": 21075
   },
   {
    "name": "Ecology",
    "aliases": [],
    "wiki": "Ecology",
-   "popularity": 22161
+   "popularity": 21839
   },
   {
    "name": "Zoology",
@@ -55,7 +55,7 @@
    "name": "Genetics",
    "aliases": [],
    "wiki": "Genetics",
-   "popularity": 25986
+   "popularity": 25622
   },
   {
    "name": "Psychology",
@@ -67,13 +67,13 @@
    "name": "Neuroscience",
    "aliases": [],
    "wiki": "Neuroscience",
-   "popularity": 25700
+   "popularity": 25273
   },
   {
    "name": "Anatomy",
    "aliases": [],
    "wiki": "Anatomy",
-   "popularity": 29991
+   "popularity": 30424
   },
   {
    "name": "Physiology",
@@ -103,7 +103,7 @@
    "name": "Oceanography",
    "aliases": [],
    "wiki": "Oceanography",
-   "popularity": 10152
+   "popularity": 10037
   },
   {
    "name": "Paleontology",
@@ -111,7 +111,7 @@
     "palaeontology"
    ],
    "wiki": "Paleontology",
-   "popularity": 22860
+   "popularity": 22561
   },
   {
    "name": "Astrophysics",
@@ -157,7 +157,7 @@
    "name": "Marine biology",
    "aliases": [],
    "wiki": "Marine biology",
-   "popularity": 11808
+   "popularity": 11928
   },
   {
    "name": "Entomology",
@@ -169,7 +169,7 @@
    "name": "Seismology",
    "aliases": [],
    "wiki": "Seismology",
-   "popularity": 5872
+   "popularity": 5802
   },
   {
    "name": "Volcanology",
@@ -177,7 +177,7 @@
     "vulcanology"
    ],
    "wiki": "Volcanology",
-   "popularity": 1810
+   "popularity": 1775
   },
   {
    "name": "Immunology",
@@ -215,7 +215,7 @@
    "name": "Mycology",
    "aliases": [],
    "wiki": "Mycology",
-   "popularity": 10387
+   "popularity": 10236
   },
   {
    "name": "Ornithology",
@@ -272,13 +272,13 @@
    "name": "Optics",
    "aliases": [],
    "wiki": "Optics",
-   "popularity": 15983
+   "popularity": 15700
   },
   {
    "name": "Mechanics",
    "aliases": [],
    "wiki": "Mechanics",
-   "popularity": 10516
+   "popularity": 10353
   },
   {
    "name": "Hydrology",

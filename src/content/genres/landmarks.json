@@ -62,7 +62,7 @@
           "aliases": [
             "Acropolis of Athens"
           ],
-          "popularity": 13631
+          "popularity": 13788
         },
         {
           "id": "parthenon",
@@ -101,7 +101,7 @@
           "id": "tower-bridge",
           "canonical": "Tower Bridge",
           "aliases": [],
-          "popularity": 45352
+          "popularity": 45952
         },
         {
           "id": "tower-of-london",
@@ -113,7 +113,7 @@
           "id": "london-eye",
           "canonical": "London Eye",
           "aliases": [],
-          "popularity": 45769
+          "popularity": 46336
         },
         {
           "id": "westminster-abbey",
@@ -183,7 +183,7 @@
           "id": "mont-saint-michel",
           "canonical": "Mont-Saint-Michel",
           "aliases": [],
-          "popularity": 95996
+          "popularity": 94570
         },
         {
           "id": "alhambra",
@@ -206,19 +206,19 @@
             "St Basil's Cathedral",
             "St. Basil's"
           ],
-          "popularity": 36559
+          "popularity": 37282
         },
         {
           "id": "red-square",
           "canonical": "Red Square",
           "aliases": [],
-          "popularity": 26140
+          "popularity": 26715
         },
         {
           "id": "charles-bridge",
           "canonical": "Charles Bridge",
           "aliases": [],
-          "popularity": 21894
+          "popularity": 22273
         },
         {
           "id": "rialto-bridge",
@@ -236,7 +236,7 @@
           "id": "st-mark-s-basilica",
           "canonical": "St. Mark's Basilica",
           "aliases": [],
-          "popularity": 23128
+          "popularity": 22816
         },
         {
           "id": "doge-s-palace",
@@ -268,19 +268,19 @@
           "aliases": [
             "Vesuvius"
           ],
-          "popularity": 84105
+          "popularity": 83082
         },
         {
           "id": "pompeii",
           "canonical": "Pompeii",
           "aliases": [],
-          "popularity": 134760
+          "popularity": 133059
         },
         {
           "id": "santorini",
           "canonical": "Santorini",
           "aliases": [],
-          "popularity": 47877
+          "popularity": 48452
         },
         {
           "id": "atomium",
@@ -300,7 +300,7 @@
           "aliases": [
             "Little Mermaid"
           ],
-          "popularity": 12136
+          "popularity": 12327
         },
         {
           "id": "edinburgh-castle",
@@ -318,7 +318,7 @@
           "id": "giant-s-causeway",
           "canonical": "Giant's Causeway",
           "aliases": [],
-          "popularity": 45786
+          "popularity": 46436
         },
         {
           "id": "hagia-sophia",
@@ -361,7 +361,7 @@
           "aliases": [
             "Plitvice"
           ],
-          "popularity": 11111
+          "popularity": 11189
         },
         {
           "id": "dubrovnik",
@@ -373,7 +373,7 @@
           "id": "meteora",
           "canonical": "Meteora",
           "aliases": [],
-          "popularity": 23514
+          "popularity": 23193
         }
       ]
     },
@@ -396,61 +396,61 @@
           "id": "american-samoa",
           "canonical": "American Samoa",
           "aliases": [],
-          "popularity": 4233
+          "popularity": 4277
         },
         {
           "id": "arches",
           "canonical": "Arches",
           "aliases": [],
-          "popularity": 18748
+          "popularity": 18931
         },
         {
           "id": "badlands",
           "canonical": "Badlands",
           "aliases": [],
-          "popularity": 13235
+          "popularity": 13400
         },
         {
           "id": "big-bend",
           "canonical": "Big Bend",
           "aliases": [],
-          "popularity": 17828
+          "popularity": 18080
         },
         {
           "id": "biscayne",
           "canonical": "Biscayne",
           "aliases": [],
-          "popularity": 5693
+          "popularity": 5881
         },
         {
           "id": "black-canyon-of-the-gunnison",
           "canonical": "Black Canyon of the Gunnison",
           "aliases": [],
-          "popularity": 6285
+          "popularity": 6374
         },
         {
           "id": "bryce-canyon",
           "canonical": "Bryce Canyon",
           "aliases": [],
-          "popularity": 20337
+          "popularity": 20630
         },
         {
           "id": "canyonlands",
           "canonical": "Canyonlands",
           "aliases": [],
-          "popularity": 6285
+          "popularity": 6370
         },
         {
           "id": "capitol-reef",
           "canonical": "Capitol Reef",
           "aliases": [],
-          "popularity": 7342
+          "popularity": 7458
         },
         {
           "id": "carlsbad-caverns",
           "canonical": "Carlsbad Caverns",
           "aliases": [],
-          "popularity": 13624
+          "popularity": 13833
         },
         {
           "id": "channel-islands",
@@ -462,19 +462,19 @@
           "id": "congaree",
           "canonical": "Congaree",
           "aliases": [],
-          "popularity": 7525
+          "popularity": 7640
         },
         {
           "id": "crater-lake",
           "canonical": "Crater Lake",
           "aliases": [],
-          "popularity": 7201
+          "popularity": 7305
         },
         {
           "id": "cuyahoga-valley",
           "canonical": "Cuyahoga Valley",
           "aliases": [],
-          "popularity": 8172
+          "popularity": 8285
         },
         {
           "id": "death-valley",
@@ -492,19 +492,19 @@
           "id": "dry-tortugas",
           "canonical": "Dry Tortugas",
           "aliases": [],
-          "popularity": 13824
+          "popularity": 14058
         },
         {
           "id": "everglades",
           "canonical": "Everglades",
           "aliases": [],
-          "popularity": 14264
+          "popularity": 14494
         },
         {
           "id": "gates-of-the-arctic",
           "canonical": "Gates of the Arctic",
           "aliases": [],
-          "popularity": 6350
+          "popularity": 6421
         },
         {
           "id": "gateway-arch",
@@ -515,7 +515,8 @@
         {
           "id": "glacier",
           "canonical": "Glacier",
-          "aliases": []
+          "aliases": [],
+          "popularity": 20785
         },
         {
           "id": "glacier-bay",
@@ -535,19 +536,19 @@
           "aliases": [
             "Tetons"
           ],
-          "popularity": 18259
+          "popularity": 18851
         },
         {
           "id": "great-basin",
           "canonical": "Great Basin",
           "aliases": [],
-          "popularity": 6233
+          "popularity": 6295
         },
         {
           "id": "great-sand-dunes",
           "canonical": "Great Sand Dunes",
           "aliases": [],
-          "popularity": 8234
+          "popularity": 8361
         },
         {
           "id": "great-smoky-mountains",
@@ -556,19 +557,19 @@
             "Smoky Mountains",
             "Smokies"
           ],
-          "popularity": 18591
+          "popularity": 18834
         },
         {
           "id": "guadalupe-mountains",
           "canonical": "Guadalupe Mountains",
           "aliases": [],
-          "popularity": 4846
+          "popularity": 4931
         },
         {
           "id": "haleakala",
           "canonical": "Haleakalā",
           "aliases": [],
-          "popularity": 6981
+          "popularity": 7058
         },
         {
           "id": "hawai-i-volcanoes",
@@ -583,7 +584,7 @@
           "id": "hot-springs",
           "canonical": "Hot Springs",
           "aliases": [],
-          "popularity": 6277
+          "popularity": 6351
         },
         {
           "id": "indiana-dunes",
@@ -601,7 +602,7 @@
           "id": "joshua-tree",
           "canonical": "Joshua Tree",
           "aliases": [],
-          "popularity": 32363
+          "popularity": 32871
         },
         {
           "id": "katmai",
@@ -613,13 +614,13 @@
           "id": "kenai-fjords",
           "canonical": "Kenai Fjords",
           "aliases": [],
-          "popularity": 3069
+          "popularity": 3109
         },
         {
           "id": "kings-canyon",
           "canonical": "Kings Canyon",
           "aliases": [],
-          "popularity": 8157
+          "popularity": 8256
         },
         {
           "id": "kobuk-valley",
@@ -649,7 +650,7 @@
           "id": "mesa-verde",
           "canonical": "Mesa Verde",
           "aliases": [],
-          "popularity": 18357
+          "popularity": 18563
         },
         {
           "id": "mount-rainier",
@@ -657,19 +658,19 @@
           "aliases": [
             "Rainier"
           ],
-          "popularity": 6646
+          "popularity": 6731
         },
         {
           "id": "new-river-gorge",
           "canonical": "New River Gorge",
           "aliases": [],
-          "popularity": 8417
+          "popularity": 8491
         },
         {
           "id": "north-cascades",
           "canonical": "North Cascades",
           "aliases": [],
-          "popularity": 5939
+          "popularity": 6011
         },
         {
           "id": "olympic",
@@ -693,7 +694,7 @@
           "id": "redwood",
           "canonical": "Redwood",
           "aliases": [],
-          "popularity": 12910
+          "popularity": 13076
         },
         {
           "id": "rocky-mountain",
@@ -701,7 +702,7 @@
           "aliases": [
             "Rocky Mountains"
           ],
-          "popularity": 7506
+          "popularity": 7605
         },
         {
           "id": "saguaro",
@@ -719,7 +720,7 @@
           "id": "shenandoah",
           "canonical": "Shenandoah",
           "aliases": [],
-          "popularity": 12518
+          "popularity": 12620
         },
         {
           "id": "theodore-roosevelt",
@@ -731,31 +732,31 @@
           "id": "virgin-islands",
           "canonical": "Virgin Islands",
           "aliases": [],
-          "popularity": 2784
+          "popularity": 2828
         },
         {
           "id": "voyageurs",
           "canonical": "Voyageurs",
           "aliases": [],
-          "popularity": 4897
+          "popularity": 5327
         },
         {
           "id": "white-sands",
           "canonical": "White Sands",
           "aliases": [],
-          "popularity": 14241
+          "popularity": 14446
         },
         {
           "id": "wind-cave",
           "canonical": "Wind Cave",
           "aliases": [],
-          "popularity": 4391
+          "popularity": 4439
         },
         {
           "id": "wrangell-st-elias",
           "canonical": "Wrangell–St. Elias",
           "aliases": [],
-          "popularity": 5568
+          "popularity": 5633
         },
         {
           "id": "yellowstone",
@@ -792,7 +793,8 @@
           "aliases": [
             "Le'ahi",
             "Leahi"
-          ]
+          ],
+          "popularity": 10568
         },
         {
           "id": "pearl-harbor",
@@ -800,7 +802,7 @@
           "aliases": [
             "Pearl Harbor National Memorial"
           ],
-          "popularity": 44888
+          "popularity": 43858
         },
         {
           "id": "uss-arizona-memorial",
@@ -814,7 +816,7 @@
           "id": "iolani-palace",
           "canonical": "ʻIolani Palace",
           "aliases": [],
-          "popularity": 8220
+          "popularity": 8084
         },
         {
           "id": "hanauma-bay",
@@ -898,7 +900,7 @@
           "id": "dole-plantation",
           "canonical": "Dole Plantation",
           "aliases": [],
-          "popularity": 13077
+          "popularity": 12906
         },
         {
           "id": "kualoa-ranch",
@@ -925,7 +927,7 @@
             "Pipeline",
             "Pipe"
           ],
-          "popularity": 5985
+          "popularity": 6108
         },
         {
           "id": "sunset-beach",
@@ -988,7 +990,7 @@
           "id": "chinatown",
           "canonical": "Chinatown",
           "aliases": [],
-          "popularity": 1399
+          "popularity": 1372
         },
         {
           "id": "hawaii-state-capitol",
@@ -996,7 +998,7 @@
           "aliases": [
             "State Capitol"
           ],
-          "popularity": 3680
+          "popularity": 3650
         },
         {
           "id": "ka-ena-point",
@@ -1156,7 +1158,7 @@
             "Grand Central Station",
             "Grand Central"
           ],
-          "popularity": 42393
+          "popularity": 41655
         },
         {
           "id": "metropolitan-museum-of-art",
@@ -1165,7 +1167,7 @@
             "the Met",
             "Met Museum"
           ],
-          "popularity": 54941
+          "popularity": 54040
         },
         {
           "id": "museum-of-modern-art",
@@ -1181,7 +1183,7 @@
           "aliases": [
             "Natural History Museum"
           ],
-          "popularity": 23658
+          "popularity": 23293
         },
         {
           "id": "guggenheim-museum",
@@ -1195,7 +1197,7 @@
           "id": "wall-street",
           "canonical": "Wall Street",
           "aliases": [],
-          "popularity": 43990
+          "popularity": 43356
         },
         {
           "id": "charging-bull",
@@ -1203,13 +1205,13 @@
           "aliases": [
             "Wall Street Bull"
           ],
-          "popularity": 20386
+          "popularity": 20686
         },
         {
           "id": "high-line",
           "canonical": "High Line",
           "aliases": [],
-          "popularity": 24220
+          "popularity": 23913
         },
         {
           "id": "madison-square-garden",
@@ -1223,7 +1225,7 @@
           "id": "yankee-stadium",
           "canonical": "Yankee Stadium",
           "aliases": [],
-          "popularity": 32711
+          "popularity": 32302
         },
         {
           "id": "broadway",
@@ -1255,7 +1257,7 @@
           "id": "ellis-island",
           "canonical": "Ellis Island",
           "aliases": [],
-          "popularity": 48540
+          "popularity": 47972
         },
         {
           "id": "washington-square-park",
@@ -1263,7 +1265,7 @@
           "aliases": [
             "Washington Square Arch"
           ],
-          "popularity": 10358
+          "popularity": 10163
         },
         {
           "id": "st-patrick-s-cathedral",
@@ -1277,7 +1279,7 @@
           "aliases": [
             "Radio City"
           ],
-          "popularity": 25888
+          "popularity": 25336
         },
         {
           "id": "united-nations-headquarters",
@@ -1286,13 +1288,13 @@
             "UN headquarters",
             "United Nations"
           ],
-          "popularity": 29802
+          "popularity": 29339
         },
         {
           "id": "bryant-park",
           "canonical": "Bryant Park",
           "aliases": [],
-          "popularity": 7247
+          "popularity": 7048
         },
         {
           "id": "carnegie-hall",
@@ -1304,18 +1306,19 @@
           "id": "lincoln-center",
           "canonical": "Lincoln Center",
           "aliases": [],
-          "popularity": 15923
+          "popularity": 15620
         },
         {
           "id": "summit-one-vanderbilt",
           "canonical": "Summit One Vanderbilt",
           "aliases": [],
-          "popularity": 20355
+          "popularity": 19978
         },
         {
           "id": "hudson-yards",
           "canonical": "Hudson Yards",
-          "aliases": []
+          "aliases": [],
+          "popularity": 12108
         },
         {
           "id": "the-vessel",
@@ -1329,13 +1332,13 @@
           "id": "staten-island-ferry",
           "canonical": "Staten Island Ferry",
           "aliases": [],
-          "popularity": 13856
+          "popularity": 13637
         },
         {
           "id": "chinatown",
           "canonical": "Chinatown",
           "aliases": [],
-          "popularity": 15955
+          "popularity": 16236
         },
         {
           "id": "little-italy",
@@ -1404,7 +1407,7 @@
           "aliases": [
             "Orsay"
           ],
-          "popularity": 25160
+          "popularity": 24784
         },
         {
           "id": "palace-of-versailles",
@@ -1433,7 +1436,7 @@
           "id": "moulin-rouge",
           "canonical": "Moulin Rouge",
           "aliases": [],
-          "popularity": 45732
+          "popularity": 45057
         },
         {
           "id": "pantheon",
@@ -1447,13 +1450,13 @@
           "aliases": [
             "Invalides"
           ],
-          "popularity": 39765
+          "popularity": 39221
         },
         {
           "id": "place-de-la-concorde",
           "canonical": "Place de la Concorde",
           "aliases": [],
-          "popularity": 27337
+          "popularity": 27648
         },
         {
           "id": "luxembourg-gardens",
@@ -1484,7 +1487,7 @@
           "id": "sainte-chapelle",
           "canonical": "Sainte-Chapelle",
           "aliases": [],
-          "popularity": 25161
+          "popularity": 24823
         },
         {
           "id": "catacombs-of-paris",
@@ -1492,7 +1495,7 @@
           "aliases": [
             "Catacombs"
           ],
-          "popularity": 95645
+          "popularity": 94504
         },
         {
           "id": "pont-neuf",
@@ -1504,7 +1507,7 @@
           "id": "pont-alexandre-iii",
           "canonical": "Pont Alexandre III",
           "aliases": [],
-          "popularity": 6092
+          "popularity": 6209
         },
         {
           "id": "disneyland-paris",
@@ -1519,7 +1522,7 @@
             "Palais Garnier",
             "Paris Opera"
           ],
-          "popularity": 25883
+          "popularity": 25490
         },
         {
           "id": "pere-lachaise-cemetery",
@@ -1545,7 +1548,7 @@
           "id": "galeries-lafayette",
           "canonical": "Galeries Lafayette",
           "aliases": [],
-          "popularity": 9701
+          "popularity": 9588
         },
         {
           "id": "love-lock-bridge",
@@ -1584,7 +1587,7 @@
           "id": "tower-bridge",
           "canonical": "Tower Bridge",
           "aliases": [],
-          "popularity": 45352
+          "popularity": 45952
         },
         {
           "id": "tower-of-london",
@@ -1602,7 +1605,7 @@
           "id": "london-eye",
           "canonical": "London Eye",
           "aliases": [],
-          "popularity": 45769
+          "popularity": 46336
         },
         {
           "id": "westminster-abbey",
@@ -1629,7 +1632,7 @@
           "id": "st-paul-s-cathedral",
           "canonical": "St Paul's Cathedral",
           "aliases": [],
-          "popularity": 70698
+          "popularity": 69644
         },
         {
           "id": "trafalgar-square",
@@ -1655,7 +1658,7 @@
           "id": "hyde-park",
           "canonical": "Hyde Park",
           "aliases": [],
-          "popularity": 20489
+          "popularity": 20857
         },
         {
           "id": "covent-garden",
@@ -1669,19 +1672,19 @@
           "aliases": [
             "Camden"
           ],
-          "popularity": 4417
+          "popularity": 4479
         },
         {
           "id": "tate-modern",
           "canonical": "Tate Modern",
           "aliases": [],
-          "popularity": 17960
+          "popularity": 17673
         },
         {
           "id": "natural-history-museum",
           "canonical": "Natural History Museum",
           "aliases": [],
-          "popularity": 22078
+          "popularity": 21749
         },
         {
           "id": "abbey-road",
@@ -1714,13 +1717,13 @@
           "id": "kensington-palace",
           "canonical": "Kensington Palace",
           "aliases": [],
-          "popularity": 35072
+          "popularity": 34606
         },
         {
           "id": "madame-tussauds",
           "canonical": "Madame Tussauds",
           "aliases": [],
-          "popularity": 34414
+          "popularity": 34927
         },
         {
           "id": "wembley-stadium",
@@ -1728,7 +1731,7 @@
           "aliases": [
             "Wembley"
           ],
-          "popularity": 105952
+          "popularity": 104870
         },
         {
           "id": "shakespeare-s-globe",
@@ -1751,31 +1754,31 @@
           "id": "harrods",
           "canonical": "Harrods",
           "aliases": [],
-          "popularity": 42768
+          "popularity": 43497
         },
         {
           "id": "borough-market",
           "canonical": "Borough Market",
           "aliases": [],
-          "popularity": 6248
+          "popularity": 6334
         },
         {
           "id": "oxford-street",
           "canonical": "Oxford Street",
           "aliases": [],
-          "popularity": 18154
+          "popularity": 17985
         },
         {
           "id": "notting-hill",
           "canonical": "Notting Hill",
           "aliases": [],
-          "popularity": 20947
+          "popularity": 20552
         },
         {
           "id": "kew-gardens",
           "canonical": "Kew Gardens",
           "aliases": [],
-          "popularity": 17129
+          "popularity": 16871
         },
         {
           "id": "greenwich",
@@ -1790,7 +1793,7 @@
             "Platform 9 3/4",
             "Kings Cross"
           ],
-          "popularity": 16120
+          "popularity": 15902
         },
         {
           "id": "thames",
@@ -1829,7 +1832,7 @@
           "id": "tower-bridge",
           "canonical": "Tower Bridge",
           "aliases": [],
-          "popularity": 45352
+          "popularity": 45952
         },
         {
           "id": "london-bridge",
@@ -1855,13 +1858,13 @@
           "id": "ponte-vecchio",
           "canonical": "Ponte Vecchio",
           "aliases": [],
-          "popularity": 15631
+          "popularity": 15844
         },
         {
           "id": "charles-bridge",
           "canonical": "Charles Bridge",
           "aliases": [],
-          "popularity": 21894
+          "popularity": 22273
         },
         {
           "id": "bridge-of-sighs",
@@ -1879,7 +1882,7 @@
           "id": "pont-alexandre-iii",
           "canonical": "Pont Alexandre III",
           "aliases": [],
-          "popularity": 6092
+          "popularity": 6209
         },
         {
           "id": "millau-viaduct",
@@ -1891,7 +1894,7 @@
           "id": "akashi-kaikyo-bridge",
           "canonical": "Akashi Kaikyō Bridge",
           "aliases": [],
-          "popularity": 8871
+          "popularity": 8760
         },
         {
           "id": "resund-bridge",
@@ -1899,13 +1902,13 @@
           "aliases": [
             "Oresund Bridge"
           ],
-          "popularity": 25386
+          "popularity": 24892
         },
         {
           "id": "chain-bridge",
           "canonical": "Chain Bridge",
           "aliases": [],
-          "popularity": 8934
+          "popularity": 8758
         },
         {
           "id": "stari-most",
@@ -1919,7 +1922,7 @@
           "id": "rainbow-bridge",
           "canonical": "Rainbow Bridge",
           "aliases": [],
-          "popularity": 5938
+          "popularity": 5848
         },
         {
           "id": "george-washington-bridge",
@@ -1934,19 +1937,19 @@
             "Verrazzano Bridge",
             "Verrazano Bridge"
           ],
-          "popularity": 39452
+          "popularity": 39067
         },
         {
           "id": "manhattan-bridge",
           "canonical": "Manhattan Bridge",
           "aliases": [],
-          "popularity": 13954
+          "popularity": 13763
         },
         {
           "id": "williamsburg-bridge",
           "canonical": "Williamsburg Bridge",
           "aliases": [],
-          "popularity": 10168
+          "popularity": 10032
         },
         {
           "id": "bay-bridge",
@@ -1960,13 +1963,13 @@
           "id": "mackinac-bridge",
           "canonical": "Mackinac Bridge",
           "aliases": [],
-          "popularity": 24148
+          "popularity": 23812
         },
         {
           "id": "chesapeake-bay-bridge",
           "canonical": "Chesapeake Bay Bridge",
           "aliases": [],
-          "popularity": 24583
+          "popularity": 24326
         },
         {
           "id": "seven-mile-bridge",
@@ -1986,7 +1989,7 @@
           "id": "lake-pontchartrain-causeway",
           "canonical": "Lake Pontchartrain Causeway",
           "aliases": [],
-          "popularity": 40654
+          "popularity": 39879
         },
         {
           "id": "hong-kong-zhuhai-macau-bridge",
@@ -1994,7 +1997,7 @@
           "aliases": [
             "HZMB"
           ],
-          "popularity": 21530
+          "popularity": 21263
         },
         {
           "id": "danyang-kunshan-grand-bridge",
@@ -2006,13 +2009,13 @@
           "id": "helix-bridge",
           "canonical": "Helix Bridge",
           "aliases": [],
-          "popularity": 1897
+          "popularity": 1877
         },
         {
           "id": "gateshead-millennium-bridge",
           "canonical": "Gateshead Millennium Bridge",
           "aliases": [],
-          "popularity": 3469
+          "popularity": 3427
         },
         {
           "id": "forth-bridge",
@@ -2024,7 +2027,7 @@
           "id": "capilano-suspension-bridge",
           "canonical": "Capilano Suspension Bridge",
           "aliases": [],
-          "popularity": 4885
+          "popularity": 4798
         },
         {
           "id": "khaju-bridge",
@@ -2036,13 +2039,13 @@
           "id": "si-o-se-pol",
           "canonical": "Si-o-se-pol",
           "aliases": [],
-          "popularity": 1692
+          "popularity": 1728
         },
         {
           "id": "bixby-creek-bridge",
           "canonical": "Bixby Creek Bridge",
           "aliases": [],
-          "popularity": 4710
+          "popularity": 4832
         },
         {
           "id": "royal-gorge-bridge",
@@ -2062,19 +2065,19 @@
           "aliases": [
             "25 de Abril Bridge"
           ],
-          "popularity": 11339
+          "popularity": 11471
         },
         {
           "id": "vasco-da-gama-bridge",
           "canonical": "Vasco da Gama Bridge",
           "aliases": [],
-          "popularity": 22901
+          "popularity": 22784
         },
         {
           "id": "erasmus-bridge",
           "canonical": "Erasmus Bridge",
           "aliases": [],
-          "popularity": 2318
+          "popularity": 2273
         },
         {
           "id": "kintai-bridge",
@@ -2097,7 +2100,7 @@
             "Cầu Vàng",
             "Hands bridge"
           ],
-          "popularity": 12338
+          "popularity": 12151
         }
       ]
     },
@@ -2151,19 +2154,19 @@
           "aliases": [
             "Petronas Twin Towers"
           ],
-          "popularity": 53188
+          "popularity": 53928
         },
         {
           "id": "taipei-101",
           "canonical": "Taipei 101",
           "aliases": [],
-          "popularity": 69128
+          "popularity": 68084
         },
         {
           "id": "shanghai-tower",
           "canonical": "Shanghai Tower",
           "aliases": [],
-          "popularity": 45225
+          "popularity": 44669
         },
         {
           "id": "burj-al-arab",
@@ -2183,7 +2186,7 @@
           "id": "cn-tower",
           "canonical": "CN Tower",
           "aliases": [],
-          "popularity": 54072
+          "popularity": 54775
         },
         {
           "id": "space-needle",
@@ -2209,7 +2212,7 @@
           "id": "lotte-world-tower",
           "canonical": "Lotte World Tower",
           "aliases": [],
-          "popularity": 24817
+          "popularity": 24562
         },
         {
           "id": "merdeka-118",
@@ -2232,7 +2235,7 @@
             "Makkah Clock Tower",
             "Mecca Clock Tower"
           ],
-          "popularity": 50938
+          "popularity": 50358
         },
         {
           "id": "ping-an-finance-centre",
@@ -2272,7 +2275,7 @@
           "id": "marina-bay-sands",
           "canonical": "Marina Bay Sands",
           "aliases": [],
-          "popularity": 38307
+          "popularity": 38838
         },
         {
           "id": "the-gherkin",
@@ -2293,7 +2296,7 @@
           "id": "transamerica-pyramid",
           "canonical": "Transamerica Pyramid",
           "aliases": [],
-          "popularity": 17578
+          "popularity": 17342
         },
         {
           "id": "john-hancock-center",
@@ -2301,7 +2304,7 @@
           "aliases": [
             "875 North Michigan Avenue"
           ],
-          "popularity": 19091
+          "popularity": 18847
         },
         {
           "id": "trump-tower",
@@ -2313,19 +2316,19 @@
           "id": "central-park-tower",
           "canonical": "Central Park Tower",
           "aliases": [],
-          "popularity": 39208
+          "popularity": 38661
         },
         {
           "id": "salesforce-tower",
           "canonical": "Salesforce Tower",
           "aliases": [],
-          "popularity": 17579
+          "popularity": 17336
         },
         {
           "id": "wilshire-grand-center",
           "canonical": "Wilshire Grand Center",
           "aliases": [],
-          "popularity": 11694
+          "popularity": 11887
         },
         {
           "id": "torre-agbar",
@@ -2382,13 +2385,14 @@
         {
           "id": "bank-of-china-tower",
           "canonical": "Bank of China Tower",
-          "aliases": []
+          "aliases": [],
+          "popularity": 5508
         },
         {
           "id": "lakhta-center",
           "canonical": "Lakhta Center",
           "aliases": [],
-          "popularity": 20204
+          "popularity": 19965
         },
         {
           "id": "q1-tower",
@@ -2475,7 +2479,7 @@
           "aliases": [
             "Thinker"
           ],
-          "popularity": 50439
+          "popularity": 49629
         },
         {
           "id": "venus-de-milo",
@@ -2498,13 +2502,13 @@
             "Kamakura Buddha",
             "Daibutsu"
           ],
-          "popularity": 9156
+          "popularity": 9268
         },
         {
           "id": "leshan-giant-buddha",
           "canonical": "Leshan Giant Buddha",
           "aliases": [],
-          "popularity": 18684
+          "popularity": 18981
         },
         {
           "id": "spring-temple-buddha",
@@ -2516,7 +2520,7 @@
           "id": "statue-of-unity",
           "canonical": "Statue of Unity",
           "aliases": [],
-          "popularity": 81878
+          "popularity": 80933
         },
         {
           "id": "the-motherland-calls",
@@ -2524,7 +2528,7 @@
           "aliases": [
             "Motherland Calls"
           ],
-          "popularity": 46739
+          "popularity": 46142
         },
         {
           "id": "little-mermaid-statue",
@@ -2532,7 +2536,7 @@
           "aliases": [
             "Little Mermaid"
           ],
-          "popularity": 12136
+          "popularity": 12327
         },
         {
           "id": "manneken-pis",
@@ -2546,13 +2550,13 @@
           "aliases": [
             "Wall Street Bull"
           ],
-          "popularity": 20386
+          "popularity": 20686
         },
         {
           "id": "fearless-girl",
           "canonical": "Fearless Girl",
           "aliases": [],
-          "popularity": 13286
+          "popularity": 13116
         },
         {
           "id": "angel-of-the-north",
@@ -2594,7 +2598,7 @@
           "id": "nelson-s-column",
           "canonical": "Nelson's Column",
           "aliases": [],
-          "popularity": 19817
+          "popularity": 19549
         },
         {
           "id": "taj-mahal",
@@ -2627,7 +2631,7 @@
           "id": "statue-of-zeus-at-olympia",
           "canonical": "Statue of Zeus at Olympia",
           "aliases": [],
-          "popularity": 45766
+          "popularity": 45144
         },
         {
           "id": "vietnam-veterans-memorial",
@@ -2635,7 +2639,7 @@
           "aliases": [
             "Vietnam Wall"
           ],
-          "popularity": 20473
+          "popularity": 20231
         },
         {
           "id": "martin-luther-king-jr-memorial",
@@ -2643,13 +2647,13 @@
           "aliases": [
             "MLK Memorial"
           ],
-          "popularity": 5738
+          "popularity": 5655
         },
         {
           "id": "jefferson-memorial",
           "canonical": "Jefferson Memorial",
           "aliases": [],
-          "popularity": 8330
+          "popularity": 8211
         },
         {
           "id": "crazy-horse-memorial",
@@ -2686,7 +2690,7 @@
           "aliases": [
             "Rocky Steps"
           ],
-          "popularity": 28337
+          "popularity": 27897
         },
         {
           "id": "hachiko-statue",
@@ -2694,7 +2698,7 @@
           "aliases": [
             "Hachiko"
           ],
-          "popularity": 86785
+          "popularity": 85325
         },
         {
           "id": "iwo-jima-memorial",
@@ -2762,7 +2766,7 @@
             "Fuji",
             "Fujisan"
           ],
-          "popularity": 110272
+          "popularity": 111909
         },
         {
           "id": "matterhorn",
@@ -2799,7 +2803,7 @@
             "Mount Saint Helens",
             "St Helens"
           ],
-          "popularity": 122874
+          "popularity": 121238
         },
         {
           "id": "mount-vesuvius",
@@ -2807,7 +2811,7 @@
           "aliases": [
             "Vesuvius"
           ],
-          "popularity": 84105
+          "popularity": 83082
         },
         {
           "id": "mount-etna",
@@ -2815,7 +2819,7 @@
           "aliases": [
             "Etna"
           ],
-          "popularity": 53453
+          "popularity": 52799
         },
         {
           "id": "krakatoa",
@@ -2827,7 +2831,7 @@
           "id": "mauna-kea",
           "canonical": "Mauna Kea",
           "aliases": [],
-          "popularity": 51861
+          "popularity": 51138
         },
         {
           "id": "mauna-loa",
@@ -2845,7 +2849,7 @@
           "id": "haleakala",
           "canonical": "Haleakalā",
           "aliases": [],
-          "popularity": 10152
+          "popularity": 10291
         },
         {
           "id": "diamond-head",
@@ -2853,19 +2857,20 @@
           "aliases": [
             "Le'ahi",
             "Leahi"
-          ]
+          ],
+          "popularity": 10568
         },
         {
           "id": "mount-olympus",
           "canonical": "Mount Olympus",
           "aliases": [],
-          "popularity": 54996
+          "popularity": 54026
         },
         {
           "id": "mount-sinai",
           "canonical": "Mount Sinai",
           "aliases": [],
-          "popularity": 49494
+          "popularity": 50303
         },
         {
           "id": "table-mountain",
@@ -2879,13 +2884,13 @@
           "aliases": [
             "Sugarloaf"
           ],
-          "popularity": 10747
+          "popularity": 10592
         },
         {
           "id": "aconcagua",
           "canonical": "Aconcagua",
           "aliases": [],
-          "popularity": 57889
+          "popularity": 58771
         },
         {
           "id": "mount-elbrus",
@@ -2901,7 +2906,7 @@
           "aliases": [
             "Kosciuszko"
           ],
-          "popularity": 29633
+          "popularity": 29175
         },
         {
           "id": "vinson-massif",
@@ -2913,13 +2918,13 @@
           "id": "mount-whitney",
           "canonical": "Mount Whitney",
           "aliases": [],
-          "popularity": 54136
+          "popularity": 53139
         },
         {
           "id": "pikes-peak",
           "canonical": "Pikes Peak",
           "aliases": [],
-          "popularity": 28439
+          "popularity": 28113
         },
         {
           "id": "half-dome",
@@ -2949,13 +2954,13 @@
           "id": "eiger",
           "canonical": "Eiger",
           "aliases": [],
-          "popularity": 20269
+          "popularity": 19955
         },
         {
           "id": "kangchenjunga",
           "canonical": "Kangchenjunga",
           "aliases": [],
-          "popularity": 69178
+          "popularity": 68453
         },
         {
           "id": "lhotse",
@@ -2973,7 +2978,7 @@
           "id": "annapurna",
           "canonical": "Annapurna",
           "aliases": [],
-          "popularity": 47032
+          "popularity": 46338
         },
         {
           "id": "nanga-parbat",
@@ -3003,7 +3008,7 @@
           "id": "chimborazo",
           "canonical": "Chimborazo",
           "aliases": [],
-          "popularity": 24964
+          "popularity": 24692
         },
         {
           "id": "mount-pinatubo",
@@ -3011,7 +3016,7 @@
           "aliases": [
             "Pinatubo"
           ],
-          "popularity": 25402
+          "popularity": 25035
         },
         {
           "id": "mount-mayon",
@@ -3031,13 +3036,13 @@
           "id": "mount-hood",
           "canonical": "Mount Hood",
           "aliases": [],
-          "popularity": 28771
+          "popularity": 28423
         },
         {
           "id": "mount-shasta",
           "canonical": "Mount Shasta",
           "aliases": [],
-          "popularity": 29076
+          "popularity": 28690
         },
         {
           "id": "mount-tambora",
@@ -3045,7 +3050,7 @@
           "aliases": [
             "Tambora"
           ],
-          "popularity": 23809
+          "popularity": 23488
         },
         {
           "id": "uluru",
@@ -3053,13 +3058,13 @@
           "aliases": [
             "Ayers Rock"
           ],
-          "popularity": 72770
+          "popularity": 73988
         },
         {
           "id": "mount-doom",
           "canonical": "Mount Doom",
           "aliases": [],
-          "popularity": 26295
+          "popularity": 25811
         },
         {
           "id": "mount-sinabung",
@@ -3071,7 +3076,7 @@
           "id": "stromboli",
           "canonical": "Stromboli",
           "aliases": [],
-          "popularity": 19521
+          "popularity": 19206
         },
         {
           "id": "yellowstone-caldera",
@@ -3079,7 +3084,7 @@
           "aliases": [
             "Yellowstone supervolcano"
           ],
-          "popularity": 35472
+          "popularity": 35060
         }
       ]
     },
@@ -3108,7 +3113,7 @@
             "the Met",
             "Met Museum"
           ],
-          "popularity": 54941
+          "popularity": 54040
         },
         {
           "id": "british-museum",
@@ -3122,7 +3127,7 @@
           "aliases": [
             "Smithsonian Institution"
           ],
-          "popularity": 39315
+          "popularity": 38752
         },
         {
           "id": "museum-of-modern-art",
@@ -3138,7 +3143,7 @@
           "aliases": [
             "Natural History Museum"
           ],
-          "popularity": 23658
+          "popularity": 23293
         },
         {
           "id": "vatican-museums",
@@ -3154,7 +3159,7 @@
           "aliases": [
             "Uffizi Gallery"
           ],
-          "popularity": 20199
+          "popularity": 19950
         },
         {
           "id": "prado",
@@ -3162,13 +3167,13 @@
           "aliases": [
             "Museo del Prado"
           ],
-          "popularity": 24967
+          "popularity": 24643
         },
         {
           "id": "rijksmuseum",
           "canonical": "Rijksmuseum",
           "aliases": [],
-          "popularity": 16427
+          "popularity": 16157
         },
         {
           "id": "van-gogh-museum",
@@ -3182,7 +3187,7 @@
           "aliases": [
             "State Hermitage Museum"
           ],
-          "popularity": 22210
+          "popularity": 21902
         },
         {
           "id": "musee-d-orsay",
@@ -3190,7 +3195,7 @@
           "aliases": [
             "Orsay"
           ],
-          "popularity": 25160
+          "popularity": 24784
         },
         {
           "id": "guggenheim-museum",
@@ -3212,7 +3217,7 @@
           "id": "tate-modern",
           "canonical": "Tate Modern",
           "aliases": [],
-          "popularity": 17960
+          "popularity": 17673
         },
         {
           "id": "national-gallery",
@@ -3240,13 +3245,13 @@
           "id": "national-museum-of-natural-history",
           "canonical": "National Museum of Natural History",
           "aliases": [],
-          "popularity": 8735
+          "popularity": 8599
         },
         {
           "id": "art-institute-of-chicago",
           "canonical": "Art Institute of Chicago",
           "aliases": [],
-          "popularity": 17735
+          "popularity": 17484
         },
         {
           "id": "getty-center",
@@ -3275,7 +3280,7 @@
           "id": "natural-history-museum-london",
           "canonical": "Natural History Museum, London",
           "aliases": [],
-          "popularity": 22078
+          "popularity": 21749
         },
         {
           "id": "egyptian-museum",
@@ -3283,13 +3288,13 @@
           "aliases": [
             "Cairo Museum"
           ],
-          "popularity": 10455
+          "popularity": 10343
         },
         {
           "id": "grand-egyptian-museum",
           "canonical": "Grand Egyptian Museum",
           "aliases": [],
-          "popularity": 22170
+          "popularity": 21846
         },
         {
           "id": "acropolis-museum",
@@ -3317,7 +3322,7 @@
           "aliases": [
             "African American History Museum"
           ],
-          "popularity": 6414
+          "popularity": 6317
         },
         {
           "id": "rock-and-roll-hall-of-fame",
@@ -3339,7 +3344,7 @@
           "aliases": [
             "National Baseball Hall of Fame and Museum"
           ],
-          "popularity": 19411
+          "popularity": 19196
         },
         {
           "id": "bishop-museum",
@@ -3359,19 +3364,19 @@
           "id": "pearl-harbor-aviation-museum",
           "canonical": "Pearl Harbor Aviation Museum",
           "aliases": [],
-          "popularity": 758
+          "popularity": 770
         },
         {
           "id": "madame-tussauds",
           "canonical": "Madame Tussauds",
           "aliases": [],
-          "popularity": 34414
+          "popularity": 34927
         },
         {
           "id": "exploratorium",
           "canonical": "Exploratorium",
           "aliases": [],
-          "popularity": 4013
+          "popularity": 3948
         },
         {
           "id": "museum-of-ice-cream",
@@ -3574,7 +3579,7 @@
           "id": "seaworld",
           "canonical": "SeaWorld",
           "aliases": [],
-          "popularity": 18026
+          "popularity": 17735
         },
         {
           "id": "busch-gardens-tampa-bay",
@@ -3646,7 +3651,7 @@
           "aliases": [
             "Tivoli"
           ],
-          "popularity": 14590
+          "popularity": 14846
         },
         {
           "id": "portaventura-world",
@@ -3654,7 +3659,7 @@
           "aliases": [
             "PortAventura"
           ],
-          "popularity": 5301
+          "popularity": 5233
         },
         {
           "id": "alton-towers",
@@ -3753,7 +3758,7 @@
           "id": "yankee-stadium",
           "canonical": "Yankee Stadium",
           "aliases": [],
-          "popularity": 32711
+          "popularity": 32302
         },
         {
           "id": "wembley-stadium",
@@ -3761,13 +3766,13 @@
           "aliases": [
             "Wembley"
           ],
-          "popularity": 105952
+          "popularity": 104870
         },
         {
           "id": "camp-nou",
           "canonical": "Camp Nou",
           "aliases": [],
-          "popularity": 69374
+          "popularity": 68501
         },
         {
           "id": "santiago-bernabeu-stadium",
@@ -3788,7 +3793,7 @@
           "id": "anfield",
           "canonical": "Anfield",
           "aliases": [],
-          "popularity": 41482
+          "popularity": 40843
         },
         {
           "id": "maracana-stadium",
@@ -3813,13 +3818,13 @@
           "aliases": [
             "Wrigley"
           ],
-          "popularity": 33549
+          "popularity": 33136
         },
         {
           "id": "dodger-stadium",
           "canonical": "Dodger Stadium",
           "aliases": [],
-          "popularity": 32837
+          "popularity": 32573
         },
         {
           "id": "lambeau-field",
@@ -3835,7 +3840,7 @@
           "aliases": [
             "SoFi"
           ],
-          "popularity": 100436
+          "popularity": 98917
         },
         {
           "id": "at-and-t-stadium",
@@ -3850,7 +3855,7 @@
           "id": "rose-bowl",
           "canonical": "Rose Bowl",
           "aliases": [],
-          "popularity": 49938
+          "popularity": 50653
         },
         {
           "id": "michigan-stadium",
@@ -3867,13 +3872,13 @@
           "aliases": [
             "The Horseshoe"
           ],
-          "popularity": 27331
+          "popularity": 27017
         },
         {
           "id": "allegiant-stadium",
           "canonical": "Allegiant Stadium",
           "aliases": [],
-          "popularity": 46885
+          "popularity": 46257
         },
         {
           "id": "caesars-superdome",
@@ -3882,13 +3887,13 @@
             "Superdome",
             "Louisiana Superdome"
           ],
-          "popularity": 34052
+          "popularity": 33255
         },
         {
           "id": "mercedes-benz-stadium",
           "canonical": "Mercedes-Benz Stadium",
           "aliases": [],
-          "popularity": 44303
+          "popularity": 40801
         },
         {
           "id": "arrowhead-stadium",
@@ -3896,7 +3901,7 @@
           "aliases": [
             "GEHA Field at Arrowhead Stadium"
           ],
-          "popularity": 25007
+          "popularity": 24720
         },
         {
           "id": "metlife-stadium",
@@ -3904,13 +3909,13 @@
           "aliases": [
             "MetLife"
           ],
-          "popularity": 59517
+          "popularity": 58732
         },
         {
           "id": "gillette-stadium",
           "canonical": "Gillette Stadium",
           "aliases": [],
-          "popularity": 34335
+          "popularity": 33936
         },
         {
           "id": "levi-s-stadium",
@@ -3918,7 +3923,7 @@
           "aliases": [
             "Levis Stadium"
           ],
-          "popularity": 34533
+          "popularity": 34149
         },
         {
           "id": "crypto-com-arena",
@@ -3926,7 +3931,7 @@
           "aliases": [
             "Staples Center"
           ],
-          "popularity": 37091
+          "popularity": 36587
         },
         {
           "id": "united-center",
@@ -3944,7 +3949,7 @@
           "id": "chase-center",
           "canonical": "Chase Center",
           "aliases": [],
-          "popularity": 36535
+          "popularity": 36323
         },
         {
           "id": "barclays-center",
@@ -3967,13 +3972,13 @@
           "aliases": [
             "LA Coliseum"
           ],
-          "popularity": 50210
+          "popularity": 49673
         },
         {
           "id": "allianz-arena",
           "canonical": "Allianz Arena",
           "aliases": [],
-          "popularity": 48265
+          "popularity": 47883
         },
         {
           "id": "signal-iduna-park",
@@ -4001,7 +4006,7 @@
           "id": "tokyo-dome",
           "canonical": "Tokyo Dome",
           "aliases": [],
-          "popularity": 19401
+          "popularity": 19139
         },
         {
           "id": "beijing-national-stadium",
@@ -4010,7 +4015,7 @@
             "Bird's Nest",
             "Birds Nest"
           ],
-          "popularity": 11602
+          "popularity": 11475
         },
         {
           "id": "estadio-azteca",
@@ -4024,7 +4029,7 @@
           "id": "aloha-stadium",
           "canonical": "Aloha Stadium",
           "aliases": [],
-          "popularity": 15284
+          "popularity": 14983
         },
         {
           "id": "clarence-t-c-ching-athletics-complex",
@@ -4050,7 +4055,7 @@
             "Blaisdell Center",
             "Blaisdell Arena"
           ],
-          "popularity": 2617
+          "popularity": 2657
         },
         {
           "id": "hard-rock-stadium",
@@ -4062,13 +4067,13 @@
           "id": "lumen-field",
           "canonical": "Lumen Field",
           "aliases": [],
-          "popularity": 38955
+          "popularity": 38530
         },
         {
           "id": "sphere",
           "canonical": "Sphere",
           "aliases": [],
-          "popularity": 77361
+          "popularity": 76287
         },
         {
           "id": "daytona-international-speedway",
@@ -4085,7 +4090,7 @@
             "Indy",
             "the Brickyard"
           ],
-          "popularity": 23667
+          "popularity": 23361
         },
         {
           "id": "augusta-national-golf-club",
@@ -4093,7 +4098,7 @@
           "aliases": [
             "Augusta National"
           ],
-          "popularity": 13298
+          "popularity": 13526
         },
         {
           "id": "wimbledon",
@@ -4138,7 +4143,7 @@
           "id": "windsor-castle",
           "canonical": "Windsor Castle",
           "aliases": [],
-          "popularity": 87013
+          "popularity": 88155
         },
         {
           "id": "edinburgh-castle",
@@ -4156,7 +4161,7 @@
           "id": "kensington-palace",
           "canonical": "Kensington Palace",
           "aliases": [],
-          "popularity": 35072
+          "popularity": 34606
         },
         {
           "id": "hampton-court-palace",
@@ -4172,7 +4177,7 @@
           "aliases": [
             "Balmoral"
           ],
-          "popularity": 50538
+          "popularity": 50009
         },
         {
           "id": "alhambra",
@@ -4192,7 +4197,7 @@
           "id": "winter-palace",
           "canonical": "Winter Palace",
           "aliases": [],
-          "popularity": 38165
+          "popularity": 37636
         },
         {
           "id": "forbidden-city",
@@ -4210,13 +4215,13 @@
           "id": "himeji-castle",
           "canonical": "Himeji Castle",
           "aliases": [],
-          "popularity": 36554
+          "popularity": 35981
         },
         {
           "id": "osaka-castle",
           "canonical": "Osaka Castle",
           "aliases": [],
-          "popularity": 31649
+          "popularity": 31243
         },
         {
           "id": "gyeongbokgung",
@@ -4238,7 +4243,7 @@
           "aliases": [
             "Schonbrunn"
           ],
-          "popularity": 39931
+          "popularity": 40587
         },
         {
           "id": "hofburg",
@@ -4253,7 +4258,7 @@
             "Dracula's Castle",
             "Draculas Castle"
           ],
-          "popularity": 34863
+          "popularity": 35195
         },
         {
           "id": "peles-castle",
@@ -4267,13 +4272,13 @@
           "aliases": [
             "Chambord"
           ],
-          "popularity": 17179
+          "popularity": 17394
         },
         {
           "id": "mont-saint-michel",
           "canonical": "Mont-Saint-Michel",
           "aliases": [],
-          "popularity": 95996
+          "popularity": 94570
         },
         {
           "id": "hohenzollern-castle",
@@ -4299,7 +4304,7 @@
           "id": "blarney-castle",
           "canonical": "Blarney Castle",
           "aliases": [],
-          "popularity": 6092
+          "popularity": 6156
         },
         {
           "id": "eilean-donan",
@@ -4325,19 +4330,19 @@
           "aliases": [
             "Topkapi Palace"
           ],
-          "popularity": 35018
+          "popularity": 35470
         },
         {
           "id": "chateau-frontenac",
           "canonical": "Château Frontenac",
           "aliases": [],
-          "popularity": 20874
+          "popularity": 20500
         },
         {
           "id": "hearst-castle",
           "canonical": "Hearst Castle",
           "aliases": [],
-          "popularity": 40529
+          "popularity": 40012
         },
         {
           "id": "biltmore-estate",
@@ -4357,7 +4362,7 @@
           "id": "iolani-palace",
           "canonical": "ʻIolani Palace",
           "aliases": [],
-          "popularity": 8220
+          "popularity": 8084
         },
         {
           "id": "cinderella-castle",
@@ -4377,13 +4382,13 @@
           "aliases": [
             "Hogwarts Castle"
           ],
-          "popularity": 37854
+          "popularity": 37282
         },
         {
           "id": "castle-howard",
           "canonical": "Castle Howard",
           "aliases": [],
-          "popularity": 20651
+          "popularity": 21067
         },
         {
           "id": "malbork-castle",
@@ -4399,7 +4404,7 @@
           "aliases": [
             "Pena National Palace"
           ],
-          "popularity": 11913
+          "popularity": 12041
         },
         {
           "id": "royal-palace-of-madrid",
@@ -4411,7 +4416,7 @@
           "id": "grand-palace",
           "canonical": "Grand Palace",
           "aliases": [],
-          "popularity": 13100
+          "popularity": 13293
         }
       ]
     }

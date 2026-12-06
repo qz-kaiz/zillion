@@ -1,6 +1,6 @@
 {
  "id": "science-organ",
- "fetchedAt": "2026-12-06T10:04:58.058Z",
+ "fetchedAt": "2026-12-06T10:11:30.174Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -27,7 +27,7 @@
    "name": "Liver",
    "aliases": [],
    "wiki": "Liver",
-   "popularity": 55652
+   "popularity": 54884
   },
   {
    "name": "Kidney",
@@ -41,19 +41,19 @@
    "name": "Stomach",
    "aliases": [],
    "wiki": "Stomach",
-   "popularity": 19591
+   "popularity": 19863
   },
   {
    "name": "Skin",
    "aliases": [],
    "wiki": "Skin",
-   "popularity": 16849
+   "popularity": 17094
   },
   {
    "name": "Pancreas",
    "aliases": [],
    "wiki": "Pancreas",
-   "popularity": 57509
+   "popularity": 56636
   },
   {
    "name": "Spleen",
@@ -67,7 +67,7 @@
     "gall bladder"
    ],
    "wiki": "Gallbladder",
-   "popularity": 50349
+   "popularity": 49640
   },
   {
    "name": "Small intestine",
@@ -75,7 +75,7 @@
     "small intestines"
    ],
    "wiki": "Small intestine",
-   "popularity": 18358
+   "popularity": 18644
   },
   {
    "name": "Large intestine",
@@ -84,7 +84,7 @@
     "colon"
    ],
    "wiki": "Large intestine",
-   "popularity": 22122
+   "popularity": 21820
   },
   {
    "name": "Intestine",
@@ -109,7 +109,7 @@
     "vermiform appendix"
    ],
    "wiki": "Appendix (anatomy)",
-   "popularity": 38421
+   "popularity": 37832
   },
   {
    "name": "Esophagus",
@@ -125,7 +125,7 @@
     "thyroid gland"
    ],
    "wiki": "Thyroid",
-   "popularity": 34374
+   "popularity": 33888
   },
   {
    "name": "Eye",
@@ -147,13 +147,13 @@
    "name": "Tongue",
    "aliases": [],
    "wiki": "Tongue",
-   "popularity": 19081
+   "popularity": 19361
   },
   {
    "name": "Nose",
    "aliases": [],
    "wiki": "Human nose",
-   "popularity": 10126
+   "popularity": 9912
   },
   {
    "name": "Uterus",
@@ -161,7 +161,7 @@
     "womb"
    ],
    "wiki": "Uterus",
-   "popularity": 35780
+   "popularity": 36313
   },
   {
    "name": "Ovary",
@@ -169,7 +169,7 @@
     "ovaries"
    ],
    "wiki": "Ovary",
-   "popularity": 15338
+   "popularity": 15058
   },
   {
    "name": "Testicle",
@@ -185,13 +185,13 @@
    "name": "Prostate",
    "aliases": [],
    "wiki": "Prostate",
-   "popularity": 56093
+   "popularity": 55191
   },
   {
    "name": "Thymus",
    "aliases": [],
    "wiki": "Thymus",
-   "popularity": 28893
+   "popularity": 28549
   },
   {
    "name": "Adrenal gland",
@@ -200,7 +200,7 @@
     "adrenals"
    ],
    "wiki": "Adrenal gland",
-   "popularity": 17961
+   "popularity": 17701
   },
   {
    "name": "Pituitary gland",
@@ -216,7 +216,7 @@
     "windpipe"
    ],
    "wiki": "Trachea",
-   "popularity": 13631
+   "popularity": 13438
   },
   {
    "name": "Larynx",
@@ -224,7 +224,7 @@
     "voice box"
    ],
    "wiki": "Larynx",
-   "popularity": 24625
+   "popularity": 24230
   },
   {
    "name": "Pharynx",
@@ -244,13 +244,13 @@
    "name": "Diaphragm",
    "aliases": [],
    "wiki": "Thoracic diaphragm",
-   "popularity": 12207
+   "popularity": 12042
   },
   {
    "name": "Spinal cord",
    "aliases": [],
    "wiki": "Spinal cord",
-   "popularity": 23882
+   "popularity": 23563
   },
   {
    "name": "Tonsil",
@@ -264,7 +264,7 @@
    "name": "Bone marrow",
    "aliases": [],
    "wiki": "Bone marrow",
-   "popularity": 20219
+   "popularity": 19969
   },
   {
    "name": "Hypothalamus",
@@ -290,13 +290,13 @@
    "name": "Placenta",
    "aliases": [],
    "wiki": "Placenta",
-   "popularity": 18709
+   "popularity": 18401
   },
   {
    "name": "Mouth",
    "aliases": [],
    "wiki": "Mouth",
-   "popularity": 6983
+   "popularity": 7083
   },
   {
    "name": "Teeth",

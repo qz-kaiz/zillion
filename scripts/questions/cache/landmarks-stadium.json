@@ -1,6 +1,6 @@
 {
  "id": "landmarks-stadium",
- "fetchedAt": "2026-12-06T10:04:30.870Z",
+ "fetchedAt": "2026-12-06T10:11:11.092Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -15,7 +15,7 @@
    "name": "Yankee Stadium",
    "aliases": [],
    "wiki": "Yankee Stadium",
-   "popularity": 32711
+   "popularity": 32302
   },
   {
    "name": "Wembley Stadium",
@@ -23,13 +23,13 @@
     "Wembley"
    ],
    "wiki": "Wembley Stadium",
-   "popularity": 105952
+   "popularity": 104870
   },
   {
    "name": "Camp Nou",
    "aliases": [],
    "wiki": "Camp Nou",
-   "popularity": 69374
+   "popularity": 68501
   },
   {
    "name": "Santiago Bernabéu Stadium",
@@ -50,7 +50,7 @@
    "name": "Anfield",
    "aliases": [],
    "wiki": "Anfield",
-   "popularity": 41482
+   "popularity": 40843
   },
   {
    "name": "Maracanã Stadium",
@@ -75,13 +75,13 @@
     "Wrigley"
    ],
    "wiki": "Wrigley Field",
-   "popularity": 33549
+   "popularity": 33136
   },
   {
    "name": "Dodger Stadium",
    "aliases": [],
    "wiki": "Dodger Stadium",
-   "popularity": 32837
+   "popularity": 32573
   },
   {
    "name": "Lambeau Field",
@@ -97,7 +97,7 @@
     "SoFi"
    ],
    "wiki": "SoFi Stadium",
-   "popularity": 100436
+   "popularity": 98917
   },
   {
    "name": "AT&T Stadium",
@@ -112,7 +112,7 @@
    "name": "Rose Bowl",
    "aliases": [],
    "wiki": "Rose Bowl (stadium)",
-   "popularity": 49938
+   "popularity": 50653
   },
   {
    "name": "Michigan Stadium",
@@ -129,13 +129,13 @@
     "The Horseshoe"
    ],
    "wiki": "Ohio Stadium",
-   "popularity": 27331
+   "popularity": 27017
   },
   {
    "name": "Allegiant Stadium",
    "aliases": [],
    "wiki": "Allegiant Stadium",
-   "popularity": 46885
+   "popularity": 46257
   },
   {
    "name": "Caesars Superdome",
@@ -144,13 +144,13 @@
     "Louisiana Superdome"
    ],
    "wiki": "Caesars Superdome",
-   "popularity": 34052
+   "popularity": 33255
   },
   {
    "name": "Mercedes-Benz Stadium",
    "aliases": [],
    "wiki": "Mercedes-Benz Stadium",
-   "popularity": 44303
+   "popularity": 40801
   },
   {
    "name": "Arrowhead Stadium",
@@ -158,7 +158,7 @@
     "GEHA Field at Arrowhead Stadium"
    ],
    "wiki": "Arrowhead Stadium",
-   "popularity": 25007
+   "popularity": 24720
   },
   {
    "name": "MetLife Stadium",
@@ -166,13 +166,13 @@
     "MetLife"
    ],
    "wiki": "MetLife Stadium",
-   "popularity": 59517
+   "popularity": 58732
   },
   {
    "name": "Gillette Stadium",
    "aliases": [],
    "wiki": "Gillette Stadium",
-   "popularity": 34335
+   "popularity": 33936
   },
   {
    "name": "Levi's Stadium",
@@ -180,7 +180,7 @@
     "Levis Stadium"
    ],
    "wiki": "Levi's Stadium",
-   "popularity": 34533
+   "popularity": 34149
   },
   {
    "name": "Crypto.com Arena",
@@ -188,7 +188,7 @@
     "Staples Center"
    ],
    "wiki": "Crypto.com Arena",
-   "popularity": 37091
+   "popularity": 36587
   },
   {
    "name": "United Center",
@@ -206,7 +206,7 @@
    "name": "Chase Center",
    "aliases": [],
    "wiki": "Chase Center",
-   "popularity": 36535
+   "popularity": 36323
   },
   {
    "name": "Barclays Center",
@@ -229,13 +229,13 @@
     "LA Coliseum"
    ],
    "wiki": "Los Angeles Memorial Coliseum",
-   "popularity": 50210
+   "popularity": 49673
   },
   {
    "name": "Allianz Arena",
    "aliases": [],
    "wiki": "Allianz Arena",
-   "popularity": 48265
+   "popularity": 47883
   },
   {
    "name": "Signal Iduna Park",
@@ -263,7 +263,7 @@
    "name": "Tokyo Dome",
    "aliases": [],
    "wiki": "Tokyo Dome",
-   "popularity": 19401
+   "popularity": 19139
   },
   {
    "name": "Beijing National Stadium",
@@ -272,7 +272,7 @@
     "Birds Nest"
    ],
    "wiki": "Beijing National Stadium",
-   "popularity": 11602
+   "popularity": 11475
   },
   {
    "name": "Estadio Azteca",
@@ -286,7 +286,7 @@
    "name": "Aloha Stadium",
    "aliases": [],
    "wiki": "Aloha Stadium",
-   "popularity": 15284
+   "popularity": 14983
   },
   {
    "name": "Clarence T. C. Ching Athletics Complex",
@@ -312,7 +312,7 @@
     "Blaisdell Arena"
    ],
    "wiki": "Neal S. Blaisdell Center",
-   "popularity": 2617
+   "popularity": 2657
   },
   {
    "name": "Hard Rock Stadium",
@@ -324,13 +324,13 @@
    "name": "Lumen Field",
    "aliases": [],
    "wiki": "Lumen Field",
-   "popularity": 38955
+   "popularity": 38530
   },
   {
    "name": "Sphere",
    "aliases": [],
    "wiki": "Sphere (venue)",
-   "popularity": 77361
+   "popularity": 76287
   },
   {
    "name": "Daytona International Speedway",
@@ -347,7 +347,7 @@
     "the Brickyard"
    ],
    "wiki": "Indianapolis Motor Speedway",
-   "popularity": 23667
+   "popularity": 23361
   },
   {
    "name": "Augusta National Golf Club",
@@ -355,7 +355,7 @@
     "Augusta National"
    ],
    "wiki": "Augusta National Golf Club",
-   "popularity": 13298
+   "popularity": 13526
   },
   {
    "name": "Wimbledon",

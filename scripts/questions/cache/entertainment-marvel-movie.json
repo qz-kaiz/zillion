@@ -1,6 +1,6 @@
 {
  "id": "entertainment-marvel-movie",
- "fetchedAt": "2026-12-06T10:03:14.304Z",
+ "fetchedAt": "2026-12-06T10:10:00.935Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -15,7 +15,7 @@
     "Incredible Hulk"
    ],
    "wiki": "The Incredible Hulk (film)",
-   "popularity": 122472
+   "popularity": 120021
   },
   {
    "name": "Iron Man 2",
@@ -27,7 +27,7 @@
    "name": "Thor",
    "aliases": [],
    "wiki": "Thor (film)",
-   "popularity": 106606
+   "popularity": 104348
   },
   {
    "name": "Captain America: The First Avenger",
@@ -49,7 +49,7 @@
    "name": "Iron Man 3",
    "aliases": [],
    "wiki": "Iron Man 3",
-   "popularity": 94286
+   "popularity": 92247
   },
   {
    "name": "Thor: The Dark World",
@@ -57,7 +57,7 @@
     "The Dark World"
    ],
    "wiki": "Thor: The Dark World",
-   "popularity": 78328
+   "popularity": 76634
   },
   {
    "name": "Captain America: The Winter Soldier",
@@ -108,7 +108,7 @@
     "Guardians 2"
    ],
    "wiki": "Guardians of the Galaxy Vol. 2",
-   "popularity": 77718
+   "popularity": 75962
   },
   {
    "name": "Spider-Man: Homecoming",
@@ -124,7 +124,7 @@
     "Ragnarok"
    ],
    "wiki": "Thor: Ragnarok",
-   "popularity": 110659
+   "popularity": 112877
   },
   {
    "name": "Black Panther",
@@ -172,7 +172,7 @@
    "name": "Black Widow",
    "aliases": [],
    "wiki": "Black Widow (2021 film)",
-   "popularity": 155783
+   "popularity": 159381
   },
   {
    "name": "Shang-Chi and the Legend of the Ten Rings",
@@ -186,7 +186,7 @@
    "name": "Eternals",
    "aliases": [],
    "wiki": "Eternals (film)",
-   "popularity": 171649
+   "popularity": 175740
   },
   {
    "name": "Spider-Man: No Way Home",
@@ -210,7 +210,7 @@
     "Love and Thunder"
    ],
    "wiki": "Thor: Love and Thunder",
-   "popularity": 177355
+   "popularity": 173527
   },
   {
    "name": "Black Panther: Wakanda Forever",
@@ -240,7 +240,7 @@
    "name": "The Marvels",
    "aliases": [],
    "wiki": "The Marvels",
-   "popularity": 186724
+   "popularity": 182157
   },
   {
    "name": "Deadpool & Wolverine",
@@ -256,7 +256,7 @@
     "Brave New World"
    ],
    "wiki": "Captain America: Brave New World",
-   "popularity": 220069
+   "popularity": 214423
   },
   {
    "name": "Thunderbolts*",
@@ -264,7 +264,7 @@
     "Thunderbolts"
    ],
    "wiki": "Thunderbolts*",
-   "popularity": 393683
+   "popularity": 380978
   },
   {
    "name": "The Fantastic Four: First Steps",

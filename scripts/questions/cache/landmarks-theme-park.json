@@ -1,6 +1,6 @@
 {
  "id": "landmarks-theme-park",
- "fetchedAt": "2026-12-06T10:04:29.707Z",
+ "fetchedAt": "2026-12-06T10:11:09.874Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -165,7 +165,7 @@
    "name": "SeaWorld",
    "aliases": [],
    "wiki": "SeaWorld",
-   "popularity": 18026
+   "popularity": 17735
   },
   {
    "name": "Busch Gardens Tampa Bay",
@@ -239,7 +239,7 @@
     "Tivoli"
    ],
    "wiki": "Tivoli Gardens",
-   "popularity": 14590
+   "popularity": 14846
   },
   {
    "name": "PortAventura World",
@@ -247,7 +247,7 @@
     "PortAventura"
    ],
    "wiki": "PortAventura World",
-   "popularity": 5301
+   "popularity": 5233
   },
   {
    "name": "Alton Towers",

@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-mexico",
- "fetchedAt": "2026-12-06T10:02:52.794Z",
+ "fetchedAt": "2026-12-06T10:09:45.288Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -33,7 +33,7 @@
     "quesadillas"
    ],
    "wiki": "Quesadilla",
-   "popularity": 22733
+   "popularity": 23045
   },
   {
    "name": "Nachos",
@@ -104,9 +104,8 @@
    "aliases": [
     "tostada"
    ],
-   "wiki": "Tostada",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Tostada (tortilla)",
+   "popularity": 10374
   },
   {
    "name": "Fajitas",
@@ -126,7 +125,7 @@
    "name": "Carne asada",
    "aliases": [],
    "wiki": "Carne asada",
-   "popularity": 19370
+   "popularity": 19726
   },
   {
    "name": "Al pastor",
@@ -134,13 +133,13 @@
     "tacos al pastor"
    ],
    "wiki": "Al pastor",
-   "popularity": 37053
+   "popularity": 37733
   },
   {
    "name": "Carnitas",
    "aliases": [],
    "wiki": "Carnitas",
-   "popularity": 16646
+   "popularity": 16915
   },
   {
    "name": "Birria",
@@ -182,7 +181,7 @@
     "chile relleno"
    ],
    "wiki": "Chile relleno",
-   "popularity": 14624
+   "popularity": 14858
   },
   {
    "name": "Tortilla soup",
@@ -200,7 +199,7 @@
    "name": "Pico de gallo",
    "aliases": [],
    "wiki": "Pico de gallo",
-   "popularity": 37775
+   "popularity": 37056
   },
   {
    "name": "Queso",
@@ -216,20 +215,19 @@
     "tres leches"
    ],
    "wiki": "Tres leches cake",
-   "popularity": 69382
+   "popularity": 70475
   },
   {
    "name": "Flan",
    "aliases": [],
-   "wiki": "Flan",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Crème caramel",
+   "popularity": 23213
   },
   {
    "name": "Horchata",
    "aliases": [],
    "wiki": "Horchata",
-   "popularity": 44648
+   "popularity": 45397
   },
   {
    "name": "Gorditas",
@@ -256,7 +254,7 @@
    "name": "Cochinita pibil",
    "aliases": [],
    "wiki": "Cochinita pibil",
-   "popularity": 11488
+   "popularity": 11301
   },
   {
    "name": "Barbacoa",

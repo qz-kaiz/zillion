@@ -1,6 +1,6 @@
 {
  "id": "landmarks-oahu",
- "fetchedAt": "2026-12-06T10:04:16.505Z",
+ "fetchedAt": "2026-12-06T10:10:54.188Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -9,9 +9,8 @@
     "Le'ahi",
     "Leahi"
    ],
-   "wiki": "Diamond Head",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Diamond Head, Hawaii",
+   "popularity": 10568
   },
   {
    "name": "Pearl Harbor",
@@ -19,7 +18,7 @@
     "Pearl Harbor National Memorial"
    ],
    "wiki": "Pearl Harbor",
-   "popularity": 44888
+   "popularity": 43858
   },
   {
    "name": "USS Arizona Memorial",
@@ -35,7 +34,7 @@
     "Iolani Palace"
    ],
    "wiki": "ʻIolani Palace",
-   "popularity": 8220
+   "popularity": 8084
   },
   {
    "name": "Hanauma Bay",
@@ -124,7 +123,7 @@
    "name": "Dole Plantation",
    "aliases": [],
    "wiki": "Dole plc",
-   "popularity": 13077
+   "popularity": 12906
   },
   {
    "name": "Kualoa Ranch",
@@ -151,7 +150,7 @@
     "Pipe"
    ],
    "wiki": "Banzai Pipeline",
-   "popularity": 5985
+   "popularity": 6108
   },
   {
    "name": "Sunset Beach",
@@ -214,7 +213,7 @@
    "name": "Chinatown",
    "aliases": [],
    "wiki": "Chinatown, Honolulu",
-   "popularity": 1399
+   "popularity": 1372
   },
   {
    "name": "Hawaii State Capitol",
@@ -222,7 +221,7 @@
     "State Capitol"
    ],
    "wiki": "Hawaii State Capitol",
-   "popularity": 3680
+   "popularity": 3650
   },
   {
    "name": "Kaʻena Point",

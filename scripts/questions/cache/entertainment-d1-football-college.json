@@ -1,6 +1,6 @@
 {
  "id": "entertainment-d1-football-college",
- "fetchedAt": "2026-12-06T10:03:08.353Z",
+ "fetchedAt": "2026-12-06T10:09:54.927Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -11,7 +11,7 @@
     "Crimson Tide"
    ],
    "wiki": "Alabama Crimson Tide football",
-   "popularity": 145596
+   "popularity": 142976
   },
   {
    "name": "Georgia",
@@ -59,7 +59,7 @@
     "LSU Tigers"
    ],
    "wiki": "LSU Tigers football",
-   "popularity": 77325
+   "popularity": 76255
   },
   {
    "name": "Clemson",
@@ -67,7 +67,7 @@
     "Clemson Tigers"
    ],
    "wiki": "Clemson Tigers football",
-   "popularity": 54219
+   "popularity": 53262
   },
   {
    "name": "Notre Dame",
@@ -85,7 +85,7 @@
     "USC Trojans"
    ],
    "wiki": "USC Trojans football",
-   "popularity": 65397
+   "popularity": 64412
   },
   {
    "name": "Oregon",
@@ -94,7 +94,7 @@
     "Ducks"
    ],
    "wiki": "Oregon Ducks football",
-   "popularity": 55050
+   "popularity": 53280
   },
   {
    "name": "Florida",
@@ -104,7 +104,7 @@
     "Gators"
    ],
    "wiki": "Florida Gators football",
-   "popularity": 67831
+   "popularity": 66457
   },
   {
    "name": "Oklahoma",
@@ -114,7 +114,7 @@
     "Sooners"
    ],
    "wiki": "Oklahoma Sooners football",
-   "popularity": 64752
+   "popularity": 63723
   },
   {
    "name": "Penn State",
@@ -123,7 +123,7 @@
     "Nittany Lions"
    ],
    "wiki": "Penn State Nittany Lions football",
-   "popularity": 48099
+   "popularity": 47423
   },
   {
    "name": "Tennessee",
@@ -132,7 +132,7 @@
     "Volunteers"
    ],
    "wiki": "Tennessee Volunteers football",
-   "popularity": 66933
+   "popularity": 65793
   },
   {
    "name": "Auburn",
@@ -160,7 +160,7 @@
     "Seminoles"
    ],
    "wiki": "Florida State Seminoles football",
-   "popularity": 62576
+   "popularity": 61037
   },
   {
    "name": "Miami",
@@ -189,7 +189,7 @@
     "Hawkeyes"
    ],
    "wiki": "Iowa Hawkeyes football",
-   "popularity": 41952
+   "popularity": 41164
   },
   {
    "name": "Nebraska",
@@ -198,7 +198,7 @@
     "Cornhuskers"
    ],
    "wiki": "Nebraska Cornhuskers football",
-   "popularity": 60929
+   "popularity": 59991
   },
   {
    "name": "Washington",
@@ -207,7 +207,7 @@
     "Washington Huskies"
    ],
    "wiki": "Washington Huskies football",
-   "popularity": 50900
+   "popularity": 49888
   },
   {
    "name": "UCLA",
@@ -216,7 +216,7 @@
     "Bruins"
    ],
    "wiki": "UCLA Bruins football",
-   "popularity": 72185
+   "popularity": 70992
   },
   {
    "name": "Stanford",
@@ -225,7 +225,7 @@
     "Cardinal"
    ],
    "wiki": "Stanford Cardinal football",
-   "popularity": 41669
+   "popularity": 41144
   },
   {
    "name": "Utah",
@@ -251,7 +251,7 @@
     "Mississippi State Bulldogs"
    ],
    "wiki": "Mississippi State Bulldogs football",
-   "popularity": 27802
+   "popularity": 27480
   },
   {
    "name": "Arkansas",
@@ -268,7 +268,7 @@
     "South Carolina Gamecocks"
    ],
    "wiki": "South Carolina Gamecocks football",
-   "popularity": 42423
+   "popularity": 41517
   },
   {
    "name": "Kentucky",
@@ -276,7 +276,7 @@
     "Kentucky Wildcats"
    ],
    "wiki": "Kentucky Wildcats football",
-   "popularity": 42938
+   "popularity": 42546
   },
   {
    "name": "Missouri",
@@ -285,7 +285,7 @@
     "Missouri Tigers"
    ],
    "wiki": "Missouri Tigers football",
-   "popularity": 31437
+   "popularity": 30971
   },
   {
    "name": "Vanderbilt",
@@ -295,7 +295,7 @@
     "Commodores"
    ],
    "wiki": "Vanderbilt Commodores football",
-   "popularity": 28294
+   "popularity": 27961
   },
   {
    "name": "Oklahoma State",
@@ -303,7 +303,7 @@
     "Oklahoma State Cowboys"
    ],
    "wiki": "Oklahoma State Cowboys football",
-   "popularity": 32481
+   "popularity": 32011
   },
   {
    "name": "TCU",
@@ -312,7 +312,7 @@
     "Horned Frogs"
    ],
    "wiki": "TCU Horned Frogs football",
-   "popularity": 34787
+   "popularity": 33655
   },
   {
    "name": "Baylor",
@@ -320,7 +320,7 @@
     "Baylor Bears"
    ],
    "wiki": "Baylor Bears football",
-   "popularity": 28989
+   "popularity": 28492
   },
   {
    "name": "Texas Tech",
@@ -338,7 +338,7 @@
     "Kansas State Wildcats"
    ],
    "wiki": "Kansas State Wildcats football",
-   "popularity": 16555
+   "popularity": 16251
   },
   {
    "name": "Kansas",
@@ -356,7 +356,7 @@
     "Cyclones"
    ],
    "wiki": "Iowa State Cyclones football",
-   "popularity": 22145
+   "popularity": 21654
   },
   {
    "name": "West Virginia",
@@ -364,7 +364,7 @@
     "West Virginia Mountaineers"
    ],
    "wiki": "West Virginia Mountaineers football",
-   "popularity": 33387
+   "popularity": 32725
   },
   {
    "name": "BYU",
@@ -382,7 +382,7 @@
     "Bearcats"
    ],
    "wiki": "Cincinnati Bearcats football",
-   "popularity": 29138
+   "popularity": 28486
   },
   {
    "name": "Houston",
@@ -390,7 +390,7 @@
     "Houston Cougars"
    ],
    "wiki": "Houston Cougars football",
-   "popularity": 23839
+   "popularity": 23446
   },
   {
    "name": "UCF",
@@ -408,7 +408,7 @@
     "Arizona Wildcats"
    ],
    "wiki": "Arizona Wildcats football",
-   "popularity": 26672
+   "popularity": 26341
   },
   {
    "name": "Arizona State",
@@ -418,7 +418,7 @@
     "Sun Devils"
    ],
    "wiki": "Arizona State Sun Devils football",
-   "popularity": 24843
+   "popularity": 24434
   },
   {
    "name": "Colorado",
@@ -427,7 +427,7 @@
     "Buffaloes"
    ],
    "wiki": "Colorado Buffaloes football",
-   "popularity": 45280
+   "popularity": 44507
   },
   {
    "name": "Michigan State",
@@ -435,7 +435,7 @@
     "Michigan State Spartans"
    ],
    "wiki": "Michigan State Spartans football",
-   "popularity": 38972
+   "popularity": 38489
   },
   {
    "name": "Minnesota",
@@ -444,7 +444,7 @@
     "Golden Gophers"
    ],
    "wiki": "Minnesota Golden Gophers football",
-   "popularity": 32524
+   "popularity": 32133
   },
   {
    "name": "Illinois",
@@ -453,7 +453,7 @@
     "Fighting Illini"
    ],
    "wiki": "Illinois Fighting Illini football",
-   "popularity": 24132
+   "popularity": 23810
   },
   {
    "name": "Northwestern",
@@ -461,7 +461,7 @@
     "Northwestern Wildcats"
    ],
    "wiki": "Northwestern Wildcats football",
-   "popularity": 52757
+   "popularity": 51591
   },
   {
    "name": "Purdue",
@@ -470,7 +470,7 @@
     "Boilermakers"
    ],
    "wiki": "Purdue Boilermakers football",
-   "popularity": 35709
+   "popularity": 35159
   },
   {
    "name": "Indiana",
@@ -479,7 +479,7 @@
     "Hoosiers"
    ],
    "wiki": "Indiana Hoosiers football",
-   "popularity": 68140
+   "popularity": 66703
   },
   {
    "name": "Maryland",
@@ -488,7 +488,7 @@
     "Terrapins"
    ],
    "wiki": "Maryland Terrapins football",
-   "popularity": 29887
+   "popularity": 29374
   },
   {
    "name": "Rutgers",
@@ -497,7 +497,7 @@
     "Scarlet Knights"
    ],
    "wiki": "Rutgers Scarlet Knights football",
-   "popularity": 25679
+   "popularity": 25281
   },
   {
    "name": "Virginia Tech",
@@ -506,7 +506,7 @@
     "Hokies"
    ],
    "wiki": "Virginia Tech Hokies football",
-   "popularity": 26176
+   "popularity": 25686
   },
   {
    "name": "Virginia",
@@ -516,7 +516,7 @@
     "Cavaliers"
    ],
    "wiki": "Virginia Cavaliers football",
-   "popularity": 15494
+   "popularity": 15174
   },
   {
    "name": "North Carolina",
@@ -526,7 +526,7 @@
     "Tar Heels"
    ],
    "wiki": "North Carolina Tar Heels football",
-   "popularity": 45015
+   "popularity": 43955
   },
   {
    "name": "NC State",
@@ -544,7 +544,7 @@
     "Blue Devils"
    ],
    "wiki": "Duke Blue Devils football",
-   "popularity": 21763
+   "popularity": 21165
   },
   {
    "name": "Wake Forest",
@@ -570,7 +570,7 @@
     "Louisville Cardinals"
    ],
    "wiki": "Louisville Cardinals football",
-   "popularity": 23101
+   "popularity": 22759
   },
   {
    "name": "Pittsburgh",
@@ -588,7 +588,7 @@
     "Orange"
    ],
    "wiki": "Syracuse Orange football",
-   "popularity": 24926
+   "popularity": 24514
   },
   {
    "name": "Boston College",
@@ -597,7 +597,7 @@
     "Boston College Eagles"
    ],
    "wiki": "Boston College Eagles football",
-   "popularity": 20820
+   "popularity": 20386
   },
   {
    "name": "California",
@@ -608,7 +608,7 @@
     "Golden Bears"
    ],
    "wiki": "California Golden Bears football",
-   "popularity": 58086
+   "popularity": 57142
   },
   {
    "name": "SMU",
@@ -618,7 +618,7 @@
     "Mustangs"
    ],
    "wiki": "SMU Mustangs football",
-   "popularity": 52469
+   "popularity": 51929
   },
   {
    "name": "Oregon State",
@@ -636,7 +636,7 @@
     "Washington State Cougars"
    ],
    "wiki": "Washington State Cougars football",
-   "popularity": 23238
+   "popularity": 22290
   },
   {
    "name": "Boise State",
@@ -656,7 +656,7 @@
     "Rainbow Warriors"
    ],
    "wiki": "Hawaii Rainbow Warriors football",
-   "popularity": 22506
+   "popularity": 22155
   },
   {
    "name": "San Diego State",
@@ -666,7 +666,7 @@
     "Aztecs"
    ],
    "wiki": "San Diego State Aztecs football",
-   "popularity": 13793
+   "popularity": 13147
   },
   {
    "name": "Fresno State",
@@ -674,7 +674,7 @@
     "Fresno State Bulldogs"
    ],
    "wiki": "Fresno State Bulldogs football",
-   "popularity": 17070
+   "popularity": 16766
   },
   {
    "name": "San Jose State",
@@ -683,7 +683,7 @@
     "San Jose State Spartans"
    ],
    "wiki": "San Jose State Spartans football",
-   "popularity": 8839
+   "popularity": 8686
   },
   {
    "name": "UNLV",
@@ -691,7 +691,7 @@
     "UNLV Rebels"
    ],
    "wiki": "UNLV Rebels football",
-   "popularity": 15456
+   "popularity": 15175
   },
   {
    "name": "Nevada",
@@ -708,7 +708,7 @@
     "Wyoming Cowboys"
    ],
    "wiki": "Wyoming Cowboys football",
-   "popularity": 30085
+   "popularity": 29525
   },
   {
    "name": "Air Force",
@@ -733,7 +733,7 @@
     "Utah State Aggies"
    ],
    "wiki": "Utah State Aggies football",
-   "popularity": 16395
+   "popularity": 15949
   },
   {
    "name": "New Mexico",
@@ -752,7 +752,7 @@
     "Black Knights"
    ],
    "wiki": "Army Black Knights football",
-   "popularity": 27722
+   "popularity": 27288
   },
   {
    "name": "Navy",
@@ -761,7 +761,7 @@
     "Midshipmen"
    ],
    "wiki": "Navy Midshipmen football",
-   "popularity": 28591
+   "popularity": 28247
   },
   {
    "name": "Memphis",
@@ -769,7 +769,7 @@
     "Memphis Tigers"
    ],
    "wiki": "Memphis Tigers football",
-   "popularity": 17450
+   "popularity": 17190
   },
   {
    "name": "Tulane",
@@ -778,7 +778,7 @@
     "Green Wave"
    ],
    "wiki": "Tulane Green Wave football",
-   "popularity": 28045
+   "popularity": 27639
   },
   {
    "name": "Tulsa",
@@ -787,7 +787,7 @@
     "Golden Hurricane"
    ],
    "wiki": "Tulsa Golden Hurricane football",
-   "popularity": 10864
+   "popularity": 10649
   },
   {
    "name": "South Florida",
@@ -796,7 +796,7 @@
     "South Florida Bulls"
    ],
    "wiki": "South Florida Bulls football",
-   "popularity": 25622
+   "popularity": 25333
   },
   {
    "name": "East Carolina",
@@ -806,7 +806,7 @@
     "Pirates"
    ],
    "wiki": "East Carolina Pirates football",
-   "popularity": 15528
+   "popularity": 15245
   },
   {
    "name": "Temple",
@@ -814,7 +814,7 @@
     "Temple Owls"
    ],
    "wiki": "Temple Owls football",
-   "popularity": 18359
+   "popularity": 18117
   },
   {
    "name": "Rice",
@@ -831,7 +831,7 @@
     "Roadrunners"
    ],
    "wiki": "UTSA Roadrunners football",
-   "popularity": 25083
+   "popularity": 24241
   },
   {
    "name": "North Texas",
@@ -841,7 +841,7 @@
     "Mean Green"
    ],
    "wiki": "North Texas Mean Green football",
-   "popularity": 19848
+   "popularity": 19154
   },
   {
    "name": "Charlotte",
@@ -859,7 +859,7 @@
     "Florida Atlantic Owls"
    ],
    "wiki": "Florida Atlantic Owls football",
-   "popularity": 18159
+   "popularity": 18481
   },
   {
    "name": "UAB",
@@ -868,7 +868,7 @@
     "Blazers"
    ],
    "wiki": "UAB Blazers football",
-   "popularity": 16291
+   "popularity": 15969
   },
   {
    "name": "Marshall",
@@ -886,7 +886,7 @@
     "Appalachian State Mountaineers"
    ],
    "wiki": "Appalachian State Mountaineers football",
-   "popularity": 19418
+   "popularity": 19004
   },
   {
    "name": "Coastal Carolina",
@@ -895,7 +895,7 @@
     "Chanticleers"
    ],
    "wiki": "Coastal Carolina Chanticleers football",
-   "popularity": 12280
+   "popularity": 12056
   },
   {
    "name": "James Madison",
@@ -939,7 +939,7 @@
     "Troy Trojans"
    ],
    "wiki": "Troy Trojans football",
-   "popularity": 14709
+   "popularity": 14477
   },
   {
    "name": "South Alabama",
@@ -948,7 +948,7 @@
     "Jaguars"
    ],
    "wiki": "South Alabama Jaguars football",
-   "popularity": 9396
+   "popularity": 8891
   },
   {
    "name": "Louisiana",
@@ -977,7 +977,7 @@
     "Golden Eagles"
    ],
    "wiki": "Southern Miss Golden Eagles football",
-   "popularity": 12698
+   "popularity": 12513
   },
   {
    "name": "Arkansas State",
@@ -986,7 +986,7 @@
     "Red Wolves"
    ],
    "wiki": "Arkansas State Red Wolves football",
-   "popularity": 11743
+   "popularity": 11562
   },
   {
    "name": "Texas State",
@@ -994,7 +994,7 @@
     "Texas State Bobcats"
    ],
    "wiki": "Texas State Bobcats football",
-   "popularity": 20491
+   "popularity": 20130
   },
   {
    "name": "Liberty",
@@ -1003,7 +1003,7 @@
     "Flames"
    ],
    "wiki": "Liberty Flames football",
-   "popularity": 24885
+   "popularity": 23219
   },
   {
    "name": "Western Kentucky",
@@ -1013,7 +1013,7 @@
     "Hilltoppers"
    ],
    "wiki": "Western Kentucky Hilltoppers football",
-   "popularity": 10995
+   "popularity": 10829
   },
   {
    "name": "Middle Tennessee",
@@ -1041,7 +1041,7 @@
     "Bearkats"
    ],
    "wiki": "Sam Houston Bearkats football",
-   "popularity": 16214
+   "popularity": 16036
   },
   {
    "name": "New Mexico State",
@@ -1049,7 +1049,7 @@
     "New Mexico State Aggies"
    ],
    "wiki": "New Mexico State Aggies football",
-   "popularity": 13886
+   "popularity": 13114
   },
   {
    "name": "UTEP",
@@ -1058,7 +1058,7 @@
     "Miners"
    ],
    "wiki": "UTEP Miners football",
-   "popularity": 15460
+   "popularity": 15222
   },
   {
    "name": "FIU",
@@ -1067,7 +1067,7 @@
     "FIU Panthers"
    ],
    "wiki": "FIU Panthers football",
-   "popularity": 12365
+   "popularity": 12143
   },
   {
    "name": "Kennesaw State",
@@ -1075,7 +1075,7 @@
     "Kennesaw State Owls"
    ],
    "wiki": "Kennesaw State Owls football",
-   "popularity": 12566
+   "popularity": 12342
   },
   {
    "name": "Toledo",
@@ -1093,19 +1093,19 @@
     "Ohio Bobcats"
    ],
    "wiki": "Ohio Bobcats football",
-   "popularity": 13347
+   "popularity": 12992
   },
   {
    "name": "Miami (OH)",
    "aliases": [
     "Miami of Ohio",
     "Miami University",
+    "Miami RedHawks",
     "Miami (OH) RedHawks",
     "RedHawks"
    ],
-   "wiki": "Miami (OH) RedHawks football",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": "Miami RedHawks football",
+   "popularity": 15337
   },
   {
    "name": "Bowling Green",
@@ -1113,7 +1113,7 @@
     "Bowling Green Falcons"
    ],
    "wiki": "Bowling Green Falcons football",
-   "popularity": 19277
+   "popularity": 18947
   },
   {
    "name": "Kent State",
@@ -1122,7 +1122,7 @@
     "Golden Flashes"
    ],
    "wiki": "Kent State Golden Flashes football",
-   "popularity": 18197
+   "popularity": 17962
   },
   {
    "name": "Akron",
@@ -1131,7 +1131,7 @@
     "Zips"
    ],
    "wiki": "Akron Zips football",
-   "popularity": 12512
+   "popularity": 12196
   },
   {
    "name": "Buffalo",
@@ -1139,7 +1139,7 @@
     "Buffalo Bulls"
    ],
    "wiki": "Buffalo Bulls football",
-   "popularity": 17022
+   "popularity": 14838
   },
   {
    "name": "Northern Illinois",
@@ -1148,7 +1148,7 @@
     "Northern Illinois Huskies"
    ],
    "wiki": "Northern Illinois Huskies football",
-   "popularity": 16777
+   "popularity": 16462
   },
   {
    "name": "Western Michigan",
@@ -1156,7 +1156,7 @@
     "Western Michigan Broncos"
    ],
    "wiki": "Western Michigan Broncos football",
-   "popularity": 14498
+   "popularity": 14211
   },
   {
    "name": "Central Michigan",
@@ -1165,7 +1165,7 @@
     "Chippewas"
    ],
    "wiki": "Central Michigan Chippewas football",
-   "popularity": 10314
+   "popularity": 10127
   },
   {
    "name": "Eastern Michigan",
@@ -1173,7 +1173,7 @@
     "Eastern Michigan Eagles"
    ],
    "wiki": "Eastern Michigan Eagles football",
-   "popularity": 12837
+   "popularity": 12569
   },
   {
    "name": "Ball State",
@@ -1181,7 +1181,7 @@
     "Ball State Cardinals"
    ],
    "wiki": "Ball State Cardinals football",
-   "popularity": 12131
+   "popularity": 11959
   },
   {
    "name": "UConn",
@@ -1190,7 +1190,7 @@
     "UConn Huskies"
    ],
    "wiki": "UConn Huskies football",
-   "popularity": 21587
+   "popularity": 21200
   },
   {
    "name": "UMass",
@@ -1200,7 +1200,7 @@
     "Minutemen"
    ],
    "wiki": "UMass Minutemen football",
-   "popularity": 13450
+   "popularity": 13242
   },
   {
    "name": "Delaware",
@@ -1217,7 +1217,7 @@
     "Missouri State Bears"
    ],
    "wiki": "Missouri State Bears football",
-   "popularity": 8441
+   "popularity": 8326
   }
  ]
 }

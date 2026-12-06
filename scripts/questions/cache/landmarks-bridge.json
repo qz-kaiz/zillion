@@ -1,6 +1,6 @@
 {
  "id": "landmarks-bridge",
- "fetchedAt": "2026-12-06T10:04:22.440Z",
+ "fetchedAt": "2026-12-06T10:11:00.195Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -21,7 +21,7 @@
    "name": "Tower Bridge",
    "aliases": [],
    "wiki": "Tower Bridge",
-   "popularity": 45352
+   "popularity": 45952
   },
   {
    "name": "London Bridge",
@@ -47,13 +47,13 @@
    "name": "Ponte Vecchio",
    "aliases": [],
    "wiki": "Ponte Vecchio",
-   "popularity": 15631
+   "popularity": 15844
   },
   {
    "name": "Charles Bridge",
    "aliases": [],
    "wiki": "Charles Bridge",
-   "popularity": 21894
+   "popularity": 22273
   },
   {
    "name": "Bridge of Sighs",
@@ -71,7 +71,7 @@
    "name": "Pont Alexandre III",
    "aliases": [],
    "wiki": "Pont Alexandre III",
-   "popularity": 6092
+   "popularity": 6209
   },
   {
    "name": "Millau Viaduct",
@@ -85,7 +85,7 @@
     "Akashi Kaikyo Bridge"
    ],
    "wiki": "Akashi Kaikyo Bridge",
-   "popularity": 8871
+   "popularity": 8760
   },
   {
    "name": "Øresund Bridge",
@@ -93,13 +93,13 @@
     "Oresund Bridge"
    ],
    "wiki": "Øresund Bridge",
-   "popularity": 25386
+   "popularity": 24892
   },
   {
    "name": "Chain Bridge",
    "aliases": [],
    "wiki": "Széchenyi Chain Bridge",
-   "popularity": 8934
+   "popularity": 8758
   },
   {
    "name": "Stari Most",
@@ -113,7 +113,7 @@
    "name": "Rainbow Bridge",
    "aliases": [],
    "wiki": "Rainbow Bridge (Tokyo)",
-   "popularity": 5938
+   "popularity": 5848
   },
   {
    "name": "George Washington Bridge",
@@ -128,19 +128,19 @@
     "Verrazano Bridge"
    ],
    "wiki": "Verrazzano–Narrows Bridge",
-   "popularity": 39452
+   "popularity": 39067
   },
   {
    "name": "Manhattan Bridge",
    "aliases": [],
    "wiki": "Manhattan Bridge",
-   "popularity": 13954
+   "popularity": 13763
   },
   {
    "name": "Williamsburg Bridge",
    "aliases": [],
    "wiki": "Williamsburg Bridge",
-   "popularity": 10168
+   "popularity": 10032
   },
   {
    "name": "Bay Bridge",
@@ -154,13 +154,13 @@
    "name": "Mackinac Bridge",
    "aliases": [],
    "wiki": "Mackinac Bridge",
-   "popularity": 24148
+   "popularity": 23812
   },
   {
    "name": "Chesapeake Bay Bridge",
    "aliases": [],
    "wiki": "Chesapeake Bay Bridge",
-   "popularity": 24583
+   "popularity": 24326
   },
   {
    "name": "Seven Mile Bridge",
@@ -180,7 +180,7 @@
    "name": "Lake Pontchartrain Causeway",
    "aliases": [],
    "wiki": "Lake Pontchartrain Causeway",
-   "popularity": 40654
+   "popularity": 39879
   },
   {
    "name": "Hong Kong–Zhuhai–Macau Bridge",
@@ -188,7 +188,7 @@
     "HZMB"
    ],
    "wiki": "Hong Kong–Zhuhai–Macau Bridge",
-   "popularity": 21530
+   "popularity": 21263
   },
   {
    "name": "Danyang–Kunshan Grand Bridge",
@@ -200,13 +200,13 @@
    "name": "Helix Bridge",
    "aliases": [],
    "wiki": "Helix Bridge",
-   "popularity": 1897
+   "popularity": 1877
   },
   {
    "name": "Gateshead Millennium Bridge",
    "aliases": [],
    "wiki": "Gateshead Millennium Bridge",
-   "popularity": 3469
+   "popularity": 3427
   },
   {
    "name": "Forth Bridge",
@@ -218,7 +218,7 @@
    "name": "Capilano Suspension Bridge",
    "aliases": [],
    "wiki": "Capilano Suspension Bridge",
-   "popularity": 4885
+   "popularity": 4798
   },
   {
    "name": "Khaju Bridge",
@@ -230,13 +230,13 @@
    "name": "Si-o-se-pol",
    "aliases": [],
    "wiki": "Si-o-se-pol",
-   "popularity": 1692
+   "popularity": 1728
   },
   {
    "name": "Bixby Creek Bridge",
    "aliases": [],
    "wiki": "Bixby Bridge",
-   "popularity": 4710
+   "popularity": 4832
   },
   {
    "name": "Royal Gorge Bridge",
@@ -256,19 +256,19 @@
     "25 de Abril Bridge"
    ],
    "wiki": "25 de Abril Bridge",
-   "popularity": 11339
+   "popularity": 11471
   },
   {
    "name": "Vasco da Gama Bridge",
    "aliases": [],
    "wiki": "Vasco da Gama Bridge",
-   "popularity": 22901
+   "popularity": 22784
   },
   {
    "name": "Erasmus Bridge",
    "aliases": [],
    "wiki": "Erasmusbrug",
-   "popularity": 2318
+   "popularity": 2273
   },
   {
    "name": "Kintai Bridge",
@@ -291,7 +291,7 @@
     "Hands bridge"
    ],
    "wiki": "Golden Bridge (Vietnam)",
-   "popularity": 12338
+   "popularity": 12151
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-europe",
- "fetchedAt": "2026-12-06T10:04:08.012Z",
+ "fetchedAt": "2026-12-06T10:10:45.738Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -55,7 +55,7 @@
     "Acropolis of Athens"
    ],
    "wiki": "Acropolis",
-   "popularity": 13631
+   "popularity": 13788
   },
   {
    "name": "Parthenon",
@@ -96,7 +96,7 @@
    "name": "Tower Bridge",
    "aliases": [],
    "wiki": "Tower Bridge",
-   "popularity": 45352
+   "popularity": 45952
   },
   {
    "name": "Tower of London",
@@ -108,7 +108,7 @@
    "name": "London Eye",
    "aliases": [],
    "wiki": "London Eye",
-   "popularity": 45769
+   "popularity": 46336
   },
   {
    "name": "Westminster Abbey",
@@ -180,7 +180,7 @@
     "Mont Saint Michel"
    ],
    "wiki": "Mont-Saint-Michel",
-   "popularity": 95996
+   "popularity": 94570
   },
   {
    "name": "Alhambra",
@@ -203,19 +203,19 @@
     "St. Basil's"
    ],
    "wiki": "Saint Basil's Cathedral",
-   "popularity": 36559
+   "popularity": 37282
   },
   {
    "name": "Red Square",
    "aliases": [],
    "wiki": "Red Square",
-   "popularity": 26140
+   "popularity": 26715
   },
   {
    "name": "Charles Bridge",
    "aliases": [],
    "wiki": "Charles Bridge",
-   "popularity": 21894
+   "popularity": 22273
   },
   {
    "name": "Rialto Bridge",
@@ -235,7 +235,7 @@
     "St Mark's Basilica"
    ],
    "wiki": "St Mark's Basilica",
-   "popularity": 23128
+   "popularity": 22816
   },
   {
    "name": "Doge's Palace",
@@ -267,19 +267,19 @@
     "Vesuvius"
    ],
    "wiki": "Mount Vesuvius",
-   "popularity": 84105
+   "popularity": 83082
   },
   {
    "name": "Pompeii",
    "aliases": [],
    "wiki": "Pompeii",
-   "popularity": 134760
+   "popularity": 133059
   },
   {
    "name": "Santorini",
    "aliases": [],
    "wiki": "Santorini",
-   "popularity": 47877
+   "popularity": 48452
   },
   {
    "name": "Atomium",
@@ -299,7 +299,7 @@
     "Little Mermaid"
    ],
    "wiki": "The Little Mermaid (statue)",
-   "popularity": 12136
+   "popularity": 12327
   },
   {
    "name": "Edinburgh Castle",
@@ -317,7 +317,7 @@
    "name": "Giant's Causeway",
    "aliases": [],
    "wiki": "Giant's Causeway",
-   "popularity": 45786
+   "popularity": 46436
   },
   {
    "name": "Hagia Sophia",
@@ -362,7 +362,7 @@
     "Plitvice"
    ],
    "wiki": "Plitvice Lakes National Park",
-   "popularity": 11111
+   "popularity": 11189
   },
   {
    "name": "Dubrovnik",
@@ -374,7 +374,7 @@
    "name": "Meteora",
    "aliases": [],
    "wiki": "Meteora",
-   "popularity": 23514
+   "popularity": 23193
   }
  ]
 }

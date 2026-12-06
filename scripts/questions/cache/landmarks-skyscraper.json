@@ -1,6 +1,6 @@
 {
  "id": "landmarks-skyscraper",
- "fetchedAt": "2026-12-06T10:04:23.629Z",
+ "fetchedAt": "2026-12-06T10:11:02.602Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -44,19 +44,19 @@
     "Petronas Twin Towers"
    ],
    "wiki": "Petronas Towers",
-   "popularity": 53188
+   "popularity": 53928
   },
   {
    "name": "Taipei 101",
    "aliases": [],
    "wiki": "Taipei 101",
-   "popularity": 69128
+   "popularity": 68084
   },
   {
    "name": "Shanghai Tower",
    "aliases": [],
    "wiki": "Shanghai Tower",
-   "popularity": 45225
+   "popularity": 44669
   },
   {
    "name": "Burj Al Arab",
@@ -76,7 +76,7 @@
    "name": "CN Tower",
    "aliases": [],
    "wiki": "CN Tower",
-   "popularity": 54072
+   "popularity": 54775
   },
   {
    "name": "Space Needle",
@@ -102,7 +102,7 @@
    "name": "Lotte World Tower",
    "aliases": [],
    "wiki": "Lotte World Tower",
-   "popularity": 24817
+   "popularity": 24562
   },
   {
    "name": "Merdeka 118",
@@ -125,7 +125,7 @@
     "Mecca Clock Tower"
    ],
    "wiki": "The Clock Towers",
-   "popularity": 50938
+   "popularity": 50358
   },
   {
    "name": "Ping An Finance Centre",
@@ -165,7 +165,7 @@
    "name": "Marina Bay Sands",
    "aliases": [],
    "wiki": "Marina Bay Sands",
-   "popularity": 38307
+   "popularity": 38838
   },
   {
    "name": "The Gherkin",
@@ -186,7 +186,7 @@
    "name": "Transamerica Pyramid",
    "aliases": [],
    "wiki": "Transamerica Pyramid",
-   "popularity": 17578
+   "popularity": 17342
   },
   {
    "name": "John Hancock Center",
@@ -194,7 +194,7 @@
     "875 North Michigan Avenue"
    ],
    "wiki": "John Hancock Center",
-   "popularity": 19091
+   "popularity": 18847
   },
   {
    "name": "Trump Tower",
@@ -206,19 +206,19 @@
    "name": "Central Park Tower",
    "aliases": [],
    "wiki": "Central Park Tower",
-   "popularity": 39208
+   "popularity": 38661
   },
   {
    "name": "Salesforce Tower",
    "aliases": [],
    "wiki": "Salesforce Tower",
-   "popularity": 17579
+   "popularity": 17336
   },
   {
    "name": "Wilshire Grand Center",
    "aliases": [],
    "wiki": "Wilshire Grand Center",
-   "popularity": 11694
+   "popularity": 11887
   },
   {
    "name": "Torre Agbar",
@@ -275,15 +275,14 @@
   {
    "name": "Bank of China Tower",
    "aliases": [],
-   "wiki": "Bank of China Tower",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Bank of China Tower (Hong Kong)",
+   "popularity": 5508
   },
   {
    "name": "Lakhta Center",
    "aliases": [],
    "wiki": "Lakhta Center",
-   "popularity": 20204
+   "popularity": 19965
   },
   {
    "name": "Q1 Tower",

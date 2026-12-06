@@ -1,6 +1,6 @@
 {
  "id": "science-rock-or-mineral",
- "fetchedAt": "2026-12-06T10:05:12.388Z",
+ "fetchedAt": "2026-12-06T10:11:38.397Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -19,19 +19,19 @@
    "name": "Marble",
    "aliases": [],
    "wiki": "Marble",
-   "popularity": 27750
+   "popularity": 28214
   },
   {
    "name": "Limestone",
    "aliases": [],
    "wiki": "Limestone",
-   "popularity": 51080
+   "popularity": 51802
   },
   {
    "name": "Sandstone",
    "aliases": [],
    "wiki": "Sandstone",
-   "popularity": 21020
+   "popularity": 21312
   },
   {
    "name": "Obsidian",
@@ -43,25 +43,25 @@
    "name": "Pumice",
    "aliases": [],
    "wiki": "Pumice",
-   "popularity": 19921
+   "popularity": 20187
   },
   {
    "name": "Slate",
    "aliases": [],
    "wiki": "Slate",
-   "popularity": 17315
+   "popularity": 17585
   },
   {
    "name": "Shale",
    "aliases": [],
    "wiki": "Shale",
-   "popularity": 16526
+   "popularity": 16727
   },
   {
    "name": "Quartz",
    "aliases": [],
    "wiki": "Quartz",
-   "popularity": 53276
+   "popularity": 52608
   },
   {
    "name": "Diamond",
@@ -103,7 +103,7 @@
    "name": "Graphite",
    "aliases": [],
    "wiki": "Graphite",
-   "popularity": 32574
+   "popularity": 32989
   },
   {
    "name": "Talc",
@@ -133,13 +133,13 @@
    "name": "Mica",
    "aliases": [],
    "wiki": "Mica",
-   "popularity": 32615
+   "popularity": 33105
   },
   {
    "name": "Fluorite",
    "aliases": [],
    "wiki": "Fluorite",
-   "popularity": 17330
+   "popularity": 17584
   },
   {
    "name": "Topaz",
@@ -169,13 +169,13 @@
    "name": "Emerald",
    "aliases": [],
    "wiki": "Emerald",
-   "popularity": 38775
+   "popularity": 38076
   },
   {
    "name": "Amethyst",
    "aliases": [],
    "wiki": "Amethyst",
-   "popularity": 59799
+   "popularity": 58893
   },
   {
    "name": "Jade",
@@ -187,7 +187,7 @@
    "name": "Opal",
    "aliases": [],
    "wiki": "Opal",
-   "popularity": 38844
+   "popularity": 38241
   },
   {
    "name": "Garnet",
@@ -199,7 +199,7 @@
    "name": "Turquoise",
    "aliases": [],
    "wiki": "Turquoise",
-   "popularity": 29743
+   "popularity": 30255
   },
   {
    "name": "Pyrite",
@@ -207,7 +207,7 @@
     "fool's gold"
    ],
    "wiki": "Pyrite",
-   "popularity": 39221
+   "popularity": 39800
   },
   {
    "name": "Hematite",
@@ -219,7 +219,7 @@
    "name": "Magnetite",
    "aliases": [],
    "wiki": "Magnetite",
-   "popularity": 19208
+   "popularity": 19445
   },
   {
    "name": "Halite",
@@ -234,7 +234,7 @@
    "name": "Gneiss",
    "aliases": [],
    "wiki": "Gneiss",
-   "popularity": 15757
+   "popularity": 15982
   },
   {
    "name": "Schist",
@@ -258,7 +258,7 @@
    "name": "Jasper",
    "aliases": [],
    "wiki": "Jasper",
-   "popularity": 25439
+   "popularity": 25836
   },
   {
    "name": "Onyx",
@@ -282,7 +282,7 @@
    "name": "Lapis lazuli",
    "aliases": [],
    "wiki": "Lapis lazuli",
-   "popularity": 68853
+   "popularity": 67769
   },
   {
    "name": "Olivine",
@@ -290,7 +290,7 @@
     "peridot"
    ],
    "wiki": "Olivine",
-   "popularity": 19622
+   "popularity": 19878
   },
   {
    "name": "Tourmaline",
@@ -314,7 +314,7 @@
    "name": "Conglomerate",
    "aliases": [],
    "wiki": "Conglomerate (geology)",
-   "popularity": 5797
+   "popularity": 5878
   },
   {
    "name": "Lava rock",

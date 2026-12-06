@@ -1,6 +1,6 @@
 {
  "id": "entertainment-marvel-hero",
- "fetchedAt": "2026-12-06T10:03:13.194Z",
+ "fetchedAt": "2026-12-06T10:09:59.691Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -44,7 +44,7 @@
     "Bruce Banner"
    ],
    "wiki": "Hulk",
-   "popularity": 83312
+   "popularity": 81980
   },
   {
    "name": "Black Widow",
@@ -68,7 +68,7 @@
     "T'Challa"
    ],
    "wiki": "Black Panther (character)",
-   "popularity": 36736
+   "popularity": 37475
   },
   {
    "name": "Doctor Strange",
@@ -77,7 +77,7 @@
     "Dr. Strange"
    ],
    "wiki": "Doctor Strange",
-   "popularity": 51696
+   "popularity": 52746
   },
   {
    "name": "Wolverine",
@@ -85,7 +85,7 @@
     "Logan"
    ],
    "wiki": "Wolverine (character)",
-   "popularity": 83255
+   "popularity": 81857
   },
   {
    "name": "Deadpool",
@@ -100,13 +100,13 @@
     "Scott Lang"
    ],
    "wiki": "Ant-Man (Scott Lang)",
-   "popularity": 12808
+   "popularity": 12535
   },
   {
    "name": "Wasp",
    "aliases": [],
    "wiki": "Wasp (character)",
-   "popularity": 23181
+   "popularity": 22807
   },
   {
    "name": "Captain Marvel",
@@ -129,16 +129,15 @@
    "name": "Vision",
    "aliases": [],
    "wiki": "Vision (Marvel Comics)",
-   "popularity": 106526
+   "popularity": 105614
   },
   {
    "name": "Falcon",
    "aliases": [
     "Sam Wilson"
    ],
-   "wiki": "Sam Wilson (character)",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": "Sam Wilson (Marvel Cinematic Universe)",
+   "popularity": 40130
   },
   {
    "name": "Winter Soldier",
@@ -156,7 +155,7 @@
     "Peter Quill"
    ],
    "wiki": "Star-Lord",
-   "popularity": 21321
+   "popularity": 20886
   },
   {
    "name": "Groot",
@@ -176,7 +175,7 @@
    "name": "Gamora",
    "aliases": [],
    "wiki": "Gamora",
-   "popularity": 14681
+   "popularity": 14382
   },
   {
    "name": "Drax",
@@ -184,19 +183,19 @@
     "Drax the Destroyer"
    ],
    "wiki": "Drax the Destroyer",
-   "popularity": 12151
+   "popularity": 11917
   },
   {
    "name": "Mantis",
    "aliases": [],
    "wiki": "Mantis (Marvel Comics)",
-   "popularity": 12088
+   "popularity": 11891
   },
   {
    "name": "Storm",
    "aliases": [],
    "wiki": "Storm (Marvel Comics)",
-   "popularity": 44224
+   "popularity": 43266
   },
   {
    "name": "Cyclops",
@@ -210,7 +209,7 @@
     "Phoenix"
    ],
    "wiki": "Jean Grey",
-   "popularity": 212768
+   "popularity": 208220
   },
   {
    "name": "Professor X",
@@ -219,19 +218,19 @@
     "Professor Xavier"
    ],
    "wiki": "Professor X",
-   "popularity": 64111
+   "popularity": 63239
   },
   {
    "name": "Beast",
    "aliases": [],
    "wiki": "Beast (Marvel Comics)",
-   "popularity": 38673
+   "popularity": 39465
   },
   {
    "name": "Rogue",
    "aliases": [],
    "wiki": "Rogue (Marvel Comics)",
-   "popularity": 109164
+   "popularity": 107115
   },
   {
    "name": "Gambit",
@@ -249,19 +248,19 @@
    "name": "Iceman",
    "aliases": [],
    "wiki": "Iceman (Marvel Comics)",
-   "popularity": 36069
+   "popularity": 35384
   },
   {
    "name": "Colossus",
    "aliases": [],
    "wiki": "Colossus (character)",
-   "popularity": 26784
+   "popularity": 26199
   },
   {
    "name": "Daredevil",
    "aliases": [],
    "wiki": "Daredevil (Marvel Comics character)",
-   "popularity": 40137
+   "popularity": 39522
   },
   {
    "name": "Punisher",
@@ -269,25 +268,25 @@
     "The Punisher"
    ],
    "wiki": "Punisher",
-   "popularity": 84331
+   "popularity": 82942
   },
   {
    "name": "Luke Cage",
    "aliases": [],
    "wiki": "Luke Cage",
-   "popularity": 30433
+   "popularity": 29811
   },
   {
    "name": "Jessica Jones",
    "aliases": [],
    "wiki": "Jessica Jones",
-   "popularity": 32700
+   "popularity": 32092
   },
   {
    "name": "Iron Fist",
    "aliases": [],
    "wiki": "Iron Fist (character)",
-   "popularity": 21324
+   "popularity": 20954
   },
   {
    "name": "Moon Knight",
@@ -301,7 +300,7 @@
     "Kamala Khan"
    ],
    "wiki": "Kamala Khan",
-   "popularity": 27825
+   "popularity": 27217
   },
   {
    "name": "She-Hulk",
@@ -309,7 +308,7 @@
     "She Hulk"
    ],
    "wiki": "She-Hulk",
-   "popularity": 26277
+   "popularity": 25821
   },
   {
    "name": "Shang-Chi",
@@ -317,13 +316,13 @@
     "Shang Chi"
    ],
    "wiki": "Shang-Chi",
-   "popularity": 36790
+   "popularity": 35491
   },
   {
    "name": "Silver Surfer",
    "aliases": [],
    "wiki": "Silver Surfer",
-   "popularity": 47392
+   "popularity": 46300
   },
   {
    "name": "Mister Fantastic",
@@ -348,7 +347,7 @@
     "Johnny Storm"
    ],
    "wiki": "Human Torch",
-   "popularity": 41242
+   "popularity": 41983
   },
   {
    "name": "The Thing",
@@ -357,7 +356,7 @@
     "Ben Grimm"
    ],
    "wiki": "Thing (Marvel Comics)",
-   "popularity": 30999
+   "popularity": 30223
   },
   {
    "name": "Ghost Rider",
@@ -375,13 +374,13 @@
    "name": "Nick Fury",
    "aliases": [],
    "wiki": "Nick Fury",
-   "popularity": 21378
+   "popularity": 20966
   },
   {
    "name": "Miles Morales",
    "aliases": [],
    "wiki": "Miles Morales",
-   "popularity": 61235
+   "popularity": 59391
   },
   {
    "name": "Spider-Gwen",
@@ -402,13 +401,13 @@
    "name": "Squirrel Girl",
    "aliases": [],
    "wiki": "Squirrel Girl",
-   "popularity": 22764
+   "popularity": 22319
   },
   {
    "name": "Nova",
    "aliases": [],
    "wiki": "Nova (Richard Rider)",
-   "popularity": 25304
+   "popularity": 24868
   },
   {
    "name": "Adam Warlock",
@@ -420,7 +419,7 @@
    "name": "Sentry",
    "aliases": [],
    "wiki": "Sentry (Robert Reynolds)",
-   "popularity": 135362
+   "popularity": 129651
   },
   {
    "name": "Yelena Belova",
@@ -434,7 +433,7 @@
    "name": "America Chavez",
    "aliases": [],
    "wiki": "America Chavez",
-   "popularity": 38415
+   "popularity": 37566
   },
   {
    "name": "Echo",

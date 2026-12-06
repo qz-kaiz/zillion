@@ -1,6 +1,6 @@
 {
  "id": "food-dessert",
- "fetchedAt": "2026-12-06T10:02:45.504Z",
+ "fetchedAt": "2026-12-06T10:09:35.636Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -138,15 +138,14 @@
   {
    "name": "Flan",
    "aliases": [],
-   "wiki": "Flan",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Crème caramel",
+   "popularity": 23213
   },
   {
    "name": "Panna cotta",
    "aliases": [],
    "wiki": "Panna cotta",
-   "popularity": 35147
+   "popularity": 35849
   },
   {
    "name": "Sundae",
@@ -178,7 +177,7 @@
     "froyo"
    ],
    "wiki": "Frozen yogurt",
-   "popularity": 103196
+   "popularity": 102973
   },
   {
    "name": "Macaron",
@@ -195,13 +194,13 @@
     "eclairs"
    ],
    "wiki": "Éclair",
-   "popularity": 18191
+   "popularity": 18475
   },
   {
    "name": "Cannoli",
    "aliases": [],
    "wiki": "Cannoli",
-   "popularity": 27351
+   "popularity": 27779
   },
   {
    "name": "Baklava",
@@ -215,7 +214,7 @@
     "chocolate mousse"
    ],
    "wiki": "Mousse",
-   "popularity": 10191
+   "popularity": 10385
   },
   {
    "name": "Pavlova",
@@ -232,9 +231,8 @@
   {
    "name": "Cobbler",
    "aliases": [],
-   "wiki": "Cobbler",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Cobbler (food)",
+   "popularity": 17177
   },
   {
    "name": "Crêpe",
@@ -258,7 +256,7 @@
    "name": "Carrot cake",
    "aliases": [],
    "wiki": "Carrot cake",
-   "popularity": 15953
+   "popularity": 16219
   },
   {
    "name": "Red velvet cake",
@@ -274,7 +272,7 @@
     "tres leches"
    ],
    "wiki": "Tres leches cake",
-   "popularity": 69382
+   "popularity": 70475
   },
   {
    "name": "Key lime pie",
@@ -325,14 +323,15 @@
    "name": "Leche flan",
    "aliases": [],
    "wiki": "Crème caramel",
-   "popularity": 22830
+   "popularity": 23213
   },
   {
    "name": "Chocolate covered strawberries",
-   "aliases": [],
-   "wiki": "Chocolate covered strawberries",
-   "popularity": null,
-   "flag": "missing-page"
+   "aliases": [
+    "chocolate-covered strawberries"
+   ],
+   "wiki": "Chocolate-covered fruit",
+   "popularity": 892
   },
   {
    "name": "Bread pudding",
@@ -343,9 +342,8 @@
   {
    "name": "Strawberry shortcake",
    "aliases": [],
-   "wiki": "Strawberry shortcake",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Shortcake",
+   "popularity": 7046
   },
   {
    "name": "Coco puffs",

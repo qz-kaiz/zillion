@@ -1,6 +1,6 @@
 {
  "id": "world-country-in-europe",
- "fetchedAt": "2026-12-06T10:03:36.050Z",
+ "fetchedAt": "2026-12-06T10:10:15.036Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -101,7 +101,7 @@
    "name": "Greece",
    "aliases": [],
    "wiki": "Greece",
-   "popularity": 267660
+   "popularity": 271453
   },
   {
    "name": "Hungary",

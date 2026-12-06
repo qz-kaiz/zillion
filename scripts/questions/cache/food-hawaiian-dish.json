@@ -1,6 +1,6 @@
 {
  "id": "food-hawaiian-dish",
- "fetchedAt": "2026-12-06T10:02:50.334Z",
+ "fetchedAt": "2026-12-06T10:09:40.471Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -18,7 +18,7 @@
     "kalua"
    ],
    "wiki": "Kālua",
-   "popularity": 2690
+   "popularity": 2654
   },
   {
    "name": "Laulau",
@@ -32,7 +32,7 @@
    "name": "Loco moco",
    "aliases": [],
    "wiki": "Loco moco",
-   "popularity": 11379
+   "popularity": 11201
   },
   {
    "name": "Spam musubi",
@@ -70,7 +70,7 @@
     "long rice"
    ],
    "wiki": "Glass noodles",
-   "popularity": 15546
+   "popularity": 15777
   },
   {
    "name": "Plate lunch",
@@ -115,7 +115,7 @@
     "shrimp truck"
    ],
    "wiki": "Shrimp and prawn as food",
-   "popularity": 11779
+   "popularity": 12013
   },
   {
    "name": "Mac salad",
@@ -137,7 +137,7 @@
    "name": "Pipikaula",
    "aliases": [],
    "wiki": "Pipikaula",
-   "popularity": 583
+   "popularity": 568
   },
   {
    "name": "Poi mochi",
@@ -158,7 +158,7 @@
     "bao"
    ],
    "wiki": "Cha siu bao",
-   "popularity": 4644
+   "popularity": 4564
   },
   {
    "name": "Spam fried rice",
@@ -252,7 +252,7 @@
    "name": "Oxtail soup",
    "aliases": [],
    "wiki": "Oxtail soup",
-   "popularity": 5956
+   "popularity": 5886
   },
   {
    "name": "Beef stew",
@@ -281,7 +281,7 @@
     "andagi"
    ],
    "wiki": "Sata andagi",
-   "popularity": 4316
+   "popularity": 4260
   },
   {
    "name": "Li hing mango",
@@ -293,9 +293,8 @@
   {
    "name": "Musubi",
    "aliases": [],
-   "wiki": "Musubi",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Onigiri",
+   "popularity": 29269
   },
   {
    "name": "Kalo",

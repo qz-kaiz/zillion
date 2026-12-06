@@ -1,6 +1,6 @@
 {
  "id": "food-candy",
- "fetchedAt": "2026-12-06T10:02:39.510Z",
+ "fetchedAt": "2026-12-06T10:09:24.803Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -12,9 +12,8 @@
   {
    "name": "Skittles",
    "aliases": [],
-   "wiki": "Skittles",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Skittles (confectionery)",
+   "popularity": 22508
   },
   {
    "name": "M&M's",
@@ -57,7 +56,7 @@
     "Hersheys"
    ],
    "wiki": "Hershey bar",
-   "popularity": 10983
+   "popularity": 10804
   },
   {
    "name": "Starburst",
@@ -119,7 +118,7 @@
    "name": "Almond Joy",
    "aliases": [],
    "wiki": "Almond Joy",
-   "popularity": 8851
+   "popularity": 8757
   },
   {
    "name": "Mounds",
@@ -137,7 +136,7 @@
    "name": "Laffy Taffy",
    "aliases": [],
    "wiki": "Laffy Taffy",
-   "popularity": 5393
+   "popularity": 5327
   },
   {
    "name": "Airheads",
@@ -145,7 +144,7 @@
     "AirHeads"
    ],
    "wiki": "Airheads",
-   "popularity": 22231
+   "popularity": 21872
   },
   {
    "name": "Warheads",
@@ -161,7 +160,7 @@
     "Hi Chew"
    ],
    "wiki": "Hi-Chew",
-   "popularity": 8469
+   "popularity": 8369
   },
   {
    "name": "Haribo",
@@ -169,7 +168,7 @@
     "gummy bears"
    ],
    "wiki": "Haribo",
-   "popularity": 39105
+   "popularity": 38614
   },
   {
    "name": "Gummy worms",
@@ -195,13 +194,13 @@
    "name": "Dum Dums",
    "aliases": [],
    "wiki": "Dum Dums",
-   "popularity": 6113
+   "popularity": 6036
   },
   {
    "name": "Blow Pop",
    "aliases": [],
    "wiki": "Charms Candy Company",
-   "popularity": 2783
+   "popularity": 2749
   },
   {
    "name": "Life Savers",
@@ -209,7 +208,7 @@
     "Lifesavers"
    ],
    "wiki": "Life Savers",
-   "popularity": 10650
+   "popularity": 10494
   },
   {
    "name": "Jelly Belly",
@@ -217,13 +216,13 @@
     "jelly beans"
    ],
    "wiki": "Jelly Belly",
-   "popularity": 7834
+   "popularity": 7733
   },
   {
    "name": "Candy corn",
    "aliases": [],
    "wiki": "Candy corn",
-   "popularity": 66013
+   "popularity": 65844
   },
   {
    "name": "Peeps",
@@ -238,7 +237,7 @@
     "Hershey Kisses"
    ],
    "wiki": "Hershey's Kisses",
-   "popularity": 9299
+   "popularity": 9096
   },
   {
    "name": "Lindt",
@@ -258,7 +257,7 @@
    "name": "Toblerone",
    "aliases": [],
    "wiki": "Toblerone",
-   "popularity": 48641
+   "popularity": 47776
   },
   {
    "name": "Kinder Bueno",
@@ -266,7 +265,7 @@
     "Kinder"
    ],
    "wiki": "Kinder Bueno",
-   "popularity": 15804
+   "popularity": 15578
   },
   {
    "name": "Mike and Ike",
@@ -286,14 +285,13 @@
    "name": "Milk Duds",
    "aliases": [],
    "wiki": "Milk Duds",
-   "popularity": 9163
+   "popularity": 9051
   },
   {
    "name": "Whoppers",
    "aliases": [],
-   "wiki": "Whoppers (candy)",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": "Whoppers",
+   "popularity": 9282
   },
   {
    "name": "Rolo",
@@ -304,7 +302,7 @@
   {
    "name": "PayDay",
    "aliases": [],
-   "wiki": "PayDay (candy bar)",
+   "wiki": "PayDay (candy)",
    "popularity": null,
    "flag": "missing-page"
   },
@@ -328,13 +326,13 @@
    "name": "Pop Rocks",
    "aliases": [],
    "wiki": "Pop Rocks",
-   "popularity": 10415
+   "popularity": 10273
   },
   {
    "name": "Ring Pop",
    "aliases": [],
    "wiki": "Ring Pop",
-   "popularity": 3109
+   "popularity": 3068
   },
   {
    "name": "Push Pop",
@@ -352,7 +350,7 @@
    "name": "Pocky",
    "aliases": [],
    "wiki": "Pocky",
-   "popularity": 12461
+   "popularity": 12716
   },
   {
    "name": "Pez",
@@ -392,7 +390,7 @@
    "name": "Lollipop",
    "aliases": [],
    "wiki": "Lollipop",
-   "popularity": 20162
+   "popularity": 19853
   },
   {
    "name": "Caramel",

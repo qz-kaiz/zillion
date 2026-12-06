@@ -1,6 +1,6 @@
 {
  "id": "entertainment-halftime-performer",
- "fetchedAt": "2026-12-06T10:03:16.735Z",
+ "fetchedAt": "2026-12-06T10:10:03.284Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -32,9 +32,8 @@
   {
    "name": "Usher",
    "aliases": [],
-   "wiki": "Usher",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Usher (musician)",
+   "popularity": 137161
   },
   {
    "name": "Kendrick Lamar",
@@ -101,7 +100,7 @@
     "Mary J Blige"
    ],
    "wiki": "Mary J. Blige",
-   "popularity": 102495
+   "popularity": 104448
   },
   {
    "name": "Lady Gaga",
@@ -233,7 +232,7 @@
    "name": "Aerosmith",
    "aliases": [],
    "wiki": "Aerosmith",
-   "popularity": 149671
+   "popularity": 147731
   },
   {
    "name": "NSYNC",
@@ -291,9 +290,8 @@
   {
    "name": "Sting",
    "aliases": [],
-   "wiki": "Sting",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Sting (musician)",
+   "popularity": 215100
   },
   {
    "name": "Shania Twain",
@@ -316,9 +314,8 @@
   {
    "name": "Tom Jones",
    "aliases": [],
-   "wiki": "Tom Jones",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Tom Jones (singer)",
+   "popularity": 264211
   },
   {
    "name": "Nelly",
@@ -353,13 +350,13 @@
    "name": "Ludacris",
    "aliases": [],
    "wiki": "Ludacris",
-   "popularity": 105439
+   "popularity": 103531
   },
   {
    "name": "Lil Jon",
    "aliases": [],
    "wiki": "Lil Jon",
-   "popularity": 83810
+   "popularity": 82638
   },
   {
    "name": "Toni Braxton",
@@ -371,7 +368,7 @@
    "name": "Boyz II Men",
    "aliases": [],
    "wiki": "Boyz II Men",
-   "popularity": 71911
+   "popularity": 68906
   },
   {
    "name": "Smokey Robinson",
@@ -407,7 +404,7 @@
    "name": "Pink",
    "aliases": [],
    "wiki": "Pink (singer)",
-   "popularity": 249927
+   "popularity": 242556
   },
   {
    "name": "Jessie J",
@@ -419,7 +416,7 @@
    "name": "Chris Stapleton",
    "aliases": [],
    "wiki": "Chris Stapleton",
-   "popularity": 113542
+   "popularity": 112376
   }
  ]
 }

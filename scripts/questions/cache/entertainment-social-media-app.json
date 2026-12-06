@@ -1,6 +1,6 @@
 {
  "id": "entertainment-social-media-app",
- "fetchedAt": "2026-12-06T10:03:31.514Z",
+ "fetchedAt": "2026-12-06T10:10:10.297Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -86,7 +86,7 @@
    "name": "Threads",
    "aliases": [],
    "wiki": "Threads (social network)",
-   "popularity": 41976
+   "popularity": 41381
   },
   {
    "name": "BeReal",
@@ -94,13 +94,13 @@
     "Be Real"
    ],
    "wiki": "BeReal",
-   "popularity": 18667
+   "popularity": 18371
   },
   {
    "name": "Tumblr",
    "aliases": [],
    "wiki": "Tumblr",
-   "popularity": 61104
+   "popularity": 60174
   },
   {
    "name": "Telegram",
@@ -124,22 +124,21 @@
    "name": "Bluesky",
    "aliases": [],
    "wiki": "Bluesky",
-   "popularity": 59506
+   "popularity": 58713
   },
   {
    "name": "Messenger",
    "aliases": [
     "Facebook Messenger"
    ],
-   "wiki": "Messenger",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Facebook Messenger",
+   "popularity": 91185
   },
   {
    "name": "Vine",
    "aliases": [],
    "wiki": "Vine (service)",
-   "popularity": 40064
+   "popularity": 39499
   },
   {
    "name": "Myspace",
@@ -147,13 +146,13 @@
     "MySpace"
    ],
    "wiki": "Myspace",
-   "popularity": 61216
+   "popularity": 60074
   },
   {
    "name": "Clubhouse",
    "aliases": [],
    "wiki": "Clubhouse (app)",
-   "popularity": 9090
+   "popularity": 8946
   },
   {
    "name": "Google+",
@@ -161,7 +160,7 @@
     "Google Plus"
    ],
    "wiki": "Google+",
-   "popularity": 45668
+   "popularity": 45176
   },
   {
    "name": "Musical.ly",
@@ -175,13 +174,13 @@
    "name": "Line",
    "aliases": [],
    "wiki": "Line (software)",
-   "popularity": 16941
+   "popularity": 16635
   },
   {
    "name": "Kik",
    "aliases": [],
    "wiki": "Kik (app)",
-   "popularity": 10285
+   "popularity": 10127
   },
   {
    "name": "VSCO",
@@ -199,7 +198,7 @@
    "name": "Mastodon",
    "aliases": [],
    "wiki": "Mastodon (social network)",
-   "popularity": 21862
+   "popularity": 21462
   },
   {
    "name": "Truth Social",
@@ -211,13 +210,13 @@
    "name": "Quora",
    "aliases": [],
    "wiki": "Quora",
-   "popularity": 25159
+   "popularity": 24764
   },
   {
    "name": "Nextdoor",
    "aliases": [],
    "wiki": "Nextdoor",
-   "popularity": 10780
+   "popularity": 10498
   },
   {
    "name": "Yik Yak",
@@ -231,7 +230,7 @@
     "Sina Weibo"
    ],
    "wiki": "Weibo",
-   "popularity": 15390
+   "popularity": 15144
   },
   {
    "name": "Xiaohongshu",
@@ -240,25 +239,25 @@
     "Red Note"
    ],
    "wiki": "RedNote",
-   "popularity": 4533
+   "popularity": 4310
   },
   {
    "name": "Kuaishou",
    "aliases": [],
    "wiki": "Kuaishou",
-   "popularity": 7759
+   "popularity": 7631
   },
   {
    "name": "Douyin",
    "aliases": [],
    "wiki": "Douyin",
-   "popularity": 12214
+   "popularity": 11685
   },
   {
    "name": "Strava",
    "aliases": [],
    "wiki": "Strava",
-   "popularity": 14028
+   "popularity": 13848
   },
   {
    "name": "Letterboxd",
@@ -270,7 +269,7 @@
    "name": "Goodreads",
    "aliases": [],
    "wiki": "Goodreads",
-   "popularity": 15727
+   "popularity": 15514
   },
   {
    "name": "Roblox",
@@ -282,7 +281,7 @@
    "name": "Signal",
    "aliases": [],
    "wiki": "Signal (software)",
-   "popularity": 59578
+   "popularity": 58656
   },
   {
    "name": "Gas",

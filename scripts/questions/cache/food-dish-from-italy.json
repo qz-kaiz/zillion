@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-italy",
- "fetchedAt": "2026-12-06T10:02:53.902Z",
+ "fetchedAt": "2026-12-06T10:09:46.622Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -27,7 +27,7 @@
    "name": "Risotto",
    "aliases": [],
    "wiki": "Risotto",
-   "popularity": 35673
+   "popularity": 36193
   },
   {
    "name": "Ravioli",
@@ -73,7 +73,7 @@
    "name": "Cannoli",
    "aliases": [],
    "wiki": "Cannoli",
-   "popularity": 27351
+   "popularity": 27779
   },
   {
    "name": "Bruschetta",
@@ -87,13 +87,13 @@
     "caprese"
    ],
    "wiki": "Caprese salad",
-   "popularity": 13075
+   "popularity": 13263
   },
   {
    "name": "Minestrone",
    "aliases": [],
    "wiki": "Minestrone",
-   "popularity": 37300
+   "popularity": 37740
   },
   {
    "name": "Pesto",
@@ -120,7 +120,7 @@
    "name": "Arancini",
    "aliases": [],
    "wiki": "Arancini",
-   "popularity": 23527
+   "popularity": 23892
   },
   {
    "name": "Focaccia",
@@ -138,7 +138,7 @@
    "name": "Panna cotta",
    "aliases": [],
    "wiki": "Panna cotta",
-   "popularity": 35147
+   "popularity": 35849
   },
   {
    "name": "Polenta",
@@ -180,7 +180,7 @@
     "pizza margherita"
    ],
    "wiki": "Pizza Margherita",
-   "popularity": 37796
+   "popularity": 38430
   },
   {
    "name": "Biscotti",
@@ -198,13 +198,13 @@
    "name": "Ciabatta",
    "aliases": [],
    "wiki": "Ciabatta",
-   "popularity": 16276
+   "popularity": 16503
   },
   {
    "name": "Panettone",
    "aliases": [],
    "wiki": "Panettone",
-   "popularity": 42702
+   "popularity": 44507
   },
   {
    "name": "Saltimbocca",
@@ -216,13 +216,13 @@
    "name": "Carpaccio",
    "aliases": [],
    "wiki": "Carpaccio",
-   "popularity": 19049
+   "popularity": 19388
   },
   {
    "name": "Stromboli",
    "aliases": [],
    "wiki": "Stromboli (food)",
-   "popularity": 15283
+   "popularity": 15561
   },
   {
    "name": "Tortellini",
@@ -242,7 +242,7 @@
     "chicken cacciatore"
    ],
    "wiki": "Cacciatore",
-   "popularity": 19349
+   "popularity": 19160
   },
   {
    "name": "Limoncello",

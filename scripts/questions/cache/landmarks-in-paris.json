@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-paris",
- "fetchedAt": "2026-12-06T10:04:20.028Z",
+ "fetchedAt": "2026-12-06T10:10:56.639Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -56,7 +56,7 @@
     "Orsay"
    ],
    "wiki": "Musée d'Orsay",
-   "popularity": 25160
+   "popularity": 24784
   },
   {
    "name": "Palace of Versailles",
@@ -85,7 +85,7 @@
    "name": "Moulin Rouge",
    "aliases": [],
    "wiki": "Moulin Rouge",
-   "popularity": 45732
+   "popularity": 45057
   },
   {
    "name": "Panthéon",
@@ -101,13 +101,13 @@
     "Invalides"
    ],
    "wiki": "Les Invalides",
-   "popularity": 39765
+   "popularity": 39221
   },
   {
    "name": "Place de la Concorde",
    "aliases": [],
    "wiki": "Place de la Concorde",
-   "popularity": 27337
+   "popularity": 27648
   },
   {
    "name": "Luxembourg Gardens",
@@ -140,7 +140,7 @@
     "Sainte Chapelle"
    ],
    "wiki": "Sainte-Chapelle",
-   "popularity": 25161
+   "popularity": 24823
   },
   {
    "name": "Catacombs of Paris",
@@ -148,7 +148,7 @@
     "Catacombs"
    ],
    "wiki": "Catacombs of Paris",
-   "popularity": 95645
+   "popularity": 94504
   },
   {
    "name": "Pont Neuf",
@@ -160,7 +160,7 @@
    "name": "Pont Alexandre III",
    "aliases": [],
    "wiki": "Pont Alexandre III",
-   "popularity": 6092
+   "popularity": 6209
   },
   {
    "name": "Disneyland Paris",
@@ -175,7 +175,7 @@
     "Paris Opera"
    ],
    "wiki": "Palais Garnier",
-   "popularity": 25883
+   "popularity": 25490
   },
   {
    "name": "Père Lachaise Cemetery",
@@ -203,7 +203,7 @@
    "name": "Galeries Lafayette",
    "aliases": [],
    "wiki": "Galeries Lafayette",
-   "popularity": 9701
+   "popularity": 9588
   },
   {
    "name": "Love Lock Bridge",

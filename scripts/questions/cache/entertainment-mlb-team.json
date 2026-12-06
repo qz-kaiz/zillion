@@ -1,6 +1,6 @@
 {
  "id": "entertainment-mlb-team",
- "fetchedAt": "2026-12-06T10:02:57.511Z",
+ "fetchedAt": "2026-12-06T10:09:50.032Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -35,7 +35,7 @@
     "Red Sox"
    ],
    "wiki": "Boston Red Sox",
-   "popularity": 89480
+   "popularity": 88697
   },
   {
    "name": "Chicago Cubs",
@@ -59,7 +59,7 @@
     "Reds"
    ],
    "wiki": "Cincinnati Reds",
-   "popularity": 46060
+   "popularity": 45575
   },
   {
    "name": "Cleveland Guardians",
@@ -76,7 +76,7 @@
     "Rockies"
    ],
    "wiki": "Colorado Rockies",
-   "popularity": 37514
+   "popularity": 37229
   },
   {
    "name": "Detroit Tigers",
@@ -84,7 +84,7 @@
     "Tigers"
    ],
    "wiki": "Detroit Tigers",
-   "popularity": 44716
+   "popularity": 44222
   },
   {
    "name": "Houston Astros",
@@ -133,7 +133,7 @@
     "Brewers"
    ],
    "wiki": "Milwaukee Brewers",
-   "popularity": 868880
+   "popularity": 869728
   },
   {
    "name": "Minnesota Twins",
@@ -141,7 +141,7 @@
     "Twins"
    ],
    "wiki": "Minnesota Twins",
-   "popularity": 42638
+   "popularity": 42273
   },
   {
    "name": "New York Mets",
@@ -149,7 +149,7 @@
     "Mets"
    ],
    "wiki": "New York Mets",
-   "popularity": 79092
+   "popularity": 78205
   },
   {
    "name": "New York Yankees",
@@ -157,7 +157,7 @@
     "Yankees"
    ],
    "wiki": "New York Yankees",
-   "popularity": 151670
+   "popularity": 150320
   },
   {
    "name": "Athletics",
@@ -166,9 +166,8 @@
     "Oakland Athletics",
     "Oakland A's"
    ],
-   "wiki": "Athletics",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Oakland Athletics",
+   "popularity": 64490
   },
   {
    "name": "Philadelphia Phillies",
@@ -192,7 +191,7 @@
     "Padres"
    ],
    "wiki": "San Diego Padres",
-   "popularity": 76704
+   "popularity": 76172
   },
   {
    "name": "San Francisco Giants",
@@ -200,7 +199,7 @@
     "SF Giants"
    ],
    "wiki": "San Francisco Giants",
-   "popularity": 55592
+   "popularity": 55042
   },
   {
    "name": "Seattle Mariners",
@@ -229,9 +228,8 @@
   {
    "name": "Texas Rangers",
    "aliases": [],
-   "wiki": "Texas Rangers (baseball)@Texas Rangers@Texas Rangers (baseball)",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": "Texas Rangers (baseball)",
+   "popularity": 46760
   },
   {
    "name": "Toronto Blue Jays",
@@ -248,7 +246,7 @@
     "Nats"
    ],
    "wiki": "Washington Nationals",
-   "popularity": 38632
+   "popularity": 38250
   }
  ]
 }

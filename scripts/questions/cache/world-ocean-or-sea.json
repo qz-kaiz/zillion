@@ -1,6 +1,6 @@
 {
  "id": "world-ocean-or-sea",
- "fetchedAt": "2026-12-06T10:03:42.044Z",
+ "fetchedAt": "2026-12-06T10:10:21.029Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -31,7 +31,7 @@
     "Arctic"
    ],
    "wiki": "Arctic Ocean",
-   "popularity": 37663
+   "popularity": 38200
   },
   {
    "name": "Southern Ocean",
@@ -47,7 +47,7 @@
     "Mediterranean"
    ],
    "wiki": "Mediterranean Sea",
-   "popularity": 103784
+   "popularity": 102583
   },
   {
    "name": "Caribbean Sea",
@@ -55,19 +55,19 @@
     "Caribbean"
    ],
    "wiki": "Caribbean Sea",
-   "popularity": 30228
+   "popularity": 29794
   },
   {
    "name": "Red Sea",
    "aliases": [],
    "wiki": "Red Sea",
-   "popularity": 64870
+   "popularity": 64062
   },
   {
    "name": "Black Sea",
    "aliases": [],
    "wiki": "Black Sea",
-   "popularity": 86622
+   "popularity": 85636
   },
   {
    "name": "Dead Sea",
@@ -97,7 +97,7 @@
    "name": "South China Sea",
    "aliases": [],
    "wiki": "South China Sea",
-   "popularity": 24102
+   "popularity": 23785
   },
   {
    "name": "East China Sea",
@@ -111,7 +111,7 @@
     "East Sea"
    ],
    "wiki": "Sea of Japan",
-   "popularity": 20131
+   "popularity": 20410
   },
   {
    "name": "Arabian Sea",
@@ -129,19 +129,19 @@
    "name": "Coral Sea",
    "aliases": [],
    "wiki": "Coral Sea",
-   "popularity": 11840
+   "popularity": 11678
   },
   {
    "name": "Tasman Sea",
    "aliases": [],
    "wiki": "Tasman Sea",
-   "popularity": 11071
+   "popularity": 10908
   },
   {
    "name": "Philippine Sea",
    "aliases": [],
    "wiki": "Philippine Sea",
-   "popularity": 9796
+   "popularity": 9676
   },
   {
    "name": "Aegean Sea",
@@ -153,7 +153,7 @@
    "name": "Adriatic Sea",
    "aliases": [],
    "wiki": "Adriatic Sea",
-   "popularity": 31541
+   "popularity": 31050
   },
   {
    "name": "Ionian Sea",
@@ -171,7 +171,7 @@
    "name": "Sargasso Sea",
    "aliases": [],
    "wiki": "Sargasso Sea",
-   "popularity": 84593
+   "popularity": 83510
   },
   {
    "name": "Gulf of Mexico",
@@ -189,7 +189,7 @@
    "name": "Yellow Sea",
    "aliases": [],
    "wiki": "Yellow Sea",
-   "popularity": 14484
+   "popularity": 14666
   },
   {
    "name": "Salton Sea",
@@ -207,7 +207,7 @@
    "name": "Barents Sea",
    "aliases": [],
    "wiki": "Barents Sea",
-   "popularity": 18449
+   "popularity": 18133
   },
   {
    "name": "Norwegian Sea",
@@ -219,7 +219,7 @@
    "name": "Irish Sea",
    "aliases": [],
    "wiki": "Irish Sea",
-   "popularity": 15757
+   "popularity": 15547
   },
   {
    "name": "Celtic Sea",
@@ -237,13 +237,13 @@
    "name": "Ross Sea",
    "aliases": [],
    "wiki": "Ross Sea",
-   "popularity": 4783
+   "popularity": 4879
   },
   {
    "name": "Labrador Sea",
    "aliases": [],
    "wiki": "Labrador Sea",
-   "popularity": 3837
+   "popularity": 3784
   },
   {
    "name": "Bay of Bengal",
@@ -255,7 +255,7 @@
    "name": "Sea of Galilee",
    "aliases": [],
    "wiki": "Sea of Galilee",
-   "popularity": 38950
+   "popularity": 38378
   },
   {
    "name": "Aral Sea",

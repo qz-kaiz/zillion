@@ -1,6 +1,6 @@
 {
  "id": "entertainment-nhl-team",
- "fetchedAt": "2026-12-06T10:02:58.702Z",
+ "fetchedAt": "2026-12-06T10:09:51.264Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -9,7 +9,7 @@
     "Ducks"
    ],
    "wiki": "Anaheim Ducks",
-   "popularity": 78652
+   "popularity": 77243
   },
   {
    "name": "Boston Bruins",
@@ -17,7 +17,7 @@
     "Bruins"
    ],
    "wiki": "Boston Bruins",
-   "popularity": 62570
+   "popularity": 61441
   },
   {
    "name": "Buffalo Sabres",
@@ -33,7 +33,7 @@
     "Flames"
    ],
    "wiki": "Calgary Flames",
-   "popularity": 48708
+   "popularity": 47851
   },
   {
    "name": "Carolina Hurricanes",
@@ -42,7 +42,7 @@
     "Canes"
    ],
    "wiki": "Carolina Hurricanes",
-   "popularity": 65004
+   "popularity": 63930
   },
   {
    "name": "Chicago Blackhawks",
@@ -50,7 +50,7 @@
     "Blackhawks"
    ],
    "wiki": "Chicago Blackhawks",
-   "popularity": 60374
+   "popularity": 59512
   },
   {
    "name": "Colorado Avalanche",
@@ -59,7 +59,7 @@
     "Avs"
    ],
    "wiki": "Colorado Avalanche",
-   "popularity": 49009
+   "popularity": 48382
   },
   {
    "name": "Columbus Blue Jackets",
@@ -75,7 +75,7 @@
     "Stars"
    ],
    "wiki": "Dallas Stars",
-   "popularity": 38717
+   "popularity": 38204
   },
   {
    "name": "Detroit Red Wings",
@@ -91,13 +91,13 @@
     "Oilers"
    ],
    "wiki": "Edmonton Oilers",
-   "popularity": 72115
+   "popularity": 71206
   },
   {
    "name": "Florida Panthers",
    "aliases": [],
    "wiki": "Florida Panthers",
-   "popularity": 56137
+   "popularity": 55212
   },
   {
    "name": "Los Angeles Kings",
@@ -105,7 +105,7 @@
     "LA Kings"
    ],
    "wiki": "Los Angeles Kings",
-   "popularity": 46336
+   "popularity": 45753
   },
   {
    "name": "Minnesota Wild",
@@ -113,7 +113,7 @@
     "Wild"
    ],
    "wiki": "Minnesota Wild",
-   "popularity": 50245
+   "popularity": 49551
   },
   {
    "name": "Montreal Canadiens",
@@ -131,7 +131,7 @@
     "Preds"
    ],
    "wiki": "Nashville Predators",
-   "popularity": 38159
+   "popularity": 37495
   },
   {
    "name": "New Jersey Devils",
@@ -139,7 +139,7 @@
     "Devils"
    ],
    "wiki": "New Jersey Devils",
-   "popularity": 62089
+   "popularity": 61226
   },
   {
    "name": "New York Islanders",
@@ -147,13 +147,13 @@
     "Islanders"
    ],
    "wiki": "New York Islanders",
-   "popularity": 55219
+   "popularity": 54121
   },
   {
    "name": "New York Rangers",
    "aliases": [],
    "wiki": "New York Rangers",
-   "popularity": 61563
+   "popularity": 60624
   },
   {
    "name": "Ottawa Senators",
@@ -162,7 +162,7 @@
     "Sens"
    ],
    "wiki": "Ottawa Senators",
-   "popularity": 47643
+   "popularity": 47003
   },
   {
    "name": "Philadelphia Flyers",
@@ -170,7 +170,7 @@
     "Flyers"
    ],
    "wiki": "Philadelphia Flyers",
-   "popularity": 44006
+   "popularity": 43471
   },
   {
    "name": "Pittsburgh Penguins",
@@ -179,7 +179,7 @@
     "Pens"
    ],
    "wiki": "Pittsburgh Penguins",
-   "popularity": 52494
+   "popularity": 51552
   },
   {
    "name": "San Jose Sharks",
@@ -187,7 +187,7 @@
     "Sharks"
    ],
    "wiki": "San Jose Sharks",
-   "popularity": 60670
+   "popularity": 59685
   },
   {
    "name": "Seattle Kraken",
@@ -195,7 +195,7 @@
     "Kraken"
    ],
    "wiki": "Seattle Kraken",
-   "popularity": 66310
+   "popularity": 65373
   },
   {
    "name": "St. Louis Blues",
@@ -204,7 +204,7 @@
     "Blues"
    ],
    "wiki": "St. Louis Blues",
-   "popularity": 39274
+   "popularity": 38541
   },
   {
    "name": "Tampa Bay Lightning",
@@ -213,7 +213,7 @@
     "Bolts"
    ],
    "wiki": "Tampa Bay Lightning",
-   "popularity": 44364
+   "popularity": 43857
   },
   {
    "name": "Toronto Maple Leafs",
@@ -231,7 +231,7 @@
     "Utah Hockey Club"
    ],
    "wiki": "Utah Mammoth",
-   "popularity": 110015
+   "popularity": 109041
   },
   {
    "name": "Vancouver Canucks",
@@ -247,7 +247,7 @@
     "Golden Knights"
    ],
    "wiki": "Vegas Golden Knights",
-   "popularity": 67427
+   "popularity": 66724
   },
   {
    "name": "Washington Capitals",
@@ -262,7 +262,7 @@
    "name": "Winnipeg Jets",
    "aliases": [],
    "wiki": "Winnipeg Jets",
-   "popularity": 72813
+   "popularity": 72056
   }
  ]
 }

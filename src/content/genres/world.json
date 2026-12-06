@@ -236,7 +236,7 @@
           "id": "morocco",
           "canonical": "Morocco",
           "aliases": [],
-          "popularity": 275772
+          "popularity": 279823
         },
         {
           "id": "mozambique",
@@ -421,7 +421,7 @@
           "aliases": [
             "PRC"
           ],
-          "popularity": 714801
+          "popularity": 726042
         },
         {
           "id": "cyprus",
@@ -800,7 +800,7 @@
           "id": "greece",
           "canonical": "Greece",
           "aliases": [],
-          "popularity": 267660
+          "popularity": 271453
         },
         {
           "id": "hungary",
@@ -1035,7 +1035,7 @@
           "id": "german",
           "canonical": "German",
           "aliases": [],
-          "popularity": 134201
+          "popularity": 132293
         },
         {
           "id": "chinese",
@@ -1092,19 +1092,19 @@
           "id": "hindi",
           "canonical": "Hindi",
           "aliases": [],
-          "popularity": 132714
+          "popularity": 135024
         },
         {
           "id": "bengali",
           "canonical": "Bengali",
           "aliases": [],
-          "popularity": 85732
+          "popularity": 84460
         },
         {
           "id": "urdu",
           "canonical": "Urdu",
           "aliases": [],
-          "popularity": 88906
+          "popularity": 87521
         },
         {
           "id": "punjabi",
@@ -1122,13 +1122,13 @@
           "id": "telugu",
           "canonical": "Telugu",
           "aliases": [],
-          "popularity": 86650
+          "popularity": 85326
         },
         {
           "id": "vietnamese",
           "canonical": "Vietnamese",
           "aliases": [],
-          "popularity": 55935
+          "popularity": 55044
         },
         {
           "id": "thai",
@@ -1142,19 +1142,19 @@
           "aliases": [
             "Filipino"
           ],
-          "popularity": 70585
+          "popularity": 69572
         },
         {
           "id": "ilocano",
           "canonical": "Ilocano",
           "aliases": [],
-          "popularity": 11322
+          "popularity": 11138
         },
         {
           "id": "indonesian",
           "canonical": "Indonesian",
           "aliases": [],
-          "popularity": 58497
+          "popularity": 57550
         },
         {
           "id": "malay",
@@ -1166,7 +1166,7 @@
           "id": "turkish",
           "canonical": "Turkish",
           "aliases": [],
-          "popularity": 60081
+          "popularity": 59189
         },
         {
           "id": "persian",
@@ -1174,25 +1174,25 @@
           "aliases": [
             "Farsi"
           ],
-          "popularity": 107621
+          "popularity": 106068
         },
         {
           "id": "hebrew",
           "canonical": "Hebrew",
           "aliases": [],
-          "popularity": 100301
+          "popularity": 98686
         },
         {
           "id": "greek",
           "canonical": "Greek",
           "aliases": [],
-          "popularity": 115395
+          "popularity": 113879
         },
         {
           "id": "latin",
           "canonical": "Latin",
           "aliases": [],
-          "popularity": 126127
+          "popularity": 124373
         },
         {
           "id": "dutch",
@@ -1216,31 +1216,31 @@
           "id": "danish",
           "canonical": "Danish",
           "aliases": [],
-          "popularity": 32982
+          "popularity": 32480
         },
         {
           "id": "finnish",
           "canonical": "Finnish",
           "aliases": [],
-          "popularity": 47119
+          "popularity": 46340
         },
         {
           "id": "polish",
           "canonical": "Polish",
           "aliases": [],
-          "popularity": 52126
+          "popularity": 51336
         },
         {
           "id": "ukrainian",
           "canonical": "Ukrainian",
           "aliases": [],
-          "popularity": 45839
+          "popularity": 45154
         },
         {
           "id": "czech",
           "canonical": "Czech",
           "aliases": [],
-          "popularity": 37780
+          "popularity": 37197
         },
         {
           "id": "hungarian",
@@ -1252,31 +1252,31 @@
           "id": "romanian",
           "canonical": "Romanian",
           "aliases": [],
-          "popularity": 51867
+          "popularity": 51148
         },
         {
           "id": "swahili",
           "canonical": "Swahili",
           "aliases": [],
-          "popularity": 47368
+          "popularity": 46646
         },
         {
           "id": "zulu",
           "canonical": "Zulu",
           "aliases": [],
-          "popularity": 24510
+          "popularity": 24049
         },
         {
           "id": "amharic",
           "canonical": "Amharic",
           "aliases": [],
-          "popularity": 55613
+          "popularity": 56478
         },
         {
           "id": "hawaiian",
           "canonical": "Hawaiian",
           "aliases": [],
-          "popularity": 35867
+          "popularity": 35297
         },
         {
           "id": "samoan",
@@ -1288,13 +1288,13 @@
           "id": "tongan",
           "canonical": "Tongan",
           "aliases": [],
-          "popularity": 7465
+          "popularity": 7345
         },
         {
           "id": "maori",
           "canonical": "Maori",
           "aliases": [],
-          "popularity": 40094
+          "popularity": 39468
         },
         {
           "id": "irish",
@@ -1308,7 +1308,7 @@
           "id": "welsh",
           "canonical": "Welsh",
           "aliases": [],
-          "popularity": 77463
+          "popularity": 76251
         },
         {
           "id": "icelandic",
@@ -1320,13 +1320,13 @@
           "id": "yiddish",
           "canonical": "Yiddish",
           "aliases": [],
-          "popularity": 83796
+          "popularity": 82333
         },
         {
           "id": "sanskrit",
           "canonical": "Sanskrit",
           "aliases": [],
-          "popularity": 110112
+          "popularity": 108540
         },
         {
           "id": "esperanto",
@@ -1338,7 +1338,7 @@
           "id": "klingon",
           "canonical": "Klingon",
           "aliases": [],
-          "popularity": 17241
+          "popularity": 16989
         },
         {
           "id": "american-sign-language",
@@ -1353,13 +1353,13 @@
           "id": "navajo",
           "canonical": "Navajo",
           "aliases": [],
-          "popularity": 29285
+          "popularity": 28871
         },
         {
           "id": "cherokee",
           "canonical": "Cherokee",
           "aliases": [],
-          "popularity": 22650
+          "popularity": 22297
         },
         {
           "id": "afrikaans",
@@ -1371,13 +1371,13 @@
           "id": "croatian",
           "canonical": "Croatian",
           "aliases": [],
-          "popularity": 24749
+          "popularity": 25111
         },
         {
           "id": "serbian",
           "canonical": "Serbian",
           "aliases": [],
-          "popularity": 35511
+          "popularity": 34998
         }
       ]
     },
@@ -1398,7 +1398,7 @@
             "American dollar",
             "USD"
           ],
-          "popularity": 138273
+          "popularity": 136318
         },
         {
           "id": "euro",
@@ -1422,7 +1422,7 @@
             "British pound",
             "GBP"
           ],
-          "popularity": 96462
+          "popularity": 95122
         },
         {
           "id": "chinese-yuan",
@@ -1432,7 +1432,7 @@
             "renminbi",
             "RMB"
           ],
-          "popularity": 72954
+          "popularity": 71918
         },
         {
           "id": "indian-rupee",
@@ -1477,7 +1477,7 @@
             "won",
             "Korean won"
           ],
-          "popularity": 32881
+          "popularity": 33343
         },
         {
           "id": "russian-ruble",
@@ -1494,7 +1494,7 @@
           "aliases": [
             "real"
           ],
-          "popularity": 26832
+          "popularity": 27146
         },
         {
           "id": "bitcoin",
@@ -1518,7 +1518,7 @@
           "id": "philippine-peso",
           "canonical": "Philippine peso",
           "aliases": [],
-          "popularity": 19120
+          "popularity": 18871
         },
         {
           "id": "thai-baht",
@@ -1526,7 +1526,7 @@
           "aliases": [
             "baht"
           ],
-          "popularity": 23135
+          "popularity": 22776
         },
         {
           "id": "vietnamese-dong",
@@ -1535,7 +1535,7 @@
             "dong",
             "đồng"
           ],
-          "popularity": 24056
+          "popularity": 24412
         },
         {
           "id": "indonesian-rupiah",
@@ -1560,7 +1560,7 @@
             "shekel",
             "shekels"
           ],
-          "popularity": 36405
+          "popularity": 36841
         },
         {
           "id": "saudi-riyal",
@@ -1590,7 +1590,7 @@
           "id": "hong-kong-dollar",
           "canonical": "Hong Kong dollar",
           "aliases": [],
-          "popularity": 17705
+          "popularity": 17354
         },
         {
           "id": "singapore-dollar",
@@ -1602,7 +1602,7 @@
           "id": "new-zealand-dollar",
           "canonical": "New Zealand dollar",
           "aliases": [],
-          "popularity": 18453
+          "popularity": 18248
         },
         {
           "id": "swedish-krona",
@@ -1610,7 +1610,7 @@
           "aliases": [
             "krona"
           ],
-          "popularity": 24659
+          "popularity": 25021
         },
         {
           "id": "norwegian-krone",
@@ -1639,7 +1639,7 @@
           "id": "egyptian-pound",
           "canonical": "Egyptian pound",
           "aliases": [],
-          "popularity": 19157
+          "popularity": 19399
         },
         {
           "id": "nigerian-naira",
@@ -1647,7 +1647,7 @@
           "aliases": [
             "naira"
           ],
-          "popularity": 16585
+          "popularity": 16739
         },
         {
           "id": "argentine-peso",
@@ -1662,13 +1662,13 @@
             "deutschmark",
             "mark"
           ],
-          "popularity": 24961
+          "popularity": 25331
         },
         {
           "id": "italian-lira",
           "canonical": "Italian lira",
           "aliases": [],
-          "popularity": 16551
+          "popularity": 16275
         },
         {
           "id": "peseta",
@@ -1676,7 +1676,7 @@
           "aliases": [
             "Spanish peseta"
           ],
-          "popularity": 24458
+          "popularity": 24272
         },
         {
           "id": "drachma",
@@ -1697,7 +1697,7 @@
           "aliases": [
             "shilling"
           ],
-          "popularity": 7377
+          "popularity": 7466
         },
         {
           "id": "malaysian-ringgit",
@@ -1711,7 +1711,7 @@
           "id": "pakistani-rupee",
           "canonical": "Pakistani rupee",
           "aliases": [],
-          "popularity": 15663
+          "popularity": 15893
         },
         {
           "id": "iranian-rial",
@@ -1748,7 +1748,7 @@
           "id": "wombat",
           "canonical": "Wombat",
           "aliases": [],
-          "popularity": 67743
+          "popularity": 66772
         },
         {
           "id": "platypus",
@@ -1772,7 +1772,7 @@
           "id": "wallaby",
           "canonical": "Wallaby",
           "aliases": [],
-          "popularity": 39438
+          "popularity": 40182
         },
         {
           "id": "tasmanian-devil",
@@ -1796,7 +1796,7 @@
           "id": "quokka",
           "canonical": "Quokka",
           "aliases": [],
-          "popularity": 96348
+          "popularity": 94676
         },
         {
           "id": "cassowary",
@@ -1804,13 +1804,13 @@
           "aliases": [
             "Southern cassowary"
           ],
-          "popularity": 109875
+          "popularity": 107293
         },
         {
           "id": "sugar-glider",
           "canonical": "Sugar glider",
           "aliases": [],
-          "popularity": 43913
+          "popularity": 43276
         },
         {
           "id": "possum",
@@ -1824,7 +1824,7 @@
           "id": "bilby",
           "canonical": "Bilby",
           "aliases": [],
-          "popularity": 6323
+          "popularity": 6419
         },
         {
           "id": "numbat",
@@ -1842,7 +1842,7 @@
           "id": "bandicoot",
           "canonical": "Bandicoot",
           "aliases": [],
-          "popularity": 25171
+          "popularity": 24772
         },
         {
           "id": "thylacine",
@@ -1871,13 +1871,13 @@
           "id": "galah",
           "canonical": "Galah",
           "aliases": [],
-          "popularity": 16499
+          "popularity": 16260
         },
         {
           "id": "lyrebird",
           "canonical": "Lyrebird",
           "aliases": [],
-          "popularity": 17062
+          "popularity": 16757
         },
         {
           "id": "frilled-lizard",
@@ -1891,7 +1891,7 @@
           "id": "thorny-devil",
           "canonical": "Thorny devil",
           "aliases": [],
-          "popularity": 13916
+          "popularity": 14058
         },
         {
           "id": "saltwater-crocodile",
@@ -1908,7 +1908,7 @@
           "aliases": [
             "funnel web"
           ],
-          "popularity": 25051
+          "popularity": 24654
         },
         {
           "id": "redback-spider",
@@ -1916,7 +1916,7 @@
           "aliases": [
             "redback"
           ],
-          "popularity": 32528
+          "popularity": 32064
         },
         {
           "id": "taipan",
@@ -1930,7 +1930,7 @@
           "id": "box-jellyfish",
           "canonical": "Box jellyfish",
           "aliases": [],
-          "popularity": 43130
+          "popularity": 43909
         },
         {
           "id": "great-white-shark",
@@ -1944,31 +1944,31 @@
           "id": "bearded-dragon",
           "canonical": "Bearded dragon",
           "aliases": [],
-          "popularity": 20545
+          "popularity": 20150
         },
         {
           "id": "blue-ringed-octopus",
           "canonical": "Blue-ringed octopus",
           "aliases": [],
-          "popularity": 92439
+          "popularity": 90888
         },
         {
           "id": "huntsman-spider",
           "canonical": "Huntsman spider",
           "aliases": [],
-          "popularity": 69148
+          "popularity": 68077
         },
         {
           "id": "tree-kangaroo",
           "canonical": "Tree kangaroo",
           "aliases": [],
-          "popularity": 21828
+          "popularity": 21548
         },
         {
           "id": "black-swan",
           "canonical": "Black swan",
           "aliases": [],
-          "popularity": 21407
+          "popularity": 21708
         },
         {
           "id": "goanna",
@@ -1994,7 +1994,7 @@
           "id": "dugong",
           "canonical": "Dugong",
           "aliases": [],
-          "popularity": 83156
+          "popularity": 81921
         },
         {
           "id": "rainbow-lorikeet",
@@ -2043,7 +2043,7 @@
           "aliases": [
             "Arctic"
           ],
-          "popularity": 37663
+          "popularity": 38200
         },
         {
           "id": "southern-ocean",
@@ -2059,7 +2059,7 @@
           "aliases": [
             "Mediterranean"
           ],
-          "popularity": 103784
+          "popularity": 102583
         },
         {
           "id": "caribbean-sea",
@@ -2067,19 +2067,19 @@
           "aliases": [
             "Caribbean"
           ],
-          "popularity": 30228
+          "popularity": 29794
         },
         {
           "id": "red-sea",
           "canonical": "Red Sea",
           "aliases": [],
-          "popularity": 64870
+          "popularity": 64062
         },
         {
           "id": "black-sea",
           "canonical": "Black Sea",
           "aliases": [],
-          "popularity": 86622
+          "popularity": 85636
         },
         {
           "id": "dead-sea",
@@ -2109,7 +2109,7 @@
           "id": "south-china-sea",
           "canonical": "South China Sea",
           "aliases": [],
-          "popularity": 24102
+          "popularity": 23785
         },
         {
           "id": "east-china-sea",
@@ -2123,7 +2123,7 @@
           "aliases": [
             "East Sea"
           ],
-          "popularity": 20131
+          "popularity": 20410
         },
         {
           "id": "arabian-sea",
@@ -2141,19 +2141,19 @@
           "id": "coral-sea",
           "canonical": "Coral Sea",
           "aliases": [],
-          "popularity": 11840
+          "popularity": 11678
         },
         {
           "id": "tasman-sea",
           "canonical": "Tasman Sea",
           "aliases": [],
-          "popularity": 11071
+          "popularity": 10908
         },
         {
           "id": "philippine-sea",
           "canonical": "Philippine Sea",
           "aliases": [],
-          "popularity": 9796
+          "popularity": 9676
         },
         {
           "id": "aegean-sea",
@@ -2165,7 +2165,7 @@
           "id": "adriatic-sea",
           "canonical": "Adriatic Sea",
           "aliases": [],
-          "popularity": 31541
+          "popularity": 31050
         },
         {
           "id": "ionian-sea",
@@ -2183,7 +2183,7 @@
           "id": "sargasso-sea",
           "canonical": "Sargasso Sea",
           "aliases": [],
-          "popularity": 84593
+          "popularity": 83510
         },
         {
           "id": "gulf-of-mexico",
@@ -2201,7 +2201,7 @@
           "id": "yellow-sea",
           "canonical": "Yellow Sea",
           "aliases": [],
-          "popularity": 14484
+          "popularity": 14666
         },
         {
           "id": "salton-sea",
@@ -2219,7 +2219,7 @@
           "id": "barents-sea",
           "canonical": "Barents Sea",
           "aliases": [],
-          "popularity": 18449
+          "popularity": 18133
         },
         {
           "id": "norwegian-sea",
@@ -2231,7 +2231,7 @@
           "id": "irish-sea",
           "canonical": "Irish Sea",
           "aliases": [],
-          "popularity": 15757
+          "popularity": 15547
         },
         {
           "id": "celtic-sea",
@@ -2249,13 +2249,13 @@
           "id": "ross-sea",
           "canonical": "Ross Sea",
           "aliases": [],
-          "popularity": 4783
+          "popularity": 4879
         },
         {
           "id": "labrador-sea",
           "canonical": "Labrador Sea",
           "aliases": [],
-          "popularity": 3837
+          "popularity": 3784
         },
         {
           "id": "bay-of-bengal",
@@ -2267,7 +2267,7 @@
           "id": "sea-of-galilee",
           "canonical": "Sea of Galilee",
           "aliases": [],
-          "popularity": 38950
+          "popularity": 38378
         },
         {
           "id": "aral-sea",
@@ -2647,7 +2647,7 @@
           "id": "greece",
           "canonical": "Greece",
           "aliases": [],
-          "popularity": 267660
+          "popularity": 271453
         },
         {
           "id": "united-kingdom",
@@ -2751,7 +2751,7 @@
           "id": "china",
           "canonical": "China",
           "aliases": [],
-          "popularity": 714801
+          "popularity": 726042
         },
         {
           "id": "brazil",
@@ -2784,7 +2784,7 @@
             "Bosnia",
             "Bosnia and Herzegovina"
           ],
-          "popularity": 206410
+          "popularity": 202283
         }
       ]
     },
@@ -3190,7 +3190,7 @@
           "id": "wrestling",
           "canonical": "Wrestling",
           "aliases": [],
-          "popularity": 33738
+          "popularity": 33208
         },
         {
           "id": "judo",
@@ -3202,7 +3202,7 @@
           "id": "taekwondo",
           "canonical": "Taekwondo",
           "aliases": [],
-          "popularity": 66314
+          "popularity": 64998
         },
         {
           "id": "fencing",
@@ -3214,7 +3214,7 @@
           "id": "archery",
           "canonical": "Archery",
           "aliases": [],
-          "popularity": 17822
+          "popularity": 17533
         },
         {
           "id": "shooting",
@@ -3226,7 +3226,7 @@
           "id": "cycling",
           "canonical": "Cycling",
           "aliases": [],
-          "popularity": 25401
+          "popularity": 25092
         },
         {
           "id": "bmx",
@@ -3240,13 +3240,13 @@
           "aliases": [
             "mountain bike"
           ],
-          "popularity": 5871
+          "popularity": 5796
         },
         {
           "id": "rowing",
           "canonical": "Rowing",
           "aliases": [],
-          "popularity": 14498
+          "popularity": 14300
         },
         {
           "id": "canoeing",
@@ -3262,19 +3262,19 @@
           "id": "sailing",
           "canonical": "Sailing",
           "aliases": [],
-          "popularity": 4003
+          "popularity": 3942
         },
         {
           "id": "diving",
           "canonical": "Diving",
           "aliases": [],
-          "popularity": 7363
+          "popularity": 7271
         },
         {
           "id": "water-polo",
           "canonical": "Water polo",
           "aliases": [],
-          "popularity": 19595
+          "popularity": 19275
         },
         {
           "id": "artistic-swimming",
@@ -3282,7 +3282,7 @@
           "aliases": [
             "synchronized swimming"
           ],
-          "popularity": 4059
+          "popularity": 4007
         },
         {
           "id": "equestrian",
@@ -3291,7 +3291,7 @@
             "horse riding",
             "equestrianism"
           ],
-          "popularity": 30908
+          "popularity": 31372
         },
         {
           "id": "weightlifting",
@@ -3299,13 +3299,13 @@
           "aliases": [
             "weight lifting"
           ],
-          "popularity": 16018
+          "popularity": 15801
         },
         {
           "id": "handball",
           "canonical": "Handball",
           "aliases": [],
-          "popularity": 28062
+          "popularity": 28512
         },
         {
           "id": "field-hockey",
@@ -3321,7 +3321,7 @@
           "aliases": [
             "rugby"
           ],
-          "popularity": 9931
+          "popularity": 9629
         },
         {
           "id": "golf",
@@ -3333,7 +3333,7 @@
           "id": "triathlon",
           "canonical": "Triathlon",
           "aliases": [],
-          "popularity": 25869
+          "popularity": 26230
         },
         {
           "id": "modern-pentathlon",
@@ -3347,13 +3347,13 @@
           "id": "skateboarding",
           "canonical": "Skateboarding",
           "aliases": [],
-          "popularity": 17243
+          "popularity": 17013
         },
         {
           "id": "surfing",
           "canonical": "Surfing",
           "aliases": [],
-          "popularity": 19906
+          "popularity": 19673
         },
         {
           "id": "sport-climbing",
@@ -3370,7 +3370,7 @@
           "aliases": [
             "breakdancing"
           ],
-          "popularity": 16567
+          "popularity": 16359
         },
         {
           "id": "marathon",
@@ -3440,13 +3440,13 @@
           "id": "luge",
           "canonical": "Luge",
           "aliases": [],
-          "popularity": 8952
+          "popularity": 9104
         },
         {
           "id": "skeleton",
           "canonical": "Skeleton",
           "aliases": [],
-          "popularity": 16440
+          "popularity": 16088
         },
         {
           "id": "curling",
@@ -3458,7 +3458,7 @@
           "id": "biathlon",
           "canonical": "Biathlon",
           "aliases": [],
-          "popularity": 15280
+          "popularity": 15676
         },
         {
           "id": "freestyle-skiing",
@@ -3488,7 +3488,7 @@
           "id": "lacrosse",
           "canonical": "Lacrosse",
           "aliases": [],
-          "popularity": 70046
+          "popularity": 69153
         },
         {
           "id": "cricket",
@@ -3500,7 +3500,7 @@
           "id": "flag-football",
           "canonical": "Flag football",
           "aliases": [],
-          "popularity": 19032
+          "popularity": 18821
         }
       ]
     }

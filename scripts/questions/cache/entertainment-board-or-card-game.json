@@ -1,6 +1,6 @@
 {
  "id": "entertainment-board-or-card-game",
- "fetchedAt": "2026-12-06T10:03:27.617Z",
+ "fetchedAt": "2026-12-06T10:10:08.998Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -49,7 +49,7 @@
     "Candyland"
    ],
    "wiki": "Candy Land",
-   "popularity": 11847
+   "popularity": 12050
   },
   {
    "name": "Chutes and Ladders",
@@ -65,7 +65,7 @@
     "Sorry"
    ],
    "wiki": "Sorry! (game)",
-   "popularity": 11545
+   "popularity": 11333
   },
   {
    "name": "Trouble",
@@ -106,7 +106,7 @@
     "Game of Life"
    ],
    "wiki": "The Game of Life",
-   "popularity": 19019
+   "popularity": 18796
   },
   {
    "name": "Risk",
@@ -144,13 +144,13 @@
    "name": "Exploding Kittens",
    "aliases": [],
    "wiki": "Exploding Kittens",
-   "popularity": 9616
+   "popularity": 9403
   },
   {
    "name": "Cards Against Humanity",
    "aliases": [],
    "wiki": "Cards Against Humanity",
-   "popularity": 15522
+   "popularity": 15129
   },
   {
    "name": "Apples to Apples",
@@ -174,13 +174,13 @@
    "name": "Go Fish",
    "aliases": [],
    "wiki": "Go Fish",
-   "popularity": 12145
+   "popularity": 12360
   },
   {
    "name": "Old Maid",
    "aliases": [],
    "wiki": "Old maid (card game)",
-   "popularity": 6760
+   "popularity": 6650
   },
   {
    "name": "War",
@@ -194,7 +194,7 @@
     "Klondike"
    ],
    "wiki": "Klondike (solitaire)",
-   "popularity": 38207
+   "popularity": 37576
   },
   {
    "name": "Spades",
@@ -226,13 +226,13 @@
     "Crazy 8s"
    ],
    "wiki": "Crazy Eights",
-   "popularity": 11751
+   "popularity": 11545
   },
   {
    "name": "Speed",
    "aliases": [],
    "wiki": "Speed (card game)",
-   "popularity": 7478
+   "popularity": 7351
   },
   {
    "name": "Egyptian Ratscrew",
@@ -287,13 +287,13 @@
    "name": "Boggle",
    "aliases": [],
    "wiki": "Boggle",
-   "popularity": 8303
+   "popularity": 8191
   },
   {
    "name": "Pictionary",
    "aliases": [],
    "wiki": "Pictionary",
-   "popularity": 6840
+   "popularity": 6724
   },
   {
    "name": "Trivial Pursuit",
@@ -307,7 +307,7 @@
     "Guess Who"
    ],
    "wiki": "Guess Who?",
-   "popularity": 8896
+   "popularity": 9019
   },
   {
    "name": "Mouse Trap",
@@ -319,7 +319,7 @@
    "name": "Hungry Hungry Hippos",
    "aliases": [],
    "wiki": "Hungry Hungry Hippos",
-   "popularity": 7328
+   "popularity": 7235
   },
   {
    "name": "Stratego",
@@ -348,7 +348,7 @@
     "Pokemon TCG"
    ],
    "wiki": "Pokémon Trading Card Game",
-   "popularity": 48034
+   "popularity": 47266
   },
   {
    "name": "Magic: The Gathering",
@@ -357,7 +357,7 @@
     "MTG"
    ],
    "wiki": "Magic: The Gathering",
-   "popularity": 81726
+   "popularity": 80566
   },
   {
    "name": "Yu-Gi-Oh!",
@@ -372,7 +372,7 @@
    "name": "Phase 10",
    "aliases": [],
    "wiki": "Phase 10",
-   "popularity": 5735
+   "popularity": 5621
   },
   {
    "name": "Skip-Bo",
@@ -386,7 +386,7 @@
    "name": "Taboo",
    "aliases": [],
    "wiki": "Taboo (game)",
-   "popularity": 5798
+   "popularity": 5708
   },
   {
    "name": "Sushi Go!",
@@ -406,13 +406,13 @@
    "name": "Bananagrams",
    "aliases": [],
    "wiki": "Bananagrams",
-   "popularity": 9782
+   "popularity": 9657
   },
   {
    "name": "Wingspan",
    "aliases": [],
    "wiki": "Wingspan (board game)",
-   "popularity": 9733
+   "popularity": 9912
   },
   {
    "name": "Splendor",

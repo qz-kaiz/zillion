@@ -1,6 +1,6 @@
 {
  "id": "food-breakfast-food",
- "fetchedAt": "2026-12-06T10:02:27.524Z",
+ "fetchedAt": "2026-12-06T10:09:19.000Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -44,9 +44,8 @@
   {
    "name": "Toast",
    "aliases": [],
-   "wiki": "Toast",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Toast (food)",
+   "popularity": 9612
   },
   {
    "name": "French toast",
@@ -60,7 +59,7 @@
     "breakfast cereal"
    ],
    "wiki": "Breakfast cereal",
-   "popularity": 15071
+   "popularity": 14860
   },
   {
    "name": "Oatmeal",
@@ -85,7 +84,7 @@
     "muffins"
    ],
    "wiki": "Muffin",
-   "popularity": 11010
+   "popularity": 11161
   },
   {
    "name": "Croissant",
@@ -125,7 +124,7 @@
    "name": "Granola",
    "aliases": [],
    "wiki": "Granola",
-   "popularity": 16032
+   "popularity": 16245
   },
   {
    "name": "Fruit",
@@ -149,7 +148,7 @@
    "name": "Breakfast burrito",
    "aliases": [],
    "wiki": "Breakfast burrito",
-   "popularity": 7363
+   "popularity": 7507
   },
   {
    "name": "Biscuits and gravy",
@@ -163,7 +162,7 @@
    "name": "Eggs Benedict",
    "aliases": [],
    "wiki": "Eggs Benedict",
-   "popularity": 41302
+   "popularity": 42092
   },
   {
    "name": "Avocado toast",
@@ -202,7 +201,7 @@
     "cinnabon"
    ],
    "wiki": "Cinnamon roll",
-   "popularity": 29940
+   "popularity": 30445
   },
   {
    "name": "Spam musubi",
@@ -216,7 +215,7 @@
    "name": "Loco moco",
    "aliases": [],
    "wiki": "Loco moco",
-   "popularity": 11379
+   "popularity": 11201
   },
   {
    "name": "Portuguese sausage",
@@ -231,7 +230,7 @@
     "Egg McMuffin"
    ],
    "wiki": "Breakfast sandwich",
-   "popularity": 5099
+   "popularity": 5035
   },
   {
    "name": "Quiche",
@@ -281,7 +280,7 @@
     "poptart"
    ],
    "wiki": "Pop-Tarts",
-   "popularity": 16735
+   "popularity": 16416
   },
   {
    "name": "Coffee",
@@ -295,7 +294,7 @@
     "OJ"
    ],
    "wiki": "Orange juice",
-   "popularity": 11679
+   "popularity": 11495
   },
   {
    "name": "Scone",

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-museum",
- "fetchedAt": "2026-12-06T10:04:28.551Z",
+ "fetchedAt": "2026-12-06T10:11:08.723Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -19,7 +19,7 @@
     "Met Museum"
    ],
    "wiki": "Metropolitan Museum of Art",
-   "popularity": 54941
+   "popularity": 54040
   },
   {
    "name": "British Museum",
@@ -33,7 +33,7 @@
     "Smithsonian Institution"
    ],
    "wiki": "Smithsonian Institution",
-   "popularity": 39315
+   "popularity": 38752
   },
   {
    "name": "Museum of Modern Art",
@@ -49,7 +49,7 @@
     "Natural History Museum"
    ],
    "wiki": "American Museum of Natural History",
-   "popularity": 23658
+   "popularity": 23293
   },
   {
    "name": "Vatican Museums",
@@ -65,7 +65,7 @@
     "Uffizi Gallery"
    ],
    "wiki": "Uffizi",
-   "popularity": 20199
+   "popularity": 19950
   },
   {
    "name": "Prado",
@@ -73,13 +73,13 @@
     "Museo del Prado"
    ],
    "wiki": "Museo del Prado",
-   "popularity": 24967
+   "popularity": 24643
   },
   {
    "name": "Rijksmuseum",
    "aliases": [],
    "wiki": "Rijksmuseum",
-   "popularity": 16427
+   "popularity": 16157
   },
   {
    "name": "Van Gogh Museum",
@@ -93,7 +93,7 @@
     "State Hermitage Museum"
    ],
    "wiki": "Hermitage Museum",
-   "popularity": 22210
+   "popularity": 21902
   },
   {
    "name": "Musée d'Orsay",
@@ -102,7 +102,7 @@
     "Orsay"
    ],
    "wiki": "Musée d'Orsay",
-   "popularity": 25160
+   "popularity": 24784
   },
   {
    "name": "Guggenheim Museum",
@@ -124,7 +124,7 @@
    "name": "Tate Modern",
    "aliases": [],
    "wiki": "Tate Modern",
-   "popularity": 17960
+   "popularity": 17673
   },
   {
    "name": "National Gallery",
@@ -152,13 +152,13 @@
    "name": "National Museum of Natural History",
    "aliases": [],
    "wiki": "National Museum of Natural History",
-   "popularity": 8735
+   "popularity": 8599
   },
   {
    "name": "Art Institute of Chicago",
    "aliases": [],
    "wiki": "Art Institute of Chicago",
-   "popularity": 17735
+   "popularity": 17484
   },
   {
    "name": "Getty Center",
@@ -187,7 +187,7 @@
    "name": "Natural History Museum, London",
    "aliases": [],
    "wiki": "Natural History Museum, London",
-   "popularity": 22078
+   "popularity": 21749
   },
   {
    "name": "Egyptian Museum",
@@ -195,13 +195,13 @@
     "Cairo Museum"
    ],
    "wiki": "Egyptian Museum",
-   "popularity": 10455
+   "popularity": 10343
   },
   {
    "name": "Grand Egyptian Museum",
    "aliases": [],
    "wiki": "Grand Egyptian Museum",
-   "popularity": 22170
+   "popularity": 21846
   },
   {
    "name": "Acropolis Museum",
@@ -229,7 +229,7 @@
     "African American History Museum"
    ],
    "wiki": "National Museum of African American History and Culture",
-   "popularity": 6414
+   "popularity": 6317
   },
   {
    "name": "Rock and Roll Hall of Fame",
@@ -251,7 +251,7 @@
     "National Baseball Hall of Fame and Museum"
    ],
    "wiki": "National Baseball Hall of Fame and Museum",
-   "popularity": 19411
+   "popularity": 19196
   },
   {
    "name": "Bishop Museum",
@@ -271,19 +271,19 @@
    "name": "Pearl Harbor Aviation Museum",
    "aliases": [],
    "wiki": "Pearl Harbor Aviation Museum",
-   "popularity": 758
+   "popularity": 770
   },
   {
    "name": "Madame Tussauds",
    "aliases": [],
    "wiki": "Madame Tussauds",
-   "popularity": 34414
+   "popularity": 34927
   },
   {
    "name": "Exploratorium",
    "aliases": [],
    "wiki": "Exploratorium",
-   "popularity": 4013
+   "popularity": 3948
   },
   {
    "name": "Museum of Ice Cream",

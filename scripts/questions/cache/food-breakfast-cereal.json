@@ -1,6 +1,6 @@
 {
  "id": "food-breakfast-cereal",
- "fetchedAt": "2026-12-06T10:02:41.924Z",
+ "fetchedAt": "2026-12-06T10:09:29.728Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -21,7 +21,7 @@
     "Fruit Loops"
    ],
    "wiki": "Froot Loops",
-   "popularity": 9491
+   "popularity": 9350
   },
   {
    "name": "Lucky Charms",
@@ -58,7 +58,7 @@
    "name": "Rice Krispies",
    "aliases": [],
    "wiki": "Rice Krispies",
-   "popularity": 13222
+   "popularity": 13067
   },
   {
    "name": "Cocoa Puffs",
@@ -76,7 +76,7 @@
    "name": "Honey Nut Cheerios",
    "aliases": [],
    "wiki": "Honey Nut Cheerios",
-   "popularity": 4363
+   "popularity": 4284
   },
   {
    "name": "Raisin Bran",
@@ -96,19 +96,19 @@
     "Pebbles"
    ],
    "wiki": "Pebbles (cereal)",
-   "popularity": 5645
+   "popularity": 5538
   },
   {
    "name": "Cocoa Pebbles",
    "aliases": [],
    "wiki": "Pebbles (cereal)",
-   "popularity": 5645
+   "popularity": 5538
   },
   {
    "name": "Trix",
    "aliases": [],
    "wiki": "Trix (cereal)",
-   "popularity": 5910
+   "popularity": 5988
   },
   {
    "name": "Reese's Puffs",
@@ -122,7 +122,7 @@
    "name": "Honey Bunches of Oats",
    "aliases": [],
    "wiki": "Honey Bunches of Oats",
-   "popularity": 1871
+   "popularity": 1845
   },
   {
    "name": "Golden Grahams",
@@ -134,7 +134,7 @@
    "name": "Cookie Crisp",
    "aliases": [],
    "wiki": "Cookie Crisp",
-   "popularity": 5105
+   "popularity": 5031
   },
   {
    "name": "Frosted Mini-Wheats",
@@ -161,19 +161,19 @@
    "name": "Corn Pops",
    "aliases": [],
    "wiki": "Corn Pops",
-   "popularity": 4378
+   "popularity": 4295
   },
   {
    "name": "Cocoa Krispies",
    "aliases": [],
    "wiki": "Cocoa Krispies",
-   "popularity": 4900
+   "popularity": 4823
   },
   {
    "name": "Count Chocula",
    "aliases": [],
    "wiki": "Monster cereals",
-   "popularity": 19530
+   "popularity": 19435
   },
   {
    "name": "Honey Smacks",
@@ -193,7 +193,7 @@
    "name": "Wheaties",
    "aliases": [],
    "wiki": "Wheaties",
-   "popularity": 5021
+   "popularity": 4939
   },
   {
    "name": "Grape-Nuts",
@@ -201,7 +201,7 @@
     "Grape Nuts"
    ],
    "wiki": "Grape-Nuts",
-   "popularity": 31052
+   "popularity": 31245
   },
   {
    "name": "Shredded Wheat",
@@ -219,7 +219,7 @@
    "name": "Golden Crisp",
    "aliases": [],
    "wiki": "Golden Crisp",
-   "popularity": 4341
+   "popularity": 4267
   },
   {
    "name": "Crunch Berries",
@@ -232,9 +232,8 @@
   {
    "name": "Krave",
    "aliases": [],
-   "wiki": "Krave",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Krave (cereal)",
+   "popularity": 1991
   },
   {
    "name": "Corn Chex",
@@ -249,24 +248,16 @@
    "popularity": 4115
   },
   {
-   "name": "Basic 4",
-   "aliases": [],
-   "wiki": "Basic 4",
-   "popularity": null,
-   "flag": "missing-page"
-  },
-  {
    "name": "Kashi",
    "aliases": [],
-   "wiki": "Kashi",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Kashi (company)",
+   "popularity": 2732
   },
   {
    "name": "Granola",
    "aliases": [],
    "wiki": "Granola",
-   "popularity": 16032
+   "popularity": 16245
   },
   {
    "name": "Muesli",
@@ -278,13 +269,13 @@
    "name": "Weetabix",
    "aliases": [],
    "wiki": "Weetabix",
-   "popularity": 19253
+   "popularity": 18992
   },
   {
    "name": "Coco Pops",
    "aliases": [],
    "wiki": "Cocoa Krispies",
-   "popularity": 4900
+   "popularity": 4823
   },
   {
    "name": "Oreo O's",
@@ -298,7 +289,7 @@
    "name": "Honeycomb",
    "aliases": [],
    "wiki": "Honeycomb (cereal)",
-   "popularity": 2715
+   "popularity": 2680
   },
   {
    "name": "French Toast Crunch",

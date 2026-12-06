@@ -1,6 +1,6 @@
 {
  "id": "landmarks-statue-or-monument",
- "fetchedAt": "2026-12-06T10:04:24.816Z",
+ "fetchedAt": "2026-12-06T10:11:03.934Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -63,7 +63,7 @@
     "Thinker"
    ],
    "wiki": "The Thinker",
-   "popularity": 50439
+   "popularity": 49629
   },
   {
    "name": "Venus de Milo",
@@ -86,13 +86,13 @@
     "Daibutsu"
    ],
    "wiki": "Kōtoku-in",
-   "popularity": 9156
+   "popularity": 9268
   },
   {
    "name": "Leshan Giant Buddha",
    "aliases": [],
    "wiki": "Leshan Giant Buddha",
-   "popularity": 18684
+   "popularity": 18981
   },
   {
    "name": "Spring Temple Buddha",
@@ -104,7 +104,7 @@
    "name": "Statue of Unity",
    "aliases": [],
    "wiki": "Statue of Unity",
-   "popularity": 81878
+   "popularity": 80933
   },
   {
    "name": "The Motherland Calls",
@@ -112,7 +112,7 @@
     "Motherland Calls"
    ],
    "wiki": "The Motherland Calls",
-   "popularity": 46739
+   "popularity": 46142
   },
   {
    "name": "Little Mermaid statue",
@@ -120,7 +120,7 @@
     "Little Mermaid"
    ],
    "wiki": "The Little Mermaid (statue)",
-   "popularity": 12136
+   "popularity": 12327
   },
   {
    "name": "Manneken Pis",
@@ -134,13 +134,13 @@
     "Wall Street Bull"
    ],
    "wiki": "Charging Bull",
-   "popularity": 20386
+   "popularity": 20686
   },
   {
    "name": "Fearless Girl",
    "aliases": [],
    "wiki": "Fearless Girl",
-   "popularity": 13286
+   "popularity": 13116
   },
   {
    "name": "Angel of the North",
@@ -182,7 +182,7 @@
    "name": "Nelson's Column",
    "aliases": [],
    "wiki": "Nelson's Column",
-   "popularity": 19817
+   "popularity": 19549
   },
   {
    "name": "Taj Mahal",
@@ -215,7 +215,7 @@
    "name": "Statue of Zeus at Olympia",
    "aliases": [],
    "wiki": "Statue of Zeus at Olympia",
-   "popularity": 45766
+   "popularity": 45144
   },
   {
    "name": "Vietnam Veterans Memorial",
@@ -223,7 +223,7 @@
     "Vietnam Wall"
    ],
    "wiki": "Vietnam Veterans Memorial",
-   "popularity": 20473
+   "popularity": 20231
   },
   {
    "name": "Martin Luther King Jr. Memorial",
@@ -231,13 +231,13 @@
     "MLK Memorial"
    ],
    "wiki": "Martin Luther King Jr. Memorial",
-   "popularity": 5738
+   "popularity": 5655
   },
   {
    "name": "Jefferson Memorial",
    "aliases": [],
    "wiki": "Jefferson Memorial",
-   "popularity": 8330
+   "popularity": 8211
   },
   {
    "name": "Crazy Horse Memorial",
@@ -276,7 +276,7 @@
     "Rocky Steps"
    ],
    "wiki": "Rocky Steps",
-   "popularity": 28337
+   "popularity": 27897
   },
   {
    "name": "Hachikō statue",
@@ -285,7 +285,7 @@
     "Hachiko"
    ],
    "wiki": "Hachikō",
-   "popularity": 86785
+   "popularity": 85325
   },
   {
    "name": "Iwo Jima Memorial",

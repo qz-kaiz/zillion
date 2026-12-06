@@ -1,6 +1,6 @@
 {
  "id": "science-gas",
- "fetchedAt": "2026-12-06T10:05:10.082Z",
+ "fetchedAt": "2026-12-06T10:11:36.029Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -65,13 +65,13 @@
    "name": "Krypton",
    "aliases": [],
    "wiki": "Krypton",
-   "popularity": 25752
+   "popularity": 26080
   },
   {
    "name": "Xenon",
    "aliases": [],
    "wiki": "Xenon",
-   "popularity": 37043
+   "popularity": 37598
   },
   {
    "name": "Radon",
@@ -113,7 +113,7 @@
    "name": "Butane",
    "aliases": [],
    "wiki": "Butane",
-   "popularity": 16148
+   "popularity": 15934
   },
   {
    "name": "Water vapor",
@@ -122,7 +122,7 @@
     "water vapour"
    ],
    "wiki": "Water vapor",
-   "popularity": 11228
+   "popularity": 11099
   },
   {
    "name": "Nitrous oxide",
@@ -130,7 +130,7 @@
     "laughing gas"
    ],
    "wiki": "Nitrous oxide",
-   "popularity": 56006
+   "popularity": 55085
   },
   {
    "name": "Hydrogen sulfide",
@@ -138,7 +138,7 @@
     "hydrogen sulphide"
    ],
    "wiki": "Hydrogen sulfide",
-   "popularity": 48307
+   "popularity": 47463
   },
   {
    "name": "Sulfur dioxide",
@@ -146,13 +146,13 @@
     "sulphur dioxide"
    ],
    "wiki": "Sulfur dioxide",
-   "popularity": 22365
+   "popularity": 22040
   },
   {
    "name": "Ethylene",
    "aliases": [],
    "wiki": "Ethylene",
-   "popularity": 19077
+   "popularity": 18828
   },
   {
    "name": "Acetylene",
@@ -182,19 +182,19 @@
    "name": "Sarin",
    "aliases": [],
    "wiki": "Sarin",
-   "popularity": 46368
+   "popularity": 45636
   },
   {
    "name": "Nitrogen dioxide",
    "aliases": [],
    "wiki": "Nitrogen dioxide",
-   "popularity": 16072
+   "popularity": 15843
   },
   {
    "name": "Ethane",
    "aliases": [],
    "wiki": "Ethane",
-   "popularity": 10623
+   "popularity": 10495
   },
   {
    "name": "Chlorofluorocarbon",

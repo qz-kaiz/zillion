@@ -1,6 +1,6 @@
 {
  "id": "entertainment-nfl-team",
- "fetchedAt": "2026-12-06T10:02:55.114Z",
+ "fetchedAt": "2026-12-06T10:09:47.673Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -9,7 +9,7 @@
     "Cardinals"
    ],
    "wiki": "Arizona Cardinals",
-   "popularity": 143441
+   "popularity": 141993
   },
   {
    "name": "Atlanta Falcons",
@@ -25,7 +25,7 @@
     "Ravens"
    ],
    "wiki": "Baltimore Ravens",
-   "popularity": 146528
+   "popularity": 145478
   },
   {
    "name": "Buffalo Bills",
@@ -41,7 +41,7 @@
     "Panthers"
    ],
    "wiki": "Carolina Panthers",
-   "popularity": 105608
+   "popularity": 103979
   },
   {
    "name": "Chicago Bears",
@@ -81,7 +81,7 @@
     "Broncos"
    ],
    "wiki": "Denver Broncos",
-   "popularity": 118078
+   "popularity": 119413
   },
   {
    "name": "Detroit Lions",
@@ -97,7 +97,7 @@
     "Packers"
    ],
    "wiki": "Green Bay Packers",
-   "popularity": 203911
+   "popularity": 202243
   },
   {
    "name": "Houston Texans",
@@ -105,7 +105,7 @@
     "Texans"
    ],
    "wiki": "Houston Texans",
-   "popularity": 97138
+   "popularity": 96224
   },
   {
    "name": "Indianapolis Colts",
@@ -122,7 +122,7 @@
     "Jags"
    ],
    "wiki": "Jacksonville Jaguars",
-   "popularity": 135872
+   "popularity": 134617
   },
   {
    "name": "Kansas City Chiefs",
@@ -139,7 +139,7 @@
     "Oakland Raiders"
    ],
    "wiki": "Las Vegas Raiders",
-   "popularity": 197285
+   "popularity": 195106
   },
   {
    "name": "Los Angeles Chargers",
@@ -148,7 +148,7 @@
     "LA Chargers"
    ],
    "wiki": "Los Angeles Chargers",
-   "popularity": 142475
+   "popularity": 141428
   },
   {
    "name": "Los Angeles Rams",
@@ -198,7 +198,7 @@
     "Giants"
    ],
    "wiki": "New York Giants",
-   "popularity": 175993
+   "popularity": 173934
   },
   {
    "name": "New York Jets",
@@ -214,7 +214,7 @@
     "Eagles"
    ],
    "wiki": "Philadelphia Eagles",
-   "popularity": 177780
+   "popularity": 176067
   },
   {
    "name": "Pittsburgh Steelers",
@@ -222,7 +222,7 @@
     "Steelers"
    ],
    "wiki": "Pittsburgh Steelers",
-   "popularity": 178434
+   "popularity": 176894
   },
   {
    "name": "San Francisco 49ers",
@@ -240,7 +240,7 @@
     "Seahawks"
    ],
    "wiki": "Seattle Seahawks",
-   "popularity": 167207
+   "popularity": 165521
   },
   {
    "name": "Tampa Bay Buccaneers",
@@ -257,7 +257,7 @@
     "Titans"
    ],
    "wiki": "Tennessee Titans",
-   "popularity": 106325
+   "popularity": 105310
   },
   {
    "name": "Washington Commanders",

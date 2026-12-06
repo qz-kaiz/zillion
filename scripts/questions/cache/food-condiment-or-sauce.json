@@ -1,6 +1,6 @@
 {
  "id": "food-condiment-or-sauce",
- "fetchedAt": "2026-12-06T10:02:40.736Z",
+ "fetchedAt": "2026-12-06T10:09:26.177Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -17,7 +17,7 @@
     "yellow mustard"
    ],
    "wiki": "Mustard (condiment)",
-   "popularity": 47690
+   "popularity": 48242
   },
   {
    "name": "Mayonnaise",
@@ -62,7 +62,7 @@
     "shoyu"
    ],
    "wiki": "Soy sauce",
-   "popularity": 28833
+   "popularity": 29300
   },
   {
    "name": "Teriyaki sauce",
@@ -78,7 +78,7 @@
     "Tabasco sauce"
    ],
    "wiki": "Tabasco sauce",
-   "popularity": 25654
+   "popularity": 25222
   },
   {
    "name": "Salsa",
@@ -98,7 +98,7 @@
    "name": "Relish",
    "aliases": [],
    "wiki": "Relish",
-   "popularity": 10881
+   "popularity": 10718
   },
   {
    "name": "Hummus",
@@ -116,7 +116,7 @@
    "name": "Honey mustard",
    "aliases": [],
    "wiki": "Mustard (condiment)",
-   "popularity": 47690
+   "popularity": 48242
   },
   {
    "name": "Sweet chili sauce",
@@ -139,13 +139,13 @@
    "name": "Oyster sauce",
    "aliases": [],
    "wiki": "Oyster sauce",
-   "popularity": 14022
+   "popularity": 14264
   },
   {
    "name": "Fish sauce",
    "aliases": [],
    "wiki": "Fish sauce",
-   "popularity": 16550
+   "popularity": 16847
   },
   {
    "name": "Worcestershire sauce",
@@ -168,7 +168,7 @@
     "tomato sauce"
    ],
    "wiki": "Marinara sauce",
-   "popularity": 13660
+   "popularity": 13434
   },
   {
    "name": "Alfredo sauce",
@@ -182,7 +182,7 @@
    "name": "Gravy",
    "aliases": [],
    "wiki": "Gravy",
-   "popularity": 23532
+   "popularity": 23917
   },
   {
    "name": "Hollandaise sauce",
@@ -190,7 +190,7 @@
     "hollandaise"
    ],
    "wiki": "Hollandaise sauce",
-   "popularity": 28106
+   "popularity": 28607
   },
   {
    "name": "Tzatziki",
@@ -224,7 +224,7 @@
     "thousand island"
    ],
    "wiki": "Thousand Island dressing",
-   "popularity": 22608
+   "popularity": 22289
   },
   {
    "name": "Vinegar",
@@ -250,13 +250,13 @@
    "name": "Sour cream",
    "aliases": [],
    "wiki": "Sour cream",
-   "popularity": 16484
+   "popularity": 16819
   },
   {
    "name": "Cocktail sauce",
    "aliases": [],
    "wiki": "Cocktail sauce",
-   "popularity": 6216
+   "popularity": 6093
   },
   {
    "name": "Ponzu",
@@ -297,7 +297,7 @@
    "name": "Wasabi",
    "aliases": [],
    "wiki": "Wasabi",
-   "popularity": 55523
+   "popularity": 56433
   },
   {
    "name": "Kewpie mayo",
@@ -305,7 +305,7 @@
     "Kewpie"
    ],
    "wiki": "Kewpie (mayonnaise)",
-   "popularity": 14762
+   "popularity": 14508
   },
   {
    "name": "Furikake",
@@ -333,7 +333,7 @@
     "special sauce"
    ],
    "wiki": "Big Mac",
-   "popularity": 24549
+   "popularity": 24166
   }
  ]
 }

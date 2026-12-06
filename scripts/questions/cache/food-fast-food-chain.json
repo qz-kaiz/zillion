@@ -1,6 +1,6 @@
 {
  "id": "food-fast-food-chain",
- "fetchedAt": "2026-12-06T10:02:26.291Z",
+ "fetchedAt": "2026-12-06T10:09:17.608Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -73,7 +73,7 @@
     "In N Out"
    ],
    "wiki": "In-N-Out Burger",
-   "popularity": 57604
+   "popularity": 56800
   },
   {
    "name": "Five Guys",
@@ -99,7 +99,7 @@
    "name": "Panda Express",
    "aliases": [],
    "wiki": "Panda Express",
-   "popularity": 28786
+   "popularity": 28310
   },
   {
    "name": "Domino's",
@@ -138,16 +138,15 @@
     "Arbys"
    ],
    "wiki": "Arby's",
-   "popularity": 25226
+   "popularity": 24813
   },
   {
    "name": "Sonic",
    "aliases": [
     "Sonic Drive-In"
    ],
-   "wiki": "Sonic",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Sonic Drive-In",
+   "popularity": 20181
   },
   {
    "name": "Carl's Jr.",
@@ -156,7 +155,7 @@
     "Carl's Jr"
    ],
    "wiki": "Carl's Jr.",
-   "popularity": 18521
+   "popularity": 18157
   },
   {
    "name": "Hardee's",
@@ -164,7 +163,7 @@
     "Hardees"
    ],
    "wiki": "Hardee's",
-   "popularity": 20086
+   "popularity": 19726
   },
   {
    "name": "Jack in the Box",
@@ -172,19 +171,19 @@
     "JITB"
    ],
    "wiki": "Jack in the Box",
-   "popularity": 24347
+   "popularity": 23944
   },
   {
    "name": "Whataburger",
    "aliases": [],
    "wiki": "Whataburger",
-   "popularity": 30288
+   "popularity": 29958
   },
   {
    "name": "Del Taco",
    "aliases": [],
    "wiki": "Del Taco",
-   "popularity": 9600
+   "popularity": 9441
   },
   {
    "name": "Raising Cane's",
@@ -193,7 +192,7 @@
     "Canes"
    ],
    "wiki": "Raising Cane's Chicken Fingers",
-   "popularity": 49794
+   "popularity": 48883
   },
   {
    "name": "Dairy Queen",
@@ -209,14 +208,13 @@
     "Culvers"
    ],
    "wiki": "Culver's",
-   "popularity": 29239
+   "popularity": 28821
   },
   {
    "name": "White Castle",
    "aliases": [],
-   "wiki": "White Castle",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "White Castle (restaurant)",
+   "popularity": 30163
   },
   {
    "name": "Krystal",
@@ -236,7 +234,7 @@
     "Panera"
    ],
    "wiki": "Panera Bread",
-   "popularity": 18741
+   "popularity": 18481
   },
   {
    "name": "Starbucks",
@@ -266,7 +264,7 @@
    "name": "Jollibee",
    "aliases": [],
    "wiki": "Jollibee",
-   "popularity": 63858
+   "popularity": 62986
   },
   {
    "name": "Zippy's",
@@ -303,7 +301,7 @@
    "name": "El Pollo Loco",
    "aliases": [],
    "wiki": "El Pollo Loco",
-   "popularity": 5580
+   "popularity": 5683
   },
   {
    "name": "Church's Texas Chicken",
@@ -312,14 +310,13 @@
     "Churchs"
    ],
    "wiki": "Church's Texas Chicken",
-   "popularity": 20544
+   "popularity": 20307
   },
   {
    "name": "Bojangles",
    "aliases": [],
-   "wiki": "Bojangles",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Bojangles (restaurant)",
+   "popularity": 18505
   },
   {
    "name": "Long John Silver's",
@@ -327,7 +324,7 @@
     "Long John Silvers"
    ],
    "wiki": "Long John Silver's",
-   "popularity": 16856
+   "popularity": 16620
   },
   {
    "name": "Jimmy John's",
@@ -343,7 +340,7 @@
     "Jersey Mikes"
    ],
    "wiki": "Jersey Mike's Subs",
-   "popularity": 26561
+   "popularity": 26226
   },
   {
    "name": "Firehouse Subs",
@@ -361,7 +358,7 @@
    "name": "Steak n Shake",
    "aliases": [],
    "wiki": "Steak 'n Shake",
-   "popularity": 16706
+   "popularity": 16469
   },
   {
    "name": "Checkers",
@@ -369,7 +366,7 @@
     "Rally's"
    ],
    "wiki": "Checkers and Rally's",
-   "popularity": 14078
+   "popularity": 13744
   },
   {
    "name": "Smashburger",
@@ -383,7 +380,7 @@
     "Freddys"
    ],
    "wiki": "Freddy's Frozen Custard & Steakburgers",
-   "popularity": 11034
+   "popularity": 10840
   },
   {
    "name": "Mos Burger",
@@ -395,7 +392,7 @@
    "name": "Yoshinoya",
    "aliases": [],
    "wiki": "Yoshinoya",
-   "popularity": 7135
+   "popularity": 7030
   },
   {
    "name": "Pieology",
@@ -413,7 +410,7 @@
    "name": "Sbarro",
    "aliases": [],
    "wiki": "Sbarro",
-   "popularity": 11579
+   "popularity": 11396
   },
   {
    "name": "Auntie Anne's",
@@ -427,7 +424,7 @@
    "name": "Cinnabon",
    "aliases": [],
    "wiki": "Cinnabon",
-   "popularity": 12677
+   "popularity": 12427
   },
   {
    "name": "Krispy Kreme",

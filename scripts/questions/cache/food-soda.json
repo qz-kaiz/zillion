@@ -1,6 +1,6 @@
 {
  "id": "food-soda",
- "fetchedAt": "2026-12-06T10:02:46.768Z",
+ "fetchedAt": "2026-12-06T10:09:36.939Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -89,7 +89,7 @@
     "A&W"
    ],
    "wiki": "A&W Root Beer",
-   "popularity": 13759
+   "popularity": 13960
   },
   {
    "name": "Barq's",
@@ -97,7 +97,7 @@
     "Barqs"
    ],
    "wiki": "Barq's",
-   "popularity": 8933
+   "popularity": 9092
   },
   {
    "name": "Mug Root Beer",
@@ -117,7 +117,7 @@
    "name": "Schweppes",
    "aliases": [],
    "wiki": "Schweppes",
-   "popularity": 21428
+   "popularity": 21816
   },
   {
    "name": "Ginger ale",
@@ -129,25 +129,25 @@
    "name": "Sunkist",
    "aliases": [],
    "wiki": "Sunkist (soft drink)",
-   "popularity": 8610
+   "popularity": 8748
   },
   {
    "name": "Crush",
    "aliases": [],
    "wiki": "Crush (drink)",
-   "popularity": 7991
+   "popularity": 8109
   },
   {
    "name": "Squirt",
    "aliases": [],
    "wiki": "Squirt (drink)",
-   "popularity": 8856
+   "popularity": 9006
   },
   {
    "name": "Fresca",
    "aliases": [],
    "wiki": "Fresca",
-   "popularity": 12381
+   "popularity": 12602
   },
   {
    "name": "Sierra Mist",
@@ -155,13 +155,13 @@
     "Starry"
    ],
    "wiki": "Starry (drink)",
-   "popularity": 15141
+   "popularity": 15350
   },
   {
    "name": "Mello Yello",
    "aliases": [],
    "wiki": "Mello Yello",
-   "popularity": 12547
+   "popularity": 12712
   },
   {
    "name": "Big Red",
@@ -173,7 +173,7 @@
    "name": "Jarritos",
    "aliases": [],
    "wiki": "Jarritos",
-   "popularity": 9466
+   "popularity": 9622
   },
   {
    "name": "Ramune",
@@ -193,7 +193,7 @@
     "Monster Energy"
    ],
    "wiki": "Monster Energy",
-   "popularity": 67873
+   "popularity": 66830
   },
   {
    "name": "Olipop",
@@ -211,19 +211,19 @@
    "name": "Cactus Cooler",
    "aliases": [],
    "wiki": "Cactus Cooler",
-   "popularity": 4132
+   "popularity": 4205
   },
   {
    "name": "Shasta",
    "aliases": [],
    "wiki": "Shasta Beverages",
-   "popularity": 5941
+   "popularity": 6002
   },
   {
    "name": "Faygo",
    "aliases": [],
    "wiki": "Faygo",
-   "popularity": 17475
+   "popularity": 17716
   },
   {
    "name": "RC Cola",
@@ -237,13 +237,13 @@
    "name": "Vernors",
    "aliases": [],
    "wiki": "Vernors",
-   "popularity": 7592
+   "popularity": 7713
   },
   {
    "name": "Cheerwine",
    "aliases": [],
    "wiki": "Cheerwine",
-   "popularity": 10286
+   "popularity": 10469
   },
   {
    "name": "Inca Kola",
@@ -263,13 +263,13 @@
    "name": "Tab",
    "aliases": [],
    "wiki": "Tab (drink)",
-   "popularity": 25763
+   "popularity": 26104
   },
   {
    "name": "Surge",
    "aliases": [],
    "wiki": "Surge (drink)",
-   "popularity": 9025
+   "popularity": 9160
   },
   {
    "name": "Hawaiian Sun",
@@ -291,7 +291,7 @@
    "name": "Calpico",
    "aliases": [],
    "wiki": "Calpis",
-   "popularity": 14181
+   "popularity": 14407
   },
   {
    "name": "Orangina",

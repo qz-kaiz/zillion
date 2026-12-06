@@ -1,6 +1,6 @@
 {
  "id": "world-australian-animal",
- "fetchedAt": "2026-12-06T10:03:40.843Z",
+ "fetchedAt": "2026-12-06T10:10:19.894Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -19,7 +19,7 @@
    "name": "Wombat",
    "aliases": [],
    "wiki": "Wombat",
-   "popularity": 67743
+   "popularity": 66772
   },
   {
    "name": "Platypus",
@@ -43,7 +43,7 @@
    "name": "Wallaby",
    "aliases": [],
    "wiki": "Wallaby",
-   "popularity": 39438
+   "popularity": 40182
   },
   {
    "name": "Tasmanian devil",
@@ -67,7 +67,7 @@
    "name": "Quokka",
    "aliases": [],
    "wiki": "Quokka",
-   "popularity": 96348
+   "popularity": 94676
   },
   {
    "name": "Cassowary",
@@ -75,13 +75,13 @@
     "Southern cassowary"
    ],
    "wiki": "Cassowary",
-   "popularity": 109875
+   "popularity": 107293
   },
   {
    "name": "Sugar glider",
    "aliases": [],
    "wiki": "Sugar glider",
-   "popularity": 43913
+   "popularity": 43276
   },
   {
    "name": "Possum",
@@ -95,7 +95,7 @@
    "name": "Bilby",
    "aliases": [],
    "wiki": "Macrotis",
-   "popularity": 6323
+   "popularity": 6419
   },
   {
    "name": "Numbat",
@@ -113,7 +113,7 @@
    "name": "Bandicoot",
    "aliases": [],
    "wiki": "Bandicoot",
-   "popularity": 25171
+   "popularity": 24772
   },
   {
    "name": "Thylacine",
@@ -142,13 +142,13 @@
    "name": "Galah",
    "aliases": [],
    "wiki": "Galah",
-   "popularity": 16499
+   "popularity": 16260
   },
   {
    "name": "Lyrebird",
    "aliases": [],
    "wiki": "Lyrebird",
-   "popularity": 17062
+   "popularity": 16757
   },
   {
    "name": "Frilled lizard",
@@ -162,7 +162,7 @@
    "name": "Thorny devil",
    "aliases": [],
    "wiki": "Thorny devil",
-   "popularity": 13916
+   "popularity": 14058
   },
   {
    "name": "Saltwater crocodile",
@@ -180,7 +180,7 @@
     "funnel web"
    ],
    "wiki": "Australian funnel-web spider",
-   "popularity": 25051
+   "popularity": 24654
   },
   {
    "name": "Redback spider",
@@ -188,7 +188,7 @@
     "redback"
    ],
    "wiki": "Redback spider",
-   "popularity": 32528
+   "popularity": 32064
   },
   {
    "name": "Taipan",
@@ -202,7 +202,7 @@
    "name": "Box jellyfish",
    "aliases": [],
    "wiki": "Box jellyfish",
-   "popularity": 43130
+   "popularity": 43909
   },
   {
    "name": "Great white shark",
@@ -216,7 +216,7 @@
    "name": "Bearded dragon",
    "aliases": [],
    "wiki": "Pogona",
-   "popularity": 20545
+   "popularity": 20150
   },
   {
    "name": "Blue-ringed octopus",
@@ -224,25 +224,25 @@
     "blue ringed octopus"
    ],
    "wiki": "Blue-ringed octopus",
-   "popularity": 92439
+   "popularity": 90888
   },
   {
    "name": "Huntsman spider",
    "aliases": [],
    "wiki": "Huntsman spider",
-   "popularity": 69148
+   "popularity": 68077
   },
   {
    "name": "Tree kangaroo",
    "aliases": [],
    "wiki": "Tree-kangaroo",
-   "popularity": 21828
+   "popularity": 21548
   },
   {
    "name": "Black swan",
    "aliases": [],
    "wiki": "Black swan",
-   "popularity": 21407
+   "popularity": 21708
   },
   {
    "name": "Goanna",
@@ -268,7 +268,7 @@
    "name": "Dugong",
    "aliases": [],
    "wiki": "Dugong",
-   "popularity": 83156
+   "popularity": 81921
   },
   {
    "name": "Rainbow lorikeet",

@@ -1,6 +1,6 @@
 {
  "id": "entertainment-disney-pixar-movie",
- "fetchedAt": "2026-12-06T10:03:10.707Z",
+ "fetchedAt": "2026-12-06T10:09:57.268Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -9,7 +9,7 @@
     "Snow White"
    ],
    "wiki": "Snow White and the Seven Dwarfs (film)",
-   "popularity": 53674
+   "popularity": 52852
   },
   {
    "name": "Pinocchio",
@@ -39,7 +39,7 @@
    "name": "Cinderella",
    "aliases": [],
    "wiki": "Cinderella (1950 film)",
-   "popularity": 48722
+   "popularity": 47871
   },
   {
    "name": "Alice in Wonderland",
@@ -51,28 +51,27 @@
    "name": "Peter Pan",
    "aliases": [],
    "wiki": "Peter Pan (1953 film)",
-   "popularity": 46340
+   "popularity": 45647
   },
   {
    "name": "Lady and the Tramp",
    "aliases": [],
    "wiki": "Lady and the Tramp",
-   "popularity": 49423
+   "popularity": 48599
   },
   {
    "name": "Sleeping Beauty",
    "aliases": [],
    "wiki": "Sleeping Beauty (1959 film)",
-   "popularity": 57101
+   "popularity": 56057
   },
   {
    "name": "101 Dalmatians",
    "aliases": [
     "One Hundred and One Dalmatians"
    ],
-   "wiki": "101 Dalmatians",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "One Hundred and One Dalmatians",
+   "popularity": 65449
   },
   {
    "name": "The Jungle Book",
@@ -80,7 +79,7 @@
     "Jungle Book"
    ],
    "wiki": "The Jungle Book (1967 film)",
-   "popularity": 76830
+   "popularity": 75619
   },
   {
    "name": "The Aristocats",
@@ -88,13 +87,13 @@
     "Aristocats"
    ],
    "wiki": "The Aristocats",
-   "popularity": 59220
+   "popularity": 58204
   },
   {
    "name": "Robin Hood",
    "aliases": [],
    "wiki": "Robin Hood (1973 film)",
-   "popularity": 47669
+   "popularity": 46847
   },
   {
    "name": "The Little Mermaid",
@@ -136,13 +135,13 @@
     "Hunchback of Notre Dame"
    ],
    "wiki": "The Hunchback of Notre Dame (1996 film)",
-   "popularity": 103032
+   "popularity": 100809
   },
   {
    "name": "Hercules",
    "aliases": [],
    "wiki": "Hercules (1997 film)",
-   "popularity": 86296
+   "popularity": 84930
   },
   {
    "name": "Mulan",
@@ -154,7 +153,7 @@
    "name": "Tarzan",
    "aliases": [],
    "wiki": "Tarzan (1999 film)",
-   "popularity": 81764
+   "popularity": 80306
   },
   {
    "name": "The Emperor's New Groove",
@@ -178,25 +177,25 @@
     "Lilo and Stitch"
    ],
    "wiki": "Lilo & Stitch",
-   "popularity": 81675
+   "popularity": 80190
   },
   {
    "name": "Treasure Planet",
    "aliases": [],
    "wiki": "Treasure Planet",
-   "popularity": 78309
+   "popularity": 76732
   },
   {
    "name": "Brother Bear",
    "aliases": [],
    "wiki": "Brother Bear",
-   "popularity": 51039
+   "popularity": 50161
   },
   {
    "name": "Chicken Little",
    "aliases": [],
    "wiki": "Chicken Little (2005 film)",
-   "popularity": 51048
+   "popularity": 50187
   },
   {
    "name": "Meet the Robinsons",
@@ -208,7 +207,7 @@
    "name": "Bolt",
    "aliases": [],
    "wiki": "Bolt (2008 film)",
-   "popularity": 41582
+   "popularity": 40836
   },
   {
    "name": "The Princess and the Frog",
@@ -216,7 +215,7 @@
     "Princess and the Frog"
    ],
    "wiki": "The Princess and the Frog",
-   "popularity": 85723
+   "popularity": 84323
   },
   {
    "name": "Tangled",
@@ -228,7 +227,7 @@
    "name": "Winnie the Pooh",
    "aliases": [],
    "wiki": "Winnie the Pooh (2011 film)",
-   "popularity": 28003
+   "popularity": 27540
   },
   {
    "name": "Wreck-It Ralph",
@@ -236,7 +235,7 @@
     "Wreck It Ralph"
    ],
    "wiki": "Wreck-It Ralph",
-   "popularity": 68809
+   "popularity": 67822
   },
   {
    "name": "Frozen",
@@ -266,7 +265,7 @@
    "name": "Ralph Breaks the Internet",
    "aliases": [],
    "wiki": "Ralph Breaks the Internet",
-   "popularity": 53042
+   "popularity": 52139
   },
   {
    "name": "Frozen II",
@@ -280,7 +279,7 @@
    "name": "Raya and the Last Dragon",
    "aliases": [],
    "wiki": "Raya and the Last Dragon",
-   "popularity": 58100
+   "popularity": 56872
   },
   {
    "name": "Encanto",
@@ -291,9 +290,8 @@
   {
    "name": "Strange World",
    "aliases": [],
-   "wiki": "Strange World",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Strange World (film)",
+   "popularity": 44655
   },
   {
    "name": "Wish",
@@ -311,7 +309,7 @@
    "name": "Zootopia 2",
    "aliases": [],
    "wiki": "Zootopia 2",
-   "popularity": 169714
+   "popularity": 166715
   },
   {
    "name": "Toy Story",
@@ -454,7 +452,7 @@
    "name": "Coco",
    "aliases": [],
    "wiki": "Coco (2017 film)",
-   "popularity": 196637
+   "popularity": 198435
   },
   {
    "name": "Onward",

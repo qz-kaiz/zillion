@@ -1,6 +1,6 @@
 {
  "id": "landmarks-us-national-park",
- "fetchedAt": "2026-12-06T10:04:10.415Z",
+ "fetchedAt": "2026-12-06T10:10:48.153Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -13,61 +13,61 @@
    "name": "American Samoa",
    "aliases": [],
    "wiki": "National Park of American Samoa",
-   "popularity": 4233
+   "popularity": 4277
   },
   {
    "name": "Arches",
    "aliases": [],
    "wiki": "Arches National Park",
-   "popularity": 18748
+   "popularity": 18931
   },
   {
    "name": "Badlands",
    "aliases": [],
    "wiki": "Badlands National Park",
-   "popularity": 13235
+   "popularity": 13400
   },
   {
    "name": "Big Bend",
    "aliases": [],
    "wiki": "Big Bend National Park",
-   "popularity": 17828
+   "popularity": 18080
   },
   {
    "name": "Biscayne",
    "aliases": [],
    "wiki": "Biscayne National Park",
-   "popularity": 5693
+   "popularity": 5881
   },
   {
    "name": "Black Canyon of the Gunnison",
    "aliases": [],
    "wiki": "Black Canyon of the Gunnison National Park",
-   "popularity": 6285
+   "popularity": 6374
   },
   {
    "name": "Bryce Canyon",
    "aliases": [],
    "wiki": "Bryce Canyon National Park",
-   "popularity": 20337
+   "popularity": 20630
   },
   {
    "name": "Canyonlands",
    "aliases": [],
    "wiki": "Canyonlands National Park",
-   "popularity": 6285
+   "popularity": 6370
   },
   {
    "name": "Capitol Reef",
    "aliases": [],
    "wiki": "Capitol Reef National Park",
-   "popularity": 7342
+   "popularity": 7458
   },
   {
    "name": "Carlsbad Caverns",
    "aliases": [],
    "wiki": "Carlsbad Caverns National Park",
-   "popularity": 13624
+   "popularity": 13833
   },
   {
    "name": "Channel Islands",
@@ -79,19 +79,19 @@
    "name": "Congaree",
    "aliases": [],
    "wiki": "Congaree National Park",
-   "popularity": 7525
+   "popularity": 7640
   },
   {
    "name": "Crater Lake",
    "aliases": [],
    "wiki": "Crater Lake National Park",
-   "popularity": 7201
+   "popularity": 7305
   },
   {
    "name": "Cuyahoga Valley",
    "aliases": [],
    "wiki": "Cuyahoga Valley National Park",
-   "popularity": 8172
+   "popularity": 8285
   },
   {
    "name": "Death Valley",
@@ -109,19 +109,19 @@
    "name": "Dry Tortugas",
    "aliases": [],
    "wiki": "Dry Tortugas National Park",
-   "popularity": 13824
+   "popularity": 14058
   },
   {
    "name": "Everglades",
    "aliases": [],
    "wiki": "Everglades National Park",
-   "popularity": 14264
+   "popularity": 14494
   },
   {
    "name": "Gates of the Arctic",
    "aliases": [],
    "wiki": "Gates of the Arctic National Park and Preserve",
-   "popularity": 6350
+   "popularity": 6421
   },
   {
    "name": "Gateway Arch",
@@ -132,9 +132,8 @@
   {
    "name": "Glacier",
    "aliases": [],
-   "wiki": "Glacier National Park",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Glacier National Park (U.S.)",
+   "popularity": 20785
   },
   {
    "name": "Glacier Bay",
@@ -154,19 +153,19 @@
     "Tetons"
    ],
    "wiki": "Grand Teton National Park",
-   "popularity": 18259
+   "popularity": 18851
   },
   {
    "name": "Great Basin",
    "aliases": [],
    "wiki": "Great Basin National Park",
-   "popularity": 6233
+   "popularity": 6295
   },
   {
    "name": "Great Sand Dunes",
    "aliases": [],
    "wiki": "Great Sand Dunes National Park and Preserve",
-   "popularity": 8234
+   "popularity": 8361
   },
   {
    "name": "Great Smoky Mountains",
@@ -175,13 +174,13 @@
     "Smokies"
    ],
    "wiki": "Great Smoky Mountains National Park",
-   "popularity": 18591
+   "popularity": 18834
   },
   {
    "name": "Guadalupe Mountains",
    "aliases": [],
    "wiki": "Guadalupe Mountains National Park",
-   "popularity": 4846
+   "popularity": 4931
   },
   {
    "name": "Haleakalā",
@@ -189,7 +188,7 @@
     "Haleakala"
    ],
    "wiki": "Haleakalā National Park",
-   "popularity": 6981
+   "popularity": 7058
   },
   {
    "name": "Hawaiʻi Volcanoes",
@@ -204,7 +203,7 @@
    "name": "Hot Springs",
    "aliases": [],
    "wiki": "Hot Springs National Park",
-   "popularity": 6277
+   "popularity": 6351
   },
   {
    "name": "Indiana Dunes",
@@ -222,7 +221,7 @@
    "name": "Joshua Tree",
    "aliases": [],
    "wiki": "Joshua Tree National Park",
-   "popularity": 32363
+   "popularity": 32871
   },
   {
    "name": "Katmai",
@@ -234,13 +233,13 @@
    "name": "Kenai Fjords",
    "aliases": [],
    "wiki": "Kenai Fjords National Park",
-   "popularity": 3069
+   "popularity": 3109
   },
   {
    "name": "Kings Canyon",
    "aliases": [],
    "wiki": "Kings Canyon National Park",
-   "popularity": 8157
+   "popularity": 8256
   },
   {
    "name": "Kobuk Valley",
@@ -270,7 +269,7 @@
    "name": "Mesa Verde",
    "aliases": [],
    "wiki": "Mesa Verde National Park",
-   "popularity": 18357
+   "popularity": 18563
   },
   {
    "name": "Mount Rainier",
@@ -278,19 +277,19 @@
     "Rainier"
    ],
    "wiki": "Mount Rainier National Park",
-   "popularity": 6646
+   "popularity": 6731
   },
   {
    "name": "New River Gorge",
    "aliases": [],
    "wiki": "New River Gorge National Park and Preserve",
-   "popularity": 8417
+   "popularity": 8491
   },
   {
    "name": "North Cascades",
    "aliases": [],
    "wiki": "North Cascades National Park",
-   "popularity": 5939
+   "popularity": 6011
   },
   {
    "name": "Olympic",
@@ -314,7 +313,7 @@
    "name": "Redwood",
    "aliases": [],
    "wiki": "Redwood National and State Parks",
-   "popularity": 12910
+   "popularity": 13076
   },
   {
    "name": "Rocky Mountain",
@@ -322,7 +321,7 @@
     "Rocky Mountains"
    ],
    "wiki": "Rocky Mountain National Park",
-   "popularity": 7506
+   "popularity": 7605
   },
   {
    "name": "Saguaro",
@@ -340,7 +339,7 @@
    "name": "Shenandoah",
    "aliases": [],
    "wiki": "Shenandoah National Park",
-   "popularity": 12518
+   "popularity": 12620
   },
   {
    "name": "Theodore Roosevelt",
@@ -352,25 +351,25 @@
    "name": "Virgin Islands",
    "aliases": [],
    "wiki": "Virgin Islands National Park",
-   "popularity": 2784
+   "popularity": 2828
   },
   {
    "name": "Voyageurs",
    "aliases": [],
    "wiki": "Voyageurs National Park",
-   "popularity": 4897
+   "popularity": 5327
   },
   {
    "name": "White Sands",
    "aliases": [],
    "wiki": "White Sands National Park",
-   "popularity": 14241
+   "popularity": 14446
   },
   {
    "name": "Wind Cave",
    "aliases": [],
    "wiki": "Wind Cave National Park",
-   "popularity": 4391
+   "popularity": 4439
   },
   {
    "name": "Wrangell–St. Elias",
@@ -378,7 +377,7 @@
     "Wrangell St Elias"
    ],
    "wiki": "Wrangell–St. Elias National Park and Preserve",
-   "popularity": 5568
+   "popularity": 5633
   },
   {
    "name": "Yellowstone",

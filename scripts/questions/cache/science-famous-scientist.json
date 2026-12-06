@@ -1,6 +1,6 @@
 {
  "id": "science-famous-scientist",
- "fetchedAt": "2026-12-06T10:04:49.565Z",
+ "fetchedAt": "2026-12-06T10:11:23.968Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -27,7 +27,7 @@
     "Madame Curie"
    ],
    "wiki": "Marie Curie",
-   "popularity": 301142
+   "popularity": 305047
   },
   {
    "name": "Thomas Edison",
@@ -281,7 +281,7 @@
    "name": "Rachel Carson",
    "aliases": [],
    "wiki": "Rachel Carson",
-   "popularity": 30050
+   "popularity": 29720
   },
   {
    "name": "Alfred Nobel",
@@ -321,13 +321,13 @@
     "Tim Berners Lee"
    ],
    "wiki": "Tim Berners-Lee",
-   "popularity": 105830
+   "popularity": 103971
   },
   {
    "name": "Katherine Johnson",
    "aliases": [],
    "wiki": "Katherine Johnson",
-   "popularity": 114628
+   "popularity": 113553
   },
   {
    "name": "Elon Musk",
@@ -341,7 +341,7 @@
    "name": "Steve Jobs",
    "aliases": [],
    "wiki": "Steve Jobs",
-   "popularity": 554976
+   "popularity": 561180
   },
   {
    "name": "Bill Nye",
@@ -363,7 +363,7 @@
     "Rutherford"
    ],
    "wiki": "Ernest Rutherford",
-   "popularity": 47030
+   "popularity": 46562
   },
   {
    "name": "James Clerk Maxwell",
@@ -387,7 +387,7 @@
     "Salk"
    ],
    "wiki": "Jonas Salk",
-   "popularity": 38039
+   "popularity": 37560
   },
   {
    "name": "Sigmund Freud",

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-castle-or-palace",
- "fetchedAt": "2026-12-06T10:04:33.271Z",
+ "fetchedAt": "2026-12-06T10:11:13.403Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -29,7 +29,7 @@
    "name": "Windsor Castle",
    "aliases": [],
    "wiki": "Windsor Castle",
-   "popularity": 87013
+   "popularity": 88155
   },
   {
    "name": "Edinburgh Castle",
@@ -47,7 +47,7 @@
    "name": "Kensington Palace",
    "aliases": [],
    "wiki": "Kensington Palace",
-   "popularity": 35072
+   "popularity": 34606
   },
   {
    "name": "Hampton Court Palace",
@@ -63,7 +63,7 @@
     "Balmoral"
    ],
    "wiki": "Balmoral Castle",
-   "popularity": 50538
+   "popularity": 50009
   },
   {
    "name": "Alhambra",
@@ -83,7 +83,7 @@
    "name": "Winter Palace",
    "aliases": [],
    "wiki": "Winter Palace",
-   "popularity": 38165
+   "popularity": 37636
   },
   {
    "name": "Forbidden City",
@@ -101,13 +101,13 @@
    "name": "Himeji Castle",
    "aliases": [],
    "wiki": "Himeji Castle",
-   "popularity": 36554
+   "popularity": 35981
   },
   {
    "name": "Osaka Castle",
    "aliases": [],
    "wiki": "Osaka Castle",
-   "popularity": 31649
+   "popularity": 31243
   },
   {
    "name": "Gyeongbokgung",
@@ -129,7 +129,7 @@
     "Schonbrunn"
    ],
    "wiki": "Schönbrunn Palace",
-   "popularity": 39931
+   "popularity": 40587
   },
   {
    "name": "Hofburg",
@@ -144,7 +144,7 @@
     "Draculas Castle"
    ],
    "wiki": "Bran Castle",
-   "popularity": 34863
+   "popularity": 35195
   },
   {
    "name": "Peleș Castle",
@@ -160,7 +160,7 @@
     "Chambord"
    ],
    "wiki": "Château de Chambord",
-   "popularity": 17179
+   "popularity": 17394
   },
   {
    "name": "Mont-Saint-Michel",
@@ -168,7 +168,7 @@
     "Mont Saint Michel"
    ],
    "wiki": "Mont-Saint-Michel",
-   "popularity": 95996
+   "popularity": 94570
   },
   {
    "name": "Hohenzollern Castle",
@@ -194,7 +194,7 @@
    "name": "Blarney Castle",
    "aliases": [],
    "wiki": "Blarney Castle",
-   "popularity": 6092
+   "popularity": 6156
   },
   {
    "name": "Eilean Donan",
@@ -220,7 +220,7 @@
     "Topkapi Palace"
    ],
    "wiki": "Topkapı Palace",
-   "popularity": 35018
+   "popularity": 35470
   },
   {
    "name": "Château Frontenac",
@@ -228,13 +228,13 @@
     "Chateau Frontenac"
    ],
    "wiki": "Château Frontenac",
-   "popularity": 20874
+   "popularity": 20500
   },
   {
    "name": "Hearst Castle",
    "aliases": [],
    "wiki": "Hearst Castle",
-   "popularity": 40529
+   "popularity": 40012
   },
   {
    "name": "Biltmore Estate",
@@ -256,7 +256,7 @@
     "Iolani Palace"
    ],
    "wiki": "ʻIolani Palace",
-   "popularity": 8220
+   "popularity": 8084
   },
   {
    "name": "Cinderella Castle",
@@ -276,13 +276,13 @@
     "Hogwarts Castle"
    ],
    "wiki": "Hogwarts",
-   "popularity": 37854
+   "popularity": 37282
   },
   {
    "name": "Castle Howard",
    "aliases": [],
    "wiki": "Castle Howard",
-   "popularity": 20651
+   "popularity": 21067
   },
   {
    "name": "Malbork Castle",
@@ -298,7 +298,7 @@
     "Pena National Palace"
    ],
    "wiki": "Pena Palace",
-   "popularity": 11913
+   "popularity": 12041
   },
   {
    "name": "Royal Palace of Madrid",
@@ -310,7 +310,7 @@
    "name": "Grand Palace",
    "aliases": [],
    "wiki": "Grand Palace",
-   "popularity": 13100
+   "popularity": 13293
   }
  ]
 }

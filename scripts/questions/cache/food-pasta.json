@@ -1,6 +1,6 @@
 {
  "id": "food-pasta",
- "fetchedAt": "2026-12-06T10:02:43.162Z",
+ "fetchedAt": "2026-12-06T10:09:33.344Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -13,7 +13,7 @@
    "name": "Penne",
    "aliases": [],
    "wiki": "Penne",
-   "popularity": 8357
+   "popularity": 8453
   },
   {
    "name": "Macaroni",
@@ -39,7 +39,7 @@
     "linguini"
    ],
    "wiki": "Linguine",
-   "popularity": 10523
+   "popularity": 10706
   },
   {
    "name": "Lasagna",
@@ -69,7 +69,7 @@
     "bow ties"
    ],
    "wiki": "Farfalle",
-   "popularity": 6110
+   "popularity": 6213
   },
   {
    "name": "Fusilli",
@@ -96,7 +96,7 @@
    "name": "Orzo",
    "aliases": [],
    "wiki": "Orzo",
-   "popularity": 26629
+   "popularity": 26995
   },
   {
    "name": "Gnocchi",
@@ -109,9 +109,8 @@
    "aliases": [
     "capellini"
    ],
-   "wiki": "Angel hair",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Capellini",
+   "popularity": 7105
   },
   {
    "name": "Ziti",
@@ -123,13 +122,13 @@
    "name": "Orecchiette",
    "aliases": [],
    "wiki": "Orecchiette",
-   "popularity": 19644
+   "popularity": 19318
   },
   {
    "name": "Pappardelle",
    "aliases": [],
    "wiki": "Pappardelle",
-   "popularity": 9706
+   "popularity": 9543
   },
   {
    "name": "Tagliatelle",
@@ -151,7 +150,7 @@
     "shell pasta"
    ],
    "wiki": "Conchiglie",
-   "popularity": 5288
+   "popularity": 5207
   },
   {
    "name": "Manicotti",
@@ -163,13 +162,13 @@
    "name": "Cannelloni",
    "aliases": [],
    "wiki": "Cannelloni",
-   "popularity": 7993
+   "popularity": 8137
   },
   {
    "name": "Vermicelli",
    "aliases": [],
    "wiki": "Vermicelli",
-   "popularity": 25037
+   "popularity": 25438
   },
   {
    "name": "Ditalini",
@@ -186,9 +185,8 @@
   {
    "name": "Gemelli",
    "aliases": [],
-   "wiki": "Gemelli",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Gemelli (pasta)",
+   "popularity": 2645
   },
   {
    "name": "Radiatori",
@@ -203,7 +201,7 @@
     "ruote"
    ],
    "wiki": "Rotelle",
-   "popularity": 3631
+   "popularity": 3595
   },
   {
    "name": "Campanelle",
@@ -215,7 +213,7 @@
    "name": "Tortelloni",
    "aliases": [],
    "wiki": "Tortelloni",
-   "popularity": 3248
+   "popularity": 3190
   },
   {
    "name": "Paccheri",
@@ -247,13 +245,13 @@
    "name": "Cavatelli",
    "aliases": [],
    "wiki": "Cavatelli",
-   "popularity": 5006
+   "popularity": 4927
   },
   {
    "name": "Strozzapreti",
    "aliases": [],
    "wiki": "Strozzapreti",
-   "popularity": 4482
+   "popularity": 4406
   },
   {
    "name": "Ramen",
@@ -289,7 +287,7 @@
    "name": "Egg noodles",
    "aliases": [],
    "wiki": "Noodles",
-   "popularity": 15549
+   "popularity": 15840
   }
  ]
 }

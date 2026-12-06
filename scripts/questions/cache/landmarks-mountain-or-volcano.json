@@ -1,6 +1,6 @@
 {
  "id": "landmarks-mountain-or-volcano",
- "fetchedAt": "2026-12-06T10:04:27.444Z",
+ "fetchedAt": "2026-12-06T10:11:07.317Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -32,7 +32,7 @@
     "Fujisan"
    ],
    "wiki": "Mount Fuji",
-   "popularity": 110272
+   "popularity": 111909
   },
   {
    "name": "Matterhorn",
@@ -69,7 +69,7 @@
     "St Helens"
    ],
    "wiki": "Mount St. Helens",
-   "popularity": 122874
+   "popularity": 121238
   },
   {
    "name": "Mount Vesuvius",
@@ -77,7 +77,7 @@
     "Vesuvius"
    ],
    "wiki": "Mount Vesuvius",
-   "popularity": 84105
+   "popularity": 83082
   },
   {
    "name": "Mount Etna",
@@ -85,7 +85,7 @@
     "Etna"
    ],
    "wiki": "Mount Etna",
-   "popularity": 53453
+   "popularity": 52799
   },
   {
    "name": "Krakatoa",
@@ -97,7 +97,7 @@
    "name": "Mauna Kea",
    "aliases": [],
    "wiki": "Mauna Kea",
-   "popularity": 51861
+   "popularity": 51138
   },
   {
    "name": "Mauna Loa",
@@ -119,7 +119,7 @@
     "Haleakala"
    ],
    "wiki": "Haleakalā",
-   "popularity": 10152
+   "popularity": 10291
   },
   {
    "name": "Diamond Head",
@@ -127,21 +127,20 @@
     "Le'ahi",
     "Leahi"
    ],
-   "wiki": "Diamond Head",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": "Diamond Head, Hawaii",
+   "popularity": 10568
   },
   {
    "name": "Mount Olympus",
    "aliases": [],
    "wiki": "Mount Olympus",
-   "popularity": 54996
+   "popularity": 54026
   },
   {
    "name": "Mount Sinai",
    "aliases": [],
    "wiki": "Mount Sinai",
-   "popularity": 49494
+   "popularity": 50303
   },
   {
    "name": "Table Mountain",
@@ -155,13 +154,13 @@
     "Sugarloaf"
    ],
    "wiki": "Sugarloaf Mountain",
-   "popularity": 10747
+   "popularity": 10592
   },
   {
    "name": "Aconcagua",
    "aliases": [],
    "wiki": "Aconcagua",
-   "popularity": 57889
+   "popularity": 58771
   },
   {
    "name": "Mount Elbrus",
@@ -177,7 +176,7 @@
     "Kosciuszko"
    ],
    "wiki": "Mount Kosciuszko",
-   "popularity": 29633
+   "popularity": 29175
   },
   {
    "name": "Vinson Massif",
@@ -189,13 +188,13 @@
    "name": "Mount Whitney",
    "aliases": [],
    "wiki": "Mount Whitney",
-   "popularity": 54136
+   "popularity": 53139
   },
   {
    "name": "Pikes Peak",
    "aliases": [],
    "wiki": "Pikes Peak",
-   "popularity": 28439
+   "popularity": 28113
   },
   {
    "name": "Half Dome",
@@ -225,13 +224,13 @@
    "name": "Eiger",
    "aliases": [],
    "wiki": "Eiger",
-   "popularity": 20269
+   "popularity": 19955
   },
   {
    "name": "Kangchenjunga",
    "aliases": [],
    "wiki": "Kangchenjunga",
-   "popularity": 69178
+   "popularity": 68453
   },
   {
    "name": "Lhotse",
@@ -249,7 +248,7 @@
    "name": "Annapurna",
    "aliases": [],
    "wiki": "Annapurna",
-   "popularity": 47032
+   "popularity": 46338
   },
   {
    "name": "Nanga Parbat",
@@ -281,7 +280,7 @@
    "name": "Chimborazo",
    "aliases": [],
    "wiki": "Chimborazo",
-   "popularity": 24964
+   "popularity": 24692
   },
   {
    "name": "Mount Pinatubo",
@@ -289,7 +288,7 @@
     "Pinatubo"
    ],
    "wiki": "Mount Pinatubo",
-   "popularity": 25402
+   "popularity": 25035
   },
   {
    "name": "Mount Mayon",
@@ -311,13 +310,13 @@
    "name": "Mount Hood",
    "aliases": [],
    "wiki": "Mount Hood",
-   "popularity": 28771
+   "popularity": 28423
   },
   {
    "name": "Mount Shasta",
    "aliases": [],
    "wiki": "Mount Shasta",
-   "popularity": 29076
+   "popularity": 28690
   },
   {
    "name": "Mount Tambora",
@@ -325,7 +324,7 @@
     "Tambora"
    ],
    "wiki": "Mount Tambora",
-   "popularity": 23809
+   "popularity": 23488
   },
   {
    "name": "Uluru",
@@ -333,13 +332,13 @@
     "Ayers Rock"
    ],
    "wiki": "Uluru",
-   "popularity": 72770
+   "popularity": 73988
   },
   {
    "name": "Mount Doom",
    "aliases": [],
    "wiki": "Mordor",
-   "popularity": 26295
+   "popularity": 25811
   },
   {
    "name": "Mount Sinabung",
@@ -351,7 +350,7 @@
    "name": "Stromboli",
    "aliases": [],
    "wiki": "Stromboli",
-   "popularity": 19521
+   "popularity": 19206
   },
   {
    "name": "Yellowstone Caldera",
@@ -359,7 +358,7 @@
     "Yellowstone supervolcano"
    ],
    "wiki": "Yellowstone Caldera",
-   "popularity": 35472
+   "popularity": 35060
   }
  ]
 }

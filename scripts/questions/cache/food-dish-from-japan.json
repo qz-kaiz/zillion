@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-japan",
- "fetchedAt": "2026-12-06T10:02:51.618Z",
+ "fetchedAt": "2026-12-06T10:09:42.829Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -25,7 +25,7 @@
    "name": "Sashimi",
    "aliases": [],
    "wiki": "Sashimi",
-   "popularity": 23076
+   "popularity": 23426
   },
   {
    "name": "Udon",
@@ -67,7 +67,7 @@
     "rice ball"
    ],
    "wiki": "Onigiri",
-   "popularity": 28852
+   "popularity": 29269
   },
   {
    "name": "Takoyaki",
@@ -79,7 +79,7 @@
    "name": "Okonomiyaki",
    "aliases": [],
    "wiki": "Okonomiyaki",
-   "popularity": 45872
+   "popularity": 46828
   },
   {
    "name": "Yakitori",
@@ -147,13 +147,13 @@
     "shabu shabu"
    ],
    "wiki": "Shabu-shabu",
-   "popularity": 15494
+   "popularity": 15729
   },
   {
    "name": "Sukiyaki",
    "aliases": [],
    "wiki": "Sukiyaki",
-   "popularity": 19324
+   "popularity": 19628
   },
   {
    "name": "Unagi",
@@ -161,7 +161,7 @@
     "eel"
    ],
    "wiki": "Unagi",
-   "popularity": 11312
+   "popularity": 11109
   },
   {
    "name": "Yakisoba",
@@ -175,7 +175,7 @@
     "nattō"
    ],
    "wiki": "Natto",
-   "popularity": 31578
+   "popularity": 32033
   },
   {
    "name": "Karaage",
@@ -193,25 +193,25 @@
    "name": "Tamagoyaki",
    "aliases": [],
    "wiki": "Tamagoyaki",
-   "popularity": 9611
+   "popularity": 9789
   },
   {
    "name": "Dango",
    "aliases": [],
    "wiki": "Dango",
-   "popularity": 19129
+   "popularity": 19438
   },
   {
    "name": "Taiyaki",
    "aliases": [],
    "wiki": "Taiyaki",
-   "popularity": 23397
+   "popularity": 23722
   },
   {
    "name": "Dorayaki",
    "aliases": [],
    "wiki": "Dorayaki",
-   "popularity": 9270
+   "popularity": 9414
   },
   {
    "name": "Bento",
@@ -235,7 +235,7 @@
    "name": "Chawanmushi",
    "aliases": [],
    "wiki": "Chawanmushi",
-   "popularity": 11303
+   "popularity": 11193
   },
   {
    "name": "Oden",
@@ -255,13 +255,13 @@
    "name": "Kaiseki",
    "aliases": [],
    "wiki": "Kaiseki",
-   "popularity": 14396
+   "popularity": 14226
   },
   {
    "name": "Nikujaga",
    "aliases": [],
    "wiki": "Nikujaga",
-   "popularity": 4588
+   "popularity": 4525
   }
  ]
 }

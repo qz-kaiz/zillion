@@ -1,13 +1,13 @@
 {
  "id": "science-planet-or-moon",
- "fetchedAt": "2026-12-06T10:04:47.200Z",
+ "fetchedAt": "2026-12-06T10:11:21.710Z",
  "popularity": "pageviews",
  "answers": [
   {
    "name": "Mercury",
    "aliases": [],
    "wiki": "Mercury (planet)",
-   "popularity": 144149
+   "popularity": 142419
   },
   {
    "name": "Venus",
@@ -43,7 +43,7 @@
    "name": "Uranus",
    "aliases": [],
    "wiki": "Uranus",
-   "popularity": 116035
+   "popularity": 114471
   },
   {
    "name": "Neptune",
@@ -82,7 +82,7 @@
    "name": "Io",
    "aliases": [],
    "wiki": "Io (moon)",
-   "popularity": 58927
+   "popularity": 58151
   },
   {
    "name": "Europa",
@@ -106,7 +106,7 @@
    "name": "Titan",
    "aliases": [],
    "wiki": "Titan (moon)",
-   "popularity": 96425
+   "popularity": 95019
   },
   {
    "name": "Enceladus",
@@ -136,7 +136,7 @@
    "name": "Dione",
    "aliases": [],
    "wiki": "Dione (moon)",
-   "popularity": 7095
+   "popularity": 7243
   },
   {
    "name": "Tethys",
@@ -184,7 +184,7 @@
    "name": "Triton",
    "aliases": [],
    "wiki": "Triton (moon)",
-   "popularity": 38316
+   "popularity": 37787
   },
   {
    "name": "Nereid",
@@ -202,7 +202,7 @@
    "name": "Ceres",
    "aliases": [],
    "wiki": "Ceres (dwarf planet)",
-   "popularity": 86473
+   "popularity": 85410
   },
   {
    "name": "Eris",
@@ -214,25 +214,25 @@
    "name": "Makemake",
    "aliases": [],
    "wiki": "Makemake",
-   "popularity": 30030
+   "popularity": 29600
   },
   {
    "name": "Haumea",
    "aliases": [],
    "wiki": "Haumea",
-   "popularity": 33506
+   "popularity": 33025
   },
   {
    "name": "Amalthea",
    "aliases": [],
    "wiki": "Amalthea (moon)",
-   "popularity": 9205
+   "popularity": 9325
   },
   {
    "name": "Proteus",
    "aliases": [],
    "wiki": "Proteus (moon)",
-   "popularity": 4926
+   "popularity": 4826
   },
   {
    "name": "Pandora",

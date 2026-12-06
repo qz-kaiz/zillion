@@ -54,27 +54,12 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
       { class: 'screen start' },
       h(
         'div',
-        { class: 'panel start-card' },
-        h('p', { class: 'eyebrow' }, 'Mission briefing'),
+        { class: 'start-hero' },
         h('h1', { class: 'logo' }, 'ZILLION'),
-        h('p', { class: 'tagline' }, 'Give the answer nobody else thinks of. The rarer it is, the farther you fly.'),
         orbit,
-        h(
-          'div',
-          { class: 'scale' },
-          h('span', {}, 'Common'),
-          h('span', { class: 'scale-line' }),
-          h('span', {}, 'One in a zillion'),
-        ),
-        h(
-          'ul',
-          { class: 'rules' },
-          h('li', {}, '7 questions, 25 seconds each'),
-          h('li', {}, 'Any valid answer launches. Typos are forgiven.'),
-          h('li', {}, 'Common answers reach the Moon. Rare ones reach Pluto.'),
-        ),
-        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Launch mission'),
+        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Launch'),
       ),
+      h('p', { class: 'start-foot' }, '✦ one in a zillion ✦'),
     );
   }
 

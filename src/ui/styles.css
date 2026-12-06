@@ -142,7 +142,18 @@ body::after {
 
 /* ---------- Start ---------- */
 
-.start { justify-content: center; }
+.start { justify-content: center; align-items: center; }
+.start-hero { display: grid; gap: 28px; justify-items: center; width: 100%; max-width: 360px; margin-top: auto; }
+.start-hero .orbit-strip { width: 100%; }
+.start-hero .btn { width: 100%; font-size: 1.3rem; padding: 18px 22px; }
+.start-foot {
+  margin: auto 0 4px;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  opacity: 0.7;
+}
 .start-card { display: flex; flex-direction: column; gap: 14px; padding: 28px 22px; }
 
 .logo {

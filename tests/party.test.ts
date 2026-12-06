@@ -13,6 +13,7 @@ import {
   startParty,
   submitPartyAnswer,
   timeoutTurn,
+  POINTS_GAP,
   turnRemainingMs,
   updateSettings,
   type PartyJudgement,
@@ -270,7 +271,7 @@ describe('points mode', () => {
     expect(s.events.at(-1)).toMatchObject({ type: 'missed', playerId: a });
     expect(currentPlayerId(s)).toBe(b);
     expect(s.promptId).toBe('p1');
-    s = submitPartyAnswer(s, b, ok('x'), 15_100, src).state;
+    s = submitPartyAnswer(s, b, ok('x'), 20_000, src).state;
     expect(currentPlayerId(s)).toBe(c);
     expect(s.round).toBe(1);
   });
@@ -279,16 +280,27 @@ describe('points mode', () => {
     let { s, src } = started(3, pts);
     const [, b] = s.order as [string, string, string];
     let t = 0;
-    for (let i = 0; i < 3; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`r1-${i}`), (t += 10), src).state;
+    for (let i = 0; i < 3; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`r1-${i}`), (t += 5000), src).state;
     expect(s.round).toBe(2);
     expect(s.promptId).toBe('p2');
     expect(currentPlayerId(s)).toBe(b);
   });
 
+  it('pauses between turns, and answers during the pause are not accepted yet', () => {
+    let { s, src } = started(2, pts);
+    const [a, b] = s.order as [string, string];
+    s = submitPartyAnswer(s, a, ok('x'), 1000, src).state;
+    expect(currentPlayerId(s)).toBe(b);
+    expect(s.turnStartedAt).toBe(1000 + POINTS_GAP.answer);
+    expect(submitPartyAnswer(s, b, ok('y'), 1500, src).outcome).toEqual({ kind: 'not-yet' });
+    expect(timeoutTurn(s, 1500 + 15_000, src)).toBe(s);
+    expect(playerById(s, a)!.answers).toEqual([{ canonical: 'x', points: 10 }]);
+  });
+
   it('keeps the turn timer fixed instead of shrinking', () => {
     let { s, src } = started(2, { ...pts, turnSeconds: 12, shrinkPerLap: 2 });
     let t = 0;
-    for (let i = 0; i < 6; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 10), src).state;
+    for (let i = 0; i < 6; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 5000), src).state;
     expect(s.turnMs).toBe(12_000);
   });
 
@@ -299,7 +311,7 @@ describe('points mode', () => {
     for (let r = 0; r < 5; r++) {
       for (let i = 0; i < 2; i++) {
         const who = currentPlayerId(s)!;
-        s = submitPartyAnswer(s, who, ok(`r${r}-${i}`, who === b ? 100 : 20), (t += 10), src).state;
+        s = submitPartyAnswer(s, who, ok(`r${r}-${i}`, who === b ? 100 : 20), (t += 5000), src).state;
       }
     }
     expect(s.phase).toBe('finished');

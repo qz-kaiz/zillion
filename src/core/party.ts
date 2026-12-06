@@ -78,6 +78,8 @@ export interface PartyPlayer {
   /** Turn when eliminated (for final placing). */
   outAt: number | null;
   rarest: { raw: string; canonical: string; points: number } | null;
+  /** Every good answer this game, in order (for planets on the results screen). */
+  answers: { canonical: string; points: number }[];
 }
 
 export interface SaidAnswer {
@@ -187,6 +189,7 @@ function newPlayer(id: PlayerId, name: string, color: number, spectator: boolean
     spectator,
     outAt: null,
     rarest: null,
+    answers: [],
   };
 }
 
@@ -287,6 +290,7 @@ export function startParty(state: PartyState, now: number, prompts: PromptSource
           eliminated: false,
           outAt: null,
           rarest: null,
+          answers: [],
         },
   );
   const order = shuffled(
@@ -364,6 +368,7 @@ export type AnswerOutcome =
   | { kind: 'invalid' }
   | { kind: 'repeat'; by: PlayerId }
   | { kind: 'not-your-turn' }
+  | { kind: 'not-yet' }
   | { kind: 'too-late' };
 
 export function submitPartyAnswer(
@@ -374,6 +379,7 @@ export function submitPartyAnswer(
   prompts: PromptSource,
 ): { state: PartyState; outcome: AnswerOutcome } {
   if (currentPlayerId(state) !== playerId) return { state, outcome: { kind: 'not-your-turn' } };
+  if (now < state.turnStartedAt) return { state, outcome: { kind: 'not-yet' } };
   if (turnRemainingMs(state, now) <= 0) return { state, outcome: { kind: 'too-late' } };
   if (!judged.answerId) return { state, outcome: { kind: 'invalid' } };
   const dupe = state.said.find((a) => a.answerId === judged.answerId);
@@ -390,6 +396,7 @@ export function submitPartyAnswer(
   s = updatePlayer(s, playerId, (p) => ({
     ...p,
     score: p.score + judged.points,
+    answers: [...(p.answers ?? []), { canonical: judged.canonical, points: judged.points }],
     rarest:
       !p.rarest || judged.points > p.rarest.points
         ? { raw: judged.raw, canonical: judged.canonical, points: judged.points }
@@ -407,7 +414,7 @@ export function submitPartyAnswer(
     if (hearts > p.hearts) s = emit(s, { type: 'heart-gained', playerId, hearts });
   }
 
-  if (s.settings.mode === 'points') return { state: endPointsTurn(s, now, prompts), outcome: { kind: 'ok' } };
+  if (s.settings.mode === 'points') return { state: endPointsTurn(s, now, prompts, 'answer'), outcome: { kind: 'ok' } };
 
   // Prompt used up: everyone keeps their hearts, fresh prompt.
   const { index, wrapped } = nextActiveIndex(s, s.turn);
@@ -449,7 +456,7 @@ export function timeoutTurn(state: PartyState, now: number, prompts: PromptSourc
   if (turnRemainingMs(state, now) > 0) return state;
   if (state.settings.mode === 'points') {
     const s = emit({ ...state, turnsTaken: state.turnsTaken + 1 }, { type: 'missed', playerId: id });
-    return endPointsTurn(s, now, prompts);
+    return endPointsTurn(s, now, prompts, 'miss');
   }
   return loseHeart(state, id, now, prompts);
 }
@@ -459,22 +466,27 @@ export function timeoutTurn(state: PartyState, now: number, prompts: PromptSourc
  * round's prompt; the next round brings a new prompt and the first turn
  * moves one seat along. After the last round the top score wins.
  */
-function endPointsTurn(s: PartyState, now: number, prompts: PromptSource): PartyState {
+function endPointsTurn(s: PartyState, now: number, prompts: PromptSource, how: 'answer' | 'miss'): PartyState {
   const active = activePlayers(s).length;
   const left = Math.min(s.roundTurnsLeft, active) - 1;
   if (active <= 1) return finish(s);
+  // A breather between turns for the celebration and the hand-off.
+  const gap = how === 'answer' ? POINTS_GAP.answer : POINTS_GAP.miss;
   if (left <= 0) {
     if (s.round >= s.settings.rounds) return finish(s);
     const round = s.round + 1;
     const start = firstActiveFrom(s, (round - 1) % s.order.length);
-    return newPrompt({ ...s, round, roundTurnsLeft: active }, now, prompts, start);
+    return newPrompt({ ...s, round, roundTurnsLeft: active }, now + Math.max(gap, POINTS_GAP.round), prompts, start);
   }
   const { index } = nextActiveIndex(s, s.turn);
   s = { ...s, roundTurnsLeft: left };
   // Every answer on this prompt is taken: fresh prompt, same round.
-  if (s.said.length >= s.promptAnswerCount) return newPrompt(s, now, prompts, index);
-  return { ...s, turn: index, turnStartedAt: now, turnMs: turnMsFor(s.settings, 0) };
+  if (s.said.length >= s.promptAnswerCount) return newPrompt(s, now + gap, prompts, index);
+  return { ...s, turn: index, turnStartedAt: now + gap, turnMs: turnMsFor(s.settings, 0) };
 }
+
+/** Points mode: pause (ms) before the next turn starts. */
+export const POINTS_GAP = { answer: 2800, miss: 2000, round: 3600 };
 
 function firstActiveFrom(s: PartyState, i: number): number {
   const p = playerById(s, s.order[i]!);

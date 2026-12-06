@@ -1,0 +1,413 @@
+{
+ "id": "science-unit-of-measurement",
+ "fetchedAt": "2026-12-06T10:11:33.939Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Meter",
+   "aliases": [
+    "metre",
+    "meters",
+    "metres"
+   ],
+   "wiki": "Metre",
+   "popularity": 35075
+  },
+  {
+   "name": "Centimeter",
+   "aliases": [
+    "centimetre",
+    "cm"
+   ],
+   "wiki": "Centimetre",
+   "popularity": 9193
+  },
+  {
+   "name": "Millimeter",
+   "aliases": [
+    "millimetre",
+    "mm"
+   ],
+   "wiki": "Millimetre",
+   "popularity": 53928
+  },
+  {
+   "name": "Kilometer",
+   "aliases": [
+    "kilometre",
+    "km"
+   ],
+   "wiki": "Kilometre",
+   "popularity": 21910
+  },
+  {
+   "name": "Inch",
+   "aliases": [
+    "inches"
+   ],
+   "wiki": "Inch",
+   "popularity": 25786
+  },
+  {
+   "name": "Foot",
+   "aliases": [
+    "feet",
+    "ft"
+   ],
+   "wiki": "Foot (unit)",
+   "popularity": 18925
+  },
+  {
+   "name": "Yard",
+   "aliases": [
+    "yards"
+   ],
+   "wiki": "Yard",
+   "popularity": 9949
+  },
+  {
+   "name": "Mile",
+   "aliases": [
+    "miles"
+   ],
+   "wiki": "Mile",
+   "popularity": 24046
+  },
+  {
+   "name": "Gram",
+   "aliases": [
+    "grams",
+    "g"
+   ],
+   "wiki": "Gram",
+   "popularity": 10968
+  },
+  {
+   "name": "Kilogram",
+   "aliases": [
+    "kilograms",
+    "kg",
+    "kilo"
+   ],
+   "wiki": "Kilogram",
+   "popularity": 29992
+  },
+  {
+   "name": "Pound",
+   "aliases": [
+    "pounds",
+    "lb",
+    "lbs"
+   ],
+   "wiki": "Pound (mass)",
+   "popularity": 27809
+  },
+  {
+   "name": "Ounce",
+   "aliases": [
+    "ounces",
+    "oz"
+   ],
+   "wiki": "Ounce",
+   "popularity": 10560
+  },
+  {
+   "name": "Ton",
+   "aliases": [
+    "tons",
+    "tonne",
+    "tonnes"
+   ],
+   "wiki": "Ton",
+   "popularity": 11882
+  },
+  {
+   "name": "Liter",
+   "aliases": [
+    "litre",
+    "liters",
+    "litres"
+   ],
+   "wiki": "Litre",
+   "popularity": 16112
+  },
+  {
+   "name": "Milliliter",
+   "aliases": [
+    "millilitre",
+    "ml"
+   ],
+   "wiki": "Litre",
+   "popularity": 16112
+  },
+  {
+   "name": "Gallon",
+   "aliases": [
+    "gallons"
+   ],
+   "wiki": "Gallon",
+   "popularity": 15041
+  },
+  {
+   "name": "Quart",
+   "aliases": [
+    "quarts"
+   ],
+   "wiki": "Quart",
+   "popularity": 8820
+  },
+  {
+   "name": "Pint",
+   "aliases": [
+    "pints"
+   ],
+   "wiki": "Pint",
+   "popularity": 20667
+  },
+  {
+   "name": "Cup",
+   "aliases": [
+    "cups"
+   ],
+   "wiki": "Cup (unit)",
+   "popularity": 12921
+  },
+  {
+   "name": "Teaspoon",
+   "aliases": [
+    "tsp"
+   ],
+   "wiki": "Teaspoon",
+   "popularity": 11252
+  },
+  {
+   "name": "Tablespoon",
+   "aliases": [
+    "tbsp"
+   ],
+   "wiki": "Tablespoon",
+   "popularity": 23226
+  },
+  {
+   "name": "Second",
+   "aliases": [
+    "seconds"
+   ],
+   "wiki": "Second",
+   "popularity": 31610
+  },
+  {
+   "name": "Minute",
+   "aliases": [
+    "minutes"
+   ],
+   "wiki": "Minute",
+   "popularity": 5428
+  },
+  {
+   "name": "Hour",
+   "aliases": [
+    "hours"
+   ],
+   "wiki": "Hour",
+   "popularity": 8761
+  },
+  {
+   "name": "Day",
+   "aliases": [
+    "days"
+   ],
+   "wiki": "Day",
+   "popularity": 20345
+  },
+  {
+   "name": "Week",
+   "aliases": [
+    "weeks"
+   ],
+   "wiki": "Week",
+   "popularity": 41250
+  },
+  {
+   "name": "Year",
+   "aliases": [
+    "years"
+   ],
+   "wiki": "Year",
+   "popularity": 34922
+  },
+  {
+   "name": "Light-year",
+   "aliases": [
+    "light year",
+    "lightyear"
+   ],
+   "wiki": "Light-year",
+   "popularity": 54965
+  },
+  {
+   "name": "Celsius",
+   "aliases": [
+    "degrees Celsius"
+   ],
+   "wiki": "Celsius",
+   "popularity": 50115
+  },
+  {
+   "name": "Fahrenheit",
+   "aliases": [
+    "degrees Fahrenheit"
+   ],
+   "wiki": "Fahrenheit",
+   "popularity": 52464
+  },
+  {
+   "name": "Kelvin",
+   "aliases": [],
+   "wiki": "Kelvin",
+   "popularity": 43913
+  },
+  {
+   "name": "Volt",
+   "aliases": [
+    "volts"
+   ],
+   "wiki": "Volt",
+   "popularity": 20505
+  },
+  {
+   "name": "Watt",
+   "aliases": [
+    "watts"
+   ],
+   "wiki": "Watt",
+   "popularity": 35672
+  },
+  {
+   "name": "Amp",
+   "aliases": [
+    "ampere",
+    "amps"
+   ],
+   "wiki": "Ampere",
+   "popularity": 27992
+  },
+  {
+   "name": "Ohm",
+   "aliases": [
+    "ohms"
+   ],
+   "wiki": "Ohm",
+   "popularity": 31884
+  },
+  {
+   "name": "Joule",
+   "aliases": [
+    "joules"
+   ],
+   "wiki": "Joule",
+   "popularity": 49440
+  },
+  {
+   "name": "Newton",
+   "aliases": [
+    "newtons"
+   ],
+   "wiki": "Newton (unit)",
+   "popularity": 35405
+  },
+  {
+   "name": "Calorie",
+   "aliases": [
+    "calories"
+   ],
+   "wiki": "Calorie",
+   "popularity": 33845
+  },
+  {
+   "name": "Hertz",
+   "aliases": [],
+   "wiki": "Hertz",
+   "popularity": 32185
+  },
+  {
+   "name": "Pascal",
+   "aliases": [
+    "pascals"
+   ],
+   "wiki": "Pascal (unit)",
+   "popularity": 34835
+  },
+  {
+   "name": "Mole",
+   "aliases": [
+    "moles"
+   ],
+   "wiki": "Mole (unit)",
+   "popularity": 36292
+  },
+  {
+   "name": "Decibel",
+   "aliases": [
+    "decibels",
+    "dB"
+   ],
+   "wiki": "Decibel",
+   "popularity": 39431
+  },
+  {
+   "name": "Acre",
+   "aliases": [
+    "acres"
+   ],
+   "wiki": "Acre",
+   "popularity": 36747
+  },
+  {
+   "name": "Hectare",
+   "aliases": [
+    "hectares"
+   ],
+   "wiki": "Hectare",
+   "popularity": 25668
+  },
+  {
+   "name": "Knot",
+   "aliases": [
+    "knots"
+   ],
+   "wiki": "Knot (unit)",
+   "popularity": 25176
+  },
+  {
+   "name": "Horsepower",
+   "aliases": [],
+   "wiki": "Horsepower",
+   "popularity": 44085
+  },
+  {
+   "name": "Byte",
+   "aliases": [
+    "bytes"
+   ],
+   "wiki": "Byte",
+   "popularity": 27750
+  },
+  {
+   "name": "Bit",
+   "aliases": [
+    "bits"
+   ],
+   "wiki": "Bit",
+   "popularity": 19571
+  },
+  {
+   "name": "Nautical mile",
+   "aliases": [
+    "nautical miles"
+   ],
+   "wiki": "Nautical mile",
+   "popularity": 28781
+  }
+ ]
+}

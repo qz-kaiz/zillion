@@ -1,0 +1,197 @@
+{
+ "id": "entertainment-song-by-bruno-mars",
+ "fetchedAt": "2026-12-06T10:09:57.270Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Uptown Funk",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Just the Way You Are",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "24K Magic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Grenade",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Locked Out of Heaven",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "When I Was Your Man",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Treasure",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "That's What I Like",
+   "aliases": [
+    "Thats What I Like"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Marry You",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "The Lazy Song",
+   "aliases": [
+    "Lazy Song"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Die with a Smile",
+   "aliases": [
+    "Die With A Smile"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "APT.",
+   "aliases": [
+    "APT"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Leave the Door Open",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Finesse",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Versace on the Floor",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Talking to the Moon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "It Will Rain",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Count on Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Runaway Baby",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Young Girls",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Chunky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Calling All My Lovelies",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Smokin Out the Window",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Skate",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nothin' on You",
+   "aliases": [
+    "Nothin on You"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Billionaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Liquor Store Blues",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Moonshine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Too Good to Say Goodbye",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  }
+ ]
+}

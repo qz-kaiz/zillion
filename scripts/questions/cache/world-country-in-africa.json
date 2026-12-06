@@ -1,0 +1,353 @@
+{
+ "id": "world-country-in-africa",
+ "fetchedAt": "2026-12-06T10:10:12.514Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Algeria",
+   "aliases": [],
+   "wiki": "Algeria",
+   "popularity": 237838
+  },
+  {
+   "name": "Angola",
+   "aliases": [],
+   "wiki": "Angola",
+   "popularity": 152539
+  },
+  {
+   "name": "Benin",
+   "aliases": [],
+   "wiki": "Benin",
+   "popularity": 145563
+  },
+  {
+   "name": "Botswana",
+   "aliases": [],
+   "wiki": "Botswana",
+   "popularity": 134906
+  },
+  {
+   "name": "Burkina Faso",
+   "aliases": [],
+   "wiki": "Burkina Faso",
+   "popularity": 253391
+  },
+  {
+   "name": "Burundi",
+   "aliases": [],
+   "wiki": "Burundi",
+   "popularity": 117325
+  },
+  {
+   "name": "Cabo Verde",
+   "aliases": [
+    "Cape Verde"
+   ],
+   "wiki": "Cape Verde",
+   "popularity": 215380
+  },
+  {
+   "name": "Cameroon",
+   "aliases": [],
+   "wiki": "Cameroon",
+   "popularity": 140774
+  },
+  {
+   "name": "Central African Republic",
+   "aliases": [
+    "CAR"
+   ],
+   "wiki": "Central African Republic",
+   "popularity": 123397
+  },
+  {
+   "name": "Chad",
+   "aliases": [],
+   "wiki": "Chad",
+   "popularity": 118923
+  },
+  {
+   "name": "Comoros",
+   "aliases": [],
+   "wiki": "Comoros",
+   "popularity": 108245
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "aliases": [
+    "DRC",
+    "DR Congo",
+    "Congo-Kinshasa",
+    "Zaire"
+   ],
+   "wiki": "Democratic Republic of the Congo",
+   "popularity": 276153
+  },
+  {
+   "name": "Republic of the Congo",
+   "aliases": [
+    "Congo",
+    "Congo-Brazzaville"
+   ],
+   "wiki": "Republic of the Congo",
+   "popularity": 93724
+  },
+  {
+   "name": "Djibouti",
+   "aliases": [],
+   "wiki": "Djibouti",
+   "popularity": 147129
+  },
+  {
+   "name": "Egypt",
+   "aliases": [],
+   "wiki": "Egypt",
+   "popularity": 387343
+  },
+  {
+   "name": "Equatorial Guinea",
+   "aliases": [],
+   "wiki": "Equatorial Guinea",
+   "popularity": 152557
+  },
+  {
+   "name": "Eritrea",
+   "aliases": [],
+   "wiki": "Eritrea",
+   "popularity": 257706
+  },
+  {
+   "name": "Eswatini",
+   "aliases": [
+    "Swaziland"
+   ],
+   "wiki": "Eswatini",
+   "popularity": 221504
+  },
+  {
+   "name": "Ethiopia",
+   "aliases": [],
+   "wiki": "Ethiopia",
+   "popularity": 292554
+  },
+  {
+   "name": "Gabon",
+   "aliases": [],
+   "wiki": "Gabon",
+   "popularity": 99160
+  },
+  {
+   "name": "Gambia",
+   "aliases": [
+    "The Gambia"
+   ],
+   "wiki": "The Gambia",
+   "popularity": 131064
+  },
+  {
+   "name": "Ghana",
+   "aliases": [],
+   "wiki": "Ghana",
+   "popularity": 201621
+  },
+  {
+   "name": "Guinea",
+   "aliases": [],
+   "wiki": "Guinea",
+   "popularity": 105559
+  },
+  {
+   "name": "Guinea-Bissau",
+   "aliases": [],
+   "wiki": "Guinea-Bissau",
+   "popularity": 82530
+  },
+  {
+   "name": "Ivory Coast",
+   "aliases": [
+    "Cote d'Ivoire"
+   ],
+   "wiki": "Ivory Coast",
+   "popularity": 135377
+  },
+  {
+   "name": "Kenya",
+   "aliases": [],
+   "wiki": "Kenya",
+   "popularity": 181469
+  },
+  {
+   "name": "Lesotho",
+   "aliases": [],
+   "wiki": "Lesotho",
+   "popularity": 121249
+  },
+  {
+   "name": "Liberia",
+   "aliases": [],
+   "wiki": "Liberia",
+   "popularity": 196927
+  },
+  {
+   "name": "Libya",
+   "aliases": [],
+   "wiki": "Libya",
+   "popularity": 199378
+  },
+  {
+   "name": "Madagascar",
+   "aliases": [],
+   "wiki": "Madagascar",
+   "popularity": 207400
+  },
+  {
+   "name": "Malawi",
+   "aliases": [],
+   "wiki": "Malawi",
+   "popularity": 102936
+  },
+  {
+   "name": "Mali",
+   "aliases": [],
+   "wiki": "Mali",
+   "popularity": 130093
+  },
+  {
+   "name": "Mauritania",
+   "aliases": [],
+   "wiki": "Mauritania",
+   "popularity": 180402
+  },
+  {
+   "name": "Mauritius",
+   "aliases": [],
+   "wiki": "Mauritius",
+   "popularity": 356250
+  },
+  {
+   "name": "Morocco",
+   "aliases": [],
+   "wiki": "Morocco",
+   "popularity": 279823
+  },
+  {
+   "name": "Mozambique",
+   "aliases": [],
+   "wiki": "Mozambique",
+   "popularity": 149701
+  },
+  {
+   "name": "Namibia",
+   "aliases": [],
+   "wiki": "Namibia",
+   "popularity": 181318
+  },
+  {
+   "name": "Niger",
+   "aliases": [],
+   "wiki": "Niger",
+   "popularity": 122725
+  },
+  {
+   "name": "Nigeria",
+   "aliases": [],
+   "wiki": "Nigeria",
+   "popularity": 294531
+  },
+  {
+   "name": "Rwanda",
+   "aliases": [],
+   "wiki": "Rwanda",
+   "popularity": 230544
+  },
+  {
+   "name": "Sao Tome and Principe",
+   "aliases": [
+    "Sao Tome"
+   ],
+   "wiki": "São Tomé and Príncipe",
+   "popularity": 90248
+  },
+  {
+   "name": "Senegal",
+   "aliases": [],
+   "wiki": "Senegal",
+   "popularity": 150282
+  },
+  {
+   "name": "Seychelles",
+   "aliases": [],
+   "wiki": "Seychelles",
+   "popularity": 209277
+  },
+  {
+   "name": "Sierra Leone",
+   "aliases": [],
+   "wiki": "Sierra Leone",
+   "popularity": 141283
+  },
+  {
+   "name": "Somalia",
+   "aliases": [],
+   "wiki": "Somalia",
+   "popularity": 231227
+  },
+  {
+   "name": "South Africa",
+   "aliases": [
+    "RSA"
+   ],
+   "wiki": "South Africa",
+   "popularity": 390699
+  },
+  {
+   "name": "South Sudan",
+   "aliases": [],
+   "wiki": "South Sudan",
+   "popularity": 150801
+  },
+  {
+   "name": "Sudan",
+   "aliases": [],
+   "wiki": "Sudan",
+   "popularity": 183125
+  },
+  {
+   "name": "Tanzania",
+   "aliases": [],
+   "wiki": "Tanzania",
+   "popularity": 225185
+  },
+  {
+   "name": "Togo",
+   "aliases": [],
+   "wiki": "Togo",
+   "popularity": 88678
+  },
+  {
+   "name": "Tunisia",
+   "aliases": [],
+   "wiki": "Tunisia",
+   "popularity": 167812
+  },
+  {
+   "name": "Uganda",
+   "aliases": [],
+   "wiki": "Uganda",
+   "popularity": 173453
+  },
+  {
+   "name": "Zambia",
+   "aliases": [],
+   "wiki": "Zambia",
+   "popularity": 113645
+  },
+  {
+   "name": "Zimbabwe",
+   "aliases": [],
+   "wiki": "Zimbabwe",
+   "popularity": 205374
+  }
+ ]
+}

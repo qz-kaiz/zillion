@@ -1,0 +1,328 @@
+{
+ "id": "science-dinosaur",
+ "fetchedAt": "2026-12-06T10:11:32.369Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Tyrannosaurus",
+   "aliases": [
+    "T. rex",
+    "T rex",
+    "Trex",
+    "Tyrannosaurus rex"
+   ],
+   "wiki": "Tyrannosaurus",
+   "popularity": 140994
+  },
+  {
+   "name": "Triceratops",
+   "aliases": [],
+   "wiki": "Triceratops",
+   "popularity": 52931
+  },
+  {
+   "name": "Velociraptor",
+   "aliases": [
+    "raptor"
+   ],
+   "wiki": "Velociraptor",
+   "popularity": 54408
+  },
+  {
+   "name": "Stegosaurus",
+   "aliases": [],
+   "wiki": "Stegosaurus",
+   "popularity": 54340
+  },
+  {
+   "name": "Brachiosaurus",
+   "aliases": [],
+   "wiki": "Brachiosaurus",
+   "popularity": 36616
+  },
+  {
+   "name": "Spinosaurus",
+   "aliases": [],
+   "wiki": "Spinosaurus",
+   "popularity": 70466
+  },
+  {
+   "name": "Ankylosaurus",
+   "aliases": [],
+   "wiki": "Ankylosaurus",
+   "popularity": 39738
+  },
+  {
+   "name": "Diplodocus",
+   "aliases": [],
+   "wiki": "Diplodocus",
+   "popularity": 27478
+  },
+  {
+   "name": "Brontosaurus",
+   "aliases": [],
+   "wiki": "Brontosaurus",
+   "popularity": 30310
+  },
+  {
+   "name": "Allosaurus",
+   "aliases": [],
+   "wiki": "Allosaurus",
+   "popularity": 64225
+  },
+  {
+   "name": "Parasaurolophus",
+   "aliases": [],
+   "wiki": "Parasaurolophus",
+   "popularity": 30884
+  },
+  {
+   "name": "Pachycephalosaurus",
+   "aliases": [],
+   "wiki": "Pachycephalosaurus",
+   "popularity": 26743
+  },
+  {
+   "name": "Iguanodon",
+   "aliases": [],
+   "wiki": "Iguanodon",
+   "popularity": 21624
+  },
+  {
+   "name": "Apatosaurus",
+   "aliases": [],
+   "wiki": "Apatosaurus",
+   "popularity": 19421
+  },
+  {
+   "name": "Giganotosaurus",
+   "aliases": [],
+   "wiki": "Giganotosaurus",
+   "popularity": 37809
+  },
+  {
+   "name": "Carnotaurus",
+   "aliases": [],
+   "wiki": "Carnotaurus",
+   "popularity": 31801
+  },
+  {
+   "name": "Dilophosaurus",
+   "aliases": [],
+   "wiki": "Dilophosaurus",
+   "popularity": 32070
+  },
+  {
+   "name": "Gallimimus",
+   "aliases": [],
+   "wiki": "Gallimimus",
+   "popularity": 9096
+  },
+  {
+   "name": "Compsognathus",
+   "aliases": [],
+   "wiki": "Compsognathus",
+   "popularity": 17110
+  },
+  {
+   "name": "Utahraptor",
+   "aliases": [],
+   "wiki": "Utahraptor",
+   "popularity": 29932
+  },
+  {
+   "name": "Deinonychus",
+   "aliases": [],
+   "wiki": "Deinonychus",
+   "popularity": 29956
+  },
+  {
+   "name": "Archaeopteryx",
+   "aliases": [],
+   "wiki": "Archaeopteryx",
+   "popularity": 48641
+  },
+  {
+   "name": "Argentinosaurus",
+   "aliases": [],
+   "wiki": "Argentinosaurus",
+   "popularity": 31578
+  },
+  {
+   "name": "Therizinosaurus",
+   "aliases": [],
+   "wiki": "Therizinosaurus",
+   "popularity": 35722
+  },
+  {
+   "name": "Baryonyx",
+   "aliases": [],
+   "wiki": "Baryonyx",
+   "popularity": 18281
+  },
+  {
+   "name": "Oviraptor",
+   "aliases": [],
+   "wiki": "Oviraptor",
+   "popularity": 9126
+  },
+  {
+   "name": "Maiasaura",
+   "aliases": [],
+   "wiki": "Maiasaura",
+   "popularity": 9951
+  },
+  {
+   "name": "Edmontosaurus",
+   "aliases": [],
+   "wiki": "Edmontosaurus",
+   "popularity": 13154
+  },
+  {
+   "name": "Megalosaurus",
+   "aliases": [],
+   "wiki": "Megalosaurus",
+   "popularity": 24800
+  },
+  {
+   "name": "Mosasaurus",
+   "aliases": [],
+   "wiki": "Mosasaurus",
+   "popularity": 39662
+  },
+  {
+   "name": "Pteranodon",
+   "aliases": [],
+   "wiki": "Pteranodon",
+   "popularity": 29963
+  },
+  {
+   "name": "Plesiosaurus",
+   "aliases": [],
+   "wiki": "Plesiosaurus",
+   "popularity": 12424
+  },
+  {
+   "name": "Quetzalcoatlus",
+   "aliases": [],
+   "wiki": "Quetzalcoatlus",
+   "popularity": 60367
+  },
+  {
+   "name": "Coelophysis",
+   "aliases": [],
+   "wiki": "Coelophysis",
+   "popularity": 43593
+  },
+  {
+   "name": "Corythosaurus",
+   "aliases": [],
+   "wiki": "Corythosaurus",
+   "popularity": 5728
+  },
+  {
+   "name": "Styracosaurus",
+   "aliases": [],
+   "wiki": "Styracosaurus",
+   "popularity": 12475
+  },
+  {
+   "name": "Protoceratops",
+   "aliases": [],
+   "wiki": "Protoceratops",
+   "popularity": 10355
+  },
+  {
+   "name": "Microraptor",
+   "aliases": [],
+   "wiki": "Microraptor",
+   "popularity": 14565
+  },
+  {
+   "name": "Troodon",
+   "aliases": [],
+   "wiki": "Troodon",
+   "popularity": 13147
+  },
+  {
+   "name": "Albertosaurus",
+   "aliases": [],
+   "wiki": "Albertosaurus",
+   "popularity": 15043
+  },
+  {
+   "name": "Ceratosaurus",
+   "aliases": [],
+   "wiki": "Ceratosaurus",
+   "popularity": 16723
+  },
+  {
+   "name": "Kentrosaurus",
+   "aliases": [],
+   "wiki": "Kentrosaurus",
+   "popularity": 7429
+  },
+  {
+   "name": "Amargasaurus",
+   "aliases": [],
+   "wiki": "Amargasaurus",
+   "popularity": 8444
+  },
+  {
+   "name": "Sauropelta",
+   "aliases": [],
+   "wiki": "Sauropelta",
+   "popularity": 2528
+  },
+  {
+   "name": "Dreadnoughtus",
+   "aliases": [],
+   "wiki": "Dreadnoughtus",
+   "popularity": 12469
+  },
+  {
+   "name": "Mamenchisaurus",
+   "aliases": [],
+   "wiki": "Mamenchisaurus",
+   "popularity": 6807
+  },
+  {
+   "name": "Herrerasaurus",
+   "aliases": [],
+   "wiki": "Herrerasaurus",
+   "popularity": 13247
+  },
+  {
+   "name": "Indominus rex",
+   "aliases": [
+    "Indominus"
+   ],
+   "wiki": "Dinosaurs in Jurassic Park",
+   "popularity": 8948
+  },
+  {
+   "name": "Dimetrodon",
+   "aliases": [],
+   "wiki": "Dimetrodon",
+   "popularity": 30052
+  },
+  {
+   "name": "Pachyrhinosaurus",
+   "aliases": [],
+   "wiki": "Pachyrhinosaurus",
+   "popularity": 7459
+  },
+  {
+   "name": "Nodosaurus",
+   "aliases": [],
+   "wiki": "Nodosaurus",
+   "popularity": 2656
+  },
+  {
+   "name": "Euoplocephalus",
+   "aliases": [],
+   "wiki": "Euoplocephalus",
+   "popularity": 4847
+  }
+ ]
+}

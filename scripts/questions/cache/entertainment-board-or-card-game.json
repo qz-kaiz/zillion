@@ -1,0 +1,439 @@
+{
+ "id": "entertainment-board-or-card-game",
+ "fetchedAt": "2026-12-06T10:10:08.998Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Monopoly",
+   "aliases": [],
+   "wiki": "Monopoly (game)",
+   "popularity": 80729
+  },
+  {
+   "name": "Chess",
+   "aliases": [],
+   "wiki": "Chess",
+   "popularity": 213613
+  },
+  {
+   "name": "Checkers",
+   "aliases": [
+    "draughts"
+   ],
+   "wiki": "Checkers",
+   "popularity": 34746
+  },
+  {
+   "name": "Scrabble",
+   "aliases": [],
+   "wiki": "Scrabble",
+   "popularity": 33058
+  },
+  {
+   "name": "Clue",
+   "aliases": [
+    "Cluedo"
+   ],
+   "wiki": "Cluedo",
+   "popularity": 30897
+  },
+  {
+   "name": "Uno",
+   "aliases": [],
+   "wiki": "Uno (card game)",
+   "popularity": 44217
+  },
+  {
+   "name": "Candy Land",
+   "aliases": [
+    "Candyland"
+   ],
+   "wiki": "Candy Land",
+   "popularity": 12050
+  },
+  {
+   "name": "Chutes and Ladders",
+   "aliases": [
+    "Snakes and Ladders"
+   ],
+   "wiki": "Snakes and ladders",
+   "popularity": 20991
+  },
+  {
+   "name": "Sorry!",
+   "aliases": [
+    "Sorry"
+   ],
+   "wiki": "Sorry! (game)",
+   "popularity": 11333
+  },
+  {
+   "name": "Trouble",
+   "aliases": [],
+   "wiki": "Trouble (board game)",
+   "popularity": 5186
+  },
+  {
+   "name": "Battleship",
+   "aliases": [],
+   "wiki": "Battleship (game)",
+   "popularity": 16680
+  },
+  {
+   "name": "Connect Four",
+   "aliases": [
+    "Connect 4"
+   ],
+   "wiki": "Connect Four",
+   "popularity": 13998
+  },
+  {
+   "name": "Jenga",
+   "aliases": [],
+   "wiki": "Jenga",
+   "popularity": 17941
+  },
+  {
+   "name": "Operation",
+   "aliases": [],
+   "wiki": "Operation (game)",
+   "popularity": 8223
+  },
+  {
+   "name": "The Game of Life",
+   "aliases": [
+    "Life",
+    "Game of Life"
+   ],
+   "wiki": "The Game of Life",
+   "popularity": 18796
+  },
+  {
+   "name": "Risk",
+   "aliases": [],
+   "wiki": "Risk (game)",
+   "popularity": 20932
+  },
+  {
+   "name": "Catan",
+   "aliases": [
+    "Settlers of Catan"
+   ],
+   "wiki": "Catan",
+   "popularity": 33890
+  },
+  {
+   "name": "Ticket to Ride",
+   "aliases": [],
+   "wiki": "Ticket to Ride (board game)",
+   "popularity": 16448
+  },
+  {
+   "name": "Pandemic",
+   "aliases": [],
+   "wiki": "Pandemic (board game)",
+   "popularity": 5164
+  },
+  {
+   "name": "Codenames",
+   "aliases": [],
+   "wiki": "Codenames (board game)",
+   "popularity": 11710
+  },
+  {
+   "name": "Exploding Kittens",
+   "aliases": [],
+   "wiki": "Exploding Kittens",
+   "popularity": 9403
+  },
+  {
+   "name": "Cards Against Humanity",
+   "aliases": [],
+   "wiki": "Cards Against Humanity",
+   "popularity": 15129
+  },
+  {
+   "name": "Apples to Apples",
+   "aliases": [],
+   "wiki": "Apples to Apples",
+   "popularity": 5697
+  },
+  {
+   "name": "Poker",
+   "aliases": [],
+   "wiki": "Poker",
+   "popularity": 46672
+  },
+  {
+   "name": "Blackjack",
+   "aliases": [],
+   "wiki": "Blackjack",
+   "popularity": 88763
+  },
+  {
+   "name": "Go Fish",
+   "aliases": [],
+   "wiki": "Go Fish",
+   "popularity": 12360
+  },
+  {
+   "name": "Old Maid",
+   "aliases": [],
+   "wiki": "Old maid (card game)",
+   "popularity": 6650
+  },
+  {
+   "name": "War",
+   "aliases": [],
+   "wiki": "War (card game)",
+   "popularity": 7585
+  },
+  {
+   "name": "Solitaire",
+   "aliases": [
+    "Klondike"
+   ],
+   "wiki": "Klondike (solitaire)",
+   "popularity": 37576
+  },
+  {
+   "name": "Spades",
+   "aliases": [],
+   "wiki": "Spades (card game)",
+   "popularity": 16074
+  },
+  {
+   "name": "Hearts",
+   "aliases": [],
+   "wiki": "Hearts (card game)",
+   "popularity": 11722
+  },
+  {
+   "name": "Rummy",
+   "aliases": [],
+   "wiki": "Rummy",
+   "popularity": 40857
+  },
+  {
+   "name": "Bridge",
+   "aliases": [],
+   "wiki": "Contract bridge",
+   "popularity": 48929
+  },
+  {
+   "name": "Crazy Eights",
+   "aliases": [
+    "Crazy 8s"
+   ],
+   "wiki": "Crazy Eights",
+   "popularity": 11545
+  },
+  {
+   "name": "Speed",
+   "aliases": [],
+   "wiki": "Speed (card game)",
+   "popularity": 7351
+  },
+  {
+   "name": "Egyptian Ratscrew",
+   "aliases": [
+    "Egyptian Rat Screw",
+    "ERS"
+   ],
+   "wiki": "Egyptian Ratscrew",
+   "popularity": 10233
+  },
+  {
+   "name": "Slapjack",
+   "aliases": [],
+   "wiki": "Slapjack",
+   "popularity": 3901
+  },
+  {
+   "name": "Mahjong",
+   "aliases": [
+    "mah jong"
+   ],
+   "wiki": "Mahjong",
+   "popularity": 143897
+  },
+  {
+   "name": "Go",
+   "aliases": [],
+   "wiki": "Go (game)",
+   "popularity": 120945
+  },
+  {
+   "name": "Backgammon",
+   "aliases": [],
+   "wiki": "Backgammon",
+   "popularity": 53627
+  },
+  {
+   "name": "Dominoes",
+   "aliases": [
+    "domino"
+   ],
+   "wiki": "Dominoes",
+   "popularity": 22623
+  },
+  {
+   "name": "Yahtzee",
+   "aliases": [],
+   "wiki": "Yahtzee",
+   "popularity": 27646
+  },
+  {
+   "name": "Boggle",
+   "aliases": [],
+   "wiki": "Boggle",
+   "popularity": 8191
+  },
+  {
+   "name": "Pictionary",
+   "aliases": [],
+   "wiki": "Pictionary",
+   "popularity": 6724
+  },
+  {
+   "name": "Trivial Pursuit",
+   "aliases": [],
+   "wiki": "Trivial Pursuit",
+   "popularity": 14393
+  },
+  {
+   "name": "Guess Who?",
+   "aliases": [
+    "Guess Who"
+   ],
+   "wiki": "Guess Who?",
+   "popularity": 9019
+  },
+  {
+   "name": "Mouse Trap",
+   "aliases": [],
+   "wiki": "Mouse Trap (board game)",
+   "popularity": 7072
+  },
+  {
+   "name": "Hungry Hungry Hippos",
+   "aliases": [],
+   "wiki": "Hungry Hungry Hippos",
+   "popularity": 7235
+  },
+  {
+   "name": "Stratego",
+   "aliases": [],
+   "wiki": "Stratego",
+   "popularity": 21084
+  },
+  {
+   "name": "Othello",
+   "aliases": [
+    "Reversi"
+   ],
+   "wiki": "Reversi",
+   "popularity": 27618
+  },
+  {
+   "name": "Mancala",
+   "aliases": [],
+   "wiki": "Mancala",
+   "popularity": 28036
+  },
+  {
+   "name": "Pokémon Trading Card Game",
+   "aliases": [
+    "Pokemon cards",
+    "Pokemon TCG"
+   ],
+   "wiki": "Pokémon Trading Card Game",
+   "popularity": 47266
+  },
+  {
+   "name": "Magic: The Gathering",
+   "aliases": [
+    "Magic",
+    "MTG"
+   ],
+   "wiki": "Magic: The Gathering",
+   "popularity": 80566
+  },
+  {
+   "name": "Yu-Gi-Oh!",
+   "aliases": [
+    "Yugioh",
+    "Yu-Gi-Oh"
+   ],
+   "wiki": "Yu-Gi-Oh! Trading Card Game",
+   "popularity": 14126
+  },
+  {
+   "name": "Phase 10",
+   "aliases": [],
+   "wiki": "Phase 10",
+   "popularity": 5621
+  },
+  {
+   "name": "Skip-Bo",
+   "aliases": [
+    "Skip Bo"
+   ],
+   "wiki": "Skip-Bo",
+   "popularity": 6885
+  },
+  {
+   "name": "Taboo",
+   "aliases": [],
+   "wiki": "Taboo (game)",
+   "popularity": 5708
+  },
+  {
+   "name": "Sushi Go!",
+   "aliases": [
+    "Sushi Go"
+   ],
+   "wiki": "Sushi Go!",
+   "popularity": 1066
+  },
+  {
+   "name": "Hanafuda",
+   "aliases": [],
+   "wiki": "Hanafuda",
+   "popularity": 27481
+  },
+  {
+   "name": "Bananagrams",
+   "aliases": [],
+   "wiki": "Bananagrams",
+   "popularity": 9657
+  },
+  {
+   "name": "Wingspan",
+   "aliases": [],
+   "wiki": "Wingspan (board game)",
+   "popularity": 9912
+  },
+  {
+   "name": "Splendor",
+   "aliases": [],
+   "wiki": "Splendor (game)",
+   "popularity": 4916
+  },
+  {
+   "name": "Carcassonne",
+   "aliases": [],
+   "wiki": "Carcassonne (board game)",
+   "popularity": 12870
+  },
+  {
+   "name": "Dungeons & Dragons",
+   "aliases": [
+    "D&D",
+    "Dungeons and Dragons"
+   ],
+   "wiki": "Dungeons & Dragons",
+   "popularity": 98702
+  }
+ ]
+}

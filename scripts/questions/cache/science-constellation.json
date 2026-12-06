@@ -1,0 +1,357 @@
+{
+ "id": "science-constellation",
+ "fetchedAt": "2026-12-06T10:11:42.057Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Orion",
+   "aliases": [],
+   "wiki": "Orion (constellation)",
+   "popularity": 111340
+  },
+  {
+   "name": "Ursa Major",
+   "aliases": [
+    "Great Bear"
+   ],
+   "wiki": "Ursa Major",
+   "popularity": 38740
+  },
+  {
+   "name": "Ursa Minor",
+   "aliases": [
+    "Little Bear"
+   ],
+   "wiki": "Ursa Minor",
+   "popularity": 18671
+  },
+  {
+   "name": "Big Dipper",
+   "aliases": [
+    "the Big Dipper"
+   ],
+   "wiki": "Big Dipper",
+   "popularity": 31221
+  },
+  {
+   "name": "Little Dipper",
+   "aliases": [],
+   "wiki": "Ursa Minor",
+   "popularity": 18671
+  },
+  {
+   "name": "Cassiopeia",
+   "aliases": [],
+   "wiki": "Cassiopeia (constellation)",
+   "popularity": 31833
+  },
+  {
+   "name": "Scorpius",
+   "aliases": [
+    "Scorpio"
+   ],
+   "wiki": "Scorpius",
+   "popularity": 17930
+  },
+  {
+   "name": "Leo",
+   "aliases": [],
+   "wiki": "Leo (constellation)",
+   "popularity": 16847
+  },
+  {
+   "name": "Taurus",
+   "aliases": [],
+   "wiki": "Taurus (constellation)",
+   "popularity": 21836
+  },
+  {
+   "name": "Gemini",
+   "aliases": [],
+   "wiki": "Gemini (constellation)",
+   "popularity": 22746
+  },
+  {
+   "name": "Cancer",
+   "aliases": [],
+   "wiki": "Cancer (constellation)",
+   "popularity": 10842
+  },
+  {
+   "name": "Virgo",
+   "aliases": [],
+   "wiki": "Virgo (constellation)",
+   "popularity": 16324
+  },
+  {
+   "name": "Libra",
+   "aliases": [],
+   "wiki": "Libra (constellation)",
+   "popularity": 10903
+  },
+  {
+   "name": "Sagittarius",
+   "aliases": [],
+   "wiki": "Sagittarius (constellation)",
+   "popularity": 26636
+  },
+  {
+   "name": "Capricornus",
+   "aliases": [
+    "Capricorn"
+   ],
+   "wiki": "Capricornus",
+   "popularity": 15692
+  },
+  {
+   "name": "Aquarius",
+   "aliases": [],
+   "wiki": "Aquarius (constellation)",
+   "popularity": 15272
+  },
+  {
+   "name": "Pisces",
+   "aliases": [],
+   "wiki": "Pisces (constellation)",
+   "popularity": 10842
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "wiki": "Aries (constellation)",
+   "popularity": 14434
+  },
+  {
+   "name": "Draco",
+   "aliases": [],
+   "wiki": "Draco (constellation)",
+   "popularity": 23995
+  },
+  {
+   "name": "Cygnus",
+   "aliases": [],
+   "wiki": "Cygnus (constellation)",
+   "popularity": 20969
+  },
+  {
+   "name": "Lyra",
+   "aliases": [],
+   "wiki": "Lyra",
+   "popularity": 20878
+  },
+  {
+   "name": "Aquila",
+   "aliases": [],
+   "wiki": "Aquila (constellation)",
+   "popularity": 14670
+  },
+  {
+   "name": "Pegasus",
+   "aliases": [],
+   "wiki": "Pegasus (constellation)",
+   "popularity": 9737
+  },
+  {
+   "name": "Andromeda",
+   "aliases": [],
+   "wiki": "Andromeda (constellation)",
+   "popularity": 17132
+  },
+  {
+   "name": "Perseus",
+   "aliases": [],
+   "wiki": "Perseus (constellation)",
+   "popularity": 8156
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "wiki": "Hercules (constellation)",
+   "popularity": 7262
+  },
+  {
+   "name": "Centaurus",
+   "aliases": [],
+   "wiki": "Centaurus",
+   "popularity": 10070
+  },
+  {
+   "name": "Crux",
+   "aliases": [
+    "Southern Cross"
+   ],
+   "wiki": "Crux",
+   "popularity": 24584
+  },
+  {
+   "name": "Canis Major",
+   "aliases": [],
+   "wiki": "Canis Major",
+   "popularity": 16105
+  },
+  {
+   "name": "Canis Minor",
+   "aliases": [],
+   "wiki": "Canis Minor",
+   "popularity": 5785
+  },
+  {
+   "name": "Boötes",
+   "aliases": [
+    "Bootes"
+   ],
+   "wiki": "Boötes",
+   "popularity": 14419
+  },
+  {
+   "name": "Cepheus",
+   "aliases": [],
+   "wiki": "Cepheus (constellation)",
+   "popularity": 9085
+  },
+  {
+   "name": "Auriga",
+   "aliases": [],
+   "wiki": "Auriga",
+   "popularity": 7511
+  },
+  {
+   "name": "Corona Borealis",
+   "aliases": [],
+   "wiki": "Corona Borealis",
+   "popularity": 7531
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "wiki": "Hydra (constellation)",
+   "popularity": 8937
+  },
+  {
+   "name": "Lupus",
+   "aliases": [],
+   "wiki": "Lupus (constellation)",
+   "popularity": 4073
+  },
+  {
+   "name": "Ophiuchus",
+   "aliases": [],
+   "wiki": "Ophiuchus",
+   "popularity": 29944
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "wiki": "Phoenix (constellation)",
+   "popularity": 5014
+  },
+  {
+   "name": "Monoceros",
+   "aliases": [],
+   "wiki": "Monoceros",
+   "popularity": 5212
+  },
+  {
+   "name": "Lepus",
+   "aliases": [],
+   "wiki": "Lepus (constellation)",
+   "popularity": 4948
+  },
+  {
+   "name": "Columba",
+   "aliases": [],
+   "wiki": "Columba (constellation)",
+   "popularity": 2592
+  },
+  {
+   "name": "Delphinus",
+   "aliases": [],
+   "wiki": "Delphinus",
+   "popularity": 4455
+  },
+  {
+   "name": "Sagitta",
+   "aliases": [],
+   "wiki": "Sagitta",
+   "popularity": 3535
+  },
+  {
+   "name": "Vulpecula",
+   "aliases": [],
+   "wiki": "Vulpecula",
+   "popularity": 5887
+  },
+  {
+   "name": "Carina",
+   "aliases": [],
+   "wiki": "Carina (constellation)",
+   "popularity": 8536
+  },
+  {
+   "name": "Vela",
+   "aliases": [],
+   "wiki": "Vela (constellation)",
+   "popularity": 4779
+  },
+  {
+   "name": "Puppis",
+   "aliases": [],
+   "wiki": "Puppis",
+   "popularity": 3748
+  },
+  {
+   "name": "Eridanus",
+   "aliases": [],
+   "wiki": "Eridanus",
+   "popularity": 7906
+  },
+  {
+   "name": "Cetus",
+   "aliases": [],
+   "wiki": "Cetus (constellation)",
+   "popularity": 14330
+  },
+  {
+   "name": "Triangulum",
+   "aliases": [],
+   "wiki": "Triangulum",
+   "popularity": 5762
+  },
+  {
+   "name": "Lynx",
+   "aliases": [],
+   "wiki": "Lynx (constellation)",
+   "popularity": 4042
+  },
+  {
+   "name": "Camelopardalis",
+   "aliases": [],
+   "wiki": "Camelopardalis",
+   "popularity": 8691
+  },
+  {
+   "name": "Corvus",
+   "aliases": [],
+   "wiki": "Corvus (constellation)",
+   "popularity": 5724
+  },
+  {
+   "name": "Crater",
+   "aliases": [],
+   "wiki": "Crater (constellation)",
+   "popularity": 2493
+  },
+  {
+   "name": "Pavo",
+   "aliases": [],
+   "wiki": "Pavo (constellation)",
+   "popularity": 3783
+  },
+  {
+   "name": "Tucana",
+   "aliases": [],
+   "wiki": "Tucana",
+   "popularity": 2149
+  }
+ ]
+}

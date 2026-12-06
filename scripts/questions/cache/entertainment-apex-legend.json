@@ -1,0 +1,171 @@
+{
+ "id": "entertainment-apex-legend",
+ "fetchedAt": "2026-12-06T10:10:10.298Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Wraith",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Bloodhound",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pathfinder",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Lifeline",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Octane",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Gibraltar",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Bangalore",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Caustic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Mirage",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Horizon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Wattson",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Crypto",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Revenant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Loba",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Rampart",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fuse",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Valkyrie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Seer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Ash",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Mad Maggie",
+   "aliases": [
+    "Maggie"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Newcastle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Vantage",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Catalyst",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ballistic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Conduit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Alter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

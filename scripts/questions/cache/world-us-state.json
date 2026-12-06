@@ -1,0 +1,311 @@
+{
+ "id": "world-us-state",
+ "fetchedAt": "2026-12-06T10:10:24.688Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Alabama",
+   "aliases": [],
+   "wiki": "Alabama",
+   "popularity": 159492
+  },
+  {
+   "name": "Alaska",
+   "aliases": [],
+   "wiki": "Alaska",
+   "popularity": 344262
+  },
+  {
+   "name": "Arizona",
+   "aliases": [],
+   "wiki": "Arizona",
+   "popularity": 147124
+  },
+  {
+   "name": "Arkansas",
+   "aliases": [],
+   "wiki": "Arkansas",
+   "popularity": 118747
+  },
+  {
+   "name": "California",
+   "aliases": [],
+   "wiki": "California",
+   "popularity": 418831
+  },
+  {
+   "name": "Colorado",
+   "aliases": [],
+   "wiki": "Colorado",
+   "popularity": 153227
+  },
+  {
+   "name": "Connecticut",
+   "aliases": [],
+   "wiki": "Connecticut",
+   "popularity": 150820
+  },
+  {
+   "name": "Delaware",
+   "aliases": [],
+   "wiki": "Delaware",
+   "popularity": 116131
+  },
+  {
+   "name": "Florida",
+   "aliases": [],
+   "wiki": "Florida",
+   "popularity": 269552
+  },
+  {
+   "name": "Georgia",
+   "aliases": [],
+   "wiki": "Georgia (U.S. state)",
+   "popularity": 214867
+  },
+  {
+   "name": "Hawaii",
+   "aliases": [
+    "Hawai'i"
+   ],
+   "wiki": "Hawaii",
+   "popularity": 354345
+  },
+  {
+   "name": "Idaho",
+   "aliases": [],
+   "wiki": "Idaho",
+   "popularity": 110142
+  },
+  {
+   "name": "Illinois",
+   "aliases": [],
+   "wiki": "Illinois",
+   "popularity": 155038
+  },
+  {
+   "name": "Indiana",
+   "aliases": [],
+   "wiki": "Indiana",
+   "popularity": 123193
+  },
+  {
+   "name": "Iowa",
+   "aliases": [],
+   "wiki": "Iowa",
+   "popularity": 147063
+  },
+  {
+   "name": "Kansas",
+   "aliases": [],
+   "wiki": "Kansas",
+   "popularity": 159198
+  },
+  {
+   "name": "Kentucky",
+   "aliases": [],
+   "wiki": "Kentucky",
+   "popularity": 137305
+  },
+  {
+   "name": "Louisiana",
+   "aliases": [],
+   "wiki": "Louisiana",
+   "popularity": 148441
+  },
+  {
+   "name": "Maine",
+   "aliases": [],
+   "wiki": "Maine",
+   "popularity": 158785
+  },
+  {
+   "name": "Maryland",
+   "aliases": [],
+   "wiki": "Maryland",
+   "popularity": 148742
+  },
+  {
+   "name": "Massachusetts",
+   "aliases": [],
+   "wiki": "Massachusetts",
+   "popularity": 204779
+  },
+  {
+   "name": "Michigan",
+   "aliases": [],
+   "wiki": "Michigan",
+   "popularity": 261833
+  },
+  {
+   "name": "Minnesota",
+   "aliases": [],
+   "wiki": "Minnesota",
+   "popularity": 186449
+  },
+  {
+   "name": "Mississippi",
+   "aliases": [],
+   "wiki": "Mississippi",
+   "popularity": 271326
+  },
+  {
+   "name": "Missouri",
+   "aliases": [],
+   "wiki": "Missouri",
+   "popularity": 158635
+  },
+  {
+   "name": "Montana",
+   "aliases": [],
+   "wiki": "Montana",
+   "popularity": 151724
+  },
+  {
+   "name": "Nebraska",
+   "aliases": [],
+   "wiki": "Nebraska",
+   "popularity": 124918
+  },
+  {
+   "name": "Nevada",
+   "aliases": [],
+   "wiki": "Nevada",
+   "popularity": 115818
+  },
+  {
+   "name": "New Hampshire",
+   "aliases": [],
+   "wiki": "New Hampshire",
+   "popularity": 132057
+  },
+  {
+   "name": "New Jersey",
+   "aliases": [],
+   "wiki": "New Jersey",
+   "popularity": 186797
+  },
+  {
+   "name": "New Mexico",
+   "aliases": [],
+   "wiki": "New Mexico",
+   "popularity": 173844
+  },
+  {
+   "name": "New York",
+   "aliases": [],
+   "wiki": "New York (state)",
+   "popularity": 222702
+  },
+  {
+   "name": "North Carolina",
+   "aliases": [],
+   "wiki": "North Carolina",
+   "popularity": 191738
+  },
+  {
+   "name": "North Dakota",
+   "aliases": [],
+   "wiki": "North Dakota",
+   "popularity": 83114
+  },
+  {
+   "name": "Ohio",
+   "aliases": [],
+   "wiki": "Ohio",
+   "popularity": 221762
+  },
+  {
+   "name": "Oklahoma",
+   "aliases": [],
+   "wiki": "Oklahoma",
+   "popularity": 137592
+  },
+  {
+   "name": "Oregon",
+   "aliases": [],
+   "wiki": "Oregon",
+   "popularity": 144094
+  },
+  {
+   "name": "Pennsylvania",
+   "aliases": [],
+   "wiki": "Pennsylvania",
+   "popularity": 227721
+  },
+  {
+   "name": "Rhode Island",
+   "aliases": [],
+   "wiki": "Rhode Island",
+   "popularity": 137334
+  },
+  {
+   "name": "South Carolina",
+   "aliases": [],
+   "wiki": "South Carolina",
+   "popularity": 125770
+  },
+  {
+   "name": "South Dakota",
+   "aliases": [],
+   "wiki": "South Dakota",
+   "popularity": 83064
+  },
+  {
+   "name": "Tennessee",
+   "aliases": [],
+   "wiki": "Tennessee",
+   "popularity": 150327
+  },
+  {
+   "name": "Texas",
+   "aliases": [],
+   "wiki": "Texas",
+   "popularity": 420190
+  },
+  {
+   "name": "Utah",
+   "aliases": [],
+   "wiki": "Utah",
+   "popularity": 145001
+  },
+  {
+   "name": "Vermont",
+   "aliases": [],
+   "wiki": "Vermont",
+   "popularity": 145941
+  },
+  {
+   "name": "Virginia",
+   "aliases": [],
+   "wiki": "Virginia",
+   "popularity": 162077
+  },
+  {
+   "name": "Washington",
+   "aliases": [
+    "Washington State"
+   ],
+   "wiki": "Washington (state)",
+   "popularity": 182344
+  },
+  {
+   "name": "West Virginia",
+   "aliases": [],
+   "wiki": "West Virginia",
+   "popularity": 126860
+  },
+  {
+   "name": "Wisconsin",
+   "aliases": [],
+   "wiki": "Wisconsin",
+   "popularity": 171476
+  },
+  {
+   "name": "Wyoming",
+   "aliases": [],
+   "wiki": "Wyoming",
+   "popularity": 169235
+  }
+ ]
+}

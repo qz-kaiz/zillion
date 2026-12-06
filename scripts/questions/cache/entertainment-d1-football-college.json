@@ -1,0 +1,1223 @@
+{
+ "id": "entertainment-d1-football-college",
+ "fetchedAt": "2026-12-06T10:09:54.927Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Alabama",
+   "aliases": [
+    "Bama",
+    "Alabama Crimson Tide",
+    "Crimson Tide"
+   ],
+   "wiki": "Alabama Crimson Tide football",
+   "popularity": 142976
+  },
+  {
+   "name": "Georgia",
+   "aliases": [
+    "UGA",
+    "Georgia Bulldogs"
+   ],
+   "wiki": "Georgia Bulldogs football",
+   "popularity": 80169
+  },
+  {
+   "name": "Ohio State",
+   "aliases": [
+    "OSU",
+    "Ohio State Buckeyes",
+    "Buckeyes"
+   ],
+   "wiki": "Ohio State Buckeyes football",
+   "popularity": 104395
+  },
+  {
+   "name": "Michigan",
+   "aliases": [
+    "UMich",
+    "Michigan Wolverines",
+    "Wolverines"
+   ],
+   "wiki": "Michigan Wolverines football",
+   "popularity": 93421
+  },
+  {
+   "name": "Texas",
+   "aliases": [
+    "UT",
+    "Texas Longhorns",
+    "Longhorns"
+   ],
+   "wiki": "Texas Longhorns football",
+   "popularity": 98551
+  },
+  {
+   "name": "LSU",
+   "aliases": [
+    "Louisiana State",
+    "LSU Tigers"
+   ],
+   "wiki": "LSU Tigers football",
+   "popularity": 76255
+  },
+  {
+   "name": "Clemson",
+   "aliases": [
+    "Clemson Tigers"
+   ],
+   "wiki": "Clemson Tigers football",
+   "popularity": 53262
+  },
+  {
+   "name": "Notre Dame",
+   "aliases": [
+    "Notre Dame Fighting Irish",
+    "Fighting Irish"
+   ],
+   "wiki": "Notre Dame Fighting Irish football",
+   "popularity": 131789
+  },
+  {
+   "name": "USC",
+   "aliases": [
+    "Southern California",
+    "USC Trojans"
+   ],
+   "wiki": "USC Trojans football",
+   "popularity": 64412
+  },
+  {
+   "name": "Oregon",
+   "aliases": [
+    "Oregon Ducks",
+    "Ducks"
+   ],
+   "wiki": "Oregon Ducks football",
+   "popularity": 53280
+  },
+  {
+   "name": "Florida",
+   "aliases": [
+    "UF",
+    "Florida Gators",
+    "Gators"
+   ],
+   "wiki": "Florida Gators football",
+   "popularity": 66457
+  },
+  {
+   "name": "Oklahoma",
+   "aliases": [
+    "OU",
+    "Oklahoma Sooners",
+    "Sooners"
+   ],
+   "wiki": "Oklahoma Sooners football",
+   "popularity": 63723
+  },
+  {
+   "name": "Penn State",
+   "aliases": [
+    "Penn State Nittany Lions",
+    "Nittany Lions"
+   ],
+   "wiki": "Penn State Nittany Lions football",
+   "popularity": 47423
+  },
+  {
+   "name": "Tennessee",
+   "aliases": [
+    "Tennessee Volunteers",
+    "Volunteers"
+   ],
+   "wiki": "Tennessee Volunteers football",
+   "popularity": 65793
+  },
+  {
+   "name": "Auburn",
+   "aliases": [
+    "Auburn Tigers"
+   ],
+   "wiki": "Auburn Tigers football",
+   "popularity": 88399
+  },
+  {
+   "name": "Texas A&M",
+   "aliases": [
+    "A&M",
+    "Texas AM",
+    "Texas A&M Aggies"
+   ],
+   "wiki": "Texas A&M Aggies football",
+   "popularity": 53851
+  },
+  {
+   "name": "Florida State",
+   "aliases": [
+    "FSU",
+    "Florida State Seminoles",
+    "Seminoles"
+   ],
+   "wiki": "Florida State Seminoles football",
+   "popularity": 61037
+  },
+  {
+   "name": "Miami",
+   "aliases": [
+    "Miami (FL)",
+    "The U",
+    "Miami Hurricanes",
+    "Hurricanes"
+   ],
+   "wiki": "Miami Hurricanes football",
+   "popularity": 86100
+  },
+  {
+   "name": "Wisconsin",
+   "aliases": [
+    "Wisconsin Badgers",
+    "Badgers"
+   ],
+   "wiki": "Wisconsin Badgers football",
+   "popularity": 32820
+  },
+  {
+   "name": "Iowa",
+   "aliases": [
+    "Iowa Hawkeyes",
+    "Hawkeyes"
+   ],
+   "wiki": "Iowa Hawkeyes football",
+   "popularity": 41164
+  },
+  {
+   "name": "Nebraska",
+   "aliases": [
+    "Nebraska Cornhuskers",
+    "Cornhuskers"
+   ],
+   "wiki": "Nebraska Cornhuskers football",
+   "popularity": 59991
+  },
+  {
+   "name": "Washington",
+   "aliases": [
+    "UW",
+    "Washington Huskies"
+   ],
+   "wiki": "Washington Huskies football",
+   "popularity": 49888
+  },
+  {
+   "name": "UCLA",
+   "aliases": [
+    "UCLA Bruins",
+    "Bruins"
+   ],
+   "wiki": "UCLA Bruins football",
+   "popularity": 70992
+  },
+  {
+   "name": "Stanford",
+   "aliases": [
+    "Stanford Cardinal",
+    "Cardinal"
+   ],
+   "wiki": "Stanford Cardinal football",
+   "popularity": 41144
+  },
+  {
+   "name": "Utah",
+   "aliases": [
+    "Utah Utes",
+    "Utes"
+   ],
+   "wiki": "Utah Utes football",
+   "popularity": 70690
+  },
+  {
+   "name": "Ole Miss",
+   "aliases": [
+    "Mississippi",
+    "Ole Miss Rebels"
+   ],
+   "wiki": "Ole Miss Rebels football",
+   "popularity": 48232
+  },
+  {
+   "name": "Mississippi State",
+   "aliases": [
+    "Mississippi State Bulldogs"
+   ],
+   "wiki": "Mississippi State Bulldogs football",
+   "popularity": 27480
+  },
+  {
+   "name": "Arkansas",
+   "aliases": [
+    "Arkansas Razorbacks",
+    "Razorbacks"
+   ],
+   "wiki": "Arkansas Razorbacks football",
+   "popularity": 31541
+  },
+  {
+   "name": "South Carolina",
+   "aliases": [
+    "South Carolina Gamecocks"
+   ],
+   "wiki": "South Carolina Gamecocks football",
+   "popularity": 41517
+  },
+  {
+   "name": "Kentucky",
+   "aliases": [
+    "Kentucky Wildcats"
+   ],
+   "wiki": "Kentucky Wildcats football",
+   "popularity": 42546
+  },
+  {
+   "name": "Missouri",
+   "aliases": [
+    "Mizzou",
+    "Missouri Tigers"
+   ],
+   "wiki": "Missouri Tigers football",
+   "popularity": 30971
+  },
+  {
+   "name": "Vanderbilt",
+   "aliases": [
+    "Vandy",
+    "Vanderbilt Commodores",
+    "Commodores"
+   ],
+   "wiki": "Vanderbilt Commodores football",
+   "popularity": 27961
+  },
+  {
+   "name": "Oklahoma State",
+   "aliases": [
+    "Oklahoma State Cowboys"
+   ],
+   "wiki": "Oklahoma State Cowboys football",
+   "popularity": 32011
+  },
+  {
+   "name": "TCU",
+   "aliases": [
+    "TCU Horned Frogs",
+    "Horned Frogs"
+   ],
+   "wiki": "TCU Horned Frogs football",
+   "popularity": 33655
+  },
+  {
+   "name": "Baylor",
+   "aliases": [
+    "Baylor Bears"
+   ],
+   "wiki": "Baylor Bears football",
+   "popularity": 28492
+  },
+  {
+   "name": "Texas Tech",
+   "aliases": [
+    "Texas Tech Red Raiders",
+    "Red Raiders"
+   ],
+   "wiki": "Texas Tech Red Raiders football",
+   "popularity": 40128
+  },
+  {
+   "name": "Kansas State",
+   "aliases": [
+    "K-State",
+    "Kansas State Wildcats"
+   ],
+   "wiki": "Kansas State Wildcats football",
+   "popularity": 16251
+  },
+  {
+   "name": "Kansas",
+   "aliases": [
+    "Kansas Jayhawks",
+    "Jayhawks"
+   ],
+   "wiki": "Kansas Jayhawks football",
+   "popularity": 20009
+  },
+  {
+   "name": "Iowa State",
+   "aliases": [
+    "Iowa State Cyclones",
+    "Cyclones"
+   ],
+   "wiki": "Iowa State Cyclones football",
+   "popularity": 21654
+  },
+  {
+   "name": "West Virginia",
+   "aliases": [
+    "West Virginia Mountaineers"
+   ],
+   "wiki": "West Virginia Mountaineers football",
+   "popularity": 32725
+  },
+  {
+   "name": "BYU",
+   "aliases": [
+    "Brigham Young",
+    "BYU Cougars"
+   ],
+   "wiki": "BYU Cougars football",
+   "popularity": 91768
+  },
+  {
+   "name": "Cincinnati",
+   "aliases": [
+    "Cincinnati Bearcats",
+    "Bearcats"
+   ],
+   "wiki": "Cincinnati Bearcats football",
+   "popularity": 28486
+  },
+  {
+   "name": "Houston",
+   "aliases": [
+    "Houston Cougars"
+   ],
+   "wiki": "Houston Cougars football",
+   "popularity": 23446
+  },
+  {
+   "name": "UCF",
+   "aliases": [
+    "Central Florida",
+    "UCF Knights",
+    "Knights"
+   ],
+   "wiki": "UCF Knights football",
+   "popularity": 57866
+  },
+  {
+   "name": "Arizona",
+   "aliases": [
+    "Arizona Wildcats"
+   ],
+   "wiki": "Arizona Wildcats football",
+   "popularity": 26341
+  },
+  {
+   "name": "Arizona State",
+   "aliases": [
+    "ASU",
+    "Arizona State Sun Devils",
+    "Sun Devils"
+   ],
+   "wiki": "Arizona State Sun Devils football",
+   "popularity": 24434
+  },
+  {
+   "name": "Colorado",
+   "aliases": [
+    "Colorado Buffaloes",
+    "Buffaloes"
+   ],
+   "wiki": "Colorado Buffaloes football",
+   "popularity": 44507
+  },
+  {
+   "name": "Michigan State",
+   "aliases": [
+    "Michigan State Spartans"
+   ],
+   "wiki": "Michigan State Spartans football",
+   "popularity": 38489
+  },
+  {
+   "name": "Minnesota",
+   "aliases": [
+    "Minnesota Golden Gophers",
+    "Golden Gophers"
+   ],
+   "wiki": "Minnesota Golden Gophers football",
+   "popularity": 32133
+  },
+  {
+   "name": "Illinois",
+   "aliases": [
+    "Illinois Fighting Illini",
+    "Fighting Illini"
+   ],
+   "wiki": "Illinois Fighting Illini football",
+   "popularity": 23810
+  },
+  {
+   "name": "Northwestern",
+   "aliases": [
+    "Northwestern Wildcats"
+   ],
+   "wiki": "Northwestern Wildcats football",
+   "popularity": 51591
+  },
+  {
+   "name": "Purdue",
+   "aliases": [
+    "Purdue Boilermakers",
+    "Boilermakers"
+   ],
+   "wiki": "Purdue Boilermakers football",
+   "popularity": 35159
+  },
+  {
+   "name": "Indiana",
+   "aliases": [
+    "Indiana Hoosiers",
+    "Hoosiers"
+   ],
+   "wiki": "Indiana Hoosiers football",
+   "popularity": 66703
+  },
+  {
+   "name": "Maryland",
+   "aliases": [
+    "Maryland Terrapins",
+    "Terrapins"
+   ],
+   "wiki": "Maryland Terrapins football",
+   "popularity": 29374
+  },
+  {
+   "name": "Rutgers",
+   "aliases": [
+    "Rutgers Scarlet Knights",
+    "Scarlet Knights"
+   ],
+   "wiki": "Rutgers Scarlet Knights football",
+   "popularity": 25281
+  },
+  {
+   "name": "Virginia Tech",
+   "aliases": [
+    "Virginia Tech Hokies",
+    "Hokies"
+   ],
+   "wiki": "Virginia Tech Hokies football",
+   "popularity": 25686
+  },
+  {
+   "name": "Virginia",
+   "aliases": [
+    "UVA",
+    "Virginia Cavaliers",
+    "Cavaliers"
+   ],
+   "wiki": "Virginia Cavaliers football",
+   "popularity": 15174
+  },
+  {
+   "name": "North Carolina",
+   "aliases": [
+    "UNC",
+    "North Carolina Tar Heels",
+    "Tar Heels"
+   ],
+   "wiki": "North Carolina Tar Heels football",
+   "popularity": 43955
+  },
+  {
+   "name": "NC State",
+   "aliases": [
+    "NC State Wolfpack",
+    "Wolfpack"
+   ],
+   "wiki": "NC State Wolfpack football",
+   "popularity": 34039
+  },
+  {
+   "name": "Duke",
+   "aliases": [
+    "Duke Blue Devils",
+    "Blue Devils"
+   ],
+   "wiki": "Duke Blue Devils football",
+   "popularity": 21165
+  },
+  {
+   "name": "Wake Forest",
+   "aliases": [
+    "Wake Forest Demon Deacons",
+    "Demon Deacons"
+   ],
+   "wiki": "Wake Forest Demon Deacons football",
+   "popularity": 70137
+  },
+  {
+   "name": "Georgia Tech",
+   "aliases": [
+    "Georgia Tech Yellow Jackets",
+    "Yellow Jackets"
+   ],
+   "wiki": "Georgia Tech Yellow Jackets football",
+   "popularity": 30435
+  },
+  {
+   "name": "Louisville",
+   "aliases": [
+    "Louisville Cardinals"
+   ],
+   "wiki": "Louisville Cardinals football",
+   "popularity": 22759
+  },
+  {
+   "name": "Pittsburgh",
+   "aliases": [
+    "Pitt",
+    "Pittsburgh Panthers"
+   ],
+   "wiki": "Pittsburgh Panthers football",
+   "popularity": 39078
+  },
+  {
+   "name": "Syracuse",
+   "aliases": [
+    "Syracuse Orange",
+    "Orange"
+   ],
+   "wiki": "Syracuse Orange football",
+   "popularity": 24514
+  },
+  {
+   "name": "Boston College",
+   "aliases": [
+    "BC",
+    "Boston College Eagles"
+   ],
+   "wiki": "Boston College Eagles football",
+   "popularity": 20386
+  },
+  {
+   "name": "California",
+   "aliases": [
+    "Cal",
+    "Berkeley",
+    "California Golden Bears",
+    "Golden Bears"
+   ],
+   "wiki": "California Golden Bears football",
+   "popularity": 57142
+  },
+  {
+   "name": "SMU",
+   "aliases": [
+    "Southern Methodist",
+    "SMU Mustangs",
+    "Mustangs"
+   ],
+   "wiki": "SMU Mustangs football",
+   "popularity": 51929
+  },
+  {
+   "name": "Oregon State",
+   "aliases": [
+    "Oregon State Beavers",
+    "Beavers"
+   ],
+   "wiki": "Oregon State Beavers football",
+   "popularity": 25862
+  },
+  {
+   "name": "Washington State",
+   "aliases": [
+    "Wazzu",
+    "Washington State Cougars"
+   ],
+   "wiki": "Washington State Cougars football",
+   "popularity": 22290
+  },
+  {
+   "name": "Boise State",
+   "aliases": [
+    "Boise State Broncos"
+   ],
+   "wiki": "Boise State Broncos football",
+   "popularity": 32737
+  },
+  {
+   "name": "Hawaii",
+   "aliases": [
+    "Hawai'i",
+    "UH",
+    "Manoa",
+    "Hawaii Rainbow Warriors",
+    "Rainbow Warriors"
+   ],
+   "wiki": "Hawaii Rainbow Warriors football",
+   "popularity": 22155
+  },
+  {
+   "name": "San Diego State",
+   "aliases": [
+    "SDSU",
+    "San Diego State Aztecs",
+    "Aztecs"
+   ],
+   "wiki": "San Diego State Aztecs football",
+   "popularity": 13147
+  },
+  {
+   "name": "Fresno State",
+   "aliases": [
+    "Fresno State Bulldogs"
+   ],
+   "wiki": "Fresno State Bulldogs football",
+   "popularity": 16766
+  },
+  {
+   "name": "San Jose State",
+   "aliases": [
+    "SJSU",
+    "San Jose State Spartans"
+   ],
+   "wiki": "San Jose State Spartans football",
+   "popularity": 8686
+  },
+  {
+   "name": "UNLV",
+   "aliases": [
+    "UNLV Rebels"
+   ],
+   "wiki": "UNLV Rebels football",
+   "popularity": 15175
+  },
+  {
+   "name": "Nevada",
+   "aliases": [
+    "Nevada Wolf Pack",
+    "Wolf Pack"
+   ],
+   "wiki": "Nevada Wolf Pack football",
+   "popularity": 12083
+  },
+  {
+   "name": "Wyoming",
+   "aliases": [
+    "Wyoming Cowboys"
+   ],
+   "wiki": "Wyoming Cowboys football",
+   "popularity": 29525
+  },
+  {
+   "name": "Air Force",
+   "aliases": [
+    "Air Force Falcons"
+   ],
+   "wiki": "Air Force Falcons football",
+   "popularity": 18062
+  },
+  {
+   "name": "Colorado State",
+   "aliases": [
+    "Colorado State Rams",
+    "Rams"
+   ],
+   "wiki": "Colorado State Rams football",
+   "popularity": 20501
+  },
+  {
+   "name": "Utah State",
+   "aliases": [
+    "Utah State Aggies"
+   ],
+   "wiki": "Utah State Aggies football",
+   "popularity": 15949
+  },
+  {
+   "name": "New Mexico",
+   "aliases": [
+    "New Mexico Lobos",
+    "Lobos"
+   ],
+   "wiki": "New Mexico Lobos football",
+   "popularity": 32087
+  },
+  {
+   "name": "Army",
+   "aliases": [
+    "West Point",
+    "Army Black Knights",
+    "Black Knights"
+   ],
+   "wiki": "Army Black Knights football",
+   "popularity": 27288
+  },
+  {
+   "name": "Navy",
+   "aliases": [
+    "Navy Midshipmen",
+    "Midshipmen"
+   ],
+   "wiki": "Navy Midshipmen football",
+   "popularity": 28247
+  },
+  {
+   "name": "Memphis",
+   "aliases": [
+    "Memphis Tigers"
+   ],
+   "wiki": "Memphis Tigers football",
+   "popularity": 17190
+  },
+  {
+   "name": "Tulane",
+   "aliases": [
+    "Tulane Green Wave",
+    "Green Wave"
+   ],
+   "wiki": "Tulane Green Wave football",
+   "popularity": 27639
+  },
+  {
+   "name": "Tulsa",
+   "aliases": [
+    "Tulsa Golden Hurricane",
+    "Golden Hurricane"
+   ],
+   "wiki": "Tulsa Golden Hurricane football",
+   "popularity": 10649
+  },
+  {
+   "name": "South Florida",
+   "aliases": [
+    "USF",
+    "South Florida Bulls"
+   ],
+   "wiki": "South Florida Bulls football",
+   "popularity": 25333
+  },
+  {
+   "name": "East Carolina",
+   "aliases": [
+    "ECU",
+    "East Carolina Pirates",
+    "Pirates"
+   ],
+   "wiki": "East Carolina Pirates football",
+   "popularity": 15245
+  },
+  {
+   "name": "Temple",
+   "aliases": [
+    "Temple Owls"
+   ],
+   "wiki": "Temple Owls football",
+   "popularity": 18117
+  },
+  {
+   "name": "Rice",
+   "aliases": [
+    "Rice Owls"
+   ],
+   "wiki": "Rice Owls football",
+   "popularity": 17457
+  },
+  {
+   "name": "UTSA",
+   "aliases": [
+    "UTSA Roadrunners",
+    "Roadrunners"
+   ],
+   "wiki": "UTSA Roadrunners football",
+   "popularity": 24241
+  },
+  {
+   "name": "North Texas",
+   "aliases": [
+    "UNT",
+    "North Texas Mean Green",
+    "Mean Green"
+   ],
+   "wiki": "North Texas Mean Green football",
+   "popularity": 19154
+  },
+  {
+   "name": "Charlotte",
+   "aliases": [
+    "Charlotte 49ers",
+    "49ers"
+   ],
+   "wiki": "Charlotte 49ers football",
+   "popularity": 12343
+  },
+  {
+   "name": "Florida Atlantic",
+   "aliases": [
+    "FAU",
+    "Florida Atlantic Owls"
+   ],
+   "wiki": "Florida Atlantic Owls football",
+   "popularity": 18481
+  },
+  {
+   "name": "UAB",
+   "aliases": [
+    "UAB Blazers",
+    "Blazers"
+   ],
+   "wiki": "UAB Blazers football",
+   "popularity": 15969
+  },
+  {
+   "name": "Marshall",
+   "aliases": [
+    "Marshall Thundering Herd",
+    "Thundering Herd"
+   ],
+   "wiki": "Marshall Thundering Herd football",
+   "popularity": 32614
+  },
+  {
+   "name": "Appalachian State",
+   "aliases": [
+    "App State",
+    "Appalachian State Mountaineers"
+   ],
+   "wiki": "Appalachian State Mountaineers football",
+   "popularity": 19004
+  },
+  {
+   "name": "Coastal Carolina",
+   "aliases": [
+    "Coastal Carolina Chanticleers",
+    "Chanticleers"
+   ],
+   "wiki": "Coastal Carolina Chanticleers football",
+   "popularity": 12056
+  },
+  {
+   "name": "James Madison",
+   "aliases": [
+    "JMU",
+    "James Madison Dukes",
+    "Dukes"
+   ],
+   "wiki": "James Madison Dukes football",
+   "popularity": 70994
+  },
+  {
+   "name": "Georgia Southern",
+   "aliases": [
+    "Georgia Southern Eagles"
+   ],
+   "wiki": "Georgia Southern Eagles football",
+   "popularity": 12316
+  },
+  {
+   "name": "Georgia State",
+   "aliases": [
+    "Georgia State Panthers"
+   ],
+   "wiki": "Georgia State Panthers football",
+   "popularity": 8752
+  },
+  {
+   "name": "Old Dominion",
+   "aliases": [
+    "ODU",
+    "Old Dominion Monarchs",
+    "Monarchs"
+   ],
+   "wiki": "Old Dominion Monarchs football",
+   "popularity": 12945
+  },
+  {
+   "name": "Troy",
+   "aliases": [
+    "Troy Trojans"
+   ],
+   "wiki": "Troy Trojans football",
+   "popularity": 14477
+  },
+  {
+   "name": "South Alabama",
+   "aliases": [
+    "South Alabama Jaguars",
+    "Jaguars"
+   ],
+   "wiki": "South Alabama Jaguars football",
+   "popularity": 8891
+  },
+  {
+   "name": "Louisiana",
+   "aliases": [
+    "Louisiana-Lafayette",
+    "UL Lafayette",
+    "Louisiana Ragin' Cajuns",
+    "Ragin' Cajuns"
+   ],
+   "wiki": "Louisiana Ragin' Cajuns football",
+   "popularity": 15394
+  },
+  {
+   "name": "Louisiana Tech",
+   "aliases": [
+    "Louisiana Tech Bulldogs"
+   ],
+   "wiki": "Louisiana Tech Bulldogs football",
+   "popularity": 13798
+  },
+  {
+   "name": "Southern Miss",
+   "aliases": [
+    "Southern Mississippi",
+    "Southern Miss Golden Eagles",
+    "Golden Eagles"
+   ],
+   "wiki": "Southern Miss Golden Eagles football",
+   "popularity": 12513
+  },
+  {
+   "name": "Arkansas State",
+   "aliases": [
+    "Arkansas State Red Wolves",
+    "Red Wolves"
+   ],
+   "wiki": "Arkansas State Red Wolves football",
+   "popularity": 11562
+  },
+  {
+   "name": "Texas State",
+   "aliases": [
+    "Texas State Bobcats"
+   ],
+   "wiki": "Texas State Bobcats football",
+   "popularity": 20130
+  },
+  {
+   "name": "Liberty",
+   "aliases": [
+    "Liberty Flames",
+    "Flames"
+   ],
+   "wiki": "Liberty Flames football",
+   "popularity": 23219
+  },
+  {
+   "name": "Western Kentucky",
+   "aliases": [
+    "WKU",
+    "Western Kentucky Hilltoppers",
+    "Hilltoppers"
+   ],
+   "wiki": "Western Kentucky Hilltoppers football",
+   "popularity": 10829
+  },
+  {
+   "name": "Middle Tennessee",
+   "aliases": [
+    "MTSU",
+    "Middle Tennessee Blue Raiders",
+    "Blue Raiders"
+   ],
+   "wiki": "Middle Tennessee Blue Raiders football",
+   "popularity": 11008
+  },
+  {
+   "name": "Jacksonville State",
+   "aliases": [
+    "Jacksonville State Gamecocks"
+   ],
+   "wiki": "Jacksonville State Gamecocks football",
+   "popularity": 16907
+  },
+  {
+   "name": "Sam Houston",
+   "aliases": [
+    "Sam Houston State",
+    "Sam Houston Bearkats",
+    "Bearkats"
+   ],
+   "wiki": "Sam Houston Bearkats football",
+   "popularity": 16036
+  },
+  {
+   "name": "New Mexico State",
+   "aliases": [
+    "New Mexico State Aggies"
+   ],
+   "wiki": "New Mexico State Aggies football",
+   "popularity": 13114
+  },
+  {
+   "name": "UTEP",
+   "aliases": [
+    "UTEP Miners",
+    "Miners"
+   ],
+   "wiki": "UTEP Miners football",
+   "popularity": 15222
+  },
+  {
+   "name": "FIU",
+   "aliases": [
+    "Florida International",
+    "FIU Panthers"
+   ],
+   "wiki": "FIU Panthers football",
+   "popularity": 12143
+  },
+  {
+   "name": "Kennesaw State",
+   "aliases": [
+    "Kennesaw State Owls"
+   ],
+   "wiki": "Kennesaw State Owls football",
+   "popularity": 12342
+  },
+  {
+   "name": "Toledo",
+   "aliases": [
+    "Toledo Rockets",
+    "Rockets"
+   ],
+   "wiki": "Toledo Rockets football",
+   "popularity": 14496
+  },
+  {
+   "name": "Ohio",
+   "aliases": [
+    "Ohio University",
+    "Ohio Bobcats"
+   ],
+   "wiki": "Ohio Bobcats football",
+   "popularity": 12992
+  },
+  {
+   "name": "Miami (OH)",
+   "aliases": [
+    "Miami of Ohio",
+    "Miami University",
+    "Miami RedHawks",
+    "Miami (OH) RedHawks",
+    "RedHawks"
+   ],
+   "wiki": "Miami RedHawks football",
+   "popularity": 15337
+  },
+  {
+   "name": "Bowling Green",
+   "aliases": [
+    "Bowling Green Falcons"
+   ],
+   "wiki": "Bowling Green Falcons football",
+   "popularity": 18947
+  },
+  {
+   "name": "Kent State",
+   "aliases": [
+    "Kent State Golden Flashes",
+    "Golden Flashes"
+   ],
+   "wiki": "Kent State Golden Flashes football",
+   "popularity": 17962
+  },
+  {
+   "name": "Akron",
+   "aliases": [
+    "Akron Zips",
+    "Zips"
+   ],
+   "wiki": "Akron Zips football",
+   "popularity": 12196
+  },
+  {
+   "name": "Buffalo",
+   "aliases": [
+    "Buffalo Bulls"
+   ],
+   "wiki": "Buffalo Bulls football",
+   "popularity": 14838
+  },
+  {
+   "name": "Northern Illinois",
+   "aliases": [
+    "NIU",
+    "Northern Illinois Huskies"
+   ],
+   "wiki": "Northern Illinois Huskies football",
+   "popularity": 16462
+  },
+  {
+   "name": "Western Michigan",
+   "aliases": [
+    "Western Michigan Broncos"
+   ],
+   "wiki": "Western Michigan Broncos football",
+   "popularity": 14211
+  },
+  {
+   "name": "Central Michigan",
+   "aliases": [
+    "Central Michigan Chippewas",
+    "Chippewas"
+   ],
+   "wiki": "Central Michigan Chippewas football",
+   "popularity": 10127
+  },
+  {
+   "name": "Eastern Michigan",
+   "aliases": [
+    "Eastern Michigan Eagles"
+   ],
+   "wiki": "Eastern Michigan Eagles football",
+   "popularity": 12569
+  },
+  {
+   "name": "Ball State",
+   "aliases": [
+    "Ball State Cardinals"
+   ],
+   "wiki": "Ball State Cardinals football",
+   "popularity": 11959
+  },
+  {
+   "name": "UConn",
+   "aliases": [
+    "Connecticut",
+    "UConn Huskies"
+   ],
+   "wiki": "UConn Huskies football",
+   "popularity": 21200
+  },
+  {
+   "name": "UMass",
+   "aliases": [
+    "Massachusetts",
+    "UMass Minutemen",
+    "Minutemen"
+   ],
+   "wiki": "UMass Minutemen football",
+   "popularity": 13242
+  },
+  {
+   "name": "Delaware",
+   "aliases": [
+    "Delaware Fightin' Blue Hens",
+    "Fightin' Blue Hens"
+   ],
+   "wiki": "Delaware Fightin' Blue Hens football",
+   "popularity": 11334
+  },
+  {
+   "name": "Missouri State",
+   "aliases": [
+    "Missouri State Bears"
+   ],
+   "wiki": "Missouri State Bears football",
+   "popularity": 8326
+  }
+ ]
+}

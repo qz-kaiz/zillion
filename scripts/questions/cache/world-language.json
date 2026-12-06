@@ -1,0 +1,375 @@
+{
+ "id": "world-language",
+ "fetchedAt": "2026-12-06T10:10:17.335Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "English",
+   "aliases": [],
+   "wiki": "English language",
+   "popularity": 441209
+  },
+  {
+   "name": "Spanish",
+   "aliases": [],
+   "wiki": "Spanish language",
+   "popularity": 165624
+  },
+  {
+   "name": "French",
+   "aliases": [],
+   "wiki": "French language",
+   "popularity": 148717
+  },
+  {
+   "name": "German",
+   "aliases": [],
+   "wiki": "German language",
+   "popularity": 132293
+  },
+  {
+   "name": "Chinese",
+   "aliases": [
+    "Mandarin",
+    "Mandarin Chinese"
+   ],
+   "wiki": "Chinese language",
+   "popularity": 91060
+  },
+  {
+   "name": "Cantonese",
+   "aliases": [],
+   "wiki": "Cantonese",
+   "popularity": 67794
+  },
+  {
+   "name": "Japanese",
+   "aliases": [],
+   "wiki": "Japanese language",
+   "popularity": 162713
+  },
+  {
+   "name": "Korean",
+   "aliases": [],
+   "wiki": "Korean language",
+   "popularity": 92353
+  },
+  {
+   "name": "Italian",
+   "aliases": [],
+   "wiki": "Italian language",
+   "popularity": 74615
+  },
+  {
+   "name": "Portuguese",
+   "aliases": [],
+   "wiki": "Portuguese language",
+   "popularity": 72916
+  },
+  {
+   "name": "Russian",
+   "aliases": [],
+   "wiki": "Russian language",
+   "popularity": 124208
+  },
+  {
+   "name": "Arabic",
+   "aliases": [],
+   "wiki": "Arabic",
+   "popularity": 92531
+  },
+  {
+   "name": "Hindi",
+   "aliases": [],
+   "wiki": "Hindi",
+   "popularity": 135024
+  },
+  {
+   "name": "Bengali",
+   "aliases": [],
+   "wiki": "Bengali language",
+   "popularity": 84460
+  },
+  {
+   "name": "Urdu",
+   "aliases": [],
+   "wiki": "Urdu",
+   "popularity": 87521
+  },
+  {
+   "name": "Punjabi",
+   "aliases": [],
+   "wiki": "Punjabi language",
+   "popularity": 48723
+  },
+  {
+   "name": "Tamil",
+   "aliases": [],
+   "wiki": "Tamil language",
+   "popularity": 133454
+  },
+  {
+   "name": "Telugu",
+   "aliases": [],
+   "wiki": "Telugu language",
+   "popularity": 85326
+  },
+  {
+   "name": "Vietnamese",
+   "aliases": [],
+   "wiki": "Vietnamese language",
+   "popularity": 55044
+  },
+  {
+   "name": "Thai",
+   "aliases": [],
+   "wiki": "Thai language",
+   "popularity": 46266
+  },
+  {
+   "name": "Tagalog",
+   "aliases": [
+    "Filipino"
+   ],
+   "wiki": "Tagalog language",
+   "popularity": 69572
+  },
+  {
+   "name": "Ilocano",
+   "aliases": [],
+   "wiki": "Ilocano language",
+   "popularity": 11138
+  },
+  {
+   "name": "Indonesian",
+   "aliases": [],
+   "wiki": "Indonesian language",
+   "popularity": 57550
+  },
+  {
+   "name": "Malay",
+   "aliases": [],
+   "wiki": "Malay language",
+   "popularity": 50901
+  },
+  {
+   "name": "Turkish",
+   "aliases": [],
+   "wiki": "Turkish language",
+   "popularity": 59189
+  },
+  {
+   "name": "Persian",
+   "aliases": [
+    "Farsi"
+   ],
+   "wiki": "Persian language",
+   "popularity": 106068
+  },
+  {
+   "name": "Hebrew",
+   "aliases": [],
+   "wiki": "Hebrew language",
+   "popularity": 98686
+  },
+  {
+   "name": "Greek",
+   "aliases": [],
+   "wiki": "Greek language",
+   "popularity": 113879
+  },
+  {
+   "name": "Latin",
+   "aliases": [],
+   "wiki": "Latin",
+   "popularity": 124373
+  },
+  {
+   "name": "Dutch",
+   "aliases": [],
+   "wiki": "Dutch language",
+   "popularity": 80890
+  },
+  {
+   "name": "Swedish",
+   "aliases": [],
+   "wiki": "Swedish language",
+   "popularity": 39330
+  },
+  {
+   "name": "Norwegian",
+   "aliases": [],
+   "wiki": "Norwegian language",
+   "popularity": 30653
+  },
+  {
+   "name": "Danish",
+   "aliases": [],
+   "wiki": "Danish language",
+   "popularity": 32480
+  },
+  {
+   "name": "Finnish",
+   "aliases": [],
+   "wiki": "Finnish language",
+   "popularity": 46340
+  },
+  {
+   "name": "Polish",
+   "aliases": [],
+   "wiki": "Polish language",
+   "popularity": 51336
+  },
+  {
+   "name": "Ukrainian",
+   "aliases": [],
+   "wiki": "Ukrainian language",
+   "popularity": 45154
+  },
+  {
+   "name": "Czech",
+   "aliases": [],
+   "wiki": "Czech language",
+   "popularity": 37197
+  },
+  {
+   "name": "Hungarian",
+   "aliases": [],
+   "wiki": "Hungarian language",
+   "popularity": 55548
+  },
+  {
+   "name": "Romanian",
+   "aliases": [],
+   "wiki": "Romanian language",
+   "popularity": 51148
+  },
+  {
+   "name": "Swahili",
+   "aliases": [],
+   "wiki": "Swahili",
+   "popularity": 46646
+  },
+  {
+   "name": "Zulu",
+   "aliases": [],
+   "wiki": "Zulu language",
+   "popularity": 24049
+  },
+  {
+   "name": "Amharic",
+   "aliases": [],
+   "wiki": "Amharic",
+   "popularity": 56478
+  },
+  {
+   "name": "Hawaiian",
+   "aliases": [],
+   "wiki": "Hawaiian language",
+   "popularity": 35297
+  },
+  {
+   "name": "Samoan",
+   "aliases": [],
+   "wiki": "Samoan language",
+   "popularity": 11690
+  },
+  {
+   "name": "Tongan",
+   "aliases": [],
+   "wiki": "Tongan language",
+   "popularity": 7345
+  },
+  {
+   "name": "Maori",
+   "aliases": [
+    "Māori"
+   ],
+   "wiki": "Māori language",
+   "popularity": 39468
+  },
+  {
+   "name": "Irish",
+   "aliases": [
+    "Gaelic"
+   ],
+   "wiki": "Irish language",
+   "popularity": 91129
+  },
+  {
+   "name": "Welsh",
+   "aliases": [],
+   "wiki": "Welsh language",
+   "popularity": 76251
+  },
+  {
+   "name": "Icelandic",
+   "aliases": [],
+   "wiki": "Icelandic language",
+   "popularity": 29915
+  },
+  {
+   "name": "Yiddish",
+   "aliases": [],
+   "wiki": "Yiddish",
+   "popularity": 82333
+  },
+  {
+   "name": "Sanskrit",
+   "aliases": [],
+   "wiki": "Sanskrit",
+   "popularity": 108540
+  },
+  {
+   "name": "Esperanto",
+   "aliases": [],
+   "wiki": "Esperanto",
+   "popularity": 117848
+  },
+  {
+   "name": "Klingon",
+   "aliases": [],
+   "wiki": "Klingon language",
+   "popularity": 16989
+  },
+  {
+   "name": "American Sign Language",
+   "aliases": [
+    "ASL",
+    "sign language"
+   ],
+   "wiki": "American Sign Language",
+   "popularity": 23207
+  },
+  {
+   "name": "Navajo",
+   "aliases": [],
+   "wiki": "Navajo language",
+   "popularity": 28871
+  },
+  {
+   "name": "Cherokee",
+   "aliases": [],
+   "wiki": "Cherokee language",
+   "popularity": 22297
+  },
+  {
+   "name": "Afrikaans",
+   "aliases": [],
+   "wiki": "Afrikaans",
+   "popularity": 77319
+  },
+  {
+   "name": "Croatian",
+   "aliases": [],
+   "wiki": "Croatian language",
+   "popularity": 25111
+  },
+  {
+   "name": "Serbian",
+   "aliases": [],
+   "wiki": "Serbian language",
+   "popularity": 34998
+  }
+ ]
+}

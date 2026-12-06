@@ -1,0 +1,316 @@
+{
+ "id": "landmarks-castle-or-palace",
+ "fetchedAt": "2026-12-06T10:11:13.403Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Buckingham Palace",
+   "aliases": [],
+   "wiki": "Buckingham Palace",
+   "popularity": 78489
+  },
+  {
+   "name": "Palace of Versailles",
+   "aliases": [
+    "Versailles"
+   ],
+   "wiki": "Palace of Versailles",
+   "popularity": 95561
+  },
+  {
+   "name": "Neuschwanstein Castle",
+   "aliases": [
+    "Neuschwanstein"
+   ],
+   "wiki": "Neuschwanstein Castle",
+   "popularity": 105822
+  },
+  {
+   "name": "Windsor Castle",
+   "aliases": [],
+   "wiki": "Windsor Castle",
+   "popularity": 88155
+  },
+  {
+   "name": "Edinburgh Castle",
+   "aliases": [],
+   "wiki": "Edinburgh Castle",
+   "popularity": 32487
+  },
+  {
+   "name": "Tower of London",
+   "aliases": [],
+   "wiki": "Tower of London",
+   "popularity": 88250
+  },
+  {
+   "name": "Kensington Palace",
+   "aliases": [],
+   "wiki": "Kensington Palace",
+   "popularity": 34606
+  },
+  {
+   "name": "Hampton Court Palace",
+   "aliases": [
+    "Hampton Court"
+   ],
+   "wiki": "Hampton Court Palace",
+   "popularity": 32596
+  },
+  {
+   "name": "Balmoral Castle",
+   "aliases": [
+    "Balmoral"
+   ],
+   "wiki": "Balmoral Castle",
+   "popularity": 50009
+  },
+  {
+   "name": "Alhambra",
+   "aliases": [],
+   "wiki": "Alhambra",
+   "popularity": 91868
+  },
+  {
+   "name": "Kremlin",
+   "aliases": [
+    "Moscow Kremlin"
+   ],
+   "wiki": "Kremlin",
+   "popularity": 48899
+  },
+  {
+   "name": "Winter Palace",
+   "aliases": [],
+   "wiki": "Winter Palace",
+   "popularity": 37636
+  },
+  {
+   "name": "Forbidden City",
+   "aliases": [],
+   "wiki": "Forbidden City",
+   "popularity": 94492
+  },
+  {
+   "name": "Potala Palace",
+   "aliases": [],
+   "wiki": "Potala Palace",
+   "popularity": 28165
+  },
+  {
+   "name": "Himeji Castle",
+   "aliases": [],
+   "wiki": "Himeji Castle",
+   "popularity": 35981
+  },
+  {
+   "name": "Osaka Castle",
+   "aliases": [],
+   "wiki": "Osaka Castle",
+   "popularity": 31243
+  },
+  {
+   "name": "Gyeongbokgung",
+   "aliases": [
+    "Gyeongbokgung Palace"
+   ],
+   "wiki": "Gyeongbokgung",
+   "popularity": 27058
+  },
+  {
+   "name": "Prague Castle",
+   "aliases": [],
+   "wiki": "Prague Castle",
+   "popularity": 26118
+  },
+  {
+   "name": "Schönbrunn Palace",
+   "aliases": [
+    "Schonbrunn"
+   ],
+   "wiki": "Schönbrunn Palace",
+   "popularity": 40587
+  },
+  {
+   "name": "Hofburg",
+   "aliases": [],
+   "wiki": "Hofburg",
+   "popularity": 23332
+  },
+  {
+   "name": "Bran Castle",
+   "aliases": [
+    "Dracula's Castle",
+    "Draculas Castle"
+   ],
+   "wiki": "Bran Castle",
+   "popularity": 35195
+  },
+  {
+   "name": "Peleș Castle",
+   "aliases": [
+    "Peles Castle"
+   ],
+   "wiki": "Peleș Castle",
+   "popularity": 16293
+  },
+  {
+   "name": "Château de Chambord",
+   "aliases": [
+    "Chambord"
+   ],
+   "wiki": "Château de Chambord",
+   "popularity": 17394
+  },
+  {
+   "name": "Mont-Saint-Michel",
+   "aliases": [
+    "Mont Saint Michel"
+   ],
+   "wiki": "Mont-Saint-Michel",
+   "popularity": 94570
+  },
+  {
+   "name": "Hohenzollern Castle",
+   "aliases": [],
+   "wiki": "Hohenzollern Castle",
+   "popularity": 27140
+  },
+  {
+   "name": "Eltz Castle",
+   "aliases": [
+    "Burg Eltz"
+   ],
+   "wiki": "Eltz Castle",
+   "popularity": 15385
+  },
+  {
+   "name": "Warwick Castle",
+   "aliases": [],
+   "wiki": "Warwick Castle",
+   "popularity": 17118
+  },
+  {
+   "name": "Blarney Castle",
+   "aliases": [],
+   "wiki": "Blarney Castle",
+   "popularity": 6156
+  },
+  {
+   "name": "Eilean Donan",
+   "aliases": [],
+   "wiki": "Eilean Donan",
+   "popularity": 12204
+  },
+  {
+   "name": "Castel Sant'Angelo",
+   "aliases": [],
+   "wiki": "Castel Sant'Angelo",
+   "popularity": 34919
+  },
+  {
+   "name": "Doge's Palace",
+   "aliases": [],
+   "wiki": "Doge's Palace",
+   "popularity": 16395
+  },
+  {
+   "name": "Topkapı Palace",
+   "aliases": [
+    "Topkapi Palace"
+   ],
+   "wiki": "Topkapı Palace",
+   "popularity": 35470
+  },
+  {
+   "name": "Château Frontenac",
+   "aliases": [
+    "Chateau Frontenac"
+   ],
+   "wiki": "Château Frontenac",
+   "popularity": 20500
+  },
+  {
+   "name": "Hearst Castle",
+   "aliases": [],
+   "wiki": "Hearst Castle",
+   "popularity": 40012
+  },
+  {
+   "name": "Biltmore Estate",
+   "aliases": [
+    "Biltmore"
+   ],
+   "wiki": "Biltmore Estate",
+   "popularity": 86670
+  },
+  {
+   "name": "White House",
+   "aliases": [],
+   "wiki": "White House",
+   "popularity": 138418
+  },
+  {
+   "name": "ʻIolani Palace",
+   "aliases": [
+    "Iolani Palace"
+   ],
+   "wiki": "ʻIolani Palace",
+   "popularity": 8084
+  },
+  {
+   "name": "Cinderella Castle",
+   "aliases": [],
+   "wiki": "Cinderella Castle",
+   "popularity": 14569
+  },
+  {
+   "name": "Sleeping Beauty Castle",
+   "aliases": [],
+   "wiki": "Sleeping Beauty Castle",
+   "popularity": 9508
+  },
+  {
+   "name": "Hogwarts",
+   "aliases": [
+    "Hogwarts Castle"
+   ],
+   "wiki": "Hogwarts",
+   "popularity": 37282
+  },
+  {
+   "name": "Castle Howard",
+   "aliases": [],
+   "wiki": "Castle Howard",
+   "popularity": 21067
+  },
+  {
+   "name": "Malbork Castle",
+   "aliases": [
+    "Malbork"
+   ],
+   "wiki": "Malbork Castle",
+   "popularity": 25100
+  },
+  {
+   "name": "Pena Palace",
+   "aliases": [
+    "Pena National Palace"
+   ],
+   "wiki": "Pena Palace",
+   "popularity": 12041
+  },
+  {
+   "name": "Royal Palace of Madrid",
+   "aliases": [],
+   "wiki": "Royal Palace of Madrid",
+   "popularity": 20776
+  },
+  {
+   "name": "Grand Palace",
+   "aliases": [],
+   "wiki": "Grand Palace",
+   "popularity": 13293
+  }
+ ]
+}

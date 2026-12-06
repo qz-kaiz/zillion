@@ -1,0 +1,401 @@
+{
+ "id": "landmarks-us-national-park",
+ "fetchedAt": "2026-12-06T10:10:48.153Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Acadia",
+   "aliases": [],
+   "wiki": "Acadia National Park",
+   "popularity": 20312
+  },
+  {
+   "name": "American Samoa",
+   "aliases": [],
+   "wiki": "National Park of American Samoa",
+   "popularity": 4277
+  },
+  {
+   "name": "Arches",
+   "aliases": [],
+   "wiki": "Arches National Park",
+   "popularity": 18931
+  },
+  {
+   "name": "Badlands",
+   "aliases": [],
+   "wiki": "Badlands National Park",
+   "popularity": 13400
+  },
+  {
+   "name": "Big Bend",
+   "aliases": [],
+   "wiki": "Big Bend National Park",
+   "popularity": 18080
+  },
+  {
+   "name": "Biscayne",
+   "aliases": [],
+   "wiki": "Biscayne National Park",
+   "popularity": 5881
+  },
+  {
+   "name": "Black Canyon of the Gunnison",
+   "aliases": [],
+   "wiki": "Black Canyon of the Gunnison National Park",
+   "popularity": 6374
+  },
+  {
+   "name": "Bryce Canyon",
+   "aliases": [],
+   "wiki": "Bryce Canyon National Park",
+   "popularity": 20630
+  },
+  {
+   "name": "Canyonlands",
+   "aliases": [],
+   "wiki": "Canyonlands National Park",
+   "popularity": 6370
+  },
+  {
+   "name": "Capitol Reef",
+   "aliases": [],
+   "wiki": "Capitol Reef National Park",
+   "popularity": 7458
+  },
+  {
+   "name": "Carlsbad Caverns",
+   "aliases": [],
+   "wiki": "Carlsbad Caverns National Park",
+   "popularity": 13833
+  },
+  {
+   "name": "Channel Islands",
+   "aliases": [],
+   "wiki": "Channel Islands National Park",
+   "popularity": 5038
+  },
+  {
+   "name": "Congaree",
+   "aliases": [],
+   "wiki": "Congaree National Park",
+   "popularity": 7640
+  },
+  {
+   "name": "Crater Lake",
+   "aliases": [],
+   "wiki": "Crater Lake National Park",
+   "popularity": 7305
+  },
+  {
+   "name": "Cuyahoga Valley",
+   "aliases": [],
+   "wiki": "Cuyahoga Valley National Park",
+   "popularity": 8285
+  },
+  {
+   "name": "Death Valley",
+   "aliases": [],
+   "wiki": "Death Valley National Park",
+   "popularity": 20470
+  },
+  {
+   "name": "Denali",
+   "aliases": [],
+   "wiki": "Denali National Park and Preserve",
+   "popularity": 9642
+  },
+  {
+   "name": "Dry Tortugas",
+   "aliases": [],
+   "wiki": "Dry Tortugas National Park",
+   "popularity": 14058
+  },
+  {
+   "name": "Everglades",
+   "aliases": [],
+   "wiki": "Everglades National Park",
+   "popularity": 14494
+  },
+  {
+   "name": "Gates of the Arctic",
+   "aliases": [],
+   "wiki": "Gates of the Arctic National Park and Preserve",
+   "popularity": 6421
+  },
+  {
+   "name": "Gateway Arch",
+   "aliases": [],
+   "wiki": "Gateway Arch National Park",
+   "popularity": 7993
+  },
+  {
+   "name": "Glacier",
+   "aliases": [],
+   "wiki": "Glacier National Park (U.S.)",
+   "popularity": 20785
+  },
+  {
+   "name": "Glacier Bay",
+   "aliases": [],
+   "wiki": "Glacier Bay National Park and Preserve",
+   "popularity": 4039
+  },
+  {
+   "name": "Grand Canyon",
+   "aliases": [],
+   "wiki": "Grand Canyon National Park",
+   "popularity": 16133
+  },
+  {
+   "name": "Grand Teton",
+   "aliases": [
+    "Tetons"
+   ],
+   "wiki": "Grand Teton National Park",
+   "popularity": 18851
+  },
+  {
+   "name": "Great Basin",
+   "aliases": [],
+   "wiki": "Great Basin National Park",
+   "popularity": 6295
+  },
+  {
+   "name": "Great Sand Dunes",
+   "aliases": [],
+   "wiki": "Great Sand Dunes National Park and Preserve",
+   "popularity": 8361
+  },
+  {
+   "name": "Great Smoky Mountains",
+   "aliases": [
+    "Smoky Mountains",
+    "Smokies"
+   ],
+   "wiki": "Great Smoky Mountains National Park",
+   "popularity": 18834
+  },
+  {
+   "name": "Guadalupe Mountains",
+   "aliases": [],
+   "wiki": "Guadalupe Mountains National Park",
+   "popularity": 4931
+  },
+  {
+   "name": "Haleakalā",
+   "aliases": [
+    "Haleakala"
+   ],
+   "wiki": "Haleakalā National Park",
+   "popularity": 7058
+  },
+  {
+   "name": "Hawaiʻi Volcanoes",
+   "aliases": [
+    "Hawaii Volcanoes",
+    "Volcanoes"
+   ],
+   "wiki": "Hawaiʻi Volcanoes National Park",
+   "popularity": 6924
+  },
+  {
+   "name": "Hot Springs",
+   "aliases": [],
+   "wiki": "Hot Springs National Park",
+   "popularity": 6351
+  },
+  {
+   "name": "Indiana Dunes",
+   "aliases": [],
+   "wiki": "Indiana Dunes National Park",
+   "popularity": 7151
+  },
+  {
+   "name": "Isle Royale",
+   "aliases": [],
+   "wiki": "Isle Royale National Park",
+   "popularity": 8350
+  },
+  {
+   "name": "Joshua Tree",
+   "aliases": [],
+   "wiki": "Joshua Tree National Park",
+   "popularity": 32871
+  },
+  {
+   "name": "Katmai",
+   "aliases": [],
+   "wiki": "Katmai National Park and Preserve",
+   "popularity": 6448
+  },
+  {
+   "name": "Kenai Fjords",
+   "aliases": [],
+   "wiki": "Kenai Fjords National Park",
+   "popularity": 3109
+  },
+  {
+   "name": "Kings Canyon",
+   "aliases": [],
+   "wiki": "Kings Canyon National Park",
+   "popularity": 8256
+  },
+  {
+   "name": "Kobuk Valley",
+   "aliases": [],
+   "wiki": "Kobuk Valley National Park",
+   "popularity": 2623
+  },
+  {
+   "name": "Lake Clark",
+   "aliases": [],
+   "wiki": "Lake Clark National Park and Preserve",
+   "popularity": 2642
+  },
+  {
+   "name": "Lassen Volcanic",
+   "aliases": [],
+   "wiki": "Lassen Volcanic National Park",
+   "popularity": 7824
+  },
+  {
+   "name": "Mammoth Cave",
+   "aliases": [],
+   "wiki": "Mammoth Cave National Park",
+   "popularity": 28063
+  },
+  {
+   "name": "Mesa Verde",
+   "aliases": [],
+   "wiki": "Mesa Verde National Park",
+   "popularity": 18563
+  },
+  {
+   "name": "Mount Rainier",
+   "aliases": [
+    "Rainier"
+   ],
+   "wiki": "Mount Rainier National Park",
+   "popularity": 6731
+  },
+  {
+   "name": "New River Gorge",
+   "aliases": [],
+   "wiki": "New River Gorge National Park and Preserve",
+   "popularity": 8491
+  },
+  {
+   "name": "North Cascades",
+   "aliases": [],
+   "wiki": "North Cascades National Park",
+   "popularity": 6011
+  },
+  {
+   "name": "Olympic",
+   "aliases": [],
+   "wiki": "Olympic National Park",
+   "popularity": 15779
+  },
+  {
+   "name": "Petrified Forest",
+   "aliases": [],
+   "wiki": "Petrified Forest National Park",
+   "popularity": 13254
+  },
+  {
+   "name": "Pinnacles",
+   "aliases": [],
+   "wiki": "Pinnacles National Park",
+   "popularity": 9220
+  },
+  {
+   "name": "Redwood",
+   "aliases": [],
+   "wiki": "Redwood National and State Parks",
+   "popularity": 13076
+  },
+  {
+   "name": "Rocky Mountain",
+   "aliases": [
+    "Rocky Mountains"
+   ],
+   "wiki": "Rocky Mountain National Park",
+   "popularity": 7605
+  },
+  {
+   "name": "Saguaro",
+   "aliases": [],
+   "wiki": "Saguaro National Park",
+   "popularity": 7192
+  },
+  {
+   "name": "Sequoia",
+   "aliases": [],
+   "wiki": "Sequoia National Park",
+   "popularity": 21332
+  },
+  {
+   "name": "Shenandoah",
+   "aliases": [],
+   "wiki": "Shenandoah National Park",
+   "popularity": 12620
+  },
+  {
+   "name": "Theodore Roosevelt",
+   "aliases": [],
+   "wiki": "Theodore Roosevelt National Park",
+   "popularity": 7178
+  },
+  {
+   "name": "Virgin Islands",
+   "aliases": [],
+   "wiki": "Virgin Islands National Park",
+   "popularity": 2828
+  },
+  {
+   "name": "Voyageurs",
+   "aliases": [],
+   "wiki": "Voyageurs National Park",
+   "popularity": 5327
+  },
+  {
+   "name": "White Sands",
+   "aliases": [],
+   "wiki": "White Sands National Park",
+   "popularity": 14446
+  },
+  {
+   "name": "Wind Cave",
+   "aliases": [],
+   "wiki": "Wind Cave National Park",
+   "popularity": 4439
+  },
+  {
+   "name": "Wrangell–St. Elias",
+   "aliases": [
+    "Wrangell St Elias"
+   ],
+   "wiki": "Wrangell–St. Elias National Park and Preserve",
+   "popularity": 5633
+  },
+  {
+   "name": "Yellowstone",
+   "aliases": [],
+   "wiki": "Yellowstone National Park",
+   "popularity": 85317
+  },
+  {
+   "name": "Yosemite",
+   "aliases": [],
+   "wiki": "Yosemite National Park",
+   "popularity": 46545
+  },
+  {
+   "name": "Zion",
+   "aliases": [],
+   "wiki": "Zion National Park",
+   "popularity": 21651
+  }
+ ]
+}

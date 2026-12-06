@@ -1,0 +1,250 @@
+{
+ "id": "science-planet-or-moon",
+ "fetchedAt": "2026-12-06T10:11:21.710Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Mercury",
+   "aliases": [],
+   "wiki": "Mercury (planet)",
+   "popularity": 142419
+  },
+  {
+   "name": "Venus",
+   "aliases": [],
+   "wiki": "Venus",
+   "popularity": 161913
+  },
+  {
+   "name": "Earth",
+   "aliases": [],
+   "wiki": "Earth",
+   "popularity": 405885
+  },
+  {
+   "name": "Mars",
+   "aliases": [],
+   "wiki": "Mars",
+   "popularity": 175778
+  },
+  {
+   "name": "Jupiter",
+   "aliases": [],
+   "wiki": "Jupiter",
+   "popularity": 206724
+  },
+  {
+   "name": "Saturn",
+   "aliases": [],
+   "wiki": "Saturn",
+   "popularity": 158601
+  },
+  {
+   "name": "Uranus",
+   "aliases": [],
+   "wiki": "Uranus",
+   "popularity": 114471
+  },
+  {
+   "name": "Neptune",
+   "aliases": [],
+   "wiki": "Neptune",
+   "popularity": 135556
+  },
+  {
+   "name": "Pluto",
+   "aliases": [],
+   "wiki": "Pluto",
+   "popularity": 165455
+  },
+  {
+   "name": "The Moon",
+   "aliases": [
+    "Moon",
+    "Luna"
+   ],
+   "wiki": "Moon",
+   "popularity": 474482
+  },
+  {
+   "name": "Phobos",
+   "aliases": [],
+   "wiki": "Phobos (moon)",
+   "popularity": 43140
+  },
+  {
+   "name": "Deimos",
+   "aliases": [],
+   "wiki": "Deimos (moon)",
+   "popularity": 22517
+  },
+  {
+   "name": "Io",
+   "aliases": [],
+   "wiki": "Io (moon)",
+   "popularity": 58151
+  },
+  {
+   "name": "Europa",
+   "aliases": [],
+   "wiki": "Europa (moon)",
+   "popularity": 69040
+  },
+  {
+   "name": "Ganymede",
+   "aliases": [],
+   "wiki": "Ganymede (moon)",
+   "popularity": 68467
+  },
+  {
+   "name": "Callisto",
+   "aliases": [],
+   "wiki": "Callisto (moon)",
+   "popularity": 27993
+  },
+  {
+   "name": "Titan",
+   "aliases": [],
+   "wiki": "Titan (moon)",
+   "popularity": 95019
+  },
+  {
+   "name": "Enceladus",
+   "aliases": [],
+   "wiki": "Enceladus",
+   "popularity": 33604
+  },
+  {
+   "name": "Mimas",
+   "aliases": [],
+   "wiki": "Mimas",
+   "popularity": 12390
+  },
+  {
+   "name": "Rhea",
+   "aliases": [],
+   "wiki": "Rhea (moon)",
+   "popularity": 12224
+  },
+  {
+   "name": "Iapetus",
+   "aliases": [],
+   "wiki": "Iapetus (moon)",
+   "popularity": 16444
+  },
+  {
+   "name": "Dione",
+   "aliases": [],
+   "wiki": "Dione (moon)",
+   "popularity": 7243
+  },
+  {
+   "name": "Tethys",
+   "aliases": [],
+   "wiki": "Tethys (moon)",
+   "popularity": 8854
+  },
+  {
+   "name": "Hyperion",
+   "aliases": [],
+   "wiki": "Hyperion (moon)",
+   "popularity": 15276
+  },
+  {
+   "name": "Miranda",
+   "aliases": [],
+   "wiki": "Miranda (moon)",
+   "popularity": 12234
+  },
+  {
+   "name": "Titania",
+   "aliases": [],
+   "wiki": "Titania (moon)",
+   "popularity": 12072
+  },
+  {
+   "name": "Oberon",
+   "aliases": [],
+   "wiki": "Oberon (moon)",
+   "popularity": 8534
+  },
+  {
+   "name": "Ariel",
+   "aliases": [],
+   "wiki": "Ariel (moon)",
+   "popularity": 8285
+  },
+  {
+   "name": "Umbriel",
+   "aliases": [],
+   "wiki": "Umbriel",
+   "popularity": 9390
+  },
+  {
+   "name": "Triton",
+   "aliases": [],
+   "wiki": "Triton (moon)",
+   "popularity": 37787
+  },
+  {
+   "name": "Nereid",
+   "aliases": [],
+   "wiki": "Nereid (moon)",
+   "popularity": 4875
+  },
+  {
+   "name": "Charon",
+   "aliases": [],
+   "wiki": "Charon (moon)",
+   "popularity": 29181
+  },
+  {
+   "name": "Ceres",
+   "aliases": [],
+   "wiki": "Ceres (dwarf planet)",
+   "popularity": 85410
+  },
+  {
+   "name": "Eris",
+   "aliases": [],
+   "wiki": "Eris (dwarf planet)",
+   "popularity": 66775
+  },
+  {
+   "name": "Makemake",
+   "aliases": [],
+   "wiki": "Makemake",
+   "popularity": 29600
+  },
+  {
+   "name": "Haumea",
+   "aliases": [],
+   "wiki": "Haumea",
+   "popularity": 33025
+  },
+  {
+   "name": "Amalthea",
+   "aliases": [],
+   "wiki": "Amalthea (moon)",
+   "popularity": 9325
+  },
+  {
+   "name": "Proteus",
+   "aliases": [],
+   "wiki": "Proteus (moon)",
+   "popularity": 4826
+  },
+  {
+   "name": "Pandora",
+   "aliases": [],
+   "wiki": "Pandora (moon)",
+   "popularity": 2525
+  },
+  {
+   "name": "Puck",
+   "aliases": [],
+   "wiki": "Puck (moon)",
+   "popularity": 3389
+  }
+ ]
+}

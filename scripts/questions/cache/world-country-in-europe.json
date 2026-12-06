@@ -1,0 +1,307 @@
+{
+ "id": "world-country-in-europe",
+ "fetchedAt": "2026-12-06T10:10:15.036Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Albania",
+   "aliases": [],
+   "wiki": "Albania",
+   "popularity": 356152
+  },
+  {
+   "name": "Andorra",
+   "aliases": [],
+   "wiki": "Andorra",
+   "popularity": 202267
+  },
+  {
+   "name": "Austria",
+   "aliases": [],
+   "wiki": "Austria",
+   "popularity": 263792
+  },
+  {
+   "name": "Belarus",
+   "aliases": [],
+   "wiki": "Belarus",
+   "popularity": 237400
+  },
+  {
+   "name": "Belgium",
+   "aliases": [],
+   "wiki": "Belgium",
+   "popularity": 259025
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "aliases": [
+    "Bosnia"
+   ],
+   "wiki": "Bosnia and Herzegovina",
+   "popularity": 241347
+  },
+  {
+   "name": "Bulgaria",
+   "aliases": [],
+   "wiki": "Bulgaria",
+   "popularity": 244874
+  },
+  {
+   "name": "Croatia",
+   "aliases": [],
+   "wiki": "Croatia",
+   "popularity": 238278
+  },
+  {
+   "name": "Czech Republic",
+   "aliases": [
+    "Czechia"
+   ],
+   "wiki": "Czech Republic",
+   "popularity": 340559
+  },
+  {
+   "name": "Denmark",
+   "aliases": [],
+   "wiki": "Denmark",
+   "popularity": 242128
+  },
+  {
+   "name": "England",
+   "aliases": [],
+   "wiki": "England",
+   "popularity": 345975
+  },
+  {
+   "name": "Estonia",
+   "aliases": [],
+   "wiki": "Estonia",
+   "popularity": 221862
+  },
+  {
+   "name": "Finland",
+   "aliases": [],
+   "wiki": "Finland",
+   "popularity": 263900
+  },
+  {
+   "name": "France",
+   "aliases": [],
+   "wiki": "France",
+   "popularity": 547228
+  },
+  {
+   "name": "Germany",
+   "aliases": [],
+   "wiki": "Germany",
+   "popularity": 512393
+  },
+  {
+   "name": "Greece",
+   "aliases": [],
+   "wiki": "Greece",
+   "popularity": 271453
+  },
+  {
+   "name": "Hungary",
+   "aliases": [],
+   "wiki": "Hungary",
+   "popularity": 229996
+  },
+  {
+   "name": "Iceland",
+   "aliases": [],
+   "wiki": "Iceland",
+   "popularity": 234310
+  },
+  {
+   "name": "Ireland",
+   "aliases": [
+    "Republic of Ireland"
+   ],
+   "wiki": "Republic of Ireland",
+   "popularity": 214827
+  },
+  {
+   "name": "Italy",
+   "aliases": [],
+   "wiki": "Italy",
+   "popularity": 366229
+  },
+  {
+   "name": "Kosovo",
+   "aliases": [],
+   "wiki": "Kosovo",
+   "popularity": 286472
+  },
+  {
+   "name": "Latvia",
+   "aliases": [],
+   "wiki": "Latvia",
+   "popularity": 202599
+  },
+  {
+   "name": "Liechtenstein",
+   "aliases": [],
+   "wiki": "Liechtenstein",
+   "popularity": 285751
+  },
+  {
+   "name": "Lithuania",
+   "aliases": [],
+   "wiki": "Lithuania",
+   "popularity": 243251
+  },
+  {
+   "name": "Luxembourg",
+   "aliases": [],
+   "wiki": "Luxembourg",
+   "popularity": 232303
+  },
+  {
+   "name": "Malta",
+   "aliases": [],
+   "wiki": "Malta",
+   "popularity": 295033
+  },
+  {
+   "name": "Moldova",
+   "aliases": [],
+   "wiki": "Moldova",
+   "popularity": 198856
+  },
+  {
+   "name": "Monaco",
+   "aliases": [],
+   "wiki": "Monaco",
+   "popularity": 287732
+  },
+  {
+   "name": "Montenegro",
+   "aliases": [],
+   "wiki": "Montenegro",
+   "popularity": 249115
+  },
+  {
+   "name": "Netherlands",
+   "aliases": [
+    "Holland",
+    "the Netherlands"
+   ],
+   "wiki": "Netherlands",
+   "popularity": 368269
+  },
+  {
+   "name": "North Macedonia",
+   "aliases": [
+    "Macedonia"
+   ],
+   "wiki": "North Macedonia",
+   "popularity": 216676
+  },
+  {
+   "name": "Norway",
+   "aliases": [],
+   "wiki": "Norway",
+   "popularity": 273941
+  },
+  {
+   "name": "Poland",
+   "aliases": [],
+   "wiki": "Poland",
+   "popularity": 424931
+  },
+  {
+   "name": "Portugal",
+   "aliases": [],
+   "wiki": "Portugal",
+   "popularity": 272565
+  },
+  {
+   "name": "Romania",
+   "aliases": [],
+   "wiki": "Romania",
+   "popularity": 268682
+  },
+  {
+   "name": "San Marino",
+   "aliases": [],
+   "wiki": "San Marino",
+   "popularity": 194544
+  },
+  {
+   "name": "Scotland",
+   "aliases": [],
+   "wiki": "Scotland",
+   "popularity": 247358
+  },
+  {
+   "name": "Serbia",
+   "aliases": [],
+   "wiki": "Serbia",
+   "popularity": 378719
+  },
+  {
+   "name": "Slovakia",
+   "aliases": [],
+   "wiki": "Slovakia",
+   "popularity": 204321
+  },
+  {
+   "name": "Slovenia",
+   "aliases": [],
+   "wiki": "Slovenia",
+   "popularity": 223697
+  },
+  {
+   "name": "Spain",
+   "aliases": [],
+   "wiki": "Spain",
+   "popularity": 450521
+  },
+  {
+   "name": "Sweden",
+   "aliases": [],
+   "wiki": "Sweden",
+   "popularity": 289590
+  },
+  {
+   "name": "Switzerland",
+   "aliases": [],
+   "wiki": "Switzerland",
+   "popularity": 325465
+  },
+  {
+   "name": "Ukraine",
+   "aliases": [],
+   "wiki": "Ukraine",
+   "popularity": 344561
+  },
+  {
+   "name": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "Britain"
+   ],
+   "wiki": "United Kingdom",
+   "popularity": 897148
+  },
+  {
+   "name": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Holy See"
+   ],
+   "wiki": "Vatican City",
+   "popularity": 212472
+  },
+  {
+   "name": "Wales",
+   "aliases": [],
+   "wiki": "Wales",
+   "popularity": 201184
+  }
+ ]
+}

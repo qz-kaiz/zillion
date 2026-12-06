@@ -1,0 +1,583 @@
+{
+ "id": "wordplay-rhymes-with-bear",
+ "fetchedAt": "2026-12-06T10:10:27.443Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "despair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 10.879714
+  },
+  {
+   "name": "glare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.815343
+  },
+  {
+   "name": "bare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 13.7492
+  },
+  {
+   "name": "declare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.974536
+  },
+  {
+   "name": "affair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 15.071653
+  },
+  {
+   "name": "flare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.236664
+  },
+  {
+   "name": "fair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 40.606866
+  },
+  {
+   "name": "welfare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 38.038145
+  },
+  {
+   "name": "aware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 46.339747
+  },
+  {
+   "name": "air",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 148.553832
+  },
+  {
+   "name": "square",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 45.370115
+  },
+  {
+   "name": "fare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.219849
+  },
+  {
+   "name": "unaware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.072866
+  },
+  {
+   "name": "flair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.060593
+  },
+  {
+   "name": "rare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 33.572475
+  },
+  {
+   "name": "snare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.116449
+  },
+  {
+   "name": "spare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 9.666552
+  },
+  {
+   "name": "impair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.845215
+  },
+  {
+   "name": "prepare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 22.961815
+  },
+  {
+   "name": "repair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 17.201678
+  },
+  {
+   "name": "nightmare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.184855
+  },
+  {
+   "name": "lair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.661137
+  },
+  {
+   "name": "tear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.880859
+  },
+  {
+   "name": "err",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.459177
+  },
+  {
+   "name": "wear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 24.617652
+  },
+  {
+   "name": "ware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.658556
+  },
+  {
+   "name": "hare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.633155
+  },
+  {
+   "name": "thoroughfare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.634939
+  },
+  {
+   "name": "mare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.916979
+  },
+  {
+   "name": "pair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 28.60582
+  },
+  {
+   "name": "there",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1429.256388
+  },
+  {
+   "name": "warfare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.128642
+  },
+  {
+   "name": "chair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 33.130938
+  },
+  {
+   "name": "unfair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.92455
+  },
+  {
+   "name": "share",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 65.634119
+  },
+  {
+   "name": "prayer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 26.435354
+  },
+  {
+   "name": "armchair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.456121
+  },
+  {
+   "name": "heir",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.336445
+  },
+  {
+   "name": "software",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 35.016875
+  },
+  {
+   "name": "hardware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.364133
+  },
+  {
+   "name": "fanfare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.723399
+  },
+  {
+   "name": "doctrinaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.548695
+  },
+  {
+   "name": "eyre",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.059495
+  },
+  {
+   "name": "where",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 397.281742
+  },
+  {
+   "name": "questionnaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.56664
+  },
+  {
+   "name": "everywhere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 22.049997
+  },
+  {
+   "name": "faire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.058766
+  },
+  {
+   "name": "swear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.713766
+  },
+  {
+   "name": "compare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 25.973501
+  },
+  {
+   "name": "scare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.768176
+  },
+  {
+   "name": "underwear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.755919
+  },
+  {
+   "name": "beware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.636164
+  },
+  {
+   "name": "elsewhere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 30.932006
+  },
+  {
+   "name": "healthcare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.089522
+  },
+  {
+   "name": "stair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.718317
+  },
+  {
+   "name": "earthenware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.797057
+  },
+  {
+   "name": "footwear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.114602
+  },
+  {
+   "name": "moliere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.79502
+  },
+  {
+   "name": "hair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 57.648662
+  },
+  {
+   "name": "pear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.79406
+  },
+  {
+   "name": "nowhere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.15094
+  },
+  {
+   "name": "their",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.880867
+  },
+  {
+   "name": "cher",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.53104
+  },
+  {
+   "name": "wheelchair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.224071
+  },
+  {
+   "name": "somewhere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 20.883884
+  },
+  {
+   "name": "anywhere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 16.659912
+  },
+  {
+   "name": "glassware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.60362
+  },
+  {
+   "name": "millionaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.310743
+  },
+  {
+   "name": "childcare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.066737
+  },
+  {
+   "name": "baer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.894804
+  },
+  {
+   "name": "nair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.523952
+  },
+  {
+   "name": "netware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.715019
+  },
+  {
+   "name": "sehr",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.614473
+  },
+  {
+   "name": "guerre",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.313066
+  },
+  {
+   "name": "adair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.668815
+  },
+  {
+   "name": "blair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.627749
+  },
+  {
+   "name": "care",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 155.544581
+  },
+  {
+   "name": "clair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.290209
+  },
+  {
+   "name": "claire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.49697
+  },
+  {
+   "name": "clare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.644552
+  },
+  {
+   "name": "dare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.276974
+  },
+  {
+   "name": "delaware",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.200703
+  },
+  {
+   "name": "ere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.720985
+  },
+  {
+   "name": "herr",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.625136
+  },
+  {
+   "name": "javier",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.518906
+  },
+  {
+   "name": "khmer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.251914
+  },
+  {
+   "name": "mair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.516123
+  },
+  {
+   "name": "medicare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.508001
+  },
+  {
+   "name": "mehr",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.80043
+  },
+  {
+   "name": "mer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.678673
+  },
+  {
+   "name": "pare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.812485
+  },
+  {
+   "name": "pierre",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 9.509345
+  },
+  {
+   "name": "sinclair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.668466
+  },
+  {
+   "name": "stare",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.212722
+  },
+  {
+   "name": "terre",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.214625
+  },
+  {
+   "name": "voltaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.358556
+  }
+ ]
+}

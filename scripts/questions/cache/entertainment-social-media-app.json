@@ -1,0 +1,300 @@
+{
+ "id": "entertainment-social-media-app",
+ "fetchedAt": "2026-12-06T10:10:10.297Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Instagram",
+   "aliases": [
+    "IG",
+    "Insta"
+   ],
+   "wiki": "Instagram",
+   "popularity": 1282572
+  },
+  {
+   "name": "TikTok",
+   "aliases": [
+    "Tik Tok"
+   ],
+   "wiki": "TikTok",
+   "popularity": 408213
+  },
+  {
+   "name": "Snapchat",
+   "aliases": [
+    "Snap"
+   ],
+   "wiki": "Snapchat",
+   "popularity": 275027
+  },
+  {
+   "name": "Facebook",
+   "aliases": [
+    "FB"
+   ],
+   "wiki": "Facebook",
+   "popularity": 1211611
+  },
+  {
+   "name": "X",
+   "aliases": [
+    "Twitter"
+   ],
+   "wiki": "X (social network)",
+   "popularity": 623441
+  },
+  {
+   "name": "YouTube",
+   "aliases": [],
+   "wiki": "YouTube",
+   "popularity": 2491912
+  },
+  {
+   "name": "Reddit",
+   "aliases": [],
+   "wiki": "Reddit",
+   "popularity": 478006
+  },
+  {
+   "name": "Pinterest",
+   "aliases": [],
+   "wiki": "Pinterest",
+   "popularity": 175877
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [],
+   "wiki": "LinkedIn",
+   "popularity": 174366
+  },
+  {
+   "name": "Discord",
+   "aliases": [],
+   "wiki": "Discord",
+   "popularity": 172653
+  },
+  {
+   "name": "WhatsApp",
+   "aliases": [
+    "Whatsapp"
+   ],
+   "wiki": "WhatsApp",
+   "popularity": 1269832
+  },
+  {
+   "name": "Threads",
+   "aliases": [],
+   "wiki": "Threads (social network)",
+   "popularity": 41381
+  },
+  {
+   "name": "BeReal",
+   "aliases": [
+    "Be Real"
+   ],
+   "wiki": "BeReal",
+   "popularity": 18371
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "wiki": "Tumblr",
+   "popularity": 60174
+  },
+  {
+   "name": "Telegram",
+   "aliases": [],
+   "wiki": "Telegram (software)",
+   "popularity": 243764
+  },
+  {
+   "name": "WeChat",
+   "aliases": [],
+   "wiki": "WeChat",
+   "popularity": 29606
+  },
+  {
+   "name": "Twitch",
+   "aliases": [],
+   "wiki": "Twitch (service)",
+   "popularity": 128198
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "wiki": "Bluesky",
+   "popularity": 58713
+  },
+  {
+   "name": "Messenger",
+   "aliases": [
+    "Facebook Messenger"
+   ],
+   "wiki": "Facebook Messenger",
+   "popularity": 91185
+  },
+  {
+   "name": "Vine",
+   "aliases": [],
+   "wiki": "Vine (service)",
+   "popularity": 39499
+  },
+  {
+   "name": "Myspace",
+   "aliases": [
+    "MySpace"
+   ],
+   "wiki": "Myspace",
+   "popularity": 60074
+  },
+  {
+   "name": "Clubhouse",
+   "aliases": [],
+   "wiki": "Clubhouse (app)",
+   "popularity": 8946
+  },
+  {
+   "name": "Google+",
+   "aliases": [
+    "Google Plus"
+   ],
+   "wiki": "Google+",
+   "popularity": 45176
+  },
+  {
+   "name": "Musical.ly",
+   "aliases": [
+    "Musically"
+   ],
+   "wiki": "Musical.ly",
+   "popularity": 23348
+  },
+  {
+   "name": "Line",
+   "aliases": [],
+   "wiki": "Line (software)",
+   "popularity": 16635
+  },
+  {
+   "name": "Kik",
+   "aliases": [],
+   "wiki": "Kik (app)",
+   "popularity": 10127
+  },
+  {
+   "name": "VSCO",
+   "aliases": [],
+   "wiki": "VSCO",
+   "popularity": 5980
+  },
+  {
+   "name": "Lemon8",
+   "aliases": [],
+   "wiki": "Lemon8",
+   "popularity": 4616
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [],
+   "wiki": "Mastodon (social network)",
+   "popularity": 21462
+  },
+  {
+   "name": "Truth Social",
+   "aliases": [],
+   "wiki": "Truth Social",
+   "popularity": 49591
+  },
+  {
+   "name": "Quora",
+   "aliases": [],
+   "wiki": "Quora",
+   "popularity": 24764
+  },
+  {
+   "name": "Nextdoor",
+   "aliases": [],
+   "wiki": "Nextdoor",
+   "popularity": 10498
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "wiki": "Yik Yak",
+   "popularity": 7629
+  },
+  {
+   "name": "Weibo",
+   "aliases": [
+    "Sina Weibo"
+   ],
+   "wiki": "Weibo",
+   "popularity": 15144
+  },
+  {
+   "name": "Xiaohongshu",
+   "aliases": [
+    "RedNote",
+    "Red Note"
+   ],
+   "wiki": "RedNote",
+   "popularity": 4310
+  },
+  {
+   "name": "Kuaishou",
+   "aliases": [],
+   "wiki": "Kuaishou",
+   "popularity": 7631
+  },
+  {
+   "name": "Douyin",
+   "aliases": [],
+   "wiki": "Douyin",
+   "popularity": 11685
+  },
+  {
+   "name": "Strava",
+   "aliases": [],
+   "wiki": "Strava",
+   "popularity": 13848
+  },
+  {
+   "name": "Letterboxd",
+   "aliases": [],
+   "wiki": "Letterboxd",
+   "popularity": 32475
+  },
+  {
+   "name": "Goodreads",
+   "aliases": [],
+   "wiki": "Goodreads",
+   "popularity": 15514
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "wiki": "Roblox",
+   "popularity": 499550
+  },
+  {
+   "name": "Signal",
+   "aliases": [],
+   "wiki": "Signal (software)",
+   "popularity": 58656
+  },
+  {
+   "name": "Gas",
+   "aliases": [],
+   "wiki": "Gas (app)",
+   "popularity": 2199
+  },
+  {
+   "name": "Locket",
+   "aliases": [],
+   "wiki": "Locket Widget",
+   "popularity": null,
+   "flag": "missing-page"
+  }
+ ]
+}

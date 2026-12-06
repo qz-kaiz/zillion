@@ -1,0 +1,287 @@
+{
+ "id": "entertainment-marvel-movie",
+ "fetchedAt": "2026-12-06T10:10:00.935Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Iron Man",
+   "aliases": [],
+   "wiki": "Iron Man (2008 film)",
+   "popularity": 170040
+  },
+  {
+   "name": "The Incredible Hulk",
+   "aliases": [
+    "Incredible Hulk"
+   ],
+   "wiki": "The Incredible Hulk (film)",
+   "popularity": 120021
+  },
+  {
+   "name": "Iron Man 2",
+   "aliases": [],
+   "wiki": "Iron Man 2",
+   "popularity": 95355
+  },
+  {
+   "name": "Thor",
+   "aliases": [],
+   "wiki": "Thor (film)",
+   "popularity": 104348
+  },
+  {
+   "name": "Captain America: The First Avenger",
+   "aliases": [
+    "The First Avenger"
+   ],
+   "wiki": "Captain America: The First Avenger",
+   "popularity": 113334
+  },
+  {
+   "name": "The Avengers",
+   "aliases": [
+    "Avengers"
+   ],
+   "wiki": "The Avengers (2012 film)",
+   "popularity": 205342
+  },
+  {
+   "name": "Iron Man 3",
+   "aliases": [],
+   "wiki": "Iron Man 3",
+   "popularity": 92247
+  },
+  {
+   "name": "Thor: The Dark World",
+   "aliases": [
+    "The Dark World"
+   ],
+   "wiki": "Thor: The Dark World",
+   "popularity": 76634
+  },
+  {
+   "name": "Captain America: The Winter Soldier",
+   "aliases": [
+    "The Winter Soldier",
+    "Winter Soldier"
+   ],
+   "wiki": "Captain America: The Winter Soldier",
+   "popularity": 104863
+  },
+  {
+   "name": "Guardians of the Galaxy",
+   "aliases": [],
+   "wiki": "Guardians of the Galaxy (film)",
+   "popularity": 142029
+  },
+  {
+   "name": "Avengers: Age of Ultron",
+   "aliases": [
+    "Age of Ultron"
+   ],
+   "wiki": "Avengers: Age of Ultron",
+   "popularity": 188282
+  },
+  {
+   "name": "Ant-Man",
+   "aliases": [],
+   "wiki": "Ant-Man (film)",
+   "popularity": 77078
+  },
+  {
+   "name": "Captain America: Civil War",
+   "aliases": [
+    "Civil War"
+   ],
+   "wiki": "Captain America: Civil War",
+   "popularity": 141051
+  },
+  {
+   "name": "Doctor Strange",
+   "aliases": [],
+   "wiki": "Doctor Strange (2016 film)",
+   "popularity": 97091
+  },
+  {
+   "name": "Guardians of the Galaxy Vol. 2",
+   "aliases": [
+    "Guardians 2"
+   ],
+   "wiki": "Guardians of the Galaxy Vol. 2",
+   "popularity": 75962
+  },
+  {
+   "name": "Spider-Man: Homecoming",
+   "aliases": [
+    "Homecoming"
+   ],
+   "wiki": "Spider-Man: Homecoming",
+   "popularity": 171537
+  },
+  {
+   "name": "Thor: Ragnarok",
+   "aliases": [
+    "Ragnarok"
+   ],
+   "wiki": "Thor: Ragnarok",
+   "popularity": 112877
+  },
+  {
+   "name": "Black Panther",
+   "aliases": [],
+   "wiki": "Black Panther (film)",
+   "popularity": 141456
+  },
+  {
+   "name": "Avengers: Infinity War",
+   "aliases": [
+    "Infinity War"
+   ],
+   "wiki": "Avengers: Infinity War",
+   "popularity": 197329
+  },
+  {
+   "name": "Ant-Man and the Wasp",
+   "aliases": [],
+   "wiki": "Ant-Man and the Wasp",
+   "popularity": 66960
+  },
+  {
+   "name": "Captain Marvel",
+   "aliases": [],
+   "wiki": "Captain Marvel (film)",
+   "popularity": 118213
+  },
+  {
+   "name": "Avengers: Endgame",
+   "aliases": [
+    "Endgame"
+   ],
+   "wiki": "Avengers: Endgame",
+   "popularity": 672635
+  },
+  {
+   "name": "Spider-Man: Far From Home",
+   "aliases": [
+    "Far From Home"
+   ],
+   "wiki": "Spider-Man: Far From Home",
+   "popularity": 151001
+  },
+  {
+   "name": "Black Widow",
+   "aliases": [],
+   "wiki": "Black Widow (2021 film)",
+   "popularity": 159381
+  },
+  {
+   "name": "Shang-Chi and the Legend of the Ten Rings",
+   "aliases": [
+    "Shang-Chi"
+   ],
+   "wiki": "Shang-Chi and the Legend of the Ten Rings",
+   "popularity": 196668
+  },
+  {
+   "name": "Eternals",
+   "aliases": [],
+   "wiki": "Eternals (film)",
+   "popularity": 175740
+  },
+  {
+   "name": "Spider-Man: No Way Home",
+   "aliases": [
+    "No Way Home"
+   ],
+   "wiki": "Spider-Man: No Way Home",
+   "popularity": 287372
+  },
+  {
+   "name": "Doctor Strange in the Multiverse of Madness",
+   "aliases": [
+    "Multiverse of Madness"
+   ],
+   "wiki": "Doctor Strange in the Multiverse of Madness",
+   "popularity": 243147
+  },
+  {
+   "name": "Thor: Love and Thunder",
+   "aliases": [
+    "Love and Thunder"
+   ],
+   "wiki": "Thor: Love and Thunder",
+   "popularity": 173527
+  },
+  {
+   "name": "Black Panther: Wakanda Forever",
+   "aliases": [
+    "Wakanda Forever"
+   ],
+   "wiki": "Black Panther: Wakanda Forever",
+   "popularity": 167459
+  },
+  {
+   "name": "Ant-Man and the Wasp: Quantumania",
+   "aliases": [
+    "Quantumania"
+   ],
+   "wiki": "Ant-Man and the Wasp: Quantumania",
+   "popularity": 118225
+  },
+  {
+   "name": "Guardians of the Galaxy Vol. 3",
+   "aliases": [
+    "Guardians 3"
+   ],
+   "wiki": "Guardians of the Galaxy Vol. 3",
+   "popularity": 152776
+  },
+  {
+   "name": "The Marvels",
+   "aliases": [],
+   "wiki": "The Marvels",
+   "popularity": 182157
+  },
+  {
+   "name": "Deadpool & Wolverine",
+   "aliases": [
+    "Deadpool and Wolverine"
+   ],
+   "wiki": "Deadpool & Wolverine",
+   "popularity": 274126
+  },
+  {
+   "name": "Captain America: Brave New World",
+   "aliases": [
+    "Brave New World"
+   ],
+   "wiki": "Captain America: Brave New World",
+   "popularity": 214423
+  },
+  {
+   "name": "Thunderbolts*",
+   "aliases": [
+    "Thunderbolts"
+   ],
+   "wiki": "Thunderbolts*",
+   "popularity": 380978
+  },
+  {
+   "name": "The Fantastic Four: First Steps",
+   "aliases": [
+    "Fantastic Four",
+    "Fantastic Four: First Steps"
+   ],
+   "wiki": "The Fantastic Four: First Steps",
+   "popularity": 315865
+  },
+  {
+   "name": "Spider-Man: Brand New Day",
+   "aliases": [
+    "Brand New Day"
+   ],
+   "wiki": "Spider-Man: Brand New Day",
+   "popularity": 1890539
+  }
+ ]
+}

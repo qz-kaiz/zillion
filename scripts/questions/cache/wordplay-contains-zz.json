@@ -1,0 +1,523 @@
+{
+ "id": "wordplay-contains-zz",
+ "fetchedAt": "2026-12-06T10:10:28.785Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "frazzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.126736
+  },
+  {
+   "name": "dazzling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.035018
+  },
+  {
+   "name": "quizzical",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.341519
+  },
+  {
+   "name": "buzz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.777297
+  },
+  {
+   "name": "mezzanine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.242832
+  },
+  {
+   "name": "blizzard",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.882223
+  },
+  {
+   "name": "muzzle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.404542
+  },
+  {
+   "name": "piazza",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.44036
+  },
+  {
+   "name": "fuzzy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.126966
+  },
+  {
+   "name": "puzzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.075775
+  },
+  {
+   "name": "drizzle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.735235
+  },
+  {
+   "name": "sizzle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.167616
+  },
+  {
+   "name": "puzzling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.408248
+  },
+  {
+   "name": "sizzling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.322385
+  },
+  {
+   "name": "jazz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.416283
+  },
+  {
+   "name": "embezzlement",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.449676
+  },
+  {
+   "name": "puzzlement",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.498036
+  },
+  {
+   "name": "dazzle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.470692
+  },
+  {
+   "name": "intermezzo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.145652
+  },
+  {
+   "name": "fuzz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.277545
+  },
+  {
+   "name": "whizzing",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.196343
+  },
+  {
+   "name": "puzzle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.528015
+  },
+  {
+   "name": "dazzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.814292
+  },
+  {
+   "name": "terrazzo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.104466
+  },
+  {
+   "name": "whizzed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.21137
+  },
+  {
+   "name": "fizz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.123985
+  },
+  {
+   "name": "palazzo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.992369
+  },
+  {
+   "name": "dizzy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.828872
+  },
+  {
+   "name": "buzzer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.54573
+  },
+  {
+   "name": "grizzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.321525
+  },
+  {
+   "name": "jazzy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.12297
+  },
+  {
+   "name": "dizzying",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.413643
+  },
+  {
+   "name": "quizzically",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.30976
+  },
+  {
+   "name": "nozzle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.45708
+  },
+  {
+   "name": "dizziness",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.963872
+  },
+  {
+   "name": "buzzword",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.105945
+  },
+  {
+   "name": "grizzly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.834394
+  },
+  {
+   "name": "guzzling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.101695
+  },
+  {
+   "name": "buzzed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.712768
+  },
+  {
+   "name": "quizzed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.180606
+  },
+  {
+   "name": "gizzard",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.185501
+  },
+  {
+   "name": "mezzo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.274377
+  },
+  {
+   "name": "embezzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.125562
+  },
+  {
+   "name": "fuzziness",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.223211
+  },
+  {
+   "name": "lizzie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.466007
+  },
+  {
+   "name": "nuzzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.19096
+  },
+  {
+   "name": "buzzard",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.369061
+  },
+  {
+   "name": "mozzarella",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.18587
+  },
+  {
+   "name": "frizzy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.106912
+  },
+  {
+   "name": "buzzing",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.176254
+  },
+  {
+   "name": "dazzlingly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.108387
+  },
+  {
+   "name": "sizzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.120524
+  },
+  {
+   "name": "muzzles",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.185549
+  },
+  {
+   "name": "ozzie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.173336
+  },
+  {
+   "name": "puzzles",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.663876
+  },
+  {
+   "name": "fizzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.17273
+  },
+  {
+   "name": "nuzzling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.120425
+  },
+  {
+   "name": "hazzard",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.145715
+  },
+  {
+   "name": "izzy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.234607
+  },
+  {
+   "name": "lizzy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.239288
+  },
+  {
+   "name": "rizzo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.276205
+  },
+  {
+   "name": "pazzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.103535
+  },
+  {
+   "name": "pizza",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.189117
+  },
+  {
+   "name": "mizzen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.171766
+  },
+  {
+   "name": "nebuchadnezzar",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.484443
+  },
+  {
+   "name": "belshazzar",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.109247
+  },
+  {
+   "name": "jacuzzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.199807
+  },
+  {
+   "name": "brazzaville",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.29229
+  },
+  {
+   "name": "drizzling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.187987
+  },
+  {
+   "name": "abruzzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.114499
+  },
+  {
+   "name": "dizzily",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.107189
+  },
+  {
+   "name": "muzzled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.127842
+  },
+  {
+   "name": "mazzini",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.390422
+  },
+  {
+   "name": "grizzlies",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.14497
+  },
+  {
+   "name": "buzzards",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.251676
+  },
+  {
+   "name": "arezzo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.199106
+  },
+  {
+   "name": "quizzes",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.339973
+  },
+  {
+   "name": "blizzards",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.215477
+  },
+  {
+   "name": "buzzes",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.100954
+  },
+  {
+   "name": "nozzles",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.793232
+  },
+  {
+   "name": "pestalozzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.22304
+  },
+  {
+   "name": "pizzas",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.262287
+  },
+  {
+   "name": "zz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.165709
+  },
+  {
+   "name": "rizzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.127001
+  },
+  {
+   "name": "strozzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.150963
+  },
+  {
+   "name": "mezzogiorno",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.12192
+  }
+ ]
+}

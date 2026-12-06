@@ -1,0 +1,406 @@
+{
+ "id": "entertainment-nintendo-character",
+ "fetchedAt": "2026-12-06T10:10:00.936Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Mario",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Luigi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Princess Peach",
+   "aliases": [
+    "Peach"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Bowser",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Yoshi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Link",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Princess Zelda",
+   "aliases": [
+    "Zelda"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Donkey Kong",
+   "aliases": [
+    "DK"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Kirby",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pikachu",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Toad",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Wario",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Waluigi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Ganondorf",
+   "aliases": [
+    "Ganon"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Samus",
+   "aliases": [
+    "Samus Aran"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fox McCloud",
+   "aliases": [
+    "Fox"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Diddy Kong",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Princess Daisy",
+   "aliases": [
+    "Daisy"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Rosalina",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Bowser Jr.",
+   "aliases": [
+    "Bowser Jr",
+    "Bowser Junior"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "King Dedede",
+   "aliases": [
+    "Dedede"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Meta Knight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Isabelle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Tom Nook",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Villager",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Inkling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Captain Falcon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ness",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Marth",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Shy Guy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Koopa Troopa",
+   "aliases": [
+    "Koopa"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Boo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Goomba",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Toadette",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Birdo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dry Bones",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Lakitu",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "King Boo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Captain Toad",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Olimar",
+   "aliases": [
+    "Captain Olimar"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Falco",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ike",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Lucina",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ice Climbers",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Little Mac",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sonic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Tingle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Navi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Midna",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Epona",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Cranky Kong",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Funky Kong",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Petey Piranha",
+   "aliases": [
+    "Piranha Plant"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Chain Chomp",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Kamek",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ridley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pauline",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Professor E. Gadd",
+   "aliases": [
+    "E Gadd"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nabbit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Shadow the Hedgehog",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "id": "food-ice-cream-flavor",
+ "fetchedAt": "2026-12-06T10:09:22.551Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Vanilla",
+   "aliases": [],
+   "wiki": "Vanilla ice cream",
+   "popularity": 4104
+  },
+  {
+   "name": "Chocolate",
+   "aliases": [],
+   "wiki": "Chocolate ice cream",
+   "popularity": 2945
+  },
+  {
+   "name": "Strawberry",
+   "aliases": [],
+   "wiki": "Strawberry ice cream",
+   "popularity": 2063
+  },
+  {
+   "name": "Mint chocolate chip",
+   "aliases": [
+    "mint chip",
+    "mint"
+   ],
+   "wiki": "Mint chocolate chip",
+   "popularity": 3483
+  },
+  {
+   "name": "Cookies and cream",
+   "aliases": [
+    "cookies n cream",
+    "cookies & cream",
+    "oreo"
+   ],
+   "wiki": "Cookies and cream",
+   "popularity": 4364
+  },
+  {
+   "name": "Cookie dough",
+   "aliases": [
+    "chocolate chip cookie dough"
+   ],
+   "wiki": "Chocolate chip cookie dough ice cream",
+   "popularity": 1549
+  },
+  {
+   "name": "Rocky road",
+   "aliases": [],
+   "wiki": "Rocky road (ice cream)",
+   "popularity": 8895
+  },
+  {
+   "name": "Butter pecan",
+   "aliases": [],
+   "wiki": "Butter pecan",
+   "popularity": 3055
+  },
+  {
+   "name": "Neapolitan",
+   "aliases": [],
+   "wiki": "Neapolitan ice cream",
+   "popularity": 17334
+  },
+  {
+   "name": "Pistachio",
+   "aliases": [],
+   "wiki": "Pistachio ice cream",
+   "popularity": 1654
+  },
+  {
+   "name": "Coffee",
+   "aliases": [],
+   "wiki": "Coffee ice cream",
+   "popularity": 547
+  },
+  {
+   "name": "Salted caramel",
+   "aliases": [
+    "caramel"
+   ],
+   "wiki": "Caramel",
+   "popularity": 20278
+  },
+  {
+   "name": "Chocolate chip",
+   "aliases": [],
+   "wiki": "Chocolate chip ice cream",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Moose tracks",
+   "aliases": [],
+   "wiki": "Moose Tracks",
+   "popularity": 3240
+  },
+  {
+   "name": "Birthday cake",
+   "aliases": [
+    "cake batter"
+   ],
+   "wiki": "Birthday cake ice cream",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cotton candy",
+   "aliases": [],
+   "wiki": "Cotton candy (ice cream)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Rainbow sherbet",
+   "aliases": [
+    "sherbet"
+   ],
+   "wiki": "Sherbet (frozen dessert)",
+   "popularity": 13345
+  },
+  {
+   "name": "Green tea",
+   "aliases": [
+    "matcha"
+   ],
+   "wiki": "Green tea ice cream",
+   "popularity": 2226
+  },
+  {
+   "name": "Ube",
+   "aliases": [],
+   "wiki": "Dioscorea alata",
+   "popularity": 44984
+  },
+  {
+   "name": "Mango",
+   "aliases": [],
+   "wiki": "Mango",
+   "popularity": 51562
+  },
+  {
+   "name": "Coconut",
+   "aliases": [],
+   "wiki": "Coconut",
+   "popularity": 58431
+  },
+  {
+   "name": "Banana",
+   "aliases": [],
+   "wiki": "Banana",
+   "popularity": 109741
+  },
+  {
+   "name": "Peanut butter",
+   "aliases": [],
+   "wiki": "Peanut butter",
+   "popularity": 32745
+  },
+  {
+   "name": "Black cherry",
+   "aliases": [
+    "cherry"
+   ],
+   "wiki": "Cherry",
+   "popularity": 35908
+  },
+  {
+   "name": "Butterscotch",
+   "aliases": [],
+   "wiki": "Butterscotch",
+   "popularity": 19786
+  },
+  {
+   "name": "Tutti frutti",
+   "aliases": [],
+   "wiki": "Tutti frutti",
+   "popularity": 10976
+  },
+  {
+   "name": "Spumoni",
+   "aliases": [],
+   "wiki": "Spumoni",
+   "popularity": 11999
+  },
+  {
+   "name": "Stracciatella",
+   "aliases": [],
+   "wiki": "Stracciatella (ice cream)",
+   "popularity": 12294
+  },
+  {
+   "name": "Dulce de leche",
+   "aliases": [],
+   "wiki": "Dulce de leche",
+   "popularity": 31945
+  },
+  {
+   "name": "Rum raisin",
+   "aliases": [
+    "rum and raisin"
+   ],
+   "wiki": "Rum raisin",
+   "popularity": 1944
+  },
+  {
+   "name": "French vanilla",
+   "aliases": [],
+   "wiki": "Vanilla",
+   "popularity": 41388
+  },
+  {
+   "name": "Pralines and cream",
+   "aliases": [
+    "praline"
+   ],
+   "wiki": "Pralines and cream",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cherry Garcia",
+   "aliases": [],
+   "wiki": "Cherry ice cream",
+   "popularity": 955
+  },
+  {
+   "name": "Chunky Monkey",
+   "aliases": [],
+   "wiki": "Chunky Monkey",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Phish Food",
+   "aliases": [],
+   "wiki": "Phish Food",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Black sesame",
+   "aliases": [],
+   "wiki": "Sesame",
+   "popularity": 40580
+  },
+  {
+   "name": "Lychee",
+   "aliases": [],
+   "wiki": "Lychee",
+   "popularity": 44471
+  },
+  {
+   "name": "Haupia",
+   "aliases": [],
+   "wiki": "Haupia",
+   "popularity": 3014
+  },
+  {
+   "name": "Kona coffee",
+   "aliases": [],
+   "wiki": "Kona coffee",
+   "popularity": 3227
+  },
+  {
+   "name": "Bubblegum",
+   "aliases": [
+    "bubble gum"
+   ],
+   "wiki": "Bubble gum",
+   "popularity": 12569
+  },
+  {
+   "name": "Superman",
+   "aliases": [],
+   "wiki": "Superman (ice cream flavor)",
+   "popularity": 8523
+  },
+  {
+   "name": "Pumpkin",
+   "aliases": [],
+   "wiki": "Pumpkin",
+   "popularity": 87697
+  },
+  {
+   "name": "Lavender",
+   "aliases": [],
+   "wiki": "Lavandula",
+   "popularity": 24571
+  },
+  {
+   "name": "Honey lavender",
+   "aliases": [],
+   "wiki": "Honey lavender",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Red bean",
+   "aliases": [],
+   "wiki": "Red bean ice cream",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Taro",
+   "aliases": [],
+   "wiki": "Taro",
+   "popularity": 70075
+  }
+ ]
+}

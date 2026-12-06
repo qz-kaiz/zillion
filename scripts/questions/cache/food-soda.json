@@ -1,0 +1,303 @@
+{
+ "id": "food-soda",
+ "fetchedAt": "2026-12-06T10:09:36.939Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Coca-Cola",
+   "aliases": [
+    "Coke",
+    "Coca Cola"
+   ],
+   "wiki": "Coca-Cola",
+   "popularity": 146116
+  },
+  {
+   "name": "Pepsi",
+   "aliases": [],
+   "wiki": "Pepsi",
+   "popularity": 75383
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "wiki": "Sprite (drink)",
+   "popularity": 22833
+  },
+  {
+   "name": "Dr Pepper",
+   "aliases": [
+    "Dr. Pepper"
+   ],
+   "wiki": "Dr Pepper",
+   "popularity": 88622
+  },
+  {
+   "name": "Mountain Dew",
+   "aliases": [
+    "Mtn Dew"
+   ],
+   "wiki": "Mountain Dew",
+   "popularity": 40057
+  },
+  {
+   "name": "Fanta",
+   "aliases": [],
+   "wiki": "Fanta",
+   "popularity": 47901
+  },
+  {
+   "name": "7 Up",
+   "aliases": [
+    "7Up",
+    "Seven Up"
+   ],
+   "wiki": "7 Up",
+   "popularity": 34749
+  },
+  {
+   "name": "Diet Coke",
+   "aliases": [],
+   "wiki": "Diet Coke",
+   "popularity": 21342
+  },
+  {
+   "name": "Coke Zero",
+   "aliases": [
+    "Coca-Cola Zero Sugar"
+   ],
+   "wiki": "Coca-Cola Zero Sugar",
+   "popularity": 19265
+  },
+  {
+   "name": "Pepsi Max",
+   "aliases": [
+    "Pepsi Zero Sugar"
+   ],
+   "wiki": "Pepsi Zero Sugar",
+   "popularity": 10182
+  },
+  {
+   "name": "Root beer",
+   "aliases": [],
+   "wiki": "Root beer",
+   "popularity": 49785
+  },
+  {
+   "name": "A&W Root Beer",
+   "aliases": [
+    "A&W"
+   ],
+   "wiki": "A&W Root Beer",
+   "popularity": 13960
+  },
+  {
+   "name": "Barq's",
+   "aliases": [
+    "Barqs"
+   ],
+   "wiki": "Barq's",
+   "popularity": 9092
+  },
+  {
+   "name": "Mug Root Beer",
+   "aliases": [
+    "Mug"
+   ],
+   "wiki": "Mug Root Beer",
+   "popularity": 6404
+  },
+  {
+   "name": "Canada Dry",
+   "aliases": [],
+   "wiki": "Canada Dry",
+   "popularity": 16158
+  },
+  {
+   "name": "Schweppes",
+   "aliases": [],
+   "wiki": "Schweppes",
+   "popularity": 21816
+  },
+  {
+   "name": "Ginger ale",
+   "aliases": [],
+   "wiki": "Ginger ale",
+   "popularity": 17899
+  },
+  {
+   "name": "Sunkist",
+   "aliases": [],
+   "wiki": "Sunkist (soft drink)",
+   "popularity": 8748
+  },
+  {
+   "name": "Crush",
+   "aliases": [],
+   "wiki": "Crush (drink)",
+   "popularity": 8109
+  },
+  {
+   "name": "Squirt",
+   "aliases": [],
+   "wiki": "Squirt (drink)",
+   "popularity": 9006
+  },
+  {
+   "name": "Fresca",
+   "aliases": [],
+   "wiki": "Fresca",
+   "popularity": 12602
+  },
+  {
+   "name": "Sierra Mist",
+   "aliases": [
+    "Starry"
+   ],
+   "wiki": "Starry (drink)",
+   "popularity": 15350
+  },
+  {
+   "name": "Mello Yello",
+   "aliases": [],
+   "wiki": "Mello Yello",
+   "popularity": 12712
+  },
+  {
+   "name": "Big Red",
+   "aliases": [],
+   "wiki": "Big Red (soft drink)",
+   "popularity": 11634
+  },
+  {
+   "name": "Jarritos",
+   "aliases": [],
+   "wiki": "Jarritos",
+   "popularity": 9622
+  },
+  {
+   "name": "Ramune",
+   "aliases": [],
+   "wiki": "Ramune",
+   "popularity": 22096
+  },
+  {
+   "name": "Red Bull",
+   "aliases": [],
+   "wiki": "Red Bull",
+   "popularity": 111902
+  },
+  {
+   "name": "Monster",
+   "aliases": [
+    "Monster Energy"
+   ],
+   "wiki": "Monster Energy",
+   "popularity": 66830
+  },
+  {
+   "name": "Olipop",
+   "aliases": [],
+   "wiki": "Olipop",
+   "popularity": 9080
+  },
+  {
+   "name": "Poppi",
+   "aliases": [],
+   "wiki": "Poppi",
+   "popularity": 698
+  },
+  {
+   "name": "Cactus Cooler",
+   "aliases": [],
+   "wiki": "Cactus Cooler",
+   "popularity": 4205
+  },
+  {
+   "name": "Shasta",
+   "aliases": [],
+   "wiki": "Shasta Beverages",
+   "popularity": 6002
+  },
+  {
+   "name": "Faygo",
+   "aliases": [],
+   "wiki": "Faygo",
+   "popularity": 17716
+  },
+  {
+   "name": "RC Cola",
+   "aliases": [
+    "Royal Crown"
+   ],
+   "wiki": "RC Cola",
+   "popularity": 31988
+  },
+  {
+   "name": "Vernors",
+   "aliases": [],
+   "wiki": "Vernors",
+   "popularity": 7713
+  },
+  {
+   "name": "Cheerwine",
+   "aliases": [],
+   "wiki": "Cheerwine",
+   "popularity": 10469
+  },
+  {
+   "name": "Inca Kola",
+   "aliases": [],
+   "wiki": "Inca Kola",
+   "popularity": 10530
+  },
+  {
+   "name": "Irn-Bru",
+   "aliases": [
+    "Irn Bru"
+   ],
+   "wiki": "Irn-Bru",
+   "popularity": 43518
+  },
+  {
+   "name": "Tab",
+   "aliases": [],
+   "wiki": "Tab (drink)",
+   "popularity": 26104
+  },
+  {
+   "name": "Surge",
+   "aliases": [],
+   "wiki": "Surge (drink)",
+   "popularity": 9160
+  },
+  {
+   "name": "Hawaiian Sun",
+   "aliases": [],
+   "wiki": "Hawaiian Sun",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "La Croix",
+   "aliases": [
+    "LaCroix"
+   ],
+   "wiki": "La Croix",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Calpico",
+   "aliases": [],
+   "wiki": "Calpis",
+   "popularity": 14407
+  },
+  {
+   "name": "Orangina",
+   "aliases": [],
+   "wiki": "Orangina",
+   "popularity": 11403
+  }
+ ]
+}

@@ -2,7 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { createMatcher } from '../src/core/match';
 import type { Question } from '../src/core/model';
 import { editDistance, normalize } from '../src/core/normalize';
-import { questionBank } from '../src/content';
+import legacy from './fixtures/legacyQuestions.json';
+
+// Fixed questions from the first bank, so these tests don't change with content.
+const questionBank = legacy as { questions: Question[] };
 
 const q = (id: string): Question => questionBank.questions.find((x) => x.id === id)!;
 

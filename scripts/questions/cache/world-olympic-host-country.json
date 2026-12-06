@@ -1,0 +1,166 @@
+{
+ "id": "world-olympic-host-country",
+ "fetchedAt": "2026-12-06T10:10:23.376Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "America"
+   ],
+   "wiki": "United States",
+   "popularity": 1826733
+  },
+  {
+   "name": "France",
+   "aliases": [],
+   "wiki": "France",
+   "popularity": 547228
+  },
+  {
+   "name": "Greece",
+   "aliases": [],
+   "wiki": "Greece",
+   "popularity": 271453
+  },
+  {
+   "name": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "England",
+    "Britain"
+   ],
+   "wiki": "United Kingdom",
+   "popularity": 897148
+  },
+  {
+   "name": "Sweden",
+   "aliases": [],
+   "wiki": "Sweden",
+   "popularity": 289590
+  },
+  {
+   "name": "Belgium",
+   "aliases": [],
+   "wiki": "Belgium",
+   "popularity": 259025
+  },
+  {
+   "name": "Netherlands",
+   "aliases": [
+    "Holland"
+   ],
+   "wiki": "Netherlands",
+   "popularity": 368269
+  },
+  {
+   "name": "Germany",
+   "aliases": [
+    "West Germany"
+   ],
+   "wiki": "Germany",
+   "popularity": 512393
+  },
+  {
+   "name": "Finland",
+   "aliases": [],
+   "wiki": "Finland",
+   "popularity": 263900
+  },
+  {
+   "name": "Australia",
+   "aliases": [],
+   "wiki": "Australia",
+   "popularity": 563527
+  },
+  {
+   "name": "Italy",
+   "aliases": [],
+   "wiki": "Italy",
+   "popularity": 366229
+  },
+  {
+   "name": "Japan",
+   "aliases": [],
+   "wiki": "Japan",
+   "popularity": 579837
+  },
+  {
+   "name": "Mexico",
+   "aliases": [],
+   "wiki": "Mexico",
+   "popularity": 415170
+  },
+  {
+   "name": "Canada",
+   "aliases": [],
+   "wiki": "Canada",
+   "popularity": 601401
+  },
+  {
+   "name": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "Russia"
+   ],
+   "wiki": "Soviet Union",
+   "popularity": 532398
+  },
+  {
+   "name": "South Korea",
+   "aliases": [
+    "Korea"
+   ],
+   "wiki": "South Korea",
+   "popularity": 336809
+  },
+  {
+   "name": "Spain",
+   "aliases": [],
+   "wiki": "Spain",
+   "popularity": 450521
+  },
+  {
+   "name": "China",
+   "aliases": [],
+   "wiki": "China",
+   "popularity": 726042
+  },
+  {
+   "name": "Brazil",
+   "aliases": [],
+   "wiki": "Brazil",
+   "popularity": 515272
+  },
+  {
+   "name": "Switzerland",
+   "aliases": [],
+   "wiki": "Switzerland",
+   "popularity": 325465
+  },
+  {
+   "name": "Norway",
+   "aliases": [],
+   "wiki": "Norway",
+   "popularity": 273941
+  },
+  {
+   "name": "Austria",
+   "aliases": [],
+   "wiki": "Austria",
+   "popularity": 263792
+  },
+  {
+   "name": "Yugoslavia",
+   "aliases": [
+    "Bosnia",
+    "Bosnia and Herzegovina"
+   ],
+   "wiki": "Yugoslavia",
+   "popularity": 202283
+  }
+ ]
+}

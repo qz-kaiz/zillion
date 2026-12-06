@@ -1,0 +1,589 @@
+{
+ "id": "wordplay-starts-with-qu",
+ "fetchedAt": "2026-12-06T10:10:27.569Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "quiescent",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.115355
+  },
+  {
+   "name": "quaint",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.654696
+  },
+  {
+   "name": "quarry",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.305601
+  },
+  {
+   "name": "query",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.871231
+  },
+  {
+   "name": "quest",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 9.830866
+  },
+  {
+   "name": "quiver",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.001915
+  },
+  {
+   "name": "quality",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 100.378586
+  },
+  {
+   "name": "queer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.01406
+  },
+  {
+   "name": "queried",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.208033
+  },
+  {
+   "name": "question",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 183.700459
+  },
+  {
+   "name": "quivering",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.376759
+  },
+  {
+   "name": "quiet",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 30.55472
+  },
+  {
+   "name": "quail",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.083247
+  },
+  {
+   "name": "questioning",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.887986
+  },
+  {
+   "name": "quarter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 23.360784
+  },
+  {
+   "name": "questionable",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.065841
+  },
+  {
+   "name": "queen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 27.616301
+  },
+  {
+   "name": "quid",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.477939
+  },
+  {
+   "name": "quantity",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 27.69009
+  },
+  {
+   "name": "quietly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 16.251323
+  },
+  {
+   "name": "quarrel",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.230829
+  },
+  {
+   "name": "quaternary",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.960075
+  },
+  {
+   "name": "quod",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.81495
+  },
+  {
+   "name": "quartet",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.971154
+  },
+  {
+   "name": "quantify",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.948813
+  },
+  {
+   "name": "qualities",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 23.025314
+  },
+  {
+   "name": "queue",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.940247
+  },
+  {
+   "name": "quorum",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.145362
+  },
+  {
+   "name": "quay",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.182223
+  },
+  {
+   "name": "qualified",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 13.432999
+  },
+  {
+   "name": "quaker",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.405002
+  },
+  {
+   "name": "qualification",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.488946
+  },
+  {
+   "name": "quite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 147.135294
+  },
+  {
+   "name": "quarantine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.215132
+  },
+  {
+   "name": "quasi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.514589
+  },
+  {
+   "name": "quick",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 28.974385
+  },
+  {
+   "name": "quit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.382827
+  },
+  {
+   "name": "qualify",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.107035
+  },
+  {
+   "name": "quadrant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.32512
+  },
+  {
+   "name": "quiz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.406801
+  },
+  {
+   "name": "quadrangle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.023486
+  },
+  {
+   "name": "quickly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 66.779318
+  },
+  {
+   "name": "quarters",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 14.849996
+  },
+  {
+   "name": "quenched",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.155431
+  },
+  {
+   "name": "questioned",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 10.455368
+  },
+  {
+   "name": "qualifications",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.528622
+  },
+  {
+   "name": "quia",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.083988
+  },
+  {
+   "name": "quantum",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.37809
+  },
+  {
+   "name": "quote",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.002022
+  },
+  {
+   "name": "quench",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.040654
+  },
+  {
+   "name": "qualitative",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.381729
+  },
+  {
+   "name": "quart",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.485264
+  },
+  {
+   "name": "quantitative",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 17.043449
+  },
+  {
+   "name": "quilt",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.124785
+  },
+  {
+   "name": "questionnaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.56664
+  },
+  {
+   "name": "quenching",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.369889
+  },
+  {
+   "name": "quantification",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.116521
+  },
+  {
+   "name": "quieter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.125654
+  },
+  {
+   "name": "quitting",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.181795
+  },
+  {
+   "name": "quotation",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.064605
+  },
+  {
+   "name": "quota",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.763241
+  },
+  {
+   "name": "quartz",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.261502
+  },
+  {
+   "name": "quark",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.015725
+  },
+  {
+   "name": "quicker",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.643152
+  },
+  {
+   "name": "questions",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 112.837513
+  },
+  {
+   "name": "quantified",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.665505
+  },
+  {
+   "name": "quarrels",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.253884
+  },
+  {
+   "name": "quarterly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 18.663939
+  },
+  {
+   "name": "qua",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.974714
+  },
+  {
+   "name": "qualitatively",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.471612
+  },
+  {
+   "name": "quoted",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 29.634737
+  },
+  {
+   "name": "quotes",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.264234
+  },
+  {
+   "name": "quixote",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.10952
+  },
+  {
+   "name": "quotient",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.442953
+  },
+  {
+   "name": "quran",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.222711
+  },
+  {
+   "name": "qualifying",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.991826
+  },
+  {
+   "name": "queens",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.74767
+  },
+  {
+   "name": "quadratic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.121547
+  },
+  {
+   "name": "quo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.881157
+  },
+  {
+   "name": "quotas",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.007559
+  },
+  {
+   "name": "queries",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.235986
+  },
+  {
+   "name": "quotations",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.85046
+  },
+  {
+   "name": "quentin",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.300619
+  },
+  {
+   "name": "qumran",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.020803
+  },
+  {
+   "name": "qualifies",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.150504
+  },
+  {
+   "name": "quam",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.435389
+  },
+  {
+   "name": "quebec",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.640623
+  },
+  {
+   "name": "queensland",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.666928
+  },
+  {
+   "name": "quakers",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.702774
+  },
+  {
+   "name": "quincy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.80246
+  },
+  {
+   "name": "quantitatively",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.277691
+  },
+  {
+   "name": "que",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 20.630254
+  },
+  {
+   "name": "quickened",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.156446
+  },
+  {
+   "name": "quoting",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.450698
+  },
+  {
+   "name": "quantities",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 18.414983
+  },
+  {
+   "name": "questionnaires",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.458452
+  },
+  {
+   "name": "queues",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.085257
+  }
+ ]
+}

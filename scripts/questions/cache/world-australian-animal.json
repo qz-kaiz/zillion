@@ -1,0 +1,282 @@
+{
+ "id": "world-australian-animal",
+ "fetchedAt": "2026-12-06T10:10:19.894Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Kangaroo",
+   "aliases": [],
+   "wiki": "Kangaroo",
+   "popularity": 90652
+  },
+  {
+   "name": "Koala",
+   "aliases": [],
+   "wiki": "Koala",
+   "popularity": 83800
+  },
+  {
+   "name": "Wombat",
+   "aliases": [],
+   "wiki": "Wombat",
+   "popularity": 66772
+  },
+  {
+   "name": "Platypus",
+   "aliases": [],
+   "wiki": "Platypus",
+   "popularity": 134293
+  },
+  {
+   "name": "Echidna",
+   "aliases": [],
+   "wiki": "Echidna",
+   "popularity": 83954
+  },
+  {
+   "name": "Emu",
+   "aliases": [],
+   "wiki": "Emu",
+   "popularity": 66314
+  },
+  {
+   "name": "Wallaby",
+   "aliases": [],
+   "wiki": "Wallaby",
+   "popularity": 40182
+  },
+  {
+   "name": "Tasmanian devil",
+   "aliases": [],
+   "wiki": "Tasmanian devil",
+   "popularity": 92434
+  },
+  {
+   "name": "Dingo",
+   "aliases": [],
+   "wiki": "Dingo",
+   "popularity": 98311
+  },
+  {
+   "name": "Kookaburra",
+   "aliases": [],
+   "wiki": "Kookaburra",
+   "popularity": 40197
+  },
+  {
+   "name": "Quokka",
+   "aliases": [],
+   "wiki": "Quokka",
+   "popularity": 94676
+  },
+  {
+   "name": "Cassowary",
+   "aliases": [
+    "Southern cassowary"
+   ],
+   "wiki": "Cassowary",
+   "popularity": 107293
+  },
+  {
+   "name": "Sugar glider",
+   "aliases": [],
+   "wiki": "Sugar glider",
+   "popularity": 43276
+  },
+  {
+   "name": "Possum",
+   "aliases": [
+    "opossum"
+   ],
+   "wiki": "Phalangeriformes",
+   "popularity": 16809
+  },
+  {
+   "name": "Bilby",
+   "aliases": [],
+   "wiki": "Macrotis",
+   "popularity": 6419
+  },
+  {
+   "name": "Numbat",
+   "aliases": [],
+   "wiki": "Numbat",
+   "popularity": 20755
+  },
+  {
+   "name": "Quoll",
+   "aliases": [],
+   "wiki": "Quoll",
+   "popularity": 15127
+  },
+  {
+   "name": "Bandicoot",
+   "aliases": [],
+   "wiki": "Bandicoot",
+   "popularity": 24772
+  },
+  {
+   "name": "Thylacine",
+   "aliases": [
+    "Tasmanian tiger"
+   ],
+   "wiki": "Thylacine",
+   "popularity": 109129
+  },
+  {
+   "name": "Cockatoo",
+   "aliases": [],
+   "wiki": "Cockatoo",
+   "popularity": 32641
+  },
+  {
+   "name": "Budgerigar",
+   "aliases": [
+    "budgie",
+    "parakeet"
+   ],
+   "wiki": "Budgerigar",
+   "popularity": 49217
+  },
+  {
+   "name": "Galah",
+   "aliases": [],
+   "wiki": "Galah",
+   "popularity": 16260
+  },
+  {
+   "name": "Lyrebird",
+   "aliases": [],
+   "wiki": "Lyrebird",
+   "popularity": 16757
+  },
+  {
+   "name": "Frilled lizard",
+   "aliases": [
+    "frilled-neck lizard"
+   ],
+   "wiki": "Frilled lizard",
+   "popularity": 13931
+  },
+  {
+   "name": "Thorny devil",
+   "aliases": [],
+   "wiki": "Thorny devil",
+   "popularity": 14058
+  },
+  {
+   "name": "Saltwater crocodile",
+   "aliases": [
+    "crocodile",
+    "croc"
+   ],
+   "wiki": "Saltwater crocodile",
+   "popularity": 104922
+  },
+  {
+   "name": "Funnel-web spider",
+   "aliases": [
+    "funnel web spider",
+    "funnel web"
+   ],
+   "wiki": "Australian funnel-web spider",
+   "popularity": 24654
+  },
+  {
+   "name": "Redback spider",
+   "aliases": [
+    "redback"
+   ],
+   "wiki": "Redback spider",
+   "popularity": 32064
+  },
+  {
+   "name": "Taipan",
+   "aliases": [
+    "inland taipan"
+   ],
+   "wiki": "Taipan",
+   "popularity": 12581
+  },
+  {
+   "name": "Box jellyfish",
+   "aliases": [],
+   "wiki": "Box jellyfish",
+   "popularity": 43909
+  },
+  {
+   "name": "Great white shark",
+   "aliases": [
+    "shark"
+   ],
+   "wiki": "Great white shark",
+   "popularity": 157911
+  },
+  {
+   "name": "Bearded dragon",
+   "aliases": [],
+   "wiki": "Pogona",
+   "popularity": 20150
+  },
+  {
+   "name": "Blue-ringed octopus",
+   "aliases": [
+    "blue ringed octopus"
+   ],
+   "wiki": "Blue-ringed octopus",
+   "popularity": 90888
+  },
+  {
+   "name": "Huntsman spider",
+   "aliases": [],
+   "wiki": "Huntsman spider",
+   "popularity": 68077
+  },
+  {
+   "name": "Tree kangaroo",
+   "aliases": [],
+   "wiki": "Tree-kangaroo",
+   "popularity": 21548
+  },
+  {
+   "name": "Black swan",
+   "aliases": [],
+   "wiki": "Black swan",
+   "popularity": 21708
+  },
+  {
+   "name": "Goanna",
+   "aliases": [],
+   "wiki": "Goanna",
+   "popularity": 14646
+  },
+  {
+   "name": "Flying fox",
+   "aliases": [
+    "fruit bat"
+   ],
+   "wiki": "Pteropus",
+   "popularity": 29935
+  },
+  {
+   "name": "Cane toad",
+   "aliases": [],
+   "wiki": "Cane toad",
+   "popularity": 37164
+  },
+  {
+   "name": "Dugong",
+   "aliases": [],
+   "wiki": "Dugong",
+   "popularity": 81921
+  },
+  {
+   "name": "Rainbow lorikeet",
+   "aliases": [
+    "lorikeet"
+   ],
+   "wiki": "Rainbow lorikeet",
+   "popularity": 18930
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "id": "entertainment-marvel-hero",
+ "fetchedAt": "2026-12-06T10:09:59.691Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Spider-Man",
+   "aliases": [
+    "Spiderman",
+    "Spider Man",
+    "Peter Parker"
+   ],
+   "wiki": "Spider-Man",
+   "popularity": 248524
+  },
+  {
+   "name": "Iron Man",
+   "aliases": [
+    "Ironman",
+    "Tony Stark"
+   ],
+   "wiki": "Iron Man",
+   "popularity": 85153
+  },
+  {
+   "name": "Captain America",
+   "aliases": [
+    "Cap",
+    "Steve Rogers"
+   ],
+   "wiki": "Captain America",
+   "popularity": 92003
+  },
+  {
+   "name": "Thor",
+   "aliases": [],
+   "wiki": "Thor (Marvel Comics)",
+   "popularity": 32918
+  },
+  {
+   "name": "Hulk",
+   "aliases": [
+    "The Hulk",
+    "Bruce Banner"
+   ],
+   "wiki": "Hulk",
+   "popularity": 81980
+  },
+  {
+   "name": "Black Widow",
+   "aliases": [
+    "Natasha Romanoff"
+   ],
+   "wiki": "Black Widow (Natasha Romanova)",
+   "popularity": 29611
+  },
+  {
+   "name": "Hawkeye",
+   "aliases": [
+    "Clint Barton"
+   ],
+   "wiki": "Hawkeye (Clint Barton)",
+   "popularity": 29066
+  },
+  {
+   "name": "Black Panther",
+   "aliases": [
+    "T'Challa"
+   ],
+   "wiki": "Black Panther (character)",
+   "popularity": 37475
+  },
+  {
+   "name": "Doctor Strange",
+   "aliases": [
+    "Dr Strange",
+    "Dr. Strange"
+   ],
+   "wiki": "Doctor Strange",
+   "popularity": 52746
+  },
+  {
+   "name": "Wolverine",
+   "aliases": [
+    "Logan"
+   ],
+   "wiki": "Wolverine (character)",
+   "popularity": 81857
+  },
+  {
+   "name": "Deadpool",
+   "aliases": [],
+   "wiki": "Deadpool",
+   "popularity": 67345
+  },
+  {
+   "name": "Ant-Man",
+   "aliases": [
+    "Antman",
+    "Scott Lang"
+   ],
+   "wiki": "Ant-Man (Scott Lang)",
+   "popularity": 12535
+  },
+  {
+   "name": "Wasp",
+   "aliases": [],
+   "wiki": "Wasp (character)",
+   "popularity": 22807
+  },
+  {
+   "name": "Captain Marvel",
+   "aliases": [
+    "Carol Danvers"
+   ],
+   "wiki": "Carol Danvers",
+   "popularity": 36423
+  },
+  {
+   "name": "Scarlet Witch",
+   "aliases": [
+    "Wanda",
+    "Wanda Maximoff"
+   ],
+   "wiki": "Scarlet Witch",
+   "popularity": 130198
+  },
+  {
+   "name": "Vision",
+   "aliases": [],
+   "wiki": "Vision (Marvel Comics)",
+   "popularity": 105614
+  },
+  {
+   "name": "Falcon",
+   "aliases": [
+    "Sam Wilson"
+   ],
+   "wiki": "Sam Wilson (Marvel Cinematic Universe)",
+   "popularity": 40130
+  },
+  {
+   "name": "Winter Soldier",
+   "aliases": [
+    "Bucky",
+    "Bucky Barnes"
+   ],
+   "wiki": "Bucky Barnes",
+   "popularity": 38039
+  },
+  {
+   "name": "Star-Lord",
+   "aliases": [
+    "Starlord",
+    "Peter Quill"
+   ],
+   "wiki": "Star-Lord",
+   "popularity": 20886
+  },
+  {
+   "name": "Groot",
+   "aliases": [],
+   "wiki": "Groot",
+   "popularity": 19098
+  },
+  {
+   "name": "Rocket Raccoon",
+   "aliases": [
+    "Rocket"
+   ],
+   "wiki": "Rocket Raccoon",
+   "popularity": 16696
+  },
+  {
+   "name": "Gamora",
+   "aliases": [],
+   "wiki": "Gamora",
+   "popularity": 14382
+  },
+  {
+   "name": "Drax",
+   "aliases": [
+    "Drax the Destroyer"
+   ],
+   "wiki": "Drax the Destroyer",
+   "popularity": 11917
+  },
+  {
+   "name": "Mantis",
+   "aliases": [],
+   "wiki": "Mantis (Marvel Comics)",
+   "popularity": 11891
+  },
+  {
+   "name": "Storm",
+   "aliases": [],
+   "wiki": "Storm (Marvel Comics)",
+   "popularity": 43266
+  },
+  {
+   "name": "Cyclops",
+   "aliases": [],
+   "wiki": "Cyclops (Marvel Comics)",
+   "popularity": 82556
+  },
+  {
+   "name": "Jean Grey",
+   "aliases": [
+    "Phoenix"
+   ],
+   "wiki": "Jean Grey",
+   "popularity": 208220
+  },
+  {
+   "name": "Professor X",
+   "aliases": [
+    "Charles Xavier",
+    "Professor Xavier"
+   ],
+   "wiki": "Professor X",
+   "popularity": 63239
+  },
+  {
+   "name": "Beast",
+   "aliases": [],
+   "wiki": "Beast (Marvel Comics)",
+   "popularity": 39465
+  },
+  {
+   "name": "Rogue",
+   "aliases": [],
+   "wiki": "Rogue (Marvel Comics)",
+   "popularity": 107115
+  },
+  {
+   "name": "Gambit",
+   "aliases": [],
+   "wiki": "Gambit (Marvel Comics)",
+   "popularity": 72422
+  },
+  {
+   "name": "Nightcrawler",
+   "aliases": [],
+   "wiki": "Nightcrawler (character)",
+   "popularity": 80350
+  },
+  {
+   "name": "Iceman",
+   "aliases": [],
+   "wiki": "Iceman (Marvel Comics)",
+   "popularity": 35384
+  },
+  {
+   "name": "Colossus",
+   "aliases": [],
+   "wiki": "Colossus (character)",
+   "popularity": 26199
+  },
+  {
+   "name": "Daredevil",
+   "aliases": [],
+   "wiki": "Daredevil (Marvel Comics character)",
+   "popularity": 39522
+  },
+  {
+   "name": "Punisher",
+   "aliases": [
+    "The Punisher"
+   ],
+   "wiki": "Punisher",
+   "popularity": 82942
+  },
+  {
+   "name": "Luke Cage",
+   "aliases": [],
+   "wiki": "Luke Cage",
+   "popularity": 29811
+  },
+  {
+   "name": "Jessica Jones",
+   "aliases": [],
+   "wiki": "Jessica Jones",
+   "popularity": 32092
+  },
+  {
+   "name": "Iron Fist",
+   "aliases": [],
+   "wiki": "Iron Fist (character)",
+   "popularity": 20954
+  },
+  {
+   "name": "Moon Knight",
+   "aliases": [],
+   "wiki": "Moon Knight",
+   "popularity": 53323
+  },
+  {
+   "name": "Ms. Marvel",
+   "aliases": [
+    "Kamala Khan"
+   ],
+   "wiki": "Kamala Khan",
+   "popularity": 27217
+  },
+  {
+   "name": "She-Hulk",
+   "aliases": [
+    "She Hulk"
+   ],
+   "wiki": "She-Hulk",
+   "popularity": 25821
+  },
+  {
+   "name": "Shang-Chi",
+   "aliases": [
+    "Shang Chi"
+   ],
+   "wiki": "Shang-Chi",
+   "popularity": 35491
+  },
+  {
+   "name": "Silver Surfer",
+   "aliases": [],
+   "wiki": "Silver Surfer",
+   "popularity": 46300
+  },
+  {
+   "name": "Mister Fantastic",
+   "aliases": [
+    "Mr Fantastic",
+    "Reed Richards"
+   ],
+   "wiki": "Mister Fantastic",
+   "popularity": 45512
+  },
+  {
+   "name": "Invisible Woman",
+   "aliases": [
+    "Sue Storm"
+   ],
+   "wiki": "Invisible Woman",
+   "popularity": 25471
+  },
+  {
+   "name": "Human Torch",
+   "aliases": [
+    "Johnny Storm"
+   ],
+   "wiki": "Human Torch",
+   "popularity": 41983
+  },
+  {
+   "name": "The Thing",
+   "aliases": [
+    "Thing",
+    "Ben Grimm"
+   ],
+   "wiki": "Thing (Marvel Comics)",
+   "popularity": 30223
+  },
+  {
+   "name": "Ghost Rider",
+   "aliases": [],
+   "wiki": "Ghost Rider",
+   "popularity": 62341
+  },
+  {
+   "name": "Blade",
+   "aliases": [],
+   "wiki": "Blade (character)",
+   "popularity": 41786
+  },
+  {
+   "name": "Nick Fury",
+   "aliases": [],
+   "wiki": "Nick Fury",
+   "popularity": 20966
+  },
+  {
+   "name": "Miles Morales",
+   "aliases": [],
+   "wiki": "Miles Morales",
+   "popularity": 59391
+  },
+  {
+   "name": "Spider-Gwen",
+   "aliases": [
+    "Gwen Stacy",
+    "Ghost-Spider"
+   ],
+   "wiki": "Spider-Gwen",
+   "popularity": 6502
+  },
+  {
+   "name": "War Machine",
+   "aliases": [],
+   "wiki": "War Machine",
+   "popularity": 17250
+  },
+  {
+   "name": "Squirrel Girl",
+   "aliases": [],
+   "wiki": "Squirrel Girl",
+   "popularity": 22319
+  },
+  {
+   "name": "Nova",
+   "aliases": [],
+   "wiki": "Nova (Richard Rider)",
+   "popularity": 24868
+  },
+  {
+   "name": "Adam Warlock",
+   "aliases": [],
+   "wiki": "Adam Warlock",
+   "popularity": 28018
+  },
+  {
+   "name": "Sentry",
+   "aliases": [],
+   "wiki": "Sentry (Robert Reynolds)",
+   "popularity": 129651
+  },
+  {
+   "name": "Yelena Belova",
+   "aliases": [
+    "Yelena"
+   ],
+   "wiki": "Yelena Belova",
+   "popularity": 54563
+  },
+  {
+   "name": "America Chavez",
+   "aliases": [],
+   "wiki": "America Chavez",
+   "popularity": 37566
+  },
+  {
+   "name": "Echo",
+   "aliases": [],
+   "wiki": "Echo (Marvel Comics)",
+   "popularity": 14005
+  }
+ ]
+}

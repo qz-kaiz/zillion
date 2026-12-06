@@ -1,0 +1,325 @@
+{
+ "id": "world-island-nation",
+ "fetchedAt": "2026-12-06T10:10:22.234Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Japan",
+   "aliases": [],
+   "wiki": "Japan",
+   "popularity": 579837
+  },
+  {
+   "name": "Philippines",
+   "aliases": [
+    "the Philippines"
+   ],
+   "wiki": "Philippines",
+   "popularity": 456679
+  },
+  {
+   "name": "Indonesia",
+   "aliases": [],
+   "wiki": "Indonesia",
+   "popularity": 450075
+  },
+  {
+   "name": "New Zealand",
+   "aliases": [],
+   "wiki": "New Zealand",
+   "popularity": 442266
+  },
+  {
+   "name": "Iceland",
+   "aliases": [],
+   "wiki": "Iceland",
+   "popularity": 234310
+  },
+  {
+   "name": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "Britain"
+   ],
+   "wiki": "United Kingdom",
+   "popularity": 897148
+  },
+  {
+   "name": "Ireland",
+   "aliases": [
+    "Republic of Ireland"
+   ],
+   "wiki": "Republic of Ireland",
+   "popularity": 214827
+  },
+  {
+   "name": "Madagascar",
+   "aliases": [],
+   "wiki": "Madagascar",
+   "popularity": 207400
+  },
+  {
+   "name": "Sri Lanka",
+   "aliases": [],
+   "wiki": "Sri Lanka",
+   "popularity": 336116
+  },
+  {
+   "name": "Cuba",
+   "aliases": [],
+   "wiki": "Cuba",
+   "popularity": 223920
+  },
+  {
+   "name": "Jamaica",
+   "aliases": [],
+   "wiki": "Jamaica",
+   "popularity": 180073
+  },
+  {
+   "name": "Haiti",
+   "aliases": [],
+   "wiki": "Haiti",
+   "popularity": 274222
+  },
+  {
+   "name": "Dominican Republic",
+   "aliases": [],
+   "wiki": "Dominican Republic",
+   "popularity": 228809
+  },
+  {
+   "name": "Bahamas",
+   "aliases": [
+    "the Bahamas"
+   ],
+   "wiki": "The Bahamas",
+   "popularity": 200649
+  },
+  {
+   "name": "Barbados",
+   "aliases": [],
+   "wiki": "Barbados",
+   "popularity": 155407
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "aliases": [
+    "Trinidad"
+   ],
+   "wiki": "Trinidad and Tobago",
+   "popularity": 177875
+  },
+  {
+   "name": "Fiji",
+   "aliases": [],
+   "wiki": "Fiji",
+   "popularity": 210769
+  },
+  {
+   "name": "Samoa",
+   "aliases": [],
+   "wiki": "Samoa",
+   "popularity": 161192
+  },
+  {
+   "name": "Tonga",
+   "aliases": [],
+   "wiki": "Tonga",
+   "popularity": 153363
+  },
+  {
+   "name": "Tuvalu",
+   "aliases": [],
+   "wiki": "Tuvalu",
+   "popularity": 116558
+  },
+  {
+   "name": "Kiribati",
+   "aliases": [],
+   "wiki": "Kiribati",
+   "popularity": 196673
+  },
+  {
+   "name": "Nauru",
+   "aliases": [],
+   "wiki": "Nauru",
+   "popularity": 169544
+  },
+  {
+   "name": "Palau",
+   "aliases": [],
+   "wiki": "Palau",
+   "popularity": 132550
+  },
+  {
+   "name": "Marshall Islands",
+   "aliases": [],
+   "wiki": "Marshall Islands",
+   "popularity": 113539
+  },
+  {
+   "name": "Federated States of Micronesia",
+   "aliases": [
+    "Micronesia"
+   ],
+   "wiki": "Federated States of Micronesia",
+   "popularity": 74962
+  },
+  {
+   "name": "Solomon Islands",
+   "aliases": [],
+   "wiki": "Solomon Islands",
+   "popularity": 108411
+  },
+  {
+   "name": "Vanuatu",
+   "aliases": [],
+   "wiki": "Vanuatu",
+   "popularity": 164780
+  },
+  {
+   "name": "Papua New Guinea",
+   "aliases": [
+    "PNG"
+   ],
+   "wiki": "Papua New Guinea",
+   "popularity": 232587
+  },
+  {
+   "name": "Maldives",
+   "aliases": [],
+   "wiki": "Maldives",
+   "popularity": 239785
+  },
+  {
+   "name": "Mauritius",
+   "aliases": [],
+   "wiki": "Mauritius",
+   "popularity": 356250
+  },
+  {
+   "name": "Seychelles",
+   "aliases": [],
+   "wiki": "Seychelles",
+   "popularity": 209277
+  },
+  {
+   "name": "Comoros",
+   "aliases": [],
+   "wiki": "Comoros",
+   "popularity": 108245
+  },
+  {
+   "name": "Cabo Verde",
+   "aliases": [
+    "Cape Verde"
+   ],
+   "wiki": "Cape Verde",
+   "popularity": 215380
+  },
+  {
+   "name": "Sao Tome and Principe",
+   "aliases": [
+    "Sao Tome"
+   ],
+   "wiki": "São Tomé and Príncipe",
+   "popularity": 90248
+  },
+  {
+   "name": "Malta",
+   "aliases": [],
+   "wiki": "Malta",
+   "popularity": 295033
+  },
+  {
+   "name": "Cyprus",
+   "aliases": [],
+   "wiki": "Cyprus",
+   "popularity": 297653
+  },
+  {
+   "name": "Singapore",
+   "aliases": [],
+   "wiki": "Singapore",
+   "popularity": 591997
+  },
+  {
+   "name": "Taiwan",
+   "aliases": [],
+   "wiki": "Taiwan",
+   "popularity": 492402
+  },
+  {
+   "name": "Bahrain",
+   "aliases": [],
+   "wiki": "Bahrain",
+   "popularity": 184780
+  },
+  {
+   "name": "Brunei",
+   "aliases": [],
+   "wiki": "Brunei",
+   "popularity": 211443
+  },
+  {
+   "name": "Timor-Leste",
+   "aliases": [
+    "East Timor"
+   ],
+   "wiki": "Timor-Leste",
+   "popularity": 178935
+  },
+  {
+   "name": "Saint Lucia",
+   "aliases": [
+    "St Lucia"
+   ],
+   "wiki": "Saint Lucia",
+   "popularity": 122722
+  },
+  {
+   "name": "Grenada",
+   "aliases": [],
+   "wiki": "Grenada",
+   "popularity": 131466
+  },
+  {
+   "name": "Dominica",
+   "aliases": [],
+   "wiki": "Dominica",
+   "popularity": 106313
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "aliases": [
+    "Antigua"
+   ],
+   "wiki": "Antigua and Barbuda",
+   "popularity": 94368
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "aliases": [
+    "St Kitts"
+   ],
+   "wiki": "Saint Kitts and Nevis",
+   "popularity": 105144
+  },
+  {
+   "name": "Saint Vincent and the Grenadines",
+   "aliases": [
+    "St Vincent"
+   ],
+   "wiki": "Saint Vincent and the Grenadines",
+   "popularity": 82079
+  },
+  {
+   "name": "Australia",
+   "aliases": [],
+   "wiki": "Australia",
+   "popularity": 563527
+  }
+ ]
+}

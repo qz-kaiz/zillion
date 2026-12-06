@@ -1,0 +1,220 @@
+{
+ "id": "entertainment-call-of-duty-game",
+ "fetchedAt": "2026-12-06T10:10:10.299Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Call of Duty: Modern Warfare",
+   "aliases": [
+    "Modern Warfare",
+    "MW"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Call of Duty: Black Ops",
+   "aliases": [
+    "Black Ops",
+    "BO1",
+    "Black Ops 1"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Call of Duty: Black Ops II",
+   "aliases": [
+    "Black Ops 2",
+    "BO2"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Call of Duty: Modern Warfare 2",
+   "aliases": [
+    "Modern Warfare 2",
+    "MW2"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Call of Duty: Warzone",
+   "aliases": [
+    "Warzone"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Call of Duty: Black Ops III",
+   "aliases": [
+    "Black Ops 3",
+    "BO3"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Call of Duty: Modern Warfare 3",
+   "aliases": [
+    "Modern Warfare 3",
+    "MW3"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Call of Duty: World at War",
+   "aliases": [
+    "World at War",
+    "WaW"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Call of Duty 4: Modern Warfare",
+   "aliases": [
+    "Call of Duty 4",
+    "COD4"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Black Ops 4",
+   "aliases": [
+    "Black Ops 4",
+    "BO4"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Black Ops Cold War",
+   "aliases": [
+    "Black Ops Cold War",
+    "Cold War"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Black Ops 6",
+   "aliases": [
+    "Black Ops 6",
+    "BO6"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Call of Duty: Black Ops 7",
+   "aliases": [
+    "Black Ops 7",
+    "BO7"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Ghosts",
+   "aliases": [
+    "Ghosts"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Advanced Warfare",
+   "aliases": [
+    "Advanced Warfare",
+    "AW"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Infinite Warfare",
+   "aliases": [
+    "Infinite Warfare",
+    "IW"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Call of Duty: WWII",
+   "aliases": [
+    "WWII",
+    "WW2"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty: Vanguard",
+   "aliases": [
+    "Vanguard"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Call of Duty: Mobile",
+   "aliases": [
+    "COD Mobile"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Call of Duty 2",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Call of Duty 3",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Call of Duty (2003)",
+   "aliases": [
+    "Call of Duty 1",
+    "the original Call of Duty"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Call of Duty: Finest Hour",
+   "aliases": [
+    "Finest Hour"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Call of Duty: Big Red One",
+   "aliases": [
+    "Big Red One"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Call of Duty: Warzone Mobile",
+   "aliases": [
+    "Warzone Mobile"
+   ],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

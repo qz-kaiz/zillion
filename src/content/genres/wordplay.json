@@ -1,0 +1,6996 @@
+{
+  "genre": "wordplay",
+  "questions": [
+    {
+      "id": "wordplay-rhymes-with-day",
+      "prompt": "Name a word that rhymes with \"day\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "convey",
+          "canonical": "Convey",
+          "aliases": [],
+          "popularity": 8.590626
+        },
+        {
+          "id": "display",
+          "canonical": "Display",
+          "aliases": [],
+          "popularity": 33.097394
+        },
+        {
+          "id": "dismay",
+          "canonical": "Dismay",
+          "aliases": [],
+          "popularity": 2.659107
+        },
+        {
+          "id": "disarray",
+          "canonical": "Disarray",
+          "aliases": [],
+          "popularity": 0.963884
+        },
+        {
+          "id": "allay",
+          "canonical": "Allay",
+          "aliases": [],
+          "popularity": 0.825094
+        },
+        {
+          "id": "gay",
+          "canonical": "Gay",
+          "aliases": [],
+          "popularity": 17.528519
+        },
+        {
+          "id": "decay",
+          "canonical": "Decay",
+          "aliases": [],
+          "popularity": 11.144252
+        },
+        {
+          "id": "play",
+          "canonical": "Play",
+          "aliases": [],
+          "popularity": 115.220277
+        },
+        {
+          "id": "portray",
+          "canonical": "Portray",
+          "aliases": [],
+          "popularity": 2.670171
+        },
+        {
+          "id": "cache",
+          "canonical": "Cache",
+          "aliases": [],
+          "popularity": 3.828432
+        },
+        {
+          "id": "fray",
+          "canonical": "Fray",
+          "aliases": [],
+          "popularity": 1.951378
+        },
+        {
+          "id": "array",
+          "canonical": "Array",
+          "aliases": [],
+          "popularity": 16.773741
+        },
+        {
+          "id": "prey",
+          "canonical": "Prey",
+          "aliases": [],
+          "popularity": 7.515656
+        },
+        {
+          "id": "survey",
+          "canonical": "Survey",
+          "aliases": [],
+          "popularity": 52.355111
+        },
+        {
+          "id": "valet",
+          "canonical": "Valet",
+          "aliases": [],
+          "popularity": 0.965442
+        },
+        {
+          "id": "tray",
+          "canonical": "Tray",
+          "aliases": [],
+          "popularity": 5.312701
+        },
+        {
+          "id": "stray",
+          "canonical": "Stray",
+          "aliases": [],
+          "popularity": 2.842928
+        },
+        {
+          "id": "protege",
+          "canonical": "Protege",
+          "aliases": [],
+          "popularity": 0.852644
+        },
+        {
+          "id": "passageway",
+          "canonical": "Passageway",
+          "aliases": [],
+          "popularity": 0.867735
+        },
+        {
+          "id": "cabaret",
+          "canonical": "Cabaret",
+          "aliases": [],
+          "popularity": 0.595403
+        },
+        {
+          "id": "bay",
+          "canonical": "Bay",
+          "aliases": [],
+          "popularity": 26.930405
+        },
+        {
+          "id": "lay",
+          "canonical": "Lay",
+          "aliases": [],
+          "popularity": 55.978349
+        },
+        {
+          "id": "fay",
+          "canonical": "Fay",
+          "aliases": [],
+          "popularity": 1.563176
+        },
+        {
+          "id": "betray",
+          "canonical": "Betray",
+          "aliases": [],
+          "popularity": 2.75557
+        },
+        {
+          "id": "interplay",
+          "canonical": "Interplay",
+          "aliases": [],
+          "popularity": 3.054623
+        },
+        {
+          "id": "relay",
+          "canonical": "Relay",
+          "aliases": [],
+          "popularity": 4.163042
+        },
+        {
+          "id": "mainstay",
+          "canonical": "Mainstay",
+          "aliases": [],
+          "popularity": 1.073016
+        },
+        {
+          "id": "obey",
+          "canonical": "Obey",
+          "aliases": [],
+          "popularity": 7.71909
+        },
+        {
+          "id": "faraway",
+          "canonical": "Faraway",
+          "aliases": [],
+          "popularity": 0.824488
+        },
+        {
+          "id": "stay",
+          "canonical": "Stay",
+          "aliases": [],
+          "popularity": 56.391885
+        },
+        {
+          "id": "hearsay",
+          "canonical": "Hearsay",
+          "aliases": [],
+          "popularity": 1.044361
+        },
+        {
+          "id": "leeway",
+          "canonical": "Leeway",
+          "aliases": [],
+          "popularity": 0.662223
+        },
+        {
+          "id": "heyday",
+          "canonical": "Heyday",
+          "aliases": [],
+          "popularity": 0.978547
+        },
+        {
+          "id": "resume",
+          "canonical": "Resume",
+          "aliases": [],
+          "popularity": 6.189049
+        },
+        {
+          "id": "dossier",
+          "canonical": "Dossier",
+          "aliases": [],
+          "popularity": 0.755614
+        },
+        {
+          "id": "grey",
+          "canonical": "Grey",
+          "aliases": [],
+          "popularity": 15.154686
+        },
+        {
+          "id": "headway",
+          "canonical": "Headway",
+          "aliases": [],
+          "popularity": 1.185858
+        },
+        {
+          "id": "gourmet",
+          "canonical": "Gourmet",
+          "aliases": [],
+          "popularity": 0.769191
+        },
+        {
+          "id": "outlay",
+          "canonical": "Outlay",
+          "aliases": [],
+          "popularity": 1.561725
+        },
+        {
+          "id": "everyday",
+          "canonical": "Everyday",
+          "aliases": [],
+          "popularity": 15.426922
+        },
+        {
+          "id": "runaway",
+          "canonical": "Runaway",
+          "aliases": [],
+          "popularity": 1.835896
+        },
+        {
+          "id": "entree",
+          "canonical": "Entree",
+          "aliases": [],
+          "popularity": 0.585735
+        },
+        {
+          "id": "ray",
+          "canonical": "Ray",
+          "aliases": [],
+          "popularity": 27.624875
+        },
+        {
+          "id": "gateway",
+          "canonical": "Gateway",
+          "aliases": [],
+          "popularity": 3.666924
+        },
+        {
+          "id": "way",
+          "canonical": "Way",
+          "aliases": [],
+          "popularity": 481.492827
+        },
+        {
+          "id": "overlay",
+          "canonical": "Overlay",
+          "aliases": [],
+          "popularity": 1.460826
+        },
+        {
+          "id": "quay",
+          "canonical": "Quay",
+          "aliases": [],
+          "popularity": 1.182223
+        },
+        {
+          "id": "essay",
+          "canonical": "Essay",
+          "aliases": [],
+          "popularity": 21.211093
+        },
+        {
+          "id": "yea",
+          "canonical": "Yea",
+          "aliases": [],
+          "popularity": 1.925501
+        },
+        {
+          "id": "okay",
+          "canonical": "Okay",
+          "aliases": [],
+          "popularity": 17.89421
+        },
+        {
+          "id": "waterway",
+          "canonical": "Waterway",
+          "aliases": [],
+          "popularity": 0.982099
+        },
+        {
+          "id": "fiance",
+          "canonical": "Fiance",
+          "aliases": [],
+          "popularity": 0.787468
+        },
+        {
+          "id": "abbe",
+          "canonical": "Abbe",
+          "aliases": [],
+          "popularity": 1.318948
+        },
+        {
+          "id": "naivete",
+          "canonical": "Naivete",
+          "aliases": [],
+          "popularity": 0.86364
+        },
+        {
+          "id": "spray",
+          "canonical": "Spray",
+          "aliases": [],
+          "popularity": 6.920943
+        },
+        {
+          "id": "fillet",
+          "canonical": "Fillet",
+          "aliases": [],
+          "popularity": 0.81878
+        },
+        {
+          "id": "doorway",
+          "canonical": "Doorway",
+          "aliases": [],
+          "popularity": 6.811442
+        },
+        {
+          "id": "walkway",
+          "canonical": "Walkway",
+          "aliases": [],
+          "popularity": 0.669988
+        },
+        {
+          "id": "clay",
+          "canonical": "Clay",
+          "aliases": [],
+          "popularity": 20.303223
+        },
+        {
+          "id": "pathway",
+          "canonical": "Pathway",
+          "aliases": [],
+          "popularity": 8.575182
+        },
+        {
+          "id": "archway",
+          "canonical": "Archway",
+          "aliases": [],
+          "popularity": 0.54317
+        },
+        {
+          "id": "say",
+          "canonical": "Say",
+          "aliases": [],
+          "popularity": 252.727692
+        },
+        {
+          "id": "away",
+          "canonical": "Away",
+          "aliases": [],
+          "popularity": 191.756323
+        },
+        {
+          "id": "aaa",
+          "canonical": "Aaa",
+          "aliases": [],
+          "popularity": 1.113595
+        },
+        {
+          "id": "stairway",
+          "canonical": "Stairway",
+          "aliases": [],
+          "popularity": 1.638653
+        },
+        {
+          "id": "passe",
+          "canonical": "Passe",
+          "aliases": [],
+          "popularity": 0.71714
+        },
+        {
+          "id": "midway",
+          "canonical": "Midway",
+          "aliases": [],
+          "popularity": 2.665339
+        },
+        {
+          "id": "midday",
+          "canonical": "Midday",
+          "aliases": [],
+          "popularity": 1.975265
+        },
+        {
+          "id": "hallway",
+          "canonical": "Hallway",
+          "aliases": [],
+          "popularity": 3.45429
+        },
+        {
+          "id": "someday",
+          "canonical": "Someday",
+          "aliases": [],
+          "popularity": 3.037519
+        },
+        {
+          "id": "ballet",
+          "canonical": "Ballet",
+          "aliases": [],
+          "popularity": 4.467351
+        },
+        {
+          "id": "weigh",
+          "canonical": "Weigh",
+          "aliases": [],
+          "popularity": 4.792919
+        },
+        {
+          "id": "today",
+          "canonical": "Today",
+          "aliases": [],
+          "popularity": 103.842706
+        },
+        {
+          "id": "repay",
+          "canonical": "Repay",
+          "aliases": [],
+          "popularity": 2.500466
+        },
+        {
+          "id": "screenplay",
+          "canonical": "Screenplay",
+          "aliases": [],
+          "popularity": 1.329104
+        },
+        {
+          "id": "underway",
+          "canonical": "Underway",
+          "aliases": [],
+          "popularity": 2.429388
+        },
+        {
+          "id": "cliche",
+          "canonical": "Cliche",
+          "aliases": [],
+          "popularity": 1.18015
+        },
+        {
+          "id": "puree",
+          "canonical": "Puree",
+          "aliases": [],
+          "popularity": 0.551002
+        },
+        {
+          "id": "attache",
+          "canonical": "Attache",
+          "aliases": [],
+          "popularity": 0.920816
+        },
+        {
+          "id": "shea",
+          "canonical": "Shea",
+          "aliases": [],
+          "popularity": 0.756474
+        },
+        {
+          "id": "holiday",
+          "canonical": "Holiday",
+          "aliases": [],
+          "popularity": 9.339929
+        },
+        {
+          "id": "buffet",
+          "canonical": "Buffet",
+          "aliases": [],
+          "popularity": 1.055079
+        },
+        {
+          "id": "jay",
+          "canonical": "Jay",
+          "aliases": [],
+          "popularity": 5.723914
+        },
+        {
+          "id": "hey",
+          "canonical": "Hey",
+          "aliases": [],
+          "popularity": 9.08471
+        },
+        {
+          "id": "driveway",
+          "canonical": "Driveway",
+          "aliases": [],
+          "popularity": 2.436852
+        },
+        {
+          "id": "causeway",
+          "canonical": "Causeway",
+          "aliases": [],
+          "popularity": 0.753477
+        },
+        {
+          "id": "birthday",
+          "canonical": "Birthday",
+          "aliases": [],
+          "popularity": 9.106298
+        },
+        {
+          "id": "anyway",
+          "canonical": "Anyway",
+          "aliases": [],
+          "popularity": 21.746584
+        },
+        {
+          "id": "astray",
+          "canonical": "Astray",
+          "aliases": [],
+          "popularity": 1.766237
+        },
+        {
+          "id": "freeway",
+          "canonical": "Freeway",
+          "aliases": [],
+          "popularity": 1.116172
+        },
+        {
+          "id": "disobey",
+          "canonical": "Disobey",
+          "aliases": [],
+          "popularity": 0.725948
+        },
+        {
+          "id": "outweigh",
+          "canonical": "Outweigh",
+          "aliases": [],
+          "popularity": 1.544053
+        },
+        {
+          "id": "saute",
+          "canonical": "Saute",
+          "aliases": [],
+          "popularity": 0.788364
+        },
+        {
+          "id": "k",
+          "canonical": "K",
+          "aliases": [],
+          "popularity": 50.803946
+        },
+        {
+          "id": "laissez",
+          "canonical": "Laissez",
+          "aliases": [],
+          "popularity": 1.574168
+        },
+        {
+          "id": "dna",
+          "canonical": "Dna",
+          "aliases": [],
+          "popularity": 29.832729
+        },
+        {
+          "id": "hay",
+          "canonical": "Hay",
+          "aliases": [],
+          "popularity": 7.924792
+        },
+        {
+          "id": "whey",
+          "canonical": "Whey",
+          "aliases": [],
+          "popularity": 0.649416
+        },
+        {
+          "id": "runway",
+          "canonical": "Runway",
+          "aliases": [],
+          "popularity": 1.905872
+        },
+        {
+          "id": "galloway",
+          "canonical": "Galloway",
+          "aliases": [],
+          "popularity": 0.970254
+        },
+        {
+          "id": "roadway",
+          "canonical": "Roadway",
+          "aliases": [],
+          "popularity": 1.198947
+        },
+        {
+          "id": "ashtray",
+          "canonical": "Ashtray",
+          "aliases": [],
+          "popularity": 0.532812
+        },
+        {
+          "id": "they",
+          "canonical": "They",
+          "aliases": [],
+          "popularity": 2099.718828
+        },
+        {
+          "id": "vertebrae",
+          "canonical": "Vertebrae",
+          "aliases": [],
+          "popularity": 2.126906
+        },
+        {
+          "id": "kay",
+          "canonical": "Kay",
+          "aliases": [],
+          "popularity": 3.721445
+        },
+        {
+          "id": "monet",
+          "canonical": "Monet",
+          "aliases": [],
+          "popularity": 0.50288
+        },
+        {
+          "id": "chez",
+          "canonical": "Chez",
+          "aliases": [],
+          "popularity": 1.842322
+        },
+        {
+          "id": "re",
+          "canonical": "Re",
+          "aliases": [],
+          "popularity": 53.976934
+        },
+        {
+          "id": "pay",
+          "canonical": "Pay",
+          "aliases": [],
+          "popularity": 79.113227
+        },
+        {
+          "id": "airway",
+          "canonical": "Airway",
+          "aliases": [],
+          "popularity": 5.277445
+        },
+        {
+          "id": "subway",
+          "canonical": "Subway",
+          "aliases": [],
+          "popularity": 1.918537
+        },
+        {
+          "id": "railway",
+          "canonical": "Railway",
+          "aliases": [],
+          "popularity": 16.882913
+        },
+        {
+          "id": "replay",
+          "canonical": "Replay",
+          "aliases": [],
+          "popularity": 0.662861
+        },
+        {
+          "id": "yesterday",
+          "canonical": "Yesterday",
+          "aliases": [],
+          "popularity": 13.445311
+        },
+        {
+          "id": "dk",
+          "canonical": "Dk",
+          "aliases": [],
+          "popularity": 0.982356
+        },
+        {
+          "id": "padre",
+          "canonical": "Padre",
+          "aliases": [],
+          "popularity": 1.511061
+        },
+        {
+          "id": "weekday",
+          "canonical": "Weekday",
+          "aliases": [],
+          "popularity": 0.575745
+        },
+        {
+          "id": "workday",
+          "canonical": "Workday",
+          "aliases": [],
+          "popularity": 0.527365
+        },
+        {
+          "id": "faraday",
+          "canonical": "Faraday",
+          "aliases": [],
+          "popularity": 1.428912
+        },
+        {
+          "id": "frey",
+          "canonical": "Frey",
+          "aliases": [],
+          "popularity": 0.988413
+        },
+        {
+          "id": "emigre",
+          "canonical": "Emigre",
+          "aliases": [],
+          "popularity": 0.530521
+        },
+        {
+          "id": "rey",
+          "canonical": "Rey",
+          "aliases": [],
+          "popularity": 1.227488
+        },
+        {
+          "id": "communique",
+          "canonical": "Communique",
+          "aliases": [],
+          "popularity": 1.044357
+        },
+        {
+          "id": "olivier",
+          "canonical": "Olivier",
+          "aliases": [],
+          "popularity": 1.192641
+        },
+        {
+          "id": "tre",
+          "canonical": "Tre",
+          "aliases": [],
+          "popularity": 0.639521
+        },
+        {
+          "id": "rea",
+          "canonical": "Rea",
+          "aliases": [],
+          "popularity": 0.992409
+        },
+        {
+          "id": "madre",
+          "canonical": "Madre",
+          "aliases": [],
+          "popularity": 0.704384
+        },
+        {
+          "id": "j",
+          "canonical": "J",
+          "aliases": [],
+          "popularity": 109.304809
+        },
+        {
+          "id": "renee",
+          "canonical": "Renee",
+          "aliases": [],
+          "popularity": 0.927238
+        },
+        {
+          "id": "francais",
+          "canonical": "Francais",
+          "aliases": [],
+          "popularity": 0.980688
+        },
+        {
+          "id": "ae",
+          "canonical": "Ae",
+          "aliases": [],
+          "popularity": 3.309883
+        },
+        {
+          "id": "andre",
+          "canonical": "Andre",
+          "aliases": [],
+          "popularity": 4.301915
+        },
+        {
+          "id": "andrei",
+          "canonical": "Andrei",
+          "aliases": [],
+          "popularity": 1.021358
+        },
+        {
+          "id": "ay",
+          "canonical": "Ay",
+          "aliases": [],
+          "popularity": 3.259184
+        },
+        {
+          "id": "barclay",
+          "canonical": "Barclay",
+          "aliases": [],
+          "popularity": 1.002505
+        },
+        {
+          "id": "bey",
+          "canonical": "Bey",
+          "aliases": [],
+          "popularity": 1.044115
+        },
+        {
+          "id": "bombay",
+          "canonical": "Bombay",
+          "aliases": [],
+          "popularity": 9.141168
+        },
+        {
+          "id": "bouquet",
+          "canonical": "Bouquet",
+          "aliases": [],
+          "popularity": 1.329032
+        },
+        {
+          "id": "bray",
+          "canonical": "Bray",
+          "aliases": [],
+          "popularity": 1.186338
+        },
+        {
+          "id": "broadway",
+          "canonical": "Broadway",
+          "aliases": [],
+          "popularity": 4.577081
+        },
+        {
+          "id": "cafe",
+          "canonical": "Cafe",
+          "aliases": [],
+          "popularity": 4.962346
+        },
+        {
+          "id": "calais",
+          "canonical": "Calais",
+          "aliases": [],
+          "popularity": 0.92635
+        },
+        {
+          "id": "cea",
+          "canonical": "Cea",
+          "aliases": [],
+          "popularity": 0.774946
+        },
+        {
+          "id": "che",
+          "canonical": "Che",
+          "aliases": [],
+          "popularity": 4.381896
+        },
+        {
+          "id": "chevrolet",
+          "canonical": "Chevrolet",
+          "aliases": [],
+          "popularity": 0.69793
+        },
+        {
+          "id": "cia",
+          "canonical": "Cia",
+          "aliases": [],
+          "popularity": 4.851201
+        },
+        {
+          "id": "conway",
+          "canonical": "Conway",
+          "aliases": [],
+          "popularity": 1.744646
+        },
+        {
+          "id": "dalai",
+          "canonical": "Dalai",
+          "aliases": [],
+          "popularity": 1.059285
+        },
+        {
+          "id": "delay",
+          "canonical": "Delay",
+          "aliases": [],
+          "popularity": 22.155518
+        },
+        {
+          "id": "dey",
+          "canonical": "Dey",
+          "aliases": [],
+          "popularity": 0.966798
+        },
+        {
+          "id": "doubleday",
+          "canonical": "Doubleday",
+          "aliases": [],
+          "popularity": 4.407903
+        },
+        {
+          "id": "faye",
+          "canonical": "Faye",
+          "aliases": [],
+          "popularity": 0.741823
+        },
+        {
+          "id": "fe",
+          "canonical": "Fe",
+          "aliases": [],
+          "popularity": 8.949971
+        },
+        {
+          "id": "friday",
+          "canonical": "Friday",
+          "aliases": [],
+          "popularity": 11.002727
+        },
+        {
+          "id": "gray",
+          "canonical": "Gray",
+          "aliases": [],
+          "popularity": 26.445549
+        },
+        {
+          "id": "halfway",
+          "canonical": "Halfway",
+          "aliases": [],
+          "popularity": 5.168892
+        },
+        {
+          "id": "halliday",
+          "canonical": "Halliday",
+          "aliases": [],
+          "popularity": 0.904465
+        },
+        {
+          "id": "hathaway",
+          "canonical": "Hathaway",
+          "aliases": [],
+          "popularity": 0.519227
+        },
+        {
+          "id": "hemingway",
+          "canonical": "Hemingway",
+          "aliases": [],
+          "popularity": 2.055373
+        },
+        {
+          "id": "highway",
+          "canonical": "Highway",
+          "aliases": [],
+          "popularity": 13.602209
+        },
+        {
+          "id": "holloway",
+          "canonical": "Holloway",
+          "aliases": [],
+          "popularity": 0.936232
+        },
+        {
+          "id": "jose",
+          "canonical": "Jose",
+          "aliases": [],
+          "popularity": 8.937175
+        },
+        {
+          "id": "kaye",
+          "canonical": "Kaye",
+          "aliases": [],
+          "popularity": 0.875012
+        },
+        {
+          "id": "lei",
+          "canonical": "Lei",
+          "aliases": [],
+          "popularity": 0.866767
+        },
+        {
+          "id": "ley",
+          "canonical": "Ley",
+          "aliases": [],
+          "popularity": 1.158305
+        },
+        {
+          "id": "mackay",
+          "canonical": "Mackay",
+          "aliases": [],
+          "popularity": 1.340964
+        },
+        {
+          "id": "mae",
+          "canonical": "Mae",
+          "aliases": [],
+          "popularity": 2.410103
+        },
+        {
+          "id": "manet",
+          "canonical": "Manet",
+          "aliases": [],
+          "popularity": 0.512706
+        },
+        {
+          "id": "may",
+          "canonical": "May",
+          "aliases": [],
+          "popularity": 98.668744
+        },
+        {
+          "id": "mckay",
+          "canonical": "Mckay",
+          "aliases": [],
+          "popularity": 1.69384
+        },
+        {
+          "id": "monday",
+          "canonical": "Monday",
+          "aliases": [],
+          "popularity": 10.423605
+        },
+        {
+          "id": "monterey",
+          "canonical": "Monterey",
+          "aliases": [],
+          "popularity": 1.591058
+        },
+        {
+          "id": "nay",
+          "canonical": "Nay",
+          "aliases": [],
+          "popularity": 4.150753
+        },
+        {
+          "id": "norway",
+          "canonical": "Norway",
+          "aliases": [],
+          "popularity": 7.039041
+        },
+        {
+          "id": "oj",
+          "canonical": "Oj",
+          "aliases": [],
+          "popularity": 2.794064
+        },
+        {
+          "id": "ok",
+          "canonical": "Ok",
+          "aliases": [],
+          "popularity": 10.366064
+        },
+        {
+          "id": "palais",
+          "canonical": "Palais",
+          "aliases": [],
+          "popularity": 0.777697
+        },
+        {
+          "id": "paraguay",
+          "canonical": "Paraguay",
+          "aliases": [],
+          "popularity": 1.567362
+        },
+        {
+          "id": "parkway",
+          "canonical": "Parkway",
+          "aliases": [],
+          "popularity": 0.736579
+        },
+        {
+          "id": "pei",
+          "canonical": "Pei",
+          "aliases": [],
+          "popularity": 0.737174
+        },
+        {
+          "id": "piaget",
+          "canonical": "Piaget",
+          "aliases": [],
+          "popularity": 2.281738
+        },
+        {
+          "id": "pray",
+          "canonical": "Pray",
+          "aliases": [],
+          "popularity": 14.736436
+        },
+        {
+          "id": "rae",
+          "canonical": "Rae",
+          "aliases": [],
+          "popularity": 1.048067
+        },
+        {
+          "id": "ramsay",
+          "canonical": "Ramsay",
+          "aliases": [],
+          "popularity": 1.528764
+        },
+        {
+          "id": "rene",
+          "canonical": "Rene",
+          "aliases": [],
+          "popularity": 2.660285
+        },
+        {
+          "id": "saturday",
+          "canonical": "Saturday",
+          "aliases": [],
+          "popularity": 14.471398
+        },
+        {
+          "id": "sergei",
+          "canonical": "Sergei",
+          "aliases": [],
+          "popularity": 0.998054
+        },
+        {
+          "id": "slay",
+          "canonical": "Slay",
+          "aliases": [],
+          "popularity": 1.148474
+        },
+        {
+          "id": "sleigh",
+          "canonical": "Sleigh",
+          "aliases": [],
+          "popularity": 0.65548
+        },
+        {
+          "id": "societe",
+          "canonical": "Societe",
+          "aliases": [],
+          "popularity": 1.820516
+        },
+        {
+          "id": "sunday",
+          "canonical": "Sunday",
+          "aliases": [],
+          "popularity": 25.098005
+        },
+        {
+          "id": "sway",
+          "canonical": "Sway",
+          "aliases": [],
+          "popularity": 3.338629
+        },
+        {
+          "id": "taipei",
+          "canonical": "Taipei",
+          "aliases": [],
+          "popularity": 1.477423
+        },
+        {
+          "id": "tay",
+          "canonical": "Tay",
+          "aliases": [],
+          "popularity": 0.768969
+        },
+        {
+          "id": "thursday",
+          "canonical": "Thursday",
+          "aliases": [],
+          "popularity": 6.062008
+        },
+        {
+          "id": "tuesday",
+          "canonical": "Tuesday",
+          "aliases": [],
+          "popularity": 6.179984
+        },
+        {
+          "id": "uruguay",
+          "canonical": "Uruguay",
+          "aliases": [],
+          "popularity": 2.283062
+        },
+        {
+          "id": "usa",
+          "canonical": "Usa",
+          "aliases": [],
+          "popularity": 20.576657
+        },
+        {
+          "id": "wednesday",
+          "canonical": "Wednesday",
+          "aliases": [],
+          "popularity": 5.76374
+        },
+        {
+          "id": "wei",
+          "canonical": "Wei",
+          "aliases": [],
+          "popularity": 2.195142
+        }
+      ]
+    },
+    {
+      "id": "wordplay-rhymes-with-light",
+      "prompt": "Name a word that rhymes with \"light\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "insight",
+          "canonical": "Insight",
+          "aliases": [],
+          "popularity": 15.959223
+        },
+        {
+          "id": "incite",
+          "canonical": "Incite",
+          "aliases": [],
+          "popularity": 0.715459
+        },
+        {
+          "id": "delight",
+          "canonical": "Delight",
+          "aliases": [],
+          "popularity": 11.006901
+        },
+        {
+          "id": "erudite",
+          "canonical": "Erudite",
+          "aliases": [],
+          "popularity": 0.597151
+        },
+        {
+          "id": "bright",
+          "canonical": "Bright",
+          "aliases": [],
+          "popularity": 28.536653
+        },
+        {
+          "id": "twilight",
+          "canonical": "Twilight",
+          "aliases": [],
+          "popularity": 3.442517
+        },
+        {
+          "id": "forthright",
+          "canonical": "Forthright",
+          "aliases": [],
+          "popularity": 0.875028
+        },
+        {
+          "id": "plight",
+          "canonical": "Plight",
+          "aliases": [],
+          "popularity": 3.727367
+        },
+        {
+          "id": "spite",
+          "canonical": "Spite",
+          "aliases": [],
+          "popularity": 24.390823
+        },
+        {
+          "id": "right",
+          "canonical": "Right",
+          "aliases": [],
+          "popularity": 336.057616
+        },
+        {
+          "id": "oversight",
+          "canonical": "Oversight",
+          "aliases": [],
+          "popularity": 2.45207
+        },
+        {
+          "id": "trite",
+          "canonical": "Trite",
+          "aliases": [],
+          "popularity": 0.612535
+        },
+        {
+          "id": "despite",
+          "canonical": "Despite",
+          "aliases": [],
+          "popularity": 61.264222
+        },
+        {
+          "id": "blight",
+          "canonical": "Blight",
+          "aliases": [],
+          "popularity": 1.318302
+        },
+        {
+          "id": "foresight",
+          "canonical": "Foresight",
+          "aliases": [],
+          "popularity": 1.772298
+        },
+        {
+          "id": "highlight",
+          "canonical": "Highlight",
+          "aliases": [],
+          "popularity": 5.538821
+        },
+        {
+          "id": "spotlight",
+          "canonical": "Spotlight",
+          "aliases": [],
+          "popularity": 1.514494
+        },
+        {
+          "id": "expedite",
+          "canonical": "Expedite",
+          "aliases": [],
+          "popularity": 0.790358
+        },
+        {
+          "id": "white",
+          "canonical": "White",
+          "aliases": [],
+          "popularity": 183.830588
+        },
+        {
+          "id": "tight",
+          "canonical": "Tight",
+          "aliases": [],
+          "popularity": 15.795539
+        },
+        {
+          "id": "fight",
+          "canonical": "Fight",
+          "aliases": [],
+          "popularity": 41.89025
+        },
+        {
+          "id": "ignite",
+          "canonical": "Ignite",
+          "aliases": [],
+          "popularity": 0.773206
+        },
+        {
+          "id": "alight",
+          "canonical": "Alight",
+          "aliases": [],
+          "popularity": 0.850257
+        },
+        {
+          "id": "knight",
+          "canonical": "Knight",
+          "aliases": [],
+          "popularity": 8.96656
+        },
+        {
+          "id": "upright",
+          "canonical": "Upright",
+          "aliases": [],
+          "popularity": 6.724509
+        },
+        {
+          "id": "fright",
+          "canonical": "Fright",
+          "aliases": [],
+          "popularity": 2.352733
+        },
+        {
+          "id": "sight",
+          "canonical": "Sight",
+          "aliases": [],
+          "popularity": 37.02309
+        },
+        {
+          "id": "bite",
+          "canonical": "Bite",
+          "aliases": [],
+          "popularity": 7.308138
+        },
+        {
+          "id": "kite",
+          "canonical": "Kite",
+          "aliases": [],
+          "popularity": 1.31012
+        },
+        {
+          "id": "might",
+          "canonical": "Might",
+          "aliases": [],
+          "popularity": 7.881085
+        },
+        {
+          "id": "flight",
+          "canonical": "Flight",
+          "aliases": [],
+          "popularity": 26.249309
+        },
+        {
+          "id": "night",
+          "canonical": "Night",
+          "aliases": [],
+          "popularity": 145.767264
+        },
+        {
+          "id": "rite",
+          "canonical": "Rite",
+          "aliases": [],
+          "popularity": 4.144966
+        },
+        {
+          "id": "parasite",
+          "canonical": "Parasite",
+          "aliases": [],
+          "popularity": 2.986594
+        },
+        {
+          "id": "unite",
+          "canonical": "Unite",
+          "aliases": [],
+          "popularity": 5.001839
+        },
+        {
+          "id": "limelight",
+          "canonical": "Limelight",
+          "aliases": [],
+          "popularity": 0.641361
+        },
+        {
+          "id": "daylight",
+          "canonical": "Daylight",
+          "aliases": [],
+          "popularity": 5.836455
+        },
+        {
+          "id": "alright",
+          "canonical": "Alright",
+          "aliases": [],
+          "popularity": 1.694462
+        },
+        {
+          "id": "appetite",
+          "canonical": "Appetite",
+          "aliases": [],
+          "popularity": 6.365081
+        },
+        {
+          "id": "site",
+          "canonical": "Site",
+          "aliases": [],
+          "popularity": 76.516476
+        },
+        {
+          "id": "cite",
+          "canonical": "Cite",
+          "aliases": [],
+          "popularity": 4.225541
+        },
+        {
+          "id": "excite",
+          "canonical": "Excite",
+          "aliases": [],
+          "popularity": 2.287934
+        },
+        {
+          "id": "moonlight",
+          "canonical": "Moonlight",
+          "aliases": [],
+          "popularity": 3.410504
+        },
+        {
+          "id": "fortnight",
+          "canonical": "Fortnight",
+          "aliases": [],
+          "popularity": 2.416961
+        },
+        {
+          "id": "sunlight",
+          "canonical": "Sunlight",
+          "aliases": [],
+          "popularity": 7.451384
+        },
+        {
+          "id": "quite",
+          "canonical": "Quite",
+          "aliases": [],
+          "popularity": 147.135294
+        },
+        {
+          "id": "recite",
+          "canonical": "Recite",
+          "aliases": [],
+          "popularity": 2.010576
+        },
+        {
+          "id": "hindsight",
+          "canonical": "Hindsight",
+          "aliases": [],
+          "popularity": 1.298692
+        },
+        {
+          "id": "anthracite",
+          "canonical": "Anthracite",
+          "aliases": [],
+          "popularity": 0.520452
+        },
+        {
+          "id": "overnight",
+          "canonical": "Overnight",
+          "aliases": [],
+          "popularity": 6.554669
+        },
+        {
+          "id": "mite",
+          "canonical": "Mite",
+          "aliases": [],
+          "popularity": 1.060022
+        },
+        {
+          "id": "starlight",
+          "canonical": "Starlight",
+          "aliases": [],
+          "popularity": 0.590785
+        },
+        {
+          "id": "tripartite",
+          "canonical": "Tripartite",
+          "aliases": [],
+          "popularity": 1.310319
+        },
+        {
+          "id": "birthright",
+          "canonical": "Birthright",
+          "aliases": [],
+          "popularity": 0.769127
+        },
+        {
+          "id": "invite",
+          "canonical": "Invite",
+          "aliases": [],
+          "popularity": 7.024854
+        },
+        {
+          "id": "outright",
+          "canonical": "Outright",
+          "aliases": [],
+          "popularity": 3.936149
+        },
+        {
+          "id": "satellite",
+          "canonical": "Satellite",
+          "aliases": [],
+          "popularity": 9.970393
+        },
+        {
+          "id": "dynamite",
+          "canonical": "Dynamite",
+          "aliases": [],
+          "popularity": 1.207462
+        },
+        {
+          "id": "finite",
+          "canonical": "Finite",
+          "aliases": [],
+          "popularity": 14.490952
+        },
+        {
+          "id": "lite",
+          "canonical": "Lite",
+          "aliases": [],
+          "popularity": 0.949705
+        },
+        {
+          "id": "downright",
+          "canonical": "Downright",
+          "aliases": [],
+          "popularity": 1.420144
+        },
+        {
+          "id": "airtight",
+          "canonical": "Airtight",
+          "aliases": [],
+          "popularity": 0.557178
+        },
+        {
+          "id": "plebiscite",
+          "canonical": "Plebiscite",
+          "aliases": [],
+          "popularity": 0.852477
+        },
+        {
+          "id": "flashlight",
+          "canonical": "Flashlight",
+          "aliases": [],
+          "popularity": 1.698672
+        },
+        {
+          "id": "magnetite",
+          "canonical": "Magnetite",
+          "aliases": [],
+          "popularity": 0.728001
+        },
+        {
+          "id": "candlelight",
+          "canonical": "Candlelight",
+          "aliases": [],
+          "popularity": 0.644227
+        },
+        {
+          "id": "write",
+          "canonical": "Write",
+          "aliases": [],
+          "popularity": 72.750298
+        },
+        {
+          "id": "apartheid",
+          "canonical": "Apartheid",
+          "aliases": [],
+          "popularity": 2.791837
+        },
+        {
+          "id": "eyesight",
+          "canonical": "Eyesight",
+          "aliases": [],
+          "popularity": 1.011396
+        },
+        {
+          "id": "muscovite",
+          "canonical": "Muscovite",
+          "aliases": [],
+          "popularity": 0.691342
+        },
+        {
+          "id": "campsite",
+          "canonical": "Campsite",
+          "aliases": [],
+          "popularity": 0.666417
+        },
+        {
+          "id": "byte",
+          "canonical": "Byte",
+          "aliases": [],
+          "popularity": 3.04134
+        },
+        {
+          "id": "graphite",
+          "canonical": "Graphite",
+          "aliases": [],
+          "popularity": 2.585984
+        },
+        {
+          "id": "lymphocyte",
+          "canonical": "Lymphocyte",
+          "aliases": [],
+          "popularity": 2.589021
+        },
+        {
+          "id": "leukocyte",
+          "canonical": "Leukocyte",
+          "aliases": [],
+          "popularity": 1.460057
+        },
+        {
+          "id": "playwright",
+          "canonical": "Playwright",
+          "aliases": [],
+          "popularity": 2.485145
+        },
+        {
+          "id": "rewrite",
+          "canonical": "Rewrite",
+          "aliases": [],
+          "popularity": 2.000139
+        },
+        {
+          "id": "nonwhite",
+          "canonical": "Nonwhite",
+          "aliases": [],
+          "popularity": 0.891395
+        },
+        {
+          "id": "copyright",
+          "canonical": "Copyright",
+          "aliases": [],
+          "popularity": 19.612428
+        },
+        {
+          "id": "dolomite",
+          "canonical": "Dolomite",
+          "aliases": [],
+          "popularity": 1.055729
+        },
+        {
+          "id": "meteorite",
+          "canonical": "Meteorite",
+          "aliases": [],
+          "popularity": 0.51985
+        },
+        {
+          "id": "granulocyte",
+          "canonical": "Granulocyte",
+          "aliases": [],
+          "popularity": 0.599283
+        },
+        {
+          "id": "calcite",
+          "canonical": "Calcite",
+          "aliases": [],
+          "popularity": 1.288469
+        },
+        {
+          "id": "tonight",
+          "canonical": "Tonight",
+          "aliases": [],
+          "popularity": 12.494774
+        },
+        {
+          "id": "watertight",
+          "canonical": "Watertight",
+          "aliases": [],
+          "popularity": 0.562712
+        },
+        {
+          "id": "jacobite",
+          "canonical": "Jacobite",
+          "aliases": [],
+          "popularity": 0.594495
+        },
+        {
+          "id": "biotite",
+          "canonical": "Biotite",
+          "aliases": [],
+          "popularity": 0.766646
+        },
+        {
+          "id": "goodnight",
+          "canonical": "Goodnight",
+          "aliases": [],
+          "popularity": 0.954149
+        },
+        {
+          "id": "albright",
+          "canonical": "Albright",
+          "aliases": [],
+          "popularity": 0.888751
+        },
+        {
+          "id": "canaanite",
+          "canonical": "Canaanite",
+          "aliases": [],
+          "popularity": 0.584763
+        },
+        {
+          "id": "cartwright",
+          "canonical": "Cartwright",
+          "aliases": [],
+          "popularity": 1.115323
+        },
+        {
+          "id": "dwight",
+          "canonical": "Dwight",
+          "aliases": [],
+          "popularity": 2.161682
+        },
+        {
+          "id": "fahrenheit",
+          "canonical": "Fahrenheit",
+          "aliases": [],
+          "popularity": 0.846345
+        },
+        {
+          "id": "fulbright",
+          "canonical": "Fulbright",
+          "aliases": [],
+          "popularity": 0.711689
+        },
+        {
+          "id": "height",
+          "canonical": "Height",
+          "aliases": [],
+          "popularity": 31.186504
+        },
+        {
+          "id": "hittite",
+          "canonical": "Hittite",
+          "aliases": [],
+          "popularity": 0.644813
+        },
+        {
+          "id": "israelite",
+          "canonical": "Israelite",
+          "aliases": [],
+          "popularity": 1.619151
+        },
+        {
+          "id": "mennonite",
+          "canonical": "Mennonite",
+          "aliases": [],
+          "popularity": 0.914188
+        },
+        {
+          "id": "midnight",
+          "canonical": "Midnight",
+          "aliases": [],
+          "popularity": 8.783714
+        },
+        {
+          "id": "polite",
+          "canonical": "Polite",
+          "aliases": [],
+          "popularity": 5.284041
+        },
+        {
+          "id": "slight",
+          "canonical": "Slight",
+          "aliases": [],
+          "popularity": 21.171084
+        },
+        {
+          "id": "sprite",
+          "canonical": "Sprite",
+          "aliases": [],
+          "popularity": 0.627622
+        },
+        {
+          "id": "wainwright",
+          "canonical": "Wainwright",
+          "aliases": [],
+          "popularity": 0.574897
+        },
+        {
+          "id": "website",
+          "canonical": "Website",
+          "aliases": [],
+          "popularity": 4.982785
+        },
+        {
+          "id": "whyte",
+          "canonical": "Whyte",
+          "aliases": [],
+          "popularity": 0.784151
+        },
+        {
+          "id": "wight",
+          "canonical": "Wight",
+          "aliases": [],
+          "popularity": 0.897908
+        },
+        {
+          "id": "wright",
+          "canonical": "Wright",
+          "aliases": [],
+          "popularity": 12.361414
+        },
+        {
+          "id": "zeit",
+          "canonical": "Zeit",
+          "aliases": [],
+          "popularity": 1.735842
+        }
+      ]
+    },
+    {
+      "id": "wordplay-rhymes-with-cake",
+      "prompt": "Name a word that rhymes with \"cake\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "break",
+          "canonical": "Break",
+          "aliases": [],
+          "popularity": 45.652765
+        },
+        {
+          "id": "opaque",
+          "canonical": "Opaque",
+          "aliases": [],
+          "popularity": 3.306771
+        },
+        {
+          "id": "forsake",
+          "canonical": "Forsake",
+          "aliases": [],
+          "popularity": 1.046192
+        },
+        {
+          "id": "ache",
+          "canonical": "Ache",
+          "aliases": [],
+          "popularity": 2.286654
+        },
+        {
+          "id": "take",
+          "canonical": "Take",
+          "aliases": [],
+          "popularity": 317.209198
+        },
+        {
+          "id": "make",
+          "canonical": "Make",
+          "aliases": [],
+          "popularity": 408.628105
+        },
+        {
+          "id": "undertake",
+          "canonical": "Undertake",
+          "aliases": [],
+          "popularity": 8.586155
+        },
+        {
+          "id": "shake",
+          "canonical": "Shake",
+          "aliases": [],
+          "popularity": 9.180301
+        },
+        {
+          "id": "fake",
+          "canonical": "Fake",
+          "aliases": [],
+          "popularity": 2.673576
+        },
+        {
+          "id": "wake",
+          "canonical": "Wake",
+          "aliases": [],
+          "popularity": 13.322226
+        },
+        {
+          "id": "stake",
+          "canonical": "Stake",
+          "aliases": [],
+          "popularity": 8.346926
+        },
+        {
+          "id": "partake",
+          "canonical": "Partake",
+          "aliases": [],
+          "popularity": 1.382368
+        },
+        {
+          "id": "namesake",
+          "canonical": "Namesake",
+          "aliases": [],
+          "popularity": 0.591859
+        },
+        {
+          "id": "flake",
+          "canonical": "Flake",
+          "aliases": [],
+          "popularity": 1.238539
+        },
+        {
+          "id": "uptake",
+          "canonical": "Uptake",
+          "aliases": [],
+          "popularity": 7.332287
+        },
+        {
+          "id": "brake",
+          "canonical": "Brake",
+          "aliases": [],
+          "popularity": 3.839107
+        },
+        {
+          "id": "outbreak",
+          "canonical": "Outbreak",
+          "aliases": [],
+          "popularity": 5.706695
+        },
+        {
+          "id": "mistake",
+          "canonical": "Mistake",
+          "aliases": [],
+          "popularity": 18.459601
+        },
+        {
+          "id": "intake",
+          "canonical": "Intake",
+          "aliases": [],
+          "popularity": 12.40168
+        },
+        {
+          "id": "overtake",
+          "canonical": "Overtake",
+          "aliases": [],
+          "popularity": 1.042632
+        },
+        {
+          "id": "drake",
+          "canonical": "Drake",
+          "aliases": [],
+          "popularity": 2.907501
+        },
+        {
+          "id": "headache",
+          "canonical": "Headache",
+          "aliases": [],
+          "popularity": 7.547439
+        },
+        {
+          "id": "sake",
+          "canonical": "Sake",
+          "aliases": [],
+          "popularity": 19.429753
+        },
+        {
+          "id": "awake",
+          "canonical": "Awake",
+          "aliases": [],
+          "popularity": 8.119157
+        },
+        {
+          "id": "earthquake",
+          "canonical": "Earthquake",
+          "aliases": [],
+          "popularity": 5.646336
+        },
+        {
+          "id": "handshake",
+          "canonical": "Handshake",
+          "aliases": [],
+          "popularity": 0.972958
+        },
+        {
+          "id": "bake",
+          "canonical": "Bake",
+          "aliases": [],
+          "popularity": 2.91328
+        },
+        {
+          "id": "steak",
+          "canonical": "Steak",
+          "aliases": [],
+          "popularity": 1.867834
+        },
+        {
+          "id": "rattlesnake",
+          "canonical": "Rattlesnake",
+          "aliases": [],
+          "popularity": 0.646605
+        },
+        {
+          "id": "remake",
+          "canonical": "Remake",
+          "aliases": [],
+          "popularity": 0.601107
+        },
+        {
+          "id": "shaikh",
+          "canonical": "Shaikh",
+          "aliases": [],
+          "popularity": 0.789617
+        },
+        {
+          "id": "blake",
+          "canonical": "Blake",
+          "aliases": [],
+          "popularity": 5.107867
+        },
+        {
+          "id": "daybreak",
+          "canonical": "Daybreak",
+          "aliases": [],
+          "popularity": 1.266941
+        },
+        {
+          "id": "jake",
+          "canonical": "Jake",
+          "aliases": [],
+          "popularity": 5.002699
+        },
+        {
+          "id": "lake",
+          "canonical": "Lake",
+          "aliases": [],
+          "popularity": 40.584922
+        },
+        {
+          "id": "pancake",
+          "canonical": "Pancake",
+          "aliases": [],
+          "popularity": 0.534381
+        },
+        {
+          "id": "quake",
+          "canonical": "Quake",
+          "aliases": [],
+          "popularity": 0.549536
+        },
+        {
+          "id": "rake",
+          "canonical": "Rake",
+          "aliases": [],
+          "popularity": 1.382118
+        },
+        {
+          "id": "shaykh",
+          "canonical": "Shaykh",
+          "aliases": [],
+          "popularity": 0.586654
+        },
+        {
+          "id": "snake",
+          "canonical": "Snake",
+          "aliases": [],
+          "popularity": 8.505425
+        },
+        {
+          "id": "spake",
+          "canonical": "Spake",
+          "aliases": [],
+          "popularity": 1.004309
+        }
+      ]
+    },
+    {
+      "id": "wordplay-rhymes-with-bear",
+      "prompt": "Name a word that rhymes with \"bear\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "despair",
+          "canonical": "Despair",
+          "aliases": [],
+          "popularity": 10.879714
+        },
+        {
+          "id": "glare",
+          "canonical": "Glare",
+          "aliases": [],
+          "popularity": 2.815343
+        },
+        {
+          "id": "bare",
+          "canonical": "Bare",
+          "aliases": [],
+          "popularity": 13.7492
+        },
+        {
+          "id": "declare",
+          "canonical": "Declare",
+          "aliases": [],
+          "popularity": 7.974536
+        },
+        {
+          "id": "affair",
+          "canonical": "Affair",
+          "aliases": [],
+          "popularity": 15.071653
+        },
+        {
+          "id": "flare",
+          "canonical": "Flare",
+          "aliases": [],
+          "popularity": 2.236664
+        },
+        {
+          "id": "fair",
+          "canonical": "Fair",
+          "aliases": [],
+          "popularity": 40.606866
+        },
+        {
+          "id": "welfare",
+          "canonical": "Welfare",
+          "aliases": [],
+          "popularity": 38.038145
+        },
+        {
+          "id": "aware",
+          "canonical": "Aware",
+          "aliases": [],
+          "popularity": 46.339747
+        },
+        {
+          "id": "air",
+          "canonical": "Air",
+          "aliases": [],
+          "popularity": 148.553832
+        },
+        {
+          "id": "square",
+          "canonical": "Square",
+          "aliases": [],
+          "popularity": 45.370115
+        },
+        {
+          "id": "fare",
+          "canonical": "Fare",
+          "aliases": [],
+          "popularity": 5.219849
+        },
+        {
+          "id": "unaware",
+          "canonical": "Unaware",
+          "aliases": [],
+          "popularity": 6.072866
+        },
+        {
+          "id": "flair",
+          "canonical": "Flair",
+          "aliases": [],
+          "popularity": 1.060593
+        },
+        {
+          "id": "rare",
+          "canonical": "Rare",
+          "aliases": [],
+          "popularity": 33.572475
+        },
+        {
+          "id": "snare",
+          "canonical": "Snare",
+          "aliases": [],
+          "popularity": 1.116449
+        },
+        {
+          "id": "spare",
+          "canonical": "Spare",
+          "aliases": [],
+          "popularity": 9.666552
+        },
+        {
+          "id": "impair",
+          "canonical": "Impair",
+          "aliases": [],
+          "popularity": 1.845215
+        },
+        {
+          "id": "prepare",
+          "canonical": "Prepare",
+          "aliases": [],
+          "popularity": 22.961815
+        },
+        {
+          "id": "repair",
+          "canonical": "Repair",
+          "aliases": [],
+          "popularity": 17.201678
+        },
+        {
+          "id": "nightmare",
+          "canonical": "Nightmare",
+          "aliases": [],
+          "popularity": 4.184855
+        },
+        {
+          "id": "lair",
+          "canonical": "Lair",
+          "aliases": [],
+          "popularity": 0.661137
+        },
+        {
+          "id": "tear",
+          "canonical": "Tear",
+          "aliases": [],
+          "popularity": 8.880859
+        },
+        {
+          "id": "err",
+          "canonical": "Err",
+          "aliases": [],
+          "popularity": 1.459177
+        },
+        {
+          "id": "wear",
+          "canonical": "Wear",
+          "aliases": [],
+          "popularity": 24.617652
+        },
+        {
+          "id": "ware",
+          "canonical": "Ware",
+          "aliases": [],
+          "popularity": 4.658556
+        },
+        {
+          "id": "hare",
+          "canonical": "Hare",
+          "aliases": [],
+          "popularity": 3.633155
+        },
+        {
+          "id": "thoroughfare",
+          "canonical": "Thoroughfare",
+          "aliases": [],
+          "popularity": 0.634939
+        },
+        {
+          "id": "mare",
+          "canonical": "Mare",
+          "aliases": [],
+          "popularity": 2.916979
+        },
+        {
+          "id": "pair",
+          "canonical": "Pair",
+          "aliases": [],
+          "popularity": 28.60582
+        },
+        {
+          "id": "there",
+          "canonical": "There",
+          "aliases": [],
+          "popularity": 1429.256388
+        },
+        {
+          "id": "warfare",
+          "canonical": "Warfare",
+          "aliases": [],
+          "popularity": 11.128642
+        },
+        {
+          "id": "chair",
+          "canonical": "Chair",
+          "aliases": [],
+          "popularity": 33.130938
+        },
+        {
+          "id": "unfair",
+          "canonical": "Unfair",
+          "aliases": [],
+          "popularity": 5.92455
+        },
+        {
+          "id": "share",
+          "canonical": "Share",
+          "aliases": [],
+          "popularity": 65.634119
+        },
+        {
+          "id": "prayer",
+          "canonical": "Prayer",
+          "aliases": [],
+          "popularity": 26.435354
+        },
+        {
+          "id": "armchair",
+          "canonical": "Armchair",
+          "aliases": [],
+          "popularity": 1.456121
+        },
+        {
+          "id": "heir",
+          "canonical": "Heir",
+          "aliases": [],
+          "popularity": 5.336445
+        },
+        {
+          "id": "software",
+          "canonical": "Software",
+          "aliases": [],
+          "popularity": 35.016875
+        },
+        {
+          "id": "hardware",
+          "canonical": "Hardware",
+          "aliases": [],
+          "popularity": 12.364133
+        },
+        {
+          "id": "fanfare",
+          "canonical": "Fanfare",
+          "aliases": [],
+          "popularity": 0.723399
+        },
+        {
+          "id": "doctrinaire",
+          "canonical": "Doctrinaire",
+          "aliases": [],
+          "popularity": 0.548695
+        },
+        {
+          "id": "eyre",
+          "canonical": "Eyre",
+          "aliases": [],
+          "popularity": 1.059495
+        },
+        {
+          "id": "where",
+          "canonical": "Where",
+          "aliases": [],
+          "popularity": 397.281742
+        },
+        {
+          "id": "questionnaire",
+          "canonical": "Questionnaire",
+          "aliases": [],
+          "popularity": 8.56664
+        },
+        {
+          "id": "everywhere",
+          "canonical": "Everywhere",
+          "aliases": [],
+          "popularity": 22.049997
+        },
+        {
+          "id": "faire",
+          "canonical": "Faire",
+          "aliases": [],
+          "popularity": 3.058766
+        },
+        {
+          "id": "swear",
+          "canonical": "Swear",
+          "aliases": [],
+          "popularity": 4.713766
+        },
+        {
+          "id": "compare",
+          "canonical": "Compare",
+          "aliases": [],
+          "popularity": 25.973501
+        },
+        {
+          "id": "scare",
+          "canonical": "Scare",
+          "aliases": [],
+          "popularity": 2.768176
+        },
+        {
+          "id": "underwear",
+          "canonical": "Underwear",
+          "aliases": [],
+          "popularity": 1.755919
+        },
+        {
+          "id": "beware",
+          "canonical": "Beware",
+          "aliases": [],
+          "popularity": 2.636164
+        },
+        {
+          "id": "elsewhere",
+          "canonical": "Elsewhere",
+          "aliases": [],
+          "popularity": 30.932006
+        },
+        {
+          "id": "healthcare",
+          "canonical": "Healthcare",
+          "aliases": [],
+          "popularity": 3.089522
+        },
+        {
+          "id": "stair",
+          "canonical": "Stair",
+          "aliases": [],
+          "popularity": 1.718317
+        },
+        {
+          "id": "earthenware",
+          "canonical": "Earthenware",
+          "aliases": [],
+          "popularity": 0.797057
+        },
+        {
+          "id": "footwear",
+          "canonical": "Footwear",
+          "aliases": [],
+          "popularity": 1.114602
+        },
+        {
+          "id": "moliere",
+          "canonical": "Moliere",
+          "aliases": [],
+          "popularity": 0.79502
+        },
+        {
+          "id": "hair",
+          "canonical": "Hair",
+          "aliases": [],
+          "popularity": 57.648662
+        },
+        {
+          "id": "pear",
+          "canonical": "Pear",
+          "aliases": [],
+          "popularity": 1.79406
+        },
+        {
+          "id": "nowhere",
+          "canonical": "Nowhere",
+          "aliases": [],
+          "popularity": 11.15094
+        },
+        {
+          "id": "their",
+          "canonical": "Their",
+          "aliases": [],
+          "popularity": 4.880867
+        },
+        {
+          "id": "cher",
+          "canonical": "Cher",
+          "aliases": [],
+          "popularity": 0.53104
+        },
+        {
+          "id": "wheelchair",
+          "canonical": "Wheelchair",
+          "aliases": [],
+          "popularity": 2.224071
+        },
+        {
+          "id": "somewhere",
+          "canonical": "Somewhere",
+          "aliases": [],
+          "popularity": 20.883884
+        },
+        {
+          "id": "anywhere",
+          "canonical": "Anywhere",
+          "aliases": [],
+          "popularity": 16.659912
+        },
+        {
+          "id": "glassware",
+          "canonical": "Glassware",
+          "aliases": [],
+          "popularity": 0.60362
+        },
+        {
+          "id": "millionaire",
+          "canonical": "Millionaire",
+          "aliases": [],
+          "popularity": 1.310743
+        },
+        {
+          "id": "childcare",
+          "canonical": "Childcare",
+          "aliases": [],
+          "popularity": 1.066737
+        },
+        {
+          "id": "baer",
+          "canonical": "Baer",
+          "aliases": [],
+          "popularity": 0.894804
+        },
+        {
+          "id": "nair",
+          "canonical": "Nair",
+          "aliases": [],
+          "popularity": 0.523952
+        },
+        {
+          "id": "netware",
+          "canonical": "Netware",
+          "aliases": [],
+          "popularity": 0.715019
+        },
+        {
+          "id": "sehr",
+          "canonical": "Sehr",
+          "aliases": [],
+          "popularity": 0.614473
+        },
+        {
+          "id": "guerre",
+          "canonical": "Guerre",
+          "aliases": [],
+          "popularity": 1.313066
+        },
+        {
+          "id": "adair",
+          "canonical": "Adair",
+          "aliases": [],
+          "popularity": 0.668815
+        },
+        {
+          "id": "blair",
+          "canonical": "Blair",
+          "aliases": [],
+          "popularity": 3.627749
+        },
+        {
+          "id": "care",
+          "canonical": "Care",
+          "aliases": [],
+          "popularity": 155.544581
+        },
+        {
+          "id": "clair",
+          "canonical": "Clair",
+          "aliases": [],
+          "popularity": 1.290209
+        },
+        {
+          "id": "claire",
+          "canonical": "Claire",
+          "aliases": [],
+          "popularity": 3.49697
+        },
+        {
+          "id": "clare",
+          "canonical": "Clare",
+          "aliases": [],
+          "popularity": 2.644552
+        },
+        {
+          "id": "dare",
+          "canonical": "Dare",
+          "aliases": [],
+          "popularity": 8.276974
+        },
+        {
+          "id": "delaware",
+          "canonical": "Delaware",
+          "aliases": [],
+          "popularity": 4.200703
+        },
+        {
+          "id": "ere",
+          "canonical": "Ere",
+          "aliases": [],
+          "popularity": 2.720985
+        },
+        {
+          "id": "herr",
+          "canonical": "Herr",
+          "aliases": [],
+          "popularity": 2.625136
+        },
+        {
+          "id": "javier",
+          "canonical": "Javier",
+          "aliases": [],
+          "popularity": 0.518906
+        },
+        {
+          "id": "khmer",
+          "canonical": "Khmer",
+          "aliases": [],
+          "popularity": 1.251914
+        },
+        {
+          "id": "mair",
+          "canonical": "Mair",
+          "aliases": [],
+          "popularity": 0.516123
+        },
+        {
+          "id": "medicare",
+          "canonical": "Medicare",
+          "aliases": [],
+          "popularity": 3.508001
+        },
+        {
+          "id": "mehr",
+          "canonical": "Mehr",
+          "aliases": [],
+          "popularity": 0.80043
+        },
+        {
+          "id": "mer",
+          "canonical": "Mer",
+          "aliases": [],
+          "popularity": 1.678673
+        },
+        {
+          "id": "pare",
+          "canonical": "Pare",
+          "aliases": [],
+          "popularity": 0.812485
+        },
+        {
+          "id": "pierre",
+          "canonical": "Pierre",
+          "aliases": [],
+          "popularity": 9.509345
+        },
+        {
+          "id": "sinclair",
+          "canonical": "Sinclair",
+          "aliases": [],
+          "popularity": 2.668466
+        },
+        {
+          "id": "stare",
+          "canonical": "Stare",
+          "aliases": [],
+          "popularity": 5.212722
+        },
+        {
+          "id": "terre",
+          "canonical": "Terre",
+          "aliases": [],
+          "popularity": 1.214625
+        },
+        {
+          "id": "voltaire",
+          "canonical": "Voltaire",
+          "aliases": [],
+          "popularity": 2.358556
+        }
+      ]
+    },
+    {
+      "id": "wordplay-starts-with-qu",
+      "prompt": "Name a word that starts with \"qu\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "quiescent",
+          "canonical": "Quiescent",
+          "aliases": [],
+          "popularity": 1.115355
+        },
+        {
+          "id": "quaint",
+          "canonical": "Quaint",
+          "aliases": [],
+          "popularity": 1.654696
+        },
+        {
+          "id": "quarry",
+          "canonical": "Quarry",
+          "aliases": [],
+          "popularity": 2.305601
+        },
+        {
+          "id": "query",
+          "canonical": "Query",
+          "aliases": [],
+          "popularity": 8.871231
+        },
+        {
+          "id": "quest",
+          "canonical": "Quest",
+          "aliases": [],
+          "popularity": 9.830866
+        },
+        {
+          "id": "quiver",
+          "canonical": "Quiver",
+          "aliases": [],
+          "popularity": 1.001915
+        },
+        {
+          "id": "quality",
+          "canonical": "Quality",
+          "aliases": [],
+          "popularity": 100.378586
+        },
+        {
+          "id": "queer",
+          "canonical": "Queer",
+          "aliases": [],
+          "popularity": 4.01406
+        },
+        {
+          "id": "queried",
+          "canonical": "Queried",
+          "aliases": [],
+          "popularity": 1.208033
+        },
+        {
+          "id": "question",
+          "canonical": "Question",
+          "aliases": [],
+          "popularity": 183.700459
+        },
+        {
+          "id": "quivering",
+          "canonical": "Quivering",
+          "aliases": [],
+          "popularity": 1.376759
+        },
+        {
+          "id": "quiet",
+          "canonical": "Quiet",
+          "aliases": [],
+          "popularity": 30.55472
+        },
+        {
+          "id": "quail",
+          "canonical": "Quail",
+          "aliases": [],
+          "popularity": 1.083247
+        },
+        {
+          "id": "questioning",
+          "canonical": "Questioning",
+          "aliases": [],
+          "popularity": 7.887986
+        },
+        {
+          "id": "quarter",
+          "canonical": "Quarter",
+          "aliases": [],
+          "popularity": 23.360784
+        },
+        {
+          "id": "questionable",
+          "canonical": "Questionable",
+          "aliases": [],
+          "popularity": 5.065841
+        },
+        {
+          "id": "queen",
+          "canonical": "Queen",
+          "aliases": [],
+          "popularity": 27.616301
+        },
+        {
+          "id": "quid",
+          "canonical": "Quid",
+          "aliases": [],
+          "popularity": 1.477939
+        },
+        {
+          "id": "quantity",
+          "canonical": "Quantity",
+          "aliases": [],
+          "popularity": 27.69009
+        },
+        {
+          "id": "quietly",
+          "canonical": "Quietly",
+          "aliases": [],
+          "popularity": 16.251323
+        },
+        {
+          "id": "quarrel",
+          "canonical": "Quarrel",
+          "aliases": [],
+          "popularity": 5.230829
+        },
+        {
+          "id": "quaternary",
+          "canonical": "Quaternary",
+          "aliases": [],
+          "popularity": 1.960075
+        },
+        {
+          "id": "quod",
+          "canonical": "Quod",
+          "aliases": [],
+          "popularity": 3.81495
+        },
+        {
+          "id": "quartet",
+          "canonical": "Quartet",
+          "aliases": [],
+          "popularity": 1.971154
+        },
+        {
+          "id": "quantify",
+          "canonical": "Quantify",
+          "aliases": [],
+          "popularity": 1.948813
+        },
+        {
+          "id": "qualities",
+          "canonical": "Qualities",
+          "aliases": [],
+          "popularity": 23.025314
+        },
+        {
+          "id": "queue",
+          "canonical": "Queue",
+          "aliases": [],
+          "popularity": 3.940247
+        },
+        {
+          "id": "quorum",
+          "canonical": "Quorum",
+          "aliases": [],
+          "popularity": 1.145362
+        },
+        {
+          "id": "quay",
+          "canonical": "Quay",
+          "aliases": [],
+          "popularity": 1.182223
+        },
+        {
+          "id": "qualified",
+          "canonical": "Qualified",
+          "aliases": [],
+          "popularity": 13.432999
+        },
+        {
+          "id": "quaker",
+          "canonical": "Quaker",
+          "aliases": [],
+          "popularity": 2.405002
+        },
+        {
+          "id": "qualification",
+          "canonical": "Qualification",
+          "aliases": [],
+          "popularity": 4.488946
+        },
+        {
+          "id": "quite",
+          "canonical": "Quite",
+          "aliases": [],
+          "popularity": 147.135294
+        },
+        {
+          "id": "quarantine",
+          "canonical": "Quarantine",
+          "aliases": [],
+          "popularity": 1.215132
+        },
+        {
+          "id": "quasi",
+          "canonical": "Quasi",
+          "aliases": [],
+          "popularity": 6.514589
+        },
+        {
+          "id": "quick",
+          "canonical": "Quick",
+          "aliases": [],
+          "popularity": 28.974385
+        },
+        {
+          "id": "quit",
+          "canonical": "Quit",
+          "aliases": [],
+          "popularity": 8.382827
+        },
+        {
+          "id": "qualify",
+          "canonical": "Qualify",
+          "aliases": [],
+          "popularity": 5.107035
+        },
+        {
+          "id": "quadrant",
+          "canonical": "Quadrant",
+          "aliases": [],
+          "popularity": 2.32512
+        },
+        {
+          "id": "quiz",
+          "canonical": "Quiz",
+          "aliases": [],
+          "popularity": 1.406801
+        },
+        {
+          "id": "quadrangle",
+          "canonical": "Quadrangle",
+          "aliases": [],
+          "popularity": 1.023486
+        },
+        {
+          "id": "quickly",
+          "canonical": "Quickly",
+          "aliases": [],
+          "popularity": 66.779318
+        },
+        {
+          "id": "quarters",
+          "canonical": "Quarters",
+          "aliases": [],
+          "popularity": 14.849996
+        },
+        {
+          "id": "quenched",
+          "canonical": "Quenched",
+          "aliases": [],
+          "popularity": 1.155431
+        },
+        {
+          "id": "questioned",
+          "canonical": "Questioned",
+          "aliases": [],
+          "popularity": 10.455368
+        },
+        {
+          "id": "qualifications",
+          "canonical": "Qualifications",
+          "aliases": [],
+          "popularity": 7.528622
+        },
+        {
+          "id": "quia",
+          "canonical": "Quia",
+          "aliases": [],
+          "popularity": 1.083988
+        },
+        {
+          "id": "quantum",
+          "canonical": "Quantum",
+          "aliases": [],
+          "popularity": 11.37809
+        },
+        {
+          "id": "quote",
+          "canonical": "Quote",
+          "aliases": [],
+          "popularity": 8.002022
+        },
+        {
+          "id": "quench",
+          "canonical": "Quench",
+          "aliases": [],
+          "popularity": 1.040654
+        },
+        {
+          "id": "qualitative",
+          "canonical": "Qualitative",
+          "aliases": [],
+          "popularity": 11.381729
+        },
+        {
+          "id": "quart",
+          "canonical": "Quart",
+          "aliases": [],
+          "popularity": 2.485264
+        },
+        {
+          "id": "quantitative",
+          "canonical": "Quantitative",
+          "aliases": [],
+          "popularity": 17.043449
+        },
+        {
+          "id": "quilt",
+          "canonical": "Quilt",
+          "aliases": [],
+          "popularity": 2.124785
+        },
+        {
+          "id": "questionnaire",
+          "canonical": "Questionnaire",
+          "aliases": [],
+          "popularity": 8.56664
+        },
+        {
+          "id": "quenching",
+          "canonical": "Quenching",
+          "aliases": [],
+          "popularity": 1.369889
+        },
+        {
+          "id": "quantification",
+          "canonical": "Quantification",
+          "aliases": [],
+          "popularity": 2.116521
+        },
+        {
+          "id": "quieter",
+          "canonical": "Quieter",
+          "aliases": [],
+          "popularity": 1.125654
+        },
+        {
+          "id": "quitting",
+          "canonical": "Quitting",
+          "aliases": [],
+          "popularity": 1.181795
+        },
+        {
+          "id": "quotation",
+          "canonical": "Quotation",
+          "aliases": [],
+          "popularity": 7.064605
+        },
+        {
+          "id": "quota",
+          "canonical": "Quota",
+          "aliases": [],
+          "popularity": 3.763241
+        },
+        {
+          "id": "quartz",
+          "canonical": "Quartz",
+          "aliases": [],
+          "popularity": 5.261502
+        },
+        {
+          "id": "quark",
+          "canonical": "Quark",
+          "aliases": [],
+          "popularity": 1.015725
+        },
+        {
+          "id": "quicker",
+          "canonical": "Quicker",
+          "aliases": [],
+          "popularity": 2.643152
+        },
+        {
+          "id": "questions",
+          "canonical": "Questions",
+          "aliases": [],
+          "popularity": 112.837513
+        },
+        {
+          "id": "quantified",
+          "canonical": "Quantified",
+          "aliases": [],
+          "popularity": 1.665505
+        },
+        {
+          "id": "quarrels",
+          "canonical": "Quarrels",
+          "aliases": [],
+          "popularity": 2.253884
+        },
+        {
+          "id": "quarterly",
+          "canonical": "Quarterly",
+          "aliases": [],
+          "popularity": 18.663939
+        },
+        {
+          "id": "qua",
+          "canonical": "Qua",
+          "aliases": [],
+          "popularity": 1.974714
+        },
+        {
+          "id": "qualitatively",
+          "canonical": "Qualitatively",
+          "aliases": [],
+          "popularity": 2.471612
+        },
+        {
+          "id": "quoted",
+          "canonical": "Quoted",
+          "aliases": [],
+          "popularity": 29.634737
+        },
+        {
+          "id": "quotes",
+          "canonical": "Quotes",
+          "aliases": [],
+          "popularity": 5.264234
+        },
+        {
+          "id": "quixote",
+          "canonical": "Quixote",
+          "aliases": [],
+          "popularity": 1.10952
+        },
+        {
+          "id": "quotient",
+          "canonical": "Quotient",
+          "aliases": [],
+          "popularity": 1.442953
+        },
+        {
+          "id": "quran",
+          "canonical": "Quran",
+          "aliases": [],
+          "popularity": 1.222711
+        },
+        {
+          "id": "qualifying",
+          "canonical": "Qualifying",
+          "aliases": [],
+          "popularity": 1.991826
+        },
+        {
+          "id": "queens",
+          "canonical": "Queens",
+          "aliases": [],
+          "popularity": 2.74767
+        },
+        {
+          "id": "quadratic",
+          "canonical": "Quadratic",
+          "aliases": [],
+          "popularity": 2.121547
+        },
+        {
+          "id": "quo",
+          "canonical": "Quo",
+          "aliases": [],
+          "popularity": 5.881157
+        },
+        {
+          "id": "quotas",
+          "canonical": "Quotas",
+          "aliases": [],
+          "popularity": 3.007559
+        },
+        {
+          "id": "queries",
+          "canonical": "Queries",
+          "aliases": [],
+          "popularity": 4.235986
+        },
+        {
+          "id": "quotations",
+          "canonical": "Quotations",
+          "aliases": [],
+          "popularity": 5.85046
+        },
+        {
+          "id": "quentin",
+          "canonical": "Quentin",
+          "aliases": [],
+          "popularity": 1.300619
+        },
+        {
+          "id": "qumran",
+          "canonical": "Qumran",
+          "aliases": [],
+          "popularity": 1.020803
+        },
+        {
+          "id": "qualifies",
+          "canonical": "Qualifies",
+          "aliases": [],
+          "popularity": 1.150504
+        },
+        {
+          "id": "quam",
+          "canonical": "Quam",
+          "aliases": [],
+          "popularity": 1.435389
+        },
+        {
+          "id": "quebec",
+          "canonical": "Quebec",
+          "aliases": [],
+          "popularity": 7.640623
+        },
+        {
+          "id": "queensland",
+          "canonical": "Queensland",
+          "aliases": [],
+          "popularity": 2.666928
+        },
+        {
+          "id": "quakers",
+          "canonical": "Quakers",
+          "aliases": [],
+          "popularity": 1.702774
+        },
+        {
+          "id": "quincy",
+          "canonical": "Quincy",
+          "aliases": [],
+          "popularity": 1.80246
+        },
+        {
+          "id": "quantitatively",
+          "canonical": "Quantitatively",
+          "aliases": [],
+          "popularity": 2.277691
+        },
+        {
+          "id": "que",
+          "canonical": "Que",
+          "aliases": [],
+          "popularity": 20.630254
+        },
+        {
+          "id": "quickened",
+          "canonical": "Quickened",
+          "aliases": [],
+          "popularity": 1.156446
+        },
+        {
+          "id": "quoting",
+          "canonical": "Quoting",
+          "aliases": [],
+          "popularity": 3.450698
+        },
+        {
+          "id": "quantities",
+          "canonical": "Quantities",
+          "aliases": [],
+          "popularity": 18.414983
+        },
+        {
+          "id": "questionnaires",
+          "canonical": "Questionnaires",
+          "aliases": [],
+          "popularity": 3.458452
+        },
+        {
+          "id": "queues",
+          "canonical": "Queues",
+          "aliases": [],
+          "popularity": 1.085257
+        }
+      ]
+    },
+    {
+      "id": "wordplay-ends-with-ock",
+      "prompt": "Name a word that ends with \"ock\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "stock",
+          "canonical": "Stock",
+          "aliases": [],
+          "popularity": 50.329583
+        },
+        {
+          "id": "cock",
+          "canonical": "Cock",
+          "aliases": [],
+          "popularity": 3.658659
+        },
+        {
+          "id": "rock",
+          "canonical": "Rock",
+          "aliases": [],
+          "popularity": 41.76952
+        },
+        {
+          "id": "shock",
+          "canonical": "Shock",
+          "aliases": [],
+          "popularity": 24.693205
+        },
+        {
+          "id": "block",
+          "canonical": "Block",
+          "aliases": [],
+          "popularity": 42.234742
+        },
+        {
+          "id": "lock",
+          "canonical": "Lock",
+          "aliases": [],
+          "popularity": 10.875567
+        },
+        {
+          "id": "jock",
+          "canonical": "Jock",
+          "aliases": [],
+          "popularity": 0.867247
+        },
+        {
+          "id": "mock",
+          "canonical": "Mock",
+          "aliases": [],
+          "popularity": 3.657415
+        },
+        {
+          "id": "knock",
+          "canonical": "Knock",
+          "aliases": [],
+          "popularity": 6.155641
+        },
+        {
+          "id": "flock",
+          "canonical": "Flock",
+          "aliases": [],
+          "popularity": 4.124849
+        },
+        {
+          "id": "hock",
+          "canonical": "Hock",
+          "aliases": [],
+          "popularity": 0.462214
+        },
+        {
+          "id": "hillock",
+          "canonical": "Hillock",
+          "aliases": [],
+          "popularity": 0.396126
+        },
+        {
+          "id": "deadlock",
+          "canonical": "Deadlock",
+          "aliases": [],
+          "popularity": 1.31043
+        },
+        {
+          "id": "frock",
+          "canonical": "Frock",
+          "aliases": [],
+          "popularity": 0.827976
+        },
+        {
+          "id": "clock",
+          "canonical": "Clock",
+          "aliases": [],
+          "popularity": 13.93486
+        },
+        {
+          "id": "dock",
+          "canonical": "Dock",
+          "aliases": [],
+          "popularity": 4.970572
+        },
+        {
+          "id": "bedrock",
+          "canonical": "Bedrock",
+          "aliases": [],
+          "popularity": 1.665735
+        },
+        {
+          "id": "wedlock",
+          "canonical": "Wedlock",
+          "aliases": [],
+          "popularity": 0.750064
+        },
+        {
+          "id": "crock",
+          "canonical": "Crock",
+          "aliases": [],
+          "popularity": 0.312507
+        },
+        {
+          "id": "livestock",
+          "canonical": "Livestock",
+          "aliases": [],
+          "popularity": 7.316716
+        },
+        {
+          "id": "hemlock",
+          "canonical": "Hemlock",
+          "aliases": [],
+          "popularity": 0.749347
+        },
+        {
+          "id": "peacock",
+          "canonical": "Peacock",
+          "aliases": [],
+          "popularity": 2.020823
+        },
+        {
+          "id": "paddock",
+          "canonical": "Paddock",
+          "aliases": [],
+          "popularity": 0.543122
+        },
+        {
+          "id": "interlock",
+          "canonical": "Interlock",
+          "aliases": [],
+          "popularity": 0.391608
+        },
+        {
+          "id": "smock",
+          "canonical": "Smock",
+          "aliases": [],
+          "popularity": 0.434973
+        },
+        {
+          "id": "roadblock",
+          "canonical": "Roadblock",
+          "aliases": [],
+          "popularity": 0.326955
+        },
+        {
+          "id": "shylock",
+          "canonical": "Shylock",
+          "aliases": [],
+          "popularity": 0.481704
+        },
+        {
+          "id": "bullock",
+          "canonical": "Bullock",
+          "aliases": [],
+          "popularity": 1.518878
+        },
+        {
+          "id": "unlock",
+          "canonical": "Unlock",
+          "aliases": [],
+          "popularity": 0.952242
+        },
+        {
+          "id": "bock",
+          "canonical": "Bock",
+          "aliases": [],
+          "popularity": 0.709014
+        },
+        {
+          "id": "haddock",
+          "canonical": "Haddock",
+          "aliases": [],
+          "popularity": 0.331137
+        },
+        {
+          "id": "hammock",
+          "canonical": "Hammock",
+          "aliases": [],
+          "popularity": 0.862938
+        },
+        {
+          "id": "padlock",
+          "canonical": "Padlock",
+          "aliases": [],
+          "popularity": 0.306446
+        },
+        {
+          "id": "brock",
+          "canonical": "Brock",
+          "aliases": [],
+          "popularity": 1.617617
+        },
+        {
+          "id": "sherlock",
+          "canonical": "Sherlock",
+          "aliases": [],
+          "popularity": 0.967174
+        },
+        {
+          "id": "spock",
+          "canonical": "Spock",
+          "aliases": [],
+          "popularity": 0.549246
+        },
+        {
+          "id": "fock",
+          "canonical": "Fock",
+          "aliases": [],
+          "popularity": 0.301768
+        },
+        {
+          "id": "sock",
+          "canonical": "Sock",
+          "aliases": [],
+          "popularity": 0.77495
+        },
+        {
+          "id": "buttock",
+          "canonical": "Buttock",
+          "aliases": [],
+          "popularity": 0.396555
+        },
+        {
+          "id": "woodcock",
+          "canonical": "Woodcock",
+          "aliases": [],
+          "popularity": 0.542543
+        },
+        {
+          "id": "pollock",
+          "canonical": "Pollock",
+          "aliases": [],
+          "popularity": 1.482014
+        },
+        {
+          "id": "havelock",
+          "canonical": "Havelock",
+          "aliases": [],
+          "popularity": 0.544065
+        },
+        {
+          "id": "feedstock",
+          "canonical": "Feedstock",
+          "aliases": [],
+          "popularity": 0.374241
+        },
+        {
+          "id": "babcock",
+          "canonical": "Babcock",
+          "aliases": [],
+          "popularity": 0.630147
+        },
+        {
+          "id": "hancock",
+          "canonical": "Hancock",
+          "aliases": [],
+          "popularity": 1.925965
+        },
+        {
+          "id": "hitchcock",
+          "canonical": "Hitchcock",
+          "aliases": [],
+          "popularity": 1.460129
+        },
+        {
+          "id": "lubbock",
+          "canonical": "Lubbock",
+          "aliases": [],
+          "popularity": 0.512441
+        },
+        {
+          "id": "woodstock",
+          "canonical": "Woodstock",
+          "aliases": [],
+          "popularity": 0.782462
+        },
+        {
+          "id": "braddock",
+          "canonical": "Braddock",
+          "aliases": [],
+          "popularity": 0.398215
+        },
+        {
+          "id": "comstock",
+          "canonical": "Comstock",
+          "aliases": [],
+          "popularity": 0.794869
+        },
+        {
+          "id": "pocock",
+          "canonical": "Pocock",
+          "aliases": [],
+          "popularity": 0.386799
+        },
+        {
+          "id": "alcock",
+          "canonical": "Alcock",
+          "aliases": [],
+          "popularity": 0.306367
+        },
+        {
+          "id": "mcclintock",
+          "canonical": "Mcclintock",
+          "aliases": [],
+          "popularity": 0.459498
+        },
+        {
+          "id": "murdock",
+          "canonical": "Murdock",
+          "aliases": [],
+          "popularity": 0.736091
+        }
+      ]
+    },
+    {
+      "id": "wordplay-contains-zz",
+      "prompt": "Name a word with \"zz\" in it.",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "frazzled",
+          "canonical": "Frazzled",
+          "aliases": [],
+          "popularity": 0.126736
+        },
+        {
+          "id": "dazzling",
+          "canonical": "Dazzling",
+          "aliases": [],
+          "popularity": 2.035018
+        },
+        {
+          "id": "quizzical",
+          "canonical": "Quizzical",
+          "aliases": [],
+          "popularity": 0.341519
+        },
+        {
+          "id": "buzz",
+          "canonical": "Buzz",
+          "aliases": [],
+          "popularity": 1.777297
+        },
+        {
+          "id": "mezzanine",
+          "canonical": "Mezzanine",
+          "aliases": [],
+          "popularity": 0.242832
+        },
+        {
+          "id": "blizzard",
+          "canonical": "Blizzard",
+          "aliases": [],
+          "popularity": 0.882223
+        },
+        {
+          "id": "muzzle",
+          "canonical": "Muzzle",
+          "aliases": [],
+          "popularity": 1.404542
+        },
+        {
+          "id": "piazza",
+          "canonical": "Piazza",
+          "aliases": [],
+          "popularity": 1.44036
+        },
+        {
+          "id": "fuzzy",
+          "canonical": "Fuzzy",
+          "aliases": [],
+          "popularity": 5.126966
+        },
+        {
+          "id": "puzzled",
+          "canonical": "Puzzled",
+          "aliases": [],
+          "popularity": 5.075775
+        },
+        {
+          "id": "drizzle",
+          "canonical": "Drizzle",
+          "aliases": [],
+          "popularity": 0.735235
+        },
+        {
+          "id": "sizzle",
+          "canonical": "Sizzle",
+          "aliases": [],
+          "popularity": 0.167616
+        },
+        {
+          "id": "puzzling",
+          "canonical": "Puzzling",
+          "aliases": [],
+          "popularity": 2.408248
+        },
+        {
+          "id": "sizzling",
+          "canonical": "Sizzling",
+          "aliases": [],
+          "popularity": 0.322385
+        },
+        {
+          "id": "jazz",
+          "canonical": "Jazz",
+          "aliases": [],
+          "popularity": 6.416283
+        },
+        {
+          "id": "embezzlement",
+          "canonical": "Embezzlement",
+          "aliases": [],
+          "popularity": 0.449676
+        },
+        {
+          "id": "puzzlement",
+          "canonical": "Puzzlement",
+          "aliases": [],
+          "popularity": 0.498036
+        },
+        {
+          "id": "dazzle",
+          "canonical": "Dazzle",
+          "aliases": [],
+          "popularity": 0.470692
+        },
+        {
+          "id": "intermezzo",
+          "canonical": "Intermezzo",
+          "aliases": [],
+          "popularity": 0.145652
+        },
+        {
+          "id": "fuzz",
+          "canonical": "Fuzz",
+          "aliases": [],
+          "popularity": 0.277545
+        },
+        {
+          "id": "whizzing",
+          "canonical": "Whizzing",
+          "aliases": [],
+          "popularity": 0.196343
+        },
+        {
+          "id": "puzzle",
+          "canonical": "Puzzle",
+          "aliases": [],
+          "popularity": 4.528015
+        },
+        {
+          "id": "dazzled",
+          "canonical": "Dazzled",
+          "aliases": [],
+          "popularity": 0.814292
+        },
+        {
+          "id": "terrazzo",
+          "canonical": "Terrazzo",
+          "aliases": [],
+          "popularity": 0.104466
+        },
+        {
+          "id": "whizzed",
+          "canonical": "Whizzed",
+          "aliases": [],
+          "popularity": 0.21137
+        },
+        {
+          "id": "fizz",
+          "canonical": "Fizz",
+          "aliases": [],
+          "popularity": 0.123985
+        },
+        {
+          "id": "palazzo",
+          "canonical": "Palazzo",
+          "aliases": [],
+          "popularity": 0.992369
+        },
+        {
+          "id": "dizzy",
+          "canonical": "Dizzy",
+          "aliases": [],
+          "popularity": 1.828872
+        },
+        {
+          "id": "buzzer",
+          "canonical": "Buzzer",
+          "aliases": [],
+          "popularity": 0.54573
+        },
+        {
+          "id": "grizzled",
+          "canonical": "Grizzled",
+          "aliases": [],
+          "popularity": 0.321525
+        },
+        {
+          "id": "jazzy",
+          "canonical": "Jazzy",
+          "aliases": [],
+          "popularity": 0.12297
+        },
+        {
+          "id": "dizzying",
+          "canonical": "Dizzying",
+          "aliases": [],
+          "popularity": 0.413643
+        },
+        {
+          "id": "quizzically",
+          "canonical": "Quizzically",
+          "aliases": [],
+          "popularity": 0.30976
+        },
+        {
+          "id": "nozzle",
+          "canonical": "Nozzle",
+          "aliases": [],
+          "popularity": 2.45708
+        },
+        {
+          "id": "dizziness",
+          "canonical": "Dizziness",
+          "aliases": [],
+          "popularity": 1.963872
+        },
+        {
+          "id": "buzzword",
+          "canonical": "Buzzword",
+          "aliases": [],
+          "popularity": 0.105945
+        },
+        {
+          "id": "grizzly",
+          "canonical": "Grizzly",
+          "aliases": [],
+          "popularity": 0.834394
+        },
+        {
+          "id": "guzzling",
+          "canonical": "Guzzling",
+          "aliases": [],
+          "popularity": 0.101695
+        },
+        {
+          "id": "buzzed",
+          "canonical": "Buzzed",
+          "aliases": [],
+          "popularity": 0.712768
+        },
+        {
+          "id": "quizzed",
+          "canonical": "Quizzed",
+          "aliases": [],
+          "popularity": 0.180606
+        },
+        {
+          "id": "gizzard",
+          "canonical": "Gizzard",
+          "aliases": [],
+          "popularity": 0.185501
+        },
+        {
+          "id": "mezzo",
+          "canonical": "Mezzo",
+          "aliases": [],
+          "popularity": 0.274377
+        },
+        {
+          "id": "embezzled",
+          "canonical": "Embezzled",
+          "aliases": [],
+          "popularity": 0.125562
+        },
+        {
+          "id": "fuzziness",
+          "canonical": "Fuzziness",
+          "aliases": [],
+          "popularity": 0.223211
+        },
+        {
+          "id": "lizzie",
+          "canonical": "Lizzie",
+          "aliases": [],
+          "popularity": 1.466007
+        },
+        {
+          "id": "nuzzled",
+          "canonical": "Nuzzled",
+          "aliases": [],
+          "popularity": 0.19096
+        },
+        {
+          "id": "buzzard",
+          "canonical": "Buzzard",
+          "aliases": [],
+          "popularity": 0.369061
+        },
+        {
+          "id": "mozzarella",
+          "canonical": "Mozzarella",
+          "aliases": [],
+          "popularity": 0.18587
+        },
+        {
+          "id": "frizzy",
+          "canonical": "Frizzy",
+          "aliases": [],
+          "popularity": 0.106912
+        },
+        {
+          "id": "buzzing",
+          "canonical": "Buzzing",
+          "aliases": [],
+          "popularity": 1.176254
+        },
+        {
+          "id": "dazzlingly",
+          "canonical": "Dazzlingly",
+          "aliases": [],
+          "popularity": 0.108387
+        },
+        {
+          "id": "sizzled",
+          "canonical": "Sizzled",
+          "aliases": [],
+          "popularity": 0.120524
+        },
+        {
+          "id": "muzzles",
+          "canonical": "Muzzles",
+          "aliases": [],
+          "popularity": 0.185549
+        },
+        {
+          "id": "ozzie",
+          "canonical": "Ozzie",
+          "aliases": [],
+          "popularity": 0.173336
+        },
+        {
+          "id": "puzzles",
+          "canonical": "Puzzles",
+          "aliases": [],
+          "popularity": 1.663876
+        },
+        {
+          "id": "fizzled",
+          "canonical": "Fizzled",
+          "aliases": [],
+          "popularity": 0.17273
+        },
+        {
+          "id": "nuzzling",
+          "canonical": "Nuzzling",
+          "aliases": [],
+          "popularity": 0.120425
+        },
+        {
+          "id": "hazzard",
+          "canonical": "Hazzard",
+          "aliases": [],
+          "popularity": 0.145715
+        },
+        {
+          "id": "izzy",
+          "canonical": "Izzy",
+          "aliases": [],
+          "popularity": 0.234607
+        },
+        {
+          "id": "lizzy",
+          "canonical": "Lizzy",
+          "aliases": [],
+          "popularity": 0.239288
+        },
+        {
+          "id": "rizzo",
+          "canonical": "Rizzo",
+          "aliases": [],
+          "popularity": 0.276205
+        },
+        {
+          "id": "pazzi",
+          "canonical": "Pazzi",
+          "aliases": [],
+          "popularity": 0.103535
+        },
+        {
+          "id": "pizza",
+          "canonical": "Pizza",
+          "aliases": [],
+          "popularity": 2.189117
+        },
+        {
+          "id": "mizzen",
+          "canonical": "Mizzen",
+          "aliases": [],
+          "popularity": 0.171766
+        },
+        {
+          "id": "nebuchadnezzar",
+          "canonical": "Nebuchadnezzar",
+          "aliases": [],
+          "popularity": 0.484443
+        },
+        {
+          "id": "belshazzar",
+          "canonical": "Belshazzar",
+          "aliases": [],
+          "popularity": 0.109247
+        },
+        {
+          "id": "jacuzzi",
+          "canonical": "Jacuzzi",
+          "aliases": [],
+          "popularity": 0.199807
+        },
+        {
+          "id": "brazzaville",
+          "canonical": "Brazzaville",
+          "aliases": [],
+          "popularity": 0.29229
+        },
+        {
+          "id": "drizzling",
+          "canonical": "Drizzling",
+          "aliases": [],
+          "popularity": 0.187987
+        },
+        {
+          "id": "abruzzi",
+          "canonical": "Abruzzi",
+          "aliases": [],
+          "popularity": 0.114499
+        },
+        {
+          "id": "dizzily",
+          "canonical": "Dizzily",
+          "aliases": [],
+          "popularity": 0.107189
+        },
+        {
+          "id": "muzzled",
+          "canonical": "Muzzled",
+          "aliases": [],
+          "popularity": 0.127842
+        },
+        {
+          "id": "mazzini",
+          "canonical": "Mazzini",
+          "aliases": [],
+          "popularity": 0.390422
+        },
+        {
+          "id": "grizzlies",
+          "canonical": "Grizzlies",
+          "aliases": [],
+          "popularity": 0.14497
+        },
+        {
+          "id": "buzzards",
+          "canonical": "Buzzards",
+          "aliases": [],
+          "popularity": 0.251676
+        },
+        {
+          "id": "arezzo",
+          "canonical": "Arezzo",
+          "aliases": [],
+          "popularity": 0.199106
+        },
+        {
+          "id": "quizzes",
+          "canonical": "Quizzes",
+          "aliases": [],
+          "popularity": 0.339973
+        },
+        {
+          "id": "blizzards",
+          "canonical": "Blizzards",
+          "aliases": [],
+          "popularity": 0.215477
+        },
+        {
+          "id": "buzzes",
+          "canonical": "Buzzes",
+          "aliases": [],
+          "popularity": 0.100954
+        },
+        {
+          "id": "nozzles",
+          "canonical": "Nozzles",
+          "aliases": [],
+          "popularity": 0.793232
+        },
+        {
+          "id": "pestalozzi",
+          "canonical": "Pestalozzi",
+          "aliases": [],
+          "popularity": 0.22304
+        },
+        {
+          "id": "pizzas",
+          "canonical": "Pizzas",
+          "aliases": [],
+          "popularity": 0.262287
+        },
+        {
+          "id": "zz",
+          "canonical": "Zz",
+          "aliases": [],
+          "popularity": 0.165709
+        },
+        {
+          "id": "rizzi",
+          "canonical": "Rizzi",
+          "aliases": [],
+          "popularity": 0.127001
+        },
+        {
+          "id": "strozzi",
+          "canonical": "Strozzi",
+          "aliases": [],
+          "popularity": 0.150963
+        },
+        {
+          "id": "mezzogiorno",
+          "canonical": "Mezzogiorno",
+          "aliases": [],
+          "popularity": 0.12192
+        }
+      ]
+    },
+    {
+      "id": "wordplay-ends-with-ful",
+      "prompt": "Name a word that ends with \"-ful\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "wistful",
+          "canonical": "Wistful",
+          "aliases": [],
+          "popularity": 0.719554
+        },
+        {
+          "id": "baleful",
+          "canonical": "Baleful",
+          "aliases": [],
+          "popularity": 0.313454
+        },
+        {
+          "id": "doleful",
+          "canonical": "Doleful",
+          "aliases": [],
+          "popularity": 0.31477
+        },
+        {
+          "id": "beautiful",
+          "canonical": "Beautiful",
+          "aliases": [],
+          "popularity": 49.557927
+        },
+        {
+          "id": "artful",
+          "canonical": "Artful",
+          "aliases": [],
+          "popularity": 0.774653
+        },
+        {
+          "id": "bashful",
+          "canonical": "Bashful",
+          "aliases": [],
+          "popularity": 0.386462
+        },
+        {
+          "id": "spiteful",
+          "canonical": "Spiteful",
+          "aliases": [],
+          "popularity": 0.480701
+        },
+        {
+          "id": "sorrowful",
+          "canonical": "Sorrowful",
+          "aliases": [],
+          "popularity": 1.096931
+        },
+        {
+          "id": "deceitful",
+          "canonical": "Deceitful",
+          "aliases": [],
+          "popularity": 0.797259
+        },
+        {
+          "id": "playful",
+          "canonical": "Playful",
+          "aliases": [],
+          "popularity": 2.09879
+        },
+        {
+          "id": "powerful",
+          "canonical": "Powerful",
+          "aliases": [],
+          "popularity": 48.806927
+        },
+        {
+          "id": "pitiful",
+          "canonical": "Pitiful",
+          "aliases": [],
+          "popularity": 1.658533
+        },
+        {
+          "id": "dreadful",
+          "canonical": "Dreadful",
+          "aliases": [],
+          "popularity": 5.120786
+        },
+        {
+          "id": "joyful",
+          "canonical": "Joyful",
+          "aliases": [],
+          "popularity": 2.185022
+        },
+        {
+          "id": "rueful",
+          "canonical": "Rueful",
+          "aliases": [],
+          "popularity": 0.319166
+        },
+        {
+          "id": "cheerful",
+          "canonical": "Cheerful",
+          "aliases": [],
+          "popularity": 5.055682
+        },
+        {
+          "id": "delightful",
+          "canonical": "Delightful",
+          "aliases": [],
+          "popularity": 5.380322
+        },
+        {
+          "id": "thoughtful",
+          "canonical": "Thoughtful",
+          "aliases": [],
+          "popularity": 4.789137
+        },
+        {
+          "id": "insightful",
+          "canonical": "Insightful",
+          "aliases": [],
+          "popularity": 1.40654
+        },
+        {
+          "id": "scornful",
+          "canonical": "Scornful",
+          "aliases": [],
+          "popularity": 0.764545
+        },
+        {
+          "id": "mournful",
+          "canonical": "Mournful",
+          "aliases": [],
+          "popularity": 1.156307
+        },
+        {
+          "id": "lustful",
+          "canonical": "Lustful",
+          "aliases": [],
+          "popularity": 0.42525
+        },
+        {
+          "id": "harmful",
+          "canonical": "Harmful",
+          "aliases": [],
+          "popularity": 7.172801
+        },
+        {
+          "id": "disdainful",
+          "canonical": "Disdainful",
+          "aliases": [],
+          "popularity": 0.428092
+        },
+        {
+          "id": "awful",
+          "canonical": "Awful",
+          "aliases": [],
+          "popularity": 8.152046
+        },
+        {
+          "id": "mindful",
+          "canonical": "Mindful",
+          "aliases": [],
+          "popularity": 1.494663
+        },
+        {
+          "id": "resentful",
+          "canonical": "Resentful",
+          "aliases": [],
+          "popularity": 1.335918
+        },
+        {
+          "id": "distrustful",
+          "canonical": "Distrustful",
+          "aliases": [],
+          "popularity": 0.501326
+        },
+        {
+          "id": "grateful",
+          "canonical": "Grateful",
+          "aliases": [],
+          "popularity": 12.577862
+        },
+        {
+          "id": "meaningful",
+          "canonical": "Meaningful",
+          "aliases": [],
+          "popularity": 13.944945
+        },
+        {
+          "id": "useful",
+          "canonical": "Useful",
+          "aliases": [],
+          "popularity": 74.584632
+        },
+        {
+          "id": "wonderful",
+          "canonical": "Wonderful",
+          "aliases": [],
+          "popularity": 22.158095
+        },
+        {
+          "id": "peaceful",
+          "canonical": "Peaceful",
+          "aliases": [],
+          "popularity": 11.834342
+        },
+        {
+          "id": "fanciful",
+          "canonical": "Fanciful",
+          "aliases": [],
+          "popularity": 1.499792
+        },
+        {
+          "id": "careful",
+          "canonical": "Careful",
+          "aliases": [],
+          "popularity": 31.983768
+        },
+        {
+          "id": "fearful",
+          "canonical": "Fearful",
+          "aliases": [],
+          "popularity": 6.167446
+        },
+        {
+          "id": "blissful",
+          "canonical": "Blissful",
+          "aliases": [],
+          "popularity": 0.859597
+        },
+        {
+          "id": "hopeful",
+          "canonical": "Hopeful",
+          "aliases": [],
+          "popularity": 3.391766
+        },
+        {
+          "id": "tearful",
+          "canonical": "Tearful",
+          "aliases": [],
+          "popularity": 0.723506
+        },
+        {
+          "id": "shameful",
+          "canonical": "Shameful",
+          "aliases": [],
+          "popularity": 1.867342
+        },
+        {
+          "id": "wilful",
+          "canonical": "Wilful",
+          "aliases": [],
+          "popularity": 0.705339
+        },
+        {
+          "id": "painful",
+          "canonical": "Painful",
+          "aliases": [],
+          "popularity": 15.534905
+        },
+        {
+          "id": "forceful",
+          "canonical": "Forceful",
+          "aliases": [],
+          "popularity": 2.703853
+        },
+        {
+          "id": "tasteful",
+          "canonical": "Tasteful",
+          "aliases": [],
+          "popularity": 0.410103
+        },
+        {
+          "id": "bountiful",
+          "canonical": "Bountiful",
+          "aliases": [],
+          "popularity": 0.69644
+        },
+        {
+          "id": "frightful",
+          "canonical": "Frightful",
+          "aliases": [],
+          "popularity": 1.726237
+        },
+        {
+          "id": "skillful",
+          "canonical": "Skillful",
+          "aliases": [],
+          "popularity": 2.302644
+        },
+        {
+          "id": "distasteful",
+          "canonical": "Distasteful",
+          "aliases": [],
+          "popularity": 1.119109
+        },
+        {
+          "id": "dutiful",
+          "canonical": "Dutiful",
+          "aliases": [],
+          "popularity": 0.7484
+        },
+        {
+          "id": "tactful",
+          "canonical": "Tactful",
+          "aliases": [],
+          "popularity": 0.657986
+        },
+        {
+          "id": "doubtful",
+          "canonical": "Doubtful",
+          "aliases": [],
+          "popularity": 8.068291
+        },
+        {
+          "id": "disgraceful",
+          "canonical": "Disgraceful",
+          "aliases": [],
+          "popularity": 0.947581
+        },
+        {
+          "id": "helpful",
+          "canonical": "Helpful",
+          "aliases": [],
+          "popularity": 25.081598
+        },
+        {
+          "id": "successful",
+          "canonical": "Successful",
+          "aliases": [],
+          "popularity": 63.123418
+        },
+        {
+          "id": "graceful",
+          "canonical": "Graceful",
+          "aliases": [],
+          "popularity": 3.719693
+        },
+        {
+          "id": "hateful",
+          "canonical": "Hateful",
+          "aliases": [],
+          "popularity": 1.233231
+        },
+        {
+          "id": "hurtful",
+          "canonical": "Hurtful",
+          "aliases": [],
+          "popularity": 0.709688
+        },
+        {
+          "id": "purposeful",
+          "canonical": "Purposeful",
+          "aliases": [],
+          "popularity": 1.9591
+        },
+        {
+          "id": "resourceful",
+          "canonical": "Resourceful",
+          "aliases": [],
+          "popularity": 1.089451
+        },
+        {
+          "id": "fruitful",
+          "canonical": "Fruitful",
+          "aliases": [],
+          "popularity": 4.507755
+        },
+        {
+          "id": "willful",
+          "canonical": "Willful",
+          "aliases": [],
+          "popularity": 0.959809
+        },
+        {
+          "id": "masterful",
+          "canonical": "Masterful",
+          "aliases": [],
+          "popularity": 0.852739
+        },
+        {
+          "id": "sinful",
+          "canonical": "Sinful",
+          "aliases": [],
+          "popularity": 2.812263
+        },
+        {
+          "id": "boastful",
+          "canonical": "Boastful",
+          "aliases": [],
+          "popularity": 0.393225
+        },
+        {
+          "id": "merciful",
+          "canonical": "Merciful",
+          "aliases": [],
+          "popularity": 2.068846
+        },
+        {
+          "id": "faithful",
+          "canonical": "Faithful",
+          "aliases": [],
+          "popularity": 12.095682
+        },
+        {
+          "id": "fateful",
+          "canonical": "Fateful",
+          "aliases": [],
+          "popularity": 1.468726
+        },
+        {
+          "id": "skilful",
+          "canonical": "Skilful",
+          "aliases": [],
+          "popularity": 1.571876
+        },
+        {
+          "id": "plentiful",
+          "canonical": "Plentiful",
+          "aliases": [],
+          "popularity": 3.038771
+        },
+        {
+          "id": "unsuccessful",
+          "canonical": "Unsuccessful",
+          "aliases": [],
+          "popularity": 6.330463
+        },
+        {
+          "id": "unmindful",
+          "canonical": "Unmindful",
+          "aliases": [],
+          "popularity": 0.344369
+        },
+        {
+          "id": "unlawful",
+          "canonical": "Unlawful",
+          "aliases": [],
+          "popularity": 2.423827
+        },
+        {
+          "id": "truthful",
+          "canonical": "Truthful",
+          "aliases": [],
+          "popularity": 1.778522
+        },
+        {
+          "id": "vengeful",
+          "canonical": "Vengeful",
+          "aliases": [],
+          "popularity": 0.626702
+        },
+        {
+          "id": "wrathful",
+          "canonical": "Wrathful",
+          "aliases": [],
+          "popularity": 0.32072
+        },
+        {
+          "id": "colorful",
+          "canonical": "Colorful",
+          "aliases": [],
+          "popularity": 3.81363
+        },
+        {
+          "id": "youthful",
+          "canonical": "Youthful",
+          "aliases": [],
+          "popularity": 4.533965
+        },
+        {
+          "id": "thankful",
+          "canonical": "Thankful",
+          "aliases": [],
+          "popularity": 2.854697
+        },
+        {
+          "id": "fitful",
+          "canonical": "Fitful",
+          "aliases": [],
+          "popularity": 0.484467
+        },
+        {
+          "id": "wasteful",
+          "canonical": "Wasteful",
+          "aliases": [],
+          "popularity": 1.601249
+        },
+        {
+          "id": "disrespectful",
+          "canonical": "Disrespectful",
+          "aliases": [],
+          "popularity": 0.600377
+        },
+        {
+          "id": "gainful",
+          "canonical": "Gainful",
+          "aliases": [],
+          "popularity": 0.418626
+        },
+        {
+          "id": "worshipful",
+          "canonical": "Worshipful",
+          "aliases": [],
+          "popularity": 0.367122
+        },
+        {
+          "id": "healthful",
+          "canonical": "Healthful",
+          "aliases": [],
+          "popularity": 0.862126
+        },
+        {
+          "id": "restful",
+          "canonical": "Restful",
+          "aliases": [],
+          "popularity": 0.6428
+        },
+        {
+          "id": "eventful",
+          "canonical": "Eventful",
+          "aliases": [],
+          "popularity": 0.680481
+        },
+        {
+          "id": "needful",
+          "canonical": "Needful",
+          "aliases": [],
+          "popularity": 0.867314
+        },
+        {
+          "id": "respectful",
+          "canonical": "Respectful",
+          "aliases": [],
+          "popularity": 2.594871
+        },
+        {
+          "id": "stressful",
+          "canonical": "Stressful",
+          "aliases": [],
+          "popularity": 3.021168
+        },
+        {
+          "id": "lawful",
+          "canonical": "Lawful",
+          "aliases": [],
+          "popularity": 2.955398
+        },
+        {
+          "id": "wrongful",
+          "canonical": "Wrongful",
+          "aliases": [],
+          "popularity": 0.96
+        },
+        {
+          "id": "wishful",
+          "canonical": "Wishful",
+          "aliases": [],
+          "popularity": 0.994205
+        },
+        {
+          "id": "handful",
+          "canonical": "Handful",
+          "aliases": [],
+          "popularity": 6.166744
+        },
+        {
+          "id": "unfaithful",
+          "canonical": "Unfaithful",
+          "aliases": [],
+          "popularity": 0.90339
+        },
+        {
+          "id": "ungrateful",
+          "canonical": "Ungrateful",
+          "aliases": [],
+          "popularity": 1.007777
+        },
+        {
+          "id": "rightful",
+          "canonical": "Rightful",
+          "aliases": [],
+          "popularity": 1.725821
+        },
+        {
+          "id": "watchful",
+          "canonical": "Watchful",
+          "aliases": [],
+          "popularity": 1.662992
+        },
+        {
+          "id": "forgetful",
+          "canonical": "Forgetful",
+          "aliases": [],
+          "popularity": 0.571266
+        },
+        {
+          "id": "mouthful",
+          "canonical": "Mouthful",
+          "aliases": [],
+          "popularity": 0.858491
+        },
+        {
+          "id": "uneventful",
+          "canonical": "Uneventful",
+          "aliases": [],
+          "popularity": 0.858364
+        },
+        {
+          "id": "ful",
+          "canonical": "Ful",
+          "aliases": [],
+          "popularity": 0.625267
+        },
+        {
+          "id": "colourful",
+          "canonical": "Colourful",
+          "aliases": [],
+          "popularity": 1.217273
+        },
+        {
+          "id": "neglectful",
+          "canonical": "Neglectful",
+          "aliases": [],
+          "popularity": 0.319368
+        },
+        {
+          "id": "unhelpful",
+          "canonical": "Unhelpful",
+          "aliases": [],
+          "popularity": 0.547736
+        },
+        {
+          "id": "spoonful",
+          "canonical": "Spoonful",
+          "aliases": [],
+          "popularity": 0.467926
+        },
+        {
+          "id": "teaspoonful",
+          "canonical": "Teaspoonful",
+          "aliases": [],
+          "popularity": 0.314536
+        }
+      ]
+    },
+    {
+      "id": "wordplay-before-ball",
+      "prompt": "Name a word that can come before \"ball\".",
+      "tags": [
+        "genre:wordplay",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "basket",
+          "canonical": "Basket",
+          "aliases": [
+            "basketball"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "foot",
+          "canonical": "Foot",
+          "aliases": [
+            "football"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "base",
+          "canonical": "Base",
+          "aliases": [
+            "baseball"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "soft",
+          "canonical": "Soft",
+          "aliases": [
+            "softball"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "volley",
+          "canonical": "Volley",
+          "aliases": [
+            "volleyball"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "snow",
+          "canonical": "Snow",
+          "aliases": [
+            "snowball"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "eye",
+          "canonical": "Eye",
+          "aliases": [
+            "eyeball"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "meat",
+          "canonical": "Meat",
+          "aliases": [
+            "meatball"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "dodge",
+          "canonical": "Dodge",
+          "aliases": [
+            "dodgeball"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "hand",
+          "canonical": "Hand",
+          "aliases": [
+            "handball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "fire",
+          "canonical": "Fire",
+          "aliases": [
+            "fireball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "pin",
+          "canonical": "Pin",
+          "aliases": [
+            "pinball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "gum",
+          "canonical": "Gum",
+          "aliases": [
+            "gumball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "paint",
+          "canonical": "Paint",
+          "aliases": [
+            "paintball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "kick",
+          "canonical": "Kick",
+          "aliases": [
+            "kickball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "beach",
+          "canonical": "Beach",
+          "aliases": [
+            "beach ball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "bowling",
+          "canonical": "Bowling",
+          "aliases": [
+            "bowling ball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "golf",
+          "canonical": "Golf",
+          "aliases": [
+            "golf ball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "tennis",
+          "canonical": "Tennis",
+          "aliases": [
+            "tennis ball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "cotton",
+          "canonical": "Cotton",
+          "aliases": [
+            "cotton ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "disco",
+          "canonical": "Disco",
+          "aliases": [
+            "disco ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "pickle",
+          "canonical": "Pickle",
+          "aliases": [
+            "pickleball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "hair",
+          "canonical": "Hair",
+          "aliases": [
+            "hairball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "odd",
+          "canonical": "Odd",
+          "aliases": [
+            "oddball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "screw",
+          "canonical": "Screw",
+          "aliases": [
+            "screwball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "curve",
+          "canonical": "Curve",
+          "aliases": [
+            "curveball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "fast",
+          "canonical": "Fast",
+          "aliases": [
+            "fastball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "butter",
+          "canonical": "Butter",
+          "aliases": [
+            "butterball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "moth",
+          "canonical": "Moth",
+          "aliases": [
+            "mothball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "puff",
+          "canonical": "Puff",
+          "aliases": [
+            "puffball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "masquerade",
+          "canonical": "Masquerade",
+          "aliases": [
+            "masquerade ball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "wrecking",
+          "canonical": "Wrecking",
+          "aliases": [
+            "wrecking ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "crystal",
+          "canonical": "Crystal",
+          "aliases": [
+            "crystal ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "rice",
+          "canonical": "Rice",
+          "aliases": [
+            "rice ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "stress",
+          "canonical": "Stress",
+          "aliases": [
+            "stress ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "cannon",
+          "canonical": "Cannon",
+          "aliases": [
+            "cannonball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "dragon",
+          "canonical": "Dragon",
+          "aliases": [
+            "dragon ball"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "poke",
+          "canonical": "Poke",
+          "aliases": [
+            "Pokeball",
+            "Poké Ball"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "fur",
+          "canonical": "Fur",
+          "aliases": [
+            "furball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "spit",
+          "canonical": "Spit",
+          "aliases": [
+            "spitball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "air",
+          "canonical": "Air",
+          "aliases": [
+            "airball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "high",
+          "canonical": "High",
+          "aliases": [
+            "highball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "low",
+          "canonical": "Low",
+          "aliases": [
+            "lowball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "hard",
+          "canonical": "Hard",
+          "aliases": [
+            "hardball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "cheese",
+          "canonical": "Cheese",
+          "aliases": [
+            "cheese ball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "matzo",
+          "canonical": "Matzo",
+          "aliases": [
+            "matzo ball"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "bocce",
+          "canonical": "Bocce",
+          "aliases": [
+            "bocce ball"
+          ],
+          "popularity": 1
+        }
+      ]
+    },
+    {
+      "id": "wordplay-compound-sun",
+      "prompt": "Name a compound word or phrase that starts with \"sun\".",
+      "tags": [
+        "genre:wordplay",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "sunflower",
+          "canonical": "Sunflower",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "sunshine",
+          "canonical": "Sunshine",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "sunset",
+          "canonical": "Sunset",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "sunrise",
+          "canonical": "Sunrise",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "sunglasses",
+          "canonical": "Sunglasses",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "sunburn",
+          "canonical": "Sunburn",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "sunscreen",
+          "canonical": "Sunscreen",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "sunday",
+          "canonical": "Sunday",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "sundae",
+          "canonical": "Sundae",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sunlight",
+          "canonical": "Sunlight",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "sunbathe",
+          "canonical": "Sunbathe",
+          "aliases": [
+            "sunbathing"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "sunbeam",
+          "canonical": "Sunbeam",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sundial",
+          "canonical": "Sundial",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sunroof",
+          "canonical": "Sunroof",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sunspot",
+          "canonical": "Sunspot",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sunstroke",
+          "canonical": "Sunstroke",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "suntan",
+          "canonical": "Suntan",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sunblock",
+          "canonical": "Sunblock",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sundown",
+          "canonical": "Sundown",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sunfish",
+          "canonical": "Sunfish",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sunlit",
+          "canonical": "Sunlit",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sunhat",
+          "canonical": "Sunhat",
+          "aliases": [
+            "sun hat"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "sundress",
+          "canonical": "Sundress",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sunrays",
+          "canonical": "Sunrays",
+          "aliases": [
+            "sun rays"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "sunporch",
+          "canonical": "Sunporch",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sunroom",
+          "canonical": "Sunroom",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sunlamp",
+          "canonical": "Sunlamp",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sunbird",
+          "canonical": "Sunbird",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sunbelt",
+          "canonical": "Sunbelt",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sunflower-seeds",
+          "canonical": "Sunflower seeds",
+          "aliases": [],
+          "popularity": 1
+        }
+      ]
+    },
+    {
+      "id": "wordplay-compound-fire",
+      "prompt": "Name a compound word or phrase that starts with \"fire\".",
+      "tags": [
+        "genre:wordplay",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "firefighter",
+          "canonical": "Firefighter",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "fireworks",
+          "canonical": "Fireworks",
+          "aliases": [
+            "firework"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "fireplace",
+          "canonical": "Fireplace",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "firetruck",
+          "canonical": "Firetruck",
+          "aliases": [
+            "fire truck"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "firefly",
+          "canonical": "Firefly",
+          "aliases": [
+            "fireflies"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "fireman",
+          "canonical": "Fireman",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "firewood",
+          "canonical": "Firewood",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "firecracker",
+          "canonical": "Firecracker",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "firehouse",
+          "canonical": "Firehouse",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "fireball",
+          "canonical": "Fireball",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "firewall",
+          "canonical": "Firewall",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "fireproof",
+          "canonical": "Fireproof",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "firepit",
+          "canonical": "Firepit",
+          "aliases": [
+            "fire pit"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "fireside",
+          "canonical": "Fireside",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fire-alarm",
+          "canonical": "Fire alarm",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "fire-drill",
+          "canonical": "Fire drill",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fire-hydrant",
+          "canonical": "Fire hydrant",
+          "aliases": [
+            "hydrant"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "firearm",
+          "canonical": "Firearm",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "firestorm",
+          "canonical": "Firestorm",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fireboat",
+          "canonical": "Fireboat",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "firebird",
+          "canonical": "Firebird",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "firebrand",
+          "canonical": "Firebrand",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "firelight",
+          "canonical": "Firelight",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "fire-escape",
+          "canonical": "Fire escape",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fire-ant",
+          "canonical": "Fire ant",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "firestarter",
+          "canonical": "Firestarter",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "fireside-chat",
+          "canonical": "Fireside chat",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "fire-station",
+          "canonical": "Fire station",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fire-extinguisher",
+          "canonical": "Fire extinguisher",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fireflower",
+          "canonical": "Fireflower",
+          "aliases": [
+            "fire flower"
+          ],
+          "popularity": 1
+        }
+      ]
+    },
+    {
+      "id": "wordplay-three-letter-animal",
+      "prompt": "Name an animal with a three-letter name.",
+      "tags": [
+        "genre:wordplay",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "cat",
+          "canonical": "Cat",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "dog",
+          "canonical": "Dog",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "cow",
+          "canonical": "Cow",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "pig",
+          "canonical": "Pig",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "rat",
+          "canonical": "Rat",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "bat",
+          "canonical": "Bat",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "ant",
+          "canonical": "Ant",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "fox",
+          "canonical": "Fox",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "owl",
+          "canonical": "Owl",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "bee",
+          "canonical": "Bee",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "hen",
+          "canonical": "Hen",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "elk",
+          "canonical": "Elk",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "emu",
+          "canonical": "Emu",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "yak",
+          "canonical": "Yak",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ape",
+          "canonical": "Ape",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "gnu",
+          "canonical": "Gnu",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "eel",
+          "canonical": "Eel",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ram",
+          "canonical": "Ram",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ewe",
+          "canonical": "Ewe",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "doe",
+          "canonical": "Doe",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "cod",
+          "canonical": "Cod",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "fly",
+          "canonical": "Fly",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "hog",
+          "canonical": "Hog",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kid",
+          "canonical": "Kid",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kit",
+          "canonical": "Kit",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "pug",
+          "canonical": "Pug",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ass",
+          "canonical": "Ass",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "boa",
+          "canonical": "Boa",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "asp",
+          "canonical": "Asp",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jay",
+          "canonical": "Jay",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "koi",
+          "canonical": "Koi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "cub",
+          "canonical": "Cub",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "pup",
+          "canonical": "Pup",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "roo",
+          "canonical": "Roo",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "tit",
+          "canonical": "Tit",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "auk",
+          "canonical": "Auk",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "gar",
+          "canonical": "Gar",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "bug",
+          "canonical": "Bug",
+          "aliases": [],
+          "popularity": 1
+        }
+      ]
+    },
+    {
+      "id": "wordplay-synonym-happy",
+      "prompt": "Name a synonym for \"happy\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "glad",
+          "canonical": "Glad",
+          "aliases": [],
+          "popularity": 21.389943
+        },
+        {
+          "id": "joyful",
+          "canonical": "Joyful",
+          "aliases": [],
+          "popularity": 2.185022
+        },
+        {
+          "id": "cheerful",
+          "canonical": "Cheerful",
+          "aliases": [],
+          "popularity": 5.055682
+        },
+        {
+          "id": "content",
+          "canonical": "Content",
+          "aliases": [],
+          "popularity": 73.803356
+        },
+        {
+          "id": "delighted",
+          "canonical": "Delighted",
+          "aliases": [],
+          "popularity": 7.868488
+        },
+        {
+          "id": "pleased",
+          "canonical": "Pleased",
+          "aliases": [],
+          "popularity": 19.640009
+        },
+        {
+          "id": "elated",
+          "canonical": "Elated",
+          "aliases": [],
+          "popularity": 1.107772
+        },
+        {
+          "id": "ecstatic",
+          "canonical": "Ecstatic",
+          "aliases": [],
+          "popularity": 1.849599
+        },
+        {
+          "id": "jolly",
+          "canonical": "Jolly",
+          "aliases": [],
+          "popularity": 2.301875
+        },
+        {
+          "id": "merry",
+          "canonical": "Merry",
+          "aliases": [],
+          "popularity": 4.39971
+        },
+        {
+          "id": "thrilled",
+          "canonical": "Thrilled",
+          "aliases": [],
+          "popularity": 2.204647
+        },
+        {
+          "id": "overjoyed",
+          "canonical": "Overjoyed",
+          "aliases": [],
+          "popularity": 0.813194
+        },
+        {
+          "id": "blissful",
+          "canonical": "Blissful",
+          "aliases": [],
+          "popularity": 0.859597
+        },
+        {
+          "id": "upbeat",
+          "canonical": "Upbeat",
+          "aliases": [],
+          "popularity": 0.562454
+        },
+        {
+          "id": "joyous",
+          "canonical": "Joyous",
+          "aliases": [],
+          "popularity": 2.050441
+        },
+        {
+          "id": "gleeful",
+          "canonical": "Gleeful",
+          "aliases": [],
+          "popularity": 0.220333
+        },
+        {
+          "id": "jovial",
+          "canonical": "Jovial",
+          "aliases": [],
+          "popularity": 0.667146
+        },
+        {
+          "id": "chipper",
+          "canonical": "Chipper",
+          "aliases": [],
+          "popularity": 0.162241
+        },
+        {
+          "id": "sunny",
+          "canonical": "Sunny",
+          "aliases": [],
+          "popularity": 3.982559
+        },
+        {
+          "id": "satisfied",
+          "canonical": "Satisfied",
+          "aliases": [],
+          "popularity": 22.599557
+        },
+        {
+          "id": "excited",
+          "canonical": "Excited",
+          "aliases": [],
+          "popularity": 14.426046
+        },
+        {
+          "id": "euphoric",
+          "canonical": "Euphoric",
+          "aliases": [],
+          "popularity": 0.468104
+        },
+        {
+          "id": "giddy",
+          "canonical": "Giddy",
+          "aliases": [],
+          "popularity": 0.82509
+        },
+        {
+          "id": "buoyant",
+          "canonical": "Buoyant",
+          "aliases": [],
+          "popularity": 1.153413
+        },
+        {
+          "id": "lighthearted",
+          "canonical": "Lighthearted",
+          "aliases": [],
+          "popularity": 0.440626
+        },
+        {
+          "id": "carefree",
+          "canonical": "Carefree",
+          "aliases": [],
+          "popularity": 0.940866
+        },
+        {
+          "id": "grateful",
+          "canonical": "Grateful",
+          "aliases": [],
+          "popularity": 12.577862
+        },
+        {
+          "id": "stoked",
+          "canonical": "Stoked",
+          "aliases": [],
+          "popularity": 0.207751
+        },
+        {
+          "id": "chuffed",
+          "canonical": "Chuffed",
+          "aliases": [],
+          "popularity": 0.026261
+        },
+        {
+          "id": "jubilant",
+          "canonical": "Jubilant",
+          "aliases": [],
+          "popularity": 0.618877
+        },
+        {
+          "id": "exuberant",
+          "canonical": "Exuberant",
+          "aliases": [],
+          "popularity": 1.119204
+        },
+        {
+          "id": "ebullient",
+          "canonical": "Ebullient",
+          "aliases": [],
+          "popularity": 0.276637
+        },
+        {
+          "id": "positive",
+          "canonical": "Positive",
+          "aliases": [],
+          "popularity": 82.390224
+        },
+        {
+          "id": "optimistic",
+          "canonical": "Optimistic",
+          "aliases": [],
+          "popularity": 5.233267
+        },
+        {
+          "id": "smiling",
+          "canonical": "Smiling",
+          "aliases": [],
+          "popularity": 12.187761
+        },
+        {
+          "id": "fine",
+          "canonical": "Fine",
+          "aliases": [],
+          "popularity": 69.643965
+        },
+        {
+          "id": "good",
+          "canonical": "Good",
+          "aliases": [],
+          "popularity": 414.056577
+        },
+        {
+          "id": "great",
+          "canonical": "Great",
+          "aliases": [],
+          "popularity": 348.15727
+        }
+      ]
+    },
+    {
+      "id": "wordplay-synonym-big",
+      "prompt": "Name a synonym for \"big\".",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "large",
+          "canonical": "Large",
+          "aliases": [],
+          "popularity": 275.026919
+        },
+        {
+          "id": "huge",
+          "canonical": "Huge",
+          "aliases": [],
+          "popularity": 29.036738
+        },
+        {
+          "id": "giant",
+          "canonical": "Giant",
+          "aliases": [],
+          "popularity": 13.959948
+        },
+        {
+          "id": "enormous",
+          "canonical": "Enormous",
+          "aliases": [],
+          "popularity": 20.128119
+        },
+        {
+          "id": "massive",
+          "canonical": "Massive",
+          "aliases": [],
+          "popularity": 18.234813
+        },
+        {
+          "id": "gigantic",
+          "canonical": "Gigantic",
+          "aliases": [],
+          "popularity": 3.494441
+        },
+        {
+          "id": "immense",
+          "canonical": "Immense",
+          "aliases": [],
+          "popularity": 10.092967
+        },
+        {
+          "id": "colossal",
+          "canonical": "Colossal",
+          "aliases": [],
+          "popularity": 1.618536
+        },
+        {
+          "id": "vast",
+          "canonical": "Vast",
+          "aliases": [],
+          "popularity": 27.623749
+        },
+        {
+          "id": "great",
+          "canonical": "Great",
+          "aliases": [],
+          "popularity": 348.15727
+        },
+        {
+          "id": "tall",
+          "canonical": "Tall",
+          "aliases": [],
+          "popularity": 21.615781
+        },
+        {
+          "id": "jumbo",
+          "canonical": "Jumbo",
+          "aliases": [],
+          "popularity": 0.600247
+        },
+        {
+          "id": "mammoth",
+          "canonical": "Mammoth",
+          "aliases": [],
+          "popularity": 1.321977
+        },
+        {
+          "id": "monumental",
+          "canonical": "Monumental",
+          "aliases": [],
+          "popularity": 3.087259
+        },
+        {
+          "id": "titanic",
+          "canonical": "Titanic",
+          "aliases": [],
+          "popularity": 0.883995
+        },
+        {
+          "id": "tremendous",
+          "canonical": "Tremendous",
+          "aliases": [],
+          "popularity": 12.237001
+        },
+        {
+          "id": "hefty",
+          "canonical": "Hefty",
+          "aliases": [],
+          "popularity": 0.636402
+        },
+        {
+          "id": "bulky",
+          "canonical": "Bulky",
+          "aliases": [],
+          "popularity": 1.867604
+        },
+        {
+          "id": "substantial",
+          "canonical": "Substantial",
+          "aliases": [],
+          "popularity": 31.073619
+        },
+        {
+          "id": "sizable",
+          "canonical": "Sizable",
+          "aliases": [],
+          "popularity": 2.353871
+        },
+        {
+          "id": "hulking",
+          "canonical": "Hulking",
+          "aliases": [],
+          "popularity": 0.213336
+        },
+        {
+          "id": "mega",
+          "canonical": "Mega",
+          "aliases": [],
+          "popularity": 0.780702
+        },
+        {
+          "id": "humongous",
+          "canonical": "Humongous",
+          "aliases": [],
+          "popularity": 0.053509
+        },
+        {
+          "id": "ginormous",
+          "canonical": "Ginormous",
+          "aliases": [],
+          "popularity": 0.002351
+        },
+        {
+          "id": "monstrous",
+          "canonical": "Monstrous",
+          "aliases": [],
+          "popularity": 2.851938
+        },
+        {
+          "id": "mighty",
+          "canonical": "Mighty",
+          "aliases": [],
+          "popularity": 9.65929
+        },
+        {
+          "id": "grand",
+          "canonical": "Grand",
+          "aliases": [],
+          "popularity": 31.53932
+        },
+        {
+          "id": "extensive",
+          "canonical": "Extensive",
+          "aliases": [],
+          "popularity": 35.398275
+        },
+        {
+          "id": "considerable",
+          "canonical": "Considerable",
+          "aliases": [],
+          "popularity": 58.440721
+        },
+        {
+          "id": "oversized",
+          "canonical": "Oversized",
+          "aliases": [],
+          "popularity": 0.849623
+        },
+        {
+          "id": "whopping",
+          "canonical": "Whopping",
+          "aliases": [],
+          "popularity": 0.220848
+        },
+        {
+          "id": "astronomical",
+          "canonical": "Astronomical",
+          "aliases": [],
+          "popularity": 2.83439
+        },
+        {
+          "id": "gargantuan",
+          "canonical": "Gargantuan",
+          "aliases": [],
+          "popularity": 0.279483
+        },
+        {
+          "id": "brobdingnagian",
+          "canonical": "Brobdingnagian",
+          "aliases": [],
+          "popularity": 0.021433
+        },
+        {
+          "id": "wide",
+          "canonical": "Wide",
+          "aliases": [],
+          "popularity": 76.105612
+        },
+        {
+          "id": "thick",
+          "canonical": "Thick",
+          "aliases": [],
+          "popularity": 29.603049
+        },
+        {
+          "id": "fat",
+          "canonical": "Fat",
+          "aliases": [],
+          "popularity": 29.675867
+        }
+      ]
+    },
+    {
+      "id": "wordplay-palindrome",
+      "prompt": "Name a word that is a palindrome (spelled the same backwards).",
+      "tags": [
+        "genre:wordplay",
+        "source:frequency"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "racecar",
+          "canonical": "Racecar",
+          "aliases": [
+            "race car"
+          ],
+          "popularity": 0.026146
+        },
+        {
+          "id": "level",
+          "canonical": "Level",
+          "aliases": [],
+          "popularity": 212.095488
+        },
+        {
+          "id": "kayak",
+          "canonical": "Kayak",
+          "aliases": [],
+          "popularity": 0.442798
+        },
+        {
+          "id": "mom",
+          "canonical": "Mom",
+          "aliases": [],
+          "popularity": 12.936406
+        },
+        {
+          "id": "dad",
+          "canonical": "Dad",
+          "aliases": [],
+          "popularity": 16.139872
+        },
+        {
+          "id": "noon",
+          "canonical": "Noon",
+          "aliases": [],
+          "popularity": 8.389186
+        },
+        {
+          "id": "radar",
+          "canonical": "Radar",
+          "aliases": [],
+          "popularity": 6.092574
+        },
+        {
+          "id": "civic",
+          "canonical": "Civic",
+          "aliases": [],
+          "popularity": 8.694236
+        },
+        {
+          "id": "wow",
+          "canonical": "Wow",
+          "aliases": [],
+          "popularity": 2.102064
+        },
+        {
+          "id": "madam",
+          "canonical": "Madam",
+          "aliases": [],
+          "popularity": 3.750215
+        },
+        {
+          "id": "refer",
+          "canonical": "Refer",
+          "aliases": [],
+          "popularity": 32.908211
+        },
+        {
+          "id": "rotor",
+          "canonical": "Rotor",
+          "aliases": [],
+          "popularity": 3.730895
+        },
+        {
+          "id": "stats",
+          "canonical": "Stats",
+          "aliases": [],
+          "popularity": 0.563536
+        },
+        {
+          "id": "tenet",
+          "canonical": "Tenet",
+          "aliases": [],
+          "popularity": 1.082157
+        },
+        {
+          "id": "pop",
+          "canonical": "Pop",
+          "aliases": [],
+          "popularity": 9.29698
+        },
+        {
+          "id": "peep",
+          "canonical": "Peep",
+          "aliases": [],
+          "popularity": 1.279146
+        },
+        {
+          "id": "deed",
+          "canonical": "Deed",
+          "aliases": [],
+          "popularity": 7.324747
+        },
+        {
+          "id": "eye",
+          "canonical": "Eye",
+          "aliases": [],
+          "popularity": 63.847629
+        },
+        {
+          "id": "ewe",
+          "canonical": "Ewe",
+          "aliases": [],
+          "popularity": 0.705878
+        },
+        {
+          "id": "gag",
+          "canonical": "Gag",
+          "aliases": [],
+          "popularity": 1.410837
+        },
+        {
+          "id": "nun",
+          "canonical": "Nun",
+          "aliases": [],
+          "popularity": 3.043314
+        },
+        {
+          "id": "bob",
+          "canonical": "Bob",
+          "aliases": [],
+          "popularity": 14.153191
+        },
+        {
+          "id": "anna",
+          "canonical": "Anna",
+          "aliases": [],
+          "popularity": 12.230227
+        },
+        {
+          "id": "hannah",
+          "canonical": "Hannah",
+          "aliases": [],
+          "popularity": 4.747119
+        },
+        {
+          "id": "otto",
+          "canonical": "Otto",
+          "aliases": [],
+          "popularity": 5.258549
+        },
+        {
+          "id": "solos",
+          "canonical": "Solos",
+          "aliases": [],
+          "popularity": 0.515644
+        },
+        {
+          "id": "sagas",
+          "canonical": "Sagas",
+          "aliases": [],
+          "popularity": 0.514078
+        },
+        {
+          "id": "redder",
+          "canonical": "Redder",
+          "aliases": [],
+          "popularity": 0.307532
+        },
+        {
+          "id": "repaper",
+          "canonical": "Repaper",
+          "aliases": [],
+          "popularity": 0.002545
+        },
+        {
+          "id": "reviver",
+          "canonical": "Reviver",
+          "aliases": [],
+          "popularity": 0.025183
+        },
+        {
+          "id": "rotator",
+          "canonical": "Rotator",
+          "aliases": [],
+          "popularity": 0.661644
+        },
+        {
+          "id": "minim",
+          "canonical": "Minim",
+          "aliases": [],
+          "popularity": 0.165531
+        },
+        {
+          "id": "kook",
+          "canonical": "Kook",
+          "aliases": [],
+          "popularity": 0.203133
+        },
+        {
+          "id": "toot",
+          "canonical": "Toot",
+          "aliases": [],
+          "popularity": 0.258161
+        },
+        {
+          "id": "tot",
+          "canonical": "Tot",
+          "aliases": [],
+          "popularity": 1.519092
+        },
+        {
+          "id": "did",
+          "canonical": "Did",
+          "aliases": [],
+          "popularity": 178.524971
+        },
+        {
+          "id": "sees",
+          "canonical": "Sees",
+          "aliases": [],
+          "popularity": 24.455954
+        },
+        {
+          "id": "pip",
+          "canonical": "Pip",
+          "aliases": [],
+          "popularity": 0.970786
+        },
+        {
+          "id": "pup",
+          "canonical": "Pup",
+          "aliases": [],
+          "popularity": 0.912024
+        },
+        {
+          "id": "bib",
+          "canonical": "Bib",
+          "aliases": [],
+          "popularity": 0.553337
+        },
+        {
+          "id": "boob",
+          "canonical": "Boob",
+          "aliases": [],
+          "popularity": 0.157706
+        },
+        {
+          "id": "tut",
+          "canonical": "Tut",
+          "aliases": [],
+          "popularity": 0.603576
+        },
+        {
+          "id": "ere",
+          "canonical": "Ere",
+          "aliases": [],
+          "popularity": 2.720985
+        },
+        {
+          "id": "huh",
+          "canonical": "Huh",
+          "aliases": [],
+          "popularity": 2.882992
+        },
+        {
+          "id": "mum",
+          "canonical": "Mum",
+          "aliases": [],
+          "popularity": 2.57613
+        },
+        {
+          "id": "nan",
+          "canonical": "Nan",
+          "aliases": [],
+          "popularity": 2.38735
+        },
+        {
+          "id": "sis",
+          "canonical": "Sis",
+          "aliases": [],
+          "popularity": 1.535008
+        },
+        {
+          "id": "pap",
+          "canonical": "Pap",
+          "aliases": [],
+          "popularity": 2.13349
+        },
+        {
+          "id": "aha",
+          "canonical": "Aha",
+          "aliases": [],
+          "popularity": 1.068997
+        },
+        {
+          "id": "malayalam",
+          "canonical": "Malayalam",
+          "aliases": [],
+          "popularity": 0.478692
+        }
+      ]
+    },
+    {
+      "id": "wordplay-food-starting-with-p",
+      "prompt": "Name a food that starts with the letter P.",
+      "tags": [
+        "genre:wordplay",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "pizza",
+          "canonical": "Pizza",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "pasta",
+          "canonical": "Pasta",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "pancake",
+          "canonical": "Pancake",
+          "aliases": [
+            "pancakes"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "pineapple",
+          "canonical": "Pineapple",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "potato",
+          "canonical": "Potato",
+          "aliases": [
+            "potatoes"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "popcorn",
+          "canonical": "Popcorn",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "peach",
+          "canonical": "Peach",
+          "aliases": [
+            "peaches"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "pear",
+          "canonical": "Pear",
+          "aliases": [
+            "pears"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "pickle",
+          "canonical": "Pickle",
+          "aliases": [
+            "pickles"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "pie",
+          "canonical": "Pie",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "pepperoni",
+          "canonical": "Pepperoni",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "pretzel",
+          "canonical": "Pretzel",
+          "aliases": [
+            "pretzels"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "pork",
+          "canonical": "Pork",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "peanut",
+          "canonical": "Peanut",
+          "aliases": [
+            "peanuts"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "peanut-butter",
+          "canonical": "Peanut butter",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "pepper",
+          "canonical": "Pepper",
+          "aliases": [
+            "peppers"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "plum",
+          "canonical": "Plum",
+          "aliases": [
+            "plums"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "pumpkin",
+          "canonical": "Pumpkin",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "pudding",
+          "canonical": "Pudding",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "poke",
+          "canonical": "Poke",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "poi",
+          "canonical": "Poi",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "papaya",
+          "canonical": "Papaya",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "passion-fruit",
+          "canonical": "Passion fruit",
+          "aliases": [
+            "passionfruit"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "pomegranate",
+          "canonical": "Pomegranate",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "pistachio",
+          "canonical": "Pistachio",
+          "aliases": [
+            "pistachios"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "pecan",
+          "canonical": "Pecan",
+          "aliases": [
+            "pecans"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "peas",
+          "canonical": "Peas",
+          "aliases": [
+            "pea"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "parsley",
+          "canonical": "Parsley",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "parmesan",
+          "canonical": "Parmesan",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pita",
+          "canonical": "Pita",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pho",
+          "canonical": "Pho",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "pad-thai",
+          "canonical": "Pad thai",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "paella",
+          "canonical": "Paella",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pierogi",
+          "canonical": "Pierogi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "prosciutto",
+          "canonical": "Prosciutto",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "panini",
+          "canonical": "Panini",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pot-pie",
+          "canonical": "Pot pie",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pot-sticker",
+          "canonical": "Pot sticker",
+          "aliases": [
+            "potstickers"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "pork-chop",
+          "canonical": "Pork chop",
+          "aliases": [
+            "pork chops"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "pastrami",
+          "canonical": "Pastrami",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pesto",
+          "canonical": "Pesto",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "polenta",
+          "canonical": "Polenta",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "pomelo",
+          "canonical": "Pomelo",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "persimmon",
+          "canonical": "Persimmon",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "parsnip",
+          "canonical": "Parsnip",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "plantain",
+          "canonical": "Plantain",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "pupusa",
+          "canonical": "Pupusa",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "pozole",
+          "canonical": "Pozole",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "pop-tart",
+          "canonical": "Pop-Tart",
+          "aliases": [
+            "pop tarts"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "pringles",
+          "canonical": "Pringles",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pastry",
+          "canonical": "Pastry",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "praline",
+          "canonical": "Praline",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "prawn",
+          "canonical": "Prawn",
+          "aliases": [
+            "prawns"
+          ],
+          "popularity": 1
+        }
+      ]
+    }
+  ]
+}

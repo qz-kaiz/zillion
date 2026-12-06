@@ -1,0 +1,436 @@
+{
+ "id": "food-fast-food-chain",
+ "fetchedAt": "2026-12-06T10:09:17.608Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "McDonald's",
+   "aliases": [
+    "McDonalds",
+    "McD's",
+    "Mickey D's"
+   ],
+   "wiki": "McDonald's",
+   "popularity": 182082
+  },
+  {
+   "name": "Burger King",
+   "aliases": [
+    "BK"
+   ],
+   "wiki": "Burger King",
+   "popularity": 74434
+  },
+  {
+   "name": "Wendy's",
+   "aliases": [
+    "Wendys"
+   ],
+   "wiki": "Wendy's",
+   "popularity": 59340
+  },
+  {
+   "name": "Taco Bell",
+   "aliases": [],
+   "wiki": "Taco Bell",
+   "popularity": 59545
+  },
+  {
+   "name": "KFC",
+   "aliases": [
+    "Kentucky Fried Chicken"
+   ],
+   "wiki": "KFC",
+   "popularity": 96019
+  },
+  {
+   "name": "Subway",
+   "aliases": [],
+   "wiki": "Subway (restaurant)",
+   "popularity": 42213
+  },
+  {
+   "name": "Chick-fil-A",
+   "aliases": [
+    "Chick fil A",
+    "Chickfila"
+   ],
+   "wiki": "Chick-fil-A",
+   "popularity": 83292
+  },
+  {
+   "name": "Popeyes",
+   "aliases": [
+    "Popeyes Louisiana Kitchen"
+   ],
+   "wiki": "Popeyes",
+   "popularity": 41416
+  },
+  {
+   "name": "In-N-Out Burger",
+   "aliases": [
+    "In-N-Out",
+    "In N Out"
+   ],
+   "wiki": "In-N-Out Burger",
+   "popularity": 56800
+  },
+  {
+   "name": "Five Guys",
+   "aliases": [],
+   "wiki": "Five Guys",
+   "popularity": 33684
+  },
+  {
+   "name": "Shake Shack",
+   "aliases": [],
+   "wiki": "Shake Shack",
+   "popularity": 29422
+  },
+  {
+   "name": "Chipotle",
+   "aliases": [
+    "Chipotle Mexican Grill"
+   ],
+   "wiki": "Chipotle",
+   "popularity": 27267
+  },
+  {
+   "name": "Panda Express",
+   "aliases": [],
+   "wiki": "Panda Express",
+   "popularity": 28310
+  },
+  {
+   "name": "Domino's",
+   "aliases": [
+    "Dominos",
+    "Domino's Pizza"
+   ],
+   "wiki": "Domino's",
+   "popularity": 36650
+  },
+  {
+   "name": "Pizza Hut",
+   "aliases": [],
+   "wiki": "Pizza Hut",
+   "popularity": 59091
+  },
+  {
+   "name": "Papa John's",
+   "aliases": [
+    "Papa Johns"
+   ],
+   "wiki": "Papa John's",
+   "popularity": 45032
+  },
+  {
+   "name": "Little Caesars",
+   "aliases": [
+    "Little Caesar's"
+   ],
+   "wiki": "Little Caesars",
+   "popularity": 28024
+  },
+  {
+   "name": "Arby's",
+   "aliases": [
+    "Arbys"
+   ],
+   "wiki": "Arby's",
+   "popularity": 24813
+  },
+  {
+   "name": "Sonic",
+   "aliases": [
+    "Sonic Drive-In"
+   ],
+   "wiki": "Sonic Drive-In",
+   "popularity": 20181
+  },
+  {
+   "name": "Carl's Jr.",
+   "aliases": [
+    "Carls Jr",
+    "Carl's Jr"
+   ],
+   "wiki": "Carl's Jr.",
+   "popularity": 18157
+  },
+  {
+   "name": "Hardee's",
+   "aliases": [
+    "Hardees"
+   ],
+   "wiki": "Hardee's",
+   "popularity": 19726
+  },
+  {
+   "name": "Jack in the Box",
+   "aliases": [
+    "JITB"
+   ],
+   "wiki": "Jack in the Box",
+   "popularity": 23944
+  },
+  {
+   "name": "Whataburger",
+   "aliases": [],
+   "wiki": "Whataburger",
+   "popularity": 29958
+  },
+  {
+   "name": "Del Taco",
+   "aliases": [],
+   "wiki": "Del Taco",
+   "popularity": 9441
+  },
+  {
+   "name": "Raising Cane's",
+   "aliases": [
+    "Raising Canes",
+    "Canes"
+   ],
+   "wiki": "Raising Cane's Chicken Fingers",
+   "popularity": 48883
+  },
+  {
+   "name": "Dairy Queen",
+   "aliases": [
+    "DQ"
+   ],
+   "wiki": "Dairy Queen",
+   "popularity": 36526
+  },
+  {
+   "name": "Culver's",
+   "aliases": [
+    "Culvers"
+   ],
+   "wiki": "Culver's",
+   "popularity": 28821
+  },
+  {
+   "name": "White Castle",
+   "aliases": [],
+   "wiki": "White Castle (restaurant)",
+   "popularity": 30163
+  },
+  {
+   "name": "Krystal",
+   "aliases": [],
+   "wiki": "Krystal (restaurant)",
+   "popularity": 7192
+  },
+  {
+   "name": "Wingstop",
+   "aliases": [],
+   "wiki": "Wingstop",
+   "popularity": 24928
+  },
+  {
+   "name": "Panera Bread",
+   "aliases": [
+    "Panera"
+   ],
+   "wiki": "Panera Bread",
+   "popularity": 18481
+  },
+  {
+   "name": "Starbucks",
+   "aliases": [],
+   "wiki": "Starbucks",
+   "popularity": 109561
+  },
+  {
+   "name": "Dunkin'",
+   "aliases": [
+    "Dunkin",
+    "Dunkin Donuts",
+    "Dunkin' Donuts"
+   ],
+   "wiki": "Dunkin' Donuts",
+   "popularity": 46719
+  },
+  {
+   "name": "Tim Hortons",
+   "aliases": [
+    "Tim Horton's"
+   ],
+   "wiki": "Tim Hortons",
+   "popularity": 54256
+  },
+  {
+   "name": "Jollibee",
+   "aliases": [],
+   "wiki": "Jollibee",
+   "popularity": 62986
+  },
+  {
+   "name": "Zippy's",
+   "aliases": [
+    "Zippys"
+   ],
+   "wiki": "Zippy's",
+   "popularity": 1834
+  },
+  {
+   "name": "L&L Hawaiian Barbecue",
+   "aliases": [
+    "L&L",
+    "L and L",
+    "L&L Drive-Inn"
+   ],
+   "wiki": "L&L Hawaiian Barbecue",
+   "popularity": 2540
+  },
+  {
+   "name": "Teriyaki Madness",
+   "aliases": [],
+   "wiki": "Teriyaki Madness",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Qdoba",
+   "aliases": [],
+   "wiki": "Qdoba",
+   "popularity": 9876
+  },
+  {
+   "name": "El Pollo Loco",
+   "aliases": [],
+   "wiki": "El Pollo Loco",
+   "popularity": 5683
+  },
+  {
+   "name": "Church's Texas Chicken",
+   "aliases": [
+    "Church's Chicken",
+    "Churchs"
+   ],
+   "wiki": "Church's Texas Chicken",
+   "popularity": 20307
+  },
+  {
+   "name": "Bojangles",
+   "aliases": [],
+   "wiki": "Bojangles (restaurant)",
+   "popularity": 18505
+  },
+  {
+   "name": "Long John Silver's",
+   "aliases": [
+    "Long John Silvers"
+   ],
+   "wiki": "Long John Silver's",
+   "popularity": 16620
+  },
+  {
+   "name": "Jimmy John's",
+   "aliases": [
+    "Jimmy Johns"
+   ],
+   "wiki": "Jimmy John's",
+   "popularity": 16137
+  },
+  {
+   "name": "Jersey Mike's",
+   "aliases": [
+    "Jersey Mikes"
+   ],
+   "wiki": "Jersey Mike's Subs",
+   "popularity": 26226
+  },
+  {
+   "name": "Firehouse Subs",
+   "aliases": [],
+   "wiki": "Firehouse Subs",
+   "popularity": 15173
+  },
+  {
+   "name": "Wienerschnitzel",
+   "aliases": [],
+   "wiki": "Wienerschnitzel",
+   "popularity": 12638
+  },
+  {
+   "name": "Steak n Shake",
+   "aliases": [],
+   "wiki": "Steak 'n Shake",
+   "popularity": 16469
+  },
+  {
+   "name": "Checkers",
+   "aliases": [
+    "Rally's"
+   ],
+   "wiki": "Checkers and Rally's",
+   "popularity": 13744
+  },
+  {
+   "name": "Smashburger",
+   "aliases": [],
+   "wiki": "Smash burger",
+   "popularity": 19642
+  },
+  {
+   "name": "Freddy's",
+   "aliases": [
+    "Freddys"
+   ],
+   "wiki": "Freddy's Frozen Custard & Steakburgers",
+   "popularity": 10840
+  },
+  {
+   "name": "Mos Burger",
+   "aliases": [],
+   "wiki": "MOS Burger",
+   "popularity": 5967
+  },
+  {
+   "name": "Yoshinoya",
+   "aliases": [],
+   "wiki": "Yoshinoya",
+   "popularity": 7030
+  },
+  {
+   "name": "Pieology",
+   "aliases": [],
+   "wiki": "Pieology",
+   "popularity": 1381
+  },
+  {
+   "name": "Blaze Pizza",
+   "aliases": [],
+   "wiki": "Blaze Pizza",
+   "popularity": 4829
+  },
+  {
+   "name": "Sbarro",
+   "aliases": [],
+   "wiki": "Sbarro",
+   "popularity": 11396
+  },
+  {
+   "name": "Auntie Anne's",
+   "aliases": [
+    "Auntie Annes"
+   ],
+   "wiki": "Auntie Anne's",
+   "popularity": 10418
+  },
+  {
+   "name": "Cinnabon",
+   "aliases": [],
+   "wiki": "Cinnabon",
+   "popularity": 12427
+  },
+  {
+   "name": "Krispy Kreme",
+   "aliases": [],
+   "wiki": "Krispy Kreme",
+   "popularity": 29360
+  }
+ ]
+}

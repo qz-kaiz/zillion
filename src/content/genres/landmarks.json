@@ -1,0 +1,4424 @@
+{
+  "genre": "landmarks",
+  "questions": [
+    {
+      "id": "landmarks-europe",
+      "prompt": "Name a famous landmark in Europe.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "eiffel-tower",
+          "canonical": "Eiffel Tower",
+          "aliases": [],
+          "popularity": 230644
+        },
+        {
+          "id": "colosseum",
+          "canonical": "Colosseum",
+          "aliases": [
+            "Coliseum",
+            "Roman Colosseum"
+          ],
+          "popularity": 168061
+        },
+        {
+          "id": "big-ben",
+          "canonical": "Big Ben",
+          "aliases": [
+            "Elizabeth Tower"
+          ],
+          "popularity": 100462
+        },
+        {
+          "id": "leaning-tower-of-pisa",
+          "canonical": "Leaning Tower of Pisa",
+          "aliases": [
+            "Tower of Pisa"
+          ],
+          "popularity": 86922
+        },
+        {
+          "id": "louvre",
+          "canonical": "Louvre",
+          "aliases": [
+            "the Louvre",
+            "Louvre Museum"
+          ],
+          "popularity": 71459
+        },
+        {
+          "id": "stonehenge",
+          "canonical": "Stonehenge",
+          "aliases": [],
+          "popularity": 172340
+        },
+        {
+          "id": "acropolis",
+          "canonical": "Acropolis",
+          "aliases": [
+            "Acropolis of Athens"
+          ],
+          "popularity": 13788
+        },
+        {
+          "id": "parthenon",
+          "canonical": "Parthenon",
+          "aliases": [],
+          "popularity": 90744
+        },
+        {
+          "id": "sagrada-familia",
+          "canonical": "Sagrada Família",
+          "aliases": [],
+          "popularity": 231321
+        },
+        {
+          "id": "arc-de-triomphe",
+          "canonical": "Arc de Triomphe",
+          "aliases": [],
+          "popularity": 81779
+        },
+        {
+          "id": "notre-dame-de-paris",
+          "canonical": "Notre-Dame de Paris",
+          "aliases": [
+            "Notre Dame",
+            "Notre-Dame Cathedral"
+          ],
+          "popularity": 91921
+        },
+        {
+          "id": "buckingham-palace",
+          "canonical": "Buckingham Palace",
+          "aliases": [],
+          "popularity": 78489
+        },
+        {
+          "id": "tower-bridge",
+          "canonical": "Tower Bridge",
+          "aliases": [],
+          "popularity": 45952
+        },
+        {
+          "id": "tower-of-london",
+          "canonical": "Tower of London",
+          "aliases": [],
+          "popularity": 88250
+        },
+        {
+          "id": "london-eye",
+          "canonical": "London Eye",
+          "aliases": [],
+          "popularity": 46336
+        },
+        {
+          "id": "westminster-abbey",
+          "canonical": "Westminster Abbey",
+          "aliases": [],
+          "popularity": 83221
+        },
+        {
+          "id": "brandenburg-gate",
+          "canonical": "Brandenburg Gate",
+          "aliases": [],
+          "popularity": 48684
+        },
+        {
+          "id": "neuschwanstein-castle",
+          "canonical": "Neuschwanstein Castle",
+          "aliases": [
+            "Neuschwanstein"
+          ],
+          "popularity": 105822
+        },
+        {
+          "id": "vatican-city",
+          "canonical": "Vatican City",
+          "aliases": [
+            "the Vatican",
+            "Vatican"
+          ],
+          "popularity": 212472
+        },
+        {
+          "id": "st-peter-s-basilica",
+          "canonical": "St. Peter's Basilica",
+          "aliases": [
+            "St Peters Basilica",
+            "Saint Peter's Basilica"
+          ],
+          "popularity": 97502
+        },
+        {
+          "id": "sistine-chapel",
+          "canonical": "Sistine Chapel",
+          "aliases": [],
+          "popularity": 61493
+        },
+        {
+          "id": "trevi-fountain",
+          "canonical": "Trevi Fountain",
+          "aliases": [],
+          "popularity": 48249
+        },
+        {
+          "id": "pantheon",
+          "canonical": "Pantheon",
+          "aliases": [],
+          "popularity": 121097
+        },
+        {
+          "id": "palace-of-versailles",
+          "canonical": "Palace of Versailles",
+          "aliases": [
+            "Versailles"
+          ],
+          "popularity": 95561
+        },
+        {
+          "id": "mont-saint-michel",
+          "canonical": "Mont-Saint-Michel",
+          "aliases": [],
+          "popularity": 94570
+        },
+        {
+          "id": "alhambra",
+          "canonical": "Alhambra",
+          "aliases": [],
+          "popularity": 91868
+        },
+        {
+          "id": "kremlin",
+          "canonical": "Kremlin",
+          "aliases": [
+            "Moscow Kremlin"
+          ],
+          "popularity": 48899
+        },
+        {
+          "id": "saint-basil-s-cathedral",
+          "canonical": "Saint Basil's Cathedral",
+          "aliases": [
+            "St Basil's Cathedral",
+            "St. Basil's"
+          ],
+          "popularity": 37282
+        },
+        {
+          "id": "red-square",
+          "canonical": "Red Square",
+          "aliases": [],
+          "popularity": 26715
+        },
+        {
+          "id": "charles-bridge",
+          "canonical": "Charles Bridge",
+          "aliases": [],
+          "popularity": 22273
+        },
+        {
+          "id": "rialto-bridge",
+          "canonical": "Rialto Bridge",
+          "aliases": [],
+          "popularity": 10121
+        },
+        {
+          "id": "grand-canal",
+          "canonical": "Grand Canal",
+          "aliases": [],
+          "popularity": 15098
+        },
+        {
+          "id": "st-mark-s-basilica",
+          "canonical": "St. Mark's Basilica",
+          "aliases": [],
+          "popularity": 22816
+        },
+        {
+          "id": "doge-s-palace",
+          "canonical": "Doge's Palace",
+          "aliases": [],
+          "popularity": 16395
+        },
+        {
+          "id": "berlin-wall",
+          "canonical": "Berlin Wall",
+          "aliases": [],
+          "popularity": 132781
+        },
+        {
+          "id": "cologne-cathedral",
+          "canonical": "Cologne Cathedral",
+          "aliases": [],
+          "popularity": 98412
+        },
+        {
+          "id": "matterhorn",
+          "canonical": "Matterhorn",
+          "aliases": [],
+          "popularity": 67390
+        },
+        {
+          "id": "mount-vesuvius",
+          "canonical": "Mount Vesuvius",
+          "aliases": [
+            "Vesuvius"
+          ],
+          "popularity": 83082
+        },
+        {
+          "id": "pompeii",
+          "canonical": "Pompeii",
+          "aliases": [],
+          "popularity": 133059
+        },
+        {
+          "id": "santorini",
+          "canonical": "Santorini",
+          "aliases": [],
+          "popularity": 48452
+        },
+        {
+          "id": "atomium",
+          "canonical": "Atomium",
+          "aliases": [],
+          "popularity": 17545
+        },
+        {
+          "id": "manneken-pis",
+          "canonical": "Manneken Pis",
+          "aliases": [],
+          "popularity": 32219
+        },
+        {
+          "id": "little-mermaid-statue",
+          "canonical": "Little Mermaid statue",
+          "aliases": [
+            "Little Mermaid"
+          ],
+          "popularity": 12327
+        },
+        {
+          "id": "edinburgh-castle",
+          "canonical": "Edinburgh Castle",
+          "aliases": [],
+          "popularity": 32487
+        },
+        {
+          "id": "cliffs-of-moher",
+          "canonical": "Cliffs of Moher",
+          "aliases": [],
+          "popularity": 21388
+        },
+        {
+          "id": "giant-s-causeway",
+          "canonical": "Giant's Causeway",
+          "aliases": [],
+          "popularity": 46436
+        },
+        {
+          "id": "hagia-sophia",
+          "canonical": "Hagia Sophia",
+          "aliases": [],
+          "popularity": 157147
+        },
+        {
+          "id": "blue-mosque",
+          "canonical": "Blue Mosque",
+          "aliases": [
+            "Sultan Ahmed Mosque"
+          ],
+          "popularity": 36182
+        },
+        {
+          "id": "anne-frank-house",
+          "canonical": "Anne Frank House",
+          "aliases": [],
+          "popularity": 18475
+        },
+        {
+          "id": "champs-elysees",
+          "canonical": "Champs-Élysées",
+          "aliases": [],
+          "popularity": 40328
+        },
+        {
+          "id": "sacre-c-ur",
+          "canonical": "Sacré-Cœur",
+          "aliases": [
+            "Sacre Coeur",
+            "Sacré-Cœur, Paris"
+          ],
+          "popularity": 37152
+        },
+        {
+          "id": "plitvice-lakes",
+          "canonical": "Plitvice Lakes",
+          "aliases": [
+            "Plitvice"
+          ],
+          "popularity": 11189
+        },
+        {
+          "id": "dubrovnik",
+          "canonical": "Dubrovnik",
+          "aliases": [],
+          "popularity": 41878
+        },
+        {
+          "id": "meteora",
+          "canonical": "Meteora",
+          "aliases": [],
+          "popularity": 23193
+        }
+      ]
+    },
+    {
+      "id": "landmarks-us-national-park",
+      "prompt": "Name a US national park.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "acadia",
+          "canonical": "Acadia",
+          "aliases": [],
+          "popularity": 20312
+        },
+        {
+          "id": "american-samoa",
+          "canonical": "American Samoa",
+          "aliases": [],
+          "popularity": 4277
+        },
+        {
+          "id": "arches",
+          "canonical": "Arches",
+          "aliases": [],
+          "popularity": 18931
+        },
+        {
+          "id": "badlands",
+          "canonical": "Badlands",
+          "aliases": [],
+          "popularity": 13400
+        },
+        {
+          "id": "big-bend",
+          "canonical": "Big Bend",
+          "aliases": [],
+          "popularity": 18080
+        },
+        {
+          "id": "biscayne",
+          "canonical": "Biscayne",
+          "aliases": [],
+          "popularity": 5881
+        },
+        {
+          "id": "black-canyon-of-the-gunnison",
+          "canonical": "Black Canyon of the Gunnison",
+          "aliases": [],
+          "popularity": 6374
+        },
+        {
+          "id": "bryce-canyon",
+          "canonical": "Bryce Canyon",
+          "aliases": [],
+          "popularity": 20630
+        },
+        {
+          "id": "canyonlands",
+          "canonical": "Canyonlands",
+          "aliases": [],
+          "popularity": 6370
+        },
+        {
+          "id": "capitol-reef",
+          "canonical": "Capitol Reef",
+          "aliases": [],
+          "popularity": 7458
+        },
+        {
+          "id": "carlsbad-caverns",
+          "canonical": "Carlsbad Caverns",
+          "aliases": [],
+          "popularity": 13833
+        },
+        {
+          "id": "channel-islands",
+          "canonical": "Channel Islands",
+          "aliases": [],
+          "popularity": 5038
+        },
+        {
+          "id": "congaree",
+          "canonical": "Congaree",
+          "aliases": [],
+          "popularity": 7640
+        },
+        {
+          "id": "crater-lake",
+          "canonical": "Crater Lake",
+          "aliases": [],
+          "popularity": 7305
+        },
+        {
+          "id": "cuyahoga-valley",
+          "canonical": "Cuyahoga Valley",
+          "aliases": [],
+          "popularity": 8285
+        },
+        {
+          "id": "death-valley",
+          "canonical": "Death Valley",
+          "aliases": [],
+          "popularity": 20470
+        },
+        {
+          "id": "denali",
+          "canonical": "Denali",
+          "aliases": [],
+          "popularity": 9642
+        },
+        {
+          "id": "dry-tortugas",
+          "canonical": "Dry Tortugas",
+          "aliases": [],
+          "popularity": 14058
+        },
+        {
+          "id": "everglades",
+          "canonical": "Everglades",
+          "aliases": [],
+          "popularity": 14494
+        },
+        {
+          "id": "gates-of-the-arctic",
+          "canonical": "Gates of the Arctic",
+          "aliases": [],
+          "popularity": 6421
+        },
+        {
+          "id": "gateway-arch",
+          "canonical": "Gateway Arch",
+          "aliases": [],
+          "popularity": 7993
+        },
+        {
+          "id": "glacier",
+          "canonical": "Glacier",
+          "aliases": [],
+          "popularity": 20785
+        },
+        {
+          "id": "glacier-bay",
+          "canonical": "Glacier Bay",
+          "aliases": [],
+          "popularity": 4039
+        },
+        {
+          "id": "grand-canyon",
+          "canonical": "Grand Canyon",
+          "aliases": [],
+          "popularity": 16133
+        },
+        {
+          "id": "grand-teton",
+          "canonical": "Grand Teton",
+          "aliases": [
+            "Tetons"
+          ],
+          "popularity": 18851
+        },
+        {
+          "id": "great-basin",
+          "canonical": "Great Basin",
+          "aliases": [],
+          "popularity": 6295
+        },
+        {
+          "id": "great-sand-dunes",
+          "canonical": "Great Sand Dunes",
+          "aliases": [],
+          "popularity": 8361
+        },
+        {
+          "id": "great-smoky-mountains",
+          "canonical": "Great Smoky Mountains",
+          "aliases": [
+            "Smoky Mountains",
+            "Smokies"
+          ],
+          "popularity": 18834
+        },
+        {
+          "id": "guadalupe-mountains",
+          "canonical": "Guadalupe Mountains",
+          "aliases": [],
+          "popularity": 4931
+        },
+        {
+          "id": "haleakala",
+          "canonical": "Haleakalā",
+          "aliases": [],
+          "popularity": 7058
+        },
+        {
+          "id": "hawai-i-volcanoes",
+          "canonical": "Hawaiʻi Volcanoes",
+          "aliases": [
+            "Hawaii Volcanoes",
+            "Volcanoes"
+          ],
+          "popularity": 6924
+        },
+        {
+          "id": "hot-springs",
+          "canonical": "Hot Springs",
+          "aliases": [],
+          "popularity": 6351
+        },
+        {
+          "id": "indiana-dunes",
+          "canonical": "Indiana Dunes",
+          "aliases": [],
+          "popularity": 7151
+        },
+        {
+          "id": "isle-royale",
+          "canonical": "Isle Royale",
+          "aliases": [],
+          "popularity": 8350
+        },
+        {
+          "id": "joshua-tree",
+          "canonical": "Joshua Tree",
+          "aliases": [],
+          "popularity": 32871
+        },
+        {
+          "id": "katmai",
+          "canonical": "Katmai",
+          "aliases": [],
+          "popularity": 6448
+        },
+        {
+          "id": "kenai-fjords",
+          "canonical": "Kenai Fjords",
+          "aliases": [],
+          "popularity": 3109
+        },
+        {
+          "id": "kings-canyon",
+          "canonical": "Kings Canyon",
+          "aliases": [],
+          "popularity": 8256
+        },
+        {
+          "id": "kobuk-valley",
+          "canonical": "Kobuk Valley",
+          "aliases": [],
+          "popularity": 2623
+        },
+        {
+          "id": "lake-clark",
+          "canonical": "Lake Clark",
+          "aliases": [],
+          "popularity": 2642
+        },
+        {
+          "id": "lassen-volcanic",
+          "canonical": "Lassen Volcanic",
+          "aliases": [],
+          "popularity": 7824
+        },
+        {
+          "id": "mammoth-cave",
+          "canonical": "Mammoth Cave",
+          "aliases": [],
+          "popularity": 28063
+        },
+        {
+          "id": "mesa-verde",
+          "canonical": "Mesa Verde",
+          "aliases": [],
+          "popularity": 18563
+        },
+        {
+          "id": "mount-rainier",
+          "canonical": "Mount Rainier",
+          "aliases": [
+            "Rainier"
+          ],
+          "popularity": 6731
+        },
+        {
+          "id": "new-river-gorge",
+          "canonical": "New River Gorge",
+          "aliases": [],
+          "popularity": 8491
+        },
+        {
+          "id": "north-cascades",
+          "canonical": "North Cascades",
+          "aliases": [],
+          "popularity": 6011
+        },
+        {
+          "id": "olympic",
+          "canonical": "Olympic",
+          "aliases": [],
+          "popularity": 15779
+        },
+        {
+          "id": "petrified-forest",
+          "canonical": "Petrified Forest",
+          "aliases": [],
+          "popularity": 13254
+        },
+        {
+          "id": "pinnacles",
+          "canonical": "Pinnacles",
+          "aliases": [],
+          "popularity": 9220
+        },
+        {
+          "id": "redwood",
+          "canonical": "Redwood",
+          "aliases": [],
+          "popularity": 13076
+        },
+        {
+          "id": "rocky-mountain",
+          "canonical": "Rocky Mountain",
+          "aliases": [
+            "Rocky Mountains"
+          ],
+          "popularity": 7605
+        },
+        {
+          "id": "saguaro",
+          "canonical": "Saguaro",
+          "aliases": [],
+          "popularity": 7192
+        },
+        {
+          "id": "sequoia",
+          "canonical": "Sequoia",
+          "aliases": [],
+          "popularity": 21332
+        },
+        {
+          "id": "shenandoah",
+          "canonical": "Shenandoah",
+          "aliases": [],
+          "popularity": 12620
+        },
+        {
+          "id": "theodore-roosevelt",
+          "canonical": "Theodore Roosevelt",
+          "aliases": [],
+          "popularity": 7178
+        },
+        {
+          "id": "virgin-islands",
+          "canonical": "Virgin Islands",
+          "aliases": [],
+          "popularity": 2828
+        },
+        {
+          "id": "voyageurs",
+          "canonical": "Voyageurs",
+          "aliases": [],
+          "popularity": 5327
+        },
+        {
+          "id": "white-sands",
+          "canonical": "White Sands",
+          "aliases": [],
+          "popularity": 14446
+        },
+        {
+          "id": "wind-cave",
+          "canonical": "Wind Cave",
+          "aliases": [],
+          "popularity": 4439
+        },
+        {
+          "id": "wrangell-st-elias",
+          "canonical": "Wrangell–St. Elias",
+          "aliases": [],
+          "popularity": 5633
+        },
+        {
+          "id": "yellowstone",
+          "canonical": "Yellowstone",
+          "aliases": [],
+          "popularity": 85317
+        },
+        {
+          "id": "yosemite",
+          "canonical": "Yosemite",
+          "aliases": [],
+          "popularity": 46545
+        },
+        {
+          "id": "zion",
+          "canonical": "Zion",
+          "aliases": [],
+          "popularity": 21651
+        }
+      ]
+    },
+    {
+      "id": "landmarks-oahu",
+      "prompt": "Name a landmark on Oahu.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "diamond-head",
+          "canonical": "Diamond Head",
+          "aliases": [
+            "Le'ahi",
+            "Leahi"
+          ],
+          "popularity": 10568
+        },
+        {
+          "id": "pearl-harbor",
+          "canonical": "Pearl Harbor",
+          "aliases": [
+            "Pearl Harbor National Memorial"
+          ],
+          "popularity": 43858
+        },
+        {
+          "id": "uss-arizona-memorial",
+          "canonical": "USS Arizona Memorial",
+          "aliases": [
+            "Arizona Memorial"
+          ],
+          "popularity": 16849
+        },
+        {
+          "id": "iolani-palace",
+          "canonical": "ʻIolani Palace",
+          "aliases": [],
+          "popularity": 8084
+        },
+        {
+          "id": "hanauma-bay",
+          "canonical": "Hanauma Bay",
+          "aliases": [],
+          "popularity": 2613
+        },
+        {
+          "id": "waikiki",
+          "canonical": "Waikīkī",
+          "aliases": [
+            "Waikiki Beach"
+          ],
+          "popularity": 10478
+        },
+        {
+          "id": "duke-kahanamoku-statue",
+          "canonical": "Duke Kahanamoku statue",
+          "aliases": [
+            "Duke statue"
+          ]
+        },
+        {
+          "id": "aloha-tower",
+          "canonical": "Aloha Tower",
+          "aliases": [],
+          "popularity": 1944
+        },
+        {
+          "id": "king-kamehameha-statue",
+          "canonical": "King Kamehameha statue",
+          "aliases": [
+            "Kamehameha statue"
+          ],
+          "popularity": 1137
+        },
+        {
+          "id": "nu-uanu-pali-lookout",
+          "canonical": "Nuʻuanu Pali Lookout",
+          "aliases": [
+            "Pali Lookout",
+            "Pali"
+          ],
+          "popularity": 1500
+        },
+        {
+          "id": "koko-head",
+          "canonical": "Koko Head",
+          "aliases": [
+            "Koko Crater",
+            "Koko Head stairs"
+          ],
+          "popularity": 2789
+        },
+        {
+          "id": "makapu-u-point",
+          "canonical": "Makapuʻu Point",
+          "aliases": [
+            "Makapuu Lighthouse",
+            "Makapuu"
+          ],
+          "popularity": 199
+        },
+        {
+          "id": "byodo-in-temple",
+          "canonical": "Byodo-In Temple",
+          "aliases": [
+            "Byodo-In",
+            "Byodo In"
+          ]
+        },
+        {
+          "id": "polynesian-cultural-center",
+          "canonical": "Polynesian Cultural Center",
+          "aliases": [
+            "PCC"
+          ],
+          "popularity": 2477
+        },
+        {
+          "id": "dole-plantation",
+          "canonical": "Dole Plantation",
+          "aliases": [],
+          "popularity": 12906
+        },
+        {
+          "id": "kualoa-ranch",
+          "canonical": "Kualoa Ranch",
+          "aliases": [],
+          "popularity": 3420
+        },
+        {
+          "id": "waimea-valley",
+          "canonical": "Waimea Valley",
+          "aliases": [],
+          "popularity": 448
+        },
+        {
+          "id": "waimea-bay",
+          "canonical": "Waimea Bay",
+          "aliases": [],
+          "popularity": 2123
+        },
+        {
+          "id": "banzai-pipeline",
+          "canonical": "Banzai Pipeline",
+          "aliases": [
+            "Pipeline",
+            "Pipe"
+          ],
+          "popularity": 6108
+        },
+        {
+          "id": "sunset-beach",
+          "canonical": "Sunset Beach",
+          "aliases": [],
+          "popularity": 491
+        },
+        {
+          "id": "hale-iwa",
+          "canonical": "Haleʻiwa",
+          "aliases": [
+            "Haleiwa"
+          ],
+          "popularity": 1654
+        },
+        {
+          "id": "lanikai-beach",
+          "canonical": "Lanikai Beach",
+          "aliases": [
+            "Lanikai"
+          ],
+          "popularity": 1540
+        },
+        {
+          "id": "kailua-beach",
+          "canonical": "Kailua Beach",
+          "aliases": [],
+          "popularity": 7392
+        },
+        {
+          "id": "ala-moana-center",
+          "canonical": "Ala Moana Center",
+          "aliases": [
+            "Ala Moana",
+            "Ala Moana mall"
+          ],
+          "popularity": 2975
+        },
+        {
+          "id": "bishop-museum",
+          "canonical": "Bishop Museum",
+          "aliases": [],
+          "popularity": 2261
+        },
+        {
+          "id": "honolulu-zoo",
+          "canonical": "Honolulu Zoo",
+          "aliases": [],
+          "popularity": 961
+        },
+        {
+          "id": "punchbowl",
+          "canonical": "Punchbowl",
+          "aliases": [
+            "National Memorial Cemetery of the Pacific"
+          ],
+          "popularity": 5042
+        },
+        {
+          "id": "chinatown",
+          "canonical": "Chinatown",
+          "aliases": [],
+          "popularity": 1372
+        },
+        {
+          "id": "hawaii-state-capitol",
+          "canonical": "Hawaii State Capitol",
+          "aliases": [
+            "State Capitol"
+          ],
+          "popularity": 3650
+        },
+        {
+          "id": "ka-ena-point",
+          "canonical": "Kaʻena Point",
+          "aliases": [
+            "Kaena Point"
+          ],
+          "popularity": 464
+        },
+        {
+          "id": "manoa-falls",
+          "canonical": "Mānoa Falls",
+          "aliases": [],
+          "popularity": 1200
+        },
+        {
+          "id": "chinaman-s-hat",
+          "canonical": "Chinaman's Hat",
+          "aliases": [
+            "Mokoliʻi",
+            "Mokolii"
+          ],
+          "popularity": 1746
+        },
+        {
+          "id": "halona-blowhole",
+          "canonical": "Halona Blowhole",
+          "aliases": [
+            "blowhole"
+          ],
+          "popularity": 807
+        },
+        {
+          "id": "sea-life-park",
+          "canonical": "Sea Life Park",
+          "aliases": [],
+          "popularity": 777
+        },
+        {
+          "id": "ko-olina",
+          "canonical": "Ko Olina",
+          "aliases": [],
+          "popularity": 2376
+        },
+        {
+          "id": "shangri-la",
+          "canonical": "Shangri La",
+          "aliases": [],
+          "popularity": 1969
+        },
+        {
+          "id": "battleship-missouri",
+          "canonical": "Battleship Missouri",
+          "aliases": [
+            "USS Missouri",
+            "Mighty Mo"
+          ],
+          "popularity": 60276
+        },
+        {
+          "id": "kapi-olani-park",
+          "canonical": "Kapiʻolani Park",
+          "aliases": [
+            "Kapiolani Park"
+          ],
+          "popularity": 292
+        },
+        {
+          "id": "magic-island",
+          "canonical": "Magic Island",
+          "aliases": []
+        },
+        {
+          "id": "tantalus",
+          "canonical": "Tantalus",
+          "aliases": [
+            "Puʻu ʻŌhiʻa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landmarks-in-new-york-city",
+      "prompt": "Name a landmark in New York City.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "statue-of-liberty",
+          "canonical": "Statue of Liberty",
+          "aliases": [],
+          "popularity": 247702
+        },
+        {
+          "id": "empire-state-building",
+          "canonical": "Empire State Building",
+          "aliases": [],
+          "popularity": 152785
+        },
+        {
+          "id": "times-square",
+          "canonical": "Times Square",
+          "aliases": [],
+          "popularity": 56371
+        },
+        {
+          "id": "central-park",
+          "canonical": "Central Park",
+          "aliases": [],
+          "popularity": 71988
+        },
+        {
+          "id": "brooklyn-bridge",
+          "canonical": "Brooklyn Bridge",
+          "aliases": [],
+          "popularity": 78185
+        },
+        {
+          "id": "one-world-trade-center",
+          "canonical": "One World Trade Center",
+          "aliases": [
+            "Freedom Tower",
+            "World Trade Center"
+          ],
+          "popularity": 100676
+        },
+        {
+          "id": "national-september-11-memorial-and-museum",
+          "canonical": "National September 11 Memorial & Museum",
+          "aliases": [
+            "9/11 Memorial"
+          ],
+          "popularity": 23979
+        },
+        {
+          "id": "rockefeller-center",
+          "canonical": "Rockefeller Center",
+          "aliases": [
+            "Rockefeller Plaza",
+            "30 Rock"
+          ],
+          "popularity": 42671
+        },
+        {
+          "id": "chrysler-building",
+          "canonical": "Chrysler Building",
+          "aliases": [],
+          "popularity": 65205
+        },
+        {
+          "id": "grand-central-terminal",
+          "canonical": "Grand Central Terminal",
+          "aliases": [
+            "Grand Central Station",
+            "Grand Central"
+          ],
+          "popularity": 41655
+        },
+        {
+          "id": "metropolitan-museum-of-art",
+          "canonical": "Metropolitan Museum of Art",
+          "aliases": [
+            "the Met",
+            "Met Museum"
+          ],
+          "popularity": 54040
+        },
+        {
+          "id": "museum-of-modern-art",
+          "canonical": "Museum of Modern Art",
+          "aliases": [
+            "MoMA"
+          ],
+          "popularity": 30513
+        },
+        {
+          "id": "american-museum-of-natural-history",
+          "canonical": "American Museum of Natural History",
+          "aliases": [
+            "Natural History Museum"
+          ],
+          "popularity": 23293
+        },
+        {
+          "id": "guggenheim-museum",
+          "canonical": "Guggenheim Museum",
+          "aliases": [
+            "Guggenheim"
+          ],
+          "popularity": 34824
+        },
+        {
+          "id": "wall-street",
+          "canonical": "Wall Street",
+          "aliases": [],
+          "popularity": 43356
+        },
+        {
+          "id": "charging-bull",
+          "canonical": "Charging Bull",
+          "aliases": [
+            "Wall Street Bull"
+          ],
+          "popularity": 20686
+        },
+        {
+          "id": "high-line",
+          "canonical": "High Line",
+          "aliases": [],
+          "popularity": 23913
+        },
+        {
+          "id": "madison-square-garden",
+          "canonical": "Madison Square Garden",
+          "aliases": [
+            "MSG"
+          ],
+          "popularity": 86167
+        },
+        {
+          "id": "yankee-stadium",
+          "canonical": "Yankee Stadium",
+          "aliases": [],
+          "popularity": 32302
+        },
+        {
+          "id": "broadway",
+          "canonical": "Broadway",
+          "aliases": [],
+          "popularity": 91468
+        },
+        {
+          "id": "fifth-avenue",
+          "canonical": "Fifth Avenue",
+          "aliases": [
+            "5th Avenue"
+          ],
+          "popularity": 22476
+        },
+        {
+          "id": "flatiron-building",
+          "canonical": "Flatiron Building",
+          "aliases": [],
+          "popularity": 89504
+        },
+        {
+          "id": "coney-island",
+          "canonical": "Coney Island",
+          "aliases": [],
+          "popularity": 40860
+        },
+        {
+          "id": "ellis-island",
+          "canonical": "Ellis Island",
+          "aliases": [],
+          "popularity": 47972
+        },
+        {
+          "id": "washington-square-park",
+          "canonical": "Washington Square Park",
+          "aliases": [
+            "Washington Square Arch"
+          ],
+          "popularity": 10163
+        },
+        {
+          "id": "st-patrick-s-cathedral",
+          "canonical": "St. Patrick's Cathedral",
+          "aliases": [],
+          "popularity": 20144
+        },
+        {
+          "id": "radio-city-music-hall",
+          "canonical": "Radio City Music Hall",
+          "aliases": [
+            "Radio City"
+          ],
+          "popularity": 25336
+        },
+        {
+          "id": "united-nations-headquarters",
+          "canonical": "United Nations Headquarters",
+          "aliases": [
+            "UN headquarters",
+            "United Nations"
+          ],
+          "popularity": 29339
+        },
+        {
+          "id": "bryant-park",
+          "canonical": "Bryant Park",
+          "aliases": [],
+          "popularity": 7048
+        },
+        {
+          "id": "carnegie-hall",
+          "canonical": "Carnegie Hall",
+          "aliases": [],
+          "popularity": 32647
+        },
+        {
+          "id": "lincoln-center",
+          "canonical": "Lincoln Center",
+          "aliases": [],
+          "popularity": 15620
+        },
+        {
+          "id": "summit-one-vanderbilt",
+          "canonical": "Summit One Vanderbilt",
+          "aliases": [],
+          "popularity": 19978
+        },
+        {
+          "id": "hudson-yards",
+          "canonical": "Hudson Yards",
+          "aliases": [],
+          "popularity": 12108
+        },
+        {
+          "id": "the-vessel",
+          "canonical": "The Vessel",
+          "aliases": [
+            "Vessel"
+          ],
+          "popularity": 13197
+        },
+        {
+          "id": "staten-island-ferry",
+          "canonical": "Staten Island Ferry",
+          "aliases": [],
+          "popularity": 13637
+        },
+        {
+          "id": "chinatown",
+          "canonical": "Chinatown",
+          "aliases": [],
+          "popularity": 16236
+        },
+        {
+          "id": "little-italy",
+          "canonical": "Little Italy",
+          "aliases": [],
+          "popularity": 17171
+        }
+      ]
+    },
+    {
+      "id": "landmarks-in-paris",
+      "prompt": "Name a landmark in Paris.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "eiffel-tower",
+          "canonical": "Eiffel Tower",
+          "aliases": [],
+          "popularity": 230644
+        },
+        {
+          "id": "louvre",
+          "canonical": "Louvre",
+          "aliases": [
+            "the Louvre",
+            "Louvre Museum"
+          ],
+          "popularity": 71459
+        },
+        {
+          "id": "arc-de-triomphe",
+          "canonical": "Arc de Triomphe",
+          "aliases": [],
+          "popularity": 81779
+        },
+        {
+          "id": "notre-dame-de-paris",
+          "canonical": "Notre-Dame de Paris",
+          "aliases": [
+            "Notre Dame",
+            "Notre-Dame Cathedral"
+          ],
+          "popularity": 91921
+        },
+        {
+          "id": "sacre-c-ur",
+          "canonical": "Sacré-Cœur",
+          "aliases": [
+            "Sacre Coeur"
+          ],
+          "popularity": 37152
+        },
+        {
+          "id": "champs-elysees",
+          "canonical": "Champs-Élysées",
+          "aliases": [],
+          "popularity": 40328
+        },
+        {
+          "id": "musee-d-orsay",
+          "canonical": "Musée d'Orsay",
+          "aliases": [
+            "Orsay"
+          ],
+          "popularity": 24784
+        },
+        {
+          "id": "palace-of-versailles",
+          "canonical": "Palace of Versailles",
+          "aliases": [
+            "Versailles"
+          ],
+          "popularity": 95561
+        },
+        {
+          "id": "seine",
+          "canonical": "Seine",
+          "aliases": [
+            "Seine River",
+            "the Seine"
+          ],
+          "popularity": 28557
+        },
+        {
+          "id": "montmartre",
+          "canonical": "Montmartre",
+          "aliases": [],
+          "popularity": 28031
+        },
+        {
+          "id": "moulin-rouge",
+          "canonical": "Moulin Rouge",
+          "aliases": [],
+          "popularity": 45057
+        },
+        {
+          "id": "pantheon",
+          "canonical": "Panthéon",
+          "aliases": [],
+          "popularity": 38467
+        },
+        {
+          "id": "les-invalides",
+          "canonical": "Les Invalides",
+          "aliases": [
+            "Invalides"
+          ],
+          "popularity": 39221
+        },
+        {
+          "id": "place-de-la-concorde",
+          "canonical": "Place de la Concorde",
+          "aliases": [],
+          "popularity": 27648
+        },
+        {
+          "id": "luxembourg-gardens",
+          "canonical": "Luxembourg Gardens",
+          "aliases": [
+            "Jardin du Luxembourg"
+          ],
+          "popularity": 11455
+        },
+        {
+          "id": "tuileries-garden",
+          "canonical": "Tuileries Garden",
+          "aliases": [
+            "Tuileries"
+          ],
+          "popularity": 8516
+        },
+        {
+          "id": "centre-pompidou",
+          "canonical": "Centre Pompidou",
+          "aliases": [
+            "Pompidou Centre",
+            "Pompidou"
+          ],
+          "popularity": 15587
+        },
+        {
+          "id": "sainte-chapelle",
+          "canonical": "Sainte-Chapelle",
+          "aliases": [],
+          "popularity": 24823
+        },
+        {
+          "id": "catacombs-of-paris",
+          "canonical": "Catacombs of Paris",
+          "aliases": [
+            "Catacombs"
+          ],
+          "popularity": 94504
+        },
+        {
+          "id": "pont-neuf",
+          "canonical": "Pont Neuf",
+          "aliases": [],
+          "popularity": 7692
+        },
+        {
+          "id": "pont-alexandre-iii",
+          "canonical": "Pont Alexandre III",
+          "aliases": [],
+          "popularity": 6209
+        },
+        {
+          "id": "disneyland-paris",
+          "canonical": "Disneyland Paris",
+          "aliases": [],
+          "popularity": 27329
+        },
+        {
+          "id": "opera-garnier",
+          "canonical": "Opéra Garnier",
+          "aliases": [
+            "Palais Garnier",
+            "Paris Opera"
+          ],
+          "popularity": 25490
+        },
+        {
+          "id": "pere-lachaise-cemetery",
+          "canonical": "Père Lachaise Cemetery",
+          "aliases": [
+            "Pere Lachaise"
+          ],
+          "popularity": 35202
+        },
+        {
+          "id": "latin-quarter",
+          "canonical": "Latin Quarter",
+          "aliases": [],
+          "popularity": 5438
+        },
+        {
+          "id": "la-defense",
+          "canonical": "La Défense",
+          "aliases": [],
+          "popularity": 20275
+        },
+        {
+          "id": "galeries-lafayette",
+          "canonical": "Galeries Lafayette",
+          "aliases": [],
+          "popularity": 9588
+        },
+        {
+          "id": "love-lock-bridge",
+          "canonical": "Love Lock Bridge",
+          "aliases": [
+            "Pont des Arts"
+          ],
+          "popularity": 4089
+        },
+        {
+          "id": "shakespeare-and-company",
+          "canonical": "Shakespeare and Company",
+          "aliases": [],
+          "popularity": 5603
+        }
+      ]
+    },
+    {
+      "id": "landmarks-in-london",
+      "prompt": "Name a landmark in London.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "big-ben",
+          "canonical": "Big Ben",
+          "aliases": [
+            "Elizabeth Tower"
+          ],
+          "popularity": 100462
+        },
+        {
+          "id": "tower-bridge",
+          "canonical": "Tower Bridge",
+          "aliases": [],
+          "popularity": 45952
+        },
+        {
+          "id": "tower-of-london",
+          "canonical": "Tower of London",
+          "aliases": [],
+          "popularity": 88250
+        },
+        {
+          "id": "buckingham-palace",
+          "canonical": "Buckingham Palace",
+          "aliases": [],
+          "popularity": 78489
+        },
+        {
+          "id": "london-eye",
+          "canonical": "London Eye",
+          "aliases": [],
+          "popularity": 46336
+        },
+        {
+          "id": "westminster-abbey",
+          "canonical": "Westminster Abbey",
+          "aliases": [],
+          "popularity": 83221
+        },
+        {
+          "id": "palace-of-westminster",
+          "canonical": "Palace of Westminster",
+          "aliases": [
+            "Houses of Parliament",
+            "Parliament"
+          ],
+          "popularity": 64242
+        },
+        {
+          "id": "british-museum",
+          "canonical": "British Museum",
+          "aliases": [],
+          "popularity": 45723
+        },
+        {
+          "id": "st-paul-s-cathedral",
+          "canonical": "St Paul's Cathedral",
+          "aliases": [],
+          "popularity": 69644
+        },
+        {
+          "id": "trafalgar-square",
+          "canonical": "Trafalgar Square",
+          "aliases": [],
+          "popularity": 32694
+        },
+        {
+          "id": "piccadilly-circus",
+          "canonical": "Piccadilly Circus",
+          "aliases": [],
+          "popularity": 26522
+        },
+        {
+          "id": "the-shard",
+          "canonical": "The Shard",
+          "aliases": [
+            "Shard"
+          ],
+          "popularity": 48809
+        },
+        {
+          "id": "hyde-park",
+          "canonical": "Hyde Park",
+          "aliases": [],
+          "popularity": 20857
+        },
+        {
+          "id": "covent-garden",
+          "canonical": "Covent Garden",
+          "aliases": [],
+          "popularity": 17415
+        },
+        {
+          "id": "camden-market",
+          "canonical": "Camden Market",
+          "aliases": [
+            "Camden"
+          ],
+          "popularity": 4479
+        },
+        {
+          "id": "tate-modern",
+          "canonical": "Tate Modern",
+          "aliases": [],
+          "popularity": 17673
+        },
+        {
+          "id": "natural-history-museum",
+          "canonical": "Natural History Museum",
+          "aliases": [],
+          "popularity": 21749
+        },
+        {
+          "id": "abbey-road",
+          "canonical": "Abbey Road",
+          "aliases": [],
+          "popularity": 189315
+        },
+        {
+          "id": "10-downing-street",
+          "canonical": "10 Downing Street",
+          "aliases": [
+            "Downing Street",
+            "Number 10"
+          ],
+          "popularity": 46786
+        },
+        {
+          "id": "london-bridge",
+          "canonical": "London Bridge",
+          "aliases": [],
+          "popularity": 58570
+        },
+        {
+          "id": "millennium-bridge",
+          "canonical": "Millennium Bridge",
+          "aliases": [],
+          "popularity": 12170
+        },
+        {
+          "id": "kensington-palace",
+          "canonical": "Kensington Palace",
+          "aliases": [],
+          "popularity": 34606
+        },
+        {
+          "id": "madame-tussauds",
+          "canonical": "Madame Tussauds",
+          "aliases": [],
+          "popularity": 34927
+        },
+        {
+          "id": "wembley-stadium",
+          "canonical": "Wembley Stadium",
+          "aliases": [
+            "Wembley"
+          ],
+          "popularity": 104870
+        },
+        {
+          "id": "shakespeare-s-globe",
+          "canonical": "Shakespeare's Globe",
+          "aliases": [
+            "Globe Theatre"
+          ],
+          "popularity": 17383
+        },
+        {
+          "id": "the-gherkin",
+          "canonical": "The Gherkin",
+          "aliases": [
+            "Gherkin",
+            "30 St Mary Axe"
+          ],
+          "popularity": 33708
+        },
+        {
+          "id": "harrods",
+          "canonical": "Harrods",
+          "aliases": [],
+          "popularity": 43497
+        },
+        {
+          "id": "borough-market",
+          "canonical": "Borough Market",
+          "aliases": [],
+          "popularity": 6334
+        },
+        {
+          "id": "oxford-street",
+          "canonical": "Oxford Street",
+          "aliases": [],
+          "popularity": 17985
+        },
+        {
+          "id": "notting-hill",
+          "canonical": "Notting Hill",
+          "aliases": [],
+          "popularity": 20552
+        },
+        {
+          "id": "kew-gardens",
+          "canonical": "Kew Gardens",
+          "aliases": [],
+          "popularity": 16871
+        },
+        {
+          "id": "greenwich",
+          "canonical": "Greenwich",
+          "aliases": [],
+          "popularity": 9775
+        },
+        {
+          "id": "platform-93-4",
+          "canonical": "Platform 9¾",
+          "aliases": [
+            "Platform 9 3/4",
+            "Kings Cross"
+          ],
+          "popularity": 15902
+        },
+        {
+          "id": "thames",
+          "canonical": "Thames",
+          "aliases": [
+            "River Thames"
+          ],
+          "popularity": 55559
+        }
+      ]
+    },
+    {
+      "id": "landmarks-bridge",
+      "prompt": "Name a famous bridge.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "golden-gate-bridge",
+          "canonical": "Golden Gate Bridge",
+          "aliases": [
+            "Golden Gate"
+          ],
+          "popularity": 103267
+        },
+        {
+          "id": "brooklyn-bridge",
+          "canonical": "Brooklyn Bridge",
+          "aliases": [],
+          "popularity": 78185
+        },
+        {
+          "id": "tower-bridge",
+          "canonical": "Tower Bridge",
+          "aliases": [],
+          "popularity": 45952
+        },
+        {
+          "id": "london-bridge",
+          "canonical": "London Bridge",
+          "aliases": [],
+          "popularity": 58570
+        },
+        {
+          "id": "sydney-harbour-bridge",
+          "canonical": "Sydney Harbour Bridge",
+          "aliases": [
+            "Sydney Harbor Bridge"
+          ],
+          "popularity": 30555
+        },
+        {
+          "id": "rialto-bridge",
+          "canonical": "Rialto Bridge",
+          "aliases": [],
+          "popularity": 10121
+        },
+        {
+          "id": "ponte-vecchio",
+          "canonical": "Ponte Vecchio",
+          "aliases": [],
+          "popularity": 15844
+        },
+        {
+          "id": "charles-bridge",
+          "canonical": "Charles Bridge",
+          "aliases": [],
+          "popularity": 22273
+        },
+        {
+          "id": "bridge-of-sighs",
+          "canonical": "Bridge of Sighs",
+          "aliases": [],
+          "popularity": 11200
+        },
+        {
+          "id": "pont-neuf",
+          "canonical": "Pont Neuf",
+          "aliases": [],
+          "popularity": 7692
+        },
+        {
+          "id": "pont-alexandre-iii",
+          "canonical": "Pont Alexandre III",
+          "aliases": [],
+          "popularity": 6209
+        },
+        {
+          "id": "millau-viaduct",
+          "canonical": "Millau Viaduct",
+          "aliases": [],
+          "popularity": 23769
+        },
+        {
+          "id": "akashi-kaikyo-bridge",
+          "canonical": "Akashi Kaikyō Bridge",
+          "aliases": [],
+          "popularity": 8760
+        },
+        {
+          "id": "resund-bridge",
+          "canonical": "Øresund Bridge",
+          "aliases": [
+            "Oresund Bridge"
+          ],
+          "popularity": 24892
+        },
+        {
+          "id": "chain-bridge",
+          "canonical": "Chain Bridge",
+          "aliases": [],
+          "popularity": 8758
+        },
+        {
+          "id": "stari-most",
+          "canonical": "Stari Most",
+          "aliases": [
+            "Mostar Bridge"
+          ],
+          "popularity": 11822
+        },
+        {
+          "id": "rainbow-bridge",
+          "canonical": "Rainbow Bridge",
+          "aliases": [],
+          "popularity": 5848
+        },
+        {
+          "id": "george-washington-bridge",
+          "canonical": "George Washington Bridge",
+          "aliases": [],
+          "popularity": 37779
+        },
+        {
+          "id": "verrazzano-narrows-bridge",
+          "canonical": "Verrazzano-Narrows Bridge",
+          "aliases": [
+            "Verrazzano Bridge",
+            "Verrazano Bridge"
+          ],
+          "popularity": 39067
+        },
+        {
+          "id": "manhattan-bridge",
+          "canonical": "Manhattan Bridge",
+          "aliases": [],
+          "popularity": 13763
+        },
+        {
+          "id": "williamsburg-bridge",
+          "canonical": "Williamsburg Bridge",
+          "aliases": [],
+          "popularity": 10032
+        },
+        {
+          "id": "bay-bridge",
+          "canonical": "Bay Bridge",
+          "aliases": [
+            "San Francisco–Oakland Bay Bridge"
+          ],
+          "popularity": 22807
+        },
+        {
+          "id": "mackinac-bridge",
+          "canonical": "Mackinac Bridge",
+          "aliases": [],
+          "popularity": 23812
+        },
+        {
+          "id": "chesapeake-bay-bridge",
+          "canonical": "Chesapeake Bay Bridge",
+          "aliases": [],
+          "popularity": 24326
+        },
+        {
+          "id": "seven-mile-bridge",
+          "canonical": "Seven Mile Bridge",
+          "aliases": [],
+          "popularity": 16750
+        },
+        {
+          "id": "sunshine-skyway-bridge",
+          "canonical": "Sunshine Skyway Bridge",
+          "aliases": [
+            "Sunshine Skyway"
+          ],
+          "popularity": 26299
+        },
+        {
+          "id": "lake-pontchartrain-causeway",
+          "canonical": "Lake Pontchartrain Causeway",
+          "aliases": [],
+          "popularity": 39879
+        },
+        {
+          "id": "hong-kong-zhuhai-macau-bridge",
+          "canonical": "Hong Kong–Zhuhai–Macau Bridge",
+          "aliases": [
+            "HZMB"
+          ],
+          "popularity": 21263
+        },
+        {
+          "id": "danyang-kunshan-grand-bridge",
+          "canonical": "Danyang–Kunshan Grand Bridge",
+          "aliases": [],
+          "popularity": 21193
+        },
+        {
+          "id": "helix-bridge",
+          "canonical": "Helix Bridge",
+          "aliases": [],
+          "popularity": 1877
+        },
+        {
+          "id": "gateshead-millennium-bridge",
+          "canonical": "Gateshead Millennium Bridge",
+          "aliases": [],
+          "popularity": 3427
+        },
+        {
+          "id": "forth-bridge",
+          "canonical": "Forth Bridge",
+          "aliases": [],
+          "popularity": 20642
+        },
+        {
+          "id": "capilano-suspension-bridge",
+          "canonical": "Capilano Suspension Bridge",
+          "aliases": [],
+          "popularity": 4798
+        },
+        {
+          "id": "khaju-bridge",
+          "canonical": "Khaju Bridge",
+          "aliases": [],
+          "popularity": 1860
+        },
+        {
+          "id": "si-o-se-pol",
+          "canonical": "Si-o-se-pol",
+          "aliases": [],
+          "popularity": 1728
+        },
+        {
+          "id": "bixby-creek-bridge",
+          "canonical": "Bixby Creek Bridge",
+          "aliases": [],
+          "popularity": 4832
+        },
+        {
+          "id": "royal-gorge-bridge",
+          "canonical": "Royal Gorge Bridge",
+          "aliases": [],
+          "popularity": 6860
+        },
+        {
+          "id": "natural-bridge",
+          "canonical": "Natural Bridge",
+          "aliases": [],
+          "popularity": 3701
+        },
+        {
+          "id": "ponte-25-de-abril",
+          "canonical": "Ponte 25 de Abril",
+          "aliases": [
+            "25 de Abril Bridge"
+          ],
+          "popularity": 11471
+        },
+        {
+          "id": "vasco-da-gama-bridge",
+          "canonical": "Vasco da Gama Bridge",
+          "aliases": [],
+          "popularity": 22784
+        },
+        {
+          "id": "erasmus-bridge",
+          "canonical": "Erasmus Bridge",
+          "aliases": [],
+          "popularity": 2273
+        },
+        {
+          "id": "kintai-bridge",
+          "canonical": "Kintai Bridge",
+          "aliases": [],
+          "popularity": 1261
+        },
+        {
+          "id": "sky-bridge",
+          "canonical": "Sky Bridge",
+          "aliases": [
+            "Langkawi Sky Bridge"
+          ],
+          "popularity": 2042
+        },
+        {
+          "id": "golden-bridge",
+          "canonical": "Golden Bridge",
+          "aliases": [
+            "Cầu Vàng",
+            "Hands bridge"
+          ],
+          "popularity": 12151
+        }
+      ]
+    },
+    {
+      "id": "landmarks-skyscraper",
+      "prompt": "Name a famous skyscraper or tall building.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "burj-khalifa",
+          "canonical": "Burj Khalifa",
+          "aliases": [],
+          "popularity": 199979
+        },
+        {
+          "id": "empire-state-building",
+          "canonical": "Empire State Building",
+          "aliases": [],
+          "popularity": 152785
+        },
+        {
+          "id": "one-world-trade-center",
+          "canonical": "One World Trade Center",
+          "aliases": [
+            "Freedom Tower",
+            "World Trade Center"
+          ],
+          "popularity": 100676
+        },
+        {
+          "id": "willis-tower",
+          "canonical": "Willis Tower",
+          "aliases": [
+            "Sears Tower"
+          ],
+          "popularity": 80280
+        },
+        {
+          "id": "chrysler-building",
+          "canonical": "Chrysler Building",
+          "aliases": [],
+          "popularity": 65205
+        },
+        {
+          "id": "petronas-towers",
+          "canonical": "Petronas Towers",
+          "aliases": [
+            "Petronas Twin Towers"
+          ],
+          "popularity": 53928
+        },
+        {
+          "id": "taipei-101",
+          "canonical": "Taipei 101",
+          "aliases": [],
+          "popularity": 68084
+        },
+        {
+          "id": "shanghai-tower",
+          "canonical": "Shanghai Tower",
+          "aliases": [],
+          "popularity": 44669
+        },
+        {
+          "id": "burj-al-arab",
+          "canonical": "Burj Al Arab",
+          "aliases": [],
+          "popularity": 29914
+        },
+        {
+          "id": "the-shard",
+          "canonical": "The Shard",
+          "aliases": [
+            "Shard"
+          ],
+          "popularity": 48809
+        },
+        {
+          "id": "cn-tower",
+          "canonical": "CN Tower",
+          "aliases": [],
+          "popularity": 54775
+        },
+        {
+          "id": "space-needle",
+          "canonical": "Space Needle",
+          "aliases": [],
+          "popularity": 33885
+        },
+        {
+          "id": "tokyo-skytree",
+          "canonical": "Tokyo Skytree",
+          "aliases": [
+            "Skytree"
+          ],
+          "popularity": 48586
+        },
+        {
+          "id": "tokyo-tower",
+          "canonical": "Tokyo Tower",
+          "aliases": [],
+          "popularity": 30849
+        },
+        {
+          "id": "lotte-world-tower",
+          "canonical": "Lotte World Tower",
+          "aliases": [],
+          "popularity": 24562
+        },
+        {
+          "id": "merdeka-118",
+          "canonical": "Merdeka 118",
+          "aliases": [],
+          "popularity": 19428
+        },
+        {
+          "id": "jeddah-tower",
+          "canonical": "Jeddah Tower",
+          "aliases": [
+            "Kingdom Tower"
+          ],
+          "popularity": 138074
+        },
+        {
+          "id": "abraj-al-bait",
+          "canonical": "Abraj Al-Bait",
+          "aliases": [
+            "Makkah Clock Tower",
+            "Mecca Clock Tower"
+          ],
+          "popularity": 50358
+        },
+        {
+          "id": "ping-an-finance-centre",
+          "canonical": "Ping An Finance Centre",
+          "aliases": [
+            "Ping An Finance Center"
+          ],
+          "popularity": 11910
+        },
+        {
+          "id": "shanghai-world-financial-center",
+          "canonical": "Shanghai World Financial Center",
+          "aliases": [
+            "bottle opener building"
+          ],
+          "popularity": 12092
+        },
+        {
+          "id": "jin-mao-tower",
+          "canonical": "Jin Mao Tower",
+          "aliases": [],
+          "popularity": 8673
+        },
+        {
+          "id": "oriental-pearl-tower",
+          "canonical": "Oriental Pearl Tower",
+          "aliases": [],
+          "popularity": 17046
+        },
+        {
+          "id": "canton-tower",
+          "canonical": "Canton Tower",
+          "aliases": [],
+          "popularity": 20603
+        },
+        {
+          "id": "marina-bay-sands",
+          "canonical": "Marina Bay Sands",
+          "aliases": [],
+          "popularity": 38838
+        },
+        {
+          "id": "the-gherkin",
+          "canonical": "The Gherkin",
+          "aliases": [
+            "Gherkin",
+            "30 St Mary Axe"
+          ],
+          "popularity": 33708
+        },
+        {
+          "id": "flatiron-building",
+          "canonical": "Flatiron Building",
+          "aliases": [],
+          "popularity": 89504
+        },
+        {
+          "id": "transamerica-pyramid",
+          "canonical": "Transamerica Pyramid",
+          "aliases": [],
+          "popularity": 17342
+        },
+        {
+          "id": "john-hancock-center",
+          "canonical": "John Hancock Center",
+          "aliases": [
+            "875 North Michigan Avenue"
+          ],
+          "popularity": 18847
+        },
+        {
+          "id": "trump-tower",
+          "canonical": "Trump Tower",
+          "aliases": [],
+          "popularity": 41439
+        },
+        {
+          "id": "central-park-tower",
+          "canonical": "Central Park Tower",
+          "aliases": [],
+          "popularity": 38661
+        },
+        {
+          "id": "salesforce-tower",
+          "canonical": "Salesforce Tower",
+          "aliases": [],
+          "popularity": 17336
+        },
+        {
+          "id": "wilshire-grand-center",
+          "canonical": "Wilshire Grand Center",
+          "aliases": [],
+          "popularity": 11887
+        },
+        {
+          "id": "torre-agbar",
+          "canonical": "Torre Agbar",
+          "aliases": [
+            "Torre Glòries"
+          ],
+          "popularity": 6312
+        },
+        {
+          "id": "turning-torso",
+          "canonical": "Turning Torso",
+          "aliases": [],
+          "popularity": 7925
+        },
+        {
+          "id": "eiffel-tower",
+          "canonical": "Eiffel Tower",
+          "aliases": [],
+          "popularity": 230644
+        },
+        {
+          "id": "leaning-tower-of-pisa",
+          "canonical": "Leaning Tower of Pisa",
+          "aliases": [
+            "Tower of Pisa"
+          ],
+          "popularity": 86922
+        },
+        {
+          "id": "big-ben",
+          "canonical": "Big Ben",
+          "aliases": [
+            "Elizabeth Tower"
+          ],
+          "popularity": 100462
+        },
+        {
+          "id": "stratosphere",
+          "canonical": "Stratosphere",
+          "aliases": [
+            "The Strat"
+          ],
+          "popularity": 12660
+        },
+        {
+          "id": "international-commerce-centre",
+          "canonical": "International Commerce Centre",
+          "aliases": [
+            "ICC"
+          ],
+          "popularity": 8886
+        },
+        {
+          "id": "bank-of-china-tower",
+          "canonical": "Bank of China Tower",
+          "aliases": [],
+          "popularity": 5508
+        },
+        {
+          "id": "lakhta-center",
+          "canonical": "Lakhta Center",
+          "aliases": [],
+          "popularity": 19965
+        },
+        {
+          "id": "q1-tower",
+          "canonical": "Q1 Tower",
+          "aliases": [
+            "Q1"
+          ],
+          "popularity": 8687
+        },
+        {
+          "id": "burj-azizi",
+          "canonical": "Burj Azizi",
+          "aliases": [],
+          "popularity": 15257
+        }
+      ]
+    },
+    {
+      "id": "landmarks-statue-or-monument",
+      "prompt": "Name a famous statue or monument.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "statue-of-liberty",
+          "canonical": "Statue of Liberty",
+          "aliases": [],
+          "popularity": 247702
+        },
+        {
+          "id": "christ-the-redeemer",
+          "canonical": "Christ the Redeemer",
+          "aliases": [],
+          "popularity": 120167
+        },
+        {
+          "id": "mount-rushmore",
+          "canonical": "Mount Rushmore",
+          "aliases": [],
+          "popularity": 166651
+        },
+        {
+          "id": "lincoln-memorial",
+          "canonical": "Lincoln Memorial",
+          "aliases": [],
+          "popularity": 28940
+        },
+        {
+          "id": "washington-monument",
+          "canonical": "Washington Monument",
+          "aliases": [],
+          "popularity": 55588
+        },
+        {
+          "id": "great-sphinx-of-giza",
+          "canonical": "Great Sphinx of Giza",
+          "aliases": [
+            "Sphinx",
+            "Great Sphinx"
+          ],
+          "popularity": 62369
+        },
+        {
+          "id": "moai",
+          "canonical": "Moai",
+          "aliases": [
+            "Easter Island heads",
+            "Easter Island statues"
+          ],
+          "popularity": 80549
+        },
+        {
+          "id": "david",
+          "canonical": "David",
+          "aliases": [],
+          "popularity": 119883
+        },
+        {
+          "id": "the-thinker",
+          "canonical": "The Thinker",
+          "aliases": [
+            "Thinker"
+          ],
+          "popularity": 49629
+        },
+        {
+          "id": "venus-de-milo",
+          "canonical": "Venus de Milo",
+          "aliases": [],
+          "popularity": 48863
+        },
+        {
+          "id": "terracotta-army",
+          "canonical": "Terracotta Army",
+          "aliases": [
+            "Terracotta Warriors"
+          ],
+          "popularity": 143102
+        },
+        {
+          "id": "great-buddha-of-kamakura",
+          "canonical": "Great Buddha of Kamakura",
+          "aliases": [
+            "Kamakura Buddha",
+            "Daibutsu"
+          ],
+          "popularity": 9268
+        },
+        {
+          "id": "leshan-giant-buddha",
+          "canonical": "Leshan Giant Buddha",
+          "aliases": [],
+          "popularity": 18981
+        },
+        {
+          "id": "spring-temple-buddha",
+          "canonical": "Spring Temple Buddha",
+          "aliases": [],
+          "popularity": 12770
+        },
+        {
+          "id": "statue-of-unity",
+          "canonical": "Statue of Unity",
+          "aliases": [],
+          "popularity": 80933
+        },
+        {
+          "id": "the-motherland-calls",
+          "canonical": "The Motherland Calls",
+          "aliases": [
+            "Motherland Calls"
+          ],
+          "popularity": 46142
+        },
+        {
+          "id": "little-mermaid-statue",
+          "canonical": "Little Mermaid statue",
+          "aliases": [
+            "Little Mermaid"
+          ],
+          "popularity": 12327
+        },
+        {
+          "id": "manneken-pis",
+          "canonical": "Manneken Pis",
+          "aliases": [],
+          "popularity": 32219
+        },
+        {
+          "id": "charging-bull",
+          "canonical": "Charging Bull",
+          "aliases": [
+            "Wall Street Bull"
+          ],
+          "popularity": 20686
+        },
+        {
+          "id": "fearless-girl",
+          "canonical": "Fearless Girl",
+          "aliases": [],
+          "popularity": 13116
+        },
+        {
+          "id": "angel-of-the-north",
+          "canonical": "Angel of the North",
+          "aliases": [],
+          "popularity": 19319
+        },
+        {
+          "id": "cloud-gate",
+          "canonical": "Cloud Gate",
+          "aliases": [
+            "The Bean",
+            "Chicago Bean"
+          ],
+          "popularity": 85590
+        },
+        {
+          "id": "gateway-arch",
+          "canonical": "Gateway Arch",
+          "aliases": [
+            "St. Louis Arch",
+            "St Louis Arch"
+          ],
+          "popularity": 53479
+        },
+        {
+          "id": "arc-de-triomphe",
+          "canonical": "Arc de Triomphe",
+          "aliases": [],
+          "popularity": 81779
+        },
+        {
+          "id": "brandenburg-gate",
+          "canonical": "Brandenburg Gate",
+          "aliases": [],
+          "popularity": 48684
+        },
+        {
+          "id": "nelson-s-column",
+          "canonical": "Nelson's Column",
+          "aliases": [],
+          "popularity": 19549
+        },
+        {
+          "id": "taj-mahal",
+          "canonical": "Taj Mahal",
+          "aliases": [],
+          "popularity": 212003
+        },
+        {
+          "id": "stonehenge",
+          "canonical": "Stonehenge",
+          "aliases": [],
+          "popularity": 172340
+        },
+        {
+          "id": "great-pyramid-of-giza",
+          "canonical": "Great Pyramid of Giza",
+          "aliases": [
+            "pyramids",
+            "Pyramids of Giza"
+          ],
+          "popularity": 153650
+        },
+        {
+          "id": "colossus-of-rhodes",
+          "canonical": "Colossus of Rhodes",
+          "aliases": [],
+          "popularity": 84498
+        },
+        {
+          "id": "statue-of-zeus-at-olympia",
+          "canonical": "Statue of Zeus at Olympia",
+          "aliases": [],
+          "popularity": 45144
+        },
+        {
+          "id": "vietnam-veterans-memorial",
+          "canonical": "Vietnam Veterans Memorial",
+          "aliases": [
+            "Vietnam Wall"
+          ],
+          "popularity": 20231
+        },
+        {
+          "id": "martin-luther-king-jr-memorial",
+          "canonical": "Martin Luther King Jr. Memorial",
+          "aliases": [
+            "MLK Memorial"
+          ],
+          "popularity": 5655
+        },
+        {
+          "id": "jefferson-memorial",
+          "canonical": "Jefferson Memorial",
+          "aliases": [],
+          "popularity": 8211
+        },
+        {
+          "id": "crazy-horse-memorial",
+          "canonical": "Crazy Horse Memorial",
+          "aliases": [],
+          "popularity": 33385
+        },
+        {
+          "id": "uss-arizona-memorial",
+          "canonical": "USS Arizona Memorial",
+          "aliases": [
+            "Arizona Memorial"
+          ],
+          "popularity": 16849
+        },
+        {
+          "id": "king-kamehameha-statue",
+          "canonical": "King Kamehameha statue",
+          "aliases": [
+            "Kamehameha statue"
+          ],
+          "popularity": 1137
+        },
+        {
+          "id": "duke-kahanamoku-statue",
+          "canonical": "Duke Kahanamoku statue",
+          "aliases": [
+            "Duke statue"
+          ]
+        },
+        {
+          "id": "rocky-statue",
+          "canonical": "Rocky statue",
+          "aliases": [
+            "Rocky Steps"
+          ],
+          "popularity": 27897
+        },
+        {
+          "id": "hachiko-statue",
+          "canonical": "Hachikō statue",
+          "aliases": [
+            "Hachiko"
+          ],
+          "popularity": 85325
+        },
+        {
+          "id": "iwo-jima-memorial",
+          "canonical": "Iwo Jima Memorial",
+          "aliases": [
+            "Marine Corps War Memorial"
+          ],
+          "popularity": 15305
+        },
+        {
+          "id": "atomium",
+          "canonical": "Atomium",
+          "aliases": [],
+          "popularity": 17545
+        },
+        {
+          "id": "eiffel-tower",
+          "canonical": "Eiffel Tower",
+          "aliases": [],
+          "popularity": 230644
+        },
+        {
+          "id": "space-needle",
+          "canonical": "Space Needle",
+          "aliases": [],
+          "popularity": 33885
+        }
+      ]
+    },
+    {
+      "id": "landmarks-mountain-or-volcano",
+      "prompt": "Name a famous mountain or volcano.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "mount-everest",
+          "canonical": "Mount Everest",
+          "aliases": [
+            "Everest"
+          ],
+          "popularity": 392626
+        },
+        {
+          "id": "k2",
+          "canonical": "K2",
+          "aliases": [],
+          "popularity": 171474
+        },
+        {
+          "id": "mount-kilimanjaro",
+          "canonical": "Mount Kilimanjaro",
+          "aliases": [
+            "Kilimanjaro"
+          ],
+          "popularity": 121822
+        },
+        {
+          "id": "mount-fuji",
+          "canonical": "Mount Fuji",
+          "aliases": [
+            "Fuji",
+            "Fujisan"
+          ],
+          "popularity": 111909
+        },
+        {
+          "id": "matterhorn",
+          "canonical": "Matterhorn",
+          "aliases": [],
+          "popularity": 67390
+        },
+        {
+          "id": "mont-blanc",
+          "canonical": "Mont Blanc",
+          "aliases": [],
+          "popularity": 60720
+        },
+        {
+          "id": "denali",
+          "canonical": "Denali",
+          "aliases": [
+            "Mount McKinley"
+          ],
+          "popularity": 85429
+        },
+        {
+          "id": "mount-rainier",
+          "canonical": "Mount Rainier",
+          "aliases": [
+            "Rainier"
+          ],
+          "popularity": 71418
+        },
+        {
+          "id": "mount-st-helens",
+          "canonical": "Mount St. Helens",
+          "aliases": [
+            "Mount Saint Helens",
+            "St Helens"
+          ],
+          "popularity": 121238
+        },
+        {
+          "id": "mount-vesuvius",
+          "canonical": "Mount Vesuvius",
+          "aliases": [
+            "Vesuvius"
+          ],
+          "popularity": 83082
+        },
+        {
+          "id": "mount-etna",
+          "canonical": "Mount Etna",
+          "aliases": [
+            "Etna"
+          ],
+          "popularity": 52799
+        },
+        {
+          "id": "krakatoa",
+          "canonical": "Krakatoa",
+          "aliases": [],
+          "popularity": 70139
+        },
+        {
+          "id": "mauna-kea",
+          "canonical": "Mauna Kea",
+          "aliases": [],
+          "popularity": 51138
+        },
+        {
+          "id": "mauna-loa",
+          "canonical": "Mauna Loa",
+          "aliases": [],
+          "popularity": 30505
+        },
+        {
+          "id": "kilauea",
+          "canonical": "Kīlauea",
+          "aliases": [],
+          "popularity": 31224
+        },
+        {
+          "id": "haleakala",
+          "canonical": "Haleakalā",
+          "aliases": [],
+          "popularity": 10291
+        },
+        {
+          "id": "diamond-head",
+          "canonical": "Diamond Head",
+          "aliases": [
+            "Le'ahi",
+            "Leahi"
+          ],
+          "popularity": 10568
+        },
+        {
+          "id": "mount-olympus",
+          "canonical": "Mount Olympus",
+          "aliases": [],
+          "popularity": 54026
+        },
+        {
+          "id": "mount-sinai",
+          "canonical": "Mount Sinai",
+          "aliases": [],
+          "popularity": 50303
+        },
+        {
+          "id": "table-mountain",
+          "canonical": "Table Mountain",
+          "aliases": [],
+          "popularity": 24626
+        },
+        {
+          "id": "sugarloaf-mountain",
+          "canonical": "Sugarloaf Mountain",
+          "aliases": [
+            "Sugarloaf"
+          ],
+          "popularity": 10592
+        },
+        {
+          "id": "aconcagua",
+          "canonical": "Aconcagua",
+          "aliases": [],
+          "popularity": 58771
+        },
+        {
+          "id": "mount-elbrus",
+          "canonical": "Mount Elbrus",
+          "aliases": [
+            "Elbrus"
+          ],
+          "popularity": 45331
+        },
+        {
+          "id": "mount-kosciuszko",
+          "canonical": "Mount Kosciuszko",
+          "aliases": [
+            "Kosciuszko"
+          ],
+          "popularity": 29175
+        },
+        {
+          "id": "vinson-massif",
+          "canonical": "Vinson Massif",
+          "aliases": [],
+          "popularity": 21629
+        },
+        {
+          "id": "mount-whitney",
+          "canonical": "Mount Whitney",
+          "aliases": [],
+          "popularity": 53139
+        },
+        {
+          "id": "pikes-peak",
+          "canonical": "Pikes Peak",
+          "aliases": [],
+          "popularity": 28113
+        },
+        {
+          "id": "half-dome",
+          "canonical": "Half Dome",
+          "aliases": [],
+          "popularity": 19285
+        },
+        {
+          "id": "el-capitan",
+          "canonical": "El Capitan",
+          "aliases": [],
+          "popularity": 32745
+        },
+        {
+          "id": "mount-rushmore",
+          "canonical": "Mount Rushmore",
+          "aliases": [],
+          "popularity": 166651
+        },
+        {
+          "id": "ben-nevis",
+          "canonical": "Ben Nevis",
+          "aliases": [],
+          "popularity": 45035
+        },
+        {
+          "id": "eiger",
+          "canonical": "Eiger",
+          "aliases": [],
+          "popularity": 19955
+        },
+        {
+          "id": "kangchenjunga",
+          "canonical": "Kangchenjunga",
+          "aliases": [],
+          "popularity": 68453
+        },
+        {
+          "id": "lhotse",
+          "canonical": "Lhotse",
+          "aliases": [],
+          "popularity": 28236
+        },
+        {
+          "id": "makalu",
+          "canonical": "Makalu",
+          "aliases": [],
+          "popularity": 13711
+        },
+        {
+          "id": "annapurna",
+          "canonical": "Annapurna",
+          "aliases": [],
+          "popularity": 46338
+        },
+        {
+          "id": "nanga-parbat",
+          "canonical": "Nanga Parbat",
+          "aliases": [],
+          "popularity": 46380
+        },
+        {
+          "id": "mount-kenya",
+          "canonical": "Mount Kenya",
+          "aliases": [],
+          "popularity": 15473
+        },
+        {
+          "id": "popocatepetl",
+          "canonical": "Popocatépetl",
+          "aliases": [],
+          "popularity": 18467
+        },
+        {
+          "id": "cotopaxi",
+          "canonical": "Cotopaxi",
+          "aliases": [],
+          "popularity": 14925
+        },
+        {
+          "id": "chimborazo",
+          "canonical": "Chimborazo",
+          "aliases": [],
+          "popularity": 24692
+        },
+        {
+          "id": "mount-pinatubo",
+          "canonical": "Mount Pinatubo",
+          "aliases": [
+            "Pinatubo"
+          ],
+          "popularity": 25035
+        },
+        {
+          "id": "mount-mayon",
+          "canonical": "Mount Mayon",
+          "aliases": [
+            "Mayon"
+          ],
+          "popularity": 26285
+        },
+        {
+          "id": "eyjafjallajokull",
+          "canonical": "Eyjafjallajökull",
+          "aliases": [],
+          "popularity": 18014
+        },
+        {
+          "id": "mount-hood",
+          "canonical": "Mount Hood",
+          "aliases": [],
+          "popularity": 28423
+        },
+        {
+          "id": "mount-shasta",
+          "canonical": "Mount Shasta",
+          "aliases": [],
+          "popularity": 28690
+        },
+        {
+          "id": "mount-tambora",
+          "canonical": "Mount Tambora",
+          "aliases": [
+            "Tambora"
+          ],
+          "popularity": 23488
+        },
+        {
+          "id": "uluru",
+          "canonical": "Uluru",
+          "aliases": [
+            "Ayers Rock"
+          ],
+          "popularity": 73988
+        },
+        {
+          "id": "mount-doom",
+          "canonical": "Mount Doom",
+          "aliases": [],
+          "popularity": 25811
+        },
+        {
+          "id": "mount-sinabung",
+          "canonical": "Mount Sinabung",
+          "aliases": [],
+          "popularity": 1454
+        },
+        {
+          "id": "stromboli",
+          "canonical": "Stromboli",
+          "aliases": [],
+          "popularity": 19206
+        },
+        {
+          "id": "yellowstone-caldera",
+          "canonical": "Yellowstone Caldera",
+          "aliases": [
+            "Yellowstone supervolcano"
+          ],
+          "popularity": 35060
+        }
+      ]
+    },
+    {
+      "id": "landmarks-museum",
+      "prompt": "Name a famous museum.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "louvre",
+          "canonical": "Louvre",
+          "aliases": [
+            "the Louvre",
+            "Louvre Museum"
+          ],
+          "popularity": 71459
+        },
+        {
+          "id": "metropolitan-museum-of-art",
+          "canonical": "Metropolitan Museum of Art",
+          "aliases": [
+            "the Met",
+            "Met Museum"
+          ],
+          "popularity": 54040
+        },
+        {
+          "id": "british-museum",
+          "canonical": "British Museum",
+          "aliases": [],
+          "popularity": 45723
+        },
+        {
+          "id": "smithsonian",
+          "canonical": "Smithsonian",
+          "aliases": [
+            "Smithsonian Institution"
+          ],
+          "popularity": 38752
+        },
+        {
+          "id": "museum-of-modern-art",
+          "canonical": "Museum of Modern Art",
+          "aliases": [
+            "MoMA"
+          ],
+          "popularity": 30513
+        },
+        {
+          "id": "american-museum-of-natural-history",
+          "canonical": "American Museum of Natural History",
+          "aliases": [
+            "Natural History Museum"
+          ],
+          "popularity": 23293
+        },
+        {
+          "id": "vatican-museums",
+          "canonical": "Vatican Museums",
+          "aliases": [
+            "Vatican Museum"
+          ],
+          "popularity": 13998
+        },
+        {
+          "id": "uffizi",
+          "canonical": "Uffizi",
+          "aliases": [
+            "Uffizi Gallery"
+          ],
+          "popularity": 19950
+        },
+        {
+          "id": "prado",
+          "canonical": "Prado",
+          "aliases": [
+            "Museo del Prado"
+          ],
+          "popularity": 24643
+        },
+        {
+          "id": "rijksmuseum",
+          "canonical": "Rijksmuseum",
+          "aliases": [],
+          "popularity": 16157
+        },
+        {
+          "id": "van-gogh-museum",
+          "canonical": "Van Gogh Museum",
+          "aliases": [],
+          "popularity": 7731
+        },
+        {
+          "id": "hermitage",
+          "canonical": "Hermitage",
+          "aliases": [
+            "State Hermitage Museum"
+          ],
+          "popularity": 21902
+        },
+        {
+          "id": "musee-d-orsay",
+          "canonical": "Musée d'Orsay",
+          "aliases": [
+            "Orsay"
+          ],
+          "popularity": 24784
+        },
+        {
+          "id": "guggenheim-museum",
+          "canonical": "Guggenheim Museum",
+          "aliases": [
+            "Guggenheim"
+          ],
+          "popularity": 34824
+        },
+        {
+          "id": "guggenheim-museum-bilbao",
+          "canonical": "Guggenheim Museum Bilbao",
+          "aliases": [
+            "Guggenheim Bilbao"
+          ],
+          "popularity": 21802
+        },
+        {
+          "id": "tate-modern",
+          "canonical": "Tate Modern",
+          "aliases": [],
+          "popularity": 17673
+        },
+        {
+          "id": "national-gallery",
+          "canonical": "National Gallery",
+          "aliases": [],
+          "popularity": 17398
+        },
+        {
+          "id": "centre-pompidou",
+          "canonical": "Centre Pompidou",
+          "aliases": [
+            "Pompidou"
+          ],
+          "popularity": 15587
+        },
+        {
+          "id": "national-air-and-space-museum",
+          "canonical": "National Air and Space Museum",
+          "aliases": [
+            "Air and Space Museum"
+          ],
+          "popularity": 16888
+        },
+        {
+          "id": "national-museum-of-natural-history",
+          "canonical": "National Museum of Natural History",
+          "aliases": [],
+          "popularity": 8599
+        },
+        {
+          "id": "art-institute-of-chicago",
+          "canonical": "Art Institute of Chicago",
+          "aliases": [],
+          "popularity": 17484
+        },
+        {
+          "id": "getty-center",
+          "canonical": "Getty Center",
+          "aliases": [
+            "the Getty",
+            "Getty Museum"
+          ],
+          "popularity": 12381
+        },
+        {
+          "id": "field-museum",
+          "canonical": "Field Museum",
+          "aliases": [
+            "Field Museum of Natural History"
+          ],
+          "popularity": 12123
+        },
+        {
+          "id": "museum-of-science-and-industry",
+          "canonical": "Museum of Science and Industry",
+          "aliases": [],
+          "popularity": 10257
+        },
+        {
+          "id": "natural-history-museum-london",
+          "canonical": "Natural History Museum, London",
+          "aliases": [],
+          "popularity": 21749
+        },
+        {
+          "id": "egyptian-museum",
+          "canonical": "Egyptian Museum",
+          "aliases": [
+            "Cairo Museum"
+          ],
+          "popularity": 10343
+        },
+        {
+          "id": "grand-egyptian-museum",
+          "canonical": "Grand Egyptian Museum",
+          "aliases": [],
+          "popularity": 21846
+        },
+        {
+          "id": "acropolis-museum",
+          "canonical": "Acropolis Museum",
+          "aliases": [],
+          "popularity": 4423
+        },
+        {
+          "id": "anne-frank-house",
+          "canonical": "Anne Frank House",
+          "aliases": [],
+          "popularity": 18475
+        },
+        {
+          "id": "holocaust-memorial-museum",
+          "canonical": "Holocaust Memorial Museum",
+          "aliases": [
+            "United States Holocaust Memorial Museum"
+          ],
+          "popularity": 2761
+        },
+        {
+          "id": "national-museum-of-african-american-history-and-culture",
+          "canonical": "National Museum of African American History and Culture",
+          "aliases": [
+            "African American History Museum"
+          ],
+          "popularity": 6317
+        },
+        {
+          "id": "rock-and-roll-hall-of-fame",
+          "canonical": "Rock and Roll Hall of Fame",
+          "aliases": [
+            "Rock Hall"
+          ],
+          "popularity": 100311
+        },
+        {
+          "id": "pro-football-hall-of-fame",
+          "canonical": "Pro Football Hall of Fame",
+          "aliases": [],
+          "popularity": 35378
+        },
+        {
+          "id": "baseball-hall-of-fame",
+          "canonical": "Baseball Hall of Fame",
+          "aliases": [
+            "National Baseball Hall of Fame and Museum"
+          ],
+          "popularity": 19196
+        },
+        {
+          "id": "bishop-museum",
+          "canonical": "Bishop Museum",
+          "aliases": [],
+          "popularity": 2261
+        },
+        {
+          "id": "honolulu-museum-of-art",
+          "canonical": "Honolulu Museum of Art",
+          "aliases": [
+            "HoMA"
+          ],
+          "popularity": 1686
+        },
+        {
+          "id": "pearl-harbor-aviation-museum",
+          "canonical": "Pearl Harbor Aviation Museum",
+          "aliases": [],
+          "popularity": 770
+        },
+        {
+          "id": "madame-tussauds",
+          "canonical": "Madame Tussauds",
+          "aliases": [],
+          "popularity": 34927
+        },
+        {
+          "id": "exploratorium",
+          "canonical": "Exploratorium",
+          "aliases": [],
+          "popularity": 3948
+        },
+        {
+          "id": "museum-of-ice-cream",
+          "canonical": "Museum of Ice Cream",
+          "aliases": [],
+          "popularity": 1605
+        },
+        {
+          "id": "victoria-and-albert-museum",
+          "canonical": "Victoria and Albert Museum",
+          "aliases": [
+            "V&A"
+          ],
+          "popularity": 28922
+        },
+        {
+          "id": "palace-museum",
+          "canonical": "Palace Museum",
+          "aliases": [
+            "Forbidden City"
+          ],
+          "popularity": 94492
+        },
+        {
+          "id": "tokyo-national-museum",
+          "canonical": "Tokyo National Museum",
+          "aliases": [],
+          "popularity": 6030
+        }
+      ]
+    },
+    {
+      "id": "landmarks-theme-park",
+      "prompt": "Name a theme park or amusement park.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "disneyland",
+          "canonical": "Disneyland",
+          "aliases": [],
+          "popularity": 68595
+        },
+        {
+          "id": "magic-kingdom",
+          "canonical": "Magic Kingdom",
+          "aliases": [],
+          "popularity": 25591
+        },
+        {
+          "id": "walt-disney-world",
+          "canonical": "Walt Disney World",
+          "aliases": [
+            "Disney World"
+          ],
+          "popularity": 72912
+        },
+        {
+          "id": "epcot",
+          "canonical": "Epcot",
+          "aliases": [],
+          "popularity": 43500
+        },
+        {
+          "id": "disney-s-hollywood-studios",
+          "canonical": "Disney's Hollywood Studios",
+          "aliases": [
+            "Hollywood Studios"
+          ],
+          "popularity": 23249
+        },
+        {
+          "id": "disney-s-animal-kingdom",
+          "canonical": "Disney's Animal Kingdom",
+          "aliases": [
+            "Animal Kingdom"
+          ],
+          "popularity": 17061
+        },
+        {
+          "id": "disney-california-adventure",
+          "canonical": "Disney California Adventure",
+          "aliases": [
+            "California Adventure"
+          ],
+          "popularity": 17960
+        },
+        {
+          "id": "tokyo-disneyland",
+          "canonical": "Tokyo Disneyland",
+          "aliases": [],
+          "popularity": 23545
+        },
+        {
+          "id": "tokyo-disneysea",
+          "canonical": "Tokyo DisneySea",
+          "aliases": [
+            "DisneySea"
+          ],
+          "popularity": 16817
+        },
+        {
+          "id": "disneyland-paris",
+          "canonical": "Disneyland Paris",
+          "aliases": [],
+          "popularity": 27329
+        },
+        {
+          "id": "hong-kong-disneyland",
+          "canonical": "Hong Kong Disneyland",
+          "aliases": [],
+          "popularity": 18714
+        },
+        {
+          "id": "shanghai-disneyland",
+          "canonical": "Shanghai Disneyland",
+          "aliases": [],
+          "popularity": 14871
+        },
+        {
+          "id": "universal-studios-hollywood",
+          "canonical": "Universal Studios Hollywood",
+          "aliases": [],
+          "popularity": 27055
+        },
+        {
+          "id": "universal-studios-florida",
+          "canonical": "Universal Studios Florida",
+          "aliases": [],
+          "popularity": 23734
+        },
+        {
+          "id": "universal-islands-of-adventure",
+          "canonical": "Universal Islands of Adventure",
+          "aliases": [
+            "Islands of Adventure"
+          ],
+          "popularity": 15531
+        },
+        {
+          "id": "universal-epic-universe",
+          "canonical": "Universal Epic Universe",
+          "aliases": [
+            "Epic Universe"
+          ],
+          "popularity": 22711
+        },
+        {
+          "id": "universal-studios-japan",
+          "canonical": "Universal Studios Japan",
+          "aliases": [],
+          "popularity": 16440
+        },
+        {
+          "id": "universal-studios-singapore",
+          "canonical": "Universal Studios Singapore",
+          "aliases": [],
+          "popularity": 30416
+        },
+        {
+          "id": "six-flags-magic-mountain",
+          "canonical": "Six Flags Magic Mountain",
+          "aliases": [
+            "Magic Mountain"
+          ],
+          "popularity": 22499
+        },
+        {
+          "id": "six-flags-great-adventure",
+          "canonical": "Six Flags Great Adventure",
+          "aliases": [
+            "Great Adventure"
+          ],
+          "popularity": 15868
+        },
+        {
+          "id": "six-flags",
+          "canonical": "Six Flags",
+          "aliases": [],
+          "popularity": 64358
+        },
+        {
+          "id": "cedar-point",
+          "canonical": "Cedar Point",
+          "aliases": [],
+          "popularity": 27182
+        },
+        {
+          "id": "knott-s-berry-farm",
+          "canonical": "Knott's Berry Farm",
+          "aliases": [
+            "Knotts Berry Farm"
+          ],
+          "popularity": 29390
+        },
+        {
+          "id": "seaworld",
+          "canonical": "SeaWorld",
+          "aliases": [],
+          "popularity": 17735
+        },
+        {
+          "id": "busch-gardens-tampa-bay",
+          "canonical": "Busch Gardens Tampa Bay",
+          "aliases": [
+            "Busch Gardens"
+          ],
+          "popularity": 8072
+        },
+        {
+          "id": "kings-island",
+          "canonical": "Kings Island",
+          "aliases": [],
+          "popularity": 15712
+        },
+        {
+          "id": "kings-dominion",
+          "canonical": "Kings Dominion",
+          "aliases": [],
+          "popularity": 10365
+        },
+        {
+          "id": "dollywood",
+          "canonical": "Dollywood",
+          "aliases": [],
+          "popularity": 39947
+        },
+        {
+          "id": "hersheypark",
+          "canonical": "Hersheypark",
+          "aliases": [
+            "Hershey Park"
+          ],
+          "popularity": 14994
+        },
+        {
+          "id": "legoland",
+          "canonical": "Legoland",
+          "aliases": [],
+          "popularity": 12507
+        },
+        {
+          "id": "lotte-world",
+          "canonical": "Lotte World",
+          "aliases": [],
+          "popularity": 16466
+        },
+        {
+          "id": "everland",
+          "canonical": "Everland",
+          "aliases": [],
+          "popularity": 4536
+        },
+        {
+          "id": "europa-park",
+          "canonical": "Europa-Park",
+          "aliases": [],
+          "popularity": 12974
+        },
+        {
+          "id": "efteling",
+          "canonical": "Efteling",
+          "aliases": [],
+          "popularity": 11650
+        },
+        {
+          "id": "tivoli-gardens",
+          "canonical": "Tivoli Gardens",
+          "aliases": [
+            "Tivoli"
+          ],
+          "popularity": 14846
+        },
+        {
+          "id": "portaventura-world",
+          "canonical": "PortAventura World",
+          "aliases": [
+            "PortAventura"
+          ],
+          "popularity": 5233
+        },
+        {
+          "id": "alton-towers",
+          "canonical": "Alton Towers",
+          "aliases": [],
+          "popularity": 769
+        },
+        {
+          "id": "ferrari-world",
+          "canonical": "Ferrari World",
+          "aliases": [],
+          "popularity": 5405
+        },
+        {
+          "id": "coney-island",
+          "canonical": "Coney Island",
+          "aliases": [],
+          "popularity": 40860
+        },
+        {
+          "id": "santa-cruz-beach-boardwalk",
+          "canonical": "Santa Cruz Beach Boardwalk",
+          "aliases": [],
+          "popularity": 3061
+        },
+        {
+          "id": "wet-n-wild-hawaii",
+          "canonical": "Wet 'n' Wild Hawaii",
+          "aliases": [],
+          "popularity": 482
+        },
+        {
+          "id": "sea-life-park",
+          "canonical": "Sea Life Park",
+          "aliases": [],
+          "popularity": 777
+        },
+        {
+          "id": "ocean-park",
+          "canonical": "Ocean Park",
+          "aliases": [],
+          "popularity": 27740
+        },
+        {
+          "id": "fuji-q-highland",
+          "canonical": "Fuji-Q Highland",
+          "aliases": [
+            "Fuji Q"
+          ],
+          "popularity": 4801
+        },
+        {
+          "id": "gardaland",
+          "canonical": "Gardaland",
+          "aliases": [],
+          "popularity": 3409
+        },
+        {
+          "id": "silver-dollar-city",
+          "canonical": "Silver Dollar City",
+          "aliases": [],
+          "popularity": 10879
+        },
+        {
+          "id": "carowinds",
+          "canonical": "Carowinds",
+          "aliases": [],
+          "popularity": 12066
+        },
+        {
+          "id": "great-wolf-lodge",
+          "canonical": "Great Wolf Lodge",
+          "aliases": [],
+          "popularity": 13859
+        }
+      ]
+    },
+    {
+      "id": "landmarks-stadium",
+      "prompt": "Name a famous stadium or arena.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "madison-square-garden",
+          "canonical": "Madison Square Garden",
+          "aliases": [
+            "MSG"
+          ],
+          "popularity": 86167
+        },
+        {
+          "id": "yankee-stadium",
+          "canonical": "Yankee Stadium",
+          "aliases": [],
+          "popularity": 32302
+        },
+        {
+          "id": "wembley-stadium",
+          "canonical": "Wembley Stadium",
+          "aliases": [
+            "Wembley"
+          ],
+          "popularity": 104870
+        },
+        {
+          "id": "camp-nou",
+          "canonical": "Camp Nou",
+          "aliases": [],
+          "popularity": 68501
+        },
+        {
+          "id": "santiago-bernabeu-stadium",
+          "canonical": "Santiago Bernabéu Stadium",
+          "aliases": [
+            "Bernabeu",
+            "Santiago Bernabeu"
+          ],
+          "popularity": 56974
+        },
+        {
+          "id": "old-trafford",
+          "canonical": "Old Trafford",
+          "aliases": [],
+          "popularity": 51442
+        },
+        {
+          "id": "anfield",
+          "canonical": "Anfield",
+          "aliases": [],
+          "popularity": 40843
+        },
+        {
+          "id": "maracana-stadium",
+          "canonical": "Maracanã Stadium",
+          "aliases": [
+            "Maracana",
+            "Maracanã"
+          ],
+          "popularity": 29476
+        },
+        {
+          "id": "fenway-park",
+          "canonical": "Fenway Park",
+          "aliases": [
+            "Fenway"
+          ],
+          "popularity": 30613
+        },
+        {
+          "id": "wrigley-field",
+          "canonical": "Wrigley Field",
+          "aliases": [
+            "Wrigley"
+          ],
+          "popularity": 33136
+        },
+        {
+          "id": "dodger-stadium",
+          "canonical": "Dodger Stadium",
+          "aliases": [],
+          "popularity": 32573
+        },
+        {
+          "id": "lambeau-field",
+          "canonical": "Lambeau Field",
+          "aliases": [
+            "Lambeau"
+          ],
+          "popularity": 50854
+        },
+        {
+          "id": "sofi-stadium",
+          "canonical": "SoFi Stadium",
+          "aliases": [
+            "SoFi"
+          ],
+          "popularity": 98917
+        },
+        {
+          "id": "at-and-t-stadium",
+          "canonical": "AT&T Stadium",
+          "aliases": [
+            "Jerry World",
+            "Cowboys Stadium"
+          ],
+          "popularity": 49535
+        },
+        {
+          "id": "rose-bowl",
+          "canonical": "Rose Bowl",
+          "aliases": [],
+          "popularity": 50653
+        },
+        {
+          "id": "michigan-stadium",
+          "canonical": "Michigan Stadium",
+          "aliases": [
+            "The Big House",
+            "Big House"
+          ],
+          "popularity": 40414
+        },
+        {
+          "id": "ohio-stadium",
+          "canonical": "Ohio Stadium",
+          "aliases": [
+            "The Horseshoe"
+          ],
+          "popularity": 27017
+        },
+        {
+          "id": "allegiant-stadium",
+          "canonical": "Allegiant Stadium",
+          "aliases": [],
+          "popularity": 46257
+        },
+        {
+          "id": "caesars-superdome",
+          "canonical": "Caesars Superdome",
+          "aliases": [
+            "Superdome",
+            "Louisiana Superdome"
+          ],
+          "popularity": 33255
+        },
+        {
+          "id": "mercedes-benz-stadium",
+          "canonical": "Mercedes-Benz Stadium",
+          "aliases": [],
+          "popularity": 40801
+        },
+        {
+          "id": "arrowhead-stadium",
+          "canonical": "Arrowhead Stadium",
+          "aliases": [
+            "GEHA Field at Arrowhead Stadium"
+          ],
+          "popularity": 24720
+        },
+        {
+          "id": "metlife-stadium",
+          "canonical": "MetLife Stadium",
+          "aliases": [
+            "MetLife"
+          ],
+          "popularity": 58732
+        },
+        {
+          "id": "gillette-stadium",
+          "canonical": "Gillette Stadium",
+          "aliases": [],
+          "popularity": 33936
+        },
+        {
+          "id": "levi-s-stadium",
+          "canonical": "Levi's Stadium",
+          "aliases": [
+            "Levis Stadium"
+          ],
+          "popularity": 34149
+        },
+        {
+          "id": "crypto-com-arena",
+          "canonical": "Crypto.com Arena",
+          "aliases": [
+            "Staples Center"
+          ],
+          "popularity": 36587
+        },
+        {
+          "id": "united-center",
+          "canonical": "United Center",
+          "aliases": [],
+          "popularity": 23350
+        },
+        {
+          "id": "td-garden",
+          "canonical": "TD Garden",
+          "aliases": [],
+          "popularity": 25956
+        },
+        {
+          "id": "chase-center",
+          "canonical": "Chase Center",
+          "aliases": [],
+          "popularity": 36323
+        },
+        {
+          "id": "barclays-center",
+          "canonical": "Barclays Center",
+          "aliases": [],
+          "popularity": 34626
+        },
+        {
+          "id": "colosseum",
+          "canonical": "Colosseum",
+          "aliases": [
+            "Coliseum",
+            "Roman Colosseum"
+          ],
+          "popularity": 168061
+        },
+        {
+          "id": "los-angeles-memorial-coliseum",
+          "canonical": "Los Angeles Memorial Coliseum",
+          "aliases": [
+            "LA Coliseum"
+          ],
+          "popularity": 49673
+        },
+        {
+          "id": "allianz-arena",
+          "canonical": "Allianz Arena",
+          "aliases": [],
+          "popularity": 47883
+        },
+        {
+          "id": "signal-iduna-park",
+          "canonical": "Signal Iduna Park",
+          "aliases": [
+            "Westfalenstadion"
+          ],
+          "popularity": 20843
+        },
+        {
+          "id": "san-siro",
+          "canonical": "San Siro",
+          "aliases": [],
+          "popularity": 70963
+        },
+        {
+          "id": "melbourne-cricket-ground",
+          "canonical": "Melbourne Cricket Ground",
+          "aliases": [
+            "MCG"
+          ],
+          "popularity": 23965
+        },
+        {
+          "id": "tokyo-dome",
+          "canonical": "Tokyo Dome",
+          "aliases": [],
+          "popularity": 19139
+        },
+        {
+          "id": "beijing-national-stadium",
+          "canonical": "Beijing National Stadium",
+          "aliases": [
+            "Bird's Nest",
+            "Birds Nest"
+          ],
+          "popularity": 11475
+        },
+        {
+          "id": "estadio-azteca",
+          "canonical": "Estadio Azteca",
+          "aliases": [
+            "Azteca"
+          ],
+          "popularity": 70306
+        },
+        {
+          "id": "aloha-stadium",
+          "canonical": "Aloha Stadium",
+          "aliases": [],
+          "popularity": 14983
+        },
+        {
+          "id": "clarence-t-c-ching-athletics-complex",
+          "canonical": "Clarence T. C. Ching Athletics Complex",
+          "aliases": [
+            "Ching Complex",
+            "Ching Field"
+          ],
+          "popularity": 7795
+        },
+        {
+          "id": "stan-sheriff-center",
+          "canonical": "Stan Sheriff Center",
+          "aliases": [
+            "Stan Sheriff"
+          ],
+          "popularity": 1845
+        },
+        {
+          "id": "neal-s-blaisdell-center",
+          "canonical": "Neal S. Blaisdell Center",
+          "aliases": [
+            "Blaisdell Center",
+            "Blaisdell Arena"
+          ],
+          "popularity": 2657
+        },
+        {
+          "id": "hard-rock-stadium",
+          "canonical": "Hard Rock Stadium",
+          "aliases": [],
+          "popularity": 43842
+        },
+        {
+          "id": "lumen-field",
+          "canonical": "Lumen Field",
+          "aliases": [],
+          "popularity": 38530
+        },
+        {
+          "id": "sphere",
+          "canonical": "Sphere",
+          "aliases": [],
+          "popularity": 76287
+        },
+        {
+          "id": "daytona-international-speedway",
+          "canonical": "Daytona International Speedway",
+          "aliases": [
+            "Daytona"
+          ],
+          "popularity": 19719
+        },
+        {
+          "id": "indianapolis-motor-speedway",
+          "canonical": "Indianapolis Motor Speedway",
+          "aliases": [
+            "Indy",
+            "the Brickyard"
+          ],
+          "popularity": 23361
+        },
+        {
+          "id": "augusta-national-golf-club",
+          "canonical": "Augusta National Golf Club",
+          "aliases": [
+            "Augusta National"
+          ],
+          "popularity": 13526
+        },
+        {
+          "id": "wimbledon",
+          "canonical": "Wimbledon",
+          "aliases": [],
+          "popularity": 36323
+        }
+      ]
+    },
+    {
+      "id": "landmarks-castle-or-palace",
+      "prompt": "Name a famous castle or palace.",
+      "tags": [
+        "genre:landmarks",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "buckingham-palace",
+          "canonical": "Buckingham Palace",
+          "aliases": [],
+          "popularity": 78489
+        },
+        {
+          "id": "palace-of-versailles",
+          "canonical": "Palace of Versailles",
+          "aliases": [
+            "Versailles"
+          ],
+          "popularity": 95561
+        },
+        {
+          "id": "neuschwanstein-castle",
+          "canonical": "Neuschwanstein Castle",
+          "aliases": [
+            "Neuschwanstein"
+          ],
+          "popularity": 105822
+        },
+        {
+          "id": "windsor-castle",
+          "canonical": "Windsor Castle",
+          "aliases": [],
+          "popularity": 88155
+        },
+        {
+          "id": "edinburgh-castle",
+          "canonical": "Edinburgh Castle",
+          "aliases": [],
+          "popularity": 32487
+        },
+        {
+          "id": "tower-of-london",
+          "canonical": "Tower of London",
+          "aliases": [],
+          "popularity": 88250
+        },
+        {
+          "id": "kensington-palace",
+          "canonical": "Kensington Palace",
+          "aliases": [],
+          "popularity": 34606
+        },
+        {
+          "id": "hampton-court-palace",
+          "canonical": "Hampton Court Palace",
+          "aliases": [
+            "Hampton Court"
+          ],
+          "popularity": 32596
+        },
+        {
+          "id": "balmoral-castle",
+          "canonical": "Balmoral Castle",
+          "aliases": [
+            "Balmoral"
+          ],
+          "popularity": 50009
+        },
+        {
+          "id": "alhambra",
+          "canonical": "Alhambra",
+          "aliases": [],
+          "popularity": 91868
+        },
+        {
+          "id": "kremlin",
+          "canonical": "Kremlin",
+          "aliases": [
+            "Moscow Kremlin"
+          ],
+          "popularity": 48899
+        },
+        {
+          "id": "winter-palace",
+          "canonical": "Winter Palace",
+          "aliases": [],
+          "popularity": 37636
+        },
+        {
+          "id": "forbidden-city",
+          "canonical": "Forbidden City",
+          "aliases": [],
+          "popularity": 94492
+        },
+        {
+          "id": "potala-palace",
+          "canonical": "Potala Palace",
+          "aliases": [],
+          "popularity": 28165
+        },
+        {
+          "id": "himeji-castle",
+          "canonical": "Himeji Castle",
+          "aliases": [],
+          "popularity": 35981
+        },
+        {
+          "id": "osaka-castle",
+          "canonical": "Osaka Castle",
+          "aliases": [],
+          "popularity": 31243
+        },
+        {
+          "id": "gyeongbokgung",
+          "canonical": "Gyeongbokgung",
+          "aliases": [
+            "Gyeongbokgung Palace"
+          ],
+          "popularity": 27058
+        },
+        {
+          "id": "prague-castle",
+          "canonical": "Prague Castle",
+          "aliases": [],
+          "popularity": 26118
+        },
+        {
+          "id": "schonbrunn-palace",
+          "canonical": "Schönbrunn Palace",
+          "aliases": [
+            "Schonbrunn"
+          ],
+          "popularity": 40587
+        },
+        {
+          "id": "hofburg",
+          "canonical": "Hofburg",
+          "aliases": [],
+          "popularity": 23332
+        },
+        {
+          "id": "bran-castle",
+          "canonical": "Bran Castle",
+          "aliases": [
+            "Dracula's Castle",
+            "Draculas Castle"
+          ],
+          "popularity": 35195
+        },
+        {
+          "id": "peles-castle",
+          "canonical": "Peleș Castle",
+          "aliases": [],
+          "popularity": 16293
+        },
+        {
+          "id": "chateau-de-chambord",
+          "canonical": "Château de Chambord",
+          "aliases": [
+            "Chambord"
+          ],
+          "popularity": 17394
+        },
+        {
+          "id": "mont-saint-michel",
+          "canonical": "Mont-Saint-Michel",
+          "aliases": [],
+          "popularity": 94570
+        },
+        {
+          "id": "hohenzollern-castle",
+          "canonical": "Hohenzollern Castle",
+          "aliases": [],
+          "popularity": 27140
+        },
+        {
+          "id": "eltz-castle",
+          "canonical": "Eltz Castle",
+          "aliases": [
+            "Burg Eltz"
+          ],
+          "popularity": 15385
+        },
+        {
+          "id": "warwick-castle",
+          "canonical": "Warwick Castle",
+          "aliases": [],
+          "popularity": 17118
+        },
+        {
+          "id": "blarney-castle",
+          "canonical": "Blarney Castle",
+          "aliases": [],
+          "popularity": 6156
+        },
+        {
+          "id": "eilean-donan",
+          "canonical": "Eilean Donan",
+          "aliases": [],
+          "popularity": 12204
+        },
+        {
+          "id": "castel-sant-angelo",
+          "canonical": "Castel Sant'Angelo",
+          "aliases": [],
+          "popularity": 34919
+        },
+        {
+          "id": "doge-s-palace",
+          "canonical": "Doge's Palace",
+          "aliases": [],
+          "popularity": 16395
+        },
+        {
+          "id": "topkap-palace",
+          "canonical": "Topkapı Palace",
+          "aliases": [
+            "Topkapi Palace"
+          ],
+          "popularity": 35470
+        },
+        {
+          "id": "chateau-frontenac",
+          "canonical": "Château Frontenac",
+          "aliases": [],
+          "popularity": 20500
+        },
+        {
+          "id": "hearst-castle",
+          "canonical": "Hearst Castle",
+          "aliases": [],
+          "popularity": 40012
+        },
+        {
+          "id": "biltmore-estate",
+          "canonical": "Biltmore Estate",
+          "aliases": [
+            "Biltmore"
+          ],
+          "popularity": 86670
+        },
+        {
+          "id": "white-house",
+          "canonical": "White House",
+          "aliases": [],
+          "popularity": 138418
+        },
+        {
+          "id": "iolani-palace",
+          "canonical": "ʻIolani Palace",
+          "aliases": [],
+          "popularity": 8084
+        },
+        {
+          "id": "cinderella-castle",
+          "canonical": "Cinderella Castle",
+          "aliases": [],
+          "popularity": 14569
+        },
+        {
+          "id": "sleeping-beauty-castle",
+          "canonical": "Sleeping Beauty Castle",
+          "aliases": [],
+          "popularity": 9508
+        },
+        {
+          "id": "hogwarts",
+          "canonical": "Hogwarts",
+          "aliases": [
+            "Hogwarts Castle"
+          ],
+          "popularity": 37282
+        },
+        {
+          "id": "castle-howard",
+          "canonical": "Castle Howard",
+          "aliases": [],
+          "popularity": 21067
+        },
+        {
+          "id": "malbork-castle",
+          "canonical": "Malbork Castle",
+          "aliases": [
+            "Malbork"
+          ],
+          "popularity": 25100
+        },
+        {
+          "id": "pena-palace",
+          "canonical": "Pena Palace",
+          "aliases": [
+            "Pena National Palace"
+          ],
+          "popularity": 12041
+        },
+        {
+          "id": "royal-palace-of-madrid",
+          "canonical": "Royal Palace of Madrid",
+          "aliases": [],
+          "popularity": 20776
+        },
+        {
+          "id": "grand-palace",
+          "canonical": "Grand Palace",
+          "aliases": [],
+          "popularity": 13293
+        }
+      ]
+    }
+  ]
+}

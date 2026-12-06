@@ -1,0 +1,297 @@
+{
+ "id": "landmarks-bridge",
+ "fetchedAt": "2026-12-06T10:11:00.195Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Golden Gate Bridge",
+   "aliases": [
+    "Golden Gate"
+   ],
+   "wiki": "Golden Gate Bridge",
+   "popularity": 103267
+  },
+  {
+   "name": "Brooklyn Bridge",
+   "aliases": [],
+   "wiki": "Brooklyn Bridge",
+   "popularity": 78185
+  },
+  {
+   "name": "Tower Bridge",
+   "aliases": [],
+   "wiki": "Tower Bridge",
+   "popularity": 45952
+  },
+  {
+   "name": "London Bridge",
+   "aliases": [],
+   "wiki": "London Bridge",
+   "popularity": 58570
+  },
+  {
+   "name": "Sydney Harbour Bridge",
+   "aliases": [
+    "Sydney Harbor Bridge"
+   ],
+   "wiki": "Sydney Harbour Bridge",
+   "popularity": 30555
+  },
+  {
+   "name": "Rialto Bridge",
+   "aliases": [],
+   "wiki": "Rialto Bridge",
+   "popularity": 10121
+  },
+  {
+   "name": "Ponte Vecchio",
+   "aliases": [],
+   "wiki": "Ponte Vecchio",
+   "popularity": 15844
+  },
+  {
+   "name": "Charles Bridge",
+   "aliases": [],
+   "wiki": "Charles Bridge",
+   "popularity": 22273
+  },
+  {
+   "name": "Bridge of Sighs",
+   "aliases": [],
+   "wiki": "Bridge of Sighs",
+   "popularity": 11200
+  },
+  {
+   "name": "Pont Neuf",
+   "aliases": [],
+   "wiki": "Pont Neuf",
+   "popularity": 7692
+  },
+  {
+   "name": "Pont Alexandre III",
+   "aliases": [],
+   "wiki": "Pont Alexandre III",
+   "popularity": 6209
+  },
+  {
+   "name": "Millau Viaduct",
+   "aliases": [],
+   "wiki": "Millau Viaduct",
+   "popularity": 23769
+  },
+  {
+   "name": "Akashi Kaikyō Bridge",
+   "aliases": [
+    "Akashi Kaikyo Bridge"
+   ],
+   "wiki": "Akashi Kaikyo Bridge",
+   "popularity": 8760
+  },
+  {
+   "name": "Øresund Bridge",
+   "aliases": [
+    "Oresund Bridge"
+   ],
+   "wiki": "Øresund Bridge",
+   "popularity": 24892
+  },
+  {
+   "name": "Chain Bridge",
+   "aliases": [],
+   "wiki": "Széchenyi Chain Bridge",
+   "popularity": 8758
+  },
+  {
+   "name": "Stari Most",
+   "aliases": [
+    "Mostar Bridge"
+   ],
+   "wiki": "Stari Most",
+   "popularity": 11822
+  },
+  {
+   "name": "Rainbow Bridge",
+   "aliases": [],
+   "wiki": "Rainbow Bridge (Tokyo)",
+   "popularity": 5848
+  },
+  {
+   "name": "George Washington Bridge",
+   "aliases": [],
+   "wiki": "George Washington Bridge",
+   "popularity": 37779
+  },
+  {
+   "name": "Verrazzano-Narrows Bridge",
+   "aliases": [
+    "Verrazzano Bridge",
+    "Verrazano Bridge"
+   ],
+   "wiki": "Verrazzano–Narrows Bridge",
+   "popularity": 39067
+  },
+  {
+   "name": "Manhattan Bridge",
+   "aliases": [],
+   "wiki": "Manhattan Bridge",
+   "popularity": 13763
+  },
+  {
+   "name": "Williamsburg Bridge",
+   "aliases": [],
+   "wiki": "Williamsburg Bridge",
+   "popularity": 10032
+  },
+  {
+   "name": "Bay Bridge",
+   "aliases": [
+    "San Francisco–Oakland Bay Bridge"
+   ],
+   "wiki": "San Francisco–Oakland Bay Bridge",
+   "popularity": 22807
+  },
+  {
+   "name": "Mackinac Bridge",
+   "aliases": [],
+   "wiki": "Mackinac Bridge",
+   "popularity": 23812
+  },
+  {
+   "name": "Chesapeake Bay Bridge",
+   "aliases": [],
+   "wiki": "Chesapeake Bay Bridge",
+   "popularity": 24326
+  },
+  {
+   "name": "Seven Mile Bridge",
+   "aliases": [],
+   "wiki": "Seven Mile Bridge",
+   "popularity": 16750
+  },
+  {
+   "name": "Sunshine Skyway Bridge",
+   "aliases": [
+    "Sunshine Skyway"
+   ],
+   "wiki": "Sunshine Skyway Bridge",
+   "popularity": 26299
+  },
+  {
+   "name": "Lake Pontchartrain Causeway",
+   "aliases": [],
+   "wiki": "Lake Pontchartrain Causeway",
+   "popularity": 39879
+  },
+  {
+   "name": "Hong Kong–Zhuhai–Macau Bridge",
+   "aliases": [
+    "HZMB"
+   ],
+   "wiki": "Hong Kong–Zhuhai–Macau Bridge",
+   "popularity": 21263
+  },
+  {
+   "name": "Danyang–Kunshan Grand Bridge",
+   "aliases": [],
+   "wiki": "Danyang–Kunshan Grand Bridge",
+   "popularity": 21193
+  },
+  {
+   "name": "Helix Bridge",
+   "aliases": [],
+   "wiki": "Helix Bridge",
+   "popularity": 1877
+  },
+  {
+   "name": "Gateshead Millennium Bridge",
+   "aliases": [],
+   "wiki": "Gateshead Millennium Bridge",
+   "popularity": 3427
+  },
+  {
+   "name": "Forth Bridge",
+   "aliases": [],
+   "wiki": "Forth Bridge",
+   "popularity": 20642
+  },
+  {
+   "name": "Capilano Suspension Bridge",
+   "aliases": [],
+   "wiki": "Capilano Suspension Bridge",
+   "popularity": 4798
+  },
+  {
+   "name": "Khaju Bridge",
+   "aliases": [],
+   "wiki": "Khaju Bridge",
+   "popularity": 1860
+  },
+  {
+   "name": "Si-o-se-pol",
+   "aliases": [],
+   "wiki": "Si-o-se-pol",
+   "popularity": 1728
+  },
+  {
+   "name": "Bixby Creek Bridge",
+   "aliases": [],
+   "wiki": "Bixby Bridge",
+   "popularity": 4832
+  },
+  {
+   "name": "Royal Gorge Bridge",
+   "aliases": [],
+   "wiki": "Royal Gorge Bridge",
+   "popularity": 6860
+  },
+  {
+   "name": "Natural Bridge",
+   "aliases": [],
+   "wiki": "Natural Bridge (Virginia)",
+   "popularity": 3701
+  },
+  {
+   "name": "Ponte 25 de Abril",
+   "aliases": [
+    "25 de Abril Bridge"
+   ],
+   "wiki": "25 de Abril Bridge",
+   "popularity": 11471
+  },
+  {
+   "name": "Vasco da Gama Bridge",
+   "aliases": [],
+   "wiki": "Vasco da Gama Bridge",
+   "popularity": 22784
+  },
+  {
+   "name": "Erasmus Bridge",
+   "aliases": [],
+   "wiki": "Erasmusbrug",
+   "popularity": 2273
+  },
+  {
+   "name": "Kintai Bridge",
+   "aliases": [],
+   "wiki": "Kintai Bridge",
+   "popularity": 1261
+  },
+  {
+   "name": "Sky Bridge",
+   "aliases": [
+    "Langkawi Sky Bridge"
+   ],
+   "wiki": "Langkawi Sky Bridge",
+   "popularity": 2042
+  },
+  {
+   "name": "Golden Bridge",
+   "aliases": [
+    "Cầu Vàng",
+    "Hands bridge"
+   ],
+   "wiki": "Golden Bridge (Vietnam)",
+   "popularity": 12151
+  }
+ ]
+}

@@ -2,13 +2,18 @@
 // current time and returns a new Round. No timers, no DOM, no network, so
 // the same rules can later run on a server or be driven by a shared clock.
 
+import { GENRES, genreOf } from './genre';
 import type { Answer, AnswerId, PlayerId, Question, QuestionId, Round, RoundId } from './model';
 import { QUESTIONS_PER_ROUND } from './model';
 import { seededRandom, shuffled } from './random';
 
 export class RoundError extends Error {}
 
-/** Picks `count` distinct questions, deterministically for a given seed. */
+/**
+ * Picks `count` distinct questions, deterministically for a given seed: one
+ * from each genre first (so a 7-question round covers all 7 genres), then any
+ * others to make up the count, in shuffled order.
+ */
 export function pickQuestions(
   questions: readonly Question[],
   seed: string | number,
@@ -17,9 +22,19 @@ export function pickQuestions(
   if (questions.length < count) {
     throw new RoundError(`Need ${count} questions, bank has ${questions.length}`);
   }
-  return shuffled(questions, seededRandom(seed))
-    .slice(0, count)
-    .map((q) => q.id);
+  const rand = seededRandom(seed);
+  const pool = shuffled(questions, rand);
+  const picked: Question[] = [];
+  for (const genre of shuffled(GENRES, rand)) {
+    if (picked.length >= count) break;
+    const q = pool.find((x) => genreOf(x) === genre.id);
+    if (q) picked.push(q);
+  }
+  for (const q of pool) {
+    if (picked.length >= count) break;
+    if (!picked.includes(q)) picked.push(q);
+  }
+  return shuffled(picked, rand).map((q) => q.id);
 }
 
 export function createRound(id: RoundId, playerId: PlayerId, questionIds: QuestionId[]): Round {

@@ -1,0 +1,331 @@
+{
+ "id": "wordplay-ends-with-ock",
+ "fetchedAt": "2026-12-06T10:10:28.192Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "stock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 50.329583
+  },
+  {
+   "name": "cock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.658659
+  },
+  {
+   "name": "rock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 41.76952
+  },
+  {
+   "name": "shock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 24.693205
+  },
+  {
+   "name": "block",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 42.234742
+  },
+  {
+   "name": "lock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 10.875567
+  },
+  {
+   "name": "jock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.867247
+  },
+  {
+   "name": "mock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.657415
+  },
+  {
+   "name": "knock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.155641
+  },
+  {
+   "name": "flock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.124849
+  },
+  {
+   "name": "hock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.462214
+  },
+  {
+   "name": "hillock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.396126
+  },
+  {
+   "name": "deadlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.31043
+  },
+  {
+   "name": "frock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.827976
+  },
+  {
+   "name": "clock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 13.93486
+  },
+  {
+   "name": "dock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.970572
+  },
+  {
+   "name": "bedrock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.665735
+  },
+  {
+   "name": "wedlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.750064
+  },
+  {
+   "name": "crock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.312507
+  },
+  {
+   "name": "livestock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.316716
+  },
+  {
+   "name": "hemlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.749347
+  },
+  {
+   "name": "peacock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.020823
+  },
+  {
+   "name": "paddock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.543122
+  },
+  {
+   "name": "interlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.391608
+  },
+  {
+   "name": "smock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.434973
+  },
+  {
+   "name": "roadblock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.326955
+  },
+  {
+   "name": "shylock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.481704
+  },
+  {
+   "name": "bullock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.518878
+  },
+  {
+   "name": "unlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.952242
+  },
+  {
+   "name": "bock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.709014
+  },
+  {
+   "name": "haddock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.331137
+  },
+  {
+   "name": "hammock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.862938
+  },
+  {
+   "name": "padlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.306446
+  },
+  {
+   "name": "brock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.617617
+  },
+  {
+   "name": "sherlock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.967174
+  },
+  {
+   "name": "spock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.549246
+  },
+  {
+   "name": "fock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.301768
+  },
+  {
+   "name": "sock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.77495
+  },
+  {
+   "name": "buttock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.396555
+  },
+  {
+   "name": "woodcock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.542543
+  },
+  {
+   "name": "pollock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.482014
+  },
+  {
+   "name": "havelock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.544065
+  },
+  {
+   "name": "feedstock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.374241
+  },
+  {
+   "name": "babcock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.630147
+  },
+  {
+   "name": "hancock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.925965
+  },
+  {
+   "name": "hitchcock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.460129
+  },
+  {
+   "name": "lubbock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.512441
+  },
+  {
+   "name": "woodstock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.782462
+  },
+  {
+   "name": "braddock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.398215
+  },
+  {
+   "name": "comstock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.794869
+  },
+  {
+   "name": "pocock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.386799
+  },
+  {
+   "name": "alcock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.306367
+  },
+  {
+   "name": "mcclintock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.459498
+  },
+  {
+   "name": "murdock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.736091
+  }
+ ]
+}

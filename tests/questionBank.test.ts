@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { questionBank } from '../src/content';
+import { genreFiles, questionBank } from '../src/content';
+import { genreOf, GENRES } from '../src/core/genre';
 import { QUESTIONS_PER_ROUND } from '../src/core/model';
 
 const norm = (s: string) =>
@@ -15,6 +16,16 @@ describe('question bank', () => {
   it('has unique question ids', () => {
     expect(new Set(questions.map((q) => q.id)).size).toBe(questions.length);
   });
+
+  it('has one file per genre', () => {
+    expect(genreFiles.map((f) => f.genre).sort()).toEqual(GENRES.map((g) => g.id).sort());
+  });
+
+  for (const file of genreFiles) {
+    it(`tags every question in ${file.genre}.json with its genre`, () => {
+      expect(file.questions.filter((q) => genreOf(q) !== file.genre).map((q) => q.id)).toEqual([]);
+    });
+  }
 
   for (const q of questions) {
     describe(q.id, () => {

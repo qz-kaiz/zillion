@@ -1,0 +1,159 @@
+{
+ "id": "science-perfect-square-under-500",
+ "fetchedAt": "2026-12-06T10:11:43.322Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "1",
+   "aliases": [
+    "one"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "4",
+   "aliases": [
+    "four"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "9",
+   "aliases": [
+    "nine"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "16",
+   "aliases": [
+    "sixteen"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "25",
+   "aliases": [
+    "twenty five"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "36",
+   "aliases": [
+    "thirty six"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "49",
+   "aliases": [
+    "forty nine"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "64",
+   "aliases": [
+    "sixty four"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "81",
+   "aliases": [
+    "eighty one"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "100",
+   "aliases": [
+    "one hundred"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "121",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "144",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "169",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "196",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "225",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "256",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "289",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "324",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "361",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "400",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "441",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "484",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "landmarks-europe",
+ "fetchedAt": "2026-12-06T10:10:45.738Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Eiffel Tower",
+   "aliases": [],
+   "wiki": "Eiffel Tower",
+   "popularity": 230644
+  },
+  {
+   "name": "Colosseum",
+   "aliases": [
+    "Coliseum",
+    "Roman Colosseum"
+   ],
+   "wiki": "Colosseum",
+   "popularity": 168061
+  },
+  {
+   "name": "Big Ben",
+   "aliases": [
+    "Elizabeth Tower"
+   ],
+   "wiki": "Big Ben",
+   "popularity": 100462
+  },
+  {
+   "name": "Leaning Tower of Pisa",
+   "aliases": [
+    "Tower of Pisa"
+   ],
+   "wiki": "Leaning Tower of Pisa",
+   "popularity": 86922
+  },
+  {
+   "name": "Louvre",
+   "aliases": [
+    "the Louvre",
+    "Louvre Museum"
+   ],
+   "wiki": "Louvre",
+   "popularity": 71459
+  },
+  {
+   "name": "Stonehenge",
+   "aliases": [],
+   "wiki": "Stonehenge",
+   "popularity": 172340
+  },
+  {
+   "name": "Acropolis",
+   "aliases": [
+    "Acropolis of Athens"
+   ],
+   "wiki": "Acropolis",
+   "popularity": 13788
+  },
+  {
+   "name": "Parthenon",
+   "aliases": [],
+   "wiki": "Parthenon",
+   "popularity": 90744
+  },
+  {
+   "name": "Sagrada Família",
+   "aliases": [
+    "Sagrada Familia"
+   ],
+   "wiki": "Sagrada Família",
+   "popularity": 231321
+  },
+  {
+   "name": "Arc de Triomphe",
+   "aliases": [],
+   "wiki": "Arc de Triomphe",
+   "popularity": 81779
+  },
+  {
+   "name": "Notre-Dame de Paris",
+   "aliases": [
+    "Notre Dame",
+    "Notre-Dame Cathedral"
+   ],
+   "wiki": "Notre-Dame de Paris",
+   "popularity": 91921
+  },
+  {
+   "name": "Buckingham Palace",
+   "aliases": [],
+   "wiki": "Buckingham Palace",
+   "popularity": 78489
+  },
+  {
+   "name": "Tower Bridge",
+   "aliases": [],
+   "wiki": "Tower Bridge",
+   "popularity": 45952
+  },
+  {
+   "name": "Tower of London",
+   "aliases": [],
+   "wiki": "Tower of London",
+   "popularity": 88250
+  },
+  {
+   "name": "London Eye",
+   "aliases": [],
+   "wiki": "London Eye",
+   "popularity": 46336
+  },
+  {
+   "name": "Westminster Abbey",
+   "aliases": [],
+   "wiki": "Westminster Abbey",
+   "popularity": 83221
+  },
+  {
+   "name": "Brandenburg Gate",
+   "aliases": [],
+   "wiki": "Brandenburg Gate",
+   "popularity": 48684
+  },
+  {
+   "name": "Neuschwanstein Castle",
+   "aliases": [
+    "Neuschwanstein"
+   ],
+   "wiki": "Neuschwanstein Castle",
+   "popularity": 105822
+  },
+  {
+   "name": "Vatican City",
+   "aliases": [
+    "the Vatican",
+    "Vatican"
+   ],
+   "wiki": "Vatican City",
+   "popularity": 212472
+  },
+  {
+   "name": "St. Peter's Basilica",
+   "aliases": [
+    "St Peters Basilica",
+    "Saint Peter's Basilica"
+   ],
+   "wiki": "St. Peter's Basilica",
+   "popularity": 97502
+  },
+  {
+   "name": "Sistine Chapel",
+   "aliases": [],
+   "wiki": "Sistine Chapel",
+   "popularity": 61493
+  },
+  {
+   "name": "Trevi Fountain",
+   "aliases": [],
+   "wiki": "Trevi Fountain",
+   "popularity": 48249
+  },
+  {
+   "name": "Pantheon",
+   "aliases": [],
+   "wiki": "Pantheon, Rome",
+   "popularity": 121097
+  },
+  {
+   "name": "Palace of Versailles",
+   "aliases": [
+    "Versailles"
+   ],
+   "wiki": "Palace of Versailles",
+   "popularity": 95561
+  },
+  {
+   "name": "Mont-Saint-Michel",
+   "aliases": [
+    "Mont Saint Michel"
+   ],
+   "wiki": "Mont-Saint-Michel",
+   "popularity": 94570
+  },
+  {
+   "name": "Alhambra",
+   "aliases": [],
+   "wiki": "Alhambra",
+   "popularity": 91868
+  },
+  {
+   "name": "Kremlin",
+   "aliases": [
+    "Moscow Kremlin"
+   ],
+   "wiki": "Kremlin",
+   "popularity": 48899
+  },
+  {
+   "name": "Saint Basil's Cathedral",
+   "aliases": [
+    "St Basil's Cathedral",
+    "St. Basil's"
+   ],
+   "wiki": "Saint Basil's Cathedral",
+   "popularity": 37282
+  },
+  {
+   "name": "Red Square",
+   "aliases": [],
+   "wiki": "Red Square",
+   "popularity": 26715
+  },
+  {
+   "name": "Charles Bridge",
+   "aliases": [],
+   "wiki": "Charles Bridge",
+   "popularity": 22273
+  },
+  {
+   "name": "Rialto Bridge",
+   "aliases": [],
+   "wiki": "Rialto Bridge",
+   "popularity": 10121
+  },
+  {
+   "name": "Grand Canal",
+   "aliases": [],
+   "wiki": "Grand Canal (Venice)",
+   "popularity": 15098
+  },
+  {
+   "name": "St. Mark's Basilica",
+   "aliases": [
+    "St Mark's Basilica"
+   ],
+   "wiki": "St Mark's Basilica",
+   "popularity": 22816
+  },
+  {
+   "name": "Doge's Palace",
+   "aliases": [],
+   "wiki": "Doge's Palace",
+   "popularity": 16395
+  },
+  {
+   "name": "Berlin Wall",
+   "aliases": [],
+   "wiki": "Berlin Wall",
+   "popularity": 132781
+  },
+  {
+   "name": "Cologne Cathedral",
+   "aliases": [],
+   "wiki": "Cologne Cathedral",
+   "popularity": 98412
+  },
+  {
+   "name": "Matterhorn",
+   "aliases": [],
+   "wiki": "Matterhorn",
+   "popularity": 67390
+  },
+  {
+   "name": "Mount Vesuvius",
+   "aliases": [
+    "Vesuvius"
+   ],
+   "wiki": "Mount Vesuvius",
+   "popularity": 83082
+  },
+  {
+   "name": "Pompeii",
+   "aliases": [],
+   "wiki": "Pompeii",
+   "popularity": 133059
+  },
+  {
+   "name": "Santorini",
+   "aliases": [],
+   "wiki": "Santorini",
+   "popularity": 48452
+  },
+  {
+   "name": "Atomium",
+   "aliases": [],
+   "wiki": "Atomium",
+   "popularity": 17545
+  },
+  {
+   "name": "Manneken Pis",
+   "aliases": [],
+   "wiki": "Manneken Pis",
+   "popularity": 32219
+  },
+  {
+   "name": "Little Mermaid statue",
+   "aliases": [
+    "Little Mermaid"
+   ],
+   "wiki": "The Little Mermaid (statue)",
+   "popularity": 12327
+  },
+  {
+   "name": "Edinburgh Castle",
+   "aliases": [],
+   "wiki": "Edinburgh Castle",
+   "popularity": 32487
+  },
+  {
+   "name": "Cliffs of Moher",
+   "aliases": [],
+   "wiki": "Cliffs of Moher",
+   "popularity": 21388
+  },
+  {
+   "name": "Giant's Causeway",
+   "aliases": [],
+   "wiki": "Giant's Causeway",
+   "popularity": 46436
+  },
+  {
+   "name": "Hagia Sophia",
+   "aliases": [],
+   "wiki": "Hagia Sophia",
+   "popularity": 157147
+  },
+  {
+   "name": "Blue Mosque",
+   "aliases": [
+    "Sultan Ahmed Mosque"
+   ],
+   "wiki": "Blue Mosque, Istanbul",
+   "popularity": 36182
+  },
+  {
+   "name": "Anne Frank House",
+   "aliases": [],
+   "wiki": "Anne Frank House",
+   "popularity": 18475
+  },
+  {
+   "name": "Champs-Élysées",
+   "aliases": [
+    "Champs Elysees"
+   ],
+   "wiki": "Champs-Élysées",
+   "popularity": 40328
+  },
+  {
+   "name": "Sacré-Cœur",
+   "aliases": [
+    "Sacre Coeur",
+    "Sacré-Cœur, Paris"
+   ],
+   "wiki": "Sacré-Cœur, Paris",
+   "popularity": 37152
+  },
+  {
+   "name": "Plitvice Lakes",
+   "aliases": [
+    "Plitvice"
+   ],
+   "wiki": "Plitvice Lakes National Park",
+   "popularity": 11189
+  },
+  {
+   "name": "Dubrovnik",
+   "aliases": [],
+   "wiki": "Dubrovnik",
+   "popularity": 41878
+  },
+  {
+   "name": "Meteora",
+   "aliases": [],
+   "wiki": "Meteora",
+   "popularity": 23193
+  }
+ ]
+}

@@ -1,0 +1,655 @@
+{
+ "id": "wordplay-rhymes-with-light",
+ "fetchedAt": "2026-12-06T10:10:27.205Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "insight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 15.959223
+  },
+  {
+   "name": "incite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.715459
+  },
+  {
+   "name": "delight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.006901
+  },
+  {
+   "name": "erudite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.597151
+  },
+  {
+   "name": "bright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 28.536653
+  },
+  {
+   "name": "twilight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.442517
+  },
+  {
+   "name": "forthright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.875028
+  },
+  {
+   "name": "plight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.727367
+  },
+  {
+   "name": "spite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 24.390823
+  },
+  {
+   "name": "right",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 336.057616
+  },
+  {
+   "name": "oversight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.45207
+  },
+  {
+   "name": "trite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.612535
+  },
+  {
+   "name": "despite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 61.264222
+  },
+  {
+   "name": "blight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.318302
+  },
+  {
+   "name": "foresight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.772298
+  },
+  {
+   "name": "highlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.538821
+  },
+  {
+   "name": "spotlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.514494
+  },
+  {
+   "name": "expedite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.790358
+  },
+  {
+   "name": "white",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 183.830588
+  },
+  {
+   "name": "tight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 15.795539
+  },
+  {
+   "name": "fight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 41.89025
+  },
+  {
+   "name": "ignite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.773206
+  },
+  {
+   "name": "alight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.850257
+  },
+  {
+   "name": "knight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.96656
+  },
+  {
+   "name": "upright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.724509
+  },
+  {
+   "name": "fright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.352733
+  },
+  {
+   "name": "sight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 37.02309
+  },
+  {
+   "name": "bite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.308138
+  },
+  {
+   "name": "kite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.31012
+  },
+  {
+   "name": "might",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.881085
+  },
+  {
+   "name": "flight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 26.249309
+  },
+  {
+   "name": "night",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 145.767264
+  },
+  {
+   "name": "rite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.144966
+  },
+  {
+   "name": "parasite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.986594
+  },
+  {
+   "name": "unite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.001839
+  },
+  {
+   "name": "limelight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.641361
+  },
+  {
+   "name": "daylight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.836455
+  },
+  {
+   "name": "alright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.694462
+  },
+  {
+   "name": "appetite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.365081
+  },
+  {
+   "name": "site",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 76.516476
+  },
+  {
+   "name": "cite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.225541
+  },
+  {
+   "name": "excite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.287934
+  },
+  {
+   "name": "moonlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.410504
+  },
+  {
+   "name": "fortnight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.416961
+  },
+  {
+   "name": "sunlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.451384
+  },
+  {
+   "name": "quite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 147.135294
+  },
+  {
+   "name": "recite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.010576
+  },
+  {
+   "name": "hindsight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.298692
+  },
+  {
+   "name": "anthracite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.520452
+  },
+  {
+   "name": "overnight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.554669
+  },
+  {
+   "name": "mite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.060022
+  },
+  {
+   "name": "starlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.590785
+  },
+  {
+   "name": "tripartite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.310319
+  },
+  {
+   "name": "birthright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.769127
+  },
+  {
+   "name": "invite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.024854
+  },
+  {
+   "name": "outright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.936149
+  },
+  {
+   "name": "satellite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 9.970393
+  },
+  {
+   "name": "dynamite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.207462
+  },
+  {
+   "name": "finite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 14.490952
+  },
+  {
+   "name": "lite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.949705
+  },
+  {
+   "name": "downright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.420144
+  },
+  {
+   "name": "airtight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.557178
+  },
+  {
+   "name": "plebiscite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.852477
+  },
+  {
+   "name": "flashlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.698672
+  },
+  {
+   "name": "magnetite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.728001
+  },
+  {
+   "name": "candlelight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.644227
+  },
+  {
+   "name": "write",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 72.750298
+  },
+  {
+   "name": "apartheid",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.791837
+  },
+  {
+   "name": "eyesight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.011396
+  },
+  {
+   "name": "muscovite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.691342
+  },
+  {
+   "name": "campsite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.666417
+  },
+  {
+   "name": "byte",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.04134
+  },
+  {
+   "name": "graphite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.585984
+  },
+  {
+   "name": "lymphocyte",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.589021
+  },
+  {
+   "name": "leukocyte",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.460057
+  },
+  {
+   "name": "playwright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.485145
+  },
+  {
+   "name": "rewrite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.000139
+  },
+  {
+   "name": "nonwhite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.891395
+  },
+  {
+   "name": "copyright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 19.612428
+  },
+  {
+   "name": "dolomite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.055729
+  },
+  {
+   "name": "meteorite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.51985
+  },
+  {
+   "name": "granulocyte",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.599283
+  },
+  {
+   "name": "calcite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.288469
+  },
+  {
+   "name": "tonight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.494774
+  },
+  {
+   "name": "watertight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.562712
+  },
+  {
+   "name": "jacobite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.594495
+  },
+  {
+   "name": "biotite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.766646
+  },
+  {
+   "name": "goodnight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.954149
+  },
+  {
+   "name": "albright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.888751
+  },
+  {
+   "name": "canaanite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.584763
+  },
+  {
+   "name": "cartwright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.115323
+  },
+  {
+   "name": "dwight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.161682
+  },
+  {
+   "name": "fahrenheit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.846345
+  },
+  {
+   "name": "fulbright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.711689
+  },
+  {
+   "name": "height",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 31.186504
+  },
+  {
+   "name": "hittite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.644813
+  },
+  {
+   "name": "israelite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.619151
+  },
+  {
+   "name": "mennonite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.914188
+  },
+  {
+   "name": "midnight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.783714
+  },
+  {
+   "name": "polite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.284041
+  },
+  {
+   "name": "slight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 21.171084
+  },
+  {
+   "name": "sprite",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.627622
+  },
+  {
+   "name": "wainwright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.574897
+  },
+  {
+   "name": "website",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.982785
+  },
+  {
+   "name": "whyte",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.784151
+  },
+  {
+   "name": "wight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.897908
+  },
+  {
+   "name": "wright",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.361414
+  },
+  {
+   "name": "zeit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.735842
+  }
+ ]
+}

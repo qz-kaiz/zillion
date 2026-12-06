@@ -1,0 +1,378 @@
+{
+ "id": "food-dessert",
+ "fetchedAt": "2026-12-06T10:09:35.636Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Ice cream",
+   "aliases": [],
+   "wiki": "Ice cream",
+   "popularity": 101336
+  },
+  {
+   "name": "Cake",
+   "aliases": [],
+   "wiki": "Cake",
+   "popularity": 31384
+  },
+  {
+   "name": "Cheesecake",
+   "aliases": [],
+   "wiki": "Cheesecake",
+   "popularity": 35093
+  },
+  {
+   "name": "Brownie",
+   "aliases": [
+    "brownies"
+   ],
+   "wiki": "Chocolate brownie",
+   "popularity": 15765
+  },
+  {
+   "name": "Cookie",
+   "aliases": [
+    "cookies",
+    "chocolate chip cookie"
+   ],
+   "wiki": "Cookie",
+   "popularity": 37901
+  },
+  {
+   "name": "Pie",
+   "aliases": [],
+   "wiki": "Pie",
+   "popularity": 22926
+  },
+  {
+   "name": "Apple pie",
+   "aliases": [],
+   "wiki": "Apple pie",
+   "popularity": 25061
+  },
+  {
+   "name": "Pumpkin pie",
+   "aliases": [],
+   "wiki": "Pumpkin pie",
+   "popularity": 25328
+  },
+  {
+   "name": "Tiramisu",
+   "aliases": [],
+   "wiki": "Tiramisu",
+   "popularity": 86977
+  },
+  {
+   "name": "Crème brûlée",
+   "aliases": [
+    "creme brulee"
+   ],
+   "wiki": "Crème brûlée",
+   "popularity": 26629
+  },
+  {
+   "name": "Pudding",
+   "aliases": [],
+   "wiki": "Pudding",
+   "popularity": 27678
+  },
+  {
+   "name": "Mochi",
+   "aliases": [],
+   "wiki": "Mochi",
+   "popularity": 43906
+  },
+  {
+   "name": "Shave ice",
+   "aliases": [
+    "shaved ice",
+    "shave ice"
+   ],
+   "wiki": "Hawaiian shave ice",
+   "popularity": 1963
+  },
+  {
+   "name": "Malasada",
+   "aliases": [
+    "malasadas"
+   ],
+   "wiki": "Malassada",
+   "popularity": 6287
+  },
+  {
+   "name": "Haupia",
+   "aliases": [],
+   "wiki": "Haupia",
+   "popularity": 3014
+  },
+  {
+   "name": "Butter mochi",
+   "aliases": [],
+   "wiki": "Butter mochi",
+   "popularity": 2414
+  },
+  {
+   "name": "Cupcake",
+   "aliases": [
+    "cupcakes"
+   ],
+   "wiki": "Cupcake",
+   "popularity": 10554
+  },
+  {
+   "name": "Donut",
+   "aliases": [
+    "doughnut"
+   ],
+   "wiki": "Doughnut",
+   "popularity": 40320
+  },
+  {
+   "name": "Churro",
+   "aliases": [
+    "churros"
+   ],
+   "wiki": "Churro",
+   "popularity": 31022
+  },
+  {
+   "name": "Flan",
+   "aliases": [],
+   "wiki": "Crème caramel",
+   "popularity": 23213
+  },
+  {
+   "name": "Panna cotta",
+   "aliases": [],
+   "wiki": "Panna cotta",
+   "popularity": 35849
+  },
+  {
+   "name": "Sundae",
+   "aliases": [],
+   "wiki": "Sundae",
+   "popularity": 11981
+  },
+  {
+   "name": "Banana split",
+   "aliases": [],
+   "wiki": "Banana split",
+   "popularity": 11698
+  },
+  {
+   "name": "Milkshake",
+   "aliases": [],
+   "wiki": "Milkshake",
+   "popularity": 14778
+  },
+  {
+   "name": "Gelato",
+   "aliases": [],
+   "wiki": "Gelato",
+   "popularity": 27709
+  },
+  {
+   "name": "Frozen yogurt",
+   "aliases": [
+    "froyo"
+   ],
+   "wiki": "Frozen yogurt",
+   "popularity": 102973
+  },
+  {
+   "name": "Macaron",
+   "aliases": [
+    "macarons"
+   ],
+   "wiki": "Macaron",
+   "popularity": 23216
+  },
+  {
+   "name": "Éclair",
+   "aliases": [
+    "eclair",
+    "eclairs"
+   ],
+   "wiki": "Éclair",
+   "popularity": 18475
+  },
+  {
+   "name": "Cannoli",
+   "aliases": [],
+   "wiki": "Cannoli",
+   "popularity": 27779
+  },
+  {
+   "name": "Baklava",
+   "aliases": [],
+   "wiki": "Baklava",
+   "popularity": 75224
+  },
+  {
+   "name": "Mousse",
+   "aliases": [
+    "chocolate mousse"
+   ],
+   "wiki": "Mousse",
+   "popularity": 10385
+  },
+  {
+   "name": "Pavlova",
+   "aliases": [],
+   "wiki": "Pavlova",
+   "popularity": 50121
+  },
+  {
+   "name": "Trifle",
+   "aliases": [],
+   "wiki": "Trifle",
+   "popularity": 20828
+  },
+  {
+   "name": "Cobbler",
+   "aliases": [],
+   "wiki": "Cobbler (food)",
+   "popularity": 17177
+  },
+  {
+   "name": "Crêpe",
+   "aliases": [
+    "crepe",
+    "crepes"
+   ],
+   "wiki": "Crêpe",
+   "popularity": 25619
+  },
+  {
+   "name": "Lava cake",
+   "aliases": [
+    "molten chocolate cake",
+    "chocolate lava cake"
+   ],
+   "wiki": "Molten chocolate cake",
+   "popularity": 7719
+  },
+  {
+   "name": "Carrot cake",
+   "aliases": [],
+   "wiki": "Carrot cake",
+   "popularity": 16219
+  },
+  {
+   "name": "Red velvet cake",
+   "aliases": [
+    "red velvet"
+   ],
+   "wiki": "Red velvet cake",
+   "popularity": 35780
+  },
+  {
+   "name": "Tres leches cake",
+   "aliases": [
+    "tres leches"
+   ],
+   "wiki": "Tres leches cake",
+   "popularity": 70475
+  },
+  {
+   "name": "Key lime pie",
+   "aliases": [],
+   "wiki": "Key lime pie",
+   "popularity": 18072
+  },
+  {
+   "name": "Lemon bar",
+   "aliases": [
+    "lemon bars"
+   ],
+   "wiki": "Lemon bar",
+   "popularity": 2287
+  },
+  {
+   "name": "S'mores",
+   "aliases": [
+    "smores",
+    "smore"
+   ],
+   "wiki": "S'more",
+   "popularity": 25636
+  },
+  {
+   "name": "Popsicle",
+   "aliases": [
+    "ice pop"
+   ],
+   "wiki": "Ice pop",
+   "popularity": 10158
+  },
+  {
+   "name": "Fudge",
+   "aliases": [],
+   "wiki": "Fudge",
+   "popularity": 19545
+  },
+  {
+   "name": "Halo-halo",
+   "aliases": [
+    "halo halo"
+   ],
+   "wiki": "Halo-halo",
+   "popularity": 14359
+  },
+  {
+   "name": "Leche flan",
+   "aliases": [],
+   "wiki": "Crème caramel",
+   "popularity": 23213
+  },
+  {
+   "name": "Chocolate covered strawberries",
+   "aliases": [
+    "chocolate-covered strawberries"
+   ],
+   "wiki": "Chocolate-covered fruit",
+   "popularity": 892
+  },
+  {
+   "name": "Bread pudding",
+   "aliases": [],
+   "wiki": "Bread pudding",
+   "popularity": 21144
+  },
+  {
+   "name": "Strawberry shortcake",
+   "aliases": [],
+   "wiki": "Shortcake",
+   "popularity": 7046
+  },
+  {
+   "name": "Coco puffs",
+   "aliases": [
+    "Liliha coco puff"
+   ],
+   "wiki": "Liliha Bakery",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Dobash cake",
+   "aliases": [
+    "dobash"
+   ],
+   "wiki": "Doberge cake",
+   "popularity": 3205
+  },
+  {
+   "name": "Waffle",
+   "aliases": [],
+   "wiki": "Waffle",
+   "popularity": 24572
+  },
+  {
+   "name": "Funnel cake",
+   "aliases": [],
+   "wiki": "Funnel cake",
+   "popularity": 10429
+  }
+ ]
+}

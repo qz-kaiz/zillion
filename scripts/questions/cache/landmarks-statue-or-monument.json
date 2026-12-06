@@ -1,0 +1,317 @@
+{
+ "id": "landmarks-statue-or-monument",
+ "fetchedAt": "2026-12-06T10:11:03.934Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Statue of Liberty",
+   "aliases": [],
+   "wiki": "Statue of Liberty",
+   "popularity": 247702
+  },
+  {
+   "name": "Christ the Redeemer",
+   "aliases": [],
+   "wiki": "Christ the Redeemer (statue)",
+   "popularity": 120167
+  },
+  {
+   "name": "Mount Rushmore",
+   "aliases": [],
+   "wiki": "Mount Rushmore",
+   "popularity": 166651
+  },
+  {
+   "name": "Lincoln Memorial",
+   "aliases": [],
+   "wiki": "Lincoln Memorial",
+   "popularity": 28940
+  },
+  {
+   "name": "Washington Monument",
+   "aliases": [],
+   "wiki": "Washington Monument",
+   "popularity": 55588
+  },
+  {
+   "name": "Great Sphinx of Giza",
+   "aliases": [
+    "Sphinx",
+    "Great Sphinx"
+   ],
+   "wiki": "Great Sphinx of Giza",
+   "popularity": 62369
+  },
+  {
+   "name": "Moai",
+   "aliases": [
+    "Easter Island heads",
+    "Easter Island statues"
+   ],
+   "wiki": "Moai",
+   "popularity": 80549
+  },
+  {
+   "name": "David",
+   "aliases": [],
+   "wiki": "David (Michelangelo)",
+   "popularity": 119883
+  },
+  {
+   "name": "The Thinker",
+   "aliases": [
+    "Thinker"
+   ],
+   "wiki": "The Thinker",
+   "popularity": 49629
+  },
+  {
+   "name": "Venus de Milo",
+   "aliases": [],
+   "wiki": "Venus de Milo",
+   "popularity": 48863
+  },
+  {
+   "name": "Terracotta Army",
+   "aliases": [
+    "Terracotta Warriors"
+   ],
+   "wiki": "Terracotta Army",
+   "popularity": 143102
+  },
+  {
+   "name": "Great Buddha of Kamakura",
+   "aliases": [
+    "Kamakura Buddha",
+    "Daibutsu"
+   ],
+   "wiki": "Kōtoku-in",
+   "popularity": 9268
+  },
+  {
+   "name": "Leshan Giant Buddha",
+   "aliases": [],
+   "wiki": "Leshan Giant Buddha",
+   "popularity": 18981
+  },
+  {
+   "name": "Spring Temple Buddha",
+   "aliases": [],
+   "wiki": "Spring Temple Buddha",
+   "popularity": 12770
+  },
+  {
+   "name": "Statue of Unity",
+   "aliases": [],
+   "wiki": "Statue of Unity",
+   "popularity": 80933
+  },
+  {
+   "name": "The Motherland Calls",
+   "aliases": [
+    "Motherland Calls"
+   ],
+   "wiki": "The Motherland Calls",
+   "popularity": 46142
+  },
+  {
+   "name": "Little Mermaid statue",
+   "aliases": [
+    "Little Mermaid"
+   ],
+   "wiki": "The Little Mermaid (statue)",
+   "popularity": 12327
+  },
+  {
+   "name": "Manneken Pis",
+   "aliases": [],
+   "wiki": "Manneken Pis",
+   "popularity": 32219
+  },
+  {
+   "name": "Charging Bull",
+   "aliases": [
+    "Wall Street Bull"
+   ],
+   "wiki": "Charging Bull",
+   "popularity": 20686
+  },
+  {
+   "name": "Fearless Girl",
+   "aliases": [],
+   "wiki": "Fearless Girl",
+   "popularity": 13116
+  },
+  {
+   "name": "Angel of the North",
+   "aliases": [],
+   "wiki": "Angel of the North",
+   "popularity": 19319
+  },
+  {
+   "name": "Cloud Gate",
+   "aliases": [
+    "The Bean",
+    "Chicago Bean"
+   ],
+   "wiki": "Cloud Gate",
+   "popularity": 85590
+  },
+  {
+   "name": "Gateway Arch",
+   "aliases": [
+    "St. Louis Arch",
+    "St Louis Arch"
+   ],
+   "wiki": "Gateway Arch",
+   "popularity": 53479
+  },
+  {
+   "name": "Arc de Triomphe",
+   "aliases": [],
+   "wiki": "Arc de Triomphe",
+   "popularity": 81779
+  },
+  {
+   "name": "Brandenburg Gate",
+   "aliases": [],
+   "wiki": "Brandenburg Gate",
+   "popularity": 48684
+  },
+  {
+   "name": "Nelson's Column",
+   "aliases": [],
+   "wiki": "Nelson's Column",
+   "popularity": 19549
+  },
+  {
+   "name": "Taj Mahal",
+   "aliases": [],
+   "wiki": "Taj Mahal",
+   "popularity": 212003
+  },
+  {
+   "name": "Stonehenge",
+   "aliases": [],
+   "wiki": "Stonehenge",
+   "popularity": 172340
+  },
+  {
+   "name": "Great Pyramid of Giza",
+   "aliases": [
+    "pyramids",
+    "Pyramids of Giza"
+   ],
+   "wiki": "Great Pyramid of Giza",
+   "popularity": 153650
+  },
+  {
+   "name": "Colossus of Rhodes",
+   "aliases": [],
+   "wiki": "Colossus of Rhodes",
+   "popularity": 84498
+  },
+  {
+   "name": "Statue of Zeus at Olympia",
+   "aliases": [],
+   "wiki": "Statue of Zeus at Olympia",
+   "popularity": 45144
+  },
+  {
+   "name": "Vietnam Veterans Memorial",
+   "aliases": [
+    "Vietnam Wall"
+   ],
+   "wiki": "Vietnam Veterans Memorial",
+   "popularity": 20231
+  },
+  {
+   "name": "Martin Luther King Jr. Memorial",
+   "aliases": [
+    "MLK Memorial"
+   ],
+   "wiki": "Martin Luther King Jr. Memorial",
+   "popularity": 5655
+  },
+  {
+   "name": "Jefferson Memorial",
+   "aliases": [],
+   "wiki": "Jefferson Memorial",
+   "popularity": 8211
+  },
+  {
+   "name": "Crazy Horse Memorial",
+   "aliases": [],
+   "wiki": "Crazy Horse Memorial",
+   "popularity": 33385
+  },
+  {
+   "name": "USS Arizona Memorial",
+   "aliases": [
+    "Arizona Memorial"
+   ],
+   "wiki": "USS Arizona Memorial",
+   "popularity": 16849
+  },
+  {
+   "name": "King Kamehameha statue",
+   "aliases": [
+    "Kamehameha statue"
+   ],
+   "wiki": "Statues of Kamehameha I",
+   "popularity": 1137
+  },
+  {
+   "name": "Duke Kahanamoku statue",
+   "aliases": [
+    "Duke statue"
+   ],
+   "wiki": "Statue of Duke Kahanamoku",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Rocky statue",
+   "aliases": [
+    "Rocky Steps"
+   ],
+   "wiki": "Rocky Steps",
+   "popularity": 27897
+  },
+  {
+   "name": "Hachikō statue",
+   "aliases": [
+    "Hachiko statue",
+    "Hachiko"
+   ],
+   "wiki": "Hachikō",
+   "popularity": 85325
+  },
+  {
+   "name": "Iwo Jima Memorial",
+   "aliases": [
+    "Marine Corps War Memorial"
+   ],
+   "wiki": "Marine Corps War Memorial",
+   "popularity": 15305
+  },
+  {
+   "name": "Atomium",
+   "aliases": [],
+   "wiki": "Atomium",
+   "popularity": 17545
+  },
+  {
+   "name": "Eiffel Tower",
+   "aliases": [],
+   "wiki": "Eiffel Tower",
+   "popularity": 230644
+  },
+  {
+   "name": "Space Needle",
+   "aliases": [],
+   "wiki": "Space Needle",
+   "popularity": 33885
+  }
+ ]
+}

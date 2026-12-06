@@ -1,0 +1,426 @@
+{
+ "id": "entertainment-character-from-harry-potter",
+ "fetchedAt": "2026-12-06T10:10:10.298Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Harry Potter",
+   "aliases": [
+    "Harry"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Hermione Granger",
+   "aliases": [
+    "Hermione"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Ron Weasley",
+   "aliases": [
+    "Ron"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Albus Dumbledore",
+   "aliases": [
+    "Dumbledore"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Lord Voldemort",
+   "aliases": [
+    "Voldemort",
+    "Tom Riddle"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Severus Snape",
+   "aliases": [
+    "Snape"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Draco Malfoy",
+   "aliases": [
+    "Draco",
+    "Malfoy"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Rubeus Hagrid",
+   "aliases": [
+    "Hagrid"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sirius Black",
+   "aliases": [
+    "Sirius"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Dobby",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Neville Longbottom",
+   "aliases": [
+    "Neville"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Luna Lovegood",
+   "aliases": [
+    "Luna"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Ginny Weasley",
+   "aliases": [
+    "Ginny"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Fred Weasley",
+   "aliases": [
+    "Fred"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "George Weasley",
+   "aliases": [
+    "George"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Minerva McGonagall",
+   "aliases": [
+    "McGonagall"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Bellatrix Lestrange",
+   "aliases": [
+    "Bellatrix"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Remus Lupin",
+   "aliases": [
+    "Lupin"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Cedric Diggory",
+   "aliases": [
+    "Cedric"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Dolores Umbridge",
+   "aliases": [
+    "Umbridge"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Lucius Malfoy",
+   "aliases": [
+    "Lucius"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Hedwig",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Peter Pettigrew",
+   "aliases": [
+    "Wormtail"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Cho Chang",
+   "aliases": [
+    "Cho"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Molly Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Arthur Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Percy Weasley",
+   "aliases": [
+    "Percy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Bill Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Charlie Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "James Potter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Lily Potter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Argus Filch",
+   "aliases": [
+    "Filch"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nymphadora Tonks",
+   "aliases": [
+    "Tonks"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Alastor Moody",
+   "aliases": [
+    "Mad-Eye Moody",
+    "Moody"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Gilderoy Lockhart",
+   "aliases": [
+    "Lockhart"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Kreacher",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fawkes",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Crookshanks",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Scabbers",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dudley Dursley",
+   "aliases": [
+    "Dudley"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Vernon Dursley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Petunia Dursley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Viktor Krum",
+   "aliases": [
+    "Krum"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fleur Delacour",
+   "aliases": [
+    "Fleur"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Moaning Myrtle",
+   "aliases": [
+    "Myrtle"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nearly Headless Nick",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Peeves",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Quirinus Quirrell",
+   "aliases": [
+    "Quirrell"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Horace Slughorn",
+   "aliases": [
+    "Slughorn"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Gellert Grindelwald",
+   "aliases": [
+    "Grindelwald"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Newt Scamander",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Kingsley Shacklebolt",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Aragog",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Buckbeak",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Grawp",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Seamus Finnigan",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dean Thomas",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Oliver Wood",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

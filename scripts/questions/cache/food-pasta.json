@@ -1,0 +1,293 @@
+{
+ "id": "food-pasta",
+ "fetchedAt": "2026-12-06T10:09:33.344Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Spaghetti",
+   "aliases": [],
+   "wiki": "Spaghetti",
+   "popularity": 25731
+  },
+  {
+   "name": "Penne",
+   "aliases": [],
+   "wiki": "Penne",
+   "popularity": 8453
+  },
+  {
+   "name": "Macaroni",
+   "aliases": [
+    "elbow macaroni",
+    "mac"
+   ],
+   "wiki": "Macaroni",
+   "popularity": 18919
+  },
+  {
+   "name": "Fettuccine",
+   "aliases": [
+    "fettucine",
+    "fettuccini"
+   ],
+   "wiki": "Fettuccine",
+   "popularity": 12445
+  },
+  {
+   "name": "Linguine",
+   "aliases": [
+    "linguini"
+   ],
+   "wiki": "Linguine",
+   "popularity": 10706
+  },
+  {
+   "name": "Lasagna",
+   "aliases": [
+    "lasagne"
+   ],
+   "wiki": "Lasagna",
+   "popularity": 35399
+  },
+  {
+   "name": "Ravioli",
+   "aliases": [],
+   "wiki": "Ravioli",
+   "popularity": 13376
+  },
+  {
+   "name": "Rigatoni",
+   "aliases": [],
+   "wiki": "Rigatoni",
+   "popularity": 10987
+  },
+  {
+   "name": "Farfalle",
+   "aliases": [
+    "bow tie",
+    "bowtie",
+    "bow ties"
+   ],
+   "wiki": "Farfalle",
+   "popularity": 6213
+  },
+  {
+   "name": "Fusilli",
+   "aliases": [
+    "rotini",
+    "spirals"
+   ],
+   "wiki": "Fusilli",
+   "popularity": 8760
+  },
+  {
+   "name": "Tortellini",
+   "aliases": [],
+   "wiki": "Tortellini",
+   "popularity": 12625
+  },
+  {
+   "name": "Rotini",
+   "aliases": [],
+   "wiki": "Fusilli",
+   "popularity": 8760
+  },
+  {
+   "name": "Orzo",
+   "aliases": [],
+   "wiki": "Orzo",
+   "popularity": 26995
+  },
+  {
+   "name": "Gnocchi",
+   "aliases": [],
+   "wiki": "Gnocchi",
+   "popularity": 44425
+  },
+  {
+   "name": "Angel hair",
+   "aliases": [
+    "capellini"
+   ],
+   "wiki": "Capellini",
+   "popularity": 7105
+  },
+  {
+   "name": "Ziti",
+   "aliases": [],
+   "wiki": "Ziti",
+   "popularity": 10715
+  },
+  {
+   "name": "Orecchiette",
+   "aliases": [],
+   "wiki": "Orecchiette",
+   "popularity": 19318
+  },
+  {
+   "name": "Pappardelle",
+   "aliases": [],
+   "wiki": "Pappardelle",
+   "popularity": 9543
+  },
+  {
+   "name": "Tagliatelle",
+   "aliases": [],
+   "wiki": "Tagliatelle",
+   "popularity": 13506
+  },
+  {
+   "name": "Bucatini",
+   "aliases": [],
+   "wiki": "Bucatini",
+   "popularity": 14730
+  },
+  {
+   "name": "Conchiglie",
+   "aliases": [
+    "shells",
+    "pasta shells",
+    "shell pasta"
+   ],
+   "wiki": "Conchiglie",
+   "popularity": 5207
+  },
+  {
+   "name": "Manicotti",
+   "aliases": [],
+   "wiki": "Manicotti",
+   "popularity": 15842
+  },
+  {
+   "name": "Cannelloni",
+   "aliases": [],
+   "wiki": "Cannelloni",
+   "popularity": 8137
+  },
+  {
+   "name": "Vermicelli",
+   "aliases": [],
+   "wiki": "Vermicelli",
+   "popularity": 25438
+  },
+  {
+   "name": "Ditalini",
+   "aliases": [],
+   "wiki": "Ditalini",
+   "popularity": 3392
+  },
+  {
+   "name": "Cavatappi",
+   "aliases": [],
+   "wiki": "Cavatappi",
+   "popularity": 12446
+  },
+  {
+   "name": "Gemelli",
+   "aliases": [],
+   "wiki": "Gemelli (pasta)",
+   "popularity": 2645
+  },
+  {
+   "name": "Radiatori",
+   "aliases": [],
+   "wiki": "Radiatori",
+   "popularity": 5645
+  },
+  {
+   "name": "Rotelle",
+   "aliases": [
+    "wagon wheels",
+    "ruote"
+   ],
+   "wiki": "Rotelle",
+   "popularity": 3595
+  },
+  {
+   "name": "Campanelle",
+   "aliases": [],
+   "wiki": "Campanelle",
+   "popularity": 3701
+  },
+  {
+   "name": "Tortelloni",
+   "aliases": [],
+   "wiki": "Tortelloni",
+   "popularity": 3190
+  },
+  {
+   "name": "Paccheri",
+   "aliases": [],
+   "wiki": "Paccheri",
+   "popularity": 6391
+  },
+  {
+   "name": "Mafaldine",
+   "aliases": [],
+   "wiki": "Mafaldine",
+   "popularity": 7395
+  },
+  {
+   "name": "Stelline",
+   "aliases": [
+    "stars"
+   ],
+   "wiki": "Stelline",
+   "popularity": 1020
+  },
+  {
+   "name": "Agnolotti",
+   "aliases": [],
+   "wiki": "Agnolotti",
+   "popularity": 8473
+  },
+  {
+   "name": "Cavatelli",
+   "aliases": [],
+   "wiki": "Cavatelli",
+   "popularity": 4927
+  },
+  {
+   "name": "Strozzapreti",
+   "aliases": [],
+   "wiki": "Strozzapreti",
+   "popularity": 4406
+  },
+  {
+   "name": "Ramen",
+   "aliases": [],
+   "wiki": "Ramen",
+   "popularity": 65958
+  },
+  {
+   "name": "Udon",
+   "aliases": [],
+   "wiki": "Udon",
+   "popularity": 26212
+  },
+  {
+   "name": "Soba",
+   "aliases": [],
+   "wiki": "Soba",
+   "popularity": 19606
+  },
+  {
+   "name": "Saimin",
+   "aliases": [],
+   "wiki": "Saimin",
+   "popularity": 4687
+  },
+  {
+   "name": "Lo mein",
+   "aliases": [],
+   "wiki": "Lo mein",
+   "popularity": 16701
+  },
+  {
+   "name": "Egg noodles",
+   "aliases": [],
+   "wiki": "Noodles",
+   "popularity": 15840
+  }
+ ]
+}

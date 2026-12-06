@@ -1,0 +1,311 @@
+{
+ "id": "landmarks-oahu",
+ "fetchedAt": "2026-12-06T10:10:54.188Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Diamond Head",
+   "aliases": [
+    "Le'ahi",
+    "Leahi"
+   ],
+   "wiki": "Diamond Head, Hawaii",
+   "popularity": 10568
+  },
+  {
+   "name": "Pearl Harbor",
+   "aliases": [
+    "Pearl Harbor National Memorial"
+   ],
+   "wiki": "Pearl Harbor",
+   "popularity": 43858
+  },
+  {
+   "name": "USS Arizona Memorial",
+   "aliases": [
+    "Arizona Memorial"
+   ],
+   "wiki": "USS Arizona Memorial",
+   "popularity": 16849
+  },
+  {
+   "name": "ʻIolani Palace",
+   "aliases": [
+    "Iolani Palace"
+   ],
+   "wiki": "ʻIolani Palace",
+   "popularity": 8084
+  },
+  {
+   "name": "Hanauma Bay",
+   "aliases": [],
+   "wiki": "Hanauma Bay",
+   "popularity": 2613
+  },
+  {
+   "name": "Waikīkī",
+   "aliases": [
+    "Waikiki",
+    "Waikiki Beach"
+   ],
+   "wiki": "Waikīkī",
+   "popularity": 10478
+  },
+  {
+   "name": "Duke Kahanamoku statue",
+   "aliases": [
+    "Duke statue"
+   ],
+   "wiki": "Statue of Duke Kahanamoku",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Aloha Tower",
+   "aliases": [],
+   "wiki": "Aloha Tower",
+   "popularity": 1944
+  },
+  {
+   "name": "King Kamehameha statue",
+   "aliases": [
+    "Kamehameha statue"
+   ],
+   "wiki": "Statues of Kamehameha I",
+   "popularity": 1137
+  },
+  {
+   "name": "Nuʻuanu Pali Lookout",
+   "aliases": [
+    "Pali Lookout",
+    "Pali"
+   ],
+   "wiki": "Nuʻuanu Pali",
+   "popularity": 1500
+  },
+  {
+   "name": "Koko Head",
+   "aliases": [
+    "Koko Crater",
+    "Koko Head stairs"
+   ],
+   "wiki": "Koko Head",
+   "popularity": 2789
+  },
+  {
+   "name": "Makapuʻu Point",
+   "aliases": [
+    "Makapuu Lighthouse",
+    "Makapuu"
+   ],
+   "wiki": "Makapuʻu Point",
+   "popularity": 199
+  },
+  {
+   "name": "Byodo-In Temple",
+   "aliases": [
+    "Byodo-In",
+    "Byodo In"
+   ],
+   "wiki": "Byodo-In",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Polynesian Cultural Center",
+   "aliases": [
+    "PCC"
+   ],
+   "wiki": "Polynesian Cultural Center",
+   "popularity": 2477
+  },
+  {
+   "name": "Dole Plantation",
+   "aliases": [],
+   "wiki": "Dole plc",
+   "popularity": 12906
+  },
+  {
+   "name": "Kualoa Ranch",
+   "aliases": [],
+   "wiki": "Kualoa Ranch",
+   "popularity": 3420
+  },
+  {
+   "name": "Waimea Valley",
+   "aliases": [],
+   "wiki": "Waimea Valley",
+   "popularity": 448
+  },
+  {
+   "name": "Waimea Bay",
+   "aliases": [],
+   "wiki": "Waimea Bay",
+   "popularity": 2123
+  },
+  {
+   "name": "Banzai Pipeline",
+   "aliases": [
+    "Pipeline",
+    "Pipe"
+   ],
+   "wiki": "Banzai Pipeline",
+   "popularity": 6108
+  },
+  {
+   "name": "Sunset Beach",
+   "aliases": [],
+   "wiki": "Pūpūkea, Hawaii",
+   "popularity": 491
+  },
+  {
+   "name": "Haleʻiwa",
+   "aliases": [
+    "Haleiwa"
+   ],
+   "wiki": "Haleʻiwa, Hawaii",
+   "popularity": 1654
+  },
+  {
+   "name": "Lanikai Beach",
+   "aliases": [
+    "Lanikai"
+   ],
+   "wiki": "Lanikai Beach",
+   "popularity": 1540
+  },
+  {
+   "name": "Kailua Beach",
+   "aliases": [],
+   "wiki": "Kailua, Hawaii",
+   "popularity": 7392
+  },
+  {
+   "name": "Ala Moana Center",
+   "aliases": [
+    "Ala Moana",
+    "Ala Moana mall"
+   ],
+   "wiki": "Ala Moana Center",
+   "popularity": 2975
+  },
+  {
+   "name": "Bishop Museum",
+   "aliases": [],
+   "wiki": "Bishop Museum",
+   "popularity": 2261
+  },
+  {
+   "name": "Honolulu Zoo",
+   "aliases": [],
+   "wiki": "Honolulu Zoo",
+   "popularity": 961
+  },
+  {
+   "name": "Punchbowl",
+   "aliases": [
+    "National Memorial Cemetery of the Pacific"
+   ],
+   "wiki": "National Memorial Cemetery of the Pacific",
+   "popularity": 5042
+  },
+  {
+   "name": "Chinatown",
+   "aliases": [],
+   "wiki": "Chinatown, Honolulu",
+   "popularity": 1372
+  },
+  {
+   "name": "Hawaii State Capitol",
+   "aliases": [
+    "State Capitol"
+   ],
+   "wiki": "Hawaii State Capitol",
+   "popularity": 3650
+  },
+  {
+   "name": "Kaʻena Point",
+   "aliases": [
+    "Kaena Point"
+   ],
+   "wiki": "Kaʻena Point, Oʻahu",
+   "popularity": 464
+  },
+  {
+   "name": "Mānoa Falls",
+   "aliases": [
+    "Manoa Falls"
+   ],
+   "wiki": "Mānoa Falls",
+   "popularity": 1200
+  },
+  {
+   "name": "Chinaman's Hat",
+   "aliases": [
+    "Mokoliʻi",
+    "Mokolii"
+   ],
+   "wiki": "Mokoliʻi",
+   "popularity": 1746
+  },
+  {
+   "name": "Halona Blowhole",
+   "aliases": [
+    "blowhole"
+   ],
+   "wiki": "Hālona Blowhole",
+   "popularity": 807
+  },
+  {
+   "name": "Sea Life Park",
+   "aliases": [],
+   "wiki": "Sea Life Park Hawaii",
+   "popularity": 777
+  },
+  {
+   "name": "Ko Olina",
+   "aliases": [],
+   "wiki": "Ko Olina Resort",
+   "popularity": 2376
+  },
+  {
+   "name": "Shangri La",
+   "aliases": [],
+   "wiki": "Shangri La (Doris Duke)",
+   "popularity": 1969
+  },
+  {
+   "name": "Battleship Missouri",
+   "aliases": [
+    "USS Missouri",
+    "Mighty Mo"
+   ],
+   "wiki": "USS Missouri (BB-63)",
+   "popularity": 60276
+  },
+  {
+   "name": "Kapiʻolani Park",
+   "aliases": [
+    "Kapiolani Park"
+   ],
+   "wiki": "Kapiʻolani Park",
+   "popularity": 292
+  },
+  {
+   "name": "Magic Island",
+   "aliases": [],
+   "wiki": "Magic Island",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tantalus",
+   "aliases": [
+    "Puʻu ʻŌhiʻa"
+   ],
+   "wiki": "Puʻu ʻŌhiʻa",
+   "popularity": null,
+   "flag": "missing-page"
+  }
+ ]
+}

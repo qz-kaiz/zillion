@@ -1,0 +1,307 @@
+{
+ "id": "food-breakfast-cereal",
+ "fetchedAt": "2026-12-06T10:09:29.728Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Cheerios",
+   "aliases": [],
+   "wiki": "Cheerios",
+   "popularity": 9554
+  },
+  {
+   "name": "Frosted Flakes",
+   "aliases": [],
+   "wiki": "Frosted Flakes",
+   "popularity": 7139
+  },
+  {
+   "name": "Froot Loops",
+   "aliases": [
+    "Fruit Loops"
+   ],
+   "wiki": "Froot Loops",
+   "popularity": 9350
+  },
+  {
+   "name": "Lucky Charms",
+   "aliases": [],
+   "wiki": "Lucky Charms",
+   "popularity": 10695
+  },
+  {
+   "name": "Cinnamon Toast Crunch",
+   "aliases": [
+    "CTC"
+   ],
+   "wiki": "Cinnamon Toast Crunch",
+   "popularity": 6451
+  },
+  {
+   "name": "Cap'n Crunch",
+   "aliases": [
+    "Captain Crunch",
+    "Capn Crunch"
+   ],
+   "wiki": "Cap'n Crunch",
+   "popularity": 11604
+  },
+  {
+   "name": "Corn Flakes",
+   "aliases": [
+    "cornflakes"
+   ],
+   "wiki": "Corn flakes",
+   "popularity": 20630
+  },
+  {
+   "name": "Rice Krispies",
+   "aliases": [],
+   "wiki": "Rice Krispies",
+   "popularity": 13067
+  },
+  {
+   "name": "Cocoa Puffs",
+   "aliases": [],
+   "wiki": "Cocoa Puffs",
+   "popularity": 5934
+  },
+  {
+   "name": "Apple Jacks",
+   "aliases": [],
+   "wiki": "Apple Jacks",
+   "popularity": 4959
+  },
+  {
+   "name": "Honey Nut Cheerios",
+   "aliases": [],
+   "wiki": "Honey Nut Cheerios",
+   "popularity": 4284
+  },
+  {
+   "name": "Raisin Bran",
+   "aliases": [],
+   "wiki": "Raisin bran",
+   "popularity": 3361
+  },
+  {
+   "name": "Special K",
+   "aliases": [],
+   "wiki": "Special K",
+   "popularity": 4260
+  },
+  {
+   "name": "Fruity Pebbles",
+   "aliases": [
+    "Pebbles"
+   ],
+   "wiki": "Pebbles (cereal)",
+   "popularity": 5538
+  },
+  {
+   "name": "Cocoa Pebbles",
+   "aliases": [],
+   "wiki": "Pebbles (cereal)",
+   "popularity": 5538
+  },
+  {
+   "name": "Trix",
+   "aliases": [],
+   "wiki": "Trix (cereal)",
+   "popularity": 5988
+  },
+  {
+   "name": "Reese's Puffs",
+   "aliases": [
+    "Reeses Puffs"
+   ],
+   "wiki": "Reese's Puffs",
+   "popularity": 3033
+  },
+  {
+   "name": "Honey Bunches of Oats",
+   "aliases": [],
+   "wiki": "Honey Bunches of Oats",
+   "popularity": 1845
+  },
+  {
+   "name": "Golden Grahams",
+   "aliases": [],
+   "wiki": "Golden Grahams",
+   "popularity": 2727
+  },
+  {
+   "name": "Cookie Crisp",
+   "aliases": [],
+   "wiki": "Cookie Crisp",
+   "popularity": 5031
+  },
+  {
+   "name": "Frosted Mini-Wheats",
+   "aliases": [
+    "Mini Wheats",
+    "Mini-Wheats"
+   ],
+   "wiki": "Frosted Mini-Wheats",
+   "popularity": 3418
+  },
+  {
+   "name": "Kix",
+   "aliases": [],
+   "wiki": "Kix (cereal)",
+   "popularity": 3933
+  },
+  {
+   "name": "Chex",
+   "aliases": [],
+   "wiki": "Chex",
+   "popularity": 4115
+  },
+  {
+   "name": "Corn Pops",
+   "aliases": [],
+   "wiki": "Corn Pops",
+   "popularity": 4295
+  },
+  {
+   "name": "Cocoa Krispies",
+   "aliases": [],
+   "wiki": "Cocoa Krispies",
+   "popularity": 4823
+  },
+  {
+   "name": "Count Chocula",
+   "aliases": [],
+   "wiki": "Monster cereals",
+   "popularity": 19435
+  },
+  {
+   "name": "Honey Smacks",
+   "aliases": [
+    "Smacks"
+   ],
+   "wiki": "Honey Smacks",
+   "popularity": 8421
+  },
+  {
+   "name": "Life",
+   "aliases": [],
+   "wiki": "Life (cereal)",
+   "popularity": 2820
+  },
+  {
+   "name": "Wheaties",
+   "aliases": [],
+   "wiki": "Wheaties",
+   "popularity": 4939
+  },
+  {
+   "name": "Grape-Nuts",
+   "aliases": [
+    "Grape Nuts"
+   ],
+   "wiki": "Grape-Nuts",
+   "popularity": 31245
+  },
+  {
+   "name": "Shredded Wheat",
+   "aliases": [],
+   "wiki": "Shredded wheat",
+   "popularity": 6494
+  },
+  {
+   "name": "Cracklin' Oat Bran",
+   "aliases": [],
+   "wiki": "Cracklin' Oat Bran",
+   "popularity": 1367
+  },
+  {
+   "name": "Golden Crisp",
+   "aliases": [],
+   "wiki": "Golden Crisp",
+   "popularity": 4267
+  },
+  {
+   "name": "Crunch Berries",
+   "aliases": [
+    "Cap'n Crunch's Crunch Berries"
+   ],
+   "wiki": "Cap'n Crunch",
+   "popularity": 11604
+  },
+  {
+   "name": "Krave",
+   "aliases": [],
+   "wiki": "Krave (cereal)",
+   "popularity": 1991
+  },
+  {
+   "name": "Corn Chex",
+   "aliases": [],
+   "wiki": "Chex",
+   "popularity": 4115
+  },
+  {
+   "name": "Rice Chex",
+   "aliases": [],
+   "wiki": "Chex",
+   "popularity": 4115
+  },
+  {
+   "name": "Kashi",
+   "aliases": [],
+   "wiki": "Kashi (company)",
+   "popularity": 2732
+  },
+  {
+   "name": "Granola",
+   "aliases": [],
+   "wiki": "Granola",
+   "popularity": 16245
+  },
+  {
+   "name": "Muesli",
+   "aliases": [],
+   "wiki": "Muesli",
+   "popularity": 34819
+  },
+  {
+   "name": "Weetabix",
+   "aliases": [],
+   "wiki": "Weetabix",
+   "popularity": 18992
+  },
+  {
+   "name": "Coco Pops",
+   "aliases": [],
+   "wiki": "Cocoa Krispies",
+   "popularity": 4823
+  },
+  {
+   "name": "Oreo O's",
+   "aliases": [
+    "Oreo Os"
+   ],
+   "wiki": "Oreo O's",
+   "popularity": 2747
+  },
+  {
+   "name": "Honeycomb",
+   "aliases": [],
+   "wiki": "Honeycomb (cereal)",
+   "popularity": 2680
+  },
+  {
+   "name": "French Toast Crunch",
+   "aliases": [],
+   "wiki": "French Toast Crunch",
+   "popularity": 1972
+  },
+  {
+   "name": "Waffle Crisp",
+   "aliases": [],
+   "wiki": "Waffle Crisp",
+   "popularity": 1223
+  }
+ ]
+}

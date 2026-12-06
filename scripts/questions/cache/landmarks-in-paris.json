@@ -1,0 +1,223 @@
+{
+ "id": "landmarks-in-paris",
+ "fetchedAt": "2026-12-06T10:10:56.639Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Eiffel Tower",
+   "aliases": [],
+   "wiki": "Eiffel Tower",
+   "popularity": 230644
+  },
+  {
+   "name": "Louvre",
+   "aliases": [
+    "the Louvre",
+    "Louvre Museum"
+   ],
+   "wiki": "Louvre",
+   "popularity": 71459
+  },
+  {
+   "name": "Arc de Triomphe",
+   "aliases": [],
+   "wiki": "Arc de Triomphe",
+   "popularity": 81779
+  },
+  {
+   "name": "Notre-Dame de Paris",
+   "aliases": [
+    "Notre Dame",
+    "Notre-Dame Cathedral"
+   ],
+   "wiki": "Notre-Dame de Paris",
+   "popularity": 91921
+  },
+  {
+   "name": "Sacré-Cœur",
+   "aliases": [
+    "Sacre Coeur"
+   ],
+   "wiki": "Sacré-Cœur, Paris",
+   "popularity": 37152
+  },
+  {
+   "name": "Champs-Élysées",
+   "aliases": [
+    "Champs Elysees"
+   ],
+   "wiki": "Champs-Élysées",
+   "popularity": 40328
+  },
+  {
+   "name": "Musée d'Orsay",
+   "aliases": [
+    "Musee d'Orsay",
+    "Orsay"
+   ],
+   "wiki": "Musée d'Orsay",
+   "popularity": 24784
+  },
+  {
+   "name": "Palace of Versailles",
+   "aliases": [
+    "Versailles"
+   ],
+   "wiki": "Palace of Versailles",
+   "popularity": 95561
+  },
+  {
+   "name": "Seine",
+   "aliases": [
+    "Seine River",
+    "the Seine"
+   ],
+   "wiki": "Seine",
+   "popularity": 28557
+  },
+  {
+   "name": "Montmartre",
+   "aliases": [],
+   "wiki": "Montmartre",
+   "popularity": 28031
+  },
+  {
+   "name": "Moulin Rouge",
+   "aliases": [],
+   "wiki": "Moulin Rouge",
+   "popularity": 45057
+  },
+  {
+   "name": "Panthéon",
+   "aliases": [
+    "Pantheon"
+   ],
+   "wiki": "Panthéon",
+   "popularity": 38467
+  },
+  {
+   "name": "Les Invalides",
+   "aliases": [
+    "Invalides"
+   ],
+   "wiki": "Les Invalides",
+   "popularity": 39221
+  },
+  {
+   "name": "Place de la Concorde",
+   "aliases": [],
+   "wiki": "Place de la Concorde",
+   "popularity": 27648
+  },
+  {
+   "name": "Luxembourg Gardens",
+   "aliases": [
+    "Jardin du Luxembourg"
+   ],
+   "wiki": "Jardin du Luxembourg",
+   "popularity": 11455
+  },
+  {
+   "name": "Tuileries Garden",
+   "aliases": [
+    "Tuileries"
+   ],
+   "wiki": "Tuileries Garden",
+   "popularity": 8516
+  },
+  {
+   "name": "Centre Pompidou",
+   "aliases": [
+    "Pompidou Centre",
+    "Pompidou"
+   ],
+   "wiki": "Centre Pompidou",
+   "popularity": 15587
+  },
+  {
+   "name": "Sainte-Chapelle",
+   "aliases": [
+    "Sainte Chapelle"
+   ],
+   "wiki": "Sainte-Chapelle",
+   "popularity": 24823
+  },
+  {
+   "name": "Catacombs of Paris",
+   "aliases": [
+    "Catacombs"
+   ],
+   "wiki": "Catacombs of Paris",
+   "popularity": 94504
+  },
+  {
+   "name": "Pont Neuf",
+   "aliases": [],
+   "wiki": "Pont Neuf",
+   "popularity": 7692
+  },
+  {
+   "name": "Pont Alexandre III",
+   "aliases": [],
+   "wiki": "Pont Alexandre III",
+   "popularity": 6209
+  },
+  {
+   "name": "Disneyland Paris",
+   "aliases": [],
+   "wiki": "Disneyland Paris",
+   "popularity": 27329
+  },
+  {
+   "name": "Opéra Garnier",
+   "aliases": [
+    "Palais Garnier",
+    "Paris Opera"
+   ],
+   "wiki": "Palais Garnier",
+   "popularity": 25490
+  },
+  {
+   "name": "Père Lachaise Cemetery",
+   "aliases": [
+    "Pere Lachaise"
+   ],
+   "wiki": "Père Lachaise Cemetery",
+   "popularity": 35202
+  },
+  {
+   "name": "Latin Quarter",
+   "aliases": [],
+   "wiki": "Latin Quarter, Paris",
+   "popularity": 5438
+  },
+  {
+   "name": "La Défense",
+   "aliases": [
+    "La Defense"
+   ],
+   "wiki": "La Défense",
+   "popularity": 20275
+  },
+  {
+   "name": "Galeries Lafayette",
+   "aliases": [],
+   "wiki": "Galeries Lafayette",
+   "popularity": 9588
+  },
+  {
+   "name": "Love Lock Bridge",
+   "aliases": [
+    "Pont des Arts"
+   ],
+   "wiki": "Pont des Arts",
+   "popularity": 4089
+  },
+  {
+   "name": "Shakespeare and Company",
+   "aliases": [],
+   "wiki": "Shakespeare and Company (bookstore)",
+   "popularity": 5603
+  }
+ ]
+}

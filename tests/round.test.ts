@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { questionBank } from '../src/content';
+import { GENRES } from '../src/core/genre';
+import type { Question } from '../src/core/model';
 import {
   createRound,
   currentQuestionId,
@@ -22,6 +24,26 @@ describe('pickQuestions', () => {
     expect(pickQuestions(questionBank.questions, '2026-12-06')).toEqual(a);
     expect(pickQuestions(questionBank.questions, '2026-12-07')).not.toEqual(a);
   });
+  it('deals one question from each genre when every genre has one', () => {
+    const bank: Question[] = GENRES.flatMap((g) =>
+      [1, 2, 3].map((n) => ({ id: `${g.id}-${n}`, prompt: 'p', tags: [`genre:${g.id}`], timeLimitSec: 25, validAnswers: [] })),
+    );
+    for (const seed of ['a', 'b', 'c', 'd']) {
+      const genres = pickQuestions(bank, seed).map((id) => id.replace(/-\d$/, ''));
+      expect(new Set(genres).size).toBe(7);
+    }
+  });
+
+  it('fills from other genres when one is missing', () => {
+    const bank: Question[] = ['food', 'world'].flatMap((g) =>
+      [1, 2, 3, 4].map((n) => ({ id: `${g}-${n}`, prompt: 'p', tags: [`genre:${g}`], timeLimitSec: 25, validAnswers: [] })),
+    );
+    const ids = pickQuestions(bank, 'x');
+    expect(ids).toHaveLength(7);
+    expect(ids.some((id) => id.startsWith('food'))).toBe(true);
+    expect(ids.some((id) => id.startsWith('world'))).toBe(true);
+  });
+
   it('fails when the bank is too small', () => {
     expect(() => pickQuestions(questionBank.questions.slice(0, 3), 1)).toThrow(RoundError);
   });

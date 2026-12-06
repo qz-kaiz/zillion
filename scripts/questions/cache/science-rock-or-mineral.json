@@ -1,0 +1,328 @@
+{
+ "id": "science-rock-or-mineral",
+ "fetchedAt": "2026-12-06T10:11:38.397Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Granite",
+   "aliases": [],
+   "wiki": "Granite",
+   "popularity": 38749
+  },
+  {
+   "name": "Basalt",
+   "aliases": [],
+   "wiki": "Basalt",
+   "popularity": 37456
+  },
+  {
+   "name": "Marble",
+   "aliases": [],
+   "wiki": "Marble",
+   "popularity": 28214
+  },
+  {
+   "name": "Limestone",
+   "aliases": [],
+   "wiki": "Limestone",
+   "popularity": 51802
+  },
+  {
+   "name": "Sandstone",
+   "aliases": [],
+   "wiki": "Sandstone",
+   "popularity": 21312
+  },
+  {
+   "name": "Obsidian",
+   "aliases": [],
+   "wiki": "Obsidian",
+   "popularity": 65449
+  },
+  {
+   "name": "Pumice",
+   "aliases": [],
+   "wiki": "Pumice",
+   "popularity": 20187
+  },
+  {
+   "name": "Slate",
+   "aliases": [],
+   "wiki": "Slate",
+   "popularity": 17585
+  },
+  {
+   "name": "Shale",
+   "aliases": [],
+   "wiki": "Shale",
+   "popularity": 16727
+  },
+  {
+   "name": "Quartz",
+   "aliases": [],
+   "wiki": "Quartz",
+   "popularity": 52608
+  },
+  {
+   "name": "Diamond",
+   "aliases": [],
+   "wiki": "Diamond",
+   "popularity": 66302
+  },
+  {
+   "name": "Gold",
+   "aliases": [],
+   "wiki": "Gold",
+   "popularity": 118526
+  },
+  {
+   "name": "Silver",
+   "aliases": [],
+   "wiki": "Silver",
+   "popularity": 79371
+  },
+  {
+   "name": "Copper",
+   "aliases": [],
+   "wiki": "Copper",
+   "popularity": 82122
+  },
+  {
+   "name": "Iron",
+   "aliases": [],
+   "wiki": "Iron",
+   "popularity": 75386
+  },
+  {
+   "name": "Coal",
+   "aliases": [],
+   "wiki": "Coal",
+   "popularity": 42039
+  },
+  {
+   "name": "Graphite",
+   "aliases": [],
+   "wiki": "Graphite",
+   "popularity": 32989
+  },
+  {
+   "name": "Talc",
+   "aliases": [],
+   "wiki": "Talc",
+   "popularity": 20472
+  },
+  {
+   "name": "Gypsum",
+   "aliases": [],
+   "wiki": "Gypsum",
+   "popularity": 45532
+  },
+  {
+   "name": "Calcite",
+   "aliases": [],
+   "wiki": "Calcite",
+   "popularity": 22330
+  },
+  {
+   "name": "Feldspar",
+   "aliases": [],
+   "wiki": "Feldspar",
+   "popularity": 26033
+  },
+  {
+   "name": "Mica",
+   "aliases": [],
+   "wiki": "Mica",
+   "popularity": 33105
+  },
+  {
+   "name": "Fluorite",
+   "aliases": [],
+   "wiki": "Fluorite",
+   "popularity": 17584
+  },
+  {
+   "name": "Topaz",
+   "aliases": [],
+   "wiki": "Topaz",
+   "popularity": 24833
+  },
+  {
+   "name": "Corundum",
+   "aliases": [],
+   "wiki": "Corundum",
+   "popularity": 26683
+  },
+  {
+   "name": "Ruby",
+   "aliases": [],
+   "wiki": "Ruby",
+   "popularity": 35502
+  },
+  {
+   "name": "Sapphire",
+   "aliases": [],
+   "wiki": "Sapphire",
+   "popularity": 55385
+  },
+  {
+   "name": "Emerald",
+   "aliases": [],
+   "wiki": "Emerald",
+   "popularity": 38076
+  },
+  {
+   "name": "Amethyst",
+   "aliases": [],
+   "wiki": "Amethyst",
+   "popularity": 58893
+  },
+  {
+   "name": "Jade",
+   "aliases": [],
+   "wiki": "Jade",
+   "popularity": 41565
+  },
+  {
+   "name": "Opal",
+   "aliases": [],
+   "wiki": "Opal",
+   "popularity": 38241
+  },
+  {
+   "name": "Garnet",
+   "aliases": [],
+   "wiki": "Garnet",
+   "popularity": 34545
+  },
+  {
+   "name": "Turquoise",
+   "aliases": [],
+   "wiki": "Turquoise",
+   "popularity": 30255
+  },
+  {
+   "name": "Pyrite",
+   "aliases": [
+    "fool's gold"
+   ],
+   "wiki": "Pyrite",
+   "popularity": 39800
+  },
+  {
+   "name": "Hematite",
+   "aliases": [],
+   "wiki": "Hematite",
+   "popularity": 25709
+  },
+  {
+   "name": "Magnetite",
+   "aliases": [],
+   "wiki": "Magnetite",
+   "popularity": 19445
+  },
+  {
+   "name": "Halite",
+   "aliases": [
+    "rock salt",
+    "salt"
+   ],
+   "wiki": "Halite",
+   "popularity": 16224
+  },
+  {
+   "name": "Gneiss",
+   "aliases": [],
+   "wiki": "Gneiss",
+   "popularity": 15982
+  },
+  {
+   "name": "Schist",
+   "aliases": [],
+   "wiki": "Schist",
+   "popularity": 13267
+  },
+  {
+   "name": "Chalk",
+   "aliases": [],
+   "wiki": "Chalk",
+   "popularity": 20307
+  },
+  {
+   "name": "Flint",
+   "aliases": [],
+   "wiki": "Flint",
+   "popularity": 24690
+  },
+  {
+   "name": "Jasper",
+   "aliases": [],
+   "wiki": "Jasper",
+   "popularity": 25836
+  },
+  {
+   "name": "Onyx",
+   "aliases": [],
+   "wiki": "Onyx",
+   "popularity": 28605
+  },
+  {
+   "name": "Agate",
+   "aliases": [],
+   "wiki": "Agate",
+   "popularity": 27933
+  },
+  {
+   "name": "Malachite",
+   "aliases": [],
+   "wiki": "Malachite",
+   "popularity": 25033
+  },
+  {
+   "name": "Lapis lazuli",
+   "aliases": [],
+   "wiki": "Lapis lazuli",
+   "popularity": 67769
+  },
+  {
+   "name": "Olivine",
+   "aliases": [
+    "peridot"
+   ],
+   "wiki": "Olivine",
+   "popularity": 19878
+  },
+  {
+   "name": "Tourmaline",
+   "aliases": [],
+   "wiki": "Tourmaline",
+   "popularity": 26095
+  },
+  {
+   "name": "Asbestos",
+   "aliases": [],
+   "wiki": "Asbestos",
+   "popularity": 102429
+  },
+  {
+   "name": "Bauxite",
+   "aliases": [],
+   "wiki": "Bauxite",
+   "popularity": 26716
+  },
+  {
+   "name": "Conglomerate",
+   "aliases": [],
+   "wiki": "Conglomerate (geology)",
+   "popularity": 5878
+  },
+  {
+   "name": "Lava rock",
+   "aliases": [
+    "scoria"
+   ],
+   "wiki": "Scoria",
+   "popularity": 6974
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "food-dish-from-japan",
+ "fetchedAt": "2026-12-06T10:09:42.829Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Sushi",
+   "aliases": [],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Ramen",
+   "aliases": [],
+   "wiki": "Ramen",
+   "popularity": 65958
+  },
+  {
+   "name": "Tempura",
+   "aliases": [],
+   "wiki": "Tempura",
+   "popularity": 20785
+  },
+  {
+   "name": "Sashimi",
+   "aliases": [],
+   "wiki": "Sashimi",
+   "popularity": 23426
+  },
+  {
+   "name": "Udon",
+   "aliases": [],
+   "wiki": "Udon",
+   "popularity": 26212
+  },
+  {
+   "name": "Soba",
+   "aliases": [],
+   "wiki": "Soba",
+   "popularity": 19606
+  },
+  {
+   "name": "Teriyaki",
+   "aliases": [],
+   "wiki": "Teriyaki",
+   "popularity": 17925
+  },
+  {
+   "name": "Tonkatsu",
+   "aliases": [
+    "katsu"
+   ],
+   "wiki": "Tonkatsu",
+   "popularity": 19755
+  },
+  {
+   "name": "Miso soup",
+   "aliases": [
+    "miso"
+   ],
+   "wiki": "Miso soup",
+   "popularity": 24077
+  },
+  {
+   "name": "Onigiri",
+   "aliases": [
+    "rice ball"
+   ],
+   "wiki": "Onigiri",
+   "popularity": 29269
+  },
+  {
+   "name": "Takoyaki",
+   "aliases": [],
+   "wiki": "Takoyaki",
+   "popularity": 34005
+  },
+  {
+   "name": "Okonomiyaki",
+   "aliases": [],
+   "wiki": "Okonomiyaki",
+   "popularity": 46828
+  },
+  {
+   "name": "Yakitori",
+   "aliases": [],
+   "wiki": "Yakitori",
+   "popularity": 13895
+  },
+  {
+   "name": "Gyoza",
+   "aliases": [
+    "potstickers"
+   ],
+   "wiki": "Jiaozi",
+   "popularity": 25797
+  },
+  {
+   "name": "Donburi",
+   "aliases": [],
+   "wiki": "Donburi",
+   "popularity": 12411
+  },
+  {
+   "name": "Katsudon",
+   "aliases": [],
+   "wiki": "Katsudon",
+   "popularity": 6498
+  },
+  {
+   "name": "Gyudon",
+   "aliases": [
+    "beef bowl"
+   ],
+   "wiki": "Gyūdon",
+   "popularity": 9561
+  },
+  {
+   "name": "Oyakodon",
+   "aliases": [],
+   "wiki": "Oyakodon",
+   "popularity": 13851
+  },
+  {
+   "name": "Curry rice",
+   "aliases": [
+    "Japanese curry"
+   ],
+   "wiki": "Japanese curry",
+   "popularity": 24413
+  },
+  {
+   "name": "Mochi",
+   "aliases": [],
+   "wiki": "Mochi",
+   "popularity": 43906
+  },
+  {
+   "name": "Edamame",
+   "aliases": [],
+   "wiki": "Edamame",
+   "popularity": 73274
+  },
+  {
+   "name": "Shabu-shabu",
+   "aliases": [
+    "shabu shabu"
+   ],
+   "wiki": "Shabu-shabu",
+   "popularity": 15729
+  },
+  {
+   "name": "Sukiyaki",
+   "aliases": [],
+   "wiki": "Sukiyaki",
+   "popularity": 19628
+  },
+  {
+   "name": "Unagi",
+   "aliases": [
+    "eel"
+   ],
+   "wiki": "Unagi",
+   "popularity": 11109
+  },
+  {
+   "name": "Yakisoba",
+   "aliases": [],
+   "wiki": "Yakisoba",
+   "popularity": 19043
+  },
+  {
+   "name": "Natto",
+   "aliases": [
+    "nattō"
+   ],
+   "wiki": "Natto",
+   "popularity": 32033
+  },
+  {
+   "name": "Karaage",
+   "aliases": [],
+   "wiki": "Karaage",
+   "popularity": 14803
+  },
+  {
+   "name": "Omurice",
+   "aliases": [],
+   "wiki": "Omurice",
+   "popularity": 15248
+  },
+  {
+   "name": "Tamagoyaki",
+   "aliases": [],
+   "wiki": "Tamagoyaki",
+   "popularity": 9789
+  },
+  {
+   "name": "Dango",
+   "aliases": [],
+   "wiki": "Dango",
+   "popularity": 19438
+  },
+  {
+   "name": "Taiyaki",
+   "aliases": [],
+   "wiki": "Taiyaki",
+   "popularity": 23722
+  },
+  {
+   "name": "Dorayaki",
+   "aliases": [],
+   "wiki": "Dorayaki",
+   "popularity": 9414
+  },
+  {
+   "name": "Bento",
+   "aliases": [],
+   "wiki": "Bento",
+   "popularity": 17765
+  },
+  {
+   "name": "Wagyu",
+   "aliases": [],
+   "wiki": "Wagyu",
+   "popularity": 69776
+  },
+  {
+   "name": "Matcha",
+   "aliases": [],
+   "wiki": "Matcha",
+   "popularity": 95792
+  },
+  {
+   "name": "Chawanmushi",
+   "aliases": [],
+   "wiki": "Chawanmushi",
+   "popularity": 11193
+  },
+  {
+   "name": "Oden",
+   "aliases": [],
+   "wiki": "Oden",
+   "popularity": 17653
+  },
+  {
+   "name": "Hand roll",
+   "aliases": [
+    "temaki"
+   ],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Kaiseki",
+   "aliases": [],
+   "wiki": "Kaiseki",
+   "popularity": 14226
+  },
+  {
+   "name": "Nikujaga",
+   "aliases": [],
+   "wiki": "Nikujaga",
+   "popularity": 4525
+  }
+ ]
+}

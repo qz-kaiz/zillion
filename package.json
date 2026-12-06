@@ -9,9 +9,16 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "rarity-report": "tsx scripts/rarity-report.ts",
+    "build:hand": "tsx scripts/questions/build-hand-rated.ts",
+    "questions:fetch": "tsx scripts/questions/fetch.ts",
+    "questions:norms": "tsx scripts/questions/fetch-norms.ts",
+    "questions:build": "tsx scripts/questions/build.ts"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"

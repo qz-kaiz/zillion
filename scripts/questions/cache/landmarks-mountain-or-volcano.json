@@ -1,0 +1,364 @@
+{
+ "id": "landmarks-mountain-or-volcano",
+ "fetchedAt": "2026-12-06T10:11:07.317Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Mount Everest",
+   "aliases": [
+    "Everest"
+   ],
+   "wiki": "Mount Everest",
+   "popularity": 392626
+  },
+  {
+   "name": "K2",
+   "aliases": [],
+   "wiki": "K2",
+   "popularity": 171474
+  },
+  {
+   "name": "Mount Kilimanjaro",
+   "aliases": [
+    "Kilimanjaro"
+   ],
+   "wiki": "Mount Kilimanjaro",
+   "popularity": 121822
+  },
+  {
+   "name": "Mount Fuji",
+   "aliases": [
+    "Fuji",
+    "Fujisan"
+   ],
+   "wiki": "Mount Fuji",
+   "popularity": 111909
+  },
+  {
+   "name": "Matterhorn",
+   "aliases": [],
+   "wiki": "Matterhorn",
+   "popularity": 67390
+  },
+  {
+   "name": "Mont Blanc",
+   "aliases": [],
+   "wiki": "Mont Blanc",
+   "popularity": 60720
+  },
+  {
+   "name": "Denali",
+   "aliases": [
+    "Mount McKinley"
+   ],
+   "wiki": "Denali",
+   "popularity": 85429
+  },
+  {
+   "name": "Mount Rainier",
+   "aliases": [
+    "Rainier"
+   ],
+   "wiki": "Mount Rainier",
+   "popularity": 71418
+  },
+  {
+   "name": "Mount St. Helens",
+   "aliases": [
+    "Mount Saint Helens",
+    "St Helens"
+   ],
+   "wiki": "Mount St. Helens",
+   "popularity": 121238
+  },
+  {
+   "name": "Mount Vesuvius",
+   "aliases": [
+    "Vesuvius"
+   ],
+   "wiki": "Mount Vesuvius",
+   "popularity": 83082
+  },
+  {
+   "name": "Mount Etna",
+   "aliases": [
+    "Etna"
+   ],
+   "wiki": "Mount Etna",
+   "popularity": 52799
+  },
+  {
+   "name": "Krakatoa",
+   "aliases": [],
+   "wiki": "Krakatoa",
+   "popularity": 70139
+  },
+  {
+   "name": "Mauna Kea",
+   "aliases": [],
+   "wiki": "Mauna Kea",
+   "popularity": 51138
+  },
+  {
+   "name": "Mauna Loa",
+   "aliases": [],
+   "wiki": "Mauna Loa",
+   "popularity": 30505
+  },
+  {
+   "name": "Kīlauea",
+   "aliases": [
+    "Kilauea"
+   ],
+   "wiki": "Kīlauea",
+   "popularity": 31224
+  },
+  {
+   "name": "Haleakalā",
+   "aliases": [
+    "Haleakala"
+   ],
+   "wiki": "Haleakalā",
+   "popularity": 10291
+  },
+  {
+   "name": "Diamond Head",
+   "aliases": [
+    "Le'ahi",
+    "Leahi"
+   ],
+   "wiki": "Diamond Head, Hawaii",
+   "popularity": 10568
+  },
+  {
+   "name": "Mount Olympus",
+   "aliases": [],
+   "wiki": "Mount Olympus",
+   "popularity": 54026
+  },
+  {
+   "name": "Mount Sinai",
+   "aliases": [],
+   "wiki": "Mount Sinai",
+   "popularity": 50303
+  },
+  {
+   "name": "Table Mountain",
+   "aliases": [],
+   "wiki": "Table Mountain",
+   "popularity": 24626
+  },
+  {
+   "name": "Sugarloaf Mountain",
+   "aliases": [
+    "Sugarloaf"
+   ],
+   "wiki": "Sugarloaf Mountain",
+   "popularity": 10592
+  },
+  {
+   "name": "Aconcagua",
+   "aliases": [],
+   "wiki": "Aconcagua",
+   "popularity": 58771
+  },
+  {
+   "name": "Mount Elbrus",
+   "aliases": [
+    "Elbrus"
+   ],
+   "wiki": "Mount Elbrus",
+   "popularity": 45331
+  },
+  {
+   "name": "Mount Kosciuszko",
+   "aliases": [
+    "Kosciuszko"
+   ],
+   "wiki": "Mount Kosciuszko",
+   "popularity": 29175
+  },
+  {
+   "name": "Vinson Massif",
+   "aliases": [],
+   "wiki": "Vinson Massif",
+   "popularity": 21629
+  },
+  {
+   "name": "Mount Whitney",
+   "aliases": [],
+   "wiki": "Mount Whitney",
+   "popularity": 53139
+  },
+  {
+   "name": "Pikes Peak",
+   "aliases": [],
+   "wiki": "Pikes Peak",
+   "popularity": 28113
+  },
+  {
+   "name": "Half Dome",
+   "aliases": [],
+   "wiki": "Half Dome",
+   "popularity": 19285
+  },
+  {
+   "name": "El Capitan",
+   "aliases": [],
+   "wiki": "El Capitan",
+   "popularity": 32745
+  },
+  {
+   "name": "Mount Rushmore",
+   "aliases": [],
+   "wiki": "Mount Rushmore",
+   "popularity": 166651
+  },
+  {
+   "name": "Ben Nevis",
+   "aliases": [],
+   "wiki": "Ben Nevis",
+   "popularity": 45035
+  },
+  {
+   "name": "Eiger",
+   "aliases": [],
+   "wiki": "Eiger",
+   "popularity": 19955
+  },
+  {
+   "name": "Kangchenjunga",
+   "aliases": [],
+   "wiki": "Kangchenjunga",
+   "popularity": 68453
+  },
+  {
+   "name": "Lhotse",
+   "aliases": [],
+   "wiki": "Lhotse",
+   "popularity": 28236
+  },
+  {
+   "name": "Makalu",
+   "aliases": [],
+   "wiki": "Makalu",
+   "popularity": 13711
+  },
+  {
+   "name": "Annapurna",
+   "aliases": [],
+   "wiki": "Annapurna",
+   "popularity": 46338
+  },
+  {
+   "name": "Nanga Parbat",
+   "aliases": [],
+   "wiki": "Nanga Parbat",
+   "popularity": 46380
+  },
+  {
+   "name": "Mount Kenya",
+   "aliases": [],
+   "wiki": "Mount Kenya",
+   "popularity": 15473
+  },
+  {
+   "name": "Popocatépetl",
+   "aliases": [
+    "Popocatepetl"
+   ],
+   "wiki": "Popocatépetl",
+   "popularity": 18467
+  },
+  {
+   "name": "Cotopaxi",
+   "aliases": [],
+   "wiki": "Cotopaxi",
+   "popularity": 14925
+  },
+  {
+   "name": "Chimborazo",
+   "aliases": [],
+   "wiki": "Chimborazo",
+   "popularity": 24692
+  },
+  {
+   "name": "Mount Pinatubo",
+   "aliases": [
+    "Pinatubo"
+   ],
+   "wiki": "Mount Pinatubo",
+   "popularity": 25035
+  },
+  {
+   "name": "Mount Mayon",
+   "aliases": [
+    "Mayon"
+   ],
+   "wiki": "Mayon",
+   "popularity": 26285
+  },
+  {
+   "name": "Eyjafjallajökull",
+   "aliases": [
+    "Eyjafjallajokull"
+   ],
+   "wiki": "Eyjafjallajökull",
+   "popularity": 18014
+  },
+  {
+   "name": "Mount Hood",
+   "aliases": [],
+   "wiki": "Mount Hood",
+   "popularity": 28423
+  },
+  {
+   "name": "Mount Shasta",
+   "aliases": [],
+   "wiki": "Mount Shasta",
+   "popularity": 28690
+  },
+  {
+   "name": "Mount Tambora",
+   "aliases": [
+    "Tambora"
+   ],
+   "wiki": "Mount Tambora",
+   "popularity": 23488
+  },
+  {
+   "name": "Uluru",
+   "aliases": [
+    "Ayers Rock"
+   ],
+   "wiki": "Uluru",
+   "popularity": 73988
+  },
+  {
+   "name": "Mount Doom",
+   "aliases": [],
+   "wiki": "Mordor",
+   "popularity": 25811
+  },
+  {
+   "name": "Mount Sinabung",
+   "aliases": [],
+   "wiki": "Mount Sinabung",
+   "popularity": 1454
+  },
+  {
+   "name": "Stromboli",
+   "aliases": [],
+   "wiki": "Stromboli",
+   "popularity": 19206
+  },
+  {
+   "name": "Yellowstone Caldera",
+   "aliases": [
+    "Yellowstone supervolcano"
+   ],
+   "wiki": "Yellowstone Caldera",
+   "popularity": 35060
+  }
+ ]
+}

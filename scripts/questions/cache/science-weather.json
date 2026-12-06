@@ -1,0 +1,241 @@
+{
+ "id": "science-weather",
+ "fetchedAt": "2026-12-06T10:11:43.321Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Rain",
+   "aliases": [],
+   "wiki": "Rain",
+   "popularity": 22901
+  },
+  {
+   "name": "Snow",
+   "aliases": [],
+   "wiki": "Snow",
+   "popularity": 25292
+  },
+  {
+   "name": "Hail",
+   "aliases": [],
+   "wiki": "Hail",
+   "popularity": 15247
+  },
+  {
+   "name": "Sleet",
+   "aliases": [],
+   "wiki": "Ice pellets",
+   "popularity": 3824
+  },
+  {
+   "name": "Fog",
+   "aliases": [],
+   "wiki": "Fog",
+   "popularity": 26103
+  },
+  {
+   "name": "Wind",
+   "aliases": [],
+   "wiki": "Wind",
+   "popularity": 20064
+  },
+  {
+   "name": "Thunderstorm",
+   "aliases": [
+    "thunder",
+    "storm"
+   ],
+   "wiki": "Thunderstorm",
+   "popularity": 22672
+  },
+  {
+   "name": "Lightning",
+   "aliases": [],
+   "wiki": "Lightning",
+   "popularity": 45370
+  },
+  {
+   "name": "Tornado",
+   "aliases": [
+    "twister"
+   ],
+   "wiki": "Tornado",
+   "popularity": 82537
+  },
+  {
+   "name": "Hurricane",
+   "aliases": [
+    "typhoon",
+    "cyclone"
+   ],
+   "wiki": "Tropical cyclone",
+   "popularity": 62414
+  },
+  {
+   "name": "Blizzard",
+   "aliases": [],
+   "wiki": "Blizzard",
+   "popularity": 17056
+  },
+  {
+   "name": "Earthquake",
+   "aliases": [],
+   "wiki": "Earthquake",
+   "popularity": 61753
+  },
+  {
+   "name": "Tsunami",
+   "aliases": [
+    "tidal wave"
+   ],
+   "wiki": "Tsunami",
+   "popularity": 61861
+  },
+  {
+   "name": "Flood",
+   "aliases": [
+    "flooding"
+   ],
+   "wiki": "Flood",
+   "popularity": 20032
+  },
+  {
+   "name": "Drought",
+   "aliases": [],
+   "wiki": "Drought",
+   "popularity": 15298
+  },
+  {
+   "name": "Wildfire",
+   "aliases": [
+    "forest fire",
+    "bushfire"
+   ],
+   "wiki": "Wildfire",
+   "popularity": 26366
+  },
+  {
+   "name": "Volcanic eruption",
+   "aliases": [
+    "eruption",
+    "volcano"
+   ],
+   "wiki": "Volcanic eruption",
+   "popularity": 18655
+  },
+  {
+   "name": "Avalanche",
+   "aliases": [],
+   "wiki": "Avalanche",
+   "popularity": 17279
+  },
+  {
+   "name": "Landslide",
+   "aliases": [
+    "mudslide"
+   ],
+   "wiki": "Landslide",
+   "popularity": 13200
+  },
+  {
+   "name": "Heat wave",
+   "aliases": [
+    "heatwave"
+   ],
+   "wiki": "Heat wave",
+   "popularity": 9781
+  },
+  {
+   "name": "Monsoon",
+   "aliases": [],
+   "wiki": "Monsoon",
+   "popularity": 38488
+  },
+  {
+   "name": "Sandstorm",
+   "aliases": [
+    "dust storm"
+   ],
+   "wiki": "Dust storm",
+   "popularity": 9613
+  },
+  {
+   "name": "Ice storm",
+   "aliases": [],
+   "wiki": "Ice storm",
+   "popularity": 4428
+  },
+  {
+   "name": "Drizzle",
+   "aliases": [],
+   "wiki": "Drizzle",
+   "popularity": 3719
+  },
+  {
+   "name": "Sunshine",
+   "aliases": [
+    "sunny",
+    "sun"
+   ],
+   "wiki": "Sunlight",
+   "popularity": 18218
+  },
+  {
+   "name": "Cloud",
+   "aliases": [
+    "clouds",
+    "cloudy"
+   ],
+   "wiki": "Cloud",
+   "popularity": 30951
+  },
+  {
+   "name": "Rainbow",
+   "aliases": [],
+   "wiki": "Rainbow",
+   "popularity": 59307
+  },
+  {
+   "name": "Frost",
+   "aliases": [],
+   "wiki": "Frost",
+   "popularity": 10805
+  },
+  {
+   "name": "Dew",
+   "aliases": [],
+   "wiki": "Dew",
+   "popularity": 7516
+  },
+  {
+   "name": "Smog",
+   "aliases": [],
+   "wiki": "Smog",
+   "popularity": 12400
+  },
+  {
+   "name": "Waterspout",
+   "aliases": [],
+   "wiki": "Waterspout",
+   "popularity": 27841
+  },
+  {
+   "name": "Sinkhole",
+   "aliases": [],
+   "wiki": "Sinkhole",
+   "popularity": 19066
+  },
+  {
+   "name": "Mist",
+   "aliases": [],
+   "wiki": "Mist",
+   "popularity": 8757
+  },
+  {
+   "name": "Humidity",
+   "aliases": [],
+   "wiki": "Humidity",
+   "popularity": 22320
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "landmarks-in-new-york-city",
+ "fetchedAt": "2026-12-06T10:10:55.498Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Statue of Liberty",
+   "aliases": [],
+   "wiki": "Statue of Liberty",
+   "popularity": 247702
+  },
+  {
+   "name": "Empire State Building",
+   "aliases": [],
+   "wiki": "Empire State Building",
+   "popularity": 152785
+  },
+  {
+   "name": "Times Square",
+   "aliases": [],
+   "wiki": "Times Square",
+   "popularity": 56371
+  },
+  {
+   "name": "Central Park",
+   "aliases": [],
+   "wiki": "Central Park",
+   "popularity": 71988
+  },
+  {
+   "name": "Brooklyn Bridge",
+   "aliases": [],
+   "wiki": "Brooklyn Bridge",
+   "popularity": 78185
+  },
+  {
+   "name": "One World Trade Center",
+   "aliases": [
+    "Freedom Tower",
+    "World Trade Center"
+   ],
+   "wiki": "One World Trade Center",
+   "popularity": 100676
+  },
+  {
+   "name": "National September 11 Memorial & Museum",
+   "aliases": [
+    "9/11 Memorial"
+   ],
+   "wiki": "National September 11 Memorial & Museum",
+   "popularity": 23979
+  },
+  {
+   "name": "Rockefeller Center",
+   "aliases": [
+    "Rockefeller Plaza",
+    "30 Rock"
+   ],
+   "wiki": "Rockefeller Center",
+   "popularity": 42671
+  },
+  {
+   "name": "Chrysler Building",
+   "aliases": [],
+   "wiki": "Chrysler Building",
+   "popularity": 65205
+  },
+  {
+   "name": "Grand Central Terminal",
+   "aliases": [
+    "Grand Central Station",
+    "Grand Central"
+   ],
+   "wiki": "Grand Central Terminal",
+   "popularity": 41655
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "aliases": [
+    "the Met",
+    "Met Museum"
+   ],
+   "wiki": "Metropolitan Museum of Art",
+   "popularity": 54040
+  },
+  {
+   "name": "Museum of Modern Art",
+   "aliases": [
+    "MoMA"
+   ],
+   "wiki": "Museum of Modern Art",
+   "popularity": 30513
+  },
+  {
+   "name": "American Museum of Natural History",
+   "aliases": [
+    "Natural History Museum"
+   ],
+   "wiki": "American Museum of Natural History",
+   "popularity": 23293
+  },
+  {
+   "name": "Guggenheim Museum",
+   "aliases": [
+    "Guggenheim"
+   ],
+   "wiki": "Solomon R. Guggenheim Museum",
+   "popularity": 34824
+  },
+  {
+   "name": "Wall Street",
+   "aliases": [],
+   "wiki": "Wall Street",
+   "popularity": 43356
+  },
+  {
+   "name": "Charging Bull",
+   "aliases": [
+    "Wall Street Bull"
+   ],
+   "wiki": "Charging Bull",
+   "popularity": 20686
+  },
+  {
+   "name": "High Line",
+   "aliases": [],
+   "wiki": "High Line",
+   "popularity": 23913
+  },
+  {
+   "name": "Madison Square Garden",
+   "aliases": [
+    "MSG"
+   ],
+   "wiki": "Madison Square Garden",
+   "popularity": 86167
+  },
+  {
+   "name": "Yankee Stadium",
+   "aliases": [],
+   "wiki": "Yankee Stadium",
+   "popularity": 32302
+  },
+  {
+   "name": "Broadway",
+   "aliases": [],
+   "wiki": "Broadway theatre",
+   "popularity": 91468
+  },
+  {
+   "name": "Fifth Avenue",
+   "aliases": [
+    "5th Avenue"
+   ],
+   "wiki": "Fifth Avenue",
+   "popularity": 22476
+  },
+  {
+   "name": "Flatiron Building",
+   "aliases": [],
+   "wiki": "Flatiron Building",
+   "popularity": 89504
+  },
+  {
+   "name": "Coney Island",
+   "aliases": [],
+   "wiki": "Coney Island",
+   "popularity": 40860
+  },
+  {
+   "name": "Ellis Island",
+   "aliases": [],
+   "wiki": "Ellis Island",
+   "popularity": 47972
+  },
+  {
+   "name": "Washington Square Park",
+   "aliases": [
+    "Washington Square Arch"
+   ],
+   "wiki": "Washington Square Park",
+   "popularity": 10163
+  },
+  {
+   "name": "St. Patrick's Cathedral",
+   "aliases": [
+    "St Patrick's Cathedral"
+   ],
+   "wiki": "St. Patrick's Cathedral (New York City)",
+   "popularity": 20144
+  },
+  {
+   "name": "Radio City Music Hall",
+   "aliases": [
+    "Radio City"
+   ],
+   "wiki": "Radio City Music Hall",
+   "popularity": 25336
+  },
+  {
+   "name": "United Nations Headquarters",
+   "aliases": [
+    "UN headquarters",
+    "United Nations"
+   ],
+   "wiki": "Headquarters of the United Nations",
+   "popularity": 29339
+  },
+  {
+   "name": "Bryant Park",
+   "aliases": [],
+   "wiki": "Bryant Park",
+   "popularity": 7048
+  },
+  {
+   "name": "Carnegie Hall",
+   "aliases": [],
+   "wiki": "Carnegie Hall",
+   "popularity": 32647
+  },
+  {
+   "name": "Lincoln Center",
+   "aliases": [],
+   "wiki": "Lincoln Center",
+   "popularity": 15620
+  },
+  {
+   "name": "Summit One Vanderbilt",
+   "aliases": [],
+   "wiki": "One Vanderbilt",
+   "popularity": 19978
+  },
+  {
+   "name": "Hudson Yards",
+   "aliases": [],
+   "wiki": "Hudson Yards, Manhattan",
+   "popularity": 12108
+  },
+  {
+   "name": "The Vessel",
+   "aliases": [
+    "Vessel"
+   ],
+   "wiki": "Vessel (structure)",
+   "popularity": 13197
+  },
+  {
+   "name": "Staten Island Ferry",
+   "aliases": [],
+   "wiki": "Staten Island Ferry",
+   "popularity": 13637
+  },
+  {
+   "name": "Chinatown",
+   "aliases": [],
+   "wiki": "Chinatown, Manhattan",
+   "popularity": 16236
+  },
+  {
+   "name": "Little Italy",
+   "aliases": [],
+   "wiki": "Little Italy, Manhattan",
+   "popularity": 17171
+  }
+ ]
+}

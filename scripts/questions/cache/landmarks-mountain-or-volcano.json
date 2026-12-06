@@ -1,6 +1,6 @@
 {
  "id": "landmarks-mountain-or-volcano",
- "fetchedAt": "2026-12-06T12:07:08.691Z",
+ "fetchedAt": "2026-12-06T12:18:57.604Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -612,12 +612,6 @@
    "aliases": [],
    "wiki": "Mount Kazbek",
    "popularity": 5282
-  },
-  {
-   "name": "Mount Kenya",
-   "aliases": [],
-   "wiki": "Mount Kenya",
-   "popularity": 15473
   },
   {
    "name": "Mount Stanley",
@@ -1367,18 +1361,6 @@
    "popularity": 4173
   },
   {
-   "name": "Mount Elbrus",
-   "aliases": [],
-   "wiki": "Mount Elbrus",
-   "popularity": 45331
-  },
-  {
-   "name": "Mount Kazbek",
-   "aliases": [],
-   "wiki": "Mount Kazbek",
-   "popularity": 5282
-  },
-  {
    "name": "Mount Kosciusko",
    "aliases": [],
    "wiki": "Mount Kosciuszko",
@@ -1457,12 +1439,6 @@
    ],
    "wiki": "Santorini caldera",
    "popularity": 11026
-  },
-  {
-   "name": "Mount Mazama",
-   "aliases": [],
-   "wiki": "Mount Mazama",
-   "popularity": 10556
   },
   {
    "name": "Toba",

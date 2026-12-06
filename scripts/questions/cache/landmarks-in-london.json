@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-london",
- "fetchedAt": "2026-12-06T12:06:05.045Z",
+ "fetchedAt": "2026-12-06T12:18:35.956Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -348,12 +348,6 @@
    "aliases": [],
    "wiki": "Victoria and Albert Museum",
    "popularity": 28922
-  },
-  {
-   "name": "Harrods",
-   "aliases": [],
-   "wiki": "Harrods",
-   "popularity": 43497
   },
   {
    "name": "Selfridges",
@@ -779,12 +773,6 @@
    "popularity": 10726
   },
   {
-   "name": "Madame Tussaud's",
-   "aliases": [],
-   "wiki": "Madame Tussauds",
-   "popularity": 34927
-  },
-  {
    "name": "London Dungeon",
    "aliases": [],
    "wiki": "London Dungeon",
@@ -807,12 +795,6 @@
    "aliases": [],
    "wiki": "Kenwood House",
    "popularity": 6393
-  },
-  {
-   "name": "Kensington Palace",
-   "aliases": [],
-   "wiki": "Kensington Palace",
-   "popularity": 34606
   },
   {
    "name": "Clarence House",

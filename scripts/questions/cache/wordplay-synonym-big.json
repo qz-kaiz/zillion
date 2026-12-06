@@ -1,6 +1,6 @@
 {
  "id": "wordplay-synonym-big",
- "fetchedAt": "2026-12-06T12:05:07.565Z",
+ "fetchedAt": "2026-12-06T12:18:06.203Z",
  "popularity": "frequency",
  "answers": [
   {
@@ -302,12 +302,6 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1.805615
-  },
-  {
-   "name": "Extensive",
-   "aliases": [],
-   "wiki": null,
-   "popularity": 35.398275
   }
  ]
 }

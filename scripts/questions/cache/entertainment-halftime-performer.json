@@ -1,6 +1,6 @@
 {
  "id": "entertainment-halftime-performer",
- "fetchedAt": "2026-12-06T12:03:31.882Z",
+ "fetchedAt": "2026-12-06T12:17:05.290Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -594,12 +594,6 @@
    "flag": "disambiguation"
   },
   {
-   "name": "Aerosmith",
-   "aliases": [],
-   "wiki": "Aerosmith",
-   "popularity": 147731
-  },
-  {
    "name": "Up with People",
    "aliases": [],
    "wiki": "Up with People",
@@ -649,12 +643,6 @@
    "popularity": 125086
   },
   {
-   "name": "Kool & the Gang",
-   "aliases": [],
-   "wiki": "Kool & the Gang",
-   "popularity": 59317
-  },
-  {
    "name": "Wynonna Judd",
    "aliases": [],
    "wiki": "Wynonna Judd",
@@ -671,12 +659,6 @@
    "aliases": [],
    "wiki": "Travis Tritt",
    "popularity": 34796
-  },
-  {
-   "name": "Tony Bennett",
-   "aliases": [],
-   "wiki": "Tony Bennett",
-   "popularity": 74856
   },
   {
    "name": "Miami Sound Machine",

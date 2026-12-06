@@ -1,6 +1,6 @@
 {
  "id": "science-chemical-element",
- "fetchedAt": "2026-12-06T12:08:11.682Z",
+ "fetchedAt": "2026-12-06T12:19:26.409Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -28,12 +28,6 @@
    "popularity": 72053
   },
   {
-   "name": "gadolinium",
-   "aliases": [],
-   "wiki": "Gadolinium",
-   "popularity": 15981
-  },
-  {
    "name": "hydrogen",
    "aliases": [],
    "wiki": "Hydrogen",
@@ -46,16 +40,22 @@
    "popularity": 11498
   },
   {
-   "name": "curium",
+   "name": "helium",
    "aliases": [],
-   "wiki": "Curium",
-   "popularity": 11908
+   "wiki": "Helium",
+   "popularity": 71123
   },
   {
-   "name": "boron",
+   "name": "gadolinium",
    "aliases": [],
-   "wiki": "Boron",
-   "popularity": 42624
+   "wiki": "Gadolinium",
+   "popularity": 15981
+  },
+  {
+   "name": "thulium",
+   "aliases": [],
+   "wiki": "Thulium",
+   "popularity": 8255
   },
   {
    "name": "carbon",
@@ -70,46 +70,16 @@
    "popularity": 8954
   },
   {
-   "name": "ytterbium",
-   "aliases": [],
-   "wiki": "Ytterbium",
-   "popularity": 12836
-  },
-  {
-   "name": "thulium",
-   "aliases": [],
-   "wiki": "Thulium",
-   "popularity": 8255
-  },
-  {
-   "name": "lutetium",
-   "aliases": [],
-   "wiki": "Lutetium",
-   "popularity": 11475
-  },
-  {
-   "name": "nitrogen",
-   "aliases": [],
-   "wiki": "Nitrogen",
-   "popularity": 58719
-  },
-  {
-   "name": "oxygen",
-   "aliases": [],
-   "wiki": "Oxygen",
-   "popularity": 76368
-  },
-  {
-   "name": "fluorine",
-   "aliases": [],
-   "wiki": "Fluorine",
-   "popularity": 32200
-  },
-  {
    "name": "neon",
    "aliases": [],
    "wiki": "Neon",
    "popularity": 37714
+  },
+  {
+   "name": "curium",
+   "aliases": [],
+   "wiki": "Curium",
+   "popularity": 11908
   },
   {
    "name": "sodium",
@@ -118,22 +88,10 @@
    "popularity": 57797
   },
   {
-   "name": "americium",
-   "aliases": [],
-   "wiki": "Americium",
-   "popularity": 18054
-  },
-  {
    "name": "magnesium",
    "aliases": [],
    "wiki": "Magnesium",
    "popularity": 42645
-  },
-  {
-   "name": "silicon",
-   "aliases": [],
-   "wiki": "Silicon",
-   "popularity": 56872
   },
   {
    "name": "berkelium",
@@ -154,46 +112,40 @@
    "popularity": 17167
   },
   {
-   "name": "francium",
+   "name": "nitrogen",
    "aliases": [],
-   "wiki": "Francium",
-   "popularity": 25180
+   "wiki": "Nitrogen",
+   "popularity": 58719
   },
   {
-   "name": "phosphorus",
+   "name": "oxygen",
    "aliases": [],
-   "wiki": "Phosphorus",
-   "popularity": 46909
+   "wiki": "Oxygen",
+   "popularity": 76368
   },
   {
-   "name": "iron",
+   "name": "fluorine",
    "aliases": [],
-   "wiki": "Iron",
-   "popularity": 75386
+   "wiki": "Fluorine",
+   "popularity": 32200
   },
   {
-   "name": "mendelevium",
+   "name": "ytterbium",
    "aliases": [],
-   "wiki": "Mendelevium",
-   "popularity": 7411
+   "wiki": "Ytterbium",
+   "popularity": 12836
   },
   {
-   "name": "fermium",
+   "name": "lutetium",
    "aliases": [],
-   "wiki": "Fermium",
-   "popularity": 8532
+   "wiki": "Lutetium",
+   "popularity": 11475
   },
   {
-   "name": "nobelium",
+   "name": "americium",
    "aliases": [],
-   "wiki": "Nobelium",
-   "popularity": 7749
-  },
-  {
-   "name": "helium",
-   "aliases": [],
-   "wiki": "Helium",
-   "popularity": 71123
+   "wiki": "Americium",
+   "popularity": 18054
   },
   {
    "name": "lithium",
@@ -206,6 +158,12 @@
    "aliases": [],
    "wiki": "Beryllium",
    "popularity": 35907
+  },
+  {
+   "name": "boron",
+   "aliases": [],
+   "wiki": "Boron",
+   "popularity": 42624
   },
   {
    "name": "terbium",
@@ -244,10 +202,82 @@
    "popularity": 53471
   },
   {
+   "name": "silicon",
+   "aliases": [],
+   "wiki": "Silicon",
+   "popularity": 56872
+  },
+  {
+   "name": "francium",
+   "aliases": [],
+   "wiki": "Francium",
+   "popularity": 25180
+  },
+  {
+   "name": "mendelevium",
+   "aliases": [],
+   "wiki": "Mendelevium",
+   "popularity": 7411
+  },
+  {
+   "name": "fermium",
+   "aliases": [],
+   "wiki": "Fermium",
+   "popularity": 8532
+  },
+  {
+   "name": "nobelium",
+   "aliases": [],
+   "wiki": "Nobelium",
+   "popularity": 7749
+  },
+  {
+   "name": "phosphorus",
+   "aliases": [],
+   "wiki": "Phosphorus",
+   "popularity": 46909
+  },
+  {
+   "name": "iron",
+   "aliases": [],
+   "wiki": "Iron",
+   "popularity": 75386
+  },
+  {
    "name": "lawrencium",
    "aliases": [],
    "wiki": "Lawrencium",
    "popularity": 8997
+  },
+  {
+   "name": "manganese",
+   "aliases": [],
+   "wiki": "Manganese",
+   "popularity": 38775
+  },
+  {
+   "name": "rhenium",
+   "aliases": [],
+   "wiki": "Rhenium",
+   "popularity": 23533
+  },
+  {
+   "name": "tungsten",
+   "aliases": [],
+   "wiki": "Tungsten",
+   "popularity": 83856
+  },
+  {
+   "name": "cobalt",
+   "aliases": [],
+   "wiki": "Cobalt",
+   "popularity": 55303
+  },
+  {
+   "name": "nickel",
+   "aliases": [],
+   "wiki": "Nickel",
+   "popularity": 39815
   },
   {
    "name": "osmium",
@@ -286,16 +316,16 @@
    "popularity": 50817
   },
   {
-   "name": "bromine",
-   "aliases": [],
-   "wiki": "Bromine",
-   "popularity": 38474
-  },
-  {
    "name": "selenium",
    "aliases": [],
    "wiki": "Selenium",
    "popularity": 38280
+  },
+  {
+   "name": "bromine",
+   "aliases": [],
+   "wiki": "Bromine",
+   "popularity": 38474
   },
   {
    "name": "iridium",
@@ -358,126 +388,6 @@
    "popularity": 43212
   },
   {
-   "name": "manganese",
-   "aliases": [],
-   "wiki": "Manganese",
-   "popularity": 38775
-  },
-  {
-   "name": "rhenium",
-   "aliases": [],
-   "wiki": "Rhenium",
-   "popularity": 23533
-  },
-  {
-   "name": "tungsten",
-   "aliases": [],
-   "wiki": "Tungsten",
-   "popularity": 83856
-  },
-  {
-   "name": "cobalt",
-   "aliases": [],
-   "wiki": "Cobalt",
-   "popularity": 55303
-  },
-  {
-   "name": "nickel",
-   "aliases": [],
-   "wiki": "Nickel",
-   "popularity": 39815
-  },
-  {
-   "name": "polonium",
-   "aliases": [],
-   "wiki": "Polonium",
-   "popularity": 36484
-  },
-  {
-   "name": "astatine",
-   "aliases": [],
-   "wiki": "Astatine",
-   "popularity": 29419
-  },
-  {
-   "name": "antimony",
-   "aliases": [],
-   "wiki": "Antimony",
-   "popularity": 52939
-  },
-  {
-   "name": "rhodium",
-   "aliases": [],
-   "wiki": "Rhodium",
-   "popularity": 23931
-  },
-  {
-   "name": "silver",
-   "aliases": [],
-   "wiki": "Silver",
-   "popularity": 79371
-  },
-  {
-   "name": "palladium",
-   "aliases": [],
-   "wiki": "Palladium",
-   "popularity": 39069
-  },
-  {
-   "name": "cadmium",
-   "aliases": [],
-   "wiki": "Cadmium",
-   "popularity": 27414
-  },
-  {
-   "name": "indium",
-   "aliases": [],
-   "wiki": "Indium",
-   "popularity": 16932
-  },
-  {
-   "name": "uranium",
-   "aliases": [],
-   "wiki": "Uranium",
-   "popularity": 65695
-  },
-  {
-   "name": "tin",
-   "aliases": [],
-   "wiki": "Tin",
-   "popularity": 56105
-  },
-  {
-   "name": "zirconium",
-   "aliases": [],
-   "wiki": "Zirconium",
-   "popularity": 22849
-  },
-  {
-   "name": "niobium",
-   "aliases": [],
-   "wiki": "Niobium",
-   "popularity": 23871
-  },
-  {
-   "name": "technetium",
-   "aliases": [],
-   "wiki": "Technetium",
-   "popularity": 26712
-  },
-  {
-   "name": "molybdenum",
-   "aliases": [],
-   "wiki": "Molybdenum",
-   "popularity": 36822
-  },
-  {
-   "name": "ruthenium",
-   "aliases": [],
-   "wiki": "Ruthenium",
-   "popularity": 16402
-  },
-  {
    "name": "gold",
    "aliases": [],
    "wiki": "Gold",
@@ -514,40 +424,88 @@
    "popularity": 24704
   },
   {
-   "name": "darmstadtium",
+   "name": "polonium",
    "aliases": [],
-   "wiki": "Darmstadtium",
-   "popularity": 9298
+   "wiki": "Polonium",
+   "popularity": 36484
   },
   {
-   "name": "plutonium",
+   "name": "astatine",
    "aliases": [],
-   "wiki": "Plutonium",
-   "popularity": 46591
+   "wiki": "Astatine",
+   "popularity": 29419
   },
   {
-   "name": "iodine",
+   "name": "zirconium",
    "aliases": [],
-   "wiki": "Iodine",
-   "popularity": 47186
+   "wiki": "Zirconium",
+   "popularity": 22849
   },
   {
-   "name": "tellurium",
+   "name": "niobium",
    "aliases": [],
-   "wiki": "Tellurium",
-   "popularity": 21917
+   "wiki": "Niobium",
+   "popularity": 23871
+  },
+  {
+   "name": "technetium",
+   "aliases": [],
+   "wiki": "Technetium",
+   "popularity": 26712
+  },
+  {
+   "name": "molybdenum",
+   "aliases": [],
+   "wiki": "Molybdenum",
+   "popularity": 36822
+  },
+  {
+   "name": "ruthenium",
+   "aliases": [],
+   "wiki": "Ruthenium",
+   "popularity": 16402
+  },
+  {
+   "name": "rhodium",
+   "aliases": [],
+   "wiki": "Rhodium",
+   "popularity": 23931
+  },
+  {
+   "name": "silver",
+   "aliases": [],
+   "wiki": "Silver",
+   "popularity": 79371
+  },
+  {
+   "name": "cadmium",
+   "aliases": [],
+   "wiki": "Cadmium",
+   "popularity": 27414
+  },
+  {
+   "name": "palladium",
+   "aliases": [],
+   "wiki": "Palladium",
+   "popularity": 39069
+  },
+  {
+   "name": "indium",
+   "aliases": [],
+   "wiki": "Indium",
+   "popularity": 16932
+  },
+  {
+   "name": "tin",
+   "aliases": [],
+   "wiki": "Tin",
+   "popularity": 56105
   },
   {
    "name": "xenon",
    "aliases": [],
    "wiki": "Xenon",
    "popularity": 37598
-  },
-  {
-   "name": "neptunium",
-   "aliases": [],
-   "wiki": "Neptunium",
-   "popularity": 14697
   },
   {
    "name": "protactinium",
@@ -574,40 +532,58 @@
    "popularity": 14878
   },
   {
-   "name": "tantalum",
-   "aliases": [],
-   "wiki": "Tantalum",
-   "popularity": 28376
-  },
-  {
    "name": "actinium",
    "aliases": [],
    "wiki": "Actinium",
    "popularity": 10258
   },
   {
+   "name": "uranium",
+   "aliases": [],
+   "wiki": "Uranium",
+   "popularity": 65695
+  },
+  {
+   "name": "antimony",
+   "aliases": [],
+   "wiki": "Antimony",
+   "popularity": 52939
+  },
+  {
+   "name": "plutonium",
+   "aliases": [],
+   "wiki": "Plutonium",
+   "popularity": 46591
+  },
+  {
+   "name": "iodine",
+   "aliases": [],
+   "wiki": "Iodine",
+   "popularity": 47186
+  },
+  {
+   "name": "tellurium",
+   "aliases": [],
+   "wiki": "Tellurium",
+   "popularity": 21917
+  },
+  {
+   "name": "neptunium",
+   "aliases": [],
+   "wiki": "Neptunium",
+   "popularity": 14697
+  },
+  {
+   "name": "tantalum",
+   "aliases": [],
+   "wiki": "Tantalum",
+   "popularity": 28376
+  },
+  {
    "name": "radium",
    "aliases": [],
    "wiki": "Radium",
    "popularity": 40214
-  },
-  {
-   "name": "roentgenium",
-   "aliases": [],
-   "wiki": "Roentgenium",
-   "popularity": 9511
-  },
-  {
-   "name": "copernicium",
-   "aliases": [],
-   "wiki": "Copernicium",
-   "popularity": 10561
-  },
-  {
-   "name": "nihonium",
-   "aliases": [],
-   "wiki": "Nihonium",
-   "popularity": 11974
   },
   {
    "name": "radon",
@@ -640,24 +616,6 @@
    "popularity": 6428
   },
   {
-   "name": "hassium",
-   "aliases": [],
-   "wiki": "Hassium",
-   "popularity": 7261
-  },
-  {
-   "name": "meitnerium",
-   "aliases": [],
-   "wiki": "Meitnerium",
-   "popularity": 7525
-  },
-  {
-   "name": "europium",
-   "aliases": [],
-   "wiki": "Europium",
-   "popularity": 9531
-  },
-  {
    "name": "lanthanum",
    "aliases": [],
    "wiki": "Lanthanum",
@@ -670,10 +628,46 @@
    "popularity": 14756
   },
   {
+   "name": "hassium",
+   "aliases": [],
+   "wiki": "Hassium",
+   "popularity": 7261
+  },
+  {
+   "name": "meitnerium",
+   "aliases": [],
+   "wiki": "Meitnerium",
+   "popularity": 7525
+  },
+  {
+   "name": "darmstadtium",
+   "aliases": [],
+   "wiki": "Darmstadtium",
+   "popularity": 9298
+  },
+  {
+   "name": "roentgenium",
+   "aliases": [],
+   "wiki": "Roentgenium",
+   "popularity": 9511
+  },
+  {
+   "name": "copernicium",
+   "aliases": [],
+   "wiki": "Copernicium",
+   "popularity": 10561
+  },
+  {
    "name": "flerovium",
    "aliases": [],
    "wiki": "Flerovium",
    "popularity": 10847
+  },
+  {
+   "name": "nihonium",
+   "aliases": [],
+   "wiki": "Nihonium",
+   "popularity": 11974
   },
   {
    "name": "moscovium",
@@ -716,6 +710,12 @@
    "aliases": [],
    "wiki": "Neodymium",
    "popularity": 19776
+  },
+  {
+   "name": "europium",
+   "aliases": [],
+   "wiki": "Europium",
+   "popularity": 9531
   }
  ]
 }

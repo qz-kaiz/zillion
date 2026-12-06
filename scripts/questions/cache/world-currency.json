@@ -1,6 +1,6 @@
 {
  "id": "world-currency",
- "fetchedAt": "2026-12-06T12:04:24.699Z",
+ "fetchedAt": "2026-12-06T12:17:31.771Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1453,13 +1453,6 @@
    "aliases": [],
    "wiki": "Denarius",
    "popularity": 19648
-  },
-  {
-   "name": "Drachma",
-   "aliases": [],
-   "wiki": "Drachma",
-   "popularity": null,
-   "flag": "disambiguation"
   },
   {
    "name": "Sestertius",

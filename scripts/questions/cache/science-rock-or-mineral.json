@@ -1,6 +1,6 @@
 {
  "id": "science-rock-or-mineral",
- "fetchedAt": "2026-12-06T12:09:30.874Z",
+ "fetchedAt": "2026-12-06T12:20:07.236Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1333,12 +1333,6 @@
    "aliases": [],
    "wiki": "Cryolite",
    "popularity": 6338
-  },
-  {
-   "name": "Corundum",
-   "aliases": [],
-   "wiki": "Corundum",
-   "popularity": 26683
   },
   {
    "name": "Emery",

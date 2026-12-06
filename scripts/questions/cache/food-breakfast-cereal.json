@@ -1,6 +1,6 @@
 {
  "id": "food-breakfast-cereal",
- "fetchedAt": "2026-12-06T12:01:51.141Z",
+ "fetchedAt": "2026-12-06T12:16:14.868Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -356,18 +356,6 @@
    "popularity": 4115
   },
   {
-   "name": "Cocoa Puffs",
-   "aliases": [],
-   "wiki": "Cocoa Puffs",
-   "popularity": 5934
-  },
-  {
-   "name": "Lucky Charms",
-   "aliases": [],
-   "wiki": "Lucky Charms",
-   "popularity": 10695
-  },
-  {
    "name": "Boo Berry",
    "aliases": [],
    "wiki": "Monster cereals",
@@ -384,12 +372,6 @@
    "aliases": [],
    "wiki": "Monster cereals",
    "popularity": 19435
-  },
-  {
-   "name": "Golden Grahams",
-   "aliases": [],
-   "wiki": "Golden Grahams",
-   "popularity": 2727
   },
   {
    "name": "Total",
@@ -421,12 +403,6 @@
    "aliases": [],
    "wiki": "Nature Valley",
    "popularity": 1977
-  },
-  {
-   "name": "Cinnamon Toast Crunch",
-   "aliases": [],
-   "wiki": "Cinnamon Toast Crunch",
-   "popularity": 6451
   },
   {
    "name": "Churros cereal",
@@ -496,24 +472,6 @@
    "flag": "missing-page"
   },
   {
-   "name": "Froot Loops",
-   "aliases": [],
-   "wiki": "Froot Loops",
-   "popularity": 9350
-  },
-  {
-   "name": "Apple Jacks",
-   "aliases": [],
-   "wiki": "Apple Jacks",
-   "popularity": 4959
-  },
-  {
-   "name": "Corn Pops",
-   "aliases": [],
-   "wiki": "Corn Pops",
-   "popularity": 4295
-  },
-  {
    "name": "Raisin Bran Crunch",
    "aliases": [],
    "wiki": "Kellogg's",
@@ -527,41 +485,16 @@
    "flag": "missing-page"
   },
   {
-   "name": "Frosted Flakes",
-   "aliases": [],
-   "wiki": "Frosted Flakes",
-   "popularity": 7139
-  },
-  {
-   "name": "Honey Bunches of Oats",
-   "aliases": [],
-   "wiki": "Honey Bunches of Oats",
-   "popularity": 1845
-  },
-  {
    "name": "Post Raisin Bran",
    "aliases": [],
    "wiki": "Post Consumer Brands",
    "popularity": 11366
   },
   {
-   "name": "Honey Comb",
-   "aliases": [],
-   "wiki": "Honey Comb",
-   "popularity": null,
-   "flag": "missing-page"
-  },
-  {
    "name": "Alpha-Bits",
    "aliases": [],
    "wiki": "Alpha-Bits",
    "popularity": 3148
-  },
-  {
-   "name": "Waffle Crisp",
-   "aliases": [],
-   "wiki": "Waffle Crisp",
-   "popularity": 1223
   },
   {
    "name": "Grape-Nuts Flakes",
@@ -585,18 +518,6 @@
    "popularity": 5538
   },
   {
-   "name": "Shredded Wheat",
-   "aliases": [],
-   "wiki": "Shredded wheat",
-   "popularity": 6494
-  },
-  {
-   "name": "Golden Crisp",
-   "aliases": [],
-   "wiki": "Golden Crisp",
-   "popularity": 4267
-  },
-  {
    "name": "Sugar Crisp",
    "aliases": [],
    "wiki": "Golden Crisp",
@@ -615,12 +536,6 @@
    "aliases": [],
    "wiki": "Cap'n Crunch",
    "popularity": 11604
-  },
-  {
-   "name": "Life",
-   "aliases": [],
-   "wiki": "Life",
-   "popularity": 80758
   },
   {
    "name": "Cinnamon Life",
@@ -649,54 +564,10 @@
    "popularity": 1623
   },
   {
-   "name": "Reese's Puffs",
-   "aliases": [],
-   "wiki": "Reese's Puffs",
-   "popularity": 3033
-  },
-  {
-   "name": "Trix",
-   "aliases": [],
-   "wiki": "Trix",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
-   "name": "Kix",
-   "aliases": [],
-   "wiki": "Kix",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Berry Berry Kix",
    "aliases": [],
    "wiki": "Kix (cereal)",
    "popularity": 3933
-  },
-  {
-   "name": "Cookie Crisp",
-   "aliases": [],
-   "wiki": "Cookie Crisp",
-   "popularity": 5031
-  },
-  {
-   "name": "Cocoa Krispies",
-   "aliases": [],
-   "wiki": "Cocoa Krispies",
-   "popularity": 4823
-  },
-  {
-   "name": "Cocoa Pebbles",
-   "aliases": [],
-   "wiki": "Pebbles (cereal)",
-   "popularity": 5538
-  },
-  {
-   "name": "Count Chocula",
-   "aliases": [],
-   "wiki": "Monster cereals",
-   "popularity": 19435
   },
   {
    "name": "Dunkaroos cereal",
@@ -713,13 +584,6 @@
    "flag": "missing-page"
   },
   {
-   "name": "Krave",
-   "aliases": [],
-   "wiki": "Krave",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Mini-Wheats",
    "aliases": [],
    "wiki": "Mini-Wheats",
@@ -727,22 +591,10 @@
    "flag": "missing-page"
   },
   {
-   "name": "Frosted Mini-Wheats",
-   "aliases": [],
-   "wiki": "Frosted Mini-Wheats",
-   "popularity": 3418
-  },
-  {
    "name": "Raisin Nut Bran",
    "aliases": [],
    "wiki": "Raisin bran",
    "popularity": 3361
-  },
-  {
-   "name": "Cracklin' Oat Bran",
-   "aliases": [],
-   "wiki": "Cracklin' Oat Bran",
-   "popularity": 1367
   },
   {
    "name": "Honey Nut Clusters",
@@ -763,12 +615,6 @@
    "popularity": 7139
   },
   {
-   "name": "Coco Pops",
-   "aliases": [],
-   "wiki": "Cocoa Krispies",
-   "popularity": 4823
-  },
-  {
    "name": "Crunchy Nut",
    "aliases": [],
    "wiki": "Crunchy Nut",
@@ -781,28 +627,10 @@
    "popularity": 3648
   },
   {
-   "name": "Cheerios",
-   "aliases": [],
-   "wiki": "Cheerios",
-   "popularity": 9554
-  },
-  {
-   "name": "Weetabix",
-   "aliases": [],
-   "wiki": "Weetabix",
-   "popularity": 18992
-  },
-  {
    "name": "Ready Brek",
    "aliases": [],
    "wiki": "Ready Brek",
    "popularity": 3290
-  },
-  {
-   "name": "Special K",
-   "aliases": [],
-   "wiki": "Special K",
-   "popularity": 4260
   },
   {
    "name": "Nesquik cereal",
@@ -843,12 +671,6 @@
    "wiki": "Frosted Wheaties",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Wheaties",
-   "aliases": [],
-   "wiki": "Wheaties",
-   "popularity": 4939
   },
   {
    "name": "Kashi GoLean",
@@ -919,24 +741,6 @@
    "popularity": 21351
   },
   {
-   "name": "Granola",
-   "aliases": [],
-   "wiki": "Granola",
-   "popularity": 16245
-  },
-  {
-   "name": "Corn Flakes",
-   "aliases": [],
-   "wiki": "Corn flakes",
-   "popularity": 20630
-  },
-  {
-   "name": "Rice Krispies",
-   "aliases": [],
-   "wiki": "Rice Krispies",
-   "popularity": 13067
-  },
-  {
    "name": "Puffed rice",
    "aliases": [],
    "wiki": "Puffed rice",
@@ -973,12 +777,6 @@
    "aliases": [],
    "wiki": "Honey Ohs!",
    "popularity": 955
-  },
-  {
-   "name": "Oreo O's",
-   "aliases": [],
-   "wiki": "Oreo O's",
-   "popularity": 2747
   },
   {
    "name": "Chips Ahoy cereal",

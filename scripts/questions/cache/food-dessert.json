@@ -1,6 +1,6 @@
 {
  "id": "food-dessert",
- "fetchedAt": "2026-12-06T12:02:11.544Z",
+ "fetchedAt": "2026-12-06T12:16:24.553Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1084,12 +1084,6 @@
    "popularity": 15828
   },
   {
-   "name": "Baklava",
-   "aliases": [],
-   "wiki": "Baklava",
-   "popularity": 75224
-  },
-  {
    "name": "Kunafa",
    "aliases": [
     "knafeh"
@@ -1115,13 +1109,6 @@
    "wiki": "Churros con chocolate",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Arroz con leche",
-   "aliases": [],
-   "wiki": "Arroz con leche",
-   "popularity": null,
-   "flag": "disambiguation"
   },
   {
    "name": "Alfajor",
@@ -1197,12 +1184,6 @@
    "popularity": 18573
   },
   {
-   "name": "Zeppole",
-   "aliases": [],
-   "wiki": "Zeppole",
-   "popularity": 8931
-  },
-  {
    "name": "Torrone",
    "aliases": [],
    "wiki": "Turrón",
@@ -1213,12 +1194,6 @@
    "aliases": [],
    "wiki": "Cassata",
    "popularity": 9306
-  },
-  {
-   "name": "Gelato",
-   "aliases": [],
-   "wiki": "Gelato",
-   "popularity": 27709
   },
   {
    "name": "Crème caramel",

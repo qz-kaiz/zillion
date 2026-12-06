@@ -1,6 +1,6 @@
 {
  "id": "world-australian-animal",
- "fetchedAt": "2026-12-06T12:04:35.594Z",
+ "fetchedAt": "2026-12-06T12:17:37.736Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -317,12 +317,6 @@
    "popularity": 3263
   },
   {
-   "name": "Quokka",
-   "aliases": [],
-   "wiki": "Quokka",
-   "popularity": 94676
-  },
-  {
    "name": "Rock-wallaby",
    "aliases": [],
    "wiki": "Rock-wallaby",
@@ -403,12 +397,6 @@
    "popularity": 6938
   },
   {
-   "name": "Bilby",
-   "aliases": [],
-   "wiki": "Macrotis",
-   "popularity": 6419
-  },
-  {
    "name": "Hairy-nosed wombat",
    "aliases": [],
    "wiki": "Lasiorhinus",
@@ -426,12 +414,6 @@
    "aliases": [],
    "wiki": "Short-beaked echidna",
    "popularity": 15748
-  },
-  {
-   "name": "Dugong",
-   "aliases": [],
-   "wiki": "Dugong",
-   "popularity": 81921
   },
   {
    "name": "Australian sea lion",

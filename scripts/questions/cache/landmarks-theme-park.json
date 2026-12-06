@@ -1,6 +1,6 @@
 {
  "id": "landmarks-theme-park",
- "fetchedAt": "2026-12-06T12:07:36.178Z",
+ "fetchedAt": "2026-12-06T12:19:08.413Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -469,12 +469,6 @@
    "popularity": 1616
   },
   {
-   "name": "Kings Dominion",
-   "aliases": [],
-   "wiki": "Kings Dominion",
-   "popularity": 10365
-  },
-  {
    "name": "Canada's Wonderland",
    "aliases": [],
    "wiki": "Canada's Wonderland",
@@ -485,12 +479,6 @@
    "aliases": [],
    "wiki": "California's Great America",
    "popularity": 24617
-  },
-  {
-   "name": "Carowinds",
-   "aliases": [],
-   "wiki": "Carowinds",
-   "popularity": 12066
   },
   {
    "name": "Worlds of Fun",
@@ -623,12 +611,6 @@
    "popularity": 808
   },
   {
-   "name": "Hersheypark",
-   "aliases": [],
-   "wiki": "Hersheypark",
-   "popularity": 14994
-  },
-  {
    "name": "Sesame Place",
    "aliases": [],
    "wiki": "Sesame Place",
@@ -701,12 +683,6 @@
    "popularity": 977
   },
   {
-   "name": "Silver Dollar City",
-   "aliases": [],
-   "wiki": "Silver Dollar City",
-   "popularity": 10879
-  },
-  {
    "name": "Schlitterbahn",
    "aliases": [],
    "wiki": "Schlitterbahn",
@@ -717,12 +693,6 @@
    "aliases": [],
    "wiki": "Noah's Ark Water Park",
    "popularity": 1479
-  },
-  {
-   "name": "Great Wolf Lodge",
-   "aliases": [],
-   "wiki": "Great Wolf Resorts",
-   "popularity": 13859
   },
   {
    "name": "Santa Monica Pier",
@@ -819,12 +789,6 @@
    "popularity": 482
   },
   {
-   "name": "Universal Studios Hollywood",
-   "aliases": [],
-   "wiki": "Universal Studios Hollywood",
-   "popularity": 27055
-  },
-  {
    "name": "Warner Bros. Movie World",
    "aliases": [],
    "wiki": "Warner Bros. Movie World",
@@ -835,13 +799,6 @@
    "aliases": [],
    "wiki": "Dreamworld (Australia)",
    "popularity": 5574
-  },
-  {
-   "name": "Sea World",
-   "aliases": [],
-   "wiki": "Sea World (Gold Coast)",
-   "popularity": null,
-   "flag": "missing-page"
   },
   {
    "name": "Wet'n'Wild Gold Coast",
@@ -951,12 +908,6 @@
    "aliases": [],
    "wiki": "Sky Ranch",
    "popularity": 602
-  },
-  {
-   "name": "Dream World",
-   "aliases": [],
-   "wiki": "Dream World (Thailand)",
-   "popularity": 687
   },
   {
    "name": "Sunway Lagoon",
@@ -1219,12 +1170,6 @@
    "wiki": "Disneyland (disambiguation)",
    "popularity": null,
    "flag": "disambiguation"
-  },
-  {
-   "name": "Six Flags Magic Mountain",
-   "aliases": [],
-   "wiki": "Six Flags Magic Mountain",
-   "popularity": 22499
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-skyscraper",
- "fetchedAt": "2026-12-06T12:06:39.814Z",
+ "fetchedAt": "2026-12-06T12:18:46.792Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -586,12 +586,6 @@
    "popularity": 4694
   },
   {
-   "name": "Bank of America Tower",
-   "aliases": [],
-   "wiki": "Miami Tower",
-   "popularity": 1406
-  },
-  {
    "name": "Columbia Center",
    "aliases": [],
    "wiki": "Columbia Center",
@@ -602,18 +596,6 @@
    "aliases": [],
    "wiki": "Smith Tower",
    "popularity": 3736
-  },
-  {
-   "name": "Space Needle",
-   "aliases": [],
-   "wiki": "Space Needle",
-   "popularity": 33885
-  },
-  {
-   "name": "Salesforce Tower",
-   "aliases": [],
-   "wiki": "Salesforce Tower",
-   "popularity": 17336
   },
   {
    "name": "Transamerica",

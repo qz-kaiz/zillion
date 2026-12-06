@@ -1,6 +1,6 @@
 {
  "id": "food-pasta",
- "fetchedAt": "2026-12-06T12:02:01.880Z",
+ "fetchedAt": "2026-12-06T12:16:18.529Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -504,12 +504,6 @@
    "flag": "disambiguation"
   },
   {
-   "name": "Rotini",
-   "aliases": [],
-   "wiki": "Fusilli",
-   "popularity": 8760
-  },
-  {
    "name": "Ruote",
    "aliases": [
     "wagon wheels"
@@ -536,12 +530,6 @@
    "aliases": [],
    "wiki": "Pastina",
    "popularity": 7344
-  },
-  {
-   "name": "Orzo",
-   "aliases": [],
-   "wiki": "Orzo",
-   "popularity": 26995
   },
   {
    "name": "Fregola",
@@ -595,12 +583,6 @@
    "popularity": 6213
   },
   {
-   "name": "Farfalle",
-   "aliases": [],
-   "wiki": "Farfalle",
-   "popularity": 6213
-  },
-  {
    "name": "Bowtie",
    "aliases": [
     "bow tie pasta",
@@ -608,12 +590,6 @@
    ],
    "wiki": "Farfalle",
    "popularity": 6213
-  },
-  {
-   "name": "Tortellini",
-   "aliases": [],
-   "wiki": "Tortellini",
-   "popularity": 12625
   },
   {
    "name": "Cappelletti",
@@ -722,18 +698,6 @@
    "aliases": [],
    "wiki": "Maltagliati",
    "popularity": 1170
-  },
-  {
-   "name": "Pappardelle",
-   "aliases": [],
-   "wiki": "Pappardelle",
-   "popularity": 9543
-  },
-  {
-   "name": "Fettuccine",
-   "aliases": [],
-   "wiki": "Fettuccine",
-   "popularity": 12445
   },
   {
    "name": "Lasagne",

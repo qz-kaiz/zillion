@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-paris",
- "fetchedAt": "2026-12-06T12:05:57.831Z",
+ "fetchedAt": "2026-12-06T12:18:32.335Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -342,12 +342,6 @@
    ],
    "wiki": "Luxembourg Palace",
    "popularity": 8852
-  },
-  {
-   "name": "Panthéon",
-   "aliases": [],
-   "wiki": "Panthéon",
-   "popularity": 38467
   },
   {
    "name": "Sorbonne",

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-new-york-city",
- "fetchedAt": "2026-12-06T12:05:48.160Z",
+ "fetchedAt": "2026-12-06T12:18:28.743Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -425,12 +425,6 @@
    "aliases": [],
    "wiki": "New York Botanical Garden",
    "popularity": 3427
-  },
-  {
-   "name": "Yankee Stadium",
-   "aliases": [],
-   "wiki": "Yankee Stadium",
-   "popularity": 32302
   },
   {
    "name": "Apollo Theater",
@@ -934,12 +928,6 @@
    "aliases": [],
    "wiki": "Arthur Avenue",
    "popularity": 2870
-  },
-  {
-   "name": "Little Italy",
-   "aliases": [],
-   "wiki": "Little Italy, Manhattan",
-   "popularity": 17171
   },
   {
    "name": "Koreatown",

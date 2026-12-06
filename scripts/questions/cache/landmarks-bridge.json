@@ -1,6 +1,6 @@
 {
  "id": "landmarks-bridge",
- "fetchedAt": "2026-12-06T12:06:18.195Z",
+ "fetchedAt": "2026-12-06T12:18:40.823Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -300,13 +300,6 @@
    ],
    "wiki": "San Diego–Coronado Bridge",
    "popularity": 4350
-  },
-  {
-   "name": "Bay Bridge",
-   "aliases": [],
-   "wiki": "Bay Bridge",
-   "popularity": null,
-   "flag": "disambiguation"
   },
   {
    "name": "San Francisco–Oakland Bay Bridge",
@@ -937,12 +930,6 @@
    "popularity": 1065
   },
   {
-   "name": "Gateshead Millennium Bridge",
-   "aliases": [],
-   "wiki": "Gateshead Millennium Bridge",
-   "popularity": 3427
-  },
-  {
    "name": "Tyne Bridge",
    "aliases": [],
    "wiki": "Tyne Bridge",
@@ -972,12 +959,6 @@
    "wiki": "Westgate Bridge",
    "popularity": null,
    "flag": "disambiguation"
-  },
-  {
-   "name": "West Gate Bridge",
-   "aliases": [],
-   "wiki": "West Gate Bridge",
-   "popularity": 5626
   },
   {
    "name": "Auckland Harbour Bridge",

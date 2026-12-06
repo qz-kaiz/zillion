@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-mexico",
- "fetchedAt": "2026-12-06T12:02:52.344Z",
+ "fetchedAt": "2026-12-06T12:16:38.929Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -647,12 +647,6 @@
    "popularity": 3157
   },
   {
-   "name": "Cochinita pibil",
-   "aliases": [],
-   "wiki": "Cochinita pibil",
-   "popularity": 11301
-  },
-  {
    "name": "Poc chuc",
    "aliases": [],
    "wiki": "Poc chuc",
@@ -771,12 +765,6 @@
    ],
    "wiki": "Tinga (dish)",
    "popularity": 15510
-  },
-  {
-   "name": "Barbacoa",
-   "aliases": [],
-   "wiki": "Barbacoa",
-   "popularity": 26443
   },
   {
    "name": "Lechón",
@@ -1148,18 +1136,6 @@
    "aliases": [],
    "wiki": "Salsa macha",
    "popularity": 3050
-  },
-  {
-   "name": "Pico de gallo",
-   "aliases": [],
-   "wiki": "Pico de gallo",
-   "popularity": 37056
-  },
-  {
-   "name": "Guacamole",
-   "aliases": [],
-   "wiki": "Guacamole",
-   "popularity": 29398
   },
   {
    "name": "Chile de árbol",

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-oahu",
- "fetchedAt": "2026-12-06T12:05:39.719Z",
+ "fetchedAt": "2026-12-06T12:18:23.980Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -388,12 +388,6 @@
    "popularity": 359
   },
   {
-   "name": "Kapiolani Park",
-   "aliases": [],
-   "wiki": "Kapiʻolani Park",
-   "popularity": 292
-  },
-  {
    "name": "Waikiki Shell",
    "aliases": [],
    "wiki": "Waikiki Shell",
@@ -582,13 +576,6 @@
    "popularity": 2861
   },
   {
-   "name": "Sunset Beach",
-   "aliases": [],
-   "wiki": "Sunset Beach",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Ehukai Beach",
    "aliases": [
     "pipeline"
@@ -608,12 +595,6 @@
    "aliases": [],
    "wiki": "Pūpūkea, Hawaii",
    "popularity": 491
-  },
-  {
-   "name": "Waimea Bay",
-   "aliases": [],
-   "wiki": "Waimea Bay",
-   "popularity": 2123
   },
   {
    "name": "Waimea Falls",

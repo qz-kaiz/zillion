@@ -1,6 +1,6 @@
 {
  "id": "science-gas",
- "fetchedAt": "2026-12-06T12:09:11.692Z",
+ "fetchedAt": "2026-12-06T12:20:01.179Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -708,12 +708,6 @@
    "popularity": 2366
   },
   {
-   "name": "Nitrogen dioxide",
-   "aliases": [],
-   "wiki": "Nitrogen dioxide",
-   "popularity": 15843
-  },
-  {
    "name": "Water gas",
    "aliases": [],
    "wiki": "Water gas",
@@ -724,12 +718,6 @@
    "aliases": [],
    "wiki": "Producer gas",
    "popularity": 1340
-  },
-  {
-   "name": "Tear gas",
-   "aliases": [],
-   "wiki": "Tear gas",
-   "popularity": 26206
   }
  ]
 }

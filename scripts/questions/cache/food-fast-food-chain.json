@@ -1,6 +1,6 @@
 {
  "id": "food-fast-food-chain",
- "fetchedAt": "2026-12-06T12:00:55.907Z",
+ "fetchedAt": "2026-12-06T12:15:52.127Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -666,12 +666,6 @@
    "popularity": 20891
   },
   {
-   "name": "Tim Hortons",
-   "aliases": [],
-   "wiki": "Tim Hortons",
-   "popularity": 54256
-  },
-  {
    "name": "Peet's Coffee",
    "aliases": [],
    "wiki": "Peet's Coffee",
@@ -760,13 +754,6 @@
    "popularity": 10608
   },
   {
-   "name": "Krystal",
-   "aliases": [],
-   "wiki": "Krystal",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Rally's",
    "aliases": [],
    "wiki": "Checkers and Rally's",
@@ -840,12 +827,6 @@
    "wiki": "Good Times Burgers",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Hardee's",
-   "aliases": [],
-   "wiki": "Hardee's",
-   "popularity": 19726
   },
   {
    "name": "Jack's",
@@ -1082,18 +1063,6 @@
    "popularity": 2267
   },
   {
-   "name": "Little Caesars",
-   "aliases": [],
-   "wiki": "Little Caesars",
-   "popularity": 28024
-  },
-  {
-   "name": "Long John Silver's",
-   "aliases": [],
-   "wiki": "Long John Silver's",
-   "popularity": 16620
-  },
-  {
    "name": "Blimpie",
    "aliases": [],
    "wiki": "Blimpie",
@@ -1120,12 +1089,6 @@
    "popularity": 1711
   },
   {
-   "name": "Firehouse Subs",
-   "aliases": [],
-   "wiki": "Firehouse Subs",
-   "popularity": 15173
-  },
-  {
    "name": "Togo's",
    "aliases": [],
    "wiki": "TOGO'S",
@@ -1138,23 +1101,10 @@
    "popularity": 1352
   },
   {
-   "name": "Bojangles",
-   "aliases": [],
-   "wiki": "Bojangles",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Hattie B's",
    "aliases": [],
    "wiki": "Hattie B's Hot Chicken",
    "popularity": 2127
-  },
-  {
-   "name": "Raising Cane's",
-   "aliases": [],
-   "wiki": "Raising Cane's Chicken Fingers",
-   "popularity": 48883
   },
   {
    "name": "Torchy's Tacos",

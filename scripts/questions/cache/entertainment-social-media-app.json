@@ -1,6 +1,6 @@
 {
  "id": "entertainment-social-media-app",
- "fetchedAt": "2026-12-06T12:03:53.497Z",
+ "fetchedAt": "2026-12-06T12:17:15.016Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -757,13 +757,6 @@
    "popularity": 32343
   },
   {
-   "name": "Twitch",
-   "aliases": [],
-   "wiki": "Twitch",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "SoundCloud",
    "aliases": [],
    "wiki": "SoundCloud",
@@ -788,48 +781,6 @@
    "popularity": 3889
   },
   {
-   "name": "Pinterest",
-   "aliases": [],
-   "wiki": "Pinterest",
-   "popularity": 175877
-  },
-  {
-   "name": "Tumblr",
-   "aliases": [],
-   "wiki": "Tumblr",
-   "popularity": 60174
-  },
-  {
-   "name": "Quora",
-   "aliases": [],
-   "wiki": "Quora",
-   "popularity": 24764
-  },
-  {
-   "name": "Nextdoor",
-   "aliases": [],
-   "wiki": "Nextdoor",
-   "popularity": 10498
-  },
-  {
-   "name": "Strava",
-   "aliases": [],
-   "wiki": "Strava",
-   "popularity": 13848
-  },
-  {
-   "name": "Letterboxd",
-   "aliases": [],
-   "wiki": "Letterboxd",
-   "popularity": 32475
-  },
-  {
-   "name": "Goodreads",
-   "aliases": [],
-   "wiki": "Goodreads",
-   "popularity": 15514
-  },
-  {
    "name": "StoryGraph",
    "aliases": [],
    "wiki": "The StoryGraph",
@@ -847,18 +798,6 @@
    "aliases": [],
    "wiki": "Meetup",
    "popularity": 4808
-  },
-  {
-   "name": "Lemon8",
-   "aliases": [],
-   "wiki": "Lemon8",
-   "popularity": 4616
-  },
-  {
-   "name": "Truth Social",
-   "aliases": [],
-   "wiki": "Truth Social",
-   "popularity": 49591
   },
   {
    "name": "Gab",
@@ -883,18 +822,6 @@
    "aliases": [],
    "wiki": "Minds (social network)",
    "popularity": 1822
-  },
-  {
-   "name": "Mastodon",
-   "aliases": [],
-   "wiki": "Mastodon",
-   "popularity": 46989
-  },
-  {
-   "name": "Bluesky",
-   "aliases": [],
-   "wiki": "Bluesky",
-   "popularity": 58713
   },
   {
    "name": "Farcaster",
@@ -958,12 +885,6 @@
    "popularity": 4745
   },
   {
-   "name": "Orkut",
-   "aliases": [],
-   "wiki": "Orkut",
-   "popularity": 22680
-  },
-  {
    "name": "MSN Messenger",
    "aliases": [
     "msn"
@@ -1023,18 +944,6 @@
    "wiki": "Wink (app)",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Roblox",
-   "aliases": [],
-   "wiki": "Roblox",
-   "popularity": 499550
-  },
-  {
-   "name": "BeReal",
-   "aliases": [],
-   "wiki": "BeReal",
-   "popularity": 18371
   }
  ]
 }

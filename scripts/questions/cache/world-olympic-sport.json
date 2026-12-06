@@ -1,6 +1,6 @@
 {
  "id": "world-olympic-sport",
- "fetchedAt": "2026-12-06T12:04:52.352Z",
+ "fetchedAt": "2026-12-06T12:17:49.695Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -951,18 +951,6 @@
    "aliases": [],
    "wiki": "Roque",
    "popularity": 4485
-  },
-  {
-   "name": "Cricket",
-   "aliases": [],
-   "wiki": "Cricket",
-   "popularity": 163289
-  },
-  {
-   "name": "Lacrosse",
-   "aliases": [],
-   "wiki": "Lacrosse",
-   "popularity": 69153
   },
   {
    "name": "Korfball",

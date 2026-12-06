@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-italy",
- "fetchedAt": "2026-12-06T12:03:04.278Z",
+ "fetchedAt": "2026-12-06T12:16:43.737Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -459,24 +459,12 @@
    "popularity": 36193
   },
   {
-   "name": "Arancini",
-   "aliases": [],
-   "wiki": "Arancini",
-   "popularity": 23892
-  },
-  {
    "name": "Suppli",
    "aliases": [
     "supplì"
    ],
    "wiki": "Supplì",
    "popularity": 4115
-  },
-  {
-   "name": "Polenta",
-   "aliases": [],
-   "wiki": "Polenta",
-   "popularity": 62029
   },
   {
    "name": "Panzanella",
@@ -489,12 +477,6 @@
    "aliases": [],
    "wiki": "Ribollita",
    "popularity": 9745
-  },
-  {
-   "name": "Minestrone",
-   "aliases": [],
-   "wiki": "Minestrone",
-   "popularity": 37740
   },
   {
    "name": "Stracciatella soup",
@@ -648,12 +630,6 @@
    ],
    "wiki": "Trippa alla romana",
    "popularity": 1977
-  },
-  {
-   "name": "Saltimbocca",
-   "aliases": [],
-   "wiki": "Saltimbocca",
-   "popularity": 7960
   },
   {
    "name": "Polpette",

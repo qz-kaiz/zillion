@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-japan",
- "fetchedAt": "2026-12-06T12:02:33.175Z",
+ "fetchedAt": "2026-12-06T12:16:34.133Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -475,12 +475,6 @@
    "popularity": 1618
   },
   {
-   "name": "Tonkatsu",
-   "aliases": [],
-   "wiki": "Tonkatsu",
-   "popularity": 19755
-  },
-  {
    "name": "Katsu sando",
    "aliases": [
     "katsu sandwich"
@@ -700,12 +694,6 @@
    "popularity": 1480
   },
   {
-   "name": "Mochi",
-   "aliases": [],
-   "wiki": "Mochi",
-   "popularity": 43906
-  },
-  {
    "name": "Ozoni",
    "aliases": [
     "zōni"
@@ -825,12 +813,6 @@
    "aliases": [],
    "wiki": "Narutomaki",
    "popularity": 21330
-  },
-  {
-   "name": "Oden",
-   "aliases": [],
-   "wiki": "Oden",
-   "popularity": 17653
   },
   {
    "name": "Monjayaki",
@@ -1042,12 +1024,6 @@
    "popularity": 5058
   },
   {
-   "name": "Omu-rice",
-   "aliases": [],
-   "wiki": "Omurice",
-   "popularity": 15248
-  },
-  {
    "name": "Napolitan",
    "aliases": [
     "spaghetti napolitan"
@@ -1162,12 +1138,6 @@
    "aliases": [],
    "wiki": "Spring roll",
    "popularity": 16070
-  },
-  {
-   "name": "Edamame",
-   "aliases": [],
-   "wiki": "Edamame",
-   "popularity": 73274
   },
   {
    "name": "Yakiimo",

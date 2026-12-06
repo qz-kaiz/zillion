@@ -1,6 +1,6 @@
 {
  "id": "landmarks-statue-or-monument",
- "fetchedAt": "2026-12-06T12:06:51.733Z",
+ "fetchedAt": "2026-12-06T12:18:51.544Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -998,12 +998,6 @@
    "aliases": [],
    "wiki": "Luxor Obelisks",
    "popularity": 8914
-  },
-  {
-   "name": "Washington Monument",
-   "aliases": [],
-   "wiki": "Washington Monument",
-   "popularity": 55588
   },
   {
    "name": "Easter Island heads",

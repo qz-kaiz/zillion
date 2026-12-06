@@ -1,6 +1,6 @@
 {
  "id": "food-condiment-or-sauce",
- "fetchedAt": "2026-12-06T12:01:40.308Z",
+ "fetchedAt": "2026-12-06T12:16:11.348Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1212,12 +1212,6 @@
    ],
    "wiki": "Gari (ginger)",
    "popularity": 3460
-  },
-  {
-   "name": "Ketchup",
-   "aliases": [],
-   "wiki": "Ketchup",
-   "popularity": 43958
   },
   {
    "name": "Mayo",

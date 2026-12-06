@@ -1,6 +1,6 @@
 {
  "id": "food-breakfast-food",
- "fetchedAt": "2026-12-06T12:01:01.921Z",
+ "fetchedAt": "2026-12-06T12:15:55.785Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -941,12 +941,6 @@
    "wiki": "Spam and eggs",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Spam musubi",
-   "aliases": [],
-   "wiki": "Spam musubi",
-   "popularity": 17057
   },
   {
    "name": "Portuguese sweet bread",

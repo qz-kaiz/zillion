@@ -1,6 +1,6 @@
 {
  "id": "entertainment-best-picture",
- "fetchedAt": "2026-12-06T12:03:33.159Z",
+ "fetchedAt": "2026-12-06T12:17:06.591Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -10,16 +10,16 @@
    "popularity": 8586
   },
   {
-   "name": "Oliver!",
+   "name": "Midnight Cowboy",
    "aliases": [],
-   "wiki": "Oliver! (film)",
-   "popularity": 41828
+   "wiki": "Midnight Cowboy",
+   "popularity": 106284
   },
   {
-   "name": "The Bridge on the River Kwai",
+   "name": "The Sound of Music",
    "aliases": [],
-   "wiki": "The Bridge on the River Kwai",
-   "popularity": 111918
+   "wiki": "The Sound of Music (film)",
+   "popularity": 232246
   },
   {
    "name": "Casablanca",
@@ -34,16 +34,46 @@
    "popularity": 323608
   },
   {
-   "name": "The Sound of Music",
+   "name": "Oliver!",
    "aliases": [],
-   "wiki": "The Sound of Music (film)",
-   "popularity": 232246
+   "wiki": "Oliver! (film)",
+   "popularity": 41828
   },
   {
-   "name": "Midnight Cowboy",
+   "name": "Rebecca",
    "aliases": [],
-   "wiki": "Midnight Cowboy",
-   "popularity": 106284
+   "wiki": "Rebecca (1940 film)",
+   "popularity": 61586
+  },
+  {
+   "name": "From Here to Eternity",
+   "aliases": [],
+   "wiki": "From Here to Eternity",
+   "popularity": 53333
+  },
+  {
+   "name": "Grand Hotel",
+   "aliases": [],
+   "wiki": "Grand Hotel (1932 film)",
+   "popularity": 27149
+  },
+  {
+   "name": "Cimarron",
+   "aliases": [],
+   "wiki": "Cimarron (1931 film)",
+   "popularity": 14389
+  },
+  {
+   "name": "The Apartment",
+   "aliases": [],
+   "wiki": "The Apartment",
+   "popularity": 39608
+  },
+  {
+   "name": "Wings",
+   "aliases": [],
+   "wiki": "Wings (1927 film)",
+   "popularity": 19515
   },
   {
    "name": "Kramer vs. Kramer",
@@ -64,16 +94,10 @@
    "popularity": 52337
   },
   {
-   "name": "Rebecca",
+   "name": "The Bridge on the River Kwai",
    "aliases": [],
-   "wiki": "Rebecca (1940 film)",
-   "popularity": 61586
-  },
-  {
-   "name": "From Here to Eternity",
-   "aliases": [],
-   "wiki": "From Here to Eternity",
-   "popularity": 53333
+   "wiki": "The Bridge on the River Kwai",
+   "popularity": 111918
   },
   {
    "name": "It Happened One Night",
@@ -130,28 +154,40 @@
    "popularity": 22717
   },
   {
-   "name": "Grand Hotel",
+   "name": "One Battle After Another",
    "aliases": [],
-   "wiki": "Grand Hotel (1932 film)",
-   "popularity": 27149
+   "wiki": "One Battle After Another",
+   "popularity": 349136
   },
   {
-   "name": "Cimarron",
+   "name": "Cavalcade",
    "aliases": [],
-   "wiki": "Cimarron (1931 film)",
-   "popularity": 14389
+   "wiki": "Cavalcade (1933 film)",
+   "popularity": 4426
   },
   {
-   "name": "The Apartment",
+   "name": "All the King's Men",
    "aliases": [],
-   "wiki": "The Apartment",
-   "popularity": 39608
+   "wiki": "All the King's Men (1949 film)",
+   "popularity": 10947
   },
   {
-   "name": "Wings",
+   "name": "Gentleman's Agreement",
    "aliases": [],
-   "wiki": "Wings (1927 film)",
-   "popularity": 19515
+   "wiki": "Gentleman's Agreement",
+   "popularity": 14175
+  },
+  {
+   "name": "Parasite",
+   "aliases": [],
+   "wiki": "Parasite (2019 film)",
+   "popularity": 179616
+  },
+  {
+   "name": "Everything Everywhere All at Once",
+   "aliases": [],
+   "wiki": "Everything Everywhere All at Once",
+   "popularity": 207334
   },
   {
    "name": "All Quiet on the Western Front",
@@ -170,24 +206,6 @@
    "aliases": [],
    "wiki": "Tom Jones (1963 film)",
    "popularity": 14216
-  },
-  {
-   "name": "Parasite",
-   "aliases": [],
-   "wiki": "Parasite (2019 film)",
-   "popularity": 179616
-  },
-  {
-   "name": "Everything Everywhere All at Once",
-   "aliases": [],
-   "wiki": "Everything Everywhere All at Once",
-   "popularity": 207334
-  },
-  {
-   "name": "One Battle After Another",
-   "aliases": [],
-   "wiki": "One Battle After Another",
-   "popularity": 349136
   },
   {
    "name": "Mutiny on the Bounty",
@@ -272,24 +290,6 @@
    "aliases": [],
    "wiki": "An American in Paris (film)",
    "popularity": 20512
-  },
-  {
-   "name": "Cavalcade",
-   "aliases": [],
-   "wiki": "Cavalcade (1933 film)",
-   "popularity": 4426
-  },
-  {
-   "name": "All the King's Men",
-   "aliases": [],
-   "wiki": "All the King's Men (1949 film)",
-   "popularity": 10947
-  },
-  {
-   "name": "Gentleman's Agreement",
-   "aliases": [],
-   "wiki": "Gentleman's Agreement",
-   "popularity": 14175
   }
  ]
 }

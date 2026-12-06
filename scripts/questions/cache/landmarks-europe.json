@@ -1,6 +1,6 @@
 {
  "id": "landmarks-europe",
- "fetchedAt": "2026-12-06T12:05:20.659Z",
+ "fetchedAt": "2026-12-06T12:18:17.993Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1010,12 +1010,6 @@
    "aliases": [],
    "wiki": "Grand-Place",
    "popularity": 8379
-  },
-  {
-   "name": "Atomium",
-   "aliases": [],
-   "wiki": "Atomium",
-   "popularity": 17545
   },
   {
    "name": "Jungfraujoch",

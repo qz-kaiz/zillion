@@ -1,6 +1,6 @@
 {
  "id": "science-famous-scientist",
- "fetchedAt": "2026-12-06T12:08:28.551Z",
+ "fetchedAt": "2026-12-06T12:19:36.019Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1189,12 +1189,6 @@
    "popularity": 6675
   },
   {
-   "name": "Robert Hooke",
-   "aliases": [],
-   "wiki": "Robert Hooke",
-   "popularity": 31216
-  },
-  {
    "name": "John Dalton",
    "aliases": [],
    "wiki": "John Dalton",
@@ -1273,22 +1267,10 @@
    "popularity": 7739
   },
   {
-   "name": "Rachel Carson",
-   "aliases": [],
-   "wiki": "Rachel Carson",
-   "popularity": 29720
-  },
-  {
    "name": "John Muir",
    "aliases": [],
    "wiki": "John Muir",
    "popularity": 49829
-  },
-  {
-   "name": "Gregor Mendel",
-   "aliases": [],
-   "wiki": "Gregor Mendel",
-   "popularity": 44576
   },
   {
    "name": "Thomas Hunt Morgan",
@@ -1542,12 +1524,6 @@
    "aliases": [],
    "wiki": "Empedocles",
    "popularity": 16407
-  },
-  {
-   "name": "Jonas Salk",
-   "aliases": [],
-   "wiki": "Jonas Salk",
-   "popularity": 37560
   },
   {
    "name": "Albert Sabin",

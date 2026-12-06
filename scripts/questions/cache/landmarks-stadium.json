@@ -1,6 +1,6 @@
 {
  "id": "landmarks-stadium",
- "fetchedAt": "2026-12-06T12:07:45.757Z",
+ "fetchedAt": "2026-12-06T12:19:15.608Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1087,12 +1087,6 @@
    "popularity": 25542
   },
   {
-   "name": "Tiger Stadium",
-   "aliases": [],
-   "wiki": "Tiger Stadium (Louisiana)",
-   "popularity": 14493
-  },
-  {
    "name": "Bryant–Denny Stadium",
    "aliases": [],
    "wiki": "Bryant–Denny Stadium",
@@ -1187,12 +1181,6 @@
    "aliases": [],
    "wiki": "Franklin Field",
    "popularity": 10095
-  },
-  {
-   "name": "Hard Rock Stadium",
-   "aliases": [],
-   "wiki": "Hard Rock Stadium",
-   "popularity": 43842
   },
   {
    "name": "Stade de France",

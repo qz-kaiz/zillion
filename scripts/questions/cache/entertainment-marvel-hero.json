@@ -1,6 +1,6 @@
 {
  "id": "entertainment-marvel-hero",
- "fetchedAt": "2026-12-06T12:03:27.220Z",
+ "fetchedAt": "2026-12-06T12:17:00.541Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -813,13 +813,6 @@
    "aliases": [],
    "wiki": "Negasonic Teenage Warhead",
    "popularity": 12467
-  },
-  {
-   "name": "Colossus",
-   "aliases": [],
-   "wiki": "Colossus",
-   "popularity": null,
-   "flag": "disambiguation"
   },
   {
    "name": "Firestar",

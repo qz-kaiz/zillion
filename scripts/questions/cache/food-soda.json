@@ -1,6 +1,6 @@
 {
  "id": "food-soda",
- "fetchedAt": "2026-12-06T12:02:23.525Z",
+ "fetchedAt": "2026-12-06T12:16:29.298Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -449,12 +449,6 @@
    "flag": "missing-page"
   },
   {
-   "name": "Sierra Mist",
-   "aliases": [],
-   "wiki": "Sierra Mist",
-   "popularity": 12497
-  },
-  {
    "name": "Fanta Orange",
    "aliases": [],
    "wiki": "Fanta Orange",
@@ -718,19 +712,6 @@
    "flag": "missing-page"
   },
   {
-   "name": "Mello Yello",
-   "aliases": [],
-   "wiki": "Mello Yello",
-   "popularity": 12712
-  },
-  {
-   "name": "Surge",
-   "aliases": [],
-   "wiki": "Surge",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Bawls",
    "aliases": [],
    "wiki": "Bawls",
@@ -767,19 +748,6 @@
    "popularity": 1368
   },
   {
-   "name": "Squirt",
-   "aliases": [],
-   "wiki": "Squirt",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
-   "name": "Fresca",
-   "aliases": [],
-   "wiki": "Fresca",
-   "popularity": 12602
-  },
-  {
    "name": "Kist",
    "aliases": [],
    "wiki": "Kist",
@@ -792,13 +760,6 @@
    "wiki": "Barq's Red Creme Soda",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Big Red",
-   "aliases": [],
-   "wiki": "Big Red",
-   "popularity": null,
-   "flag": "disambiguation"
   },
   {
    "name": "Big Blue",
@@ -848,13 +809,6 @@
    "popularity": 1551
   },
   {
-   "name": "Squirt",
-   "aliases": [],
-   "wiki": "Squirt",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Topo Chico Twist",
    "aliases": [],
    "wiki": "Topo Chico Twist",
@@ -882,12 +836,6 @@
    "popularity": 8130
   },
   {
-   "name": "Inca Kola",
-   "aliases": [],
-   "wiki": "Inca Kola",
-   "popularity": 10530
-  },
-  {
    "name": "Pony Malta",
    "aliases": [],
    "wiki": "Pony Malta",
@@ -898,12 +846,6 @@
    "aliases": [],
    "wiki": "Malta",
    "popularity": 295033
-  },
-  {
-   "name": "Irn-Bru",
-   "aliases": [],
-   "wiki": "Irn-Bru",
-   "popularity": 43518
   },
   {
    "name": "Tizer",
@@ -1115,12 +1057,6 @@
    "popularity": 1332
   },
   {
-   "name": "Cactus Cooler",
-   "aliases": [],
-   "wiki": "Cactus Cooler",
-   "popularity": 4205
-  },
-  {
    "name": "Hawaiian Punch",
    "aliases": [],
    "wiki": "Hawaiian Punch",
@@ -1258,18 +1194,6 @@
    "aliases": [],
    "wiki": "Kombucha",
    "popularity": 70829
-  },
-  {
-   "name": "Olipop",
-   "aliases": [],
-   "wiki": "Olipop",
-   "popularity": 9080
-  },
-  {
-   "name": "Poppi",
-   "aliases": [],
-   "wiki": "Poppi",
-   "popularity": 698
   }
  ]
 }

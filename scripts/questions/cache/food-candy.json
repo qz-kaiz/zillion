@@ -1,6 +1,6 @@
 {
  "id": "food-candy",
- "fetchedAt": "2026-12-06T12:01:29.501Z",
+ "fetchedAt": "2026-12-06T12:16:06.548Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -559,12 +559,6 @@
    "popularity": 6064
   },
   {
-   "name": "Bit-o-Honey",
-   "aliases": [],
-   "wiki": "Bit-O-Honey",
-   "popularity": 6450
-  },
-  {
    "name": "Turtles",
    "aliases": [],
    "wiki": "Turtles (chocolate)",
@@ -667,12 +661,6 @@
    "aliases": [],
    "wiki": "Maltesers",
    "popularity": 21442
-  },
-  {
-   "name": "Smarties",
-   "aliases": [],
-   "wiki": "Smarties",
-   "popularity": 25460
   },
   {
    "name": "Wispa",
@@ -818,12 +806,6 @@
    "popularity": 5801
   },
   {
-   "name": "Swedish Fish",
-   "aliases": [],
-   "wiki": "Swedish Fish",
-   "popularity": 17224
-  },
-  {
    "name": "Nerds Gummy Clusters",
    "aliases": [
     "nerds clusters"
@@ -907,12 +889,6 @@
    "popularity": 2875
   },
   {
-   "name": "Fun Dip",
-   "aliases": [],
-   "wiki": "Fun Dip",
-   "popularity": 5029
-  },
-  {
    "name": "Pixy Stix",
    "aliases": [],
    "wiki": "Pixy Stix",
@@ -939,12 +915,6 @@
    "wiki": "Wax bottle candy",
    "popularity": null,
    "flag": "missing-page"
-  },
-  {
-   "name": "Ring Pop",
-   "aliases": [],
-   "wiki": "Ring Pop",
-   "popularity": 3068
   },
   {
    "name": "Baby Bottle Pop",
@@ -1057,12 +1027,6 @@
    "popularity": 6324
   },
   {
-   "name": "Mike and Ike",
-   "aliases": [],
-   "wiki": "Mike and Ike",
-   "popularity": 8257
-  },
-  {
    "name": "Nerds Rope",
    "aliases": [],
    "wiki": "Nerds (candy)",
@@ -1086,12 +1050,6 @@
    "aliases": [],
    "wiki": "Butterscotch",
    "popularity": 19786
-  },
-  {
-   "name": "Rock candy",
-   "aliases": [],
-   "wiki": "Rock candy",
-   "popularity": 10443
   },
   {
    "name": "Saltwater taffy",
@@ -1171,12 +1129,6 @@
    "aliases": [],
    "wiki": "Chupa Chups",
    "popularity": 25214
-  },
-  {
-   "name": "Hi-Chew",
-   "aliases": [],
-   "wiki": "Hi-Chew",
-   "popularity": 8369
   },
   {
    "name": "Kasugai",
@@ -1303,12 +1255,6 @@
    "popularity": 12073
   },
   {
-   "name": "Baby Ruth",
-   "aliases": [],
-   "wiki": "Baby Ruth",
-   "popularity": 17208
-  },
-  {
    "name": "Raisinets",
    "aliases": [],
    "wiki": "Chocolate-covered raisin",
@@ -1331,12 +1277,6 @@
    "aliases": [],
    "wiki": "Crunch (chocolate bar)",
    "popularity": 12073
-  },
-  {
-   "name": "Whoppers",
-   "aliases": [],
-   "wiki": "Whoppers",
-   "popularity": 9282
   },
   {
    "name": "Milky Way Midnight",
@@ -1416,12 +1356,6 @@
    "aliases": [],
    "wiki": "Caramilk",
    "popularity": 2897
-  },
-  {
-   "name": "Rolo",
-   "aliases": [],
-   "wiki": "Rolo",
-   "popularity": 7485
   },
   {
    "name": "Milky Bar",
@@ -1619,12 +1553,6 @@
    "aliases": [],
    "wiki": "List of Kampo medicines",
    "popularity": 23
-  },
-  {
-   "name": "Pocky",
-   "aliases": [],
-   "wiki": "Pocky",
-   "popularity": 12716
   },
   {
    "name": "Crack seed",

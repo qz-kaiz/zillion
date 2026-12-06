@@ -1,6 +1,6 @@
 {
  "id": "science-organ",
- "fetchedAt": "2026-12-06T12:08:35.740Z",
+ "fetchedAt": "2026-12-06T12:19:40.803Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -367,12 +367,6 @@
    "popularity": 6661
   },
   {
-   "name": "Gall bladder",
-   "aliases": [],
-   "wiki": "Gallbladder",
-   "popularity": 49640
-  },
-  {
    "name": "Urinary bladder",
    "aliases": [],
    "wiki": "Bladder",
@@ -421,12 +415,6 @@
    "aliases": [],
    "wiki": "Aorta",
    "popularity": 19184
-  },
-  {
-   "name": "Spinal cord",
-   "aliases": [],
-   "wiki": "Spinal cord",
-   "popularity": 23563
   },
   {
    "name": "Cerebrum",

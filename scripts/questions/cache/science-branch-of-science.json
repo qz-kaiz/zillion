@@ -1,6 +1,6 @@
 {
  "id": "science-branch-of-science",
- "fetchedAt": "2026-12-06T12:09:06.993Z",
+ "fetchedAt": "2026-12-06T12:19:57.632Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -1085,12 +1085,6 @@
    "aliases": [],
    "wiki": "Hydrogeology",
    "popularity": 2117
-  },
-  {
-   "name": "Volcanology",
-   "aliases": [],
-   "wiki": "Volcanology",
-   "popularity": 1775
   },
   {
    "name": "Tectonics",

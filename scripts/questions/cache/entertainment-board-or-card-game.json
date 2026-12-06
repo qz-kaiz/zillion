@@ -1,6 +1,6 @@
 {
  "id": "entertainment-board-or-card-game",
- "fetchedAt": "2026-12-06T12:03:43.922Z",
+ "fetchedAt": "2026-12-06T12:17:11.405Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -442,12 +442,6 @@
    "popularity": 33890
   },
   {
-   "name": "Carcassonne",
-   "aliases": [],
-   "wiki": "Carcassonne",
-   "popularity": 30069
-  },
-  {
    "name": "Azul",
    "aliases": [],
    "wiki": "Azul (board game)",
@@ -796,12 +790,6 @@
    "flag": "missing-page"
   },
   {
-   "name": "Exploding Kittens",
-   "aliases": [],
-   "wiki": "Exploding Kittens",
-   "popularity": 9403
-  },
-  {
    "name": "Unstable Unicorns",
    "aliases": [],
    "wiki": "Unstable Unicorns",
@@ -857,25 +845,6 @@
    "popularity": 1412
   },
   {
-   "name": "Old Maid",
-   "aliases": [],
-   "wiki": "Old maid (disambiguation)",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
-   "name": "Go Fish",
-   "aliases": [],
-   "wiki": "Go Fish",
-   "popularity": 12360
-  },
-  {
-   "name": "Crazy Eights",
-   "aliases": [],
-   "wiki": "Crazy Eights",
-   "popularity": 11545
-  },
-  {
    "name": "Euchre",
    "aliases": [],
    "wiki": "Euchre",
@@ -912,29 +881,10 @@
    "popularity": 22669
   },
   {
-   "name": "Bridge",
-   "aliases": [],
-   "wiki": "Contract bridge",
-   "popularity": 48929
-  },
-  {
    "name": "Whist",
    "aliases": [],
    "wiki": "Whist",
    "popularity": 17160
-  },
-  {
-   "name": "Spades",
-   "aliases": [],
-   "wiki": "Spade (disambiguation)",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
-   "name": "Hearts",
-   "aliases": [],
-   "wiki": "Hearts (card game)",
-   "popularity": 11722
   },
   {
    "name": "Oh Hell",
@@ -986,22 +936,10 @@
    "popularity": 4214
   },
   {
-   "name": "Speed",
-   "aliases": [],
-   "wiki": "Speed (card game)",
-   "popularity": 7351
-  },
-  {
    "name": "Egyptian War",
    "aliases": [],
    "wiki": "Egyptian Ratscrew",
    "popularity": 10233
-  },
-  {
-   "name": "Slapjack",
-   "aliases": [],
-   "wiki": "Slapjack",
-   "popularity": 3901
   },
   {
    "name": "Baccarat",
@@ -1022,12 +960,6 @@
    "aliases": [],
    "wiki": "Omaha hold 'em",
    "popularity": 17030
-  },
-  {
-   "name": "Blackjack",
-   "aliases": [],
-   "wiki": "Blackjack",
-   "popularity": 88763
   },
   {
    "name": "Pai gow",
@@ -1054,18 +986,6 @@
    "aliases": [],
    "wiki": "Big two",
    "popularity": 17227
-  },
-  {
-   "name": "Mahjong",
-   "aliases": [],
-   "wiki": "Mahjong",
-   "popularity": 143897
-  },
-  {
-   "name": "Hanafuda",
-   "aliases": [],
-   "wiki": "Hanafuda",
-   "popularity": 27481
   },
   {
    "name": "Koi-Koi",
@@ -1100,24 +1020,6 @@
    "popularity": 7764
   },
   {
-   "name": "Go",
-   "aliases": [],
-   "wiki": "Go (game)",
-   "popularity": 120945
-  },
-  {
-   "name": "Backgammon",
-   "aliases": [],
-   "wiki": "Backgammon",
-   "popularity": 53627
-  },
-  {
-   "name": "Mancala",
-   "aliases": [],
-   "wiki": "Mancala",
-   "popularity": 28036
-  },
-  {
    "name": "Senet",
    "aliases": [],
    "wiki": "Senet",
@@ -1148,18 +1050,6 @@
    "popularity": 18485
   },
   {
-   "name": "Checkers",
-   "aliases": [],
-   "wiki": "Checkers",
-   "popularity": 34746
-  },
-  {
-   "name": "Othello",
-   "aliases": [],
-   "wiki": "Othello",
-   "popularity": 108918
-  },
-  {
    "name": "Reversi",
    "aliases": [],
    "wiki": "Reversi",
@@ -1170,12 +1060,6 @@
    "aliases": [],
    "wiki": "Nine men's morris",
    "popularity": 12615
-  },
-  {
-   "name": "Stratego",
-   "aliases": [],
-   "wiki": "Stratego",
-   "popularity": 21084
   },
   {
    "name": "Axis & Allies",
@@ -1190,34 +1074,16 @@
    "popularity": 16888
   },
   {
-   "name": "Risk",
-   "aliases": [],
-   "wiki": "Risk",
-   "popularity": 9169
-  },
-  {
    "name": "Warhammer 40,000",
    "aliases": [],
    "wiki": "Warhammer 40,000",
    "popularity": 111244
   },
   {
-   "name": "Dungeons & Dragons",
-   "aliases": [],
-   "wiki": "Dungeons & Dragons",
-   "popularity": 98702
-  },
-  {
    "name": "Pathfinder Roleplaying Game",
    "aliases": [],
    "wiki": "Pathfinder Roleplaying Game",
    "popularity": 15429
-  },
-  {
-   "name": "Magic: The Gathering",
-   "aliases": [],
-   "wiki": "Magic: The Gathering",
-   "popularity": 80566
   },
   {
    "name": "Pokémon TCG",
@@ -1280,13 +1146,6 @@
    "popularity": 3226
   },
   {
-   "name": "Guess Who",
-   "aliases": [],
-   "wiki": "Guess Who",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Pictureka",
    "aliases": [],
    "wiki": "Pictureka",
@@ -1313,12 +1172,6 @@
    "popularity": 2269
   },
   {
-   "name": "Trouble",
-   "aliases": [],
-   "wiki": "Trouble (board game)",
-   "popularity": 5186
-  },
-  {
    "name": "Payday",
    "aliases": [],
    "wiki": "Pay Day (board game)",
@@ -1338,42 +1191,10 @@
    "flag": "missing-page"
   },
   {
-   "name": "Operation",
-   "aliases": [],
-   "wiki": "Operation",
-   "popularity": null,
-   "flag": "disambiguation"
-  },
-  {
    "name": "Ouija",
    "aliases": [],
    "wiki": "Ouija",
    "popularity": 66667
-  },
-  {
-   "name": "Cards Against Humanity",
-   "aliases": [],
-   "wiki": "Cards Against Humanity",
-   "popularity": 15129
-  },
-  {
-   "name": "Apples to Apples",
-   "aliases": [],
-   "wiki": "Apples to Apples",
-   "popularity": 5697
-  },
-  {
-   "name": "Codenames",
-   "aliases": [],
-   "wiki": "Code name",
-   "popularity": 5898
-  },
-  {
-   "name": "Ticket to Ride",
-   "aliases": [],
-   "wiki": "Ticket to Ride",
-   "popularity": null,
-   "flag": "disambiguation"
   }
  ]
 }

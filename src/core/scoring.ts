@@ -31,14 +31,14 @@ export function totalScore(answers: readonly Answer[]): number {
  * farther from the Sun it travels. Ordered from most common to rarest.
  */
 export const DESTINATIONS = [
-  { id: 'moon', name: 'Moon', minShare: 0.25, points: 10 },
-  { id: 'mercury', name: 'Mercury', minShare: 0.15, points: 20 },
-  { id: 'venus', name: 'Venus', minShare: 0.09, points: 30 },
-  { id: 'mars', name: 'Mars', minShare: 0.05, points: 40 },
-  { id: 'jupiter', name: 'Jupiter', minShare: 0.025, points: 50 },
-  { id: 'saturn', name: 'Saturn', minShare: 0.012, points: 60 },
-  { id: 'uranus', name: 'Uranus', minShare: 0.006, points: 70 },
-  { id: 'neptune', name: 'Neptune', minShare: 0.0025, points: 85 },
+  { id: 'moon', name: 'Moon', minShare: 0.12, points: 10 },
+  { id: 'mercury', name: 'Mercury', minShare: 0.055, points: 20 },
+  { id: 'venus', name: 'Venus', minShare: 0.033, points: 30 },
+  { id: 'mars', name: 'Mars', minShare: 0.02, points: 40 },
+  { id: 'jupiter', name: 'Jupiter', minShare: 0.013, points: 50 },
+  { id: 'saturn', name: 'Saturn', minShare: 0.008, points: 60 },
+  { id: 'uranus', name: 'Uranus', minShare: 0.0045, points: 70 },
+  { id: 'neptune', name: 'Neptune', minShare: 0.0015, points: 85 },
   { id: 'pluto', name: 'Pluto', minShare: 0, points: 100 },
 ] as const;
 

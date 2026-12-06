@@ -29,8 +29,8 @@ describe('pointsFor', () => {
   it('gives each planet a fixed value, Moon 10 up to Pluto 100', () => {
     expect(DESTINATIONS.map((d) => d.points)).toEqual([10, 20, 30, 40, 50, 60, 70, 85, 100]);
     expect(pointsFor(0.6)).toBe(10);
-    expect(pointsFor(0.1)).toBe(30);
-    expect(pointsFor(0.01)).toBe(70);
+    expect(pointsFor(0.1)).toBe(20);
+    expect(pointsFor(0.01)).toBe(60);
     expect(pointsFor(0.001)).toBe(100);
     expect(pointsFor(0)).toBe(MAX_POINTS);
   });
@@ -64,14 +64,14 @@ describe('destinationFor', () => {
   it('sends common answers to the Moon and rare ones out to Pluto', () => {
     expect(destinationFor(null)).toBeNull();
     expect(destinationFor(0.6)!.id).toBe('moon');
-    expect(destinationFor(0.25)!.id).toBe('moon');
-    expect(destinationFor(0.2)!.id).toBe('mercury');
-    expect(destinationFor(0.1)!.id).toBe('venus');
-    expect(destinationFor(0.06)!.id).toBe('mars');
-    expect(destinationFor(0.03)!.id).toBe('jupiter');
-    expect(destinationFor(0.015)!.id).toBe('saturn');
-    expect(destinationFor(0.008)!.id).toBe('uranus');
-    expect(destinationFor(0.003)!.id).toBe('neptune');
+    expect(destinationFor(0.12)!.id).toBe('moon');
+    expect(destinationFor(0.08)!.id).toBe('mercury');
+    expect(destinationFor(0.04)!.id).toBe('venus');
+    expect(destinationFor(0.025)!.id).toBe('mars');
+    expect(destinationFor(0.015)!.id).toBe('jupiter');
+    expect(destinationFor(0.01)!.id).toBe('saturn');
+    expect(destinationFor(0.005)!.id).toBe('uranus');
+    expect(destinationFor(0.002)!.id).toBe('neptune');
     expect(destinationFor(0.001)!.id).toBe('pluto');
     expect(destinationFor(0)!.id).toBe('pluto');
   });

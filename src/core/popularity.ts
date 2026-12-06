@@ -120,7 +120,7 @@ export const TIER_RULES = {
   /** At least this many answers on the Moon or Mercury. */
   minCommon: 1,
   /** At least this many answers on Uranus, Neptune or Pluto. */
-  minDeepCuts: 5,
+  minDeepCuts: 4,
 } as const;
 
 /** Index of Uranus in DESTINATIONS: the first "deep cut" tier. */

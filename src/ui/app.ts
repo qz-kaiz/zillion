@@ -5,6 +5,7 @@
 import { fancyInput } from './typeFx';
 import type { Answer, Question } from '../core/model';
 import { DESTINATIONS, destinationFor, destinationIndex } from '../core/scoring';
+import { oneInAZillion } from './zillionFx';
 import type { GameSession } from '../core/session';
 import { h } from './dom';
 import { oddsText, percentText } from './format';
@@ -202,6 +203,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         label.classList.remove('pop');
         void label.offsetWidth;
         label.classList.add('pop');
+        if (id === 'pluto') oneInAZillion();
       },
     });
   }

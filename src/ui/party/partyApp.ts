@@ -1,3 +1,4 @@
+import { oneInAZillion } from '../zillionFx';
 // Rocket Party screens: menu → lobby (rockets on the pads) → liftoff →
 // cruising game → results. Draws whatever the PartyController reports;
 // all rules live in core/party.ts.
@@ -647,6 +648,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         // The answer shows on the player's live box, so no toast here.
         live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a', d ? bodyDataUrl(d.id, 14) : undefined);
         if (e.playerId === view?.me) clearInput();
+        if (d?.id === 'pluto') oneInAZillion();
         if (d && s.settings.mode === 'points') {
           scene.flyby(e.playerId, d.id, DESTINATIONS.findIndex((x) => x.id === d.id));
           planetBurst(d.id, e.points);

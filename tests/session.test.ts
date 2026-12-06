@@ -53,14 +53,14 @@ describe('game session', () => {
     clock.advance(5_000);
     expect(s.timeRemainingMs()).toBe(20_000);
     const a1 = await s.submit('yelow'); // typo, 1% share
-    expect(a1).toMatchObject({ matchedAnswerId: 'yellow', share: 0.01, points: 70, elapsedMs: 5_000 });
+    expect(a1).toMatchObject({ matchedAnswerId: 'yellow', share: 0.01, points: 60, elapsedMs: 5_000 });
 
     s.next();
     const a2 = await s.submit('Pluto'); // invalid
     expect(a2).toMatchObject({ matchedAnswerId: null, share: null, points: 0 });
 
     expect(s.round.status).toBe('finished');
-    expect(s.totalScore()).toBe(70);
+    expect(s.totalScore()).toBe(60);
   });
 
   it('records a blank answer on timeout', async () => {
@@ -133,7 +133,7 @@ describe('game session', () => {
     now = 3000;
     const r = await s.attempt('Yellow');
     expect(r.kind).toBe('done');
-    expect(r.kind === 'done' && r.answer).toMatchObject({ matchedAnswerId: 'yellow', points: 70, elapsedMs: 3000 });
+    expect(r.kind === 'done' && r.answer).toMatchObject({ matchedAnswerId: 'yellow', points: 60, elapsedMs: 3000 });
     expect(recorded.map((x) => x.answerId)).toEqual([null, 'yellow']);
   });
 

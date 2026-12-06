@@ -16,6 +16,8 @@
   --px: 3px;
   /* Pixel font for big display text; a crisp retro monospace for small text. */
   --font-pixel: 'Pixelify Sans', ui-monospace, monospace;
+  /* Blocky 8-bit digits that stay unambiguous (no 3/8 or 1/7 mix-ups). */
+  --font-num: 'Press Start 2P', ui-monospace, monospace;
   --font: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
   color-scheme: dark;
 }
@@ -394,3 +396,20 @@ body::after {
   .screen { padding-top: 32px; padding-bottom: 32px; gap: 18px; }
   .prompt-card { padding: 30px 28px; }
 }
+
+/* ---------- Numbers ---------- */
+
+.hud-score, .timer-secs, .points, .total, .result-pts {
+  font-family: var(--font-num);
+  font-weight: 400;
+  letter-spacing: 0;
+  font-variant-numeric: normal;
+}
+.hud-score { font-size: 0.85rem; }
+.hud-score small { font-family: var(--font-pixel); font-size: 0.85rem; margin-left: 2px; }
+.timer-secs { font-size: 1rem; }
+.timer { grid-template-columns: 3ch 1fr; }
+.points { font-size: 1.45rem; }
+.total { font-size: clamp(2.8rem, 15vw, 4.2rem); margin: 10px 0 6px; }
+.result-pts { font-size: 1rem; }
+.timer-secs { text-shadow: 0 2px 0 #000, 0 0 2px #000, 0 0 10px currentColor; }

@@ -51,7 +51,7 @@ const BODY_SCALE: Record<BodyId, number> = {
 };
 
 /** Ignition before the rocket leaves the pad. */
-const IGNITION = 650;
+const IGNITION = 800;
 /** Final stretch: the curve from the climb into orbit. */
 const INSERTION = 1000;
 /** One lap of the parking orbit. */
@@ -173,7 +173,9 @@ export class SpaceScene {
       this.launchDur = ABORT_MS;
     } else {
       this.mode = 'launch';
-      this.launchDur = 1900 + 450 * (opts.destination + 1);
+      // 5 s to the Moon up to 8 s to Pluto.
+      const far = opts.destination / (DESTINATIONS.length - 1);
+      this.launchDur = 5000 + 3000 * far;
       this.camTarget = this.H * 0.34 - this.bodyWorldY(opts.destination);
     }
     if (this.reduced) this.launchDur = 1;
@@ -300,14 +302,14 @@ export class SpaceScene {
     const T = this.launchDur;
     const camStart = IGNITION + 80;
     const camEnd = T - INSERTION * 0.35;
-    this.camY = this.camTarget * smoother((e - camStart) / (camEnd - camStart));
+    this.camY = this.camTarget * cruiseCurve((e - camStart) / (camEnd - camStart));
 
     // Ignition rumble, then the climb.
     const ign = clamp01(e / IGNITION);
     this.power = easeInCubic(ign) * 1.1 + 0.15 * clamp01((e - IGNITION) / 400);
     this.quake = Math.max(this.quake, e < IGNITION + 500 ? 0.35 * Math.sin(Math.PI * clamp01(e / (IGNITION + 500))) : 0);
     const riseStart = IGNITION * 0.75;
-    const riseEnd = IGNITION + 1100;
+    const riseEnd = IGNITION + 1700;
     const cruiseY = this.H * 0.58;
     const pad = this.padY();
     const tIns = T - INSERTION;
@@ -723,4 +725,33 @@ function bezD(a: Pt, b: Pt, c: Pt, d: Pt, u: number): Pt {
     x: 3 * m * m * (b.x - a.x) + 6 * m * u * (c.x - b.x) + 3 * u * u * (d.x - c.x),
     y: 3 * m * m * (b.y - a.y) + 6 * m * u * (c.y - b.y) + 3 * u * u * (d.y - c.y),
   };
+}
+
+/**
+ * Flight progress 0..1 over time 0..1: a slow start that keeps speeding up
+ * the farther the rocket goes, then a short braking burn before orbit.
+ */
+const CURVE: number[] = (() => {
+  const N = 400;
+  const brakeAt = 0.84;
+  const speed = (u: number) => {
+    const v = Math.pow(0.05 + Math.min(u, brakeAt), 1.9);
+    if (u <= brakeAt) return v;
+    return v * (0.5 + 0.5 * Math.cos((Math.PI * (u - brakeAt)) / (1 - brakeAt)));
+  };
+  const out = [0];
+  let sum = 0;
+  for (let i = 1; i <= N; i++) {
+    sum += speed((i - 0.5) / N);
+    out.push(sum);
+  }
+  return out.map((v) => v / sum);
+})();
+
+function cruiseCurve(t: number) {
+  const x = clamp01(t) * (CURVE.length - 1);
+  const i = Math.floor(x);
+  const a = CURVE[i]!;
+  const b = CURVE[Math.min(CURVE.length - 1, i + 1)]!;
+  return a + (b - a) * (x - i);
 }

@@ -8,6 +8,7 @@
 // (see docs in the prompt plan).
 
 import type { AnswerId, Question, RarityStats } from './model';
+import { DESTINATIONS, destinationIndex } from './scoring';
 
 /** Weight for each step of a 1-5 hand rating: each step is about 3x likelier. */
 export const HAND_RATING_WEIGHTS = [1, 3, 10, 30, 100] as const;
@@ -57,3 +58,49 @@ export function estimatedStats(question: Question, alpha = 1, players = 1000): R
 function isUsable(p: number | undefined): p is number {
   return typeof p === 'number' && Number.isFinite(p) && p > 0;
 }
+
+/** What a question's estimated answers look like across the planet tiers. */
+export interface TierSpread {
+  answers: number;
+  /** Estimated share of the most popular answer (0..1). */
+  topShare: number;
+  /** Answers per destination, Moon first, Pluto last. */
+  perTier: number[];
+  /** Why the question can't spread players across the tiers; empty when it can. */
+  problems: string[];
+}
+
+export const TIER_RULES = {
+  minAnswers: 15,
+  minTopShare: 0.15,
+  maxTopShare: 0.6,
+  /** At least this many answers on the Moon or Mercury. */
+  minCommon: 1,
+  /** At least this many answers on Neptune or Pluto. */
+  minDeepCuts: 5,
+} as const;
+
+/** Checks a question's estimated shares against TIER_RULES. */
+export function tierSpread(question: Question, alpha = 1): TierSpread {
+  const shares = Object.values(estimatedShares(question, alpha));
+  const perTier = DESTINATIONS.map(() => 0);
+  for (const s of shares) perTier[destinationIndex(s)]! += 1;
+  const topShare = shares.length ? Math.max(...shares) : 0;
+  const common = perTier[0]! + perTier[1]!;
+  const deep = perTier[perTier.length - 1]! + perTier[perTier.length - 2]!;
+  const r = TIER_RULES;
+  const problems: string[] = [];
+  if (shares.length === 0) problems.push('no popularity scores');
+  if (question.validAnswers.length < r.minAnswers)
+    problems.push(`only ${question.validAnswers.length} answers (need ${r.minAnswers})`);
+  if (shares.length && topShare < r.minTopShare)
+    problems.push(`top answer only ${pct(topShare)} (too flat, need ${pct(r.minTopShare)})`);
+  if (topShare > r.maxTopShare)
+    problems.push(`top answer ${pct(topShare)} (swamps the rest, max ${pct(r.maxTopShare)})`);
+  if (shares.length && common < r.minCommon) problems.push('no answer lands on the Moon or Mercury');
+  if (shares.length && deep < r.minDeepCuts)
+    problems.push(`only ${deep} answers reach Neptune or Pluto (need ${r.minDeepCuts})`);
+  return { answers: question.validAnswers.length, topShare, perTier, problems };
+}
+
+const pct = (x: number) => `${Math.round(x * 100)}%`;

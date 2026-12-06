@@ -250,3 +250,61 @@ describe('leaving and rematch', () => {
     expect(again.order).toHaveLength(3);
   });
 });
+
+describe('points mode', () => {
+  const pts = { mode: 'points' as const, rounds: 5, startingHearts: 1 };
+
+  it('clamps rounds to 5–20 and keeps the mode', () => {
+    const s = lobby(2, { mode: 'points', rounds: 40 });
+    expect(s.settings.mode).toBe('points');
+    expect(s.settings.rounds).toBe(20);
+    expect(lobby(2, { rounds: 1 }).settings.rounds).toBe(5);
+  });
+
+  it('a miss costs no heart and keeps the same prompt for the rest of the round', () => {
+    let { s, src } = started(3, pts);
+    const [a, b, c] = s.order as [string, string, string];
+    s = timeoutTurn(s, 15_000, src);
+    expect(playerById(s, a)!.hearts).toBe(1);
+    expect(playerById(s, a)!.eliminated).toBe(false);
+    expect(s.events.at(-1)).toMatchObject({ type: 'missed', playerId: a });
+    expect(currentPlayerId(s)).toBe(b);
+    expect(s.promptId).toBe('p1');
+    s = submitPartyAnswer(s, b, ok('x'), 15_100, src).state;
+    expect(currentPlayerId(s)).toBe(c);
+    expect(s.round).toBe(1);
+  });
+
+  it('each round brings a new prompt and the first turn moves one seat along', () => {
+    let { s, src } = started(3, pts);
+    const [, b] = s.order as [string, string, string];
+    let t = 0;
+    for (let i = 0; i < 3; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`r1-${i}`), (t += 10), src).state;
+    expect(s.round).toBe(2);
+    expect(s.promptId).toBe('p2');
+    expect(currentPlayerId(s)).toBe(b);
+  });
+
+  it('keeps the turn timer fixed instead of shrinking', () => {
+    let { s, src } = started(2, { ...pts, turnSeconds: 12, shrinkPerLap: 2 });
+    let t = 0;
+    for (let i = 0; i < 6; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 10), src).state;
+    expect(s.turnMs).toBe(12_000);
+  });
+
+  it('ends after the last round with the top score winning and no hearts earned', () => {
+    let { s, src } = started(2, { ...pts, pointsPerHeart: 100 });
+    const [a, b] = s.order as [string, string];
+    let t = 0;
+    for (let r = 0; r < 5; r++) {
+      for (let i = 0; i < 2; i++) {
+        const who = currentPlayerId(s)!;
+        s = submitPartyAnswer(s, who, ok(`r${r}-${i}`, who === b ? 100 : 20), (t += 10), src).state;
+      }
+    }
+    expect(s.phase).toBe('finished');
+    expect(s.winnerId).toBe(b);
+    expect(playerById(s, b)!.hearts).toBe(1);
+    expect(standings(s).map((p) => p.id)).toEqual([b, a]);
+  });
+});

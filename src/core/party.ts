@@ -6,7 +6,16 @@
 import type { PlayerId, QuestionId } from './model';
 import { seededRandom, shuffled } from './random';
 
+/**
+ * hearts: run out of hearts and you're out; great answers earn hearts back.
+ * points: a fixed number of rounds, no hearts, highest score wins.
+ */
+export type PartyMode = 'hearts' | 'points';
+
 export interface PartySettings {
+  mode: PartyMode;
+  /** Points mode: how many rounds (everyone answers once per round). */
+  rounds: number;
   maxPlayers: number;
   startingHearts: number;
   pointsPerHeart: number;
@@ -17,6 +26,8 @@ export interface PartySettings {
 }
 
 export const DEFAULT_SETTINGS: PartySettings = {
+  mode: 'hearts',
+  rounds: 10,
   maxPlayers: 8,
   startingHearts: 3,
   pointsPerHeart: 300,
@@ -26,7 +37,10 @@ export const DEFAULT_SETTINGS: PartySettings = {
   minSeconds: 6,
 };
 
-export const SETTING_LIMITS: Record<keyof PartySettings, { min: number; max: number; step: number }> = {
+export type NumericSetting = Exclude<keyof PartySettings, 'mode'>;
+
+export const SETTING_LIMITS: Record<NumericSetting, { min: number; max: number; step: number }> = {
+  rounds: { min: 5, max: 20, step: 1 },
   maxPlayers: { min: 2, max: 12, step: 1 },
   startingHearts: { min: 1, max: 5, step: 1 },
   pointsPerHeart: { min: 100, max: 1000, step: 50 },
@@ -38,7 +52,8 @@ export const SETTING_LIMITS: Record<keyof PartySettings, { min: number; max: num
 
 export function clampSettings(s: Partial<PartySettings>, base = DEFAULT_SETTINGS): PartySettings {
   const out = { ...base };
-  for (const key of Object.keys(SETTING_LIMITS) as (keyof PartySettings)[]) {
+  if (s.mode === 'hearts' || s.mode === 'points') out.mode = s.mode;
+  for (const key of Object.keys(SETTING_LIMITS) as NumericSetting[]) {
     const v = s[key];
     if (typeof v !== 'number' || Number.isNaN(v)) continue;
     const { min, max, step } = SETTING_LIMITS[key];
@@ -99,6 +114,9 @@ export interface PartyState {
    * player misses too, or every other player has had one more turn.
    */
   strike: { by: PlayerId; turnsLeft: number } | null;
+  /** Points mode: the current round (1-based) and turns left in it. */
+  round: number;
+  roundTurnsLeft: number;
   turnsTaken: number;
   winnerId: PlayerId | null;
   /** Increases with every event, so clients can tell new events from old. */
@@ -113,6 +131,8 @@ export type PartyEvent =
   | { seq: number; type: 'prompt'; promptId: QuestionId; number: number }
   | { seq: number; type: 'answer'; playerId: PlayerId; canonical: string; points: number }
   | { seq: number; type: 'heart-lost'; playerId: PlayerId; hearts: number }
+  /** Points mode: the timer ran out, no points this round. */
+  | { seq: number; type: 'missed'; playerId: PlayerId }
   | { seq: number; type: 'heart-gained'; playerId: PlayerId; hearts: number }
   | { seq: number; type: 'eliminated'; playerId: PlayerId }
   | { seq: number; type: 'finished'; winnerId: PlayerId | null };
@@ -200,6 +220,8 @@ export function createParty(
     usedPrompts: [],
     said: [],
     strike: null,
+    round: 0,
+    roundTurnsLeft: 0,
     turnsTaken: 0,
     winnerId: null,
     seq: 0,
@@ -281,12 +303,16 @@ export function startParty(state: PartyState, now: number, prompts: PromptSource
     promptNumber: 0,
     turnsTaken: 0,
     winnerId: null,
+    round: 1,
+    roundTurnsLeft: order.length,
   };
   s = emit(s, { type: 'started' });
   return newPrompt(s, now, prompts, 0);
 }
 
 function turnMsFor(settings: PartySettings, lap: number): number {
+  // Points mode keeps the clock fixed so every turn is equally fair.
+  if (settings.mode === 'points') return settings.turnSeconds * 1000;
   return Math.max(settings.minSeconds, settings.turnSeconds - lap * settings.shrinkPerLap) * 1000;
 }
 
@@ -371,15 +397,17 @@ export function submitPartyAnswer(
   }));
   s = emit(s, { type: 'answer', playerId, canonical: judged.canonical, points: judged.points });
 
-  // Bonus hearts from score.
+  // Bonus hearts from score (hearts mode only).
   const p = playerById(s, playerId)!;
   const earned = Math.floor(p.score / s.settings.pointsPerHeart);
-  if (earned > p.heartsFromScore) {
+  if (s.settings.mode === 'hearts' && earned > p.heartsFromScore) {
     const gained = earned - p.heartsFromScore;
     const hearts = Math.min(s.settings.maxHearts, p.hearts + gained);
     s = updatePlayer(s, playerId, (q) => ({ ...q, heartsFromScore: earned, hearts }));
     if (hearts > p.hearts) s = emit(s, { type: 'heart-gained', playerId, hearts });
   }
+
+  if (s.settings.mode === 'points') return { state: endPointsTurn(s, now, prompts), outcome: { kind: 'ok' } };
 
   // Prompt used up: everyone keeps their hearts, fresh prompt.
   const { index, wrapped } = nextActiveIndex(s, s.turn);
@@ -419,7 +447,38 @@ export function timeoutTurn(state: PartyState, now: number, prompts: PromptSourc
   const id = currentPlayerId(state);
   if (!id) return state;
   if (turnRemainingMs(state, now) > 0) return state;
+  if (state.settings.mode === 'points') {
+    const s = emit({ ...state, turnsTaken: state.turnsTaken + 1 }, { type: 'missed', playerId: id });
+    return endPointsTurn(s, now, prompts);
+  }
   return loseHeart(state, id, now, prompts);
+}
+
+/**
+ * Points mode: a turn is over. Each round everyone answers once on the
+ * round's prompt; the next round brings a new prompt and the first turn
+ * moves one seat along. After the last round the top score wins.
+ */
+function endPointsTurn(s: PartyState, now: number, prompts: PromptSource): PartyState {
+  const active = activePlayers(s).length;
+  const left = Math.min(s.roundTurnsLeft, active) - 1;
+  if (active <= 1) return finish(s);
+  if (left <= 0) {
+    if (s.round >= s.settings.rounds) return finish(s);
+    const round = s.round + 1;
+    const start = firstActiveFrom(s, (round - 1) % s.order.length);
+    return newPrompt({ ...s, round, roundTurnsLeft: active }, now, prompts, start);
+  }
+  const { index } = nextActiveIndex(s, s.turn);
+  s = { ...s, roundTurnsLeft: left };
+  // Every answer on this prompt is taken: fresh prompt, same round.
+  if (s.said.length >= s.promptAnswerCount) return newPrompt(s, now, prompts, index);
+  return { ...s, turn: index, turnStartedAt: now, turnMs: turnMsFor(s.settings, 0) };
+}
+
+function firstActiveFrom(s: PartyState, i: number): number {
+  const p = playerById(s, s.order[i]!);
+  return p && !p.eliminated && !p.spectator ? i : nextActiveIndex(s, i).index;
 }
 
 function loseHeart(state: PartyState, id: PlayerId, now: number, prompts: PromptSource): PartyState {
@@ -447,8 +506,13 @@ function checkFinished(s: PartyState): boolean {
   return activePlayers(s).length <= 1;
 }
 
+/** Points ranking: score, then the single rarest answer as a tiebreak. */
+const byPoints = (a: PartyPlayer, b: PartyPlayer) =>
+  b.score - a.score || (b.rarest?.points ?? 0) - (a.rarest?.points ?? 0);
+
 function finish(s: PartyState): PartyState {
-  const winner = activePlayers(s)[0] ?? null;
+  const pool = s.settings.mode === 'points' ? activePlayers(s).slice().sort(byPoints) : activePlayers(s);
+  const winner = pool[0] ?? null;
   const done: PartyState = { ...s, phase: 'finished', winnerId: winner?.id ?? null };
   return emit(done, { type: 'finished', winnerId: done.winnerId });
 }
@@ -484,6 +548,7 @@ export function backToLobby(state: PartyState): PartyState {
 
 /** Final placing: winner first, then by how long they survived, then score. */
 export function standings(state: PartyState): PartyPlayer[] {
+  if (state.settings.mode === 'points') return seatedPlayers(state).slice().sort(byPoints);
   return seatedPlayers(state)
     .slice()
     .sort((a, b) => {

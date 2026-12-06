@@ -3572,6 +3572,820 @@
           ]
         }
       ]
+    },
+    {
+      "id": "q021",
+      "prompt": "Name an Ivy League school.",
+      "tags": [
+        "category:education"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "harvard",
+          "canonical": "Harvard",
+          "aliases": [
+            "Harvard University"
+          ]
+        },
+        {
+          "id": "yale",
+          "canonical": "Yale",
+          "aliases": [
+            "Yale University"
+          ]
+        },
+        {
+          "id": "princeton",
+          "canonical": "Princeton",
+          "aliases": [
+            "Princeton University"
+          ]
+        },
+        {
+          "id": "columbia",
+          "canonical": "Columbia",
+          "aliases": [
+            "Columbia University"
+          ]
+        },
+        {
+          "id": "university-of-pennsylvania",
+          "canonical": "University of Pennsylvania",
+          "aliases": [
+            "UPenn",
+            "Penn"
+          ]
+        },
+        {
+          "id": "brown",
+          "canonical": "Brown",
+          "aliases": [
+            "Brown University"
+          ]
+        },
+        {
+          "id": "dartmouth",
+          "canonical": "Dartmouth",
+          "aliases": [
+            "Dartmouth College"
+          ]
+        },
+        {
+          "id": "cornell",
+          "canonical": "Cornell",
+          "aliases": [
+            "Cornell University"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q022",
+      "prompt": "Name an app you might have on your phone.",
+      "tags": [
+        "category:tech"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "instagram",
+          "canonical": "Instagram",
+          "aliases": [
+            "IG",
+            "Insta"
+          ]
+        },
+        {
+          "id": "tiktok",
+          "canonical": "TikTok",
+          "aliases": []
+        },
+        {
+          "id": "snapchat",
+          "canonical": "Snapchat",
+          "aliases": [
+            "Snap"
+          ]
+        },
+        {
+          "id": "youtube",
+          "canonical": "YouTube",
+          "aliases": []
+        },
+        {
+          "id": "messages",
+          "canonical": "Messages",
+          "aliases": [
+            "iMessage",
+            "Texts"
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "canonical": "WhatsApp",
+          "aliases": []
+        },
+        {
+          "id": "facebook",
+          "canonical": "Facebook",
+          "aliases": [
+            "FB"
+          ]
+        },
+        {
+          "id": "messenger",
+          "canonical": "Messenger",
+          "aliases": [
+            "Facebook Messenger"
+          ]
+        },
+        {
+          "id": "x",
+          "canonical": "X",
+          "aliases": [
+            "Twitter"
+          ]
+        },
+        {
+          "id": "discord",
+          "canonical": "Discord",
+          "aliases": []
+        },
+        {
+          "id": "spotify",
+          "canonical": "Spotify",
+          "aliases": []
+        },
+        {
+          "id": "apple-music",
+          "canonical": "Apple Music",
+          "aliases": []
+        },
+        {
+          "id": "netflix",
+          "canonical": "Netflix",
+          "aliases": []
+        },
+        {
+          "id": "hulu",
+          "canonical": "Hulu",
+          "aliases": []
+        },
+        {
+          "id": "disney",
+          "canonical": "Disney+",
+          "aliases": [
+            "Disney Plus"
+          ]
+        },
+        {
+          "id": "max",
+          "canonical": "Max",
+          "aliases": [
+            "HBO Max"
+          ]
+        },
+        {
+          "id": "prime-video",
+          "canonical": "Prime Video",
+          "aliases": [
+            "Amazon Prime Video"
+          ]
+        },
+        {
+          "id": "amazon",
+          "canonical": "Amazon",
+          "aliases": []
+        },
+        {
+          "id": "uber",
+          "canonical": "Uber",
+          "aliases": []
+        },
+        {
+          "id": "uber-eats",
+          "canonical": "Uber Eats",
+          "aliases": []
+        },
+        {
+          "id": "lyft",
+          "canonical": "Lyft",
+          "aliases": []
+        },
+        {
+          "id": "doordash",
+          "canonical": "DoorDash",
+          "aliases": []
+        },
+        {
+          "id": "grubhub",
+          "canonical": "Grubhub",
+          "aliases": []
+        },
+        {
+          "id": "google-maps",
+          "canonical": "Google Maps",
+          "aliases": []
+        },
+        {
+          "id": "apple-maps",
+          "canonical": "Apple Maps",
+          "aliases": [
+            "Maps"
+          ]
+        },
+        {
+          "id": "waze",
+          "canonical": "Waze",
+          "aliases": []
+        },
+        {
+          "id": "gmail",
+          "canonical": "Gmail",
+          "aliases": []
+        },
+        {
+          "id": "outlook",
+          "canonical": "Outlook",
+          "aliases": []
+        },
+        {
+          "id": "mail",
+          "canonical": "Mail",
+          "aliases": []
+        },
+        {
+          "id": "google-chrome",
+          "canonical": "Google Chrome",
+          "aliases": [
+            "Chrome"
+          ]
+        },
+        {
+          "id": "safari",
+          "canonical": "Safari",
+          "aliases": []
+        },
+        {
+          "id": "google",
+          "canonical": "Google",
+          "aliases": []
+        },
+        {
+          "id": "camera",
+          "canonical": "Camera",
+          "aliases": []
+        },
+        {
+          "id": "photos",
+          "canonical": "Photos",
+          "aliases": []
+        },
+        {
+          "id": "clock",
+          "canonical": "Clock",
+          "aliases": []
+        },
+        {
+          "id": "calculator",
+          "canonical": "Calculator",
+          "aliases": []
+        },
+        {
+          "id": "calendar",
+          "canonical": "Calendar",
+          "aliases": []
+        },
+        {
+          "id": "notes",
+          "canonical": "Notes",
+          "aliases": []
+        },
+        {
+          "id": "weather",
+          "canonical": "Weather",
+          "aliases": []
+        },
+        {
+          "id": "settings",
+          "canonical": "Settings",
+          "aliases": []
+        },
+        {
+          "id": "app-store",
+          "canonical": "App Store",
+          "aliases": []
+        },
+        {
+          "id": "google-play",
+          "canonical": "Google Play",
+          "aliases": [
+            "Play Store"
+          ]
+        },
+        {
+          "id": "facetime",
+          "canonical": "FaceTime",
+          "aliases": []
+        },
+        {
+          "id": "phone",
+          "canonical": "Phone",
+          "aliases": []
+        },
+        {
+          "id": "contacts",
+          "canonical": "Contacts",
+          "aliases": []
+        },
+        {
+          "id": "wallet",
+          "canonical": "Wallet",
+          "aliases": [
+            "Apple Wallet"
+          ]
+        },
+        {
+          "id": "venmo",
+          "canonical": "Venmo",
+          "aliases": []
+        },
+        {
+          "id": "cash-app",
+          "canonical": "Cash App",
+          "aliases": []
+        },
+        {
+          "id": "paypal",
+          "canonical": "PayPal",
+          "aliases": []
+        },
+        {
+          "id": "zelle",
+          "canonical": "Zelle",
+          "aliases": []
+        },
+        {
+          "id": "pinterest",
+          "canonical": "Pinterest",
+          "aliases": []
+        },
+        {
+          "id": "reddit",
+          "canonical": "Reddit",
+          "aliases": []
+        },
+        {
+          "id": "linkedin",
+          "canonical": "LinkedIn",
+          "aliases": []
+        },
+        {
+          "id": "threads",
+          "canonical": "Threads",
+          "aliases": []
+        },
+        {
+          "id": "telegram",
+          "canonical": "Telegram",
+          "aliases": []
+        },
+        {
+          "id": "signal",
+          "canonical": "Signal",
+          "aliases": []
+        },
+        {
+          "id": "zoom",
+          "canonical": "Zoom",
+          "aliases": []
+        },
+        {
+          "id": "microsoft-teams",
+          "canonical": "Microsoft Teams",
+          "aliases": [
+            "Teams"
+          ]
+        },
+        {
+          "id": "slack",
+          "canonical": "Slack",
+          "aliases": []
+        },
+        {
+          "id": "google-drive",
+          "canonical": "Google Drive",
+          "aliases": [
+            "Drive"
+          ]
+        },
+        {
+          "id": "google-docs",
+          "canonical": "Google Docs",
+          "aliases": [
+            "Docs"
+          ]
+        },
+        {
+          "id": "dropbox",
+          "canonical": "Dropbox",
+          "aliases": []
+        },
+        {
+          "id": "canvas",
+          "canonical": "Canvas",
+          "aliases": []
+        },
+        {
+          "id": "google-classroom",
+          "canonical": "Google Classroom",
+          "aliases": [
+            "Classroom"
+          ]
+        },
+        {
+          "id": "duolingo",
+          "canonical": "Duolingo",
+          "aliases": []
+        },
+        {
+          "id": "chatgpt",
+          "canonical": "ChatGPT",
+          "aliases": []
+        },
+        {
+          "id": "claude",
+          "canonical": "Claude",
+          "aliases": []
+        },
+        {
+          "id": "gemini",
+          "canonical": "Gemini",
+          "aliases": []
+        },
+        {
+          "id": "shazam",
+          "canonical": "Shazam",
+          "aliases": []
+        },
+        {
+          "id": "soundcloud",
+          "canonical": "SoundCloud",
+          "aliases": []
+        },
+        {
+          "id": "pandora",
+          "canonical": "Pandora",
+          "aliases": []
+        },
+        {
+          "id": "audible",
+          "canonical": "Audible",
+          "aliases": []
+        },
+        {
+          "id": "kindle",
+          "canonical": "Kindle",
+          "aliases": []
+        },
+        {
+          "id": "twitch",
+          "canonical": "Twitch",
+          "aliases": []
+        },
+        {
+          "id": "roblox",
+          "canonical": "Roblox",
+          "aliases": []
+        },
+        {
+          "id": "minecraft",
+          "canonical": "Minecraft",
+          "aliases": []
+        },
+        {
+          "id": "clash-royale",
+          "canonical": "Clash Royale",
+          "aliases": []
+        },
+        {
+          "id": "clash-of-clans",
+          "canonical": "Clash of Clans",
+          "aliases": []
+        },
+        {
+          "id": "candy-crush",
+          "canonical": "Candy Crush",
+          "aliases": []
+        },
+        {
+          "id": "subway-surfers",
+          "canonical": "Subway Surfers",
+          "aliases": []
+        },
+        {
+          "id": "pokemon-go",
+          "canonical": "Pokemon GO",
+          "aliases": []
+        },
+        {
+          "id": "fortnite",
+          "canonical": "Fortnite",
+          "aliases": []
+        },
+        {
+          "id": "among-us",
+          "canonical": "Among Us",
+          "aliases": []
+        },
+        {
+          "id": "wordle",
+          "canonical": "Wordle",
+          "aliases": [
+            "NYT Games"
+          ]
+        },
+        {
+          "id": "chess",
+          "canonical": "Chess",
+          "aliases": [
+            "Chess.com"
+          ]
+        },
+        {
+          "id": "bereal",
+          "canonical": "BeReal",
+          "aliases": []
+        },
+        {
+          "id": "tinder",
+          "canonical": "Tinder",
+          "aliases": []
+        },
+        {
+          "id": "hinge",
+          "canonical": "Hinge",
+          "aliases": []
+        },
+        {
+          "id": "bumble",
+          "canonical": "Bumble",
+          "aliases": []
+        },
+        {
+          "id": "yelp",
+          "canonical": "Yelp",
+          "aliases": []
+        },
+        {
+          "id": "starbucks",
+          "canonical": "Starbucks",
+          "aliases": []
+        },
+        {
+          "id": "mcdonald-s",
+          "canonical": "McDonald's",
+          "aliases": []
+        },
+        {
+          "id": "chick-fil-a",
+          "canonical": "Chick-fil-A",
+          "aliases": []
+        },
+        {
+          "id": "target",
+          "canonical": "Target",
+          "aliases": []
+        },
+        {
+          "id": "walmart",
+          "canonical": "Walmart",
+          "aliases": []
+        },
+        {
+          "id": "costco",
+          "canonical": "Costco",
+          "aliases": []
+        },
+        {
+          "id": "shein",
+          "canonical": "Shein",
+          "aliases": []
+        },
+        {
+          "id": "temu",
+          "canonical": "Temu",
+          "aliases": []
+        },
+        {
+          "id": "ebay",
+          "canonical": "eBay",
+          "aliases": []
+        },
+        {
+          "id": "etsy",
+          "canonical": "Etsy",
+          "aliases": []
+        },
+        {
+          "id": "depop",
+          "canonical": "Depop",
+          "aliases": []
+        },
+        {
+          "id": "airbnb",
+          "canonical": "Airbnb",
+          "aliases": []
+        },
+        {
+          "id": "expedia",
+          "canonical": "Expedia",
+          "aliases": []
+        },
+        {
+          "id": "hawaiian-airlines",
+          "canonical": "Hawaiian Airlines",
+          "aliases": []
+        },
+        {
+          "id": "southwest",
+          "canonical": "Southwest",
+          "aliases": [
+            "Southwest Airlines"
+          ]
+        },
+        {
+          "id": "united",
+          "canonical": "United",
+          "aliases": [
+            "United Airlines"
+          ]
+        },
+        {
+          "id": "capcut",
+          "canonical": "CapCut",
+          "aliases": []
+        },
+        {
+          "id": "vsco",
+          "canonical": "VSCO",
+          "aliases": []
+        },
+        {
+          "id": "lightroom",
+          "canonical": "Lightroom",
+          "aliases": []
+        },
+        {
+          "id": "picsart",
+          "canonical": "Picsart",
+          "aliases": []
+        },
+        {
+          "id": "life360",
+          "canonical": "Life360",
+          "aliases": []
+        },
+        {
+          "id": "find-my",
+          "canonical": "Find My",
+          "aliases": []
+        },
+        {
+          "id": "strava",
+          "canonical": "Strava",
+          "aliases": []
+        },
+        {
+          "id": "nike-run-club",
+          "canonical": "Nike Run Club",
+          "aliases": []
+        },
+        {
+          "id": "myfitnesspal",
+          "canonical": "MyFitnessPal",
+          "aliases": []
+        },
+        {
+          "id": "fitness",
+          "canonical": "Fitness",
+          "aliases": []
+        },
+        {
+          "id": "health",
+          "canonical": "Health",
+          "aliases": []
+        },
+        {
+          "id": "headspace",
+          "canonical": "Headspace",
+          "aliases": []
+        },
+        {
+          "id": "calm",
+          "canonical": "Calm",
+          "aliases": []
+        },
+        {
+          "id": "notion",
+          "canonical": "Notion",
+          "aliases": []
+        },
+        {
+          "id": "todoist",
+          "canonical": "Todoist",
+          "aliases": []
+        },
+        {
+          "id": "authenticator",
+          "canonical": "Authenticator",
+          "aliases": [
+            "Google Authenticator"
+          ]
+        },
+        {
+          "id": "1password",
+          "canonical": "1Password",
+          "aliases": []
+        },
+        {
+          "id": "files",
+          "canonical": "Files",
+          "aliases": []
+        },
+        {
+          "id": "translate",
+          "canonical": "Translate",
+          "aliases": [
+            "Google Translate"
+          ]
+        },
+        {
+          "id": "shortcuts",
+          "canonical": "Shortcuts",
+          "aliases": []
+        },
+        {
+          "id": "tips",
+          "canonical": "Tips",
+          "aliases": []
+        },
+        {
+          "id": "podcasts",
+          "canonical": "Podcasts",
+          "aliases": [
+            "Apple Podcasts"
+          ]
+        },
+        {
+          "id": "apple-tv",
+          "canonical": "Apple TV",
+          "aliases": []
+        },
+        {
+          "id": "peacock",
+          "canonical": "Peacock",
+          "aliases": []
+        },
+        {
+          "id": "paramount",
+          "canonical": "Paramount+",
+          "aliases": [
+            "Paramount Plus"
+          ]
+        },
+        {
+          "id": "crunchyroll",
+          "canonical": "Crunchyroll",
+          "aliases": []
+        },
+        {
+          "id": "robinhood",
+          "canonical": "Robinhood",
+          "aliases": []
+        },
+        {
+          "id": "coinbase",
+          "canonical": "Coinbase",
+          "aliases": []
+        },
+        {
+          "id": "chase",
+          "canonical": "Chase",
+          "aliases": []
+        },
+        {
+          "id": "bank-of-america",
+          "canonical": "Bank of America",
+          "aliases": []
+        },
+        {
+          "id": "instacart",
+          "canonical": "Instacart",
+          "aliases": []
+        }
+      ]
     }
   ]
 }

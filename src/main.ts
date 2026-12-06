@@ -8,6 +8,10 @@ import { createFakeRarityProvider } from './services/fakeRarity';
 import { localPlayer } from './services/player';
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { mountApp } from './ui/app';
+import { mountParty } from './ui/party/partyApp';
+import { PartyController } from './services/partyController';
+import { createLocalTransport } from './services/room';
+import { createSupabaseTransport } from './services/supabaseRoom';
 import './ui/styles.css';
 
 const questions = questionBank.questions;
@@ -20,6 +24,32 @@ const rarity = createBlendedRarityProvider(real, prior, {
 const player = localPlayer();
 
 const root = document.querySelector<HTMLElement>('#app')!;
-mountApp(root, () =>
-  createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity, mode: 'solo' }),
-);
+// Add ?local to the address to test Rocket Party across tabs on one device.
+const localRooms = new URLSearchParams(location.search).has('local');
+
+let stopSolo: (() => void) | null = null;
+
+function solo() {
+  stopSolo = mountApp(
+    root,
+    () => createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity, mode: 'solo' }),
+    { onParty: party },
+  );
+}
+
+function party() {
+  stopSolo?.();
+  stopSolo = null;
+  mountParty(root, {
+    controller: () =>
+      new PartyController({
+        questions,
+        rarity,
+        playerId: localRooms ? `${player.id.slice(0, 24)}${Math.random().toString(16).slice(2, 14).padEnd(12, '0')}` : player.id,
+        transport: () => (localRooms ? createLocalTransport() : createSupabaseTransport(SUPABASE_URL, SUPABASE_KEY)),
+      }),
+    onExit: solo,
+  });
+}
+
+solo();

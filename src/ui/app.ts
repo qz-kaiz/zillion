@@ -14,7 +14,11 @@ export type SessionFactory = () => GameSession;
 
 const TICK_MS = 100;
 
-export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
+export interface AppOptions {
+  onParty?: () => void;
+}
+
+export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: AppOptions = {}): () => void {
   const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
   const layer = h('div', { class: 'layer' });
   root.replaceChildren(canvas, layer);
@@ -57,7 +61,10 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
         { class: 'start-hero' },
         h('h1', { class: 'logo' }, 'ZILLION'),
         orbit,
-        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Launch'),
+        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Solo'),
+        opts.onParty
+          ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
+          : null,
       ),
       h('p', { class: 'start-foot' }, '✦ one in a zillion ✦'),
     );
@@ -358,4 +365,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
   }
 
   show(startScreen());
+  return () => {
+    stopTimer();
+    scene.destroy();
+  };
 }

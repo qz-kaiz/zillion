@@ -1,0 +1,615 @@
+// Rocket Party screens: menu → lobby (rockets on the pads) → liftoff →
+// cruising game → results. Draws whatever the PartyController reports;
+// all rules live in core/party.ts.
+
+import {
+  currentPlayerId,
+  playerById,
+  seatedPlayers,
+  SETTING_LIMITS,
+  standings,
+  turnRemainingMs,
+  type PartyEvent,
+  type PartySettings,
+  type PartyState,
+} from '../../core/party';
+import { destinationFor, DESTINATIONS } from '../../core/scoring';
+import type { PartyController, PartyView } from '../../services/partyController';
+import { normalizeRoomCode } from '../../services/partyController';
+import { h } from '../dom';
+import { BODY_COLOR } from '../space/pixels';
+import { PartyScene } from '../space/partyScene';
+import { rocketColor, rocketDataUrl } from '../space/rockets';
+
+export interface PartyAppDeps {
+  controller: () => PartyController;
+  onExit: () => void;
+}
+
+const NAME_KEY = 'zillion.name';
+const SETTING_LABELS: { key: keyof PartySettings; label: string; unit?: string }[] = [
+  { key: 'maxPlayers', label: 'Max players' },
+  { key: 'startingHearts', label: 'Starting hearts' },
+  { key: 'pointsPerHeart', label: 'Points per bonus heart', unit: 'pts' },
+  { key: 'maxHearts', label: 'Max hearts' },
+  { key: 'turnSeconds', label: 'Turn timer', unit: 's' },
+  { key: 'shrinkPerLap', label: 'Timer shrink per lap', unit: 's' },
+  { key: 'minSeconds', label: 'Shortest turn', unit: 's' },
+];
+
+export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
+  const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
+  const layer = h('div', { class: 'layer party' });
+  const tags = h('div', { class: 'rocket-tags', 'aria-hidden': 'true' });
+  const toasts = h('div', { class: 'toasts', 'aria-live': 'polite' });
+  root.replaceChildren(canvas, tags, layer, toasts);
+  const scene = new PartyScene(canvas);
+
+  let ctl: PartyController | null = null;
+  let view: PartyView | null = null;
+  let lastSeq = 0;
+  let shownPhase: PartyState['phase'] | 'menu' = 'menu';
+  let raf = 0;
+  let launching = false;
+  let launchEndsAt = 0;
+  let resultsTimer: number | undefined;
+
+  // Elements of the game screen updated in place.
+  let gameEls: {
+    prompt: HTMLElement;
+    promptNo: HTMLElement;
+    chips: HTMLElement;
+    banner: HTMLElement;
+    secs: HTMLElement;
+    bar: HTMLElement;
+    answer: HTMLElement;
+    input: HTMLInputElement;
+    notice: HTMLElement;
+    status: HTMLElement;
+  } | null = null;
+
+  const show = (screen: HTMLElement) => {
+    layer.replaceChildren(screen);
+    screen.querySelector<HTMLElement>('[autofocus]')?.focus({ preventScroll: true });
+  };
+
+  const toast = (text: string, color = '#ffd23f', big = false) => {
+    const el = h('div', { class: `toast${big ? ' big' : ''}`, style: `--c:${color}` }, text);
+    toasts.append(el);
+    window.setTimeout(() => el.remove(), big ? 2600 : 1900);
+  };
+
+  const exit = () => {
+    cancelAnimationFrame(raf);
+    window.clearTimeout(resultsTimer);
+    ctl?.leave();
+    scene.destroy();
+    window.removeEventListener('resize', placeTags);
+    deps.onExit();
+  };
+
+  // ---------- Menu ----------
+
+  function menu(error?: string) {
+    shownPhase = 'menu';
+    scene.setGround();
+    scene.setRockets([]);
+    scene.setBaseline(window.innerHeight * 0.78);
+    tags.replaceChildren();
+    const name = h('input', {
+      class: 'answer-input',
+      placeholder: 'Your name',
+      maxlength: 14,
+      value: localStorage.getItem(NAME_KEY) ?? '',
+      autocomplete: 'off',
+      'aria-label': 'Your name',
+      autofocus: true,
+    });
+    const code = h('input', {
+      class: 'answer-input code-input',
+      placeholder: 'CODE',
+      maxlength: 4,
+      autocomplete: 'off',
+      autocapitalize: 'characters',
+      'aria-label': 'Room code',
+    });
+    code.addEventListener('input', () => (code.value = normalizeRoomCode(code.value)));
+    const err = h('p', { class: 'form-error', role: 'alert' }, error ?? '');
+    const busy = (b: boolean) => layer.querySelectorAll('button').forEach((x) => (x.disabled = b));
+    const getName = () => {
+      const n = name.value.trim();
+      if (!n) {
+        err.textContent = 'Enter your name first.';
+        name.focus();
+        return null;
+      }
+      localStorage.setItem(NAME_KEY, n);
+      return n;
+    };
+    const create = async () => {
+      const n = getName();
+      if (!n) return;
+      busy(true);
+      err.textContent = 'Opening a room…';
+      try {
+        start();
+        await ctl!.host(n);
+      } catch (e) {
+        busy(false);
+        err.textContent = e instanceof Error ? e.message : 'Could not open a room.';
+      }
+    };
+    const join = async () => {
+      const n = getName();
+      if (!n) return;
+      const c = normalizeRoomCode(code.value);
+      if (c.length !== 4) {
+        err.textContent = 'Room codes are 4 letters.';
+        code.focus();
+        return;
+      }
+      busy(true);
+      err.textContent = `Looking for room ${c}…`;
+      try {
+        start();
+        await ctl!.join(c, n);
+      } catch (e) {
+        busy(false);
+        err.textContent = e instanceof Error ? e.message : 'Could not join.';
+      }
+    };
+    show(
+      h(
+        'main',
+        { class: 'screen party-menu' },
+        h('div', { class: 'spacer' }),
+        h(
+          'section',
+          { class: 'panel menu-card' },
+          h('p', { class: 'eyebrow' }, 'Multiplayer'),
+          h('h1', { class: 'party-title' }, 'ROCKET PARTY'),
+          name,
+          h('button', { class: 'btn btn-primary', onclick: create }, 'Create room'),
+          h('div', { class: 'or' }, h('span', {}, 'or join one')),
+          h(
+            'form',
+            {
+              class: 'join-row',
+              onsubmit: (e: Event) => {
+                e.preventDefault();
+                void join();
+              },
+            },
+            code,
+            h('button', { class: 'btn', type: 'submit' }, 'Join'),
+          ),
+          err,
+        ),
+        h('button', { class: 'link-btn', onclick: exit }, '← Back to solo'),
+        h('div', { class: 'spacer' }),
+      ),
+    );
+  }
+
+  function start() {
+    ctl?.leave();
+    ctl = deps.controller();
+    lastSeq = 0;
+    ctl.onChange((v) => {
+      view = v;
+      render();
+    });
+    ctl.onNotice((text) => {
+      if (gameEls) {
+        const n = gameEls.notice;
+        n.textContent = text;
+        n.classList.remove('show');
+        void n.offsetWidth;
+        n.classList.add('show');
+        gameEls.input.classList.remove('shake');
+        void gameEls.input.offsetWidth;
+        gameEls.input.classList.add('shake');
+        gameEls.input.select();
+        window.setTimeout(() => n.classList.remove('show'), 1600);
+      } else {
+        toast(text, '#ff4f7b');
+      }
+    });
+  }
+
+  // ---------- Rendering ----------
+
+  function render() {
+    const s = view?.state;
+    if (!s) return;
+    syncRockets(s);
+    if (s.phase !== shownPhase) {
+      const from = shownPhase;
+      shownPhase = s.phase;
+      if (s.phase === 'lobby') lobby(s);
+      else if (s.phase === 'playing') {
+        game(s);
+        if (from === 'lobby' || from === 'menu') void launchSequence(s);
+      } else if (s.phase === 'finished') {
+        updateGame(s);
+        resultsTimer = window.setTimeout(() => results(), 2600);
+      }
+    } else if (s.phase === 'lobby') {
+      lobby(s);
+    } else if (s.phase === 'playing') {
+      updateGame(s);
+    }
+    playEvents(s);
+    placeTags();
+  }
+
+  function syncRockets(s: PartyState) {
+    const cur = currentPlayerId(s);
+    scene.setRockets(
+      seatedPlayers(s).map((p) => ({ id: p.id, color: p.color, active: p.id === cur && !launching, out: p.eliminated })),
+    );
+    // Name tags under each rocket.
+    const nodes = seatedPlayers(s).map((p) => {
+      const hearts = s.phase === 'lobby' ? '' : '♥'.repeat(p.hearts);
+      return h(
+        'div',
+        {
+          class: `tag${p.id === cur ? ' active' : ''}${p.eliminated ? ' out' : ''}${p.id === view?.me ? ' me' : ''}`,
+          'data-id': p.id,
+          style: `--c:${rocketColor(p.color).main}`,
+        },
+        h('span', { class: 'tag-name' }, p.name + (p.id === s.hostId ? ' ★' : '')),
+        s.phase === 'lobby' ? null : h('span', { class: 'tag-hearts' }, hearts || '✕'),
+        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, String(p.score)),
+      );
+    });
+    tags.replaceChildren(...nodes);
+  }
+
+  const placeTags = () => {
+    const cols = scene.columnsCss();
+    const baseline = baselineCss();
+    scene.setBaseline(baseline);
+    const n = cols.length;
+    tags.style.top = `${baseline + 6}px`;
+    tags.querySelectorAll<HTMLElement>('.tag').forEach((el) => {
+      const c = cols.find((x) => x.id === el.dataset.id);
+      if (!c) return;
+      el.style.left = `${c.x}px`;
+      el.style.maxWidth = `${Math.max(48, window.innerWidth / Math.max(1, n) - 4)}px`;
+    });
+  };
+  window.addEventListener('resize', placeTags);
+
+  function baselineCss() {
+    const H = window.innerHeight;
+    if (shownPhase === 'lobby') return Math.round(H * 0.62);
+    if (shownPhase === 'playing' || shownPhase === 'finished') return Math.round(H - 190);
+    return Math.round(H * 0.78);
+  }
+
+  // ---------- Lobby ----------
+
+  function lobby(s: PartyState) {
+    scene.setGround();
+    gameEls = null;
+    const isHost = view?.isHost ?? false;
+    const seated = seatedPlayers(s);
+    const watching = s.players.filter((p) => p.spectator);
+    const me = playerById(s, view!.me);
+
+    const settings = h(
+      'div',
+      { class: 'settings' },
+      ...SETTING_LABELS.map(({ key, label, unit }) => {
+        const v = s.settings[key];
+        const lim = SETTING_LIMITS[key];
+        const change = (d: number) => ctl?.setSettings({ [key]: v + d * lim.step });
+        return h(
+          'div',
+          { class: 'setting' },
+          h('span', { class: 'setting-label' }, label),
+          isHost
+            ? h(
+                'div',
+                { class: 'stepper' },
+                h('button', { class: 'step', onclick: () => change(-1), disabled: v <= lim.min, 'aria-label': `Less ${label}` }, '−'),
+                h('span', { class: 'step-val' }, `${v}${unit ? ` ${unit}` : ''}`),
+                h('button', { class: 'step', onclick: () => change(1), disabled: v >= lim.max, 'aria-label': `More ${label}` }, '+'),
+              )
+            : h('span', { class: 'step-val' }, `${v}${unit ? ` ${unit}` : ''}`),
+        );
+      }),
+    );
+
+    const action = isHost
+      ? h(
+          'button',
+          { class: 'btn btn-primary liftoff-btn', onclick: () => ctl?.start(), disabled: seated.length < 2 },
+          seated.length < 2 ? 'Waiting for players…' : 'Lift off!',
+        )
+      : h('p', { class: 'waiting' }, `Waiting for ${playerById(s, s.hostId)?.name ?? 'the leader'} to launch…`);
+
+    const prevOpen = layer.querySelector<HTMLDetailsElement>('details.settings-box')?.open ?? false;
+    show(
+      h(
+        'main',
+        { class: 'screen party-lobby' },
+        h(
+          'header',
+          { class: 'lobby-head' },
+          h('button', { class: 'link-btn', onclick: exit }, '← Leave'),
+          h('div', { class: 'room-code' }, h('span', { class: 'eyebrow' }, 'Room'), h('b', {}, s.roomCode)),
+          h('span', { class: 'count' }, `${seated.length}/${s.settings.maxPlayers}`),
+        ),
+        h('p', { class: 'lobby-hint' }, 'Friends open Zillion → Rocket Party → enter this code.'),
+        me?.spectator ? h('p', { class: 'spectating' }, 'Room is full: you are spectating') : null,
+        watching.length ? h('p', { class: 'watchers' }, `Watching: ${watching.map((p) => p.name).join(', ')}`) : null,
+        h('div', { class: 'spacer' }),
+        h(
+          'div',
+          { class: 'lobby-bottom' },
+          h(
+            'details',
+            { class: 'panel settings-box', open: prevOpen || undefined },
+            h('summary', {}, isHost ? 'Mission settings' : 'Mission settings (set by leader)'),
+            settings,
+          ),
+          action,
+        ),
+      ),
+    );
+  }
+
+  // ---------- Game ----------
+
+  function game(s: PartyState) {
+    const prompt = h('h2', { class: 'party-prompt' }, '');
+    const promptNo = h('p', { class: 'eyebrow' }, '');
+    const chips = h('div', { class: 'said' });
+    const banner = h('p', { class: 'turn-banner' }, '');
+    const secs = h('span', { class: 'timer-secs' }, '');
+    const bar = h('div', { class: 'timer-fill' });
+    const input = h('input', {
+      class: 'answer-input',
+      placeholder: 'Your answer…',
+      autocomplete: 'off',
+      autocapitalize: 'off',
+      spellcheck: 'false',
+      enterkeyhint: 'send',
+      maxlength: 60,
+      'aria-label': 'Your answer',
+    });
+    const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
+    const status = h('p', { class: 'party-status' }, '');
+    const answer = h(
+      'form',
+      {
+        class: 'answer-bar party-answer',
+        onsubmit: (e: Event) => {
+          e.preventDefault();
+          if (!input.value.trim()) return;
+          ctl?.submit(input.value);
+        },
+      },
+      notice,
+      h('div', { class: 'answer-row' }, input, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch')),
+    );
+    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status };
+    show(
+      h(
+        'main',
+        { class: 'screen party-game' },
+        h(
+          'section',
+          { class: 'panel party-card' },
+          h('div', { class: 'party-card-head' }, promptNo, h('span', { class: 'room-mini' }, s.roomCode)),
+          prompt,
+          chips,
+        ),
+        h('div', { class: 'turn' }, banner, h('div', { class: 'timer' }, secs, h('div', { class: 'timer-track' }, bar))),
+        h('div', { class: 'spacer' }),
+        h('div', { class: 'party-bottom' }, status, answer),
+      ),
+    );
+    updateGame(s);
+    cancelAnimationFrame(raf);
+    const loop = () => {
+      tick();
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+  }
+
+  function updateGame(s: PartyState) {
+    if (!gameEls) return;
+    const q = ctl?.question(s.promptId);
+    const cur = currentPlayerId(s);
+    const curP = cur ? playerById(s, cur) : undefined;
+    const me = playerById(s, view!.me);
+    const myTurn = cur === view!.me && !launching && s.phase === 'playing';
+
+    if (gameEls.prompt.textContent !== (q?.prompt ?? '')) {
+      gameEls.prompt.textContent = q?.prompt ?? '';
+      gameEls.prompt.classList.remove('pop');
+      void gameEls.prompt.offsetWidth;
+      gameEls.prompt.classList.add('pop');
+    }
+    gameEls.promptNo.textContent = `Prompt ${s.promptNumber}`;
+    gameEls.chips.replaceChildren(
+      ...s.said
+        .slice()
+        .reverse()
+        .slice(0, 18)
+        .map((a) => {
+          const d = destinationFor(pointsToShare(a.points));
+          return h('span', { class: 'chip-said', style: `--c:${d ? BODY_COLOR[d.id] : '#888'}` }, a.canonical);
+        }),
+    );
+    if (curP) {
+      gameEls.banner.textContent = myTurn ? 'Your turn!' : `${curP.name}’s turn`;
+      gameEls.banner.style.color = rocketColor(curP.color).main;
+    }
+    const wasHidden = gameEls.answer.hidden;
+    gameEls.answer.hidden = !myTurn;
+    gameEls.answer.querySelectorAll('input,button').forEach((el) => ((el as HTMLInputElement).disabled = !myTurn));
+    if (myTurn && wasHidden) {
+      gameEls.input.value = '';
+      gameEls.input.focus({ preventScroll: true });
+      navigator.vibrate?.(60);
+    }
+    let status = '';
+    if (launching) status = 'Launching…';
+    else if (!me || me.spectator) status = 'Spectating';
+    else if (me.eliminated) status = 'Your rocket is gone. Spectating';
+    else if (!myTurn && curP) status = `Get ready. Watch ${curP.name}…`;
+    gameEls.status.textContent = status;
+    gameEls.status.hidden = !status;
+  }
+
+  function tick() {
+    const s = view?.state;
+    if (!s || !gameEls || !ctl) return;
+    const now = ctl.now();
+    const left = Math.min(s.turnMs, turnRemainingMs(s, now));
+    gameEls.secs.textContent = launching ? '' : String(Math.ceil(left / 1000));
+    gameEls.bar.style.transform = `scaleX(${launching ? 1 : left / s.turnMs})`;
+    gameEls.banner.parentElement!.classList.toggle('urgent', !launching && left <= 3000);
+    if (launching && Date.now() >= launchEndsAt) {
+      launching = false;
+      updateGame(s);
+      syncRockets(s);
+      placeTags();
+    }
+  }
+
+  async function launchSequence(s: PartyState) {
+    launching = true;
+    launchEndsAt = Date.now() + Math.max(0, s.turnStartedAt - (ctl?.now() ?? Date.now()));
+    updateGame(s);
+    const count = h('div', { class: 'countdown' }, '3');
+    layer.append(count);
+    for (const n of ['3', '2', '1']) {
+      count.textContent = n;
+      count.classList.remove('pop');
+      void count.offsetWidth;
+      count.classList.add('pop');
+      await wait(800);
+    }
+    count.textContent = 'LIFTOFF!';
+    count.classList.add('go');
+    void scene.liftoff();
+    await wait(1100);
+    count.remove();
+  }
+
+  // ---------- Events → animations ----------
+
+  function playEvents(s: PartyState) {
+    const fresh = s.events.filter((e) => e.seq > lastSeq);
+    lastSeq = Math.max(lastSeq, s.seq);
+    if (shownPhase === 'lobby') return;
+    for (const e of fresh) play(e, s);
+  }
+
+  function play(e: PartyEvent, s: PartyState) {
+    const name = (id: string) => playerById(s, id)?.name ?? 'Someone';
+    switch (e.type) {
+      case 'answer': {
+        scene.boost(e.playerId);
+        const d = destinationFor(pointsToShare(e.points));
+        toast(`${name(e.playerId)}: ${e.canonical}  +${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#ffd23f');
+        break;
+      }
+      case 'heart-lost':
+        scene.hit(e.playerId);
+        if (e.hearts > 0) toast(`${name(e.playerId)} ran out of time! −♥`, '#ff4f7b');
+        navigator.vibrate?.(e.playerId === view?.me ? [80, 40, 80] : 0);
+        break;
+      case 'eliminated':
+        scene.explode(e.playerId);
+        toast(`${name(e.playerId)}’s rocket exploded!`, '#ff8a2a', true);
+        if (e.playerId === view?.me) navigator.vibrate?.([200, 60, 300]);
+        break;
+      case 'heart-gained':
+        toast(`${name(e.playerId)} earned a heart! +♥`, '#ff5fc8');
+        break;
+      case 'prompt':
+        if (e.number > 1) toast('New prompt!', '#3ee7ff');
+        break;
+      default:
+        break;
+    }
+  }
+
+  // ---------- Results ----------
+
+  function results() {
+    const s = view?.state;
+    if (!s) return;
+    gameEls = null;
+    cancelAnimationFrame(raf);
+    const ranked = standings(s);
+    const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
+    const isHost = view?.isHost ?? false;
+    tags.replaceChildren();
+    show(
+      h(
+        'main',
+        { class: 'screen party-results' },
+        h(
+          'section',
+          { class: 'panel total-card' },
+          h('p', { class: 'eyebrow' }, 'Last rocket flying'),
+          winner ? h('img', { class: 'winner-rocket', src: rocketDataUrl(winner.color), alt: '' }) : null,
+          h('p', { class: 'winner-name', style: winner ? `color:${rocketColor(winner.color).main}` : '' }, winner?.name ?? 'Nobody'),
+          h('p', { class: 'total-sub' }, winner?.id === view?.me ? 'You win!' : 'wins the party'),
+        ),
+        h(
+          'ol',
+          { class: 'results' },
+          ...ranked.map((p, i) =>
+            h(
+              'li',
+              { class: 'result' },
+              h('span', { class: 'place' }, `${i + 1}`),
+              h(
+                'div',
+                { class: 'result-body' },
+                h('p', { class: 'result-answer', style: `color:${rocketColor(p.color).main}` }, p.name),
+                h(
+                  'p',
+                  { class: 'result-meta' },
+                  p.rarest ? `Rarest: ${p.rarest.canonical} (+${p.rarest.points})` : 'No answers',
+                ),
+              ),
+              h('span', { class: 'result-pts' }, String(p.score)),
+            ),
+          ),
+        ),
+        h(
+          'div',
+          { class: 'bottom-bar results-actions' },
+          isHost
+            ? h('button', { class: 'btn btn-primary', onclick: () => ctl?.toLobby() }, 'Back to launch pad')
+            : h('p', { class: 'waiting' }, 'Waiting for the leader to start a rematch…'),
+          h('button', { class: 'btn', onclick: exit }, 'Leave'),
+        ),
+      ),
+    );
+  }
+
+  menu();
+  return exit;
+}
+
+function wait(ms: number) {
+  return new Promise((r) => window.setTimeout(r, ms));
+}
+
+/** Map planet points back to a representative share for coloring. */
+function pointsToShare(points: number): number | null {
+  if (points <= 0) return null;
+  const d = DESTINATIONS.find((x) => x.points === points);
+  return d ? d.minShare : 0.5;
+}

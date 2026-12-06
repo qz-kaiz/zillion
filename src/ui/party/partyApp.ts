@@ -9,8 +9,9 @@ import {
   SETTING_LIMITS,
   standings,
   turnRemainingMs,
+  type NumericSetting,
   type PartyEvent,
-  type PartySettings,
+  type PartyMode,
   type PartyState,
 } from '../../core/party';
 import { destinationFor, DESTINATIONS } from '../../core/scoring';
@@ -29,14 +30,20 @@ export interface PartyAppDeps {
 }
 
 const NAME_KEY = 'zillion.name';
-const SETTING_LABELS: { key: keyof PartySettings; label: string; unit?: string }[] = [
+const SETTING_LABELS: { key: NumericSetting; label: string; unit?: string; mode?: PartyMode }[] = [
   { key: 'maxPlayers', label: 'Max players' },
-  { key: 'startingHearts', label: 'Starting hearts' },
-  { key: 'pointsPerHeart', label: 'Points per bonus heart', unit: 'pts' },
-  { key: 'maxHearts', label: 'Max hearts' },
+  { key: 'rounds', label: 'Rounds', mode: 'points' },
+  { key: 'startingHearts', label: 'Starting hearts', mode: 'hearts' },
+  { key: 'pointsPerHeart', label: 'Points per bonus heart', unit: 'pts', mode: 'hearts' },
+  { key: 'maxHearts', label: 'Max hearts', mode: 'hearts' },
   { key: 'turnSeconds', label: 'Turn timer', unit: 's' },
-  { key: 'shrinkPerLap', label: 'Timer shrink per lap', unit: 's' },
-  { key: 'minSeconds', label: 'Shortest turn', unit: 's' },
+  { key: 'shrinkPerLap', label: 'Timer shrink per lap', unit: 's', mode: 'hearts' },
+  { key: 'minSeconds', label: 'Shortest turn', unit: 's', mode: 'hearts' },
+];
+
+const MODES: { id: PartyMode; title: string; blurb: (rounds: number) => string }[] = [
+  { id: 'hearts', title: '♥ Hearts', blurb: () => 'Last rocket flying. Rare answers earn hearts back.' },
+  { id: 'points', title: '★ Points', blurb: (n) => `${n} rounds, no hearts. Highest score wins.` },
 ];
 
 export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
@@ -49,6 +56,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   const scene = new PartyScene(canvas);
   const live = new LiveBoxes(liveLayer, (id) => scene.rocketNoseCss(id));
   let shownPrompt = '';
+  let toastedRound = 1;
 
   let ctl: PartyController | null = null;
   let view: PartyView | null = null;
@@ -239,6 +247,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       shownPhase = s.phase;
       if (s.phase === 'lobby') lobby(s);
       else if (s.phase === 'playing') {
+        toastedRound = 1;
         game(s);
         if (from === 'lobby' || from === 'menu') void launchSequence(s);
       } else if (s.phase === 'finished') {
@@ -261,7 +270,9 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     );
     // Name tags under each rocket.
     const nodes = seatedPlayers(s).map((p) => {
-      const hearts = s.phase === 'lobby' ? '' : '♥'.repeat(p.hearts);
+      const pointsMode = s.settings.mode === 'points';
+      const hearts = s.phase === 'lobby' || pointsMode ? '' : '♥'.repeat(p.hearts);
+      const rank = pointsMode ? standings(s).findIndex((q) => q.id === p.id) + 1 : 0;
       return h(
         'div',
         {
@@ -270,8 +281,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
           style: `--c:${rocketColor(p.color).main}`,
         },
         h('span', { class: 'tag-name' }, p.name + (p.id === s.hostId ? ' ★' : '')),
-        s.phase === 'lobby' ? null : h('span', { class: 'tag-hearts' }, hearts || '✕'),
-        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, String(p.score)),
+        s.phase === 'lobby' || pointsMode ? null : h('span', { class: 'tag-hearts' }, hearts || '✕'),
+        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score)),
       );
     });
     tags.replaceChildren(...nodes);
@@ -313,7 +324,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const settings = h(
       'div',
       { class: 'settings' },
-      ...SETTING_LABELS.map(({ key, label, unit }) => {
+      ...SETTING_LABELS.filter((x) => !x.mode || x.mode === s.settings.mode).map(({ key, label, unit }) => {
         const v = s.settings[key];
         const lim = SETTING_LIMITS[key];
         const change = (d: number) => ctl?.setSettings({ [key]: v + d * lim.step });
@@ -361,6 +372,24 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         h(
           'div',
           { class: 'lobby-bottom' },
+          h(
+            'div',
+            { class: 'mode-pick', role: 'radiogroup', 'aria-label': 'Game mode' },
+            ...MODES.map((m) =>
+              h(
+                'button',
+                {
+                  class: `mode-opt${s.settings.mode === m.id ? ' on' : ''}`,
+                  role: 'radio',
+                  'aria-checked': s.settings.mode === m.id ? 'true' : 'false',
+                  disabled: !isHost && s.settings.mode !== m.id,
+                  onclick: () => isHost && ctl?.setSettings({ mode: m.id }),
+                },
+                h('span', { class: 'mode-title' }, m.title),
+                h('span', { class: 'mode-blurb' }, m.blurb(s.settings.rounds)),
+              ),
+            ),
+          ),
           h(
             'details',
             { class: 'panel settings-box', open: prevOpen || undefined },
@@ -463,7 +492,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         ? `${striker.id === view!.me ? 'You' : striker.name} missed · new prompt when it’s back to ${striker.id === view!.me ? 'you' : 'them'} or someone else misses`
         : '';
     gameEls.strike.hidden = !gameEls.strike.textContent;
-    gameEls.promptNo.textContent = `Prompt ${s.promptNumber}`;
+    gameEls.promptNo.textContent =
+      s.settings.mode === 'points'
+        ? `Round ${Math.max(1, s.round)} of ${s.settings.rounds}`
+        : `Prompt ${s.promptNumber}`;
     gameEls.chips.replaceChildren(
       ...s.said
         .slice()
@@ -566,7 +598,17 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         toast(`${name(e.playerId)} earned a heart! +♥`, '#ff5fc8');
         break;
       case 'prompt':
-        if (e.number > 1) toast('New prompt!', '#3ee7ff');
+        if (s.settings.mode === 'points') {
+          if (s.round !== toastedRound && s.round > 1) {
+            toast(s.round === s.settings.rounds ? 'Final round!' : `Round ${s.round} of ${s.settings.rounds}`, '#3ee7ff', s.round === s.settings.rounds);
+          } else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
+          toastedRound = s.round;
+        } else if (e.number > 1) toast('New prompt!', '#3ee7ff');
+        break;
+      case 'missed':
+        scene.hit(e.playerId);
+        live.timeout(e.playerId);
+        toast(`${name(e.playerId)} ran out of time · 0 pts`, '#ff4f7b');
         break;
       default:
         break;
@@ -574,6 +616,15 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   }
 
   // ---------- Results ----------
+
+  function winSub(s: PartyState, ranked: ReturnType<typeof standings>) {
+    const you = s.winnerId === view?.me;
+    if (s.settings.mode !== 'points') return you ? 'You win!' : 'wins the party';
+    const [first, second] = ranked;
+    const pts = `${first?.score ?? 0} points`;
+    const tiebreak = first && second && first.score === second.score;
+    return `${you ? 'You win' : 'wins'} with ${pts}${tiebreak ? ' (rarest answer breaks the tie)' : ''}`;
+  }
 
   function results() {
     const s = view?.state;
@@ -592,10 +643,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         h(
           'section',
           { class: 'panel total-card' },
-          h('p', { class: 'eyebrow' }, 'Last rocket flying'),
+          h('p', { class: 'eyebrow' }, s.settings.mode === 'points' ? `Top score after ${s.settings.rounds} rounds` : 'Last rocket flying'),
           winner ? h('img', { class: 'winner-rocket', src: rocketDataUrl(winner.color), alt: '' }) : null,
           h('p', { class: 'winner-name', style: winner ? `color:${rocketColor(winner.color).main}` : '' }, winner?.name ?? 'Nobody'),
-          h('p', { class: 'total-sub' }, winner?.id === view?.me ? 'You win!' : 'wins the party'),
+          h('p', { class: 'total-sub' }, winSub(s, ranked)),
         ),
         h(
           'ol',

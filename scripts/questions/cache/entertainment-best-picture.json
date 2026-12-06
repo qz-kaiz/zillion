@@ -1,14 +1,8 @@
 {
  "id": "entertainment-best-picture",
- "fetchedAt": "2026-12-06T10:10:06.755Z",
+ "fetchedAt": "2026-12-06T12:03:33.159Z",
  "popularity": "pageviews",
  "answers": [
-  {
-   "name": "Midnight Cowboy",
-   "aliases": [],
-   "wiki": "Midnight Cowboy",
-   "popularity": 106284
-  },
   {
    "name": "Hamlet",
    "aliases": [],
@@ -16,10 +10,10 @@
    "popularity": 8586
   },
   {
-   "name": "The Sound of Music",
+   "name": "Oliver!",
    "aliases": [],
-   "wiki": "The Sound of Music (film)",
-   "popularity": 232246
+   "wiki": "Oliver! (film)",
+   "popularity": 41828
   },
   {
    "name": "The Bridge on the River Kwai",
@@ -40,16 +34,16 @@
    "popularity": 323608
   },
   {
-   "name": "Oliver!",
+   "name": "The Sound of Music",
    "aliases": [],
-   "wiki": "Oliver! (film)",
-   "popularity": 41828
+   "wiki": "The Sound of Music (film)",
+   "popularity": 232246
   },
   {
-   "name": "One Battle After Another",
+   "name": "Midnight Cowboy",
    "aliases": [],
-   "wiki": "One Battle After Another",
-   "popularity": 349136
+   "wiki": "Midnight Cowboy",
+   "popularity": 106284
   },
   {
    "name": "Kramer vs. Kramer",
@@ -98,18 +92,6 @@
    "aliases": [],
    "wiki": "The Last Emperor",
    "popularity": 79351
-  },
-  {
-   "name": "Parasite",
-   "aliases": [],
-   "wiki": "Parasite (2019 film)",
-   "popularity": 179616
-  },
-  {
-   "name": "Everything Everywhere All at Once",
-   "aliases": [],
-   "wiki": "Everything Everywhere All at Once",
-   "popularity": 207334
   },
   {
    "name": "A Man for All Seasons",
@@ -188,6 +170,24 @@
    "aliases": [],
    "wiki": "Tom Jones (1963 film)",
    "popularity": 14216
+  },
+  {
+   "name": "Parasite",
+   "aliases": [],
+   "wiki": "Parasite (2019 film)",
+   "popularity": 179616
+  },
+  {
+   "name": "Everything Everywhere All at Once",
+   "aliases": [],
+   "wiki": "Everything Everywhere All at Once",
+   "popularity": 207334
+  },
+  {
+   "name": "One Battle After Another",
+   "aliases": [],
+   "wiki": "One Battle After Another",
+   "popularity": 349136
   },
   {
    "name": "Mutiny on the Bounty",

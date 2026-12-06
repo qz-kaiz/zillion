@@ -1,6 +1,6 @@
 {
  "id": "wordplay-three-letter-animal",
- "fetchedAt": "2026-12-06T10:10:29.341Z",
+ "fetchedAt": "2026-12-06T12:13:54.679Z",
  "popularity": "hand",
  "answers": [
   {
@@ -227,6 +227,54 @@
   },
   {
    "name": "Bug",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Kea",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Moa",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Tui",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ray",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nag",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cur",
    "aliases": [],
    "wiki": null,
    "popularity": 1

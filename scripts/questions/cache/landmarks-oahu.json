@@ -1,6 +1,6 @@
 {
  "id": "landmarks-oahu",
- "fetchedAt": "2026-12-06T10:10:54.188Z",
+ "fetchedAt": "2026-12-06T12:05:39.719Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -306,6 +306,595 @@
    "wiki": "Puʻu ʻŌhiʻa",
    "popularity": null,
    "flag": "missing-page"
+  },
+  {
+   "name": "Waikiki Beach",
+   "aliases": [],
+   "wiki": "Waikīkī",
+   "popularity": 10478
+  },
+  {
+   "name": "Diamond Head State Monument",
+   "aliases": [
+    "leahi"
+   ],
+   "wiki": "Diamond Head",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hanauma Bay Nature Preserve",
+   "aliases": [],
+   "wiki": "Hanauma Bay",
+   "popularity": 2613
+  },
+  {
+   "name": "Pearl Harbor National Memorial",
+   "aliases": [],
+   "wiki": "Pearl Harbor National Memorial",
+   "popularity": 2911
+  },
+  {
+   "name": "USS Missouri",
+   "aliases": [],
+   "wiki": "USS Missouri",
+   "popularity": 1433
+  },
+  {
+   "name": "USS Bowfin",
+   "aliases": [],
+   "wiki": "USS Bowfin",
+   "popularity": 3689
+  },
+  {
+   "name": "Pacific Aviation Museum",
+   "aliases": [],
+   "wiki": "Pearl Harbor Aviation Museum",
+   "popularity": 770
+  },
+  {
+   "name": "Ala Moana Beach Park",
+   "aliases": [],
+   "wiki": "Ala Moana Beach Park",
+   "popularity": 493
+  },
+  {
+   "name": "International Market Place",
+   "aliases": [],
+   "wiki": "International Market Place",
+   "popularity": 1148
+  },
+  {
+   "name": "Royal Hawaiian Hotel",
+   "aliases": [
+    "pink palace"
+   ],
+   "wiki": "Royal Hawaiian Hotel",
+   "popularity": 3121
+  },
+  {
+   "name": "Moana Surfrider",
+   "aliases": [
+    "moana hotel"
+   ],
+   "wiki": "Moana Surfrider, A Westin Resort & Spa",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Waikiki Aquarium",
+   "aliases": [],
+   "wiki": "Waikīkī Aquarium",
+   "popularity": 359
+  },
+  {
+   "name": "Kapiolani Park",
+   "aliases": [],
+   "wiki": "Kapiʻolani Park",
+   "popularity": 292
+  },
+  {
+   "name": "Waikiki Shell",
+   "aliases": [],
+   "wiki": "Waikiki Shell",
+   "popularity": 647
+  },
+  {
+   "name": "Kuhio Beach",
+   "aliases": [],
+   "wiki": "Kuhio Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Queen's Surf Beach",
+   "aliases": [],
+   "wiki": "Queen's Surf Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sans Souci Beach",
+   "aliases": [],
+   "wiki": "Sans Souci Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kaimana Beach",
+   "aliases": [],
+   "wiki": "Waikiki Natatorium War Memorial",
+   "popularity": 948
+  },
+  {
+   "name": "U.S. Army Museum of Hawaii",
+   "aliases": [],
+   "wiki": "U.S. Army Museum of Hawaii",
+   "popularity": 244
+  },
+  {
+   "name": "Honolulu Museum of Art",
+   "aliases": [],
+   "wiki": "Honolulu Museum of Art",
+   "popularity": 1686
+  },
+  {
+   "name": "Hawaii Theatre",
+   "aliases": [],
+   "wiki": "Hawaii Theatre",
+   "popularity": 458
+  },
+  {
+   "name": "Kawaiahao Church",
+   "aliases": [],
+   "wiki": "Kawaiahaʻo Church",
+   "popularity": 1454
+  },
+  {
+   "name": "Washington Place",
+   "aliases": [],
+   "wiki": "Washington Place",
+   "popularity": 3531
+  },
+  {
+   "name": "Aliiolani Hale",
+   "aliases": [],
+   "wiki": "Aliʻiōlani Hale",
+   "popularity": 2149
+  },
+  {
+   "name": "Kamehameha Statue",
+   "aliases": [],
+   "wiki": "Statues of Kamehameha I",
+   "popularity": 1137
+  },
+  {
+   "name": "Honolulu Hale",
+   "aliases": [],
+   "wiki": "Honolulu Hale",
+   "popularity": 446
+  },
+  {
+   "name": "Foster Botanical Garden",
+   "aliases": [],
+   "wiki": "Foster Botanical Garden",
+   "popularity": 418
+  },
+  {
+   "name": "Lyon Arboretum",
+   "aliases": [],
+   "wiki": "Lyon Arboretum",
+   "popularity": 454
+  },
+  {
+   "name": "Manoa Valley",
+   "aliases": [],
+   "wiki": "Mānoa, Hawaii",
+   "popularity": 1338
+  },
+  {
+   "name": "National Memorial Cemetery of the Pacific",
+   "aliases": [],
+   "wiki": "National Memorial Cemetery of the Pacific",
+   "popularity": 5042
+  },
+  {
+   "name": "Puu Ualakaa State Park",
+   "aliases": [
+    "puu ualakaa"
+   ],
+   "wiki": "Puʻu ʻUalakaʻa State Park",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Round Top",
+   "aliases": [],
+   "wiki": "Round Top",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tantalus Lookout",
+   "aliases": [],
+   "wiki": "Tantalus Lookout",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Nuuanu Valley",
+   "aliases": [],
+   "wiki": "Nuʻuanu Pali",
+   "popularity": 1500
+  },
+  {
+   "name": "Queen Emma Summer Palace",
+   "aliases": [],
+   "wiki": "Hānaiakamalama",
+   "popularity": 416
+  },
+  {
+   "name": "Kaneohe Bay",
+   "aliases": [],
+   "wiki": "Kāneʻohe Bay",
+   "popularity": 1378
+  },
+  {
+   "name": "Sandbar",
+   "aliases": [
+    "ahu o laka"
+   ],
+   "wiki": "Kāneʻohe Bay",
+   "popularity": 1378
+  },
+  {
+   "name": "Kualoa Regional Park",
+   "aliases": [],
+   "wiki": "Kualoa Regional Park",
+   "popularity": 174
+  },
+  {
+   "name": "Mokolii",
+   "aliases": [
+    "chinaman's hat"
+   ],
+   "wiki": "Mokoliʻi",
+   "popularity": 1746
+  },
+  {
+   "name": "Kahana Valley",
+   "aliases": [],
+   "wiki": "Kahana Valley",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Laie Point",
+   "aliases": [],
+   "wiki": "Laie Point",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Laie Hawaii Temple",
+   "aliases": [],
+   "wiki": "Laie Hawaii Temple",
+   "popularity": 2861
+  },
+  {
+   "name": "Sunset Beach",
+   "aliases": [],
+   "wiki": "Sunset Beach",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Ehukai Beach",
+   "aliases": [
+    "pipeline"
+   ],
+   "wiki": "Banzai Pipeline",
+   "popularity": 6108
+  },
+  {
+   "name": "Shark's Cove",
+   "aliases": [],
+   "wiki": "Shark's Cove",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pupukea",
+   "aliases": [],
+   "wiki": "Pūpūkea, Hawaii",
+   "popularity": 491
+  },
+  {
+   "name": "Waimea Bay",
+   "aliases": [],
+   "wiki": "Waimea Bay",
+   "popularity": 2123
+  },
+  {
+   "name": "Waimea Falls",
+   "aliases": [],
+   "wiki": "Waimea Falls",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Haleiwa Town",
+   "aliases": [
+    "haleiwa"
+   ],
+   "wiki": "Haleʻiwa, Hawaii",
+   "popularity": 1654
+  },
+  {
+   "name": "Laniakea Beach",
+   "aliases": [
+    "turtle beach"
+   ],
+   "wiki": "Laniakea Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mokuleia",
+   "aliases": [],
+   "wiki": "Mokulēʻia, Hawaii",
+   "popularity": 211
+  },
+  {
+   "name": "Kaena Point State Park",
+   "aliases": [],
+   "wiki": "Kaena Point State Park",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Makaha Beach",
+   "aliases": [],
+   "wiki": "Makaha Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pokai Bay",
+   "aliases": [],
+   "wiki": "Pokai Bay",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mauna Lahilahi",
+   "aliases": [],
+   "wiki": "Mauna Lahilahi",
+   "popularity": 76
+  },
+  {
+   "name": "Ko Olina Lagoons",
+   "aliases": [],
+   "wiki": "Ko Olina Lagoons",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Wet'n'Wild Hawaii",
+   "aliases": [],
+   "wiki": "Wet'n'Wild Hawaii",
+   "popularity": 482
+  },
+  {
+   "name": "Kukaniloko Birthstones",
+   "aliases": [],
+   "wiki": "Kukaniloko Birthstones",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Dole Plantation Pineapple Garden Maze",
+   "aliases": [],
+   "wiki": "Dole Plantation Pineapple Garden Maze",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Lanikai Pillboxes",
+   "aliases": [
+    "pillbox hike"
+   ],
+   "wiki": "Kaʻiwa Ridge Trail",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kailua Beach Park",
+   "aliases": [],
+   "wiki": "Kailua Beach Park",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Waimanalo Beach",
+   "aliases": [],
+   "wiki": "Waimānalo Beach, Hawaii",
+   "popularity": 652
+  },
+  {
+   "name": "Bellows Beach",
+   "aliases": [],
+   "wiki": "Bellows Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Makapuu Lighthouse",
+   "aliases": [],
+   "wiki": "Makapuu Lighthouse",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Makapuu Beach",
+   "aliases": [],
+   "wiki": "Makapuu Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sandy Beach",
+   "aliases": [],
+   "wiki": "Sandy Beach, Hawaii",
+   "popularity": 713
+  },
+  {
+   "name": "Halona Beach Cove",
+   "aliases": [
+    "from here to eternity beach"
+   ],
+   "wiki": "Halona Beach Cove",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Spitting Cave",
+   "aliases": [],
+   "wiki": "Spitting Cave",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "China Walls",
+   "aliases": [],
+   "wiki": "China Walls",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Koko Crater",
+   "aliases": [],
+   "wiki": "Koko Crater",
+   "popularity": 1983
+  },
+  {
+   "name": "Koko Head Stairs",
+   "aliases": [
+    "koko head trail"
+   ],
+   "wiki": "Koko Head",
+   "popularity": 2789
+  },
+  {
+   "name": "Koko Crater Botanical Garden",
+   "aliases": [],
+   "wiki": "Koko Crater Botanical Garden",
+   "popularity": 180
+  },
+  {
+   "name": "Diamond Head Lighthouse",
+   "aliases": [],
+   "wiki": "Diamond Head Lighthouse",
+   "popularity": 324
+  },
+  {
+   "name": "Maunawili Falls",
+   "aliases": [],
+   "wiki": "Maunawili Falls",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Stairway to Heaven",
+   "aliases": [
+    "haiku stairs"
+   ],
+   "wiki": "Haʻikū Stairs",
+   "popularity": 4196
+  },
+  {
+   "name": "Olomana",
+   "aliases": [],
+   "wiki": "Olomana",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Manoa Falls Trail",
+   "aliases": [],
+   "wiki": "Mānoa Falls Trail",
+   "popularity": 341
+  },
+  {
+   "name": "Lulumahu Falls",
+   "aliases": [],
+   "wiki": "Lulumahu Falls",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Waimano Falls",
+   "aliases": [],
+   "wiki": "Waimano Falls",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Likeke Falls",
+   "aliases": [],
+   "wiki": "Likeke Falls",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Judd Trail",
+   "aliases": [],
+   "wiki": "Judd Trail",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kuliouou Ridge",
+   "aliases": [],
+   "wiki": "Kuliouou Ridge",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mokulua Islands",
+   "aliases": [
+    "mokes"
+   ],
+   "wiki": "Nā Mokulua",
+   "popularity": 761
+  },
+  {
+   "name": "Rabbit Island",
+   "aliases": [
+    "manana"
+   ],
+   "wiki": "Mānana",
+   "popularity": 985
+  },
+  {
+   "name": "Coconut Island",
+   "aliases": [
+    "moku o loe"
+   ],
+   "wiki": "Coconut Island (Honolulu County)",
+   "popularity": 623
+  },
+  {
+   "name": "Ford Island",
+   "aliases": [],
+   "wiki": "Ford Island",
+   "popularity": 4314
+  },
+  {
+   "name": "Ala Wai Canal",
+   "aliases": [],
+   "wiki": "Ala Wai Canal",
+   "popularity": 1480
   }
  ]
 }

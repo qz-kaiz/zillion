@@ -1,6 +1,6 @@
 {
  "id": "entertainment-halftime-performer",
- "fetchedAt": "2026-12-06T10:10:03.284Z",
+ "fetchedAt": "2026-12-06T12:03:31.882Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -417,6 +417,290 @@
    "aliases": [],
    "wiki": "Chris Stapleton",
    "popularity": 112376
+  },
+  {
+   "name": "will.i.am",
+   "aliases": [],
+   "wiki": "Will.i.am",
+   "popularity": 119257
+  },
+  {
+   "name": "Fergie",
+   "aliases": [],
+   "wiki": "Fergie (singer)",
+   "popularity": 175262
+  },
+  {
+   "name": "Slash",
+   "aliases": [],
+   "wiki": "Slash (musician)",
+   "popularity": 210025
+  },
+  {
+   "name": "Kelly Rowland",
+   "aliases": [],
+   "wiki": "Kelly Rowland",
+   "popularity": 162015
+  },
+  {
+   "name": "Michelle Williams",
+   "aliases": [],
+   "wiki": "Michelle Williams (singer)",
+   "popularity": 56848
+  },
+  {
+   "name": "Steven Tyler",
+   "aliases": [],
+   "wiki": "Steven Tyler",
+   "popularity": 266363
+  },
+  {
+   "name": "Mick Jagger",
+   "aliases": [],
+   "wiki": "Mick Jagger",
+   "popularity": 412424
+  },
+  {
+   "name": "Keith Richards",
+   "aliases": [],
+   "wiki": "Keith Richards",
+   "popularity": 185537
+  },
+  {
+   "name": "Bono",
+   "aliases": [],
+   "wiki": "Bono",
+   "popularity": 385094
+  },
+  {
+   "name": "The Edge",
+   "aliases": [],
+   "wiki": "The Edge",
+   "popularity": 174868
+  },
+  {
+   "name": "Pete Townshend",
+   "aliases": [],
+   "wiki": "Pete Townshend",
+   "popularity": 104733
+  },
+  {
+   "name": "Roger Daltrey",
+   "aliases": [],
+   "wiki": "Roger Daltrey",
+   "popularity": 79138
+  },
+  {
+   "name": "James Brown",
+   "aliases": [],
+   "wiki": "James Brown",
+   "popularity": 171152
+  },
+  {
+   "name": "ZZ Top",
+   "aliases": [],
+   "wiki": "ZZ Top",
+   "popularity": 129338
+  },
+  {
+   "name": "J Balvin",
+   "aliases": [],
+   "wiki": "J Balvin",
+   "popularity": 27016
+  },
+  {
+   "name": "Chris Martin",
+   "aliases": [],
+   "wiki": "Chris Martin",
+   "popularity": 322519
+  },
+  {
+   "name": "Adam Levine",
+   "aliases": [],
+   "wiki": "Adam Levine",
+   "popularity": 230771
+  },
+  {
+   "name": "Serena Williams",
+   "aliases": [],
+   "wiki": "Serena Williams",
+   "popularity": 134674
+  },
+  {
+   "name": "Mark Ronson",
+   "aliases": [],
+   "wiki": "Mark Ronson",
+   "popularity": 138370
+  },
+  {
+   "name": "Pharrell Williams",
+   "aliases": [],
+   "wiki": "Pharrell Williams",
+   "popularity": 131786
+  },
+  {
+   "name": "Earth, Wind & Fire",
+   "aliases": [],
+   "wiki": "Earth, Wind & Fire",
+   "popularity": 82741
+  },
+  {
+   "name": "Chuck Berry",
+   "aliases": [],
+   "wiki": "Chuck Berry",
+   "popularity": 170160
+  },
+  {
+   "name": "Kool & the Gang",
+   "aliases": [],
+   "wiki": "Kool & the Gang",
+   "popularity": 59317
+  },
+  {
+   "name": "Kelly Clarkson",
+   "aliases": [],
+   "wiki": "Kelly Clarkson",
+   "popularity": 336904
+  },
+  {
+   "name": "Mary Mary",
+   "aliases": [],
+   "wiki": "Mary Mary",
+   "popularity": 12334
+  },
+  {
+   "name": "Ricky Martin",
+   "aliases": [],
+   "wiki": "Ricky Martin",
+   "popularity": 108796
+  },
+  {
+   "name": "Enrique Iglesias",
+   "aliases": [],
+   "wiki": "Enrique Iglesias",
+   "popularity": 169272
+  },
+  {
+   "name": "Tony Bennett",
+   "aliases": [],
+   "wiki": "Tony Bennett",
+   "popularity": 74856
+  },
+  {
+   "name": "Joe Perry",
+   "aliases": [],
+   "wiki": "Joseph Perry",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Aerosmith",
+   "aliases": [],
+   "wiki": "Aerosmith",
+   "popularity": 147731
+  },
+  {
+   "name": "Up with People",
+   "aliases": [],
+   "wiki": "Up with People",
+   "popularity": 15226
+  },
+  {
+   "name": "Grambling State Marching Band",
+   "aliases": [],
+   "wiki": "Grambling State Marching Band",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Michigan Marching Band",
+   "aliases": [],
+   "wiki": "Michigan Marching Band",
+   "popularity": 1216
+  },
+  {
+   "name": "Carol Channing",
+   "aliases": [],
+   "wiki": "Carol Channing",
+   "popularity": 49048
+  },
+  {
+   "name": "Ella Fitzgerald",
+   "aliases": [],
+   "wiki": "Ella Fitzgerald",
+   "popularity": 78800
+  },
+  {
+   "name": "Al Hirt",
+   "aliases": [],
+   "wiki": "Al Hirt",
+   "popularity": 8035
+  },
+  {
+   "name": "Chubby Checker",
+   "aliases": [],
+   "wiki": "Chubby Checker",
+   "popularity": 41576
+  },
+  {
+   "name": "Patti LaBelle",
+   "aliases": [],
+   "wiki": "Patti LaBelle",
+   "popularity": 125086
+  },
+  {
+   "name": "Kool & the Gang",
+   "aliases": [],
+   "wiki": "Kool & the Gang",
+   "popularity": 59317
+  },
+  {
+   "name": "Wynonna Judd",
+   "aliases": [],
+   "wiki": "Wynonna Judd",
+   "popularity": 195794
+  },
+  {
+   "name": "Clint Black",
+   "aliases": [],
+   "wiki": "Clint Black",
+   "popularity": 41160
+  },
+  {
+   "name": "Travis Tritt",
+   "aliases": [],
+   "wiki": "Travis Tritt",
+   "popularity": 34796
+  },
+  {
+   "name": "Tony Bennett",
+   "aliases": [],
+   "wiki": "Tony Bennett",
+   "popularity": 74856
+  },
+  {
+   "name": "Miami Sound Machine",
+   "aliases": [],
+   "wiki": "Miami Sound Machine",
+   "popularity": 13648
+  },
+  {
+   "name": "Indigo Girls",
+   "aliases": [],
+   "wiki": "Indigo Girls",
+   "popularity": 57564
+  },
+  {
+   "name": "Arturo Sandoval",
+   "aliases": [],
+   "wiki": "Arturo Sandoval",
+   "popularity": 8291
+  },
+  {
+   "name": "Patti Austin",
+   "aliases": [],
+   "wiki": "Patti Austin",
+   "popularity": 11642
   }
  ]
 }

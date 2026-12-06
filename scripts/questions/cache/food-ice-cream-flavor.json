@@ -1,6 +1,6 @@
 {
  "id": "food-ice-cream-flavor",
- "fetchedAt": "2026-12-06T10:09:22.551Z",
+ "fetchedAt": "2026-12-06T12:01:11.422Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -311,6 +311,702 @@
    "aliases": [],
    "wiki": "Taro",
    "popularity": 70075
+  },
+  {
+   "name": "Strawberry cheesecake",
+   "aliases": [],
+   "wiki": "Cheesecake",
+   "popularity": 35093
+  },
+  {
+   "name": "Cheesecake",
+   "aliases": [],
+   "wiki": "Cheesecake",
+   "popularity": 35093
+  },
+  {
+   "name": "Chocolate fudge brownie",
+   "aliases": [
+    "brownie"
+   ],
+   "wiki": "Chocolate brownie",
+   "popularity": 15765
+  },
+  {
+   "name": "Fudge ripple",
+   "aliases": [
+    "fudge"
+   ],
+   "wiki": "Fudge",
+   "popularity": 19545
+  },
+  {
+   "name": "Mint",
+   "aliases": [],
+   "wiki": "Mint",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Peppermint",
+   "aliases": [],
+   "wiki": "Peppermint",
+   "popularity": 19767
+  },
+  {
+   "name": "Coffee toffee",
+   "aliases": [
+    "toffee"
+   ],
+   "wiki": "Toffee",
+   "popularity": 19363
+  },
+  {
+   "name": "Caramel",
+   "aliases": [],
+   "wiki": "Caramel",
+   "popularity": 20278
+  },
+  {
+   "name": "Maple walnut",
+   "aliases": [],
+   "wiki": "Maple walnut",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Black walnut",
+   "aliases": [],
+   "wiki": "Juglans nigra",
+   "popularity": 19177
+  },
+  {
+   "name": "Pecan praline",
+   "aliases": [
+    "praline"
+   ],
+   "wiki": "Praline (nut confection)",
+   "popularity": 20940
+  },
+  {
+   "name": "Almond",
+   "aliases": [],
+   "wiki": "Almond",
+   "popularity": 42031
+  },
+  {
+   "name": "Hazelnut",
+   "aliases": [],
+   "wiki": "Hazelnut",
+   "popularity": 36116
+  },
+  {
+   "name": "Gianduja",
+   "aliases": [],
+   "wiki": "Gianduja",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Nutella",
+   "aliases": [],
+   "wiki": "Nutella",
+   "popularity": 36565
+  },
+  {
+   "name": "Peanut butter cup",
+   "aliases": [
+    "reese's"
+   ],
+   "wiki": "Reese's Peanut Butter Cups",
+   "popularity": 33760
+  },
+  {
+   "name": "Snickers",
+   "aliases": [],
+   "wiki": "Snickers",
+   "popularity": 35874
+  },
+  {
+   "name": "Butterfinger",
+   "aliases": [],
+   "wiki": "Butterfinger",
+   "popularity": 25010
+  },
+  {
+   "name": "Heath bar",
+   "aliases": [
+    "heath"
+   ],
+   "wiki": "Heath bar",
+   "popularity": 8789
+  },
+  {
+   "name": "Oreo",
+   "aliases": [],
+   "wiki": "Oreo",
+   "popularity": 42526
+  },
+  {
+   "name": "S'mores",
+   "aliases": [],
+   "wiki": "S'more",
+   "popularity": 25636
+  },
+  {
+   "name": "Marshmallow",
+   "aliases": [],
+   "wiki": "Marshmallow",
+   "popularity": 39651
+  },
+  {
+   "name": "Cookie Monster",
+   "aliases": [],
+   "wiki": "Cookie Monster",
+   "popularity": 21651
+  },
+  {
+   "name": "Cake batter",
+   "aliases": [],
+   "wiki": "Batter (cooking)",
+   "popularity": 8937
+  },
+  {
+   "name": "Red velvet",
+   "aliases": [],
+   "wiki": "Red velvet",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tiramisu",
+   "aliases": [],
+   "wiki": "Tiramisu",
+   "popularity": 86977
+  },
+  {
+   "name": "Key lime pie",
+   "aliases": [
+    "key lime"
+   ],
+   "wiki": "Key lime pie",
+   "popularity": 18072
+  },
+  {
+   "name": "Lemon",
+   "aliases": [],
+   "wiki": "Lemon",
+   "popularity": 51483
+  },
+  {
+   "name": "Lime",
+   "aliases": [],
+   "wiki": "Lime",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Orange",
+   "aliases": [],
+   "wiki": "Orange",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Orange sherbet",
+   "aliases": [],
+   "wiki": "Sorbet",
+   "popularity": 14020
+  },
+  {
+   "name": "Raspberry",
+   "aliases": [],
+   "wiki": "Raspberry",
+   "popularity": 25535
+  },
+  {
+   "name": "Blueberry",
+   "aliases": [],
+   "wiki": "Blueberry",
+   "popularity": 43955
+  },
+  {
+   "name": "Blackberry",
+   "aliases": [],
+   "wiki": "Blackberry",
+   "popularity": 24850
+  },
+  {
+   "name": "Peach",
+   "aliases": [],
+   "wiki": "Peach",
+   "popularity": 32674
+  },
+  {
+   "name": "Cherry",
+   "aliases": [],
+   "wiki": "Cherry",
+   "popularity": 35908
+  },
+  {
+   "name": "Watermelon",
+   "aliases": [],
+   "wiki": "Watermelon",
+   "popularity": 38997
+  },
+  {
+   "name": "Pineapple",
+   "aliases": [],
+   "wiki": "Pineapple",
+   "popularity": 59934
+  },
+  {
+   "name": "Passion fruit",
+   "aliases": [
+    "lilikoi"
+   ],
+   "wiki": "Passiflora edulis",
+   "popularity": 12890
+  },
+  {
+   "name": "Guava",
+   "aliases": [],
+   "wiki": "Guava",
+   "popularity": 56094
+  },
+  {
+   "name": "Papaya",
+   "aliases": [],
+   "wiki": "Papaya",
+   "popularity": 35395
+  },
+  {
+   "name": "Dragon fruit",
+   "aliases": [
+    "pitaya"
+   ],
+   "wiki": "Dragon fruit",
+   "popularity": 76980
+  },
+  {
+   "name": "Durian",
+   "aliases": [],
+   "wiki": "Durian",
+   "popularity": 62292
+  },
+  {
+   "name": "Jackfruit",
+   "aliases": [],
+   "wiki": "Jackfruit",
+   "popularity": 58141
+  },
+  {
+   "name": "Avocado",
+   "aliases": [],
+   "wiki": "Avocado",
+   "popularity": 85560
+  },
+  {
+   "name": "Fig",
+   "aliases": [],
+   "wiki": "Fig",
+   "popularity": 63952
+  },
+  {
+   "name": "Banana split",
+   "aliases": [],
+   "wiki": "Banana split",
+   "popularity": 11698
+  },
+  {
+   "name": "Chocolate peanut butter",
+   "aliases": [],
+   "wiki": "Chocolate peanut butter",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Double chocolate",
+   "aliases": [],
+   "wiki": "Double chocolate",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Dark chocolate",
+   "aliases": [],
+   "wiki": "Dark chocolate",
+   "popularity": 20871
+  },
+  {
+   "name": "White chocolate",
+   "aliases": [],
+   "wiki": "White chocolate",
+   "popularity": 119745
+  },
+  {
+   "name": "Chocolate chip cookie dough",
+   "aliases": [],
+   "wiki": "Chocolate chip cookie dough",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cookie butter",
+   "aliases": [],
+   "wiki": "Cookie butter",
+   "popularity": 8307
+  },
+  {
+   "name": "Cinnamon",
+   "aliases": [],
+   "wiki": "Cinnamon",
+   "popularity": 64850
+  },
+  {
+   "name": "Gingerbread",
+   "aliases": [],
+   "wiki": "Gingerbread",
+   "popularity": 21147
+  },
+  {
+   "name": "Eggnog",
+   "aliases": [],
+   "wiki": "Eggnog",
+   "popularity": 73968
+  },
+  {
+   "name": "Pumpkin spice",
+   "aliases": [],
+   "wiki": "Pumpkin pie spice",
+   "popularity": 27130
+  },
+  {
+   "name": "Maple",
+   "aliases": [],
+   "wiki": "Maple",
+   "popularity": 34403
+  },
+  {
+   "name": "Honey",
+   "aliases": [],
+   "wiki": "Honey",
+   "popularity": 49512
+  },
+  {
+   "name": "Brown butter",
+   "aliases": [],
+   "wiki": "Beurre noisette",
+   "popularity": 5255
+  },
+  {
+   "name": "Sweet cream",
+   "aliases": [],
+   "wiki": "Cream",
+   "popularity": 19889
+  },
+  {
+   "name": "Milk",
+   "aliases": [],
+   "wiki": "Milk",
+   "popularity": 48251
+  },
+  {
+   "name": "Malted milk",
+   "aliases": [
+    "malt"
+   ],
+   "wiki": "Malted milk",
+   "popularity": 11875
+  },
+  {
+   "name": "Horchata",
+   "aliases": [],
+   "wiki": "Horchata",
+   "popularity": 45397
+  },
+  {
+   "name": "Chai",
+   "aliases": [],
+   "wiki": "Chai",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Earl Grey",
+   "aliases": [],
+   "wiki": "Earl Grey",
+   "popularity": 6311
+  },
+  {
+   "name": "Hojicha",
+   "aliases": [],
+   "wiki": "Hōjicha",
+   "popularity": 30501
+  },
+  {
+   "name": "Thai tea",
+   "aliases": [],
+   "wiki": "Thai tea",
+   "popularity": 16348
+  },
+  {
+   "name": "Coffee and donuts",
+   "aliases": [],
+   "wiki": "Coffee and doughnuts",
+   "popularity": 593
+  },
+  {
+   "name": "Mocha",
+   "aliases": [],
+   "wiki": "Mocha",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Espresso",
+   "aliases": [],
+   "wiki": "Espresso",
+   "popularity": 42473
+  },
+  {
+   "name": "Irish cream",
+   "aliases": [
+    "baileys"
+   ],
+   "wiki": "Irish cream",
+   "popularity": 10426
+  },
+  {
+   "name": "Bourbon",
+   "aliases": [],
+   "wiki": "Bourbon",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Rum",
+   "aliases": [],
+   "wiki": "Rum",
+   "popularity": 39735
+  },
+  {
+   "name": "Olive oil",
+   "aliases": [],
+   "wiki": "Olive oil",
+   "popularity": 31542
+  },
+  {
+   "name": "Sea salt",
+   "aliases": [],
+   "wiki": "Sea salt",
+   "popularity": 7990
+  },
+  {
+   "name": "Lavender honey",
+   "aliases": [],
+   "wiki": "Lavender honey",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Rose",
+   "aliases": [],
+   "wiki": "Rose",
+   "popularity": 54171
+  },
+  {
+   "name": "Pandan",
+   "aliases": [],
+   "wiki": "Pandan",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kulfi",
+   "aliases": [],
+   "wiki": "Kulfi",
+   "popularity": 11488
+  },
+  {
+   "name": "Mango sticky rice",
+   "aliases": [],
+   "wiki": "Mango sticky rice",
+   "popularity": 10267
+  },
+  {
+   "name": "Coconut pandan",
+   "aliases": [],
+   "wiki": "Karuka",
+   "popularity": 1191
+  },
+  {
+   "name": "Li hing mui",
+   "aliases": [],
+   "wiki": "Li hing mui",
+   "popularity": 7237
+  },
+  {
+   "name": "Azuki",
+   "aliases": [
+    "adzuki"
+   ],
+   "wiki": "Adzuki bean",
+   "popularity": 16011
+  },
+  {
+   "name": "Kinako",
+   "aliases": [],
+   "wiki": "Kinako",
+   "popularity": 3788
+  },
+  {
+   "name": "Sweet potato",
+   "aliases": [],
+   "wiki": "Sweet potato",
+   "popularity": 73333
+  },
+  {
+   "name": "Corn",
+   "aliases": [],
+   "wiki": "Maize",
+   "popularity": 89662
+  },
+  {
+   "name": "Cereal milk",
+   "aliases": [],
+   "wiki": "Cereal milk",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Fruity Pebbles",
+   "aliases": [],
+   "wiki": "Pebbles (cereal)",
+   "popularity": 5538
+  },
+  {
+   "name": "Lucky Charms",
+   "aliases": [],
+   "wiki": "Lucky Charms",
+   "popularity": 10695
+  },
+  {
+   "name": "Blue Moon",
+   "aliases": [],
+   "wiki": "Blue moon (ice cream)",
+   "popularity": 9240
+  },
+  {
+   "name": "Unicorn",
+   "aliases": [],
+   "wiki": "Unicorn",
+   "popularity": 59559
+  },
+  {
+   "name": "Rainbow",
+   "aliases": [],
+   "wiki": "Rainbow",
+   "popularity": 59307
+  },
+  {
+   "name": "Mint Oreo",
+   "aliases": [],
+   "wiki": "Mint Oreo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Coffee Oreo",
+   "aliases": [],
+   "wiki": "Coffee Oreo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Half Baked",
+   "aliases": [],
+   "wiki": "Half Baked",
+   "popularity": 17721
+  },
+  {
+   "name": "Americone Dream",
+   "aliases": [],
+   "wiki": "Stephen Colbert's Americone Dream",
+   "popularity": 768
+  },
+  {
+   "name": "Chubby Hubby",
+   "aliases": [],
+   "wiki": "Chubby Hubby",
+   "popularity": 506
+  },
+  {
+   "name": "Tonight Dough",
+   "aliases": [],
+   "wiki": "Tonight Dough",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Milk & Cookies",
+   "aliases": [],
+   "wiki": "Milk & Cookies",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mango Tango",
+   "aliases": [],
+   "wiki": "Mango Tango",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mango sorbet",
+   "aliases": [
+    "sorbet"
+   ],
+   "wiki": "Sorbet",
+   "popularity": 14020
+  },
+  {
+   "name": "Lemon sorbet",
+   "aliases": [],
+   "wiki": "Lemon sorbet",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Raspberry sorbet",
+   "aliases": [],
+   "wiki": "Raspberry sorbet",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Gelato",
+   "aliases": [],
+   "wiki": "Gelato",
+   "popularity": 27709
+  },
+  {
+   "name": "Frozen yogurt",
+   "aliases": [],
+   "wiki": "Frozen yogurt",
+   "popularity": 102973
+  },
+  {
+   "name": "Italian ice",
+   "aliases": [],
+   "wiki": "Italian ice",
+   "popularity": 7424
+  },
+  {
+   "name": "Dippin' Dots",
+   "aliases": [],
+   "wiki": "Dippin' Dots",
+   "popularity": 9103
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "food-pasta",
- "fetchedAt": "2026-12-06T10:09:33.344Z",
+ "fetchedAt": "2026-12-06T12:02:01.880Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -288,6 +288,704 @@
    "aliases": [],
    "wiki": "Noodles",
    "popularity": 15840
+  },
+  {
+   "name": "Spaghettini",
+   "aliases": [],
+   "wiki": "Spaghetti",
+   "popularity": 25731
+  },
+  {
+   "name": "Capellini",
+   "aliases": [],
+   "wiki": "Capellini",
+   "popularity": 7105
+  },
+  {
+   "name": "Bavette",
+   "aliases": [],
+   "wiki": "Bavette",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Trenette",
+   "aliases": [],
+   "wiki": "Trenette",
+   "popularity": 1791
+  },
+  {
+   "name": "Tagliolini",
+   "aliases": [],
+   "wiki": "Tagliolini",
+   "popularity": 4990
+  },
+  {
+   "name": "Taglierini",
+   "aliases": [],
+   "wiki": "Tagliolini",
+   "popularity": 4990
+  },
+  {
+   "name": "Pici",
+   "aliases": [],
+   "wiki": "Pici",
+   "popularity": 3622
+  },
+  {
+   "name": "Bigoli",
+   "aliases": [],
+   "wiki": "Bigoli",
+   "popularity": 2830
+  },
+  {
+   "name": "Chitarra",
+   "aliases": [
+    "spaghetti alla chitarra"
+   ],
+   "wiki": "Spaghetti alla chitarra",
+   "popularity": 11591
+  },
+  {
+   "name": "Lasagnette",
+   "aliases": [],
+   "wiki": "Lasagnette",
+   "popularity": 1426
+  },
+  {
+   "name": "Mafalde",
+   "aliases": [],
+   "wiki": "Mafaldine",
+   "popularity": 7395
+  },
+  {
+   "name": "Reginette",
+   "aliases": [],
+   "wiki": "Mafaldine",
+   "popularity": 7395
+  },
+  {
+   "name": "Trofie",
+   "aliases": [],
+   "wiki": "Trofie",
+   "popularity": 2809
+  },
+  {
+   "name": "Busiate",
+   "aliases": [],
+   "wiki": "Busiate",
+   "popularity": 2162
+  },
+  {
+   "name": "Garganelli",
+   "aliases": [],
+   "wiki": "Garganelli",
+   "popularity": 1145
+  },
+  {
+   "name": "Lumache",
+   "aliases": [],
+   "wiki": "Lumache",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Conchigliette",
+   "aliases": [],
+   "wiki": "Conchiglie",
+   "popularity": 5207
+  },
+  {
+   "name": "Conchiglioni",
+   "aliases": [
+    "jumbo shells",
+    "stuffed shells"
+   ],
+   "wiki": "Conchiglie",
+   "popularity": 5207
+  },
+  {
+   "name": "Shells",
+   "aliases": [
+    "pasta shells"
+   ],
+   "wiki": "Conchiglie",
+   "popularity": 5207
+  },
+  {
+   "name": "Elbow macaroni",
+   "aliases": [
+    "elbows"
+   ],
+   "wiki": "Macaroni",
+   "popularity": 18919
+  },
+  {
+   "name": "Mostaccioli",
+   "aliases": [],
+   "wiki": "Mostaccioli",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Penne rigate",
+   "aliases": [],
+   "wiki": "Penne",
+   "popularity": 8453
+  },
+  {
+   "name": "Pennette",
+   "aliases": [],
+   "wiki": "Penne",
+   "popularity": 8453
+  },
+  {
+   "name": "Rigatoncini",
+   "aliases": [],
+   "wiki": "Rigatoni",
+   "popularity": 10987
+  },
+  {
+   "name": "Tortiglioni",
+   "aliases": [],
+   "wiki": "Tortiglioni",
+   "popularity": 1116
+  },
+  {
+   "name": "Calamarata",
+   "aliases": [],
+   "wiki": "Calamarata",
+   "popularity": 1847
+  },
+  {
+   "name": "Mezzi rigatoni",
+   "aliases": [],
+   "wiki": "Mezzi rigatoni",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sedani",
+   "aliases": [],
+   "wiki": "Sedani",
+   "popularity": 381
+  },
+  {
+   "name": "Fusilli lunghi",
+   "aliases": [],
+   "wiki": "Fusilli lunghi",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Fusilli bucati",
+   "aliases": [],
+   "wiki": "Fusilli bucati",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Casarecce",
+   "aliases": [],
+   "wiki": "Casarecce",
+   "popularity": 4883
+  },
+  {
+   "name": "Gigli",
+   "aliases": [],
+   "wiki": "Gigli",
+   "popularity": 27698
+  },
+  {
+   "name": "Lanterne",
+   "aliases": [],
+   "wiki": "Lanterne",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Rotini",
+   "aliases": [],
+   "wiki": "Fusilli",
+   "popularity": 8760
+  },
+  {
+   "name": "Ruote",
+   "aliases": [
+    "wagon wheels"
+   ],
+   "wiki": "Rotelle",
+   "popularity": 3595
+  },
+  {
+   "name": "Alphabet pasta",
+   "aliases": [
+    "alphabets"
+   ],
+   "wiki": "Alphabet pasta",
+   "popularity": 2368
+  },
+  {
+   "name": "Acini di pepe",
+   "aliases": [],
+   "wiki": "Acini di pepe",
+   "popularity": 5268
+  },
+  {
+   "name": "Pastina",
+   "aliases": [],
+   "wiki": "Pastina",
+   "popularity": 7344
+  },
+  {
+   "name": "Orzo",
+   "aliases": [],
+   "wiki": "Orzo",
+   "popularity": 26995
+  },
+  {
+   "name": "Fregola",
+   "aliases": [],
+   "wiki": "Fregula",
+   "popularity": 4185
+  },
+  {
+   "name": "Couscous",
+   "aliases": [],
+   "wiki": "Couscous",
+   "popularity": 54517
+  },
+  {
+   "name": "Anelli",
+   "aliases": [],
+   "wiki": "Anelli",
+   "popularity": 792
+  },
+  {
+   "name": "Anellini",
+   "aliases": [],
+   "wiki": "Anelli",
+   "popularity": 792
+  },
+  {
+   "name": "Tubetti",
+   "aliases": [],
+   "wiki": "Tubetti",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Ditali",
+   "aliases": [],
+   "wiki": "Ditali",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Quadretti",
+   "aliases": [],
+   "wiki": "Quadretti",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Farfalline",
+   "aliases": [],
+   "wiki": "Farfalle",
+   "popularity": 6213
+  },
+  {
+   "name": "Farfalle",
+   "aliases": [],
+   "wiki": "Farfalle",
+   "popularity": 6213
+  },
+  {
+   "name": "Bowtie",
+   "aliases": [
+    "bow tie pasta",
+    "bowties"
+   ],
+   "wiki": "Farfalle",
+   "popularity": 6213
+  },
+  {
+   "name": "Tortellini",
+   "aliases": [],
+   "wiki": "Tortellini",
+   "popularity": 12625
+  },
+  {
+   "name": "Cappelletti",
+   "aliases": [],
+   "wiki": "Cappelletti",
+   "popularity": 4073
+  },
+  {
+   "name": "Cappellacci",
+   "aliases": [],
+   "wiki": "Tortelloni",
+   "popularity": 3190
+  },
+  {
+   "name": "Mezzelune",
+   "aliases": [],
+   "wiki": "Schlutzkrapfen",
+   "popularity": 1594
+  },
+  {
+   "name": "Pansotti",
+   "aliases": [],
+   "wiki": "Pansotti",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Culurgiones",
+   "aliases": [],
+   "wiki": "Culurgiones",
+   "popularity": 2053
+  },
+  {
+   "name": "Anolini",
+   "aliases": [],
+   "wiki": "Anolini",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sacchetti",
+   "aliases": [],
+   "wiki": "Sacchetti",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Fagottini",
+   "aliases": [],
+   "wiki": "Fagottini",
+   "popularity": 4362
+  },
+  {
+   "name": "Caramelle",
+   "aliases": [],
+   "wiki": "Caramelle",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Gnudi",
+   "aliases": [],
+   "wiki": "Gnudi",
+   "popularity": 6514
+  },
+  {
+   "name": "Malloreddus",
+   "aliases": [],
+   "wiki": "Malloreddus",
+   "popularity": 2204
+  },
+  {
+   "name": "Pizzoccheri",
+   "aliases": [],
+   "wiki": "Pizzoccheri",
+   "popularity": 4556
+  },
+  {
+   "name": "Spätzle",
+   "aliases": [
+    "spaetzle"
+   ],
+   "wiki": "Spätzle",
+   "popularity": 43056
+  },
+  {
+   "name": "Passatelli",
+   "aliases": [],
+   "wiki": "Passatelli",
+   "popularity": 1195
+  },
+  {
+   "name": "Canederli",
+   "aliases": [],
+   "wiki": "Knödel",
+   "popularity": 10236
+  },
+  {
+   "name": "Corzetti",
+   "aliases": [],
+   "wiki": "Corzetti",
+   "popularity": 1134
+  },
+  {
+   "name": "Maltagliati",
+   "aliases": [],
+   "wiki": "Maltagliati",
+   "popularity": 1170
+  },
+  {
+   "name": "Pappardelle",
+   "aliases": [],
+   "wiki": "Pappardelle",
+   "popularity": 9543
+  },
+  {
+   "name": "Fettuccine",
+   "aliases": [],
+   "wiki": "Fettuccine",
+   "popularity": 12445
+  },
+  {
+   "name": "Lasagne",
+   "aliases": [],
+   "wiki": "Lasagna",
+   "popularity": 35399
+  },
+  {
+   "name": "Stuffed pasta",
+   "aliases": [],
+   "wiki": "Filled pasta",
+   "popularity": 2014
+  },
+  {
+   "name": "Egg pasta",
+   "aliases": [],
+   "wiki": "Egg pasta",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Whole wheat pasta",
+   "aliases": [],
+   "wiki": "Pasta",
+   "popularity": 70172
+  },
+  {
+   "name": "Pierogi",
+   "aliases": [],
+   "wiki": "Pierogi",
+   "popularity": 62033
+  },
+  {
+   "name": "Pelmeni",
+   "aliases": [],
+   "wiki": "Pelmeni",
+   "popularity": 20999
+  },
+  {
+   "name": "Vareniki",
+   "aliases": [
+    "varenyky"
+   ],
+   "wiki": "Varenyky",
+   "popularity": 9301
+  },
+  {
+   "name": "Manti",
+   "aliases": [],
+   "wiki": "Manti (food)",
+   "popularity": 13859
+  },
+  {
+   "name": "Dumplings",
+   "aliases": [
+    "dumpling"
+   ],
+   "wiki": "Dumpling",
+   "popularity": 38489
+  },
+  {
+   "name": "Wonton",
+   "aliases": [],
+   "wiki": "Wonton",
+   "popularity": 19183
+  },
+  {
+   "name": "Gyoza",
+   "aliases": [],
+   "wiki": "Jiaozi",
+   "popularity": 25797
+  },
+  {
+   "name": "Rice noodles",
+   "aliases": [
+    "rice noodle"
+   ],
+   "wiki": "Rice noodles",
+   "popularity": 6951
+  },
+  {
+   "name": "Glass noodles",
+   "aliases": [
+    "cellophane noodles"
+   ],
+   "wiki": "Glass noodles",
+   "popularity": 15777
+  },
+  {
+   "name": "Pancit",
+   "aliases": [],
+   "wiki": "Pancit",
+   "popularity": 16850
+  },
+  {
+   "name": "Pancit canton",
+   "aliases": [],
+   "wiki": "Pancit",
+   "popularity": 16850
+  },
+  {
+   "name": "Bihon",
+   "aliases": [],
+   "wiki": "Rice vermicelli",
+   "popularity": 8537
+  },
+  {
+   "name": "Chow mein",
+   "aliases": [],
+   "wiki": "Chow mein",
+   "popularity": 29321
+  },
+  {
+   "name": "Chow fun",
+   "aliases": [
+    "ho fun"
+   ],
+   "wiki": "Shahe fen",
+   "popularity": 4114
+  },
+  {
+   "name": "Pad thai",
+   "aliases": [],
+   "wiki": "Pad thai",
+   "popularity": 42557
+  },
+  {
+   "name": "Somen",
+   "aliases": [],
+   "wiki": "Sōmen",
+   "popularity": 4179
+  },
+  {
+   "name": "Shirataki",
+   "aliases": [],
+   "wiki": "Shirataki noodles",
+   "popularity": 19486
+  },
+  {
+   "name": "Japchae",
+   "aliases": [],
+   "wiki": "Japchae",
+   "popularity": 9506
+  },
+  {
+   "name": "Naengmyeon",
+   "aliases": [],
+   "wiki": "Naengmyeon",
+   "popularity": 9653
+  },
+  {
+   "name": "Mung bean noodles",
+   "aliases": [],
+   "wiki": "Glass noodles",
+   "popularity": 15777
+  },
+  {
+   "name": "Hokkien mee",
+   "aliases": [],
+   "wiki": "Hokkien mee",
+   "popularity": 4490
+  },
+  {
+   "name": "Mee goreng",
+   "aliases": [],
+   "wiki": "Mee goreng",
+   "popularity": 1739
+  },
+  {
+   "name": "Spaghetti squash",
+   "aliases": [],
+   "wiki": "Spaghetti squash",
+   "popularity": 13620
+  },
+  {
+   "name": "Zoodles",
+   "aliases": [
+    "zucchini noodles"
+   ],
+   "wiki": "Spiral vegetable slicer",
+   "popularity": 522
+  },
+  {
+   "name": "Macaroni and cheese",
+   "aliases": [
+    "mac and cheese"
+   ],
+   "wiki": "Macaroni and cheese",
+   "popularity": 78769
+  },
+  {
+   "name": "Kraft Dinner",
+   "aliases": [
+    "kraft mac and cheese"
+   ],
+   "wiki": "Kraft Dinner",
+   "popularity": 13759
+  },
+  {
+   "name": "SpaghettiOs",
+   "aliases": [],
+   "wiki": "SpaghettiOs",
+   "popularity": 5645
+  },
+  {
+   "name": "Spaghetti and meatballs",
+   "aliases": [],
+   "wiki": "Spaghetti and meatballs",
+   "popularity": 5248
+  },
+  {
+   "name": "Baked ziti",
+   "aliases": [],
+   "wiki": "Ziti",
+   "popularity": 10715
+  },
+  {
+   "name": "Pasta salad",
+   "aliases": [],
+   "wiki": "Pasta salad",
+   "popularity": 6581
+  },
+  {
+   "name": "Pasta primavera",
+   "aliases": [],
+   "wiki": "Pasta primavera",
+   "popularity": 5045
+  },
+  {
+   "name": "Pasta e fagioli",
+   "aliases": [],
+   "wiki": "Pasta e fagioli",
+   "popularity": 10248
+  },
+  {
+   "name": "Cacio e pepe",
+   "aliases": [],
+   "wiki": "Cacio e pepe",
+   "popularity": 25015
+  },
+  {
+   "name": "Carbonara",
+   "aliases": [],
+   "wiki": "Carbonara",
+   "popularity": 54131
+  },
+  {
+   "name": "Bolognese",
+   "aliases": [],
+   "wiki": "Bolognese",
+   "popularity": null,
+   "flag": "disambiguation"
   }
  ]
 }

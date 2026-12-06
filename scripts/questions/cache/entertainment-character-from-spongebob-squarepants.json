@@ -1,11 +1,13 @@
 {
  "id": "entertainment-character-from-spongebob-squarepants",
- "fetchedAt": "2026-12-06T10:10:10.298Z",
+ "fetchedAt": "2026-12-06T12:13:54.678Z",
  "popularity": "hand",
  "answers": [
   {
    "name": "SpongeBob SquarePants",
    "aliases": [
+    "SpongeBob",
+    "Spongebob",
     "SpongeBob",
     "Spongebob"
    ],
@@ -15,6 +17,7 @@
   {
    "name": "Patrick Star",
    "aliases": [
+    "Patrick",
     "Patrick"
    ],
    "wiki": null,
@@ -23,6 +26,7 @@
   {
    "name": "Squidward Tentacles",
    "aliases": [
+    "Squidward",
     "Squidward"
    ],
    "wiki": null,
@@ -32,7 +36,10 @@
    "name": "Mr. Krabs",
    "aliases": [
     "Mr Krabs",
-    "Eugene Krabs"
+    "Eugene Krabs",
+    "Krabs",
+    "Eugene Krabs",
+    "Mister Krabs"
    ],
    "wiki": null,
    "popularity": 5
@@ -40,6 +47,7 @@
   {
    "name": "Sandy Cheeks",
    "aliases": [
+    "Sandy",
     "Sandy"
    ],
    "wiki": null,
@@ -48,6 +56,7 @@
   {
    "name": "Plankton",
    "aliases": [
+    "Sheldon Plankton",
     "Sheldon Plankton"
    ],
    "wiki": null,
@@ -56,6 +65,7 @@
   {
    "name": "Gary",
    "aliases": [
+    "Gary the Snail",
     "Gary the Snail"
    ],
    "wiki": null,
@@ -72,6 +82,7 @@
   {
    "name": "Pearl Krabs",
    "aliases": [
+    "Pearl",
     "Pearl"
    ],
    "wiki": null,
@@ -79,13 +90,16 @@
   },
   {
    "name": "Karen",
-   "aliases": [],
+   "aliases": [
+    "Karen Plankton"
+   ],
    "wiki": null,
    "popularity": 3
   },
   {
    "name": "Larry the Lobster",
    "aliases": [
+    "Larry",
     "Larry"
    ],
    "wiki": null,
@@ -93,19 +107,24 @@
   },
   {
    "name": "Mermaid Man",
-   "aliases": [],
+   "aliases": [
+    "Mermaidman"
+   ],
    "wiki": null,
    "popularity": 3
   },
   {
    "name": "Barnacle Boy",
-   "aliases": [],
+   "aliases": [
+    "Barnacleboy"
+   ],
    "wiki": null,
    "popularity": 3
   },
   {
    "name": "Patchy the Pirate",
    "aliases": [
+    "Patchy",
     "Patchy"
    ],
    "wiki": null,
@@ -113,13 +132,16 @@
   },
   {
    "name": "Flying Dutchman",
-   "aliases": [],
+   "aliases": [
+    "The Flying Dutchman"
+   ],
    "wiki": null,
    "popularity": 2
   },
   {
    "name": "King Neptune",
    "aliases": [
+    "Neptune",
     "Neptune"
    ],
    "wiki": null,
@@ -128,6 +150,7 @@
   {
    "name": "Squilliam Fancyson",
    "aliases": [
+    "Squilliam",
     "Squilliam"
    ],
    "wiki": null,
@@ -177,7 +200,9 @@
   },
   {
    "name": "Kevin the Sea Cucumber",
-   "aliases": [],
+   "aliases": [
+    "Kevin"
+   ],
    "wiki": null,
    "popularity": 1
   },
@@ -189,7 +214,9 @@
   },
   {
    "name": "Potty the Parrot",
-   "aliases": [],
+   "aliases": [
+    "Potty"
+   ],
    "wiki": null,
    "popularity": 1
   },
@@ -224,6 +251,206 @@
    "aliases": [
     "Puff"
    ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Mama Krabs",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Grandma SquarePants",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Harold SquarePants",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Margaret SquarePants",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Stanley SquarePants",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "BlackJack SquarePants",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Grandpa Redbeard",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sea Bear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Alaskan Bull Worm",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Jellyfish",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Queen Jellyfish",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Squog",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nancy Suzy Fish",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Johnny Elaine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bubble Buddy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Princess Mindy",
+   "aliases": [
+    "Mindy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dennis",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "David Hasselhoff",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Atomic Flounder",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Miss Appear",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Captain Magma",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Elastic Waistband",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sinister Slug",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Clamu",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Smitty WerbenJagerManJensen",
+   "aliases": [
+    "Smitty Werbenjagermanjensen"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Monty P. Moneybags",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Tom",
+   "aliases": [
+    "Chocolate guy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Shubie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Scooter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sandy's brother Randy",
+   "aliases": [
+    "Randy Cheeks"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Rodger",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Lord Royal Highness",
+   "aliases": [],
    "wiki": null,
    "popularity": 1
   }

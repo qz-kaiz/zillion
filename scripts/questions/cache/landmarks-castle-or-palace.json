@@ -1,6 +1,6 @@
 {
  "id": "landmarks-castle-or-palace",
- "fetchedAt": "2026-12-06T10:11:13.403Z",
+ "fetchedAt": "2026-12-06T12:08:07.530Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -12,6 +12,7 @@
   {
    "name": "Palace of Versailles",
    "aliases": [
+    "Versailles",
     "Versailles"
    ],
    "wiki": "Palace of Versailles",
@@ -20,6 +21,7 @@
   {
    "name": "Neuschwanstein Castle",
    "aliases": [
+    "Neuschwanstein",
     "Neuschwanstein"
    ],
    "wiki": "Neuschwanstein Castle",
@@ -93,7 +95,9 @@
   },
   {
    "name": "Potala Palace",
-   "aliases": [],
+   "aliases": [
+    "Potala"
+   ],
    "wiki": "Potala Palace",
    "popularity": 28165
   },
@@ -311,6 +315,1409 @@
    "aliases": [],
    "wiki": "Grand Palace",
    "popularity": 13293
+  },
+  {
+   "name": "Château de Versailles",
+   "aliases": [],
+   "wiki": "Palace of Versailles",
+   "popularity": 95561
+  },
+  {
+   "name": "Fontainebleau",
+   "aliases": [
+    "château de fontainebleau"
+   ],
+   "wiki": "Palace of Fontainebleau",
+   "popularity": 13248
+  },
+  {
+   "name": "Château de Chenonceau",
+   "aliases": [],
+   "wiki": "Château de Chenonceau",
+   "popularity": 11288
+  },
+  {
+   "name": "Château d'Amboise",
+   "aliases": [],
+   "wiki": "Château d'Amboise",
+   "popularity": 12334
+  },
+  {
+   "name": "Château de Blois",
+   "aliases": [],
+   "wiki": "Château of Blois",
+   "popularity": 2881
+  },
+  {
+   "name": "Château de Villandry",
+   "aliases": [],
+   "wiki": "Château de Villandry",
+   "popularity": 1409
+  },
+  {
+   "name": "Château d'Ussé",
+   "aliases": [],
+   "wiki": "Château d'Ussé",
+   "popularity": 1094
+  },
+  {
+   "name": "Château de Pierrefonds",
+   "aliases": [],
+   "wiki": "Château de Pierrefonds",
+   "popularity": 5126
+  },
+  {
+   "name": "Carcassonne",
+   "aliases": [
+    "cité de carcassonne"
+   ],
+   "wiki": "Cité de Carcassonne",
+   "popularity": 6011
+  },
+  {
+   "name": "Château de Vincennes",
+   "aliases": [],
+   "wiki": "Château de Vincennes",
+   "popularity": 8670
+  },
+  {
+   "name": "Louvre Palace",
+   "aliases": [],
+   "wiki": "Louvre Palace",
+   "popularity": 16320
+  },
+  {
+   "name": "Élysée Palace",
+   "aliases": [],
+   "wiki": "Élysée Palace",
+   "popularity": 20062
+  },
+  {
+   "name": "Palais Garnier",
+   "aliases": [],
+   "wiki": "Palais Garnier",
+   "popularity": 25490
+  },
+  {
+   "name": "Palais des Papes",
+   "aliases": [],
+   "wiki": "Palais des Papes",
+   "popularity": 9594
+  },
+  {
+   "name": "Château Gaillard",
+   "aliases": [],
+   "wiki": "Château Gaillard",
+   "popularity": 7789
+  },
+  {
+   "name": "Château de Chillon",
+   "aliases": [
+    "chillon castle"
+   ],
+   "wiki": "Chillon Castle",
+   "popularity": 4843
+  },
+  {
+   "name": "Lichtenstein Castle",
+   "aliases": [],
+   "wiki": "Lichtenstein Castle",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hohenschwangau Castle",
+   "aliases": [],
+   "wiki": "Hohenschwangau Castle",
+   "popularity": 6881
+  },
+  {
+   "name": "Linderhof Palace",
+   "aliases": [],
+   "wiki": "Linderhof Palace",
+   "popularity": 9364
+  },
+  {
+   "name": "Herrenchiemsee",
+   "aliases": [],
+   "wiki": "Herrenchiemsee",
+   "popularity": 8002
+  },
+  {
+   "name": "Sanssouci",
+   "aliases": [],
+   "wiki": "Sanssouci",
+   "popularity": 16288
+  },
+  {
+   "name": "Charlottenburg Palace",
+   "aliases": [],
+   "wiki": "Schloss Charlottenburg",
+   "popularity": 5019
+  },
+  {
+   "name": "Heidelberg Castle",
+   "aliases": [],
+   "wiki": "Heidelberg Castle",
+   "popularity": 10290
+  },
+  {
+   "name": "Wartburg",
+   "aliases": [],
+   "wiki": "Wartburg",
+   "popularity": 6321
+  },
+  {
+   "name": "Cochem Castle",
+   "aliases": [],
+   "wiki": "Cochem",
+   "popularity": 6892
+  },
+  {
+   "name": "Reichsburg Cochem",
+   "aliases": [],
+   "wiki": "Reichsburg Cochem",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Marksburg",
+   "aliases": [],
+   "wiki": "Marksburg",
+   "popularity": 2008
+  },
+  {
+   "name": "Schwerin Castle",
+   "aliases": [],
+   "wiki": "Schwerin Castle",
+   "popularity": 5402
+  },
+  {
+   "name": "Zwinger",
+   "aliases": [],
+   "wiki": "Zwinger (Dresden)",
+   "popularity": 5560
+  },
+  {
+   "name": "Moritzburg Castle",
+   "aliases": [],
+   "wiki": "Moritzburg Castle",
+   "popularity": 6299
+  },
+  {
+   "name": "Residenz",
+   "aliases": [],
+   "wiki": "Würzburg Residence",
+   "popularity": 4733
+  },
+  {
+   "name": "Nymphenburg Palace",
+   "aliases": [],
+   "wiki": "Nymphenburg Palace",
+   "popularity": 13329
+  },
+  {
+   "name": "Belvedere Palace",
+   "aliases": [],
+   "wiki": "Belvedere, Vienna",
+   "popularity": 18771
+  },
+  {
+   "name": "Hofburg Palace",
+   "aliases": [],
+   "wiki": "Hofburg",
+   "popularity": 23332
+  },
+  {
+   "name": "Hohensalzburg Fortress",
+   "aliases": [],
+   "wiki": "Hohensalzburg Fortress",
+   "popularity": 6297
+  },
+  {
+   "name": "Schloss Hellbrunn",
+   "aliases": [],
+   "wiki": "Hellbrunn Palace",
+   "popularity": 1594
+  },
+  {
+   "name": "Mirabell Palace",
+   "aliases": [],
+   "wiki": "Mirabell Palace",
+   "popularity": 2841
+  },
+  {
+   "name": "Buda Castle",
+   "aliases": [],
+   "wiki": "Buda Castle",
+   "popularity": 12485
+  },
+  {
+   "name": "Vajdahunyad Castle",
+   "aliases": [],
+   "wiki": "Vajdahunyad Castle",
+   "popularity": 5282
+  },
+  {
+   "name": "Spiš Castle",
+   "aliases": [],
+   "wiki": "Spiš Castle",
+   "popularity": 7506
+  },
+  {
+   "name": "Bojnice Castle",
+   "aliases": [],
+   "wiki": "Bojnice Castle",
+   "popularity": 1341
+  },
+  {
+   "name": "Český Krumlov Castle",
+   "aliases": [],
+   "wiki": "Český Krumlov Castle",
+   "popularity": 2363
+  },
+  {
+   "name": "Karlštejn",
+   "aliases": [],
+   "wiki": "Karlštejn",
+   "popularity": 4671
+  },
+  {
+   "name": "Wawel Castle",
+   "aliases": [],
+   "wiki": "Wawel Castle",
+   "popularity": 12748
+  },
+  {
+   "name": "Royal Castle, Warsaw",
+   "aliases": [],
+   "wiki": "Royal Castle, Warsaw",
+   "popularity": 7087
+  },
+  {
+   "name": "Wilanów Palace",
+   "aliases": [],
+   "wiki": "Wilanów Palace",
+   "popularity": 3678
+  },
+  {
+   "name": "Ksiąz Castle",
+   "aliases": [],
+   "wiki": "Ksiąz Castle",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Trakai Island Castle",
+   "aliases": [],
+   "wiki": "Trakai Island Castle",
+   "popularity": 4516
+  },
+  {
+   "name": "Rundāle Palace",
+   "aliases": [],
+   "wiki": "Rundāle Palace",
+   "popularity": 2096
+  },
+  {
+   "name": "Kadriorg Palace",
+   "aliases": [],
+   "wiki": "Kadriorg Palace",
+   "popularity": 1651
+  },
+  {
+   "name": "Peterhof Palace",
+   "aliases": [],
+   "wiki": "Peterhof Palace",
+   "popularity": 16970
+  },
+  {
+   "name": "Catherine Palace",
+   "aliases": [],
+   "wiki": "Catherine Palace",
+   "popularity": 10048
+  },
+  {
+   "name": "Grand Kremlin Palace",
+   "aliases": [],
+   "wiki": "Grand Kremlin Palace",
+   "popularity": 13576
+  },
+  {
+   "name": "Livadia Palace",
+   "aliases": [],
+   "wiki": "Livadia Palace",
+   "popularity": 8167
+  },
+  {
+   "name": "Swallow's Nest",
+   "aliases": [],
+   "wiki": "Swallow's Nest",
+   "popularity": 3143
+  },
+  {
+   "name": "Corvin Castle",
+   "aliases": [],
+   "wiki": "Corvin Castle",
+   "popularity": 12816
+  },
+  {
+   "name": "Rasnov Fortress",
+   "aliases": [
+    "râșnov citadel"
+   ],
+   "wiki": "Râșnov Fortress",
+   "popularity": 859
+  },
+  {
+   "name": "Golubac Fortress",
+   "aliases": [],
+   "wiki": "Golubac Fortress",
+   "popularity": 3367
+  },
+  {
+   "name": "Belgrade Fortress",
+   "aliases": [],
+   "wiki": "Belgrade Fortress",
+   "popularity": 5001
+  },
+  {
+   "name": "Diocletian's Palace",
+   "aliases": [],
+   "wiki": "Diocletian's Palace",
+   "popularity": 17435
+  },
+  {
+   "name": "Trakošćan Castle",
+   "aliases": [],
+   "wiki": "Trakošćan Castle",
+   "popularity": 1183
+  },
+  {
+   "name": "Predjama Castle",
+   "aliases": [],
+   "wiki": "Predjama Castle",
+   "popularity": 6165
+  },
+  {
+   "name": "Bled Castle",
+   "aliases": [],
+   "wiki": "Bled Castle",
+   "popularity": 2171
+  },
+  {
+   "name": "Ljubljana Castle",
+   "aliases": [],
+   "wiki": "Ljubljana Castle",
+   "popularity": 2666
+  },
+  {
+   "name": "Rumeli Hisarı",
+   "aliases": [
+    "rumelihisarı"
+   ],
+   "wiki": "Rumelihisarı",
+   "popularity": 4114
+  },
+  {
+   "name": "Dolmabahçe Palace",
+   "aliases": [],
+   "wiki": "Dolmabahçe Palace",
+   "popularity": 21089
+  },
+  {
+   "name": "Beylerbeyi Palace",
+   "aliases": [],
+   "wiki": "Beylerbeyi Palace",
+   "popularity": 4122
+  },
+  {
+   "name": "Ishak Pasha Palace",
+   "aliases": [],
+   "wiki": "Ishak Pasha Palace",
+   "popularity": 1519
+  },
+  {
+   "name": "Knossos",
+   "aliases": [
+    "palace of knossos"
+   ],
+   "wiki": "Knossos",
+   "popularity": 34121
+  },
+  {
+   "name": "Palace of the Grand Master of the Knights of Rhodes",
+   "aliases": [],
+   "wiki": "Palace of the Grand Master of the Knights of Rhodes",
+   "popularity": 4968
+  },
+  {
+   "name": "Castle of Good Hope",
+   "aliases": [],
+   "wiki": "Castle of Good Hope",
+   "popularity": 4784
+  },
+  {
+   "name": "Royal Palace of Caserta",
+   "aliases": [
+    "caserta"
+   ],
+   "wiki": "Royal Palace of Caserta",
+   "popularity": 11358
+  },
+  {
+   "name": "Castel del Monte",
+   "aliases": [],
+   "wiki": "Castel del Monte",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Castello Sforzesco",
+   "aliases": [],
+   "wiki": "Sforza Castle",
+   "popularity": 10496
+  },
+  {
+   "name": "Palazzo Pitti",
+   "aliases": [
+    "pitti palace"
+   ],
+   "wiki": "Palazzo Pitti",
+   "popularity": 11323
+  },
+  {
+   "name": "Palazzo Vecchio",
+   "aliases": [],
+   "wiki": "Palazzo Vecchio",
+   "popularity": 16598
+  },
+  {
+   "name": "Castel Nuovo",
+   "aliases": [],
+   "wiki": "Castel Nuovo",
+   "popularity": 5016
+  },
+  {
+   "name": "Quirinal Palace",
+   "aliases": [],
+   "wiki": "Quirinal Palace",
+   "popularity": 13207
+  },
+  {
+   "name": "Palazzo Ducale",
+   "aliases": [],
+   "wiki": "Ducal Palace",
+   "popularity": 238
+  },
+  {
+   "name": "Venaria Reale",
+   "aliases": [
+    "palace of venaria"
+   ],
+   "wiki": "Palace of Venaria",
+   "popularity": 1619
+  },
+  {
+   "name": "Miramare Castle",
+   "aliases": [],
+   "wiki": "Miramare Castle",
+   "popularity": 10335
+  },
+  {
+   "name": "Reggia di Caserta",
+   "aliases": [],
+   "wiki": "Royal Palace of Caserta",
+   "popularity": 11358
+  },
+  {
+   "name": "Castello di Amorosa",
+   "aliases": [],
+   "wiki": "Castello di Amorosa",
+   "popularity": 2342
+  },
+  {
+   "name": "Real Alcázar of Seville",
+   "aliases": [
+    "alcázar of seville"
+   ],
+   "wiki": "Alcázar of Seville",
+   "popularity": 19537
+  },
+  {
+   "name": "Alcázar of Segovia",
+   "aliases": [],
+   "wiki": "Alcázar of Segovia",
+   "popularity": 9749
+  },
+  {
+   "name": "El Escorial",
+   "aliases": [],
+   "wiki": "El Escorial",
+   "popularity": 24482
+  },
+  {
+   "name": "Castle of Coca",
+   "aliases": [],
+   "wiki": "Castle of Coca",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Castillo de San Marcos",
+   "aliases": [],
+   "wiki": "Castillo de San Marcos",
+   "popularity": 10568
+  },
+  {
+   "name": "Belmonte Castle",
+   "aliases": [],
+   "wiki": "Castle of Belmonte",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Palacio Real de Aranjuez",
+   "aliases": [
+    "royal palace of aranjuez"
+   ],
+   "wiki": "Royal Palace of Aranjuez",
+   "popularity": 3049
+  },
+  {
+   "name": "São Jorge Castle",
+   "aliases": [],
+   "wiki": "São Jorge Castle",
+   "popularity": 7406
+  },
+  {
+   "name": "Castle of the Moors",
+   "aliases": [
+    "moorish castle"
+   ],
+   "wiki": "Castle of the Moors",
+   "popularity": 3932
+  },
+  {
+   "name": "Palace of Queluz",
+   "aliases": [
+    "queluz palace"
+   ],
+   "wiki": "Palace of Queluz",
+   "popularity": 2426
+  },
+  {
+   "name": "Palace of Mafra",
+   "aliases": [
+    "mafra"
+   ],
+   "wiki": "Palace of Mafra",
+   "popularity": 3191
+  },
+  {
+   "name": "Quinta da Regaleira",
+   "aliases": [],
+   "wiki": "Quinta da Regaleira",
+   "popularity": 23746
+  },
+  {
+   "name": "Caernarfon Castle",
+   "aliases": [],
+   "wiki": "Caernarfon Castle",
+   "popularity": 11059
+  },
+  {
+   "name": "Conwy Castle",
+   "aliases": [],
+   "wiki": "Conwy Castle",
+   "popularity": 9388
+  },
+  {
+   "name": "Harlech Castle",
+   "aliases": [],
+   "wiki": "Harlech Castle",
+   "popularity": 6349
+  },
+  {
+   "name": "Cardiff Castle",
+   "aliases": [],
+   "wiki": "Cardiff Castle",
+   "popularity": 8884
+  },
+  {
+   "name": "Beaumaris Castle",
+   "aliases": [],
+   "wiki": "Beaumaris Castle",
+   "popularity": 6347
+  },
+  {
+   "name": "Leeds Castle",
+   "aliases": [],
+   "wiki": "Leeds Castle",
+   "popularity": 7992
+  },
+  {
+   "name": "Dover Castle",
+   "aliases": [],
+   "wiki": "Dover Castle",
+   "popularity": 10356
+  },
+  {
+   "name": "Bodiam Castle",
+   "aliases": [],
+   "wiki": "Bodiam Castle",
+   "popularity": 9054
+  },
+  {
+   "name": "Alnwick Castle",
+   "aliases": [],
+   "wiki": "Alnwick Castle",
+   "popularity": 21274
+  },
+  {
+   "name": "Bamburgh Castle",
+   "aliases": [],
+   "wiki": "Bamburgh Castle",
+   "popularity": 30590
+  },
+  {
+   "name": "Arundel Castle",
+   "aliases": [],
+   "wiki": "Arundel Castle",
+   "popularity": 19406
+  },
+  {
+   "name": "Highclere Castle",
+   "aliases": [],
+   "wiki": "Highclere Castle",
+   "popularity": 39872
+  },
+  {
+   "name": "Blenheim Palace",
+   "aliases": [],
+   "wiki": "Blenheim Palace",
+   "popularity": 64272
+  },
+  {
+   "name": "Chatsworth House",
+   "aliases": [],
+   "wiki": "Chatsworth House",
+   "popularity": 44591
+  },
+  {
+   "name": "Sandringham House",
+   "aliases": [],
+   "wiki": "Sandringham House",
+   "popularity": 39356
+  },
+  {
+   "name": "Holyrood Palace",
+   "aliases": [
+    "holyroodhouse"
+   ],
+   "wiki": "Holyrood Palace",
+   "popularity": 17756
+  },
+  {
+   "name": "Stirling Castle",
+   "aliases": [],
+   "wiki": "Stirling Castle",
+   "popularity": 19202
+  },
+  {
+   "name": "Urquhart Castle",
+   "aliases": [],
+   "wiki": "Urquhart Castle",
+   "popularity": 7783
+  },
+  {
+   "name": "Dunnottar Castle",
+   "aliases": [],
+   "wiki": "Dunnottar Castle",
+   "popularity": 8074
+  },
+  {
+   "name": "Glamis Castle",
+   "aliases": [],
+   "wiki": "Glamis Castle",
+   "popularity": 15272
+  },
+  {
+   "name": "Inveraray Castle",
+   "aliases": [],
+   "wiki": "Inveraray Castle",
+   "popularity": 12308
+  },
+  {
+   "name": "Cawdor Castle",
+   "aliases": [],
+   "wiki": "Cawdor Castle",
+   "popularity": 3183
+  },
+  {
+   "name": "Kilkenny Castle",
+   "aliases": [],
+   "wiki": "Kilkenny Castle",
+   "popularity": 4618
+  },
+  {
+   "name": "Dublin Castle",
+   "aliases": [],
+   "wiki": "Dublin Castle",
+   "popularity": 9681
+  },
+  {
+   "name": "Bunratty Castle",
+   "aliases": [],
+   "wiki": "Bunratty Castle",
+   "popularity": 3322
+  },
+  {
+   "name": "Ashford Castle",
+   "aliases": [],
+   "wiki": "Ashford Castle",
+   "popularity": 6326
+  },
+  {
+   "name": "Kylemore Abbey",
+   "aliases": [],
+   "wiki": "Kylemore Abbey",
+   "popularity": 10610
+  },
+  {
+   "name": "Dunluce Castle",
+   "aliases": [],
+   "wiki": "Dunluce Castle",
+   "popularity": 7743
+  },
+  {
+   "name": "Kronborg",
+   "aliases": [],
+   "wiki": "Kronborg",
+   "popularity": 9325
+  },
+  {
+   "name": "Rosenborg Castle",
+   "aliases": [],
+   "wiki": "Rosenborg Castle",
+   "popularity": 4950
+  },
+  {
+   "name": "Frederiksborg Castle",
+   "aliases": [],
+   "wiki": "Frederiksborg Castle",
+   "popularity": 3417
+  },
+  {
+   "name": "Amalienborg",
+   "aliases": [],
+   "wiki": "Amalienborg",
+   "popularity": 5416
+  },
+  {
+   "name": "Christiansborg Palace",
+   "aliases": [],
+   "wiki": "Christiansborg Palace",
+   "popularity": 7935
+  },
+  {
+   "name": "Egeskov Castle",
+   "aliases": [],
+   "wiki": "Egeskov Castle",
+   "popularity": 1351
+  },
+  {
+   "name": "Drottningholm Palace",
+   "aliases": [],
+   "wiki": "Drottningholm Palace",
+   "popularity": 5351
+  },
+  {
+   "name": "Stockholm Palace",
+   "aliases": [],
+   "wiki": "Stockholm Palace",
+   "popularity": 7578
+  },
+  {
+   "name": "Kalmar Castle",
+   "aliases": [],
+   "wiki": "Kalmar Castle",
+   "popularity": 1468
+  },
+  {
+   "name": "Royal Palace, Oslo",
+   "aliases": [],
+   "wiki": "Royal Palace, Oslo",
+   "popularity": 4041
+  },
+  {
+   "name": "Akershus Fortress",
+   "aliases": [],
+   "wiki": "Akershus Fortress",
+   "popularity": 7593
+  },
+  {
+   "name": "Turku Castle",
+   "aliases": [],
+   "wiki": "Turku Castle",
+   "popularity": 1554
+  },
+  {
+   "name": "Olavinlinna",
+   "aliases": [],
+   "wiki": "Olavinlinna",
+   "popularity": 1676
+  },
+  {
+   "name": "Royal Palace of Amsterdam",
+   "aliases": [],
+   "wiki": "Royal Palace of Amsterdam",
+   "popularity": 6242
+  },
+  {
+   "name": "Het Loo Palace",
+   "aliases": [],
+   "wiki": "Het Loo Palace",
+   "popularity": 4447
+  },
+  {
+   "name": "De Haar Castle",
+   "aliases": [],
+   "wiki": "De Haar Castle",
+   "popularity": 3475
+  },
+  {
+   "name": "Muiderslot",
+   "aliases": [],
+   "wiki": "Muiden Castle",
+   "popularity": 887
+  },
+  {
+   "name": "Royal Palace of Brussels",
+   "aliases": [],
+   "wiki": "Royal Palace of Brussels",
+   "popularity": 5414
+  },
+  {
+   "name": "Royal Palace of Laeken",
+   "aliases": [],
+   "wiki": "Palace of Laeken",
+   "popularity": 5952
+  },
+  {
+   "name": "Gravensteen",
+   "aliases": [],
+   "wiki": "Gravensteen",
+   "popularity": 6964
+  },
+  {
+   "name": "Castle of Vianden",
+   "aliases": [
+    "vianden castle"
+   ],
+   "wiki": "Vianden Castle",
+   "popularity": 2115
+  },
+  {
+   "name": "Prince's Palace of Monaco",
+   "aliases": [],
+   "wiki": "Prince's Palace of Monaco",
+   "popularity": 9950
+  },
+  {
+   "name": "Vaduz Castle",
+   "aliases": [],
+   "wiki": "Vaduz Castle",
+   "popularity": 18908
+  },
+  {
+   "name": "Alhambra Palace",
+   "aliases": [],
+   "wiki": "Alhambra",
+   "popularity": 91868
+  },
+  {
+   "name": "Generalife",
+   "aliases": [],
+   "wiki": "Generalife",
+   "popularity": 3352
+  },
+  {
+   "name": "Mehrangarh",
+   "aliases": [],
+   "wiki": "Mehrangarh",
+   "popularity": 14651
+  },
+  {
+   "name": "Amber Fort",
+   "aliases": [
+    "amer fort"
+   ],
+   "wiki": "Amber Fort",
+   "popularity": 20285
+  },
+  {
+   "name": "Red Fort",
+   "aliases": [],
+   "wiki": "Red Fort",
+   "popularity": 36288
+  },
+  {
+   "name": "Agra Fort",
+   "aliases": [],
+   "wiki": "Agra Fort",
+   "popularity": 20086
+  },
+  {
+   "name": "Hawa Mahal",
+   "aliases": [],
+   "wiki": "Hawa Mahal",
+   "popularity": 24266
+  },
+  {
+   "name": "City Palace, Jaipur",
+   "aliases": [],
+   "wiki": "City Palace, Jaipur",
+   "popularity": 8324
+  },
+  {
+   "name": "City Palace, Udaipur",
+   "aliases": [],
+   "wiki": "City Palace, Udaipur",
+   "popularity": 9359
+  },
+  {
+   "name": "Lake Palace",
+   "aliases": [],
+   "wiki": "Lake Palace",
+   "popularity": 5605
+  },
+  {
+   "name": "Mysore Palace",
+   "aliases": [],
+   "wiki": "Mysore Palace",
+   "popularity": 44681
+  },
+  {
+   "name": "Umaid Bhawan Palace",
+   "aliases": [],
+   "wiki": "Umaid Bhawan Palace",
+   "popularity": 9832
+  },
+  {
+   "name": "Jaisalmer Fort",
+   "aliases": [],
+   "wiki": "Jaisalmer Fort",
+   "popularity": 9035
+  },
+  {
+   "name": "Chittorgarh Fort",
+   "aliases": [],
+   "wiki": "Chittor Fort",
+   "popularity": 21800
+  },
+  {
+   "name": "Gwalior Fort",
+   "aliases": [],
+   "wiki": "Gwalior Fort",
+   "popularity": 11477
+  },
+  {
+   "name": "Lahore Fort",
+   "aliases": [],
+   "wiki": "Lahore Fort",
+   "popularity": 9783
+  },
+  {
+   "name": "Golestan Palace",
+   "aliases": [],
+   "wiki": "Golestan Palace",
+   "popularity": 6973
+  },
+  {
+   "name": "Ali Qapu",
+   "aliases": [],
+   "wiki": "Ali Qapu",
+   "popularity": 1631
+  },
+  {
+   "name": "Bam Citadel",
+   "aliases": [
+    "arg-e bam"
+   ],
+   "wiki": "Arg-e Bam",
+   "popularity": 2337
+  },
+  {
+   "name": "Citadel of Aleppo",
+   "aliases": [],
+   "wiki": "Citadel of Aleppo",
+   "popularity": 5379
+  },
+  {
+   "name": "Topkapi",
+   "aliases": [],
+   "wiki": "Topkapı",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Qaitbay Citadel",
+   "aliases": [
+    "citadel of qaitbay"
+   ],
+   "wiki": "Citadel of Qaitbay",
+   "popularity": 9422
+  },
+  {
+   "name": "Cairo Citadel",
+   "aliases": [],
+   "wiki": "Cairo Citadel",
+   "popularity": 11782
+  },
+  {
+   "name": "Gondar",
+   "aliases": [],
+   "wiki": "Fasil Ghebbi",
+   "popularity": 3645
+  },
+  {
+   "name": "Royal Palace of Abomey",
+   "aliases": [
+    "royal palaces of abomey"
+   ],
+   "wiki": "Royal Palaces of Abomey",
+   "popularity": 1760
+  },
+  {
+   "name": "Elmina Castle",
+   "aliases": [],
+   "wiki": "Elmina Castle",
+   "popularity": 9563
+  },
+  {
+   "name": "Cape Coast Castle",
+   "aliases": [],
+   "wiki": "Cape Coast Castle",
+   "popularity": 9048
+  },
+  {
+   "name": "Kasbah of the Udayas",
+   "aliases": [],
+   "wiki": "Kasbah of the Udayas",
+   "popularity": 3951
+  },
+  {
+   "name": "Ait Benhaddou",
+   "aliases": [
+    "aït benhaddou"
+   ],
+   "wiki": "Aït Benhaddou",
+   "popularity": 16453
+  },
+  {
+   "name": "Imperial Palace",
+   "aliases": [
+    "tokyo imperial palace"
+   ],
+   "wiki": "Tokyo Imperial Palace",
+   "popularity": 35037
+  },
+  {
+   "name": "Kyoto Imperial Palace",
+   "aliases": [],
+   "wiki": "Kyoto Imperial Palace",
+   "popularity": 11591
+  },
+  {
+   "name": "Nijō Castle",
+   "aliases": [],
+   "wiki": "Nijō Castle",
+   "popularity": 13994
+  },
+  {
+   "name": "Matsumoto Castle",
+   "aliases": [],
+   "wiki": "Matsumoto Castle",
+   "popularity": 12189
+  },
+  {
+   "name": "Kumamoto Castle",
+   "aliases": [],
+   "wiki": "Kumamoto Castle",
+   "popularity": 5980
+  },
+  {
+   "name": "Nagoya Castle",
+   "aliases": [],
+   "wiki": "Nagoya Castle",
+   "popularity": 6117
+  },
+  {
+   "name": "Hikone Castle",
+   "aliases": [],
+   "wiki": "Hikone Castle",
+   "popularity": 3208
+  },
+  {
+   "name": "Inuyama Castle",
+   "aliases": [],
+   "wiki": "Inuyama Castle",
+   "popularity": 2485
+  },
+  {
+   "name": "Matsuyama Castle",
+   "aliases": [],
+   "wiki": "Matsuyama Castle",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hiroshima Castle",
+   "aliases": [],
+   "wiki": "Hiroshima Castle",
+   "popularity": 7292
+  },
+  {
+   "name": "Shuri Castle",
+   "aliases": [],
+   "wiki": "Shuri Castle",
+   "popularity": 14474
+  },
+  {
+   "name": "Edo Castle",
+   "aliases": [],
+   "wiki": "Edo Castle",
+   "popularity": 15008
+  },
+  {
+   "name": "Changdeokgung",
+   "aliases": [],
+   "wiki": "Changdeokgung",
+   "popularity": 10015
+  },
+  {
+   "name": "Deoksugung",
+   "aliases": [],
+   "wiki": "Deoksugung",
+   "popularity": 5493
+  },
+  {
+   "name": "Gyeonghuigung",
+   "aliases": [],
+   "wiki": "Gyeonghuigung",
+   "popularity": 857
+  },
+  {
+   "name": "Changgyeonggung",
+   "aliases": [],
+   "wiki": "Changgyeonggung",
+   "popularity": 2645
+  },
+  {
+   "name": "Hwaseong Fortress",
+   "aliases": [],
+   "wiki": "Hwaseong Fortress",
+   "popularity": 6038
+  },
+  {
+   "name": "Summer Palace",
+   "aliases": [],
+   "wiki": "Summer Palace",
+   "popularity": 21400
+  },
+  {
+   "name": "Old Summer Palace",
+   "aliases": [],
+   "wiki": "Old Summer Palace",
+   "popularity": 18468
+  },
+  {
+   "name": "Mukden Palace",
+   "aliases": [
+    "shenyang imperial palace"
+   ],
+   "wiki": "Mukden Palace",
+   "popularity": 4206
+  },
+  {
+   "name": "Norbulingka",
+   "aliases": [],
+   "wiki": "Norbulingka",
+   "popularity": 3918
+  },
+  {
+   "name": "Imperial City, Huế",
+   "aliases": [],
+   "wiki": "Imperial City of Huế",
+   "popularity": 8836
+  },
+  {
+   "name": "Royal Palace, Phnom Penh",
+   "aliases": [],
+   "wiki": "Royal Palace of Cambodia",
+   "popularity": 4587
+  },
+  {
+   "name": "Mandalay Palace",
+   "aliases": [],
+   "wiki": "Mandalay Palace",
+   "popularity": 2537
+  },
+  {
+   "name": "Istana Nurul Iman",
+   "aliases": [],
+   "wiki": "Istana Nurul Iman",
+   "popularity": 10214
+  },
+  {
+   "name": "Istana Negara",
+   "aliases": [],
+   "wiki": "Istana Negara",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Malacañang Palace",
+   "aliases": [],
+   "wiki": "Malacañang Palace",
+   "popularity": 12967
+  },
+  {
+   "name": "Hulihee Palace",
+   "aliases": [],
+   "wiki": "Huliheʻe Palace",
+   "popularity": 638
+  },
+  {
+   "name": "Queen Emma Summer Palace",
+   "aliases": [],
+   "wiki": "Hānaiakamalama",
+   "popularity": 416
+  },
+  {
+   "name": "Casa Loma",
+   "aliases": [],
+   "wiki": "Casa Loma",
+   "popularity": 18831
+  },
+  {
+   "name": "Château Ramezay",
+   "aliases": [],
+   "wiki": "Château Ramezay",
+   "popularity": 837
+  },
+  {
+   "name": "Boldt Castle",
+   "aliases": [],
+   "wiki": "Boldt Castle",
+   "popularity": 8126
+  },
+  {
+   "name": "Bishop Castle",
+   "aliases": [],
+   "wiki": "Bishop Castle",
+   "popularity": 8739
+  },
+  {
+   "name": "Castle in the Clouds",
+   "aliases": [],
+   "wiki": "Castle in the Clouds",
+   "popularity": 1704
+  },
+  {
+   "name": "Oheka Castle",
+   "aliases": [],
+   "wiki": "Oheka Castle",
+   "popularity": 19935
+  },
+  {
+   "name": "Gillette Castle",
+   "aliases": [],
+   "wiki": "Gillette Castle State Park",
+   "popularity": 3725
+  },
+  {
+   "name": "Belvedere Castle",
+   "aliases": [],
+   "wiki": "Belvedere Castle",
+   "popularity": 6043
+  },
+  {
+   "name": "Hammond Castle",
+   "aliases": [],
+   "wiki": "Hammond Castle",
+   "popularity": 2611
+  },
+  {
+   "name": "Scotty's Castle",
+   "aliases": [],
+   "wiki": "Scotty's Castle",
+   "popularity": 3092
+  },
+  {
+   "name": "Chapultepec Castle",
+   "aliases": [],
+   "wiki": "Chapultepec Castle",
+   "popularity": 22713
+  },
+  {
+   "name": "National Palace (Mexico)",
+   "aliases": [],
+   "wiki": "National Palace (Mexico)",
+   "popularity": 9065
+  },
+  {
+   "name": "Palacio de Bellas Artes",
+   "aliases": [],
+   "wiki": "Palacio de Bellas Artes",
+   "popularity": 10068
+  },
+  {
+   "name": "Casa Rosada",
+   "aliases": [],
+   "wiki": "Casa Rosada",
+   "popularity": 6317
+  },
+  {
+   "name": "Palácio da Alvorada",
+   "aliases": [],
+   "wiki": "Palácio da Alvorada",
+   "popularity": 7703
+  },
+  {
+   "name": "Imperial Palace, Petrópolis",
+   "aliases": [
+    "imperial museum"
+   ],
+   "wiki": "Imperial Museum of Brazil",
+   "popularity": 1010
+  },
+  {
+   "name": "Castillo San Felipe del Morro",
+   "aliases": [
+    "el morro"
+   ],
+   "wiki": "Castillo San Felipe del Morro",
+   "popularity": 12633
+  },
+  {
+   "name": "La Fortaleza",
+   "aliases": [],
+   "wiki": "La Fortaleza",
+   "popularity": 3047
+  },
+  {
+   "name": "Sans-Souci Palace",
+   "aliases": [],
+   "wiki": "Sans-Souci Palace",
+   "popularity": 5297
+  },
+  {
+   "name": "Citadelle Laferrière",
+   "aliases": [],
+   "wiki": "Citadelle Laferrière",
+   "popularity": 5946
   }
  ]
 }

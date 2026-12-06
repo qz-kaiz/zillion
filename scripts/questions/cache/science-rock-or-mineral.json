@@ -1,6 +1,6 @@
 {
  "id": "science-rock-or-mineral",
- "fetchedAt": "2026-12-06T10:11:38.397Z",
+ "fetchedAt": "2026-12-06T12:09:30.874Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -323,6 +323,1150 @@
    ],
    "wiki": "Scoria",
    "popularity": 6974
+  },
+  {
+   "name": "Igneous rock",
+   "aliases": [],
+   "wiki": "Igneous rock",
+   "popularity": 25646
+  },
+  {
+   "name": "Sedimentary rock",
+   "aliases": [],
+   "wiki": "Sedimentary rock",
+   "popularity": 20080
+  },
+  {
+   "name": "Metamorphic rock",
+   "aliases": [],
+   "wiki": "Metamorphic rock",
+   "popularity": 18104
+  },
+  {
+   "name": "Andesite",
+   "aliases": [],
+   "wiki": "Andesite",
+   "popularity": 10403
+  },
+  {
+   "name": "Rhyolite",
+   "aliases": [],
+   "wiki": "Rhyolite",
+   "popularity": 10914
+  },
+  {
+   "name": "Diorite",
+   "aliases": [],
+   "wiki": "Diorite",
+   "popularity": 8073
+  },
+  {
+   "name": "Gabbro",
+   "aliases": [],
+   "wiki": "Gabbro",
+   "popularity": 9947
+  },
+  {
+   "name": "Peridotite",
+   "aliases": [],
+   "wiki": "Peridotite",
+   "popularity": 7423
+  },
+  {
+   "name": "Dacite",
+   "aliases": [],
+   "wiki": "Dacite",
+   "popularity": 4649
+  },
+  {
+   "name": "Tuff",
+   "aliases": [],
+   "wiki": "Tuff",
+   "popularity": 17920
+  },
+  {
+   "name": "Scoria",
+   "aliases": [],
+   "wiki": "Scoria",
+   "popularity": 6974
+  },
+  {
+   "name": "Porphyry",
+   "aliases": [],
+   "wiki": "Porphyry (geology)",
+   "popularity": 15290
+  },
+  {
+   "name": "Pegmatite",
+   "aliases": [],
+   "wiki": "Pegmatite",
+   "popularity": 7311
+  },
+  {
+   "name": "Komatiite",
+   "aliases": [],
+   "wiki": "Komatiite",
+   "popularity": 3395
+  },
+  {
+   "name": "Kimberlite",
+   "aliases": [],
+   "wiki": "Kimberlite",
+   "popularity": 8266
+  },
+  {
+   "name": "Breccia",
+   "aliases": [],
+   "wiki": "Breccia",
+   "popularity": 7265
+  },
+  {
+   "name": "Mudstone",
+   "aliases": [],
+   "wiki": "Mudstone",
+   "popularity": 3413
+  },
+  {
+   "name": "Siltstone",
+   "aliases": [],
+   "wiki": "Siltstone",
+   "popularity": 2958
+  },
+  {
+   "name": "Claystone",
+   "aliases": [],
+   "wiki": "Mudrock",
+   "popularity": 1751
+  },
+  {
+   "name": "Dolomite",
+   "aliases": [],
+   "wiki": "Dolomite (rock)",
+   "popularity": 11089
+  },
+  {
+   "name": "Travertine",
+   "aliases": [],
+   "wiki": "Travertine",
+   "popularity": 17663
+  },
+  {
+   "name": "Tufa",
+   "aliases": [],
+   "wiki": "Tufa",
+   "popularity": 7863
+  },
+  {
+   "name": "Coquina",
+   "aliases": [],
+   "wiki": "Coquina",
+   "popularity": 4756
+  },
+  {
+   "name": "Chert",
+   "aliases": [],
+   "wiki": "Chert",
+   "popularity": 19203
+  },
+  {
+   "name": "Oil shale",
+   "aliases": [],
+   "wiki": "Oil shale",
+   "popularity": 6567
+  },
+  {
+   "name": "Rock salt",
+   "aliases": [],
+   "wiki": "Halite",
+   "popularity": 16224
+  },
+  {
+   "name": "Evaporite",
+   "aliases": [],
+   "wiki": "Evaporite",
+   "popularity": 3772
+  },
+  {
+   "name": "Ironstone",
+   "aliases": [],
+   "wiki": "Ironstone",
+   "popularity": 3520
+  },
+  {
+   "name": "Banded iron formation",
+   "aliases": [],
+   "wiki": "Banded iron formation",
+   "popularity": 9354
+  },
+  {
+   "name": "Quartzite",
+   "aliases": [],
+   "wiki": "Quartzite",
+   "popularity": 12924
+  },
+  {
+   "name": "Soapstone",
+   "aliases": [],
+   "wiki": "Soapstone",
+   "popularity": 17832
+  },
+  {
+   "name": "Serpentinite",
+   "aliases": [],
+   "wiki": "Serpentinite",
+   "popularity": 13591
+  },
+  {
+   "name": "Phyllite",
+   "aliases": [],
+   "wiki": "Phyllite",
+   "popularity": 3208
+  },
+  {
+   "name": "Hornfels",
+   "aliases": [],
+   "wiki": "Hornfels",
+   "popularity": 2803
+  },
+  {
+   "name": "Eclogite",
+   "aliases": [],
+   "wiki": "Eclogite",
+   "popularity": 2218
+  },
+  {
+   "name": "Amphibolite",
+   "aliases": [],
+   "wiki": "Amphibolite",
+   "popularity": 3212
+  },
+  {
+   "name": "Granulite",
+   "aliases": [],
+   "wiki": "Granulite",
+   "popularity": 989
+  },
+  {
+   "name": "Migmatite",
+   "aliases": [],
+   "wiki": "Migmatite",
+   "popularity": 2417
+  },
+  {
+   "name": "Mylonite",
+   "aliases": [],
+   "wiki": "Mylonite",
+   "popularity": 1329
+  },
+  {
+   "name": "Anthracite",
+   "aliases": [],
+   "wiki": "Anthracite",
+   "popularity": 19861
+  },
+  {
+   "name": "Lignite",
+   "aliases": [],
+   "wiki": "Lignite",
+   "popularity": 16437
+  },
+  {
+   "name": "Bituminous coal",
+   "aliases": [],
+   "wiki": "Bituminous coal",
+   "popularity": 9631
+  },
+  {
+   "name": "Peat",
+   "aliases": [],
+   "wiki": "Peat",
+   "popularity": 42274
+  },
+  {
+   "name": "Jet",
+   "aliases": [],
+   "wiki": "Jet (gemstone)",
+   "popularity": 12516
+  },
+  {
+   "name": "Amber",
+   "aliases": [],
+   "wiki": "Amber",
+   "popularity": 47176
+  },
+  {
+   "name": "Petrified wood",
+   "aliases": [],
+   "wiki": "Petrified wood",
+   "popularity": 15542
+  },
+  {
+   "name": "Geode",
+   "aliases": [],
+   "wiki": "Geode",
+   "popularity": 22793
+  },
+  {
+   "name": "Meteorite",
+   "aliases": [],
+   "wiki": "Meteorite",
+   "popularity": 19979
+  },
+  {
+   "name": "Tektite",
+   "aliases": [],
+   "wiki": "Tektite",
+   "popularity": 10603
+  },
+  {
+   "name": "Moldavite",
+   "aliases": [],
+   "wiki": "Moldavite",
+   "popularity": 12172
+  },
+  {
+   "name": "Moonstone",
+   "aliases": [],
+   "wiki": "Moonstone (gemstone)",
+   "popularity": 21666
+  },
+  {
+   "name": "Sunstone",
+   "aliases": [],
+   "wiki": "Sunstone",
+   "popularity": 8191
+  },
+  {
+   "name": "Labradorite",
+   "aliases": [],
+   "wiki": "Labradorite",
+   "popularity": 17013
+  },
+  {
+   "name": "Bloodstone",
+   "aliases": [],
+   "wiki": "Heliotrope (bloodstone)",
+   "popularity": 8190
+  },
+  {
+   "name": "Carnelian",
+   "aliases": [],
+   "wiki": "Carnelian",
+   "popularity": 22116
+  },
+  {
+   "name": "Chalcedony",
+   "aliases": [],
+   "wiki": "Chalcedony",
+   "popularity": 25382
+  },
+  {
+   "name": "Chrysoprase",
+   "aliases": [],
+   "wiki": "Chrysoprase",
+   "popularity": 5782
+  },
+  {
+   "name": "Citrine",
+   "aliases": [],
+   "wiki": "Citrine",
+   "popularity": 12498
+  },
+  {
+   "name": "Rose quartz",
+   "aliases": [],
+   "wiki": "Rose quartz",
+   "popularity": 6988
+  },
+  {
+   "name": "Smoky quartz",
+   "aliases": [],
+   "wiki": "Smoky quartz",
+   "popularity": 6217
+  },
+  {
+   "name": "Tiger's eye",
+   "aliases": [],
+   "wiki": "Tiger's eye",
+   "popularity": 16736
+  },
+  {
+   "name": "Aventurine",
+   "aliases": [],
+   "wiki": "Aventurine",
+   "popularity": 8186
+  },
+  {
+   "name": "Rhodochrosite",
+   "aliases": [],
+   "wiki": "Rhodochrosite",
+   "popularity": 6491
+  },
+  {
+   "name": "Rhodonite",
+   "aliases": [],
+   "wiki": "Rhodonite",
+   "popularity": 4671
+  },
+  {
+   "name": "Sodalite",
+   "aliases": [],
+   "wiki": "Sodalite",
+   "popularity": 8123
+  },
+  {
+   "name": "Azurite",
+   "aliases": [],
+   "wiki": "Azurite",
+   "popularity": 10151
+  },
+  {
+   "name": "Chrysocolla",
+   "aliases": [],
+   "wiki": "Chrysocolla",
+   "popularity": 6337
+  },
+  {
+   "name": "Larimar",
+   "aliases": [],
+   "wiki": "Larimar",
+   "popularity": 15004
+  },
+  {
+   "name": "Amazonite",
+   "aliases": [],
+   "wiki": "Amazonite",
+   "popularity": 5899
+  },
+  {
+   "name": "Aquamarine",
+   "aliases": [],
+   "wiki": "Aquamarine (gem)",
+   "popularity": 17091
+  },
+  {
+   "name": "Beryl",
+   "aliases": [],
+   "wiki": "Beryl",
+   "popularity": 25815
+  },
+  {
+   "name": "Morganite",
+   "aliases": [],
+   "wiki": "Morganite (gem)",
+   "popularity": 5778
+  },
+  {
+   "name": "Heliodor",
+   "aliases": [],
+   "wiki": "Beryl",
+   "popularity": 25815
+  },
+  {
+   "name": "Alexandrite",
+   "aliases": [],
+   "wiki": "Chrysoberyl",
+   "popularity": 14532
+  },
+  {
+   "name": "Chrysoberyl",
+   "aliases": [],
+   "wiki": "Chrysoberyl",
+   "popularity": 14532
+  },
+  {
+   "name": "Spinel",
+   "aliases": [],
+   "wiki": "Spinel",
+   "popularity": 18106
+  },
+  {
+   "name": "Tanzanite",
+   "aliases": [],
+   "wiki": "Tanzanite",
+   "popularity": 18262
+  },
+  {
+   "name": "Zircon",
+   "aliases": [],
+   "wiki": "Zircon",
+   "popularity": 21504
+  },
+  {
+   "name": "Cubic zirconia",
+   "aliases": [],
+   "wiki": "Cubic zirconia",
+   "popularity": 19155
+  },
+  {
+   "name": "Peridot",
+   "aliases": [],
+   "wiki": "Peridot",
+   "popularity": 24188
+  },
+  {
+   "name": "Iolite",
+   "aliases": [],
+   "wiki": "Cordierite",
+   "popularity": 4256
+  },
+  {
+   "name": "Kunzite",
+   "aliases": [],
+   "wiki": "Spodumene",
+   "popularity": 6498
+  },
+  {
+   "name": "Spodumene",
+   "aliases": [],
+   "wiki": "Spodumene",
+   "popularity": 6498
+  },
+  {
+   "name": "Lepidolite",
+   "aliases": [],
+   "wiki": "Lepidolite",
+   "popularity": 5056
+  },
+  {
+   "name": "Muscovite",
+   "aliases": [],
+   "wiki": "Muscovite",
+   "popularity": 10465
+  },
+  {
+   "name": "Biotite",
+   "aliases": [],
+   "wiki": "Biotite",
+   "popularity": 7179
+  },
+  {
+   "name": "Hornblende",
+   "aliases": [],
+   "wiki": "Hornblende",
+   "popularity": 5810
+  },
+  {
+   "name": "Augite",
+   "aliases": [],
+   "wiki": "Augite",
+   "popularity": 2823
+  },
+  {
+   "name": "Pyroxene",
+   "aliases": [],
+   "wiki": "Pyroxene",
+   "popularity": 7874
+  },
+  {
+   "name": "Amphibole",
+   "aliases": [],
+   "wiki": "Amphibole",
+   "popularity": 6091
+  },
+  {
+   "name": "Garnierite",
+   "aliases": [],
+   "wiki": "Garnierite",
+   "popularity": 621
+  },
+  {
+   "name": "Kyanite",
+   "aliases": [],
+   "wiki": "Kyanite",
+   "popularity": 9450
+  },
+  {
+   "name": "Sillimanite",
+   "aliases": [],
+   "wiki": "Sillimanite",
+   "popularity": 2061
+  },
+  {
+   "name": "Andalusite",
+   "aliases": [],
+   "wiki": "Andalusite",
+   "popularity": 3002
+  },
+  {
+   "name": "Staurolite",
+   "aliases": [],
+   "wiki": "Staurolite",
+   "popularity": 2592
+  },
+  {
+   "name": "Epidote",
+   "aliases": [],
+   "wiki": "Epidote",
+   "popularity": 4572
+  },
+  {
+   "name": "Zoisite",
+   "aliases": [],
+   "wiki": "Zoisite",
+   "popularity": 3083
+  },
+  {
+   "name": "Prehnite",
+   "aliases": [],
+   "wiki": "Prehnite",
+   "popularity": 3230
+  },
+  {
+   "name": "Apophyllite",
+   "aliases": [],
+   "wiki": "Apophyllite",
+   "popularity": 1843
+  },
+  {
+   "name": "Zeolite",
+   "aliases": [],
+   "wiki": "Zeolite",
+   "popularity": 17510
+  },
+  {
+   "name": "Natrolite",
+   "aliases": [],
+   "wiki": "Natrolite",
+   "popularity": 1278
+  },
+  {
+   "name": "Stilbite",
+   "aliases": [],
+   "wiki": "Stilbite",
+   "popularity": 1478
+  },
+  {
+   "name": "Kaolinite",
+   "aliases": [],
+   "wiki": "Kaolinite",
+   "popularity": 20496
+  },
+  {
+   "name": "Montmorillonite",
+   "aliases": [],
+   "wiki": "Montmorillonite",
+   "popularity": 4288
+  },
+  {
+   "name": "Bentonite",
+   "aliases": [],
+   "wiki": "Bentonite",
+   "popularity": 13498
+  },
+  {
+   "name": "Vermiculite",
+   "aliases": [],
+   "wiki": "Vermiculite",
+   "popularity": 11796
+  },
+  {
+   "name": "Chlorite",
+   "aliases": [],
+   "wiki": "Chlorite group",
+   "popularity": 4339
+  },
+  {
+   "name": "Serpentine",
+   "aliases": [],
+   "wiki": "Serpentine subgroup",
+   "popularity": 5238
+  },
+  {
+   "name": "Chrysotile",
+   "aliases": [],
+   "wiki": "Chrysotile",
+   "popularity": 6534
+  },
+  {
+   "name": "Barite",
+   "aliases": [],
+   "wiki": "Baryte",
+   "popularity": 5912
+  },
+  {
+   "name": "Celestine",
+   "aliases": [],
+   "wiki": "Celestine (mineral)",
+   "popularity": 6399
+  },
+  {
+   "name": "Anhydrite",
+   "aliases": [],
+   "wiki": "Anhydrite",
+   "popularity": 3761
+  },
+  {
+   "name": "Selenite",
+   "aliases": [],
+   "wiki": "Selenite (gypsum)",
+   "popularity": 9737
+  },
+  {
+   "name": "Alabaster",
+   "aliases": [],
+   "wiki": "Alabaster",
+   "popularity": 23335
+  },
+  {
+   "name": "Desert rose",
+   "aliases": [],
+   "wiki": "Desert rose (crystal)",
+   "popularity": 8374
+  },
+  {
+   "name": "Aragonite",
+   "aliases": [],
+   "wiki": "Aragonite",
+   "popularity": 11736
+  },
+  {
+   "name": "Siderite",
+   "aliases": [],
+   "wiki": "Siderite",
+   "popularity": 3640
+  },
+  {
+   "name": "Smithsonite",
+   "aliases": [],
+   "wiki": "Smithsonite",
+   "popularity": 1908
+  },
+  {
+   "name": "Cerussite",
+   "aliases": [],
+   "wiki": "Cerussite",
+   "popularity": 2264
+  },
+  {
+   "name": "Galena",
+   "aliases": [],
+   "wiki": "Galena",
+   "popularity": 18222
+  },
+  {
+   "name": "Sphalerite",
+   "aliases": [],
+   "wiki": "Sphalerite",
+   "popularity": 7603
+  },
+  {
+   "name": "Cinnabar",
+   "aliases": [],
+   "wiki": "Cinnabar",
+   "popularity": 40914
+  },
+  {
+   "name": "Stibnite",
+   "aliases": [],
+   "wiki": "Stibnite",
+   "popularity": 5128
+  },
+  {
+   "name": "Molybdenite",
+   "aliases": [],
+   "wiki": "Molybdenite",
+   "popularity": 2089
+  },
+  {
+   "name": "Chalcopyrite",
+   "aliases": [],
+   "wiki": "Chalcopyrite",
+   "popularity": 8022
+  },
+  {
+   "name": "Bornite",
+   "aliases": [],
+   "wiki": "Bornite",
+   "popularity": 3525
+  },
+  {
+   "name": "Chalcocite",
+   "aliases": [],
+   "wiki": "Chalcocite",
+   "popularity": 2001
+  },
+  {
+   "name": "Covellite",
+   "aliases": [],
+   "wiki": "Covellite",
+   "popularity": 1851
+  },
+  {
+   "name": "Cuprite",
+   "aliases": [],
+   "wiki": "Cuprite",
+   "popularity": 2638
+  },
+  {
+   "name": "Native copper",
+   "aliases": [],
+   "wiki": "Copper",
+   "popularity": 82122
+  },
+  {
+   "name": "Native silver",
+   "aliases": [],
+   "wiki": "Silver",
+   "popularity": 79371
+  },
+  {
+   "name": "Platinum",
+   "aliases": [],
+   "wiki": "Platinum",
+   "popularity": 61302
+  },
+  {
+   "name": "Palladium",
+   "aliases": [],
+   "wiki": "Palladium",
+   "popularity": 39069
+  },
+  {
+   "name": "Electrum",
+   "aliases": [],
+   "wiki": "Electrum",
+   "popularity": 26953
+  },
+  {
+   "name": "Cassiterite",
+   "aliases": [],
+   "wiki": "Cassiterite",
+   "popularity": 7045
+  },
+  {
+   "name": "Wolframite",
+   "aliases": [],
+   "wiki": "Wolframite",
+   "popularity": 5905
+  },
+  {
+   "name": "Scheelite",
+   "aliases": [],
+   "wiki": "Scheelite",
+   "popularity": 4443
+  },
+  {
+   "name": "Chromite",
+   "aliases": [],
+   "wiki": "Chromite",
+   "popularity": 5909
+  },
+  {
+   "name": "Ilmenite",
+   "aliases": [],
+   "wiki": "Ilmenite",
+   "popularity": 5917
+  },
+  {
+   "name": "Rutile",
+   "aliases": [],
+   "wiki": "Rutile",
+   "popularity": 9537
+  },
+  {
+   "name": "Anatase",
+   "aliases": [],
+   "wiki": "Anatase",
+   "popularity": 2478
+  },
+  {
+   "name": "Goethite",
+   "aliases": [],
+   "wiki": "Goethite",
+   "popularity": 6290
+  },
+  {
+   "name": "Limonite",
+   "aliases": [],
+   "wiki": "Limonite",
+   "popularity": 6008
+  },
+  {
+   "name": "Lodestone",
+   "aliases": [],
+   "wiki": "Lodestone",
+   "popularity": 13480
+  },
+  {
+   "name": "Pyrrhotite",
+   "aliases": [],
+   "wiki": "Pyrrhotite",
+   "popularity": 2884
+  },
+  {
+   "name": "Arsenopyrite",
+   "aliases": [],
+   "wiki": "Arsenopyrite",
+   "popularity": 2638
+  },
+  {
+   "name": "Marcasite",
+   "aliases": [],
+   "wiki": "Marcasite",
+   "popularity": 7307
+  },
+  {
+   "name": "Uraninite",
+   "aliases": [],
+   "wiki": "Uraninite",
+   "popularity": 9486
+  },
+  {
+   "name": "Pitchblende",
+   "aliases": [],
+   "wiki": "Uraninite",
+   "popularity": 9486
+  },
+  {
+   "name": "Carnotite",
+   "aliases": [],
+   "wiki": "Carnotite",
+   "popularity": 1723
+  },
+  {
+   "name": "Autunite",
+   "aliases": [],
+   "wiki": "Autunite",
+   "popularity": 2221
+  },
+  {
+   "name": "Monazite",
+   "aliases": [],
+   "wiki": "Monazite",
+   "popularity": 7863
+  },
+  {
+   "name": "Bastnäsite",
+   "aliases": [],
+   "wiki": "Bastnäsite",
+   "popularity": 2330
+  },
+  {
+   "name": "Apatite",
+   "aliases": [],
+   "wiki": "Apatite",
+   "popularity": 11018
+  },
+  {
+   "name": "Vanadinite",
+   "aliases": [],
+   "wiki": "Vanadinite",
+   "popularity": 2746
+  },
+  {
+   "name": "Wulfenite",
+   "aliases": [],
+   "wiki": "Wulfenite",
+   "popularity": 2371
+  },
+  {
+   "name": "Crocoite",
+   "aliases": [],
+   "wiki": "Crocoite",
+   "popularity": 2509
+  },
+  {
+   "name": "Dioptase",
+   "aliases": [],
+   "wiki": "Dioptase",
+   "popularity": 2309
+  },
+  {
+   "name": "Hemimorphite",
+   "aliases": [],
+   "wiki": "Hemimorphite",
+   "popularity": 1430
+  },
+  {
+   "name": "Sulfur",
+   "aliases": [],
+   "wiki": "Sulfur",
+   "popularity": 72053
+  },
+  {
+   "name": "Native sulfur",
+   "aliases": [],
+   "wiki": "Sulfur",
+   "popularity": 72053
+  },
+  {
+   "name": "Borax",
+   "aliases": [],
+   "wiki": "Borax",
+   "popularity": 40888
+  },
+  {
+   "name": "Ulexite",
+   "aliases": [
+    "tv rock"
+   ],
+   "wiki": "Ulexite",
+   "popularity": 5676
+  },
+  {
+   "name": "Trona",
+   "aliases": [],
+   "wiki": "Trona",
+   "popularity": 6295
+  },
+  {
+   "name": "Sylvite",
+   "aliases": [],
+   "wiki": "Sylvite",
+   "popularity": 1964
+  },
+  {
+   "name": "Carnallite",
+   "aliases": [],
+   "wiki": "Carnallite",
+   "popularity": 1273
+  },
+  {
+   "name": "Fluorspar",
+   "aliases": [],
+   "wiki": "Fluorite",
+   "popularity": 17584
+  },
+  {
+   "name": "Cryolite",
+   "aliases": [],
+   "wiki": "Cryolite",
+   "popularity": 6338
+  },
+  {
+   "name": "Corundum",
+   "aliases": [],
+   "wiki": "Corundum",
+   "popularity": 26683
+  },
+  {
+   "name": "Emery",
+   "aliases": [],
+   "wiki": "Emery (rock)",
+   "popularity": 4523
+  },
+  {
+   "name": "Diamonds",
+   "aliases": [],
+   "wiki": "Diamond",
+   "popularity": 66302
+  },
+  {
+   "name": "Lonsdaleite",
+   "aliases": [],
+   "wiki": "Lonsdaleite",
+   "popularity": 6977
+  },
+  {
+   "name": "Moissanite",
+   "aliases": [],
+   "wiki": "Moissanite",
+   "popularity": 34215
+  },
+  {
+   "name": "Opals",
+   "aliases": [],
+   "wiki": "Opal",
+   "popularity": 38241
+  },
+  {
+   "name": "Pearl",
+   "aliases": [],
+   "wiki": "Pearl",
+   "popularity": 33316
+  },
+  {
+   "name": "Coral",
+   "aliases": [],
+   "wiki": "Coral",
+   "popularity": 47796
+  },
+  {
+   "name": "Mother of pearl",
+   "aliases": [
+    "nacre"
+   ],
+   "wiki": "Nacre",
+   "popularity": 22098
+  },
+  {
+   "name": "Cobblestone",
+   "aliases": [],
+   "wiki": "Cobblestone",
+   "popularity": 9179
+  },
+  {
+   "name": "Pebble",
+   "aliases": [],
+   "wiki": "Pebble",
+   "popularity": 5432
+  },
+  {
+   "name": "Boulder",
+   "aliases": [],
+   "wiki": "Boulder",
+   "popularity": 3486
+  },
+  {
+   "name": "Gravel",
+   "aliases": [],
+   "wiki": "Gravel",
+   "popularity": 8390
+  },
+  {
+   "name": "Sand",
+   "aliases": [],
+   "wiki": "Sand",
+   "popularity": 21973
+  },
+  {
+   "name": "Clay",
+   "aliases": [],
+   "wiki": "Clay",
+   "popularity": 29243
+  },
+  {
+   "name": "Silt",
+   "aliases": [],
+   "wiki": "Silt",
+   "popularity": 12897
+  },
+  {
+   "name": "Bedrock",
+   "aliases": [],
+   "wiki": "Bedrock",
+   "popularity": 19529
+  },
+  {
+   "name": "Lava",
+   "aliases": [],
+   "wiki": "Lava",
+   "popularity": 25056
+  },
+  {
+   "name": "Magma",
+   "aliases": [],
+   "wiki": "Magma",
+   "popularity": 19073
+  },
+  {
+   "name": "Volcanic glass",
+   "aliases": [],
+   "wiki": "Volcanic glass",
+   "popularity": 5332
+  },
+  {
+   "name": "Pele's hair",
+   "aliases": [],
+   "wiki": "Pele's hair",
+   "popularity": 5490
+  },
+  {
+   "name": "Pele's tears",
+   "aliases": [],
+   "wiki": "Pele's tears",
+   "popularity": 7607
   }
  ]
 }

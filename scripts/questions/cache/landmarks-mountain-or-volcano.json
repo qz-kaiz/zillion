@@ -1,11 +1,12 @@
 {
  "id": "landmarks-mountain-or-volcano",
- "fetchedAt": "2026-12-06T10:11:07.317Z",
+ "fetchedAt": "2026-12-06T12:07:08.691Z",
  "popularity": "pageviews",
  "answers": [
   {
    "name": "Mount Everest",
    "aliases": [
+    "Everest",
     "Everest"
    ],
    "wiki": "Mount Everest",
@@ -20,6 +21,7 @@
   {
    "name": "Mount Kilimanjaro",
    "aliases": [
+    "Kilimanjaro",
     "Kilimanjaro"
    ],
    "wiki": "Mount Kilimanjaro",
@@ -29,7 +31,8 @@
    "name": "Mount Fuji",
    "aliases": [
     "Fuji",
-    "Fujisan"
+    "Fujisan",
+    "Fuji"
    ],
    "wiki": "Mount Fuji",
    "popularity": 111909
@@ -57,6 +60,7 @@
   {
    "name": "Mount Rainier",
    "aliases": [
+    "Rainier",
     "Rainier"
    ],
    "wiki": "Mount Rainier",
@@ -66,7 +70,8 @@
    "name": "Mount St. Helens",
    "aliases": [
     "Mount Saint Helens",
-    "St Helens"
+    "St Helens",
+    "St. Helens"
    ],
    "wiki": "Mount St. Helens",
    "popularity": 121238
@@ -74,6 +79,7 @@
   {
    "name": "Mount Vesuvius",
    "aliases": [
+    "Vesuvius",
     "Vesuvius"
    ],
    "wiki": "Mount Vesuvius",
@@ -82,6 +88,7 @@
   {
    "name": "Mount Etna",
    "aliases": [
+    "Etna",
     "Etna"
    ],
    "wiki": "Mount Etna",
@@ -359,6 +366,1176 @@
    ],
    "wiki": "Yellowstone Caldera",
    "popularity": 35060
+  },
+  {
+   "name": "Mount McKinley",
+   "aliases": [],
+   "wiki": "Denali",
+   "popularity": 85429
+  },
+  {
+   "name": "Mount Cook",
+   "aliases": [
+    "aoraki"
+   ],
+   "wiki": "Aoraki / Mount Cook",
+   "popularity": 21333
+  },
+  {
+   "name": "Mount Ruapehu",
+   "aliases": [],
+   "wiki": "Mount Ruapehu",
+   "popularity": 12650
+  },
+  {
+   "name": "Mount Taranaki",
+   "aliases": [],
+   "wiki": "Mount Taranaki",
+   "popularity": 11633
+  },
+  {
+   "name": "Mount Ngauruhoe",
+   "aliases": [],
+   "wiki": "Mount Ngauruhoe",
+   "popularity": 6699
+  },
+  {
+   "name": "White Island",
+   "aliases": [
+    "whakaari"
+   ],
+   "wiki": "Whakaari / White Island",
+   "popularity": 12383
+  },
+  {
+   "name": "Mount Erebus",
+   "aliases": [],
+   "wiki": "Mount Erebus",
+   "popularity": 28022
+  },
+  {
+   "name": "Mount Kinabalu",
+   "aliases": [],
+   "wiki": "Mount Kinabalu",
+   "popularity": 15176
+  },
+  {
+   "name": "Mount Rinjani",
+   "aliases": [],
+   "wiki": "Mount Rinjani",
+   "popularity": 7402
+  },
+  {
+   "name": "Mount Bromo",
+   "aliases": [],
+   "wiki": "Mount Bromo",
+   "popularity": 8911
+  },
+  {
+   "name": "Mount Merapi",
+   "aliases": [],
+   "wiki": "Mount Merapi",
+   "popularity": 7286
+  },
+  {
+   "name": "Mount Agung",
+   "aliases": [],
+   "wiki": "Mount Agung",
+   "popularity": 5862
+  },
+  {
+   "name": "Mount Batur",
+   "aliases": [],
+   "wiki": "Mount Batur",
+   "popularity": 5459
+  },
+  {
+   "name": "Taal Volcano",
+   "aliases": [],
+   "wiki": "Taal Volcano",
+   "popularity": 17533
+  },
+  {
+   "name": "Mount Apo",
+   "aliases": [],
+   "wiki": "Mount Apo",
+   "popularity": 9391
+  },
+  {
+   "name": "Mount Pulag",
+   "aliases": [],
+   "wiki": "Mount Pulag",
+   "popularity": 6378
+  },
+  {
+   "name": "Mount Aso",
+   "aliases": [],
+   "wiki": "Mount Aso",
+   "popularity": 7750
+  },
+  {
+   "name": "Sakurajima",
+   "aliases": [],
+   "wiki": "Sakurajima",
+   "popularity": 15248
+  },
+  {
+   "name": "Mount Unzen",
+   "aliases": [],
+   "wiki": "Mount Unzen",
+   "popularity": 6700
+  },
+  {
+   "name": "Mount Ontake",
+   "aliases": [],
+   "wiki": "Mount Ontake",
+   "popularity": 1787
+  },
+  {
+   "name": "Mount Hallasan",
+   "aliases": [
+    "hallasan"
+   ],
+   "wiki": "Hallasan",
+   "popularity": 8842
+  },
+  {
+   "name": "Mount Paektu",
+   "aliases": [
+    "paektu"
+   ],
+   "wiki": "Mount Paektu",
+   "popularity": 18065
+  },
+  {
+   "name": "Mount Tai",
+   "aliases": [],
+   "wiki": "Mount Tai",
+   "popularity": 12806
+  },
+  {
+   "name": "Huangshan",
+   "aliases": [
+    "yellow mountain"
+   ],
+   "wiki": "Huangshan",
+   "popularity": 13084
+  },
+  {
+   "name": "Zhangjiajie",
+   "aliases": [],
+   "wiki": "Zhangjiajie",
+   "popularity": 29566
+  },
+  {
+   "name": "Emei Shan",
+   "aliases": [
+    "mount emei"
+   ],
+   "wiki": "Mount Emei",
+   "popularity": 9555
+  },
+  {
+   "name": "Mount Kailash",
+   "aliases": [],
+   "wiki": "Mount Kailash",
+   "popularity": 60032
+  },
+  {
+   "name": "Cho Oyu",
+   "aliases": [],
+   "wiki": "Cho Oyu",
+   "popularity": 19009
+  },
+  {
+   "name": "Dhaulagiri",
+   "aliases": [],
+   "wiki": "Dhaulagiri",
+   "popularity": 15221
+  },
+  {
+   "name": "Manaslu",
+   "aliases": [],
+   "wiki": "Manaslu",
+   "popularity": 22395
+  },
+  {
+   "name": "Shishapangma",
+   "aliases": [],
+   "wiki": "Shishapangma",
+   "popularity": 12976
+  },
+  {
+   "name": "Broad Peak",
+   "aliases": [],
+   "wiki": "Broad Peak",
+   "popularity": 44406
+  },
+  {
+   "name": "Gasherbrum I",
+   "aliases": [],
+   "wiki": "Gasherbrum I",
+   "popularity": 8178
+  },
+  {
+   "name": "Ama Dablam",
+   "aliases": [],
+   "wiki": "Ama Dablam",
+   "popularity": 15224
+  },
+  {
+   "name": "Machapuchare",
+   "aliases": [],
+   "wiki": "Machapuchare",
+   "popularity": 14680
+  },
+  {
+   "name": "Nanda Devi",
+   "aliases": [],
+   "wiki": "Nanda Devi",
+   "popularity": 19744
+  },
+  {
+   "name": "Mount Ararat",
+   "aliases": [],
+   "wiki": "Mount Ararat",
+   "popularity": 58696
+  },
+  {
+   "name": "Mount Damavand",
+   "aliases": [],
+   "wiki": "Mount Damavand",
+   "popularity": 13019
+  },
+  {
+   "name": "Mount Kazbek",
+   "aliases": [],
+   "wiki": "Mount Kazbek",
+   "popularity": 5282
+  },
+  {
+   "name": "Mount Kenya",
+   "aliases": [],
+   "wiki": "Mount Kenya",
+   "popularity": 15473
+  },
+  {
+   "name": "Mount Stanley",
+   "aliases": [],
+   "wiki": "Mount Stanley",
+   "popularity": 4741
+  },
+  {
+   "name": "Rwenzori Mountains",
+   "aliases": [],
+   "wiki": "Rwenzori Mountains",
+   "popularity": 7932
+  },
+  {
+   "name": "Mount Nyiragongo",
+   "aliases": [],
+   "wiki": "Mount Nyiragongo",
+   "popularity": 7272
+  },
+  {
+   "name": "Mount Cameroon",
+   "aliases": [],
+   "wiki": "Mount Cameroon",
+   "popularity": 6473
+  },
+  {
+   "name": "Mount Meru",
+   "aliases": [],
+   "wiki": "Mount Meru (Tanzania)",
+   "popularity": 4216
+  },
+  {
+   "name": "Ol Doinyo Lengai",
+   "aliases": [],
+   "wiki": "Ol Doinyo Lengai",
+   "popularity": 5398
+  },
+  {
+   "name": "Mount Toubkal",
+   "aliases": [],
+   "wiki": "Toubkal",
+   "popularity": 11658
+  },
+  {
+   "name": "Drakensberg",
+   "aliases": [],
+   "wiki": "Drakensberg",
+   "popularity": 13957
+  },
+  {
+   "name": "Lion's Head",
+   "aliases": [],
+   "wiki": "Lion's Head",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Pico de Orizaba",
+   "aliases": [],
+   "wiki": "Pico de Orizaba",
+   "popularity": 18988
+  },
+  {
+   "name": "Iztaccíhuatl",
+   "aliases": [],
+   "wiki": "Iztaccihuatl",
+   "popularity": 4739
+  },
+  {
+   "name": "Paricutín",
+   "aliases": [],
+   "wiki": "Parícutin",
+   "popularity": 19218
+  },
+  {
+   "name": "Colima",
+   "aliases": [],
+   "wiki": "Volcán de Colima",
+   "popularity": 2919
+  },
+  {
+   "name": "Mount Chimborazo",
+   "aliases": [],
+   "wiki": "Chimborazo",
+   "popularity": 24692
+  },
+  {
+   "name": "Huascarán",
+   "aliases": [],
+   "wiki": "Huascarán",
+   "popularity": 8022
+  },
+  {
+   "name": "Ojos del Salado",
+   "aliases": [],
+   "wiki": "Ojos del Salado",
+   "popularity": 17365
+  },
+  {
+   "name": "Fitz Roy",
+   "aliases": [
+    "monte fitz roy"
+   ],
+   "wiki": "Fitz Roy",
+   "popularity": 10907
+  },
+  {
+   "name": "Cerro Torre",
+   "aliases": [],
+   "wiki": "Cerro Torre",
+   "popularity": 10374
+  },
+  {
+   "name": "Torres del Paine",
+   "aliases": [],
+   "wiki": "Cordillera Paine",
+   "popularity": 1109
+  },
+  {
+   "name": "Villarrica",
+   "aliases": [],
+   "wiki": "Villarrica (volcano)",
+   "popularity": 2941
+  },
+  {
+   "name": "Osorno Volcano",
+   "aliases": [],
+   "wiki": "Osorno (volcano)",
+   "popularity": 1757
+  },
+  {
+   "name": "Licancabur",
+   "aliases": [],
+   "wiki": "Licancabur",
+   "popularity": 2039
+  },
+  {
+   "name": "Misti",
+   "aliases": [],
+   "wiki": "Misti",
+   "popularity": 3177
+  },
+  {
+   "name": "Nevado del Ruiz",
+   "aliases": [],
+   "wiki": "Nevado del Ruiz",
+   "popularity": 6978
+  },
+  {
+   "name": "Pico da Neblina",
+   "aliases": [],
+   "wiki": "Pico da Neblina",
+   "popularity": 5335
+  },
+  {
+   "name": "Roraima",
+   "aliases": [],
+   "wiki": "Mount Roraima",
+   "popularity": 15747
+  },
+  {
+   "name": "Pico Bolívar",
+   "aliases": [],
+   "wiki": "Pico Bolívar",
+   "popularity": 2120
+  },
+  {
+   "name": "Mount Logan",
+   "aliases": [],
+   "wiki": "Mount Logan",
+   "popularity": 22013
+  },
+  {
+   "name": "Mount Robson",
+   "aliases": [],
+   "wiki": "Mount Robson",
+   "popularity": 9601
+  },
+  {
+   "name": "Mount Assiniboine",
+   "aliases": [],
+   "wiki": "Mount Assiniboine",
+   "popularity": 2821
+  },
+  {
+   "name": "Mount Saint Elias",
+   "aliases": [],
+   "wiki": "Mount Saint Elias",
+   "popularity": 6772
+  },
+  {
+   "name": "Mount Foraker",
+   "aliases": [],
+   "wiki": "Mount Foraker",
+   "popularity": 1876
+  },
+  {
+   "name": "Mount Redoubt",
+   "aliases": [],
+   "wiki": "Mount Redoubt",
+   "popularity": 2641
+  },
+  {
+   "name": "Mount Katmai",
+   "aliases": [],
+   "wiki": "Mount Katmai",
+   "popularity": 1614
+  },
+  {
+   "name": "Novarupta",
+   "aliases": [],
+   "wiki": "Novarupta",
+   "popularity": 7023
+  },
+  {
+   "name": "Mount Baker",
+   "aliases": [],
+   "wiki": "Mount Baker",
+   "popularity": 12715
+  },
+  {
+   "name": "Mount Adams",
+   "aliases": [],
+   "wiki": "Mount Adams (Washington)",
+   "popularity": 7202
+  },
+  {
+   "name": "Mount Olympus (Washington)",
+   "aliases": [
+    "mount olympus washington"
+   ],
+   "wiki": "Mount Olympus (Washington)",
+   "popularity": 4846
+  },
+  {
+   "name": "Mount Mazama",
+   "aliases": [],
+   "wiki": "Mount Mazama",
+   "popularity": 10556
+  },
+  {
+   "name": "Mount Jefferson",
+   "aliases": [],
+   "wiki": "Mount Jefferson (Oregon)",
+   "popularity": 2428
+  },
+  {
+   "name": "Three Sisters",
+   "aliases": [],
+   "wiki": "Three Sisters (Oregon)",
+   "popularity": 5752
+  },
+  {
+   "name": "Lassen Peak",
+   "aliases": [],
+   "wiki": "Lassen Peak",
+   "popularity": 8784
+  },
+  {
+   "name": "Mount Tamalpais",
+   "aliases": [],
+   "wiki": "Mount Tamalpais",
+   "popularity": 8325
+  },
+  {
+   "name": "Mount Diablo",
+   "aliases": [],
+   "wiki": "Mount Diablo",
+   "popularity": 6976
+  },
+  {
+   "name": "Mount San Jacinto",
+   "aliases": [],
+   "wiki": "San Jacinto Peak",
+   "popularity": 6192
+  },
+  {
+   "name": "Mount Baldy",
+   "aliases": [],
+   "wiki": "Mount Baldy",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Mount Elbert",
+   "aliases": [],
+   "wiki": "Mount Elbert",
+   "popularity": 16959
+  },
+  {
+   "name": "Longs Peak",
+   "aliases": [],
+   "wiki": "Longs Peak",
+   "popularity": 4714
+  },
+  {
+   "name": "Maroon Bells",
+   "aliases": [],
+   "wiki": "Maroon Bells",
+   "popularity": 5056
+  },
+  {
+   "name": "Mount Evans",
+   "aliases": [
+    "mount blue sky"
+   ],
+   "wiki": "Mount Blue Sky",
+   "popularity": 4872
+  },
+  {
+   "name": "Grand Teton",
+   "aliases": [],
+   "wiki": "Grand Teton",
+   "popularity": 8618
+  },
+  {
+   "name": "Mount Washington",
+   "aliases": [],
+   "wiki": "Mount Washington",
+   "popularity": 32847
+  },
+  {
+   "name": "Mount Mitchell",
+   "aliases": [],
+   "wiki": "Mount Mitchell",
+   "popularity": 24951
+  },
+  {
+   "name": "Clingmans Dome",
+   "aliases": [],
+   "wiki": "Kuwohi",
+   "popularity": 14018
+  },
+  {
+   "name": "Mount Katahdin",
+   "aliases": [],
+   "wiki": "Katahdin",
+   "popularity": 9076
+  },
+  {
+   "name": "Mount Marcy",
+   "aliases": [],
+   "wiki": "Mount Marcy",
+   "popularity": 8214
+  },
+  {
+   "name": "Stone Mountain",
+   "aliases": [],
+   "wiki": "Stone Mountain",
+   "popularity": 34565
+  },
+  {
+   "name": "Sunset Crater",
+   "aliases": [],
+   "wiki": "Sunset Crater",
+   "popularity": 2923
+  },
+  {
+   "name": "Humphreys Peak",
+   "aliases": [],
+   "wiki": "Humphreys Peak",
+   "popularity": 8618
+  },
+  {
+   "name": "Wheeler Peak",
+   "aliases": [],
+   "wiki": "Wheeler Peak",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kings Peak",
+   "aliases": [],
+   "wiki": "Kings Peak",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Borah Peak",
+   "aliases": [],
+   "wiki": "Borah Peak",
+   "popularity": 3347
+  },
+  {
+   "name": "Granite Peak",
+   "aliases": [],
+   "wiki": "Granite Peak",
+   "popularity": 94
+  },
+  {
+   "name": "Gannett Peak",
+   "aliases": [],
+   "wiki": "Gannett Peak",
+   "popularity": 5287
+  },
+  {
+   "name": "Guadalupe Peak",
+   "aliases": [],
+   "wiki": "Guadalupe Peak",
+   "popularity": 9485
+  },
+  {
+   "name": "Black Elk Peak",
+   "aliases": [],
+   "wiki": "Black Elk Peak",
+   "popularity": 6332
+  },
+  {
+   "name": "Mount Hualālai",
+   "aliases": [
+    "hualalai"
+   ],
+   "wiki": "Hualālai",
+   "popularity": 7961
+  },
+  {
+   "name": "Kohala",
+   "aliases": [],
+   "wiki": "Kohala (mountain)",
+   "popularity": 1594
+  },
+  {
+   "name": "Puʻu ʻŌʻō",
+   "aliases": [
+    "pu'u o'o"
+   ],
+   "wiki": "Puʻu ʻŌʻō",
+   "popularity": 2306
+  },
+  {
+   "name": "Loihi",
+   "aliases": [
+    "kamaʻehuakanaloa"
+   ],
+   "wiki": "Kamaʻehuakanaloa Seamount",
+   "popularity": 5469
+  },
+  {
+   "name": "Mount Kaʻala",
+   "aliases": [
+    "kaala"
+   ],
+   "wiki": "Kaʻala",
+   "popularity": 1353
+  },
+  {
+   "name": "Koko Head",
+   "aliases": [],
+   "wiki": "Koko Head",
+   "popularity": 2789
+  },
+  {
+   "name": "Punchbowl Crater",
+   "aliases": [],
+   "wiki": "Punchbowl Crater",
+   "popularity": 2279
+  },
+  {
+   "name": "Olomana",
+   "aliases": [],
+   "wiki": "Olomana",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Koʻolau Range",
+   "aliases": [
+    "koolau"
+   ],
+   "wiki": "Koʻolau Range",
+   "popularity": 3120
+  },
+  {
+   "name": "Waiʻanae Range",
+   "aliases": [],
+   "wiki": "Waiʻanae Range",
+   "popularity": 434
+  },
+  {
+   "name": "Puu Kukui",
+   "aliases": [],
+   "wiki": "Puʻu Kukui",
+   "popularity": 442
+  },
+  {
+   "name": "Mount Waialeale",
+   "aliases": [
+    "waialeale"
+   ],
+   "wiki": "Mount Waiʻaleʻale",
+   "popularity": 1983
+  },
+  {
+   "name": "Kawaikini",
+   "aliases": [],
+   "wiki": "Kawaikini",
+   "popularity": 992
+  },
+  {
+   "name": "Lanaihale",
+   "aliases": [],
+   "wiki": "Lanaihale",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mount Kamakou",
+   "aliases": [],
+   "wiki": "Mount Kamakou",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mauna Loa Observatory",
+   "aliases": [],
+   "wiki": "Mauna Loa Observatory",
+   "popularity": 1273
+  },
+  {
+   "name": "Mount Blanc du Tacul",
+   "aliases": [],
+   "wiki": "Mount Blanc du Tacul",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Dent du Géant",
+   "aliases": [],
+   "wiki": "Dent du Géant",
+   "popularity": 678
+  },
+  {
+   "name": "Grandes Jorasses",
+   "aliases": [],
+   "wiki": "Grandes Jorasses",
+   "popularity": 2170
+  },
+  {
+   "name": "Monte Rosa",
+   "aliases": [],
+   "wiki": "Monte Rosa",
+   "popularity": 6941
+  },
+  {
+   "name": "Dufourspitze",
+   "aliases": [],
+   "wiki": "Dufourspitze",
+   "popularity": 5746
+  },
+  {
+   "name": "Jungfrau",
+   "aliases": [],
+   "wiki": "Jungfrau",
+   "popularity": 6992
+  },
+  {
+   "name": "Mönch",
+   "aliases": [],
+   "wiki": "Mönch",
+   "popularity": 1644
+  },
+  {
+   "name": "Pilatus",
+   "aliases": [],
+   "wiki": "Pilatus (mountain)",
+   "popularity": 4999
+  },
+  {
+   "name": "Rigi",
+   "aliases": [],
+   "wiki": "Rigi",
+   "popularity": 2850
+  },
+  {
+   "name": "Titlis",
+   "aliases": [],
+   "wiki": "Titlis",
+   "popularity": 3678
+  },
+  {
+   "name": "Säntis",
+   "aliases": [],
+   "wiki": "Säntis",
+   "popularity": 1309
+  },
+  {
+   "name": "Zugspitze",
+   "aliases": [],
+   "wiki": "Zugspitze",
+   "popularity": 16715
+  },
+  {
+   "name": "Watzmann",
+   "aliases": [],
+   "wiki": "Watzmann",
+   "popularity": 2256
+  },
+  {
+   "name": "Grossglockner",
+   "aliases": [],
+   "wiki": "Grossglockner",
+   "popularity": 7444
+  },
+  {
+   "name": "Triglav",
+   "aliases": [],
+   "wiki": "Triglav",
+   "popularity": 7465
+  },
+  {
+   "name": "Mount Musala",
+   "aliases": [
+    "musala"
+   ],
+   "wiki": "Musala",
+   "popularity": 4697
+  },
+  {
+   "name": "Mount Athos",
+   "aliases": [],
+   "wiki": "Mount Athos",
+   "popularity": 40499
+  },
+  {
+   "name": "Mount Parnassus",
+   "aliases": [],
+   "wiki": "Mount Parnassus",
+   "popularity": 9944
+  },
+  {
+   "name": "Mount Ida",
+   "aliases": [],
+   "wiki": "Mount Ida",
+   "popularity": 3177
+  },
+  {
+   "name": "Teide",
+   "aliases": [
+    "mount teide"
+   ],
+   "wiki": "Teide",
+   "popularity": 31073
+  },
+  {
+   "name": "Pico",
+   "aliases": [],
+   "wiki": "Mount Pico",
+   "popularity": 4518
+  },
+  {
+   "name": "Aneto",
+   "aliases": [],
+   "wiki": "Aneto",
+   "popularity": 3474
+  },
+  {
+   "name": "Mulhacén",
+   "aliases": [],
+   "wiki": "Mulhacén",
+   "popularity": 7754
+  },
+  {
+   "name": "Montserrat",
+   "aliases": [],
+   "wiki": "Montserrat (mountain)",
+   "popularity": 12824
+  },
+  {
+   "name": "Puy de Dôme",
+   "aliases": [],
+   "wiki": "Puy de Dôme",
+   "popularity": 3594
+  },
+  {
+   "name": "Mont Ventoux",
+   "aliases": [],
+   "wiki": "Mont Ventoux",
+   "popularity": 4944
+  },
+  {
+   "name": "Snowdon",
+   "aliases": [
+    "yr wyddfa"
+   ],
+   "wiki": "Snowdon",
+   "popularity": 19793
+  },
+  {
+   "name": "Scafell Pike",
+   "aliases": [],
+   "wiki": "Scafell Pike",
+   "popularity": 23754
+  },
+  {
+   "name": "Croagh Patrick",
+   "aliases": [],
+   "wiki": "Croagh Patrick",
+   "popularity": 7985
+  },
+  {
+   "name": "Carrauntoohil",
+   "aliases": [],
+   "wiki": "Carrauntoohil",
+   "popularity": 12557
+  },
+  {
+   "name": "Hekla",
+   "aliases": [],
+   "wiki": "Hekla",
+   "popularity": 5741
+  },
+  {
+   "name": "Katla",
+   "aliases": [],
+   "wiki": "Katla",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Grímsvötn",
+   "aliases": [],
+   "wiki": "Grímsvötn",
+   "popularity": 4133
+  },
+  {
+   "name": "Fagradalsfjall",
+   "aliases": [],
+   "wiki": "Fagradalsfjall",
+   "popularity": 3506
+  },
+  {
+   "name": "Snæfellsjökull",
+   "aliases": [],
+   "wiki": "Snæfellsjökull",
+   "popularity": 3925
+  },
+  {
+   "name": "Galdhøpiggen",
+   "aliases": [],
+   "wiki": "Galdhøpiggen",
+   "popularity": 6463
+  },
+  {
+   "name": "Kebnekaise",
+   "aliases": [],
+   "wiki": "Kebnekaise",
+   "popularity": 4173
+  },
+  {
+   "name": "Mount Elbrus",
+   "aliases": [],
+   "wiki": "Mount Elbrus",
+   "popularity": 45331
+  },
+  {
+   "name": "Mount Kazbek",
+   "aliases": [],
+   "wiki": "Mount Kazbek",
+   "popularity": 5282
+  },
+  {
+   "name": "Mount Kosciusko",
+   "aliases": [],
+   "wiki": "Mount Kosciuszko",
+   "popularity": 29175
+  },
+  {
+   "name": "Mount Ossa",
+   "aliases": [],
+   "wiki": "Mount Ossa (Tasmania)",
+   "popularity": 2569
+  },
+  {
+   "name": "Wellington",
+   "aliases": [],
+   "wiki": "Mount Wellington (Tasmania)",
+   "popularity": 5039
+  },
+  {
+   "name": "Kata Tjuta",
+   "aliases": [],
+   "wiki": "Kata Tjuta",
+   "popularity": 6459
+  },
+  {
+   "name": "Ayers Rock",
+   "aliases": [],
+   "wiki": "Uluru",
+   "popularity": 73988
+  },
+  {
+   "name": "Mount Wilhelm",
+   "aliases": [],
+   "wiki": "Mount Wilhelm",
+   "popularity": 5612
+  },
+  {
+   "name": "Puncak Jaya",
+   "aliases": [],
+   "wiki": "Puncak Jaya",
+   "popularity": 26546
+  },
+  {
+   "name": "Carstensz Pyramid",
+   "aliases": [],
+   "wiki": "Puncak Jaya",
+   "popularity": 26546
+  },
+  {
+   "name": "Mount Tavurvur",
+   "aliases": [],
+   "wiki": "Tavurvur",
+   "popularity": 982
+  },
+  {
+   "name": "Mount Yasur",
+   "aliases": [],
+   "wiki": "Mount Yasur",
+   "popularity": 3265
+  },
+  {
+   "name": "Ambrym",
+   "aliases": [],
+   "wiki": "Ambrym",
+   "popularity": 1544
+  },
+  {
+   "name": "Mount Lamington",
+   "aliases": [],
+   "wiki": "Mount Lamington",
+   "popularity": 669
+  },
+  {
+   "name": "Thera",
+   "aliases": [
+    "santorini volcano"
+   ],
+   "wiki": "Santorini caldera",
+   "popularity": 11026
+  },
+  {
+   "name": "Mount Mazama",
+   "aliases": [],
+   "wiki": "Mount Mazama",
+   "popularity": 10556
+  },
+  {
+   "name": "Toba",
+   "aliases": [],
+   "wiki": "Lake Toba",
+   "popularity": 19609
+  },
+  {
+   "name": "Campi Flegrei",
+   "aliases": [],
+   "wiki": "Phlegraean Fields",
+   "popularity": 10505
+  },
+  {
+   "name": "Long Valley Caldera",
+   "aliases": [],
+   "wiki": "Long Valley Caldera",
+   "popularity": 5617
+  },
+  {
+   "name": "Valles Caldera",
+   "aliases": [],
+   "wiki": "Valles Caldera",
+   "popularity": 4448
+  },
+  {
+   "name": "Mount Olympus (Greece)",
+   "aliases": [],
+   "wiki": "Mount Olympus",
+   "popularity": 54026
+  },
+  {
+   "name": "The Matterhorn",
+   "aliases": [],
+   "wiki": "Matterhorn",
+   "popularity": 67390
+  },
+  {
+   "name": "Mount Moriah",
+   "aliases": [],
+   "wiki": "Moriah (disambiguation)",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Mount Zion",
+   "aliases": [],
+   "wiki": "Mount Zion",
+   "popularity": 24317
+  },
+  {
+   "name": "Mount of Olives",
+   "aliases": [],
+   "wiki": "Mount of Olives",
+   "popularity": 21883
+  },
+  {
+   "name": "Mount Tabor",
+   "aliases": [],
+   "wiki": "Mount Tabor",
+   "popularity": 7624
+  },
+  {
+   "name": "Mount Carmel",
+   "aliases": [],
+   "wiki": "Mount Carmel",
+   "popularity": 18188
+  },
+  {
+   "name": "Mount Hermon",
+   "aliases": [],
+   "wiki": "Mount Hermon",
+   "popularity": 21514
   }
  ]
 }

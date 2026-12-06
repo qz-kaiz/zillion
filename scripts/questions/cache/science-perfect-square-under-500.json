@@ -1,6 +1,6 @@
 {
  "id": "science-perfect-square-under-500",
- "fetchedAt": "2026-12-06T10:11:43.322Z",
+ "fetchedAt": "2026-12-06T12:13:54.680Z",
  "popularity": "hand",
  "answers": [
   {
@@ -152,6 +152,78 @@
   {
    "name": "484",
    "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "0",
+   "aliases": [
+    "zero"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "One",
+   "aliases": [
+    "1"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Four",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sixteen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Twenty-five",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Thirty-six",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Forty-nine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sixty-four",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Eighty-one",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "One hundred",
+   "aliases": [
+    "hundred"
+   ],
    "wiki": null,
    "popularity": 1
   }

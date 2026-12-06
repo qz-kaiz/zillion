@@ -1,6 +1,6 @@
 {
  "id": "wordplay-synonym-big",
- "fetchedAt": "2026-12-06T10:10:38.347Z",
+ "fetchedAt": "2026-12-06T12:05:07.565Z",
  "popularity": "frequency",
  "answers": [
   {
@@ -224,6 +224,90 @@
    "aliases": [],
    "wiki": null,
    "popularity": 29.675867
+  },
+  {
+   "name": "Towering",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.897829
+  },
+  {
+   "name": "Burly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.752046
+  },
+  {
+   "name": "Brawny",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.241492
+  },
+  {
+   "name": "Hulky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.003342
+  },
+  {
+   "name": "Beefy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.20196
+  },
+  {
+   "name": "Chunky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.31982
+  },
+  {
+   "name": "Heavy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 59.361283
+  },
+  {
+   "name": "Outsize",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.107879
+  },
+  {
+   "name": "Outsized",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.105969
+  },
+  {
+   "name": "Supersized",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.010774
+  },
+  {
+   "name": "Major",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 167.678075
+  },
+  {
+   "name": "Significant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 107.094453
+  },
+  {
+   "name": "Momentous",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.805615
+  },
+  {
+   "name": "Extensive",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 35.398275
   }
  ]
 }

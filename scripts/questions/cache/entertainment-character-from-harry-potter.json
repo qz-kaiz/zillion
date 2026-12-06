@@ -1,11 +1,12 @@
 {
  "id": "entertainment-character-from-harry-potter",
- "fetchedAt": "2026-12-06T10:10:10.298Z",
+ "fetchedAt": "2026-12-06T12:13:54.678Z",
  "popularity": "hand",
  "answers": [
   {
    "name": "Harry Potter",
    "aliases": [
+    "Harry",
     "Harry"
    ],
    "wiki": null,
@@ -14,6 +15,7 @@
   {
    "name": "Hermione Granger",
    "aliases": [
+    "Hermione",
     "Hermione"
    ],
    "wiki": null,
@@ -22,6 +24,7 @@
   {
    "name": "Ron Weasley",
    "aliases": [
+    "Ron",
     "Ron"
    ],
    "wiki": null,
@@ -30,6 +33,7 @@
   {
    "name": "Albus Dumbledore",
    "aliases": [
+    "Dumbledore",
     "Dumbledore"
    ],
    "wiki": null,
@@ -39,7 +43,8 @@
    "name": "Lord Voldemort",
    "aliases": [
     "Voldemort",
-    "Tom Riddle"
+    "Tom Riddle",
+    "Voldemort"
    ],
    "wiki": null,
    "popularity": 5
@@ -47,6 +52,7 @@
   {
    "name": "Severus Snape",
    "aliases": [
+    "Snape",
     "Snape"
    ],
    "wiki": null,
@@ -56,7 +62,8 @@
    "name": "Draco Malfoy",
    "aliases": [
     "Draco",
-    "Malfoy"
+    "Malfoy",
+    "Draco"
    ],
    "wiki": null,
    "popularity": 5
@@ -64,6 +71,7 @@
   {
    "name": "Rubeus Hagrid",
    "aliases": [
+    "Hagrid",
     "Hagrid"
    ],
    "wiki": null,
@@ -72,6 +80,7 @@
   {
    "name": "Sirius Black",
    "aliases": [
+    "Sirius",
     "Sirius"
    ],
    "wiki": null,
@@ -86,6 +95,7 @@
   {
    "name": "Neville Longbottom",
    "aliases": [
+    "Neville",
     "Neville"
    ],
    "wiki": null,
@@ -94,6 +104,7 @@
   {
    "name": "Luna Lovegood",
    "aliases": [
+    "Luna",
     "Luna"
    ],
    "wiki": null,
@@ -102,6 +113,7 @@
   {
    "name": "Ginny Weasley",
    "aliases": [
+    "Ginny",
     "Ginny"
    ],
    "wiki": null,
@@ -110,6 +122,7 @@
   {
    "name": "Fred Weasley",
    "aliases": [
+    "Fred",
     "Fred"
    ],
    "wiki": null,
@@ -118,6 +131,7 @@
   {
    "name": "George Weasley",
    "aliases": [
+    "George",
     "George"
    ],
    "wiki": null,
@@ -126,6 +140,7 @@
   {
    "name": "Minerva McGonagall",
    "aliases": [
+    "McGonagall",
     "McGonagall"
    ],
    "wiki": null,
@@ -134,6 +149,7 @@
   {
    "name": "Bellatrix Lestrange",
    "aliases": [
+    "Bellatrix",
     "Bellatrix"
    ],
    "wiki": null,
@@ -142,6 +158,7 @@
   {
    "name": "Remus Lupin",
    "aliases": [
+    "Lupin",
     "Lupin"
    ],
    "wiki": null,
@@ -150,6 +167,7 @@
   {
    "name": "Cedric Diggory",
    "aliases": [
+    "Cedric",
     "Cedric"
    ],
    "wiki": null,
@@ -158,6 +176,7 @@
   {
    "name": "Dolores Umbridge",
    "aliases": [
+    "Umbridge",
     "Umbridge"
    ],
    "wiki": null,
@@ -166,6 +185,7 @@
   {
    "name": "Lucius Malfoy",
    "aliases": [
+    "Lucius",
     "Lucius"
    ],
    "wiki": null,
@@ -195,19 +215,24 @@
   },
   {
    "name": "Molly Weasley",
-   "aliases": [],
+   "aliases": [
+    "Molly"
+   ],
    "wiki": null,
    "popularity": 2
   },
   {
    "name": "Arthur Weasley",
-   "aliases": [],
+   "aliases": [
+    "Arthur"
+   ],
    "wiki": null,
    "popularity": 2
   },
   {
    "name": "Percy Weasley",
    "aliases": [
+    "Percy",
     "Percy"
    ],
    "wiki": null,
@@ -215,13 +240,17 @@
   },
   {
    "name": "Bill Weasley",
-   "aliases": [],
+   "aliases": [
+    "Bill"
+   ],
    "wiki": null,
    "popularity": 2
   },
   {
    "name": "Charlie Weasley",
-   "aliases": [],
+   "aliases": [
+    "Charlie"
+   ],
    "wiki": null,
    "popularity": 2
   },
@@ -248,6 +277,7 @@
   {
    "name": "Nymphadora Tonks",
    "aliases": [
+    "Tonks",
     "Tonks"
    ],
    "wiki": null,
@@ -265,6 +295,7 @@
   {
    "name": "Gilderoy Lockhart",
    "aliases": [
+    "Lockhart",
     "Lockhart"
    ],
    "wiki": null,
@@ -333,6 +364,7 @@
   {
    "name": "Moaning Myrtle",
    "aliases": [
+    "Myrtle",
     "Myrtle"
    ],
    "wiki": null,
@@ -353,6 +385,7 @@
   {
    "name": "Quirinus Quirrell",
    "aliases": [
+    "Quirrell",
     "Quirrell"
    ],
    "wiki": null,
@@ -361,6 +394,7 @@
   {
    "name": "Horace Slughorn",
    "aliases": [
+    "Slughorn",
     "Slughorn"
    ],
    "wiki": null,
@@ -369,20 +403,26 @@
   {
    "name": "Gellert Grindelwald",
    "aliases": [
-    "Grindelwald"
+    "Grindelwald",
+    "Grindelwald",
+    "Gellert"
    ],
    "wiki": null,
    "popularity": 2
   },
   {
    "name": "Newt Scamander",
-   "aliases": [],
+   "aliases": [
+    "Newt"
+   ],
    "wiki": null,
    "popularity": 2
   },
   {
    "name": "Kingsley Shacklebolt",
-   "aliases": [],
+   "aliases": [
+    "Kingsley"
+   ],
    "wiki": null,
    "popularity": 1
   },
@@ -421,6 +461,844 @@
    "aliases": [],
    "wiki": null,
    "popularity": 1
+  },
+  {
+   "name": "Malfoy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Wormtail",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Tom Riddle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "He Who Must Not Be Named",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Mad-Eye Moody",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fluffy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Norbert",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nagini",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Errol",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pigwidgeon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Trevor",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mrs. Norris",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Winky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Griphook",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Firenze",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bane",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hokey",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Narcissa Malfoy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Scorpius Malfoy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Albus Severus Potter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "James Sirius Potter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Lily Luna Potter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Rose Granger-Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hugo Granger-Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Teddy Lupin",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Victoire Weasley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ted Tonks",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Andromeda Tonks",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Regulus Black",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Walburga Black",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Phineas Nigellus Black",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Aberforth Dumbledore",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ariana Dumbledore",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Kendra Dumbledore",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bathilda Bagshot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Rita Skeeter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cornelius Fudge",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Rufus Scrimgeour",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pius Thicknesse",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Barty Crouch Jr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Barty Crouch Sr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ludo Bagman",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Amos Diggory",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Igor Karkaroff",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Olympe Maxime",
+   "aliases": [
+    "Madame Maxime"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Gabrielle Delacour",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Muriel",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Marge Dursley",
+   "aliases": [
+    "Aunt Marge"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mrs. Figg",
+   "aliases": [
+    "Arabella Figg"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mundungus Fletcher",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dedalus Diggle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Elphias Doge",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hestia Jones",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sturgis Podmore",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Emmeline Vance",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Frank Longbottom",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Alice Longbottom",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Augusta Longbottom",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Xenophilius Lovegood",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pandora Lovegood",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Lavender Brown",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Parvati Patil",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Padma Patil",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Lee Jordan",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Katie Bell",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Angelina Johnson",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Alicia Spinnet",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Colin Creevey",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dennis Creevey",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ernie Macmillan",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Justin Finch-Fletchley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hannah Abbott",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Susan Bones",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Zacharias Smith",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Michael Corner",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Terry Boot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Anthony Goldstein",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Marietta Edgecombe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Romilda Vane",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Cormac McLaggen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Vincent Crabbe",
+   "aliases": [
+    "Crabbe"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Gregory Goyle",
+   "aliases": [
+    "Goyle"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pansy Parkinson",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Blaise Zabini",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Theodore Nott",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Marcus Flint",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Millicent Bulstrode",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Fenrir Greyback",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Antonin Dolohov",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Rodolphus Lestrange",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Augustus Rookwood",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Yaxley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Alecto Carrow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Amycus Carrow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Walden Macnair",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Scabior",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Thorfinn Rowle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pomona Sprout",
+   "aliases": [
+    "Professor Sprout"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Filius Flitwick",
+   "aliases": [
+    "Professor Flitwick"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sybill Trelawney",
+   "aliases": [
+    "Professor Trelawney"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Rolanda Hooch",
+   "aliases": [
+    "Madam Hooch"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Poppy Pomfrey",
+   "aliases": [
+    "Madam Pomfrey"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Irma Pince",
+   "aliases": [
+    "Madam Pince"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Cuthbert Binns",
+   "aliases": [
+    "Professor Binns"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Charity Burbage",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Wilhelmina Grubbly-Plank",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Silvanus Kettleburn",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Aurora Sinistra",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Septima Vector",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Fat Lady",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sorting Hat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Bloody Baron",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Grey Lady",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fat Friar",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Helena Ravenclaw",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Godric Gryffindor",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Helga Hufflepuff",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Rowena Ravenclaw",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Salazar Slytherin",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Nicolas Flamel",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Garrick Ollivander",
+   "aliases": [
+    "Ollivander"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Madam Malkin",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Florean Fortescue",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Tom the barman",
+   "aliases": [
+    "Tom"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Stan Shunpike",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ernie Prang",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Credence Barebone",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Queenie Goldstein",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Tina Goldstein",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Jacob Kowalski",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Leta Lestrange",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Theseus Scamander",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Delphi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dementor",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Basilisk",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
   }
  ]
 }

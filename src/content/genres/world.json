@@ -147,9 +147,7 @@
         {
           "id": "gambia",
           "canonical": "Gambia",
-          "aliases": [
-            "The Gambia"
-          ],
+          "aliases": [],
           "popularity": 131064
         },
         {
@@ -312,7 +310,7 @@
           "id": "south-sudan",
           "canonical": "South Sudan",
           "aliases": [],
-          "popularity": 150801
+          "popularity": 152853
         },
         {
           "id": "sudan",
@@ -572,9 +570,7 @@
         {
           "id": "philippines",
           "canonical": "Philippines",
-          "aliases": [
-            "the Philippines"
-          ],
+          "aliases": [],
           "popularity": 456679
         },
         {
@@ -680,9 +676,7 @@
         {
           "id": "vietnam",
           "canonical": "Vietnam",
-          "aliases": [
-            "Viet Nam"
-          ],
+          "aliases": [],
           "popularity": 370202
         },
         {
@@ -886,8 +880,7 @@
           "id": "netherlands",
           "canonical": "Netherlands",
           "aliases": [
-            "Holland",
-            "the Netherlands"
+            "Holland"
           ],
           "popularity": 368269
         },
@@ -1147,13 +1140,17 @@
         {
           "id": "ilocano",
           "canonical": "Ilocano",
-          "aliases": [],
+          "aliases": [
+            "Ilokano"
+          ],
           "popularity": 11138
         },
         {
           "id": "indonesian",
           "canonical": "Indonesian",
-          "aliases": [],
+          "aliases": [
+            "Bahasa Indonesia"
+          ],
           "popularity": 57550
         },
         {
@@ -1378,6 +1375,1085 @@
           "canonical": "Serbian",
           "aliases": [],
           "popularity": 34998
+        },
+        {
+          "id": "wu-chinese",
+          "canonical": "Wu Chinese",
+          "aliases": [
+            "shanghainese"
+          ],
+          "popularity": 17090
+        },
+        {
+          "id": "hokkien",
+          "canonical": "Hokkien",
+          "aliases": [],
+          "popularity": 45645
+        },
+        {
+          "id": "hakka",
+          "canonical": "Hakka",
+          "aliases": [],
+          "popularity": 20728
+        },
+        {
+          "id": "taiwanese",
+          "canonical": "Taiwanese",
+          "aliases": [],
+          "popularity": 62402
+        },
+        {
+          "id": "marathi",
+          "canonical": "Marathi",
+          "aliases": [],
+          "popularity": 41535
+        },
+        {
+          "id": "gujarati",
+          "canonical": "Gujarati",
+          "aliases": [],
+          "popularity": 35011
+        },
+        {
+          "id": "kannada",
+          "canonical": "Kannada",
+          "aliases": [],
+          "popularity": 55515
+        },
+        {
+          "id": "malayalam",
+          "canonical": "Malayalam",
+          "aliases": [],
+          "popularity": 75169
+        },
+        {
+          "id": "odia",
+          "canonical": "Odia",
+          "aliases": [],
+          "popularity": 26340
+        },
+        {
+          "id": "assamese",
+          "canonical": "Assamese",
+          "aliases": [],
+          "popularity": 19110
+        },
+        {
+          "id": "nepali",
+          "canonical": "Nepali",
+          "aliases": [],
+          "popularity": 33862
+        },
+        {
+          "id": "sinhala",
+          "canonical": "Sinhala",
+          "aliases": [],
+          "popularity": 39479
+        },
+        {
+          "id": "burmese",
+          "canonical": "Burmese",
+          "aliases": [],
+          "popularity": 39450
+        },
+        {
+          "id": "khmer",
+          "canonical": "Khmer",
+          "aliases": [],
+          "popularity": 40659
+        },
+        {
+          "id": "lao",
+          "canonical": "Lao",
+          "aliases": [],
+          "popularity": 17783
+        },
+        {
+          "id": "hmong",
+          "canonical": "Hmong",
+          "aliases": [],
+          "popularity": 18167
+        },
+        {
+          "id": "javanese",
+          "canonical": "Javanese",
+          "aliases": [],
+          "popularity": 25964
+        },
+        {
+          "id": "sundanese",
+          "canonical": "Sundanese",
+          "aliases": [],
+          "popularity": 9877
+        },
+        {
+          "id": "cebuano",
+          "canonical": "Cebuano",
+          "aliases": [],
+          "popularity": 21101
+        },
+        {
+          "id": "hiligaynon",
+          "canonical": "Hiligaynon",
+          "aliases": [],
+          "popularity": 10951
+        },
+        {
+          "id": "waray",
+          "canonical": "Waray",
+          "aliases": [],
+          "popularity": 5021
+        },
+        {
+          "id": "kapampangan",
+          "canonical": "Kapampangan",
+          "aliases": [],
+          "popularity": 6407
+        },
+        {
+          "id": "bikol",
+          "canonical": "Bikol",
+          "aliases": [],
+          "popularity": 3300
+        },
+        {
+          "id": "chamorro",
+          "canonical": "Chamorro",
+          "aliases": [],
+          "popularity": 14043
+        },
+        {
+          "id": "fijian",
+          "canonical": "Fijian",
+          "aliases": [],
+          "popularity": 8549
+        },
+        {
+          "id": "tahitian",
+          "canonical": "Tahitian",
+          "aliases": [],
+          "popularity": 8913
+        },
+        {
+          "id": "marshallese",
+          "canonical": "Marshallese",
+          "aliases": [],
+          "popularity": 10803
+        },
+        {
+          "id": "palauan",
+          "canonical": "Palauan",
+          "aliases": [],
+          "popularity": 6840
+        },
+        {
+          "id": "chuukese",
+          "canonical": "Chuukese",
+          "aliases": [],
+          "popularity": 4956
+        },
+        {
+          "id": "tok-pisin",
+          "canonical": "Tok Pisin",
+          "aliases": [],
+          "popularity": 21213
+        },
+        {
+          "id": "bislama",
+          "canonical": "Bislama",
+          "aliases": [],
+          "popularity": 6111
+        },
+        {
+          "id": "pidgin",
+          "canonical": "Pidgin",
+          "aliases": [
+            "hawaiian pidgin"
+          ],
+          "popularity": 9273
+        },
+        {
+          "id": "kazakh",
+          "canonical": "Kazakh",
+          "aliases": [],
+          "popularity": 31125
+        },
+        {
+          "id": "uzbek",
+          "canonical": "Uzbek",
+          "aliases": [],
+          "popularity": 29969
+        },
+        {
+          "id": "kyrgyz",
+          "canonical": "Kyrgyz",
+          "aliases": [],
+          "popularity": 15532
+        },
+        {
+          "id": "turkmen",
+          "canonical": "Turkmen",
+          "aliases": [],
+          "popularity": 16151
+        },
+        {
+          "id": "tajik",
+          "canonical": "Tajik",
+          "aliases": [],
+          "popularity": 20569
+        },
+        {
+          "id": "azerbaijani",
+          "canonical": "Azerbaijani",
+          "aliases": [],
+          "popularity": 34955
+        },
+        {
+          "id": "mongolian",
+          "canonical": "Mongolian",
+          "aliases": [],
+          "popularity": 45581
+        },
+        {
+          "id": "tibetan",
+          "canonical": "Tibetan",
+          "aliases": []
+        },
+        {
+          "id": "uyghur",
+          "canonical": "Uyghur",
+          "aliases": [],
+          "popularity": 23352
+        },
+        {
+          "id": "pashto",
+          "canonical": "Pashto",
+          "aliases": [],
+          "popularity": 49472
+        },
+        {
+          "id": "dari",
+          "canonical": "Dari",
+          "aliases": [],
+          "popularity": 30143
+        },
+        {
+          "id": "kurdish",
+          "canonical": "Kurdish",
+          "aliases": [],
+          "popularity": 24407
+        },
+        {
+          "id": "armenian",
+          "canonical": "Armenian",
+          "aliases": [],
+          "popularity": 47020
+        },
+        {
+          "id": "georgian",
+          "canonical": "Georgian",
+          "aliases": [],
+          "popularity": 58205
+        },
+        {
+          "id": "aramaic",
+          "canonical": "Aramaic",
+          "aliases": [],
+          "popularity": 87474
+        },
+        {
+          "id": "coptic",
+          "canonical": "Coptic",
+          "aliases": [],
+          "popularity": 42434
+        },
+        {
+          "id": "ancient-greek",
+          "canonical": "Ancient Greek",
+          "aliases": [],
+          "popularity": 84370
+        },
+        {
+          "id": "old-english",
+          "canonical": "Old English",
+          "aliases": [],
+          "popularity": 82105
+        },
+        {
+          "id": "middle-english",
+          "canonical": "Middle English",
+          "aliases": [],
+          "popularity": 57316
+        },
+        {
+          "id": "old-norse",
+          "canonical": "Old Norse",
+          "aliases": [],
+          "popularity": 41545
+        },
+        {
+          "id": "gothic",
+          "canonical": "Gothic",
+          "aliases": [],
+          "popularity": 31391
+        },
+        {
+          "id": "akkadian",
+          "canonical": "Akkadian",
+          "aliases": [],
+          "popularity": 54692
+        },
+        {
+          "id": "sumerian",
+          "canonical": "Sumerian",
+          "aliases": [],
+          "popularity": 53774
+        },
+        {
+          "id": "egyptian",
+          "canonical": "Egyptian",
+          "aliases": [],
+          "popularity": 48370
+        },
+        {
+          "id": "hausa",
+          "canonical": "Hausa",
+          "aliases": [],
+          "popularity": 32584
+        },
+        {
+          "id": "yoruba",
+          "canonical": "Yoruba",
+          "aliases": [],
+          "popularity": 28977
+        },
+        {
+          "id": "igbo",
+          "canonical": "Igbo",
+          "aliases": [],
+          "popularity": 16938
+        },
+        {
+          "id": "somali",
+          "canonical": "Somali",
+          "aliases": [],
+          "popularity": 33667
+        },
+        {
+          "id": "oromo",
+          "canonical": "Oromo",
+          "aliases": [],
+          "popularity": 20679
+        },
+        {
+          "id": "tigrinya",
+          "canonical": "Tigrinya",
+          "aliases": [],
+          "popularity": 30302
+        },
+        {
+          "id": "xhosa",
+          "canonical": "Xhosa",
+          "aliases": [],
+          "popularity": 37499
+        },
+        {
+          "id": "sotho",
+          "canonical": "Sotho",
+          "aliases": [],
+          "popularity": 9250
+        },
+        {
+          "id": "tswana",
+          "canonical": "Tswana",
+          "aliases": [],
+          "popularity": 10769
+        },
+        {
+          "id": "shona",
+          "canonical": "Shona",
+          "aliases": [],
+          "popularity": 28415
+        },
+        {
+          "id": "kinyarwanda",
+          "canonical": "Kinyarwanda",
+          "aliases": [],
+          "popularity": 12868
+        },
+        {
+          "id": "luganda",
+          "canonical": "Luganda",
+          "aliases": [],
+          "popularity": 9043
+        },
+        {
+          "id": "wolof",
+          "canonical": "Wolof",
+          "aliases": [],
+          "popularity": 22529
+        },
+        {
+          "id": "fula",
+          "canonical": "Fula",
+          "aliases": [],
+          "popularity": 17064
+        },
+        {
+          "id": "lingala",
+          "canonical": "Lingala",
+          "aliases": [],
+          "popularity": 13221
+        },
+        {
+          "id": "malagasy",
+          "canonical": "Malagasy",
+          "aliases": [],
+          "popularity": 24401
+        },
+        {
+          "id": "berber",
+          "canonical": "Berber",
+          "aliases": [
+            "tamazight"
+          ],
+          "popularity": 40628
+        },
+        {
+          "id": "twi",
+          "canonical": "Twi",
+          "aliases": [],
+          "popularity": 9733
+        },
+        {
+          "id": "ewe",
+          "canonical": "Ewe",
+          "aliases": [],
+          "popularity": 8686
+        },
+        {
+          "id": "kikuyu",
+          "canonical": "Kikuyu",
+          "aliases": [],
+          "popularity": 3314
+        },
+        {
+          "id": "bulgarian",
+          "canonical": "Bulgarian",
+          "aliases": [],
+          "popularity": 32485
+        },
+        {
+          "id": "slovak",
+          "canonical": "Slovak",
+          "aliases": [],
+          "popularity": 21646
+        },
+        {
+          "id": "slovenian",
+          "canonical": "Slovenian",
+          "aliases": [],
+          "popularity": 25308
+        },
+        {
+          "id": "bosnian",
+          "canonical": "Bosnian",
+          "aliases": [],
+          "popularity": 17977
+        },
+        {
+          "id": "montenegrin",
+          "canonical": "Montenegrin",
+          "aliases": [],
+          "popularity": 16548
+        },
+        {
+          "id": "macedonian",
+          "canonical": "Macedonian",
+          "aliases": [],
+          "popularity": 28018
+        },
+        {
+          "id": "albanian",
+          "canonical": "Albanian",
+          "aliases": [],
+          "popularity": 61687
+        },
+        {
+          "id": "lithuanian",
+          "canonical": "Lithuanian",
+          "aliases": [],
+          "popularity": 34760
+        },
+        {
+          "id": "latvian",
+          "canonical": "Latvian",
+          "aliases": [],
+          "popularity": 24565
+        },
+        {
+          "id": "estonian",
+          "canonical": "Estonian",
+          "aliases": [],
+          "popularity": 27773
+        },
+        {
+          "id": "belarusian",
+          "canonical": "Belarusian",
+          "aliases": [],
+          "popularity": 29785
+        },
+        {
+          "id": "maltese",
+          "canonical": "Maltese",
+          "aliases": [],
+          "popularity": 58229
+        },
+        {
+          "id": "basque",
+          "canonical": "Basque",
+          "aliases": [],
+          "popularity": 90119
+        },
+        {
+          "id": "catalan",
+          "canonical": "Catalan",
+          "aliases": [],
+          "popularity": 72484
+        },
+        {
+          "id": "galician",
+          "canonical": "Galician",
+          "aliases": [],
+          "popularity": 31905
+        },
+        {
+          "id": "occitan",
+          "canonical": "Occitan",
+          "aliases": [],
+          "popularity": 60537
+        },
+        {
+          "id": "breton",
+          "canonical": "Breton",
+          "aliases": [],
+          "popularity": 41770
+        },
+        {
+          "id": "cornish",
+          "canonical": "Cornish",
+          "aliases": [],
+          "popularity": 41648
+        },
+        {
+          "id": "manx",
+          "canonical": "Manx",
+          "aliases": [],
+          "popularity": 38929
+        },
+        {
+          "id": "scottish-gaelic",
+          "canonical": "Scottish Gaelic",
+          "aliases": [],
+          "popularity": 57811
+        },
+        {
+          "id": "scots",
+          "canonical": "Scots",
+          "aliases": [],
+          "popularity": 68396
+        },
+        {
+          "id": "frisian",
+          "canonical": "Frisian",
+          "aliases": [],
+          "popularity": 23219
+        },
+        {
+          "id": "luxembourgish",
+          "canonical": "Luxembourgish",
+          "aliases": [],
+          "popularity": 27114
+        },
+        {
+          "id": "faroese",
+          "canonical": "Faroese",
+          "aliases": [],
+          "popularity": 20926
+        },
+        {
+          "id": "sami",
+          "canonical": "Sami",
+          "aliases": [],
+          "popularity": 28081
+        },
+        {
+          "id": "romani",
+          "canonical": "Romani",
+          "aliases": [],
+          "popularity": 34826
+        },
+        {
+          "id": "ladino",
+          "canonical": "Ladino",
+          "aliases": [],
+          "popularity": 25823
+        },
+        {
+          "id": "romansh",
+          "canonical": "Romansh",
+          "aliases": [],
+          "popularity": 50103
+        },
+        {
+          "id": "sardinian",
+          "canonical": "Sardinian",
+          "aliases": [],
+          "popularity": 18422
+        },
+        {
+          "id": "sicilian",
+          "canonical": "Sicilian",
+          "aliases": [],
+          "popularity": 17109
+        },
+        {
+          "id": "neapolitan",
+          "canonical": "Neapolitan",
+          "aliases": [],
+          "popularity": 19456
+        },
+        {
+          "id": "venetian",
+          "canonical": "Venetian",
+          "aliases": [],
+          "popularity": 21598
+        },
+        {
+          "id": "corsican",
+          "canonical": "Corsican",
+          "aliases": [],
+          "popularity": 15677
+        },
+        {
+          "id": "flemish",
+          "canonical": "Flemish",
+          "aliases": [],
+          "popularity": 10130
+        },
+        {
+          "id": "swiss-german",
+          "canonical": "Swiss German",
+          "aliases": [],
+          "popularity": 13385
+        },
+        {
+          "id": "low-german",
+          "canonical": "Low German",
+          "aliases": [],
+          "popularity": 33072
+        },
+        {
+          "id": "pennsylvania-dutch",
+          "canonical": "Pennsylvania Dutch",
+          "aliases": [],
+          "popularity": 21354
+        },
+        {
+          "id": "haitian-creole",
+          "canonical": "Haitian Creole",
+          "aliases": [],
+          "popularity": 31481
+        },
+        {
+          "id": "jamaican-patois",
+          "canonical": "Jamaican Patois",
+          "aliases": [],
+          "popularity": 43014
+        },
+        {
+          "id": "papiamento",
+          "canonical": "Papiamento",
+          "aliases": [],
+          "popularity": 31736
+        },
+        {
+          "id": "quechua",
+          "canonical": "Quechua",
+          "aliases": [],
+          "popularity": 36329
+        },
+        {
+          "id": "aymara",
+          "canonical": "Aymara",
+          "aliases": [],
+          "popularity": 12215
+        },
+        {
+          "id": "guarani",
+          "canonical": "Guarani",
+          "aliases": [],
+          "popularity": 28265
+        },
+        {
+          "id": "nahuatl",
+          "canonical": "Nahuatl",
+          "aliases": [],
+          "popularity": 49631
+        },
+        {
+          "id": "maya",
+          "canonical": "Maya",
+          "aliases": [
+            "mayan"
+          ],
+          "popularity": 19623
+        },
+        {
+          "id": "yucatec-maya",
+          "canonical": "Yucatec Maya",
+          "aliases": [],
+          "popularity": 10779
+        },
+        {
+          "id": "zapotec",
+          "canonical": "Zapotec",
+          "aliases": [],
+          "popularity": 4589
+        },
+        {
+          "id": "mixtec",
+          "canonical": "Mixtec",
+          "aliases": [],
+          "popularity": 3044
+        },
+        {
+          "id": "mapudungun",
+          "canonical": "Mapudungun",
+          "aliases": [],
+          "popularity": 6938
+        },
+        {
+          "id": "inuktitut",
+          "canonical": "Inuktitut",
+          "aliases": [],
+          "popularity": 20911
+        },
+        {
+          "id": "cree",
+          "canonical": "Cree",
+          "aliases": [],
+          "popularity": 16097
+        },
+        {
+          "id": "ojibwe",
+          "canonical": "Ojibwe",
+          "aliases": [],
+          "popularity": 28902
+        },
+        {
+          "id": "lakota",
+          "canonical": "Lakota",
+          "aliases": [],
+          "popularity": 13380
+        },
+        {
+          "id": "dakota",
+          "canonical": "Dakota",
+          "aliases": [],
+          "popularity": 6687
+        },
+        {
+          "id": "apache",
+          "canonical": "Apache",
+          "aliases": [],
+          "popularity": 5000
+        },
+        {
+          "id": "hopi",
+          "canonical": "Hopi",
+          "aliases": [],
+          "popularity": 7357
+        },
+        {
+          "id": "cheyenne",
+          "canonical": "Cheyenne",
+          "aliases": [],
+          "popularity": 4283
+        },
+        {
+          "id": "mohawk",
+          "canonical": "Mohawk",
+          "aliases": [],
+          "popularity": 8716
+        },
+        {
+          "id": "choctaw",
+          "canonical": "Choctaw",
+          "aliases": [],
+          "popularity": 8258
+        },
+        {
+          "id": "chickasaw",
+          "canonical": "Chickasaw",
+          "aliases": [],
+          "popularity": 2674
+        },
+        {
+          "id": "yupik",
+          "canonical": "Yupik",
+          "aliases": [],
+          "popularity": 10070
+        },
+        {
+          "id": "aleut",
+          "canonical": "Aleut",
+          "aliases": [],
+          "popularity": 9046
+        },
+        {
+          "id": "tlingit",
+          "canonical": "Tlingit",
+          "aliases": [],
+          "popularity": 9897
+        },
+        {
+          "id": "hawaiian-sign-language",
+          "canonical": "Hawaiian Sign Language",
+          "aliases": []
+        },
+        {
+          "id": "british-sign-language",
+          "canonical": "British Sign Language",
+          "aliases": [],
+          "popularity": 10289
+        },
+        {
+          "id": "elvish",
+          "canonical": "Elvish",
+          "aliases": [
+            "quenya",
+            "sindarin"
+          ],
+          "popularity": 4957
+        },
+        {
+          "id": "dothraki",
+          "canonical": "Dothraki",
+          "aliases": [],
+          "popularity": 4590
+        },
+        {
+          "id": "high-valyrian",
+          "canonical": "High Valyrian",
+          "aliases": [
+            "valyrian"
+          ],
+          "popularity": 9740
+        },
+        {
+          "id": "na-vi",
+          "canonical": "Na'vi",
+          "aliases": [],
+          "popularity": 4789
+        },
+        {
+          "id": "parseltongue",
+          "canonical": "Parseltongue",
+          "aliases": []
+        },
+        {
+          "id": "simlish",
+          "canonical": "Simlish",
+          "aliases": []
+        },
+        {
+          "id": "minionese",
+          "canonical": "Minionese",
+          "aliases": []
+        },
+        {
+          "id": "toki-pona",
+          "canonical": "Toki Pona",
+          "aliases": [],
+          "popularity": 41725
+        },
+        {
+          "id": "lojban",
+          "canonical": "Lojban",
+          "aliases": [],
+          "popularity": 10196
+        },
+        {
+          "id": "volapuk",
+          "canonical": "Volapük",
+          "aliases": [],
+          "popularity": 12440
+        },
+        {
+          "id": "interlingua",
+          "canonical": "Interlingua",
+          "aliases": [],
+          "popularity": 9108
+        },
+        {
+          "id": "spanglish",
+          "canonical": "Spanglish",
+          "aliases": []
+        },
+        {
+          "id": "taglish",
+          "canonical": "Taglish",
+          "aliases": [],
+          "popularity": 3799
+        },
+        {
+          "id": "japanese-sign-language",
+          "canonical": "Japanese Sign Language",
+          "aliases": [],
+          "popularity": 3225
+        },
+        {
+          "id": "visayan",
+          "canonical": "Visayan",
+          "aliases": [
+            "bisaya"
+          ],
+          "popularity": 6552
+        },
+        {
+          "id": "okinawan",
+          "canonical": "Okinawan",
+          "aliases": [],
+          "popularity": 12354
+        },
+        {
+          "id": "ainu",
+          "canonical": "Ainu",
+          "aliases": [],
+          "popularity": 34346
+        },
+        {
+          "id": "manchu",
+          "canonical": "Manchu",
+          "aliases": [],
+          "popularity": 28963
+        },
+        {
+          "id": "zhuang",
+          "canonical": "Zhuang",
+          "aliases": [],
+          "popularity": 7723
+        },
+        {
+          "id": "kurmanji",
+          "canonical": "Kurmanji",
+          "aliases": [],
+          "popularity": 8832
+        },
+        {
+          "id": "sorani",
+          "canonical": "Sorani",
+          "aliases": [],
+          "popularity": 5041
+        },
+        {
+          "id": "balochi",
+          "canonical": "Balochi",
+          "aliases": [],
+          "popularity": 12490
+        },
+        {
+          "id": "sindhi",
+          "canonical": "Sindhi",
+          "aliases": [],
+          "popularity": 20150
+        },
+        {
+          "id": "kashmiri",
+          "canonical": "Kashmiri",
+          "aliases": [],
+          "popularity": 16070
+        },
+        {
+          "id": "konkani",
+          "canonical": "Konkani",
+          "aliases": [],
+          "popularity": 24645
+        },
+        {
+          "id": "tulu",
+          "canonical": "Tulu",
+          "aliases": [],
+          "popularity": 16365
+        },
+        {
+          "id": "bhojpuri",
+          "canonical": "Bhojpuri",
+          "aliases": [],
+          "popularity": 23947
+        },
+        {
+          "id": "maithili",
+          "canonical": "Maithili",
+          "aliases": [],
+          "popularity": 11826
+        },
+        {
+          "id": "dzongkha",
+          "canonical": "Dzongkha",
+          "aliases": [],
+          "popularity": 19651
+        },
+        {
+          "id": "dhivehi",
+          "canonical": "Dhivehi",
+          "aliases": [],
+          "popularity": 17756
+        },
+        {
+          "id": "tetum",
+          "canonical": "Tetum",
+          "aliases": [],
+          "popularity": 10133
+        },
+        {
+          "id": "malaysian",
+          "canonical": "Malaysian",
+          "aliases": [
+            "bahasa"
+          ],
+          "popularity": 9740
+        },
+        {
+          "id": "rapa-nui",
+          "canonical": "Rapa Nui",
+          "aliases": [],
+          "popularity": 12880
+        },
+        {
+          "id": "niuean",
+          "canonical": "Niuean",
+          "aliases": [],
+          "popularity": 3836
+        },
+        {
+          "id": "cook-islands-maori",
+          "canonical": "Cook Islands Maori",
+          "aliases": [],
+          "popularity": 6531
+        },
+        {
+          "id": "tuvaluan",
+          "canonical": "Tuvaluan",
+          "aliases": [],
+          "popularity": 4057
+        },
+        {
+          "id": "gilbertese",
+          "canonical": "Gilbertese",
+          "aliases": [],
+          "popularity": 2143
         }
       ]
     },
@@ -1720,6 +2796,1094 @@
             "rial"
           ],
           "popularity": 20101
+        },
+        {
+          "id": "dinar",
+          "canonical": "Dinar",
+          "aliases": [],
+          "popularity": 10271
+        },
+        {
+          "id": "cedi",
+          "canonical": "Cedi",
+          "aliases": [
+            "ghanaian cedi"
+          ],
+          "popularity": 13379
+        },
+        {
+          "id": "birr",
+          "canonical": "Birr",
+          "aliases": [
+            "ethiopian birr"
+          ],
+          "popularity": 6669
+        },
+        {
+          "id": "kwacha",
+          "canonical": "Kwacha",
+          "aliases": []
+        },
+        {
+          "id": "kwanza",
+          "canonical": "Kwanza",
+          "aliases": [
+            "angolan kwanza"
+          ],
+          "popularity": 3811
+        },
+        {
+          "id": "dalasi",
+          "canonical": "Dalasi",
+          "aliases": [],
+          "popularity": 2654
+        },
+        {
+          "id": "leone",
+          "canonical": "Leone",
+          "aliases": [
+            "sierra leonean leone"
+          ],
+          "popularity": 3090
+        },
+        {
+          "id": "ariary",
+          "canonical": "Ariary",
+          "aliases": [
+            "malagasy ariary"
+          ],
+          "popularity": 4090
+        },
+        {
+          "id": "pula",
+          "canonical": "Pula",
+          "aliases": [
+            "botswana pula"
+          ],
+          "popularity": 4389
+        },
+        {
+          "id": "loti",
+          "canonical": "Loti",
+          "aliases": []
+        },
+        {
+          "id": "lilangeni",
+          "canonical": "Lilangeni",
+          "aliases": [],
+          "popularity": 2744
+        },
+        {
+          "id": "nakfa",
+          "canonical": "Nakfa",
+          "aliases": []
+        },
+        {
+          "id": "ouguiya",
+          "canonical": "Ouguiya",
+          "aliases": [],
+          "popularity": 3510
+        },
+        {
+          "id": "cfa-franc",
+          "canonical": "CFA franc",
+          "aliases": [],
+          "popularity": 14065
+        },
+        {
+          "id": "west-african-cfa-franc",
+          "canonical": "West African CFA franc",
+          "aliases": [],
+          "popularity": 26041
+        },
+        {
+          "id": "central-african-cfa-franc",
+          "canonical": "Central African CFA franc",
+          "aliases": [],
+          "popularity": 11667
+        },
+        {
+          "id": "moroccan-dirham",
+          "canonical": "Moroccan dirham",
+          "aliases": [],
+          "popularity": 8686
+        },
+        {
+          "id": "tunisian-dinar",
+          "canonical": "Tunisian dinar",
+          "aliases": [],
+          "popularity": 4812
+        },
+        {
+          "id": "algerian-dinar",
+          "canonical": "Algerian dinar",
+          "aliases": [],
+          "popularity": 4411
+        },
+        {
+          "id": "kuwaiti-dinar",
+          "canonical": "Kuwaiti dinar",
+          "aliases": [],
+          "popularity": 15163
+        },
+        {
+          "id": "bahraini-dinar",
+          "canonical": "Bahraini dinar",
+          "aliases": [],
+          "popularity": 6867
+        },
+        {
+          "id": "jordanian-dinar",
+          "canonical": "Jordanian dinar",
+          "aliases": [],
+          "popularity": 7353
+        },
+        {
+          "id": "iraqi-dinar",
+          "canonical": "Iraqi dinar",
+          "aliases": [],
+          "popularity": 10843
+        },
+        {
+          "id": "serbian-dinar",
+          "canonical": "Serbian dinar",
+          "aliases": [],
+          "popularity": 9577
+        },
+        {
+          "id": "qatari-riyal",
+          "canonical": "Qatari riyal",
+          "aliases": [],
+          "popularity": 5932
+        },
+        {
+          "id": "omani-rial",
+          "canonical": "Omani rial",
+          "aliases": [],
+          "popularity": 9244
+        },
+        {
+          "id": "yemeni-rial",
+          "canonical": "Yemeni rial",
+          "aliases": [],
+          "popularity": 3564
+        },
+        {
+          "id": "lebanese-pound",
+          "canonical": "Lebanese pound",
+          "aliases": [],
+          "popularity": 5805
+        },
+        {
+          "id": "syrian-pound",
+          "canonical": "Syrian pound",
+          "aliases": [],
+          "popularity": 7645
+        },
+        {
+          "id": "sudanese-pound",
+          "canonical": "Sudanese pound",
+          "aliases": [],
+          "popularity": 3120
+        },
+        {
+          "id": "afghan-afghani",
+          "canonical": "Afghan afghani",
+          "aliases": [
+            "afghani"
+          ],
+          "popularity": 10310
+        },
+        {
+          "id": "bangladeshi-taka",
+          "canonical": "Bangladeshi taka",
+          "aliases": [
+            "taka"
+          ],
+          "popularity": 11681
+        },
+        {
+          "id": "nepalese-rupee",
+          "canonical": "Nepalese rupee",
+          "aliases": [],
+          "popularity": 7657
+        },
+        {
+          "id": "sri-lankan-rupee",
+          "canonical": "Sri Lankan rupee",
+          "aliases": [],
+          "popularity": 7302
+        },
+        {
+          "id": "maldivian-rufiyaa",
+          "canonical": "Maldivian rufiyaa",
+          "aliases": [
+            "rufiyaa"
+          ],
+          "popularity": 4595
+        },
+        {
+          "id": "bhutanese-ngultrum",
+          "canonical": "Bhutanese ngultrum",
+          "aliases": [
+            "ngultrum"
+          ],
+          "popularity": 5909
+        },
+        {
+          "id": "burmese-kyat",
+          "canonical": "Burmese kyat",
+          "aliases": [
+            "kyat"
+          ],
+          "popularity": 6012
+        },
+        {
+          "id": "cambodian-riel",
+          "canonical": "Cambodian riel",
+          "aliases": [
+            "riel"
+          ],
+          "popularity": 7878
+        },
+        {
+          "id": "lao-kip",
+          "canonical": "Lao kip",
+          "aliases": [
+            "kip"
+          ],
+          "popularity": 5290
+        },
+        {
+          "id": "mongolian-togrog",
+          "canonical": "Mongolian tögrög",
+          "aliases": [
+            "tugrik"
+          ],
+          "popularity": 7323
+        },
+        {
+          "id": "kazakhstani-tenge",
+          "canonical": "Kazakhstani tenge",
+          "aliases": [
+            "tenge"
+          ],
+          "popularity": 8057
+        },
+        {
+          "id": "uzbekistani-sum",
+          "canonical": "Uzbekistani sum",
+          "aliases": [
+            "som"
+          ],
+          "popularity": 4653
+        },
+        {
+          "id": "kyrgyzstani-som",
+          "canonical": "Kyrgyzstani som",
+          "aliases": [],
+          "popularity": 2756
+        },
+        {
+          "id": "tajikistani-somoni",
+          "canonical": "Tajikistani somoni",
+          "aliases": [],
+          "popularity": 2668
+        },
+        {
+          "id": "turkmenistan-manat",
+          "canonical": "Turkmenistan manat",
+          "aliases": [
+            "manat"
+          ],
+          "popularity": 2367
+        },
+        {
+          "id": "azerbaijani-manat",
+          "canonical": "Azerbaijani manat",
+          "aliases": [],
+          "popularity": 8404
+        },
+        {
+          "id": "georgian-lari",
+          "canonical": "Georgian lari",
+          "aliases": [
+            "lari"
+          ],
+          "popularity": 6935
+        },
+        {
+          "id": "armenian-dram",
+          "canonical": "Armenian dram",
+          "aliases": [
+            "dram"
+          ],
+          "popularity": 7072
+        },
+        {
+          "id": "belarusian-ruble",
+          "canonical": "Belarusian ruble",
+          "aliases": [],
+          "popularity": 6406
+        },
+        {
+          "id": "ukrainian-hryvnia",
+          "canonical": "Ukrainian hryvnia",
+          "aliases": [
+            "hryvnia"
+          ],
+          "popularity": 14112
+        },
+        {
+          "id": "moldovan-leu",
+          "canonical": "Moldovan leu",
+          "aliases": [],
+          "popularity": 4014
+        },
+        {
+          "id": "romanian-leu",
+          "canonical": "Romanian leu",
+          "aliases": [
+            "leu"
+          ],
+          "popularity": 14291
+        },
+        {
+          "id": "bulgarian-lev",
+          "canonical": "Bulgarian lev",
+          "aliases": [
+            "lev"
+          ],
+          "popularity": 8074
+        },
+        {
+          "id": "hungarian-forint",
+          "canonical": "Hungarian forint",
+          "aliases": [
+            "forint"
+          ],
+          "popularity": 15487
+        },
+        {
+          "id": "czech-koruna",
+          "canonical": "Czech koruna",
+          "aliases": [
+            "koruna"
+          ],
+          "popularity": 18052
+        },
+        {
+          "id": "croatian-kuna",
+          "canonical": "Croatian kuna",
+          "aliases": [
+            "kuna"
+          ],
+          "popularity": 5658
+        },
+        {
+          "id": "icelandic-krona",
+          "canonical": "Icelandic króna",
+          "aliases": [],
+          "popularity": 8168
+        },
+        {
+          "id": "albanian-lek",
+          "canonical": "Albanian lek",
+          "aliases": [
+            "lek"
+          ],
+          "popularity": 7950
+        },
+        {
+          "id": "macedonian-denar",
+          "canonical": "Macedonian denar",
+          "aliases": [
+            "denar"
+          ],
+          "popularity": 4791
+        },
+        {
+          "id": "bosnia-and-herzegovina-convertible-mark",
+          "canonical": "Bosnia and Herzegovina convertible mark",
+          "aliases": [
+            "convertible mark"
+          ],
+          "popularity": 10761
+        },
+        {
+          "id": "taiwan-dollar",
+          "canonical": "Taiwan dollar",
+          "aliases": [
+            "new taiwan dollar",
+            "NTD"
+          ],
+          "popularity": 18669
+        },
+        {
+          "id": "macanese-pataca",
+          "canonical": "Macanese pataca",
+          "aliases": [
+            "pataca"
+          ],
+          "popularity": 9192
+        },
+        {
+          "id": "brunei-dollar",
+          "canonical": "Brunei dollar",
+          "aliases": [],
+          "popularity": 8291
+        },
+        {
+          "id": "papua-new-guinean-kina",
+          "canonical": "Papua New Guinean kina",
+          "aliases": [
+            "kina"
+          ],
+          "popularity": 4171
+        },
+        {
+          "id": "fijian-dollar",
+          "canonical": "Fijian dollar",
+          "aliases": [],
+          "popularity": 4020
+        },
+        {
+          "id": "tongan-pa-anga",
+          "canonical": "Tongan paʻanga",
+          "aliases": [
+            "pa'anga"
+          ],
+          "popularity": 1917
+        },
+        {
+          "id": "samoan-tala",
+          "canonical": "Samoan tālā",
+          "aliases": [
+            "tala"
+          ],
+          "popularity": 1354
+        },
+        {
+          "id": "vanuatu-vatu",
+          "canonical": "Vanuatu vatu",
+          "aliases": [
+            "vatu"
+          ],
+          "popularity": 2135
+        },
+        {
+          "id": "solomon-islands-dollar",
+          "canonical": "Solomon Islands dollar",
+          "aliases": [],
+          "popularity": 1779
+        },
+        {
+          "id": "cfp-franc",
+          "canonical": "CFP franc",
+          "aliases": [],
+          "popularity": 9284
+        },
+        {
+          "id": "jamaican-dollar",
+          "canonical": "Jamaican dollar",
+          "aliases": [],
+          "popularity": 5766
+        },
+        {
+          "id": "bahamian-dollar",
+          "canonical": "Bahamian dollar",
+          "aliases": [],
+          "popularity": 5597
+        },
+        {
+          "id": "barbadian-dollar",
+          "canonical": "Barbadian dollar",
+          "aliases": [],
+          "popularity": 3471
+        },
+        {
+          "id": "eastern-caribbean-dollar",
+          "canonical": "Eastern Caribbean dollar",
+          "aliases": [],
+          "popularity": 12771
+        },
+        {
+          "id": "trinidad-and-tobago-dollar",
+          "canonical": "Trinidad and Tobago dollar",
+          "aliases": [],
+          "popularity": 3233
+        },
+        {
+          "id": "cayman-islands-dollar",
+          "canonical": "Cayman Islands dollar",
+          "aliases": [],
+          "popularity": 3515
+        },
+        {
+          "id": "bermudian-dollar",
+          "canonical": "Bermudian dollar",
+          "aliases": [],
+          "popularity": 4330
+        },
+        {
+          "id": "belize-dollar",
+          "canonical": "Belize dollar",
+          "aliases": [],
+          "popularity": 3464
+        },
+        {
+          "id": "guatemalan-quetzal",
+          "canonical": "Guatemalan quetzal",
+          "aliases": [
+            "quetzal"
+          ],
+          "popularity": 5495
+        },
+        {
+          "id": "honduran-lempira",
+          "canonical": "Honduran lempira",
+          "aliases": [
+            "lempira"
+          ],
+          "popularity": 3687
+        },
+        {
+          "id": "nicaraguan-cordoba",
+          "canonical": "Nicaraguan córdoba",
+          "aliases": [
+            "cordoba"
+          ],
+          "popularity": 3407
+        },
+        {
+          "id": "costa-rican-colon",
+          "canonical": "Costa Rican colón",
+          "aliases": [
+            "colon"
+          ],
+          "popularity": 7416
+        },
+        {
+          "id": "panamanian-balboa",
+          "canonical": "Panamanian balboa",
+          "aliases": [
+            "balboa"
+          ],
+          "popularity": 7143
+        },
+        {
+          "id": "cuban-peso",
+          "canonical": "Cuban peso",
+          "aliases": [],
+          "popularity": 6776
+        },
+        {
+          "id": "dominican-peso",
+          "canonical": "Dominican peso",
+          "aliases": [],
+          "popularity": 5443
+        },
+        {
+          "id": "haitian-gourde",
+          "canonical": "Haitian gourde",
+          "aliases": [
+            "gourde"
+          ],
+          "popularity": 4610
+        },
+        {
+          "id": "colombian-peso",
+          "canonical": "Colombian peso",
+          "aliases": [],
+          "popularity": 8771
+        },
+        {
+          "id": "venezuelan-bolivar",
+          "canonical": "Venezuelan bolívar",
+          "aliases": [
+            "bolivar"
+          ],
+          "popularity": 10156
+        },
+        {
+          "id": "ecuadorian-sucre",
+          "canonical": "Ecuadorian sucre",
+          "aliases": [
+            "sucre"
+          ],
+          "popularity": 2176
+        },
+        {
+          "id": "peruvian-sol",
+          "canonical": "Peruvian sol",
+          "aliases": [
+            "sol"
+          ],
+          "popularity": 8949
+        },
+        {
+          "id": "bolivian-boliviano",
+          "canonical": "Bolivian boliviano",
+          "aliases": [
+            "boliviano"
+          ],
+          "popularity": 3818
+        },
+        {
+          "id": "chilean-peso",
+          "canonical": "Chilean peso",
+          "aliases": [],
+          "popularity": 7462
+        },
+        {
+          "id": "paraguayan-guarani",
+          "canonical": "Paraguayan guaraní",
+          "aliases": [
+            "guarani"
+          ],
+          "popularity": 6356
+        },
+        {
+          "id": "uruguayan-peso",
+          "canonical": "Uruguayan peso",
+          "aliases": [],
+          "popularity": 3366
+        },
+        {
+          "id": "guyanese-dollar",
+          "canonical": "Guyanese dollar",
+          "aliases": [],
+          "popularity": 3476
+        },
+        {
+          "id": "surinamese-dollar",
+          "canonical": "Surinamese dollar",
+          "aliases": [],
+          "popularity": 2348
+        },
+        {
+          "id": "falkland-islands-pound",
+          "canonical": "Falkland Islands pound",
+          "aliases": [],
+          "popularity": 4288
+        },
+        {
+          "id": "tanzanian-shilling",
+          "canonical": "Tanzanian shilling",
+          "aliases": [],
+          "popularity": 4713
+        },
+        {
+          "id": "ugandan-shilling",
+          "canonical": "Ugandan shilling",
+          "aliases": [],
+          "popularity": 5708
+        },
+        {
+          "id": "somali-shilling",
+          "canonical": "Somali shilling",
+          "aliases": [],
+          "popularity": 4411
+        },
+        {
+          "id": "rwandan-franc",
+          "canonical": "Rwandan franc",
+          "aliases": [],
+          "popularity": 4513
+        },
+        {
+          "id": "burundian-franc",
+          "canonical": "Burundian franc",
+          "aliases": [],
+          "popularity": 2094
+        },
+        {
+          "id": "congolese-franc",
+          "canonical": "Congolese franc",
+          "aliases": [],
+          "popularity": 4006
+        },
+        {
+          "id": "djiboutian-franc",
+          "canonical": "Djiboutian franc",
+          "aliases": [],
+          "popularity": 2034
+        },
+        {
+          "id": "comorian-franc",
+          "canonical": "Comorian franc",
+          "aliases": [],
+          "popularity": 1617
+        },
+        {
+          "id": "guinean-franc",
+          "canonical": "Guinean franc",
+          "aliases": [],
+          "popularity": 1935
+        },
+        {
+          "id": "mozambican-metical",
+          "canonical": "Mozambican metical",
+          "aliases": [
+            "metical"
+          ],
+          "popularity": 2428
+        },
+        {
+          "id": "zambian-kwacha",
+          "canonical": "Zambian kwacha",
+          "aliases": [],
+          "popularity": 4000
+        },
+        {
+          "id": "malawian-kwacha",
+          "canonical": "Malawian kwacha",
+          "aliases": [],
+          "popularity": 2742
+        },
+        {
+          "id": "zimbabwean-dollar",
+          "canonical": "Zimbabwean dollar",
+          "aliases": []
+        },
+        {
+          "id": "namibian-dollar",
+          "canonical": "Namibian dollar",
+          "aliases": [],
+          "popularity": 3225
+        },
+        {
+          "id": "mauritian-rupee",
+          "canonical": "Mauritian rupee",
+          "aliases": [],
+          "popularity": 5453
+        },
+        {
+          "id": "seychellois-rupee",
+          "canonical": "Seychellois rupee",
+          "aliases": [],
+          "popularity": 3288
+        },
+        {
+          "id": "cape-verdean-escudo",
+          "canonical": "Cape Verdean escudo",
+          "aliases": [
+            "escudo"
+          ],
+          "popularity": 3496
+        },
+        {
+          "id": "sao-tome-and-principe-dobra",
+          "canonical": "São Tomé and Príncipe dobra",
+          "aliases": [
+            "dobra"
+          ],
+          "popularity": 1810
+        },
+        {
+          "id": "north-korean-won",
+          "canonical": "North Korean won",
+          "aliases": [],
+          "popularity": 15530
+        },
+        {
+          "id": "iranian-toman",
+          "canonical": "Iranian toman",
+          "aliases": [
+            "toman"
+          ],
+          "popularity": 5741
+        },
+        {
+          "id": "ecu",
+          "canonical": "Ecu",
+          "aliases": [],
+          "popularity": 3973
+        },
+        {
+          "id": "austrian-schilling",
+          "canonical": "Austrian schilling",
+          "aliases": [
+            "schilling"
+          ],
+          "popularity": 5013
+        },
+        {
+          "id": "belgian-franc",
+          "canonical": "Belgian franc",
+          "aliases": [],
+          "popularity": 3287
+        },
+        {
+          "id": "dutch-guilder",
+          "canonical": "Dutch guilder",
+          "aliases": [
+            "guilder"
+          ],
+          "popularity": 10847
+        },
+        {
+          "id": "finnish-markka",
+          "canonical": "Finnish markka",
+          "aliases": [
+            "markka"
+          ],
+          "popularity": 5179
+        },
+        {
+          "id": "irish-pound",
+          "canonical": "Irish pound",
+          "aliases": [
+            "punt"
+          ],
+          "popularity": 10359
+        },
+        {
+          "id": "portuguese-escudo",
+          "canonical": "Portuguese escudo",
+          "aliases": [],
+          "popularity": 5166
+        },
+        {
+          "id": "slovenian-tolar",
+          "canonical": "Slovenian tolar",
+          "aliases": [
+            "tolar"
+          ],
+          "popularity": 2071
+        },
+        {
+          "id": "estonian-kroon",
+          "canonical": "Estonian kroon",
+          "aliases": [
+            "kroon"
+          ],
+          "popularity": 3141
+        },
+        {
+          "id": "latvian-lats",
+          "canonical": "Latvian lats",
+          "aliases": [
+            "lats"
+          ],
+          "popularity": 2747
+        },
+        {
+          "id": "lithuanian-litas",
+          "canonical": "Lithuanian litas",
+          "aliases": [
+            "litas"
+          ],
+          "popularity": 3011
+        },
+        {
+          "id": "slovak-koruna",
+          "canonical": "Slovak koruna",
+          "aliases": [],
+          "popularity": 2208
+        },
+        {
+          "id": "maltese-lira",
+          "canonical": "Maltese lira",
+          "aliases": [],
+          "popularity": 3073
+        },
+        {
+          "id": "cypriot-pound",
+          "canonical": "Cypriot pound",
+          "aliases": [],
+          "popularity": 2839
+        },
+        {
+          "id": "reichsmark",
+          "canonical": "Reichsmark",
+          "aliases": [],
+          "popularity": 30701
+        },
+        {
+          "id": "east-german-mark",
+          "canonical": "East German mark",
+          "aliases": [],
+          "popularity": 5742
+        },
+        {
+          "id": "soviet-ruble",
+          "canonical": "Soviet ruble",
+          "aliases": [],
+          "popularity": 13002
+        },
+        {
+          "id": "confederate-dollar",
+          "canonical": "Confederate dollar",
+          "aliases": [],
+          "popularity": 7220
+        },
+        {
+          "id": "continental-currency",
+          "canonical": "Continental currency",
+          "aliases": [],
+          "popularity": 6016
+        },
+        {
+          "id": "spanish-dollar",
+          "canonical": "Spanish dollar",
+          "aliases": [
+            "pieces of eight"
+          ],
+          "popularity": 21333
+        },
+        {
+          "id": "ducat",
+          "canonical": "Ducat",
+          "aliases": [],
+          "popularity": 11324
+        },
+        {
+          "id": "florin",
+          "canonical": "Florin",
+          "aliases": [],
+          "popularity": 6822
+        },
+        {
+          "id": "denarius",
+          "canonical": "Denarius",
+          "aliases": [],
+          "popularity": 19648
+        },
+        {
+          "id": "sestertius",
+          "canonical": "Sestertius",
+          "aliases": [],
+          "popularity": 7605
+        },
+        {
+          "id": "shilling-british-coin",
+          "canonical": "Shilling (British coin)",
+          "aliases": [
+            "bob"
+          ],
+          "popularity": 16305
+        },
+        {
+          "id": "guinea",
+          "canonical": "Guinea",
+          "aliases": [],
+          "popularity": 24439
+        },
+        {
+          "id": "farthing",
+          "canonical": "Farthing",
+          "aliases": [],
+          "popularity": 9745
+        },
+        {
+          "id": "doubloon",
+          "canonical": "Doubloon",
+          "aliases": [],
+          "popularity": 13130
+        },
+        {
+          "id": "thaler",
+          "canonical": "Thaler",
+          "aliases": [],
+          "popularity": 10383
+        },
+        {
+          "id": "solidus",
+          "canonical": "Solidus",
+          "aliases": [],
+          "popularity": 7947
+        },
+        {
+          "id": "litecoin",
+          "canonical": "Litecoin",
+          "aliases": [],
+          "popularity": 9011
+        },
+        {
+          "id": "solana",
+          "canonical": "Solana",
+          "aliases": []
+        },
+        {
+          "id": "ripple",
+          "canonical": "Ripple",
+          "aliases": [
+            "XRP"
+          ],
+          "popularity": 8227
+        },
+        {
+          "id": "tether",
+          "canonical": "Tether",
+          "aliases": [],
+          "popularity": 32691
+        },
+        {
+          "id": "cardano",
+          "canonical": "Cardano",
+          "aliases": [],
+          "popularity": 3378
+        },
+        {
+          "id": "shiba-inu-coin",
+          "canonical": "Shiba Inu coin",
+          "aliases": [
+            "shiba inu"
+          ],
+          "popularity": 3914
+        },
+        {
+          "id": "usd-coin",
+          "canonical": "USD Coin",
+          "aliases": [
+            "USDC"
+          ],
+          "popularity": 13657
+        },
+        {
+          "id": "binance-coin",
+          "canonical": "Binance Coin",
+          "aliases": [
+            "BNB"
+          ],
+          "popularity": 192023
+        },
+        {
+          "id": "monero",
+          "canonical": "Monero",
+          "aliases": [],
+          "popularity": 13451
+        },
+        {
+          "id": "bitcoin-cash",
+          "canonical": "Bitcoin Cash",
+          "aliases": [],
+          "popularity": 3806
+        },
+        {
+          "id": "stellar",
+          "canonical": "Stellar",
+          "aliases": [],
+          "popularity": 2176
+        },
+        {
+          "id": "polkadot",
+          "canonical": "Polkadot",
+          "aliases": [],
+          "popularity": 1754
+        },
+        {
+          "id": "chainlink",
+          "canonical": "Chainlink",
+          "aliases": [],
+          "popularity": 1854
+        },
+        {
+          "id": "avalanche",
+          "canonical": "Avalanche",
+          "aliases": [],
+          "popularity": 3332
         }
       ]
     },
@@ -1741,7 +3905,9 @@
         {
           "id": "koala",
           "canonical": "Koala",
-          "aliases": [],
+          "aliases": [
+            "Koala bear"
+          ],
           "popularity": 83800
         },
         {
@@ -1777,7 +3943,10 @@
         {
           "id": "tasmanian-devil",
           "canonical": "Tasmanian devil",
-          "aliases": [],
+          "aliases": [
+            "Taz",
+            "tassie devil"
+          ],
           "popularity": 92434
         },
         {
@@ -1890,7 +4059,9 @@
         {
           "id": "thorny-devil",
           "canonical": "Thorny devil",
-          "aliases": [],
+          "aliases": [
+            "Thorny dragon"
+          ],
           "popularity": 14058
         },
         {
@@ -1898,7 +4069,8 @@
           "canonical": "Saltwater crocodile",
           "aliases": [
             "crocodile",
-            "croc"
+            "croc",
+            "Estuarine crocodile"
           ],
           "popularity": 104922
         },
@@ -2003,6 +4175,1127 @@
             "lorikeet"
           ],
           "popularity": 18930
+        },
+        {
+          "id": "red-kangaroo",
+          "canonical": "Red kangaroo",
+          "aliases": [],
+          "popularity": 22421
+        },
+        {
+          "id": "eastern-grey-kangaroo",
+          "canonical": "Eastern grey kangaroo",
+          "aliases": [
+            "grey kangaroo"
+          ],
+          "popularity": 12227
+        },
+        {
+          "id": "wallaroo",
+          "canonical": "Wallaroo",
+          "aliases": [],
+          "popularity": 10768
+        },
+        {
+          "id": "pademelon",
+          "canonical": "Pademelon",
+          "aliases": [],
+          "popularity": 12602
+        },
+        {
+          "id": "potoroo",
+          "canonical": "Potoroo",
+          "aliases": [],
+          "popularity": 4849
+        },
+        {
+          "id": "bettong",
+          "canonical": "Bettong",
+          "aliases": [],
+          "popularity": 3263
+        },
+        {
+          "id": "rock-wallaby",
+          "canonical": "Rock-wallaby",
+          "aliases": [],
+          "popularity": 1955
+        },
+        {
+          "id": "kowari",
+          "canonical": "Kowari",
+          "aliases": [],
+          "popularity": 1387
+        },
+        {
+          "id": "antechinus",
+          "canonical": "Antechinus",
+          "aliases": [],
+          "popularity": 8469
+        },
+        {
+          "id": "dunnart",
+          "canonical": "Dunnart",
+          "aliases": [],
+          "popularity": 1946
+        },
+        {
+          "id": "marsupial-mole",
+          "canonical": "Marsupial mole",
+          "aliases": [],
+          "popularity": 5304
+        },
+        {
+          "id": "ringtail-possum",
+          "canonical": "Ringtail possum",
+          "aliases": [],
+          "popularity": 1338
+        },
+        {
+          "id": "brushtail-possum",
+          "canonical": "Brushtail possum",
+          "aliases": [
+            "common brushtail possum"
+          ],
+          "popularity": 17851
+        },
+        {
+          "id": "honey-possum",
+          "canonical": "Honey possum",
+          "aliases": [],
+          "popularity": 4196
+        },
+        {
+          "id": "pygmy-possum",
+          "canonical": "Pygmy possum",
+          "aliases": [],
+          "popularity": 2508
+        },
+        {
+          "id": "greater-glider",
+          "canonical": "Greater glider",
+          "aliases": [],
+          "popularity": 4733
+        },
+        {
+          "id": "feathertail-glider",
+          "canonical": "Feathertail glider",
+          "aliases": [],
+          "popularity": 2395
+        },
+        {
+          "id": "cuscus",
+          "canonical": "Cuscus",
+          "aliases": [],
+          "popularity": 4763
+        },
+        {
+          "id": "spotted-tail-quoll",
+          "canonical": "Spotted-tail quoll",
+          "aliases": [],
+          "popularity": 6938
+        },
+        {
+          "id": "hairy-nosed-wombat",
+          "canonical": "Hairy-nosed wombat",
+          "aliases": [],
+          "popularity": 927
+        },
+        {
+          "id": "rabbit-eared-bandicoot",
+          "canonical": "Rabbit-eared bandicoot",
+          "aliases": []
+        },
+        {
+          "id": "short-beaked-echidna",
+          "canonical": "Short-beaked echidna",
+          "aliases": [],
+          "popularity": 15748
+        },
+        {
+          "id": "australian-sea-lion",
+          "canonical": "Australian sea lion",
+          "aliases": [],
+          "popularity": 4322
+        },
+        {
+          "id": "australian-fur-seal",
+          "canonical": "Australian fur seal",
+          "aliases": []
+        },
+        {
+          "id": "humpback-whale",
+          "canonical": "Humpback whale",
+          "aliases": [],
+          "popularity": 79675
+        },
+        {
+          "id": "southern-right-whale",
+          "canonical": "Southern right whale",
+          "aliases": [],
+          "popularity": 14977
+        },
+        {
+          "id": "bottlenose-dolphin",
+          "canonical": "Bottlenose dolphin",
+          "aliases": [],
+          "popularity": 23459
+        },
+        {
+          "id": "irrawaddy-dolphin",
+          "canonical": "Irrawaddy dolphin",
+          "aliases": [],
+          "popularity": 9725
+        },
+        {
+          "id": "australian-snubfin-dolphin",
+          "canonical": "Australian snubfin dolphin",
+          "aliases": [],
+          "popularity": 1483
+        },
+        {
+          "id": "flatback-turtle",
+          "canonical": "Flatback turtle",
+          "aliases": [],
+          "popularity": 3779
+        },
+        {
+          "id": "green-sea-turtle",
+          "canonical": "Green sea turtle",
+          "aliases": [],
+          "popularity": 30335
+        },
+        {
+          "id": "loggerhead-sea-turtle",
+          "canonical": "Loggerhead sea turtle",
+          "aliases": [],
+          "popularity": 17174
+        },
+        {
+          "id": "leatherback-sea-turtle",
+          "canonical": "Leatherback sea turtle",
+          "aliases": [],
+          "popularity": 26232
+        },
+        {
+          "id": "freshwater-crocodile",
+          "canonical": "Freshwater crocodile",
+          "aliases": [],
+          "popularity": 9602
+        },
+        {
+          "id": "perentie",
+          "canonical": "Perentie",
+          "aliases": [],
+          "popularity": 9919
+        },
+        {
+          "id": "lace-monitor",
+          "canonical": "Lace monitor",
+          "aliases": [],
+          "popularity": 9656
+        },
+        {
+          "id": "sand-goanna",
+          "canonical": "Sand goanna",
+          "aliases": [],
+          "popularity": 3443
+        },
+        {
+          "id": "blue-tongued-skink",
+          "canonical": "Blue-tongued skink",
+          "aliases": [],
+          "popularity": 20050
+        },
+        {
+          "id": "shingleback-lizard",
+          "canonical": "Shingleback lizard",
+          "aliases": [],
+          "popularity": 10334
+        },
+        {
+          "id": "eastern-water-dragon",
+          "canonical": "Eastern water dragon",
+          "aliases": [],
+          "popularity": 9308
+        },
+        {
+          "id": "jacky-dragon",
+          "canonical": "Jacky dragon",
+          "aliases": [],
+          "popularity": 1657
+        },
+        {
+          "id": "gecko",
+          "canonical": "Gecko",
+          "aliases": [],
+          "popularity": 37611
+        },
+        {
+          "id": "knob-tailed-gecko",
+          "canonical": "Knob-tailed gecko",
+          "aliases": [],
+          "popularity": 1063
+        },
+        {
+          "id": "leaf-tailed-gecko",
+          "canonical": "Leaf-tailed gecko",
+          "aliases": []
+        },
+        {
+          "id": "coastal-taipan",
+          "canonical": "Coastal taipan",
+          "aliases": [],
+          "popularity": 15443
+        },
+        {
+          "id": "eastern-brown-snake",
+          "canonical": "Eastern brown snake",
+          "aliases": [
+            "brown snake"
+          ],
+          "popularity": 42848
+        },
+        {
+          "id": "tiger-snake",
+          "canonical": "Tiger snake",
+          "aliases": [],
+          "popularity": 24588
+        },
+        {
+          "id": "death-adder",
+          "canonical": "Death adder",
+          "aliases": []
+        },
+        {
+          "id": "red-bellied-black-snake",
+          "canonical": "Red-bellied black snake",
+          "aliases": [],
+          "popularity": 19664
+        },
+        {
+          "id": "mulga-snake",
+          "canonical": "Mulga snake",
+          "aliases": [
+            "king brown"
+          ],
+          "popularity": 11987
+        },
+        {
+          "id": "copperhead",
+          "canonical": "Copperhead",
+          "aliases": [],
+          "popularity": 1290
+        },
+        {
+          "id": "carpet-python",
+          "canonical": "Carpet python",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "diamond-python",
+          "canonical": "Diamond python",
+          "aliases": [],
+          "popularity": 1210
+        },
+        {
+          "id": "olive-python",
+          "canonical": "Olive python",
+          "aliases": [],
+          "popularity": 2202
+        },
+        {
+          "id": "children-s-python",
+          "canonical": "Children's python",
+          "aliases": [],
+          "popularity": 3254
+        },
+        {
+          "id": "woma-python",
+          "canonical": "Woma python",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "black-headed-python",
+          "canonical": "Black-headed python",
+          "aliases": [],
+          "popularity": 3667
+        },
+        {
+          "id": "amethystine-python",
+          "canonical": "Amethystine python",
+          "aliases": [
+            "scrub python"
+          ],
+          "popularity": 3151
+        },
+        {
+          "id": "sea-snake",
+          "canonical": "Sea snake",
+          "aliases": [],
+          "popularity": 14872
+        },
+        {
+          "id": "green-tree-frog",
+          "canonical": "Green tree frog",
+          "aliases": [
+            "white's tree frog"
+          ],
+          "popularity": 7844
+        },
+        {
+          "id": "corroboree-frog",
+          "canonical": "Corroboree frog",
+          "aliases": []
+        },
+        {
+          "id": "gastric-brooding-frog",
+          "canonical": "Gastric-brooding frog",
+          "aliases": [
+            "Platypus frog"
+          ],
+          "popularity": 2932
+        },
+        {
+          "id": "turtle-frog",
+          "canonical": "Turtle frog",
+          "aliases": [],
+          "popularity": 1917
+        },
+        {
+          "id": "desert-rain-frog",
+          "canonical": "Desert rain frog",
+          "aliases": [],
+          "popularity": 7010
+        },
+        {
+          "id": "lungfish",
+          "canonical": "Lungfish",
+          "aliases": [
+            "australian lungfish"
+          ],
+          "popularity": 5793
+        },
+        {
+          "id": "barramundi",
+          "canonical": "Barramundi",
+          "aliases": [],
+          "popularity": 38842
+        },
+        {
+          "id": "murray-cod",
+          "canonical": "Murray cod",
+          "aliases": [],
+          "popularity": 6170
+        },
+        {
+          "id": "saratoga",
+          "canonical": "Saratoga",
+          "aliases": [],
+          "popularity": 1169
+        },
+        {
+          "id": "leafy-seadragon",
+          "canonical": "Leafy seadragon",
+          "aliases": [],
+          "popularity": 13704
+        },
+        {
+          "id": "weedy-seadragon",
+          "canonical": "Weedy seadragon",
+          "aliases": [],
+          "popularity": 5859
+        },
+        {
+          "id": "clownfish",
+          "canonical": "Clownfish",
+          "aliases": [],
+          "popularity": 35269
+        },
+        {
+          "id": "stonefish",
+          "canonical": "Stonefish",
+          "aliases": [],
+          "popularity": 14937
+        },
+        {
+          "id": "lionfish",
+          "canonical": "Lionfish",
+          "aliases": [],
+          "popularity": 62518
+        },
+        {
+          "id": "wobbegong",
+          "canonical": "Wobbegong",
+          "aliases": [],
+          "popularity": 12212
+        },
+        {
+          "id": "port-jackson-shark",
+          "canonical": "Port Jackson shark",
+          "aliases": [],
+          "popularity": 5724
+        },
+        {
+          "id": "grey-nurse-shark",
+          "canonical": "Grey nurse shark",
+          "aliases": [],
+          "popularity": 15365
+        },
+        {
+          "id": "tiger-shark",
+          "canonical": "Tiger shark",
+          "aliases": [],
+          "popularity": 45704
+        },
+        {
+          "id": "bull-shark",
+          "canonical": "Bull shark",
+          "aliases": [],
+          "popularity": 49129
+        },
+        {
+          "id": "whale-shark",
+          "canonical": "Whale shark",
+          "aliases": [],
+          "popularity": 94691
+        },
+        {
+          "id": "manta-ray",
+          "canonical": "Manta ray",
+          "aliases": [],
+          "popularity": 39627
+        },
+        {
+          "id": "stingray",
+          "canonical": "Stingray",
+          "aliases": [],
+          "popularity": 40136
+        },
+        {
+          "id": "irukandji-jellyfish",
+          "canonical": "Irukandji jellyfish",
+          "aliases": [],
+          "popularity": 23439
+        },
+        {
+          "id": "crown-of-thorns-starfish",
+          "canonical": "Crown-of-thorns starfish",
+          "aliases": [],
+          "popularity": 18466
+        },
+        {
+          "id": "giant-clam",
+          "canonical": "Giant clam",
+          "aliases": [],
+          "popularity": 14903
+        },
+        {
+          "id": "cone-snail",
+          "canonical": "Cone snail",
+          "aliases": [],
+          "popularity": 42541
+        },
+        {
+          "id": "nautilus",
+          "canonical": "Nautilus",
+          "aliases": [],
+          "popularity": 52196
+        },
+        {
+          "id": "giant-cuttlefish",
+          "canonical": "Giant cuttlefish",
+          "aliases": [],
+          "popularity": 3153
+        },
+        {
+          "id": "sydney-funnel-web-spider",
+          "canonical": "Sydney funnel-web spider",
+          "aliases": [],
+          "popularity": 23105
+        },
+        {
+          "id": "mouse-spider",
+          "canonical": "Mouse spider",
+          "aliases": [],
+          "popularity": 4322
+        },
+        {
+          "id": "golden-orb-weaver",
+          "canonical": "Golden orb-weaver",
+          "aliases": [],
+          "popularity": 726
+        },
+        {
+          "id": "peacock-spider",
+          "canonical": "Peacock spider",
+          "aliases": [],
+          "popularity": 3821
+        },
+        {
+          "id": "trapdoor-spider",
+          "canonical": "Trapdoor spider",
+          "aliases": [],
+          "popularity": 6211
+        },
+        {
+          "id": "white-tailed-spider",
+          "canonical": "White-tailed spider",
+          "aliases": [],
+          "popularity": 15108
+        },
+        {
+          "id": "wolf-spider",
+          "canonical": "Wolf spider",
+          "aliases": [],
+          "popularity": 66695
+        },
+        {
+          "id": "bull-ant",
+          "canonical": "Bull ant",
+          "aliases": [],
+          "popularity": 5576
+        },
+        {
+          "id": "jack-jumper-ant",
+          "canonical": "Jack jumper ant",
+          "aliases": [],
+          "popularity": 7391
+        },
+        {
+          "id": "green-ant",
+          "canonical": "Green ant",
+          "aliases": [],
+          "popularity": 8234
+        },
+        {
+          "id": "honeypot-ant",
+          "canonical": "Honeypot ant",
+          "aliases": [],
+          "popularity": 12384
+        },
+        {
+          "id": "christmas-beetle",
+          "canonical": "Christmas beetle",
+          "aliases": [],
+          "popularity": 8460
+        },
+        {
+          "id": "huntsman",
+          "canonical": "Huntsman",
+          "aliases": []
+        },
+        {
+          "id": "giant-burrowing-cockroach",
+          "canonical": "Giant burrowing cockroach",
+          "aliases": [],
+          "popularity": 3277
+        },
+        {
+          "id": "lord-howe-island-stick-insect",
+          "canonical": "Lord Howe Island stick insect",
+          "aliases": [],
+          "popularity": 7351
+        },
+        {
+          "id": "witchetty-grub",
+          "canonical": "Witchetty grub",
+          "aliases": [],
+          "popularity": 8129
+        },
+        {
+          "id": "bogong-moth",
+          "canonical": "Bogong moth",
+          "aliases": [],
+          "popularity": 49052
+        },
+        {
+          "id": "cicada",
+          "canonical": "Cicada",
+          "aliases": [],
+          "popularity": 55575
+        },
+        {
+          "id": "ulysses-butterfly",
+          "canonical": "Ulysses butterfly",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "cairns-birdwing",
+          "canonical": "Cairns birdwing",
+          "aliases": [],
+          "popularity": 750
+        },
+        {
+          "id": "emu-wren",
+          "canonical": "Emu-wren",
+          "aliases": [],
+          "popularity": 454
+        },
+        {
+          "id": "superb-fairywren",
+          "canonical": "Superb fairywren",
+          "aliases": [],
+          "popularity": 10226
+        },
+        {
+          "id": "splendid-fairywren",
+          "canonical": "Splendid fairywren",
+          "aliases": [],
+          "popularity": 4348
+        },
+        {
+          "id": "laughing-kookaburra",
+          "canonical": "Laughing kookaburra",
+          "aliases": [],
+          "popularity": 14667
+        },
+        {
+          "id": "blue-winged-kookaburra",
+          "canonical": "Blue-winged kookaburra",
+          "aliases": [],
+          "popularity": 4780
+        },
+        {
+          "id": "sulphur-crested-cockatoo",
+          "canonical": "Sulphur-crested cockatoo",
+          "aliases": [],
+          "popularity": 14355
+        },
+        {
+          "id": "pink-cockatoo",
+          "canonical": "Pink cockatoo",
+          "aliases": [
+            "major mitchell"
+          ],
+          "popularity": 7829
+        },
+        {
+          "id": "gang-gang-cockatoo",
+          "canonical": "Gang-gang cockatoo",
+          "aliases": [],
+          "popularity": 5565
+        },
+        {
+          "id": "red-tailed-black-cockatoo",
+          "canonical": "Red-tailed black cockatoo",
+          "aliases": [],
+          "popularity": 8561
+        },
+        {
+          "id": "palm-cockatoo",
+          "canonical": "Palm cockatoo",
+          "aliases": [],
+          "popularity": 6699
+        },
+        {
+          "id": "corella",
+          "canonical": "Corella",
+          "aliases": []
+        },
+        {
+          "id": "cockatiel",
+          "canonical": "Cockatiel",
+          "aliases": [],
+          "popularity": 32617
+        },
+        {
+          "id": "rosella",
+          "canonical": "Rosella",
+          "aliases": [],
+          "popularity": 5447
+        },
+        {
+          "id": "crimson-rosella",
+          "canonical": "Crimson rosella",
+          "aliases": [],
+          "popularity": 5761
+        },
+        {
+          "id": "eastern-rosella",
+          "canonical": "Eastern rosella",
+          "aliases": [],
+          "popularity": 6251
+        },
+        {
+          "id": "king-parrot",
+          "canonical": "King parrot",
+          "aliases": [
+            "australian king parrot"
+          ],
+          "popularity": 9471
+        },
+        {
+          "id": "eclectus-parrot",
+          "canonical": "Eclectus parrot",
+          "aliases": [],
+          "popularity": 8386
+        },
+        {
+          "id": "night-parrot",
+          "canonical": "Night parrot",
+          "aliases": [],
+          "popularity": 3114
+        },
+        {
+          "id": "ground-parrot",
+          "canonical": "Ground parrot",
+          "aliases": [],
+          "popularity": 1092
+        },
+        {
+          "id": "gouldian-finch",
+          "canonical": "Gouldian finch",
+          "aliases": [],
+          "popularity": 7356
+        },
+        {
+          "id": "zebra-finch",
+          "canonical": "Zebra finch",
+          "aliases": [],
+          "popularity": 7817
+        },
+        {
+          "id": "magpie",
+          "canonical": "Magpie",
+          "aliases": [
+            "australian magpie"
+          ],
+          "popularity": 26804
+        },
+        {
+          "id": "magpie-lark",
+          "canonical": "Magpie-lark",
+          "aliases": [],
+          "popularity": 7380
+        },
+        {
+          "id": "butcherbird",
+          "canonical": "Butcherbird",
+          "aliases": [],
+          "popularity": 21174
+        },
+        {
+          "id": "currawong",
+          "canonical": "Currawong",
+          "aliases": [],
+          "popularity": 10725
+        },
+        {
+          "id": "willie-wagtail",
+          "canonical": "Willie wagtail",
+          "aliases": [],
+          "popularity": 8882
+        },
+        {
+          "id": "noisy-miner",
+          "canonical": "Noisy miner",
+          "aliases": [],
+          "popularity": 11514
+        },
+        {
+          "id": "bell-miner",
+          "canonical": "Bell miner",
+          "aliases": [],
+          "popularity": 1394
+        },
+        {
+          "id": "wattlebird",
+          "canonical": "Wattlebird",
+          "aliases": [],
+          "popularity": 2005
+        },
+        {
+          "id": "honeyeater",
+          "canonical": "Honeyeater",
+          "aliases": [],
+          "popularity": 4696
+        },
+        {
+          "id": "satin-bowerbird",
+          "canonical": "Satin bowerbird",
+          "aliases": [],
+          "popularity": 5399
+        },
+        {
+          "id": "great-bowerbird",
+          "canonical": "Great bowerbird",
+          "aliases": [],
+          "popularity": 949
+        },
+        {
+          "id": "riflebird",
+          "canonical": "Riflebird",
+          "aliases": [],
+          "popularity": 713
+        },
+        {
+          "id": "superb-lyrebird",
+          "canonical": "Superb lyrebird",
+          "aliases": [],
+          "popularity": 5187
+        },
+        {
+          "id": "brolga",
+          "canonical": "Brolga",
+          "aliases": [],
+          "popularity": 5222
+        },
+        {
+          "id": "jabiru",
+          "canonical": "Jabiru",
+          "aliases": [],
+          "popularity": 5887
+        },
+        {
+          "id": "australian-pelican",
+          "canonical": "Australian pelican",
+          "aliases": [],
+          "popularity": 6320
+        },
+        {
+          "id": "little-penguin",
+          "canonical": "Little penguin",
+          "aliases": [
+            "fairy penguin"
+          ],
+          "popularity": 25128
+        },
+        {
+          "id": "malleefowl",
+          "canonical": "Malleefowl",
+          "aliases": [],
+          "popularity": 5209
+        },
+        {
+          "id": "brush-turkey",
+          "canonical": "Brush turkey",
+          "aliases": [
+            "australian brushturkey"
+          ],
+          "popularity": 15089
+        },
+        {
+          "id": "bush-stone-curlew",
+          "canonical": "Bush stone-curlew",
+          "aliases": [],
+          "popularity": 8011
+        },
+        {
+          "id": "tawny-frogmouth",
+          "canonical": "Tawny frogmouth",
+          "aliases": [],
+          "popularity": 24347
+        },
+        {
+          "id": "powerful-owl",
+          "canonical": "Powerful owl",
+          "aliases": [],
+          "popularity": 6226
+        },
+        {
+          "id": "wedge-tailed-eagle",
+          "canonical": "Wedge-tailed eagle",
+          "aliases": [],
+          "popularity": 27273
+        },
+        {
+          "id": "white-bellied-sea-eagle",
+          "canonical": "White-bellied sea eagle",
+          "aliases": [],
+          "popularity": 7673
+        },
+        {
+          "id": "black-kite",
+          "canonical": "Black kite",
+          "aliases": [],
+          "popularity": 18005
+        },
+        {
+          "id": "whistling-kite",
+          "canonical": "Whistling kite",
+          "aliases": [],
+          "popularity": 2595
+        },
+        {
+          "id": "nankeen-kestrel",
+          "canonical": "Nankeen kestrel",
+          "aliases": [],
+          "popularity": 2618
+        },
+        {
+          "id": "ibis",
+          "canonical": "Ibis",
+          "aliases": [
+            "australian white ibis",
+            "bin chicken"
+          ],
+          "popularity": 15369
+        },
+        {
+          "id": "spoonbill",
+          "canonical": "Spoonbill",
+          "aliases": [],
+          "popularity": 10404
+        },
+        {
+          "id": "swamphen",
+          "canonical": "Swamphen",
+          "aliases": [],
+          "popularity": 4214
+        },
+        {
+          "id": "cape-barren-goose",
+          "canonical": "Cape Barren goose",
+          "aliases": [],
+          "popularity": 4862
+        },
+        {
+          "id": "pink-eared-duck",
+          "canonical": "Pink-eared duck",
+          "aliases": [],
+          "popularity": 1078
+        },
+        {
+          "id": "musk-duck",
+          "canonical": "Musk duck",
+          "aliases": [],
+          "popularity": 4945
+        },
+        {
+          "id": "plains-wanderer",
+          "canonical": "Plains-wanderer",
+          "aliases": [],
+          "popularity": 1147
+        },
+        {
+          "id": "dwarf-cassowary",
+          "canonical": "Dwarf cassowary",
+          "aliases": [],
+          "popularity": 6204
+        },
+        {
+          "id": "spectacled-flying-fox",
+          "canonical": "Spectacled flying fox",
+          "aliases": [],
+          "popularity": 2139
+        },
+        {
+          "id": "ghost-bat",
+          "canonical": "Ghost bat",
+          "aliases": [],
+          "popularity": 4742
+        },
+        {
+          "id": "bent-wing-bat",
+          "canonical": "Bent-wing bat",
+          "aliases": [],
+          "popularity": 405
+        },
+        {
+          "id": "water-rat",
+          "canonical": "Water rat",
+          "aliases": [
+            "rakali"
+          ],
+          "popularity": 10400
+        },
+        {
+          "id": "hopping-mouse",
+          "canonical": "Hopping mouse",
+          "aliases": [],
+          "popularity": 2702
+        },
+        {
+          "id": "stick-nest-rat",
+          "canonical": "Stick-nest rat",
+          "aliases": [],
+          "popularity": 136
+        },
+        {
+          "id": "bramble-cay-melomys",
+          "canonical": "Bramble Cay melomys",
+          "aliases": [],
+          "popularity": 4991
+        },
+        {
+          "id": "red-fox",
+          "canonical": "Red fox",
+          "aliases": [],
+          "popularity": 82343
+        },
+        {
+          "id": "feral-cat",
+          "canonical": "Feral cat",
+          "aliases": [],
+          "popularity": 26464
+        },
+        {
+          "id": "rabbit",
+          "canonical": "Rabbit",
+          "aliases": [],
+          "popularity": 111935
+        },
+        {
+          "id": "camel",
+          "canonical": "Camel",
+          "aliases": [],
+          "popularity": 73352
+        },
+        {
+          "id": "brumby",
+          "canonical": "Brumby",
+          "aliases": [],
+          "popularity": 9117
+        },
+        {
+          "id": "water-buffalo",
+          "canonical": "Water buffalo",
+          "aliases": [],
+          "popularity": 52908
+        },
+        {
+          "id": "banteng",
+          "canonical": "Banteng",
+          "aliases": [],
+          "popularity": 13354
+        },
+        {
+          "id": "dromedary",
+          "canonical": "Dromedary",
+          "aliases": [],
+          "popularity": 39355
+        },
+        {
+          "id": "joey",
+          "canonical": "Joey",
+          "aliases": []
+        },
+        {
+          "id": "roo",
+          "canonical": "Roo",
+          "aliases": [],
+          "popularity": 8223
+        },
+        {
+          "id": "marsupial-lion",
+          "canonical": "Marsupial lion",
+          "aliases": [],
+          "popularity": 17867
+        },
+        {
+          "id": "diprotodon",
+          "canonical": "Diprotodon",
+          "aliases": [],
+          "popularity": 15787
+        },
+        {
+          "id": "megalania",
+          "canonical": "Megalania",
+          "aliases": [],
+          "popularity": 17772
         }
       ]
     },
@@ -2049,7 +5342,8 @@
           "id": "southern-ocean",
           "canonical": "Southern Ocean",
           "aliases": [
-            "Antarctic Ocean"
+            "Antarctic Ocean",
+            "antarctic"
           ],
           "popularity": 41425
         },
@@ -2286,6 +5580,534 @@
           "canonical": "Andaman Sea",
           "aliases": [],
           "popularity": 11261
+        },
+        {
+          "id": "indian",
+          "canonical": "Indian",
+          "aliases": []
+        },
+        {
+          "id": "gulf-of-california",
+          "canonical": "Gulf of California",
+          "aliases": [
+            "sea of cortez"
+          ],
+          "popularity": 22296
+        },
+        {
+          "id": "gulf-of-alaska",
+          "canonical": "Gulf of Alaska",
+          "aliases": [],
+          "popularity": 3643
+        },
+        {
+          "id": "gulf-of-maine",
+          "canonical": "Gulf of Maine",
+          "aliases": [],
+          "popularity": 6126
+        },
+        {
+          "id": "gulf-of-st-lawrence",
+          "canonical": "Gulf of St. Lawrence",
+          "aliases": [],
+          "popularity": 6861
+        },
+        {
+          "id": "hudson-bay",
+          "canonical": "Hudson Bay",
+          "aliases": [],
+          "popularity": 34919
+        },
+        {
+          "id": "baffin-bay",
+          "canonical": "Baffin Bay",
+          "aliases": [],
+          "popularity": 5274
+        },
+        {
+          "id": "beaufort-sea",
+          "canonical": "Beaufort Sea",
+          "aliases": [],
+          "popularity": 6927
+        },
+        {
+          "id": "chukchi-sea",
+          "canonical": "Chukchi Sea",
+          "aliases": [],
+          "popularity": 6071
+        },
+        {
+          "id": "laptev-sea",
+          "canonical": "Laptev Sea",
+          "aliases": [],
+          "popularity": 3463
+        },
+        {
+          "id": "kara-sea",
+          "canonical": "Kara Sea",
+          "aliases": [],
+          "popularity": 7397
+        },
+        {
+          "id": "east-siberian-sea",
+          "canonical": "East Siberian Sea",
+          "aliases": [],
+          "popularity": 1964
+        },
+        {
+          "id": "white-sea",
+          "canonical": "White Sea",
+          "aliases": [],
+          "popularity": 14131
+        },
+        {
+          "id": "greenland-sea",
+          "canonical": "Greenland Sea",
+          "aliases": [],
+          "popularity": 1981
+        },
+        {
+          "id": "pechora-sea",
+          "canonical": "Pechora Sea",
+          "aliases": [],
+          "popularity": 615
+        },
+        {
+          "id": "lincoln-sea",
+          "canonical": "Lincoln Sea",
+          "aliases": [],
+          "popularity": 1277
+        },
+        {
+          "id": "bay-of-biscay",
+          "canonical": "Bay of Biscay",
+          "aliases": [],
+          "popularity": 22465
+        },
+        {
+          "id": "alboran-sea",
+          "canonical": "Alboran Sea",
+          "aliases": [],
+          "popularity": 3844
+        },
+        {
+          "id": "balearic-sea",
+          "canonical": "Balearic Sea",
+          "aliases": [],
+          "popularity": 3395
+        },
+        {
+          "id": "ligurian-sea",
+          "canonical": "Ligurian Sea",
+          "aliases": [],
+          "popularity": 4555
+        },
+        {
+          "id": "sea-of-marmara",
+          "canonical": "Sea of Marmara",
+          "aliases": [],
+          "popularity": 18176
+        },
+        {
+          "id": "sea-of-azov",
+          "canonical": "Sea of Azov",
+          "aliases": [],
+          "popularity": 22699
+        },
+        {
+          "id": "levantine-sea",
+          "canonical": "Levantine Sea",
+          "aliases": [],
+          "popularity": 5485
+        },
+        {
+          "id": "libyan-sea",
+          "canonical": "Libyan Sea",
+          "aliases": [],
+          "popularity": 2063
+        },
+        {
+          "id": "sea-of-crete",
+          "canonical": "Sea of Crete",
+          "aliases": [],
+          "popularity": 1611
+        },
+        {
+          "id": "gulf-of-aden",
+          "canonical": "Gulf of Aden",
+          "aliases": [],
+          "popularity": 13564
+        },
+        {
+          "id": "gulf-of-oman",
+          "canonical": "Gulf of Oman",
+          "aliases": [],
+          "popularity": 8739
+        },
+        {
+          "id": "gulf-of-aqaba",
+          "canonical": "Gulf of Aqaba",
+          "aliases": [],
+          "popularity": 12258
+        },
+        {
+          "id": "gulf-of-suez",
+          "canonical": "Gulf of Suez",
+          "aliases": [],
+          "popularity": 3122
+        },
+        {
+          "id": "gulf-of-thailand",
+          "canonical": "Gulf of Thailand",
+          "aliases": [],
+          "popularity": 8496
+        },
+        {
+          "id": "gulf-of-tonkin",
+          "canonical": "Gulf of Tonkin",
+          "aliases": [],
+          "popularity": 5720
+        },
+        {
+          "id": "gulf-of-carpentaria",
+          "canonical": "Gulf of Carpentaria",
+          "aliases": [],
+          "popularity": 20723
+        },
+        {
+          "id": "gulf-of-guinea",
+          "canonical": "Gulf of Guinea",
+          "aliases": [],
+          "popularity": 12395
+        },
+        {
+          "id": "gulf-of-bothnia",
+          "canonical": "Gulf of Bothnia",
+          "aliases": [],
+          "popularity": 8548
+        },
+        {
+          "id": "gulf-of-finland",
+          "canonical": "Gulf of Finland",
+          "aliases": [],
+          "popularity": 14765
+        },
+        {
+          "id": "gulf-of-riga",
+          "canonical": "Gulf of Riga",
+          "aliases": [],
+          "popularity": 1490
+        },
+        {
+          "id": "bohai-sea",
+          "canonical": "Bohai Sea",
+          "aliases": [],
+          "popularity": 6924
+        },
+        {
+          "id": "seto-inland-sea",
+          "canonical": "Seto Inland Sea",
+          "aliases": [],
+          "popularity": 10080
+        },
+        {
+          "id": "celebes-sea",
+          "canonical": "Celebes Sea",
+          "aliases": [],
+          "popularity": 3195
+        },
+        {
+          "id": "sulu-sea",
+          "canonical": "Sulu Sea",
+          "aliases": [],
+          "popularity": 3383
+        },
+        {
+          "id": "banda-sea",
+          "canonical": "Banda Sea",
+          "aliases": [],
+          "popularity": 2861
+        },
+        {
+          "id": "flores-sea",
+          "canonical": "Flores Sea",
+          "aliases": [],
+          "popularity": 1198
+        },
+        {
+          "id": "timor-sea",
+          "canonical": "Timor Sea",
+          "aliases": [],
+          "popularity": 3035
+        },
+        {
+          "id": "arafura-sea",
+          "canonical": "Arafura Sea",
+          "aliases": [],
+          "popularity": 4288
+        },
+        {
+          "id": "solomon-sea",
+          "canonical": "Solomon Sea",
+          "aliases": [],
+          "popularity": 1254
+        },
+        {
+          "id": "bismarck-sea",
+          "canonical": "Bismarck Sea",
+          "aliases": [],
+          "popularity": 2040
+        },
+        {
+          "id": "halmahera-sea",
+          "canonical": "Halmahera Sea",
+          "aliases": [],
+          "popularity": 389
+        },
+        {
+          "id": "molucca-sea",
+          "canonical": "Molucca Sea",
+          "aliases": [],
+          "popularity": 973
+        },
+        {
+          "id": "savu-sea",
+          "canonical": "Savu Sea",
+          "aliases": [],
+          "popularity": 448
+        },
+        {
+          "id": "bali-sea",
+          "canonical": "Bali Sea",
+          "aliases": [],
+          "popularity": 866
+        },
+        {
+          "id": "ceram-sea",
+          "canonical": "Ceram Sea",
+          "aliases": [],
+          "popularity": 367
+        },
+        {
+          "id": "mindanao-sea",
+          "canonical": "Mindanao Sea",
+          "aliases": []
+        },
+        {
+          "id": "visayan-sea",
+          "canonical": "Visayan Sea",
+          "aliases": [],
+          "popularity": 392
+        },
+        {
+          "id": "sibuyan-sea",
+          "canonical": "Sibuyan Sea",
+          "aliases": [],
+          "popularity": 651
+        },
+        {
+          "id": "camotes-sea",
+          "canonical": "Camotes Sea",
+          "aliases": [],
+          "popularity": 294
+        },
+        {
+          "id": "bohol-sea",
+          "canonical": "Bohol Sea",
+          "aliases": [],
+          "popularity": 608
+        },
+        {
+          "id": "laccadive-sea",
+          "canonical": "Laccadive Sea",
+          "aliases": [],
+          "popularity": 5842
+        },
+        {
+          "id": "scotia-sea",
+          "canonical": "Scotia Sea",
+          "aliases": [],
+          "popularity": 2024
+        },
+        {
+          "id": "bellingshausen-sea",
+          "canonical": "Bellingshausen Sea",
+          "aliases": [],
+          "popularity": 1259
+        },
+        {
+          "id": "amundsen-sea",
+          "canonical": "Amundsen Sea",
+          "aliases": [],
+          "popularity": 991
+        },
+        {
+          "id": "argentine-sea",
+          "canonical": "Argentine Sea",
+          "aliases": [],
+          "popularity": 1224
+        },
+        {
+          "id": "sea-of-the-hebrides",
+          "canonical": "Sea of the Hebrides",
+          "aliases": [],
+          "popularity": 1095
+        },
+        {
+          "id": "wadden-sea",
+          "canonical": "Wadden Sea",
+          "aliases": [],
+          "popularity": 10314
+        },
+        {
+          "id": "kattegat",
+          "canonical": "Kattegat",
+          "aliases": [],
+          "popularity": 16359
+        },
+        {
+          "id": "skagerrak",
+          "canonical": "Skagerrak",
+          "aliases": [],
+          "popularity": 7606
+        },
+        {
+          "id": "bothnian-sea",
+          "canonical": "Bothnian Sea",
+          "aliases": [],
+          "popularity": 1072
+        },
+        {
+          "id": "archipelago-sea",
+          "canonical": "Archipelago Sea",
+          "aliases": [],
+          "popularity": 3638
+        },
+        {
+          "id": "sea-of-aland",
+          "canonical": "Sea of Åland",
+          "aliases": [],
+          "popularity": 566
+        },
+        {
+          "id": "great-australian-bight",
+          "canonical": "Great Australian Bight",
+          "aliases": [],
+          "popularity": 8434
+        },
+        {
+          "id": "salish-sea",
+          "canonical": "Salish Sea",
+          "aliases": [],
+          "popularity": 14452
+        },
+        {
+          "id": "chesapeake-bay",
+          "canonical": "Chesapeake Bay",
+          "aliases": [],
+          "popularity": 34453
+        },
+        {
+          "id": "cape-cod-bay",
+          "canonical": "Cape Cod Bay",
+          "aliases": [],
+          "popularity": 1856
+        },
+        {
+          "id": "massachusetts-bay",
+          "canonical": "Massachusetts Bay",
+          "aliases": [],
+          "popularity": 2359
+        },
+        {
+          "id": "monterey-bay",
+          "canonical": "Monterey Bay",
+          "aliases": [],
+          "popularity": 10530
+        },
+        {
+          "id": "san-francisco-bay",
+          "canonical": "San Francisco Bay",
+          "aliases": [],
+          "popularity": 15566
+        },
+        {
+          "id": "mar-menor",
+          "canonical": "Mar Menor",
+          "aliases": [],
+          "popularity": 3812
+        },
+        {
+          "id": "thracian-sea",
+          "canonical": "Thracian Sea",
+          "aliases": [],
+          "popularity": 837
+        },
+        {
+          "id": "myrtoan-sea",
+          "canonical": "Myrtoan Sea",
+          "aliases": [],
+          "popularity": 687
+        },
+        {
+          "id": "icarian-sea",
+          "canonical": "Icarian Sea",
+          "aliases": [],
+          "popularity": 2058
+        },
+        {
+          "id": "sea-of-sardinia",
+          "canonical": "Sea of Sardinia",
+          "aliases": [],
+          "popularity": 629
+        },
+        {
+          "id": "sea-of-sicily",
+          "canonical": "Sea of Sicily",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "cantabrian-sea",
+          "canonical": "Cantabrian Sea",
+          "aliases": [],
+          "popularity": 4491
+        },
+        {
+          "id": "bay-of-fundy",
+          "canonical": "Bay of Fundy",
+          "aliases": [],
+          "popularity": 19255
+        },
+        {
+          "id": "world-ocean",
+          "canonical": "World Ocean",
+          "aliases": [],
+          "popularity": 77032
+        },
+        {
+          "id": "panthalassa",
+          "canonical": "Panthalassa",
+          "aliases": [],
+          "popularity": 9876
+        },
+        {
+          "id": "tethys-ocean",
+          "canonical": "Tethys Ocean",
+          "aliases": [],
+          "popularity": 19790
+        },
+        {
+          "id": "iapetus-ocean",
+          "canonical": "Iapetus Ocean",
+          "aliases": [],
+          "popularity": 4290
+        },
+        {
+          "id": "western-interior-seaway",
+          "canonical": "Western Interior Seaway",
+          "aliases": [],
+          "popularity": 16778
         }
       ]
     },
@@ -2307,9 +6129,7 @@
         {
           "id": "philippines",
           "canonical": "Philippines",
-          "aliases": [
-            "the Philippines"
-          ],
+          "aliases": [],
           "popularity": 456679
         },
         {
@@ -2336,7 +6156,8 @@
           "aliases": [
             "UK",
             "Great Britain",
-            "Britain"
+            "Britain",
+            "England"
           ],
           "popularity": 897148
         },
@@ -2357,7 +6178,9 @@
         {
           "id": "sri-lanka",
           "canonical": "Sri Lanka",
-          "aliases": [],
+          "aliases": [
+            "Ceylon"
+          ],
           "popularity": 336116
         },
         {
@@ -2387,9 +6210,7 @@
         {
           "id": "bahamas",
           "canonical": "Bahamas",
-          "aliases": [
-            "the Bahamas"
-          ],
+          "aliases": [],
           "popularity": 200649
         },
         {
@@ -2543,7 +6364,10 @@
         {
           "id": "taiwan",
           "canonical": "Taiwan",
-          "aliases": [],
+          "aliases": [
+            "Formosa",
+            "Republic of China"
+          ],
           "popularity": 492402
         },
         {
@@ -2729,7 +6553,8 @@
           "canonical": "Soviet Union",
           "aliases": [
             "USSR",
-            "Russia"
+            "Russia",
+            "Soviet Russia"
           ],
           "popularity": 532398
         },
@@ -2860,9 +6685,7 @@
         {
           "id": "hawaii",
           "canonical": "Hawaii",
-          "aliases": [
-            "Hawai'i"
-          ],
+          "aliases": [],
           "popularity": 354345
         },
         {
@@ -3219,7 +7042,10 @@
         {
           "id": "shooting",
           "canonical": "Shooting",
-          "aliases": [],
+          "aliases": [
+            "Rifle shooting",
+            "Pistol shooting"
+          ],
           "popularity": 9686
         },
         {
@@ -3267,7 +7093,9 @@
         {
           "id": "diving",
           "canonical": "Diving",
-          "aliases": [],
+          "aliases": [
+            "Synchronized diving"
+          ],
           "popularity": 7271
         },
         {
@@ -3280,7 +7108,8 @@
           "id": "artistic-swimming",
           "canonical": "Artistic swimming",
           "aliases": [
-            "synchronized swimming"
+            "synchronized swimming",
+            "synchro"
           ],
           "popularity": 4007
         },
@@ -3296,9 +7125,7 @@
         {
           "id": "weightlifting",
           "canonical": "Weightlifting",
-          "aliases": [
-            "weight lifting"
-          ],
+          "aliases": [],
           "popularity": 15801
         },
         {
@@ -3501,6 +7328,605 @@
           "canonical": "Flag football",
           "aliases": [],
           "popularity": 18821
+        },
+        {
+          "id": "sprinting",
+          "canonical": "Sprinting",
+          "aliases": [],
+          "popularity": 8974
+        },
+        {
+          "id": "hurdles",
+          "canonical": "Hurdles",
+          "aliases": [
+            "hurdling"
+          ],
+          "popularity": 4148
+        },
+        {
+          "id": "long-jump",
+          "canonical": "Long jump",
+          "aliases": [],
+          "popularity": 14289
+        },
+        {
+          "id": "high-jump",
+          "canonical": "High jump",
+          "aliases": [],
+          "popularity": 11337
+        },
+        {
+          "id": "triple-jump",
+          "canonical": "Triple jump",
+          "aliases": [],
+          "popularity": 8350
+        },
+        {
+          "id": "pole-vault",
+          "canonical": "Pole vault",
+          "aliases": [],
+          "popularity": 11403
+        },
+        {
+          "id": "shot-put",
+          "canonical": "Shot put",
+          "aliases": [],
+          "popularity": 17120
+        },
+        {
+          "id": "discus-throw",
+          "canonical": "Discus throw",
+          "aliases": [
+            "discus"
+          ],
+          "popularity": 10121
+        },
+        {
+          "id": "javelin-throw",
+          "canonical": "Javelin throw",
+          "aliases": [
+            "javelin"
+          ],
+          "popularity": 12142
+        },
+        {
+          "id": "hammer-throw",
+          "canonical": "Hammer throw",
+          "aliases": [],
+          "popularity": 9494
+        },
+        {
+          "id": "heptathlon",
+          "canonical": "Heptathlon",
+          "aliases": [],
+          "popularity": 20244
+        },
+        {
+          "id": "race-walking",
+          "canonical": "Race walking",
+          "aliases": [],
+          "popularity": 7470
+        },
+        {
+          "id": "relay-race",
+          "canonical": "Relay race",
+          "aliases": [
+            "relay"
+          ],
+          "popularity": 4980
+        },
+        {
+          "id": "steeplechase",
+          "canonical": "Steeplechase",
+          "aliases": [],
+          "popularity": 9867
+        },
+        {
+          "id": "100-metres",
+          "canonical": "100 metres",
+          "aliases": [
+            "100m"
+          ],
+          "popularity": 38874
+        },
+        {
+          "id": "artistic-gymnastics",
+          "canonical": "Artistic gymnastics",
+          "aliases": [],
+          "popularity": 13820
+        },
+        {
+          "id": "rhythmic-gymnastics",
+          "canonical": "Rhythmic gymnastics",
+          "aliases": [],
+          "popularity": 9998
+        },
+        {
+          "id": "trampolining",
+          "canonical": "Trampolining",
+          "aliases": [
+            "trampoline"
+          ],
+          "popularity": 2718
+        },
+        {
+          "id": "pommel-horse",
+          "canonical": "Pommel horse",
+          "aliases": [],
+          "popularity": 5381
+        },
+        {
+          "id": "balance-beam",
+          "canonical": "Balance beam",
+          "aliases": [],
+          "popularity": 2608
+        },
+        {
+          "id": "uneven-bars",
+          "canonical": "Uneven bars",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "floor-exercise",
+          "canonical": "Floor exercise",
+          "aliases": [
+            "floor"
+          ],
+          "popularity": 2378
+        },
+        {
+          "id": "vault",
+          "canonical": "Vault",
+          "aliases": [],
+          "popularity": 3982
+        },
+        {
+          "id": "rings",
+          "canonical": "Rings",
+          "aliases": [],
+          "popularity": 2377
+        },
+        {
+          "id": "parallel-bars",
+          "canonical": "Parallel bars",
+          "aliases": [],
+          "popularity": 2272
+        },
+        {
+          "id": "horizontal-bar",
+          "canonical": "Horizontal bar",
+          "aliases": [
+            "high bar"
+          ],
+          "popularity": 3347
+        },
+        {
+          "id": "open-water-swimming",
+          "canonical": "Open water swimming",
+          "aliases": [
+            "marathon swimming"
+          ],
+          "popularity": 2659
+        },
+        {
+          "id": "freestyle-swimming",
+          "canonical": "Freestyle swimming",
+          "aliases": [
+            "freestyle"
+          ],
+          "popularity": 5756
+        },
+        {
+          "id": "backstroke",
+          "canonical": "Backstroke",
+          "aliases": [],
+          "popularity": 2504
+        },
+        {
+          "id": "breaststroke",
+          "canonical": "Breaststroke",
+          "aliases": [],
+          "popularity": 6412
+        },
+        {
+          "id": "butterfly-stroke",
+          "canonical": "Butterfly stroke",
+          "aliases": [
+            "butterfly"
+          ],
+          "popularity": 5374
+        },
+        {
+          "id": "medley-swimming",
+          "canonical": "Medley swimming",
+          "aliases": [
+            "medley"
+          ],
+          "popularity": 3241
+        },
+        {
+          "id": "platform-diving",
+          "canonical": "Platform diving",
+          "aliases": [],
+          "popularity": 1108
+        },
+        {
+          "id": "springboard-diving",
+          "canonical": "Springboard diving",
+          "aliases": [
+            "springboard"
+          ]
+        },
+        {
+          "id": "high-diving",
+          "canonical": "High diving",
+          "aliases": [],
+          "popularity": 5954
+        },
+        {
+          "id": "track-cycling",
+          "canonical": "Track cycling",
+          "aliases": [],
+          "popularity": 5451
+        },
+        {
+          "id": "road-cycling",
+          "canonical": "Road cycling",
+          "aliases": [
+            "road bicycle racing"
+          ],
+          "popularity": 4592
+        },
+        {
+          "id": "keirin",
+          "canonical": "Keirin",
+          "aliases": [],
+          "popularity": 5432
+        },
+        {
+          "id": "bmx-racing",
+          "canonical": "BMX racing",
+          "aliases": [],
+          "popularity": 1949
+        },
+        {
+          "id": "bmx-freestyle",
+          "canonical": "BMX freestyle",
+          "aliases": [],
+          "popularity": 2111
+        },
+        {
+          "id": "canoe-slalom",
+          "canonical": "Canoe slalom",
+          "aliases": [
+            "Kayak cross"
+          ],
+          "popularity": 1734
+        },
+        {
+          "id": "canoe-sprint",
+          "canonical": "Canoe sprint",
+          "aliases": [],
+          "popularity": 1344
+        },
+        {
+          "id": "windsurfing",
+          "canonical": "Windsurfing",
+          "aliases": [],
+          "popularity": 5152
+        },
+        {
+          "id": "kitesurfing",
+          "canonical": "Kitesurfing",
+          "aliases": [
+            "kiteboarding"
+          ],
+          "popularity": 7749
+        },
+        {
+          "id": "dressage",
+          "canonical": "Dressage",
+          "aliases": [],
+          "popularity": 14201
+        },
+        {
+          "id": "show-jumping",
+          "canonical": "Show jumping",
+          "aliases": [],
+          "popularity": 8420
+        },
+        {
+          "id": "eventing",
+          "canonical": "Eventing",
+          "aliases": [],
+          "popularity": 4992
+        },
+        {
+          "id": "clay-pigeon-shooting",
+          "canonical": "Clay pigeon shooting",
+          "aliases": [
+            "skeet"
+          ],
+          "popularity": 8443
+        },
+        {
+          "id": "trap-shooting",
+          "canonical": "Trap shooting",
+          "aliases": [],
+          "popularity": 5092
+        },
+        {
+          "id": "air-rifle",
+          "canonical": "Air rifle",
+          "aliases": [],
+          "popularity": 25107
+        },
+        {
+          "id": "3x3-basketball",
+          "canonical": "3x3 basketball",
+          "aliases": [],
+          "popularity": 6335
+        },
+        {
+          "id": "futsal",
+          "canonical": "Futsal",
+          "aliases": [],
+          "popularity": 49779
+        },
+        {
+          "id": "beach-soccer",
+          "canonical": "Beach soccer",
+          "aliases": [],
+          "popularity": 5773
+        },
+        {
+          "id": "ice-dancing",
+          "canonical": "Ice dancing",
+          "aliases": [],
+          "popularity": 4261
+        },
+        {
+          "id": "pairs-skating",
+          "canonical": "Pairs skating",
+          "aliases": [],
+          "popularity": 3589
+        },
+        {
+          "id": "short-track-speed-skating",
+          "canonical": "Short track speed skating",
+          "aliases": [
+            "short track"
+          ],
+          "popularity": 2524
+        },
+        {
+          "id": "nordic-combined",
+          "canonical": "Nordic combined",
+          "aliases": [],
+          "popularity": 2325
+        },
+        {
+          "id": "snowboard-cross",
+          "canonical": "Snowboard cross",
+          "aliases": [],
+          "popularity": 944
+        },
+        {
+          "id": "halfpipe",
+          "canonical": "Halfpipe",
+          "aliases": [],
+          "popularity": 909
+        },
+        {
+          "id": "slopestyle",
+          "canonical": "Slopestyle",
+          "aliases": [],
+          "popularity": 1271
+        },
+        {
+          "id": "big-air",
+          "canonical": "Big air",
+          "aliases": [],
+          "popularity": 980
+        },
+        {
+          "id": "moguls",
+          "canonical": "Moguls",
+          "aliases": [
+            "mogul skiing"
+          ],
+          "popularity": 1959
+        },
+        {
+          "id": "aerials",
+          "canonical": "Aerials",
+          "aliases": [],
+          "popularity": 539
+        },
+        {
+          "id": "ski-cross",
+          "canonical": "Ski cross",
+          "aliases": [],
+          "popularity": 707
+        },
+        {
+          "id": "slalom",
+          "canonical": "Slalom",
+          "aliases": [],
+          "popularity": 5370
+        },
+        {
+          "id": "giant-slalom",
+          "canonical": "Giant slalom",
+          "aliases": [],
+          "popularity": 3197
+        },
+        {
+          "id": "super-g",
+          "canonical": "Super-G",
+          "aliases": [],
+          "popularity": 2869
+        },
+        {
+          "id": "downhill",
+          "canonical": "Downhill",
+          "aliases": [],
+          "popularity": 2680
+        },
+        {
+          "id": "squash",
+          "canonical": "Squash",
+          "aliases": [],
+          "popularity": 32108
+        },
+        {
+          "id": "tug-of-war",
+          "canonical": "Tug of war",
+          "aliases": [],
+          "popularity": 10979
+        },
+        {
+          "id": "polo",
+          "canonical": "Polo",
+          "aliases": [],
+          "popularity": 40172
+        },
+        {
+          "id": "croquet",
+          "canonical": "Croquet",
+          "aliases": [],
+          "popularity": 18342
+        },
+        {
+          "id": "rugby-union",
+          "canonical": "Rugby union",
+          "aliases": [],
+          "popularity": 69347
+        },
+        {
+          "id": "motorboating",
+          "canonical": "Motorboating",
+          "aliases": [
+            "powerboating"
+          ],
+          "popularity": 2494
+        },
+        {
+          "id": "pelota",
+          "canonical": "Pelota",
+          "aliases": [],
+          "popularity": 374
+        },
+        {
+          "id": "jeu-de-paume",
+          "canonical": "Jeu de paume",
+          "aliases": [],
+          "popularity": 6808
+        },
+        {
+          "id": "rackets",
+          "canonical": "Rackets",
+          "aliases": [],
+          "popularity": 3494
+        },
+        {
+          "id": "roque",
+          "canonical": "Roque",
+          "aliases": [],
+          "popularity": 4485
+        },
+        {
+          "id": "korfball",
+          "canonical": "Korfball",
+          "aliases": [],
+          "popularity": 13599
+        },
+        {
+          "id": "hurling",
+          "canonical": "Hurling",
+          "aliases": [],
+          "popularity": 38339
+        },
+        {
+          "id": "gaelic-football",
+          "canonical": "Gaelic football",
+          "aliases": [],
+          "popularity": 38306
+        },
+        {
+          "id": "australian-rules-football",
+          "canonical": "Australian rules football",
+          "aliases": [
+            "aussie rules"
+          ],
+          "popularity": 46982
+        },
+        {
+          "id": "american-football",
+          "canonical": "American football",
+          "aliases": [],
+          "popularity": 176202
+        },
+        {
+          "id": "bandy",
+          "canonical": "Bandy",
+          "aliases": [],
+          "popularity": 30088
+        },
+        {
+          "id": "roller-hockey",
+          "canonical": "Roller hockey",
+          "aliases": [],
+          "popularity": 2953
+        },
+        {
+          "id": "speed-climbing",
+          "canonical": "Speed climbing",
+          "aliases": [],
+          "popularity": 4231
+        },
+        {
+          "id": "bouldering",
+          "canonical": "Bouldering",
+          "aliases": [],
+          "popularity": 13271
+        },
+        {
+          "id": "lead-climbing",
+          "canonical": "Lead climbing",
+          "aliases": [],
+          "popularity": 2410
+        },
+        {
+          "id": "cross-country-running",
+          "canonical": "Cross country running",
+          "aliases": [],
+          "popularity": 17345
+        },
+        {
+          "id": "coastal-rowing",
+          "canonical": "Coastal rowing",
+          "aliases": [],
+          "popularity": 621
+        },
+        {
+          "id": "water-skiing",
+          "canonical": "Water skiing",
+          "aliases": [],
+          "popularity": 3490
+        },
+        {
+          "id": "greco-roman-wrestling",
+          "canonical": "Greco-Roman wrestling",
+          "aliases": [],
+          "popularity": 20819
+        },
+        {
+          "id": "freestyle-wrestling",
+          "canonical": "Freestyle wrestling",
+          "aliases": [],
+          "popularity": 15958
         }
       ]
     }

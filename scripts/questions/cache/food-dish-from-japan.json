@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-japan",
- "fetchedAt": "2026-12-06T10:09:42.829Z",
+ "fetchedAt": "2026-12-06T12:02:33.175Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -262,6 +262,938 @@
    "aliases": [],
    "wiki": "Nikujaga",
    "popularity": 4525
+  },
+  {
+   "name": "Tonkotsu ramen",
+   "aliases": [
+    "tonkotsu"
+   ],
+   "wiki": "Tonkotsu ramen",
+   "popularity": 20648
+  },
+  {
+   "name": "Shoyu ramen",
+   "aliases": [],
+   "wiki": "Shoyu ramen",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Miso ramen",
+   "aliases": [],
+   "wiki": "Miso ramen",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tsukemen",
+   "aliases": [],
+   "wiki": "Tsukemen",
+   "popularity": 6003
+  },
+  {
+   "name": "Champon",
+   "aliases": [],
+   "wiki": "Champon",
+   "popularity": 5266
+  },
+  {
+   "name": "Hiyashi chūka",
+   "aliases": [],
+   "wiki": "Hiyashi chūka",
+   "popularity": 1385
+  },
+  {
+   "name": "Zaru soba",
+   "aliases": [],
+   "wiki": "Soba",
+   "popularity": 19606
+  },
+  {
+   "name": "Tempura udon",
+   "aliases": [],
+   "wiki": "Tempura udon",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kitsune udon",
+   "aliases": [],
+   "wiki": "Udon",
+   "popularity": 26212
+  },
+  {
+   "name": "Nabeyaki udon",
+   "aliases": [],
+   "wiki": "Nabeyaki udon",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Yaki udon",
+   "aliases": [],
+   "wiki": "Udon",
+   "popularity": 26212
+  },
+  {
+   "name": "Nigiri",
+   "aliases": [
+    "nigirizushi"
+   ],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Maki",
+   "aliases": [
+    "makizushi"
+   ],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "California roll",
+   "aliases": [],
+   "wiki": "California roll",
+   "popularity": 20114
+  },
+  {
+   "name": "Spicy tuna roll",
+   "aliases": [],
+   "wiki": "Spicy tuna roll",
+   "popularity": 882
+  },
+  {
+   "name": "Temaki",
+   "aliases": [],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Inari sushi",
+   "aliases": [
+    "inarizushi",
+    "inari"
+   ],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Chirashi",
+   "aliases": [
+    "chirashizushi"
+   ],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Temari sushi",
+   "aliases": [],
+   "wiki": "Temari sushi",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Oshizushi",
+   "aliases": [],
+   "wiki": "Sushi",
+   "popularity": 87672
+  },
+  {
+   "name": "Kaisendon",
+   "aliases": [],
+   "wiki": "Donburi",
+   "popularity": 12411
+  },
+  {
+   "name": "Tekkadon",
+   "aliases": [],
+   "wiki": "Tekkadon",
+   "popularity": 872
+  },
+  {
+   "name": "Unadon",
+   "aliases": [
+    "unagi don"
+   ],
+   "wiki": "Unadon",
+   "popularity": 3784
+  },
+  {
+   "name": "Tendon",
+   "aliases": [],
+   "wiki": "Tendon (food)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Katsu curry",
+   "aliases": [],
+   "wiki": "Katsu curry",
+   "popularity": 8033
+  },
+  {
+   "name": "Japanese curry",
+   "aliases": [
+    "kare raisu"
+   ],
+   "wiki": "Japanese curry",
+   "popularity": 24413
+  },
+  {
+   "name": "Hayashi rice",
+   "aliases": [],
+   "wiki": "Hayashi rice",
+   "popularity": 7703
+  },
+  {
+   "name": "Chicken katsu",
+   "aliases": [],
+   "wiki": "Chicken katsu",
+   "popularity": 14119
+  },
+  {
+   "name": "Menchi katsu",
+   "aliases": [],
+   "wiki": "Menchi-katsu",
+   "popularity": 1384
+  },
+  {
+   "name": "Korokke",
+   "aliases": [
+    "croquette"
+   ],
+   "wiki": "Korokke",
+   "popularity": 5676
+  },
+  {
+   "name": "Ebi fry",
+   "aliases": [
+    "ebi furai"
+   ],
+   "wiki": "Fried shrimp",
+   "popularity": 1618
+  },
+  {
+   "name": "Tonkatsu",
+   "aliases": [],
+   "wiki": "Tonkatsu",
+   "popularity": 19755
+  },
+  {
+   "name": "Katsu sando",
+   "aliases": [
+    "katsu sandwich"
+   ],
+   "wiki": "Katsu-sando",
+   "popularity": 3611
+  },
+  {
+   "name": "Tamago sando",
+   "aliases": [
+    "egg sando"
+   ],
+   "wiki": "Egg sandwich",
+   "popularity": 2973
+  },
+  {
+   "name": "Fruit sando",
+   "aliases": [],
+   "wiki": "Fruit sando",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Melon pan",
+   "aliases": [
+    "melonpan"
+   ],
+   "wiki": "Melonpan",
+   "popularity": 9882
+  },
+  {
+   "name": "Anpan",
+   "aliases": [],
+   "wiki": "Anpan",
+   "popularity": 5303
+  },
+  {
+   "name": "Curry bread",
+   "aliases": [
+    "kare pan"
+   ],
+   "wiki": "Curry bread",
+   "popularity": 3025
+  },
+  {
+   "name": "Shokupan",
+   "aliases": [],
+   "wiki": "Japanese milk bread",
+   "popularity": 9271
+  },
+  {
+   "name": "Kare pan",
+   "aliases": [],
+   "wiki": "Kare pan",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Yakiniku",
+   "aliases": [],
+   "wiki": "Yakiniku",
+   "popularity": 15682
+  },
+  {
+   "name": "Teppanyaki",
+   "aliases": [],
+   "wiki": "Teppanyaki",
+   "popularity": 22781
+  },
+  {
+   "name": "Hibachi",
+   "aliases": [],
+   "wiki": "Hibachi",
+   "popularity": 12269
+  },
+  {
+   "name": "Robatayaki",
+   "aliases": [],
+   "wiki": "Robatayaki",
+   "popularity": 4986
+  },
+  {
+   "name": "Kushikatsu",
+   "aliases": [],
+   "wiki": "Kushikatsu",
+   "popularity": 3083
+  },
+  {
+   "name": "Tsukune",
+   "aliases": [],
+   "wiki": "Tsukune",
+   "popularity": 2088
+  },
+  {
+   "name": "Kushiyaki",
+   "aliases": [],
+   "wiki": "Kushiyaki",
+   "popularity": 2395
+  },
+  {
+   "name": "Hot pot",
+   "aliases": [
+    "nabe"
+   ],
+   "wiki": "Nabemono",
+   "popularity": 9606
+  },
+  {
+   "name": "Chankonabe",
+   "aliases": [],
+   "wiki": "Chankonabe",
+   "popularity": 12768
+  },
+  {
+   "name": "Motsunabe",
+   "aliases": [],
+   "wiki": "Motsunabe",
+   "popularity": 3732
+  },
+  {
+   "name": "Yudofu",
+   "aliases": [],
+   "wiki": "Tofu",
+   "popularity": 57189
+  },
+  {
+   "name": "Agedashi tofu",
+   "aliases": [],
+   "wiki": "Agedashi dōfu",
+   "popularity": 2662
+  },
+  {
+   "name": "Hiyayakko",
+   "aliases": [],
+   "wiki": "Hiyayakko",
+   "popularity": 1474
+  },
+  {
+   "name": "Tofu",
+   "aliases": [],
+   "wiki": "Tofu",
+   "popularity": 57189
+  },
+  {
+   "name": "Miso",
+   "aliases": [],
+   "wiki": "Miso",
+   "popularity": 44183
+  },
+  {
+   "name": "Tsukemono",
+   "aliases": [],
+   "wiki": "Tsukemono",
+   "popularity": 5646
+  },
+  {
+   "name": "Umeboshi",
+   "aliases": [],
+   "wiki": "Umeboshi",
+   "popularity": 13554
+  },
+  {
+   "name": "Takuan",
+   "aliases": [],
+   "wiki": "Takuan",
+   "popularity": 4025
+  },
+  {
+   "name": "Gari",
+   "aliases": [],
+   "wiki": "Gari",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Wasabi",
+   "aliases": [],
+   "wiki": "Wasabi",
+   "popularity": 56433
+  },
+  {
+   "name": "Furikake",
+   "aliases": [],
+   "wiki": "Furikake",
+   "popularity": 26957
+  },
+  {
+   "name": "Ochazuke",
+   "aliases": [],
+   "wiki": "Chazuke",
+   "popularity": 9769
+  },
+  {
+   "name": "Kayu",
+   "aliases": [
+    "okayu"
+   ],
+   "wiki": "Congee",
+   "popularity": 34817
+  },
+  {
+   "name": "Zosui",
+   "aliases": [],
+   "wiki": "Zosui",
+   "popularity": 2129
+  },
+  {
+   "name": "Takikomi gohan",
+   "aliases": [],
+   "wiki": "Takikomi gohan",
+   "popularity": 3270
+  },
+  {
+   "name": "Sekihan",
+   "aliases": [],
+   "wiki": "Red bean rice",
+   "popularity": 1480
+  },
+  {
+   "name": "Mochi",
+   "aliases": [],
+   "wiki": "Mochi",
+   "popularity": 43906
+  },
+  {
+   "name": "Ozoni",
+   "aliases": [
+    "zōni"
+   ],
+   "wiki": "Zōni",
+   "popularity": 1651
+  },
+  {
+   "name": "Osechi",
+   "aliases": [],
+   "wiki": "Osechi",
+   "popularity": 5343
+  },
+  {
+   "name": "Kakiage",
+   "aliases": [],
+   "wiki": "Kakiage",
+   "popularity": 3016
+  },
+  {
+   "name": "Ikayaki",
+   "aliases": [],
+   "wiki": "Ikayaki",
+   "popularity": 1208
+  },
+  {
+   "name": "Yakizakana",
+   "aliases": [],
+   "wiki": "Yakizakana",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Saba shioyaki",
+   "aliases": [
+    "grilled mackerel"
+   ],
+   "wiki": "Mackerel as food",
+   "popularity": 4278
+  },
+  {
+   "name": "Sanma",
+   "aliases": [],
+   "wiki": "Sanma",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Fugu",
+   "aliases": [],
+   "wiki": "Fugu",
+   "popularity": 27202
+  },
+  {
+   "name": "Uni",
+   "aliases": [
+    "sea urchin"
+   ],
+   "wiki": "Sea urchin",
+   "popularity": 48467
+  },
+  {
+   "name": "Ikura",
+   "aliases": [],
+   "wiki": "Red caviar",
+   "popularity": 4783
+  },
+  {
+   "name": "Tobiko",
+   "aliases": [],
+   "wiki": "Tobiko",
+   "popularity": 8349
+  },
+  {
+   "name": "Mentaiko",
+   "aliases": [],
+   "wiki": "Pollock roe",
+   "popularity": 9505
+  },
+  {
+   "name": "Toro",
+   "aliases": [],
+   "wiki": "Toro",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hamachi",
+   "aliases": [
+    "yellowtail"
+   ],
+   "wiki": "Japanese amberjack",
+   "popularity": 10890
+  },
+  {
+   "name": "Tako",
+   "aliases": [
+    "octopus"
+   ],
+   "wiki": "Octopus as food",
+   "popularity": 4694
+  },
+  {
+   "name": "Chikuwa",
+   "aliases": [],
+   "wiki": "Chikuwa",
+   "popularity": 4585
+  },
+  {
+   "name": "Kamaboko",
+   "aliases": [],
+   "wiki": "Kamaboko",
+   "popularity": 10043
+  },
+  {
+   "name": "Narutomaki",
+   "aliases": [],
+   "wiki": "Narutomaki",
+   "popularity": 21330
+  },
+  {
+   "name": "Oden",
+   "aliases": [],
+   "wiki": "Oden",
+   "popularity": 17653
+  },
+  {
+   "name": "Monjayaki",
+   "aliases": [],
+   "wiki": "Monjayaki",
+   "popularity": 9323
+  },
+  {
+   "name": "Hiroshima-style okonomiyaki",
+   "aliases": [],
+   "wiki": "Hiroshima-style okonomiyaki",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Taco rice",
+   "aliases": [],
+   "wiki": "Taco rice",
+   "popularity": 3886
+  },
+  {
+   "name": "Goya champuru",
+   "aliases": [],
+   "wiki": "Chanpurū",
+   "popularity": 3384
+  },
+  {
+   "name": "Okinawa soba",
+   "aliases": [],
+   "wiki": "Okinawa soba",
+   "popularity": 2279
+  },
+  {
+   "name": "Soki soba",
+   "aliases": [],
+   "wiki": "Soki",
+   "popularity": 487
+  },
+  {
+   "name": "Rafute",
+   "aliases": [],
+   "wiki": "Rafute",
+   "popularity": 1010
+  },
+  {
+   "name": "Sata andagi",
+   "aliases": [
+    "andagi"
+   ],
+   "wiki": "Sata andagi",
+   "popularity": 4260
+  },
+  {
+   "name": "Wagashi",
+   "aliases": [],
+   "wiki": "Wagashi",
+   "popularity": 15194
+  },
+  {
+   "name": "Mitarashi dango",
+   "aliases": [],
+   "wiki": "Mitarashi dango",
+   "popularity": 3320
+  },
+  {
+   "name": "Warabimochi",
+   "aliases": [],
+   "wiki": "Warabimochi",
+   "popularity": 7282
+  },
+  {
+   "name": "Yokan",
+   "aliases": [
+    "yōkan"
+   ],
+   "wiki": "Yōkan",
+   "popularity": 7291
+  },
+  {
+   "name": "Daifuku",
+   "aliases": [],
+   "wiki": "Daifuku",
+   "popularity": 11499
+  },
+  {
+   "name": "Ichigo daifuku",
+   "aliases": [],
+   "wiki": "Daifuku",
+   "popularity": 11499
+  },
+  {
+   "name": "Imagawayaki",
+   "aliases": [],
+   "wiki": "Imagawayaki",
+   "popularity": 4094
+  },
+  {
+   "name": "Kakigori",
+   "aliases": [],
+   "wiki": "Kakigōri",
+   "popularity": 5482
+  },
+  {
+   "name": "Anmitsu",
+   "aliases": [],
+   "wiki": "Anmitsu",
+   "popularity": 3064
+  },
+  {
+   "name": "Matcha ice cream",
+   "aliases": [],
+   "wiki": "Green tea ice cream",
+   "popularity": 2226
+  },
+  {
+   "name": "Japanese cheesecake",
+   "aliases": [],
+   "wiki": "Japanese cheesecake",
+   "popularity": 4816
+  },
+  {
+   "name": "Castella",
+   "aliases": [],
+   "wiki": "Castella",
+   "popularity": 16294
+  },
+  {
+   "name": "Purin",
+   "aliases": [
+    "custard pudding"
+   ],
+   "wiki": "Crème caramel",
+   "popularity": 23213
+  },
+  {
+   "name": "Senbei",
+   "aliases": [],
+   "wiki": "Senbei",
+   "popularity": 8799
+  },
+  {
+   "name": "Arare",
+   "aliases": [],
+   "wiki": "Arare",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Pocky",
+   "aliases": [],
+   "wiki": "Pocky",
+   "popularity": 12716
+  },
+  {
+   "name": "Kit Kat",
+   "aliases": [],
+   "wiki": "KitKat",
+   "popularity": 30955
+  },
+  {
+   "name": "Japanese fried chicken",
+   "aliases": [],
+   "wiki": "Karaage",
+   "popularity": 14803
+  },
+  {
+   "name": "Gyukatsu",
+   "aliases": [],
+   "wiki": "Gyū-katsu",
+   "popularity": 1033
+  },
+  {
+   "name": "Wagyu beef",
+   "aliases": [],
+   "wiki": "Wagyu",
+   "popularity": 69776
+  },
+  {
+   "name": "Kobe beef",
+   "aliases": [],
+   "wiki": "Kobe beef",
+   "popularity": 15768
+  },
+  {
+   "name": "Shogayaki",
+   "aliases": [],
+   "wiki": "Shogayaki",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Butadon",
+   "aliases": [],
+   "wiki": "Butadon",
+   "popularity": 1266
+  },
+  {
+   "name": "Tanindon",
+   "aliases": [],
+   "wiki": "Oyakodon",
+   "popularity": 13851
+  },
+  {
+   "name": "Tamago kake gohan",
+   "aliases": [
+    "TKG"
+   ],
+   "wiki": "Tamago kake gohan",
+   "popularity": 5058
+  },
+  {
+   "name": "Omu-rice",
+   "aliases": [],
+   "wiki": "Omurice",
+   "popularity": 15248
+  },
+  {
+   "name": "Napolitan",
+   "aliases": [
+    "spaghetti napolitan"
+   ],
+   "wiki": "Napolitan (pasta)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Hambagu",
+   "aliases": [
+    "hamburg steak"
+   ],
+   "wiki": "Hamburg steak",
+   "popularity": 16224
+  },
+  {
+   "name": "Doria",
+   "aliases": [],
+   "wiki": "Doria",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Gratin",
+   "aliases": [],
+   "wiki": "Gratin",
+   "popularity": 13931
+  },
+  {
+   "name": "Nikuman",
+   "aliases": [],
+   "wiki": "Baozi",
+   "popularity": 24887
+  },
+  {
+   "name": "Yakimeshi",
+   "aliases": [
+    "japanese fried rice"
+   ],
+   "wiki": "Fried rice",
+   "popularity": 17693
+  },
+  {
+   "name": "Kinpira",
+   "aliases": [],
+   "wiki": "Kinpira",
+   "popularity": 1414
+  },
+  {
+   "name": "Hijiki",
+   "aliases": [],
+   "wiki": "Hijiki",
+   "popularity": 3277
+  },
+  {
+   "name": "Sunomono",
+   "aliases": [],
+   "wiki": "Namasu",
+   "popularity": 544
+  },
+  {
+   "name": "Goma-ae",
+   "aliases": [],
+   "wiki": "Goma-ae",
+   "popularity": 1631
+  },
+  {
+   "name": "Ohitashi",
+   "aliases": [],
+   "wiki": "Ohitashi",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Nattō",
+   "aliases": [],
+   "wiki": "Natto",
+   "popularity": 32033
+  },
+  {
+   "name": "Natto rice",
+   "aliases": [],
+   "wiki": "Natto rice",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Ekiben",
+   "aliases": [],
+   "wiki": "Ekiben",
+   "popularity": 4640
+  },
+  {
+   "name": "Kaiten-zushi",
+   "aliases": [
+    "conveyor belt sushi"
+   ],
+   "wiki": "Conveyor belt sushi",
+   "popularity": 5527
+  },
+  {
+   "name": "Shumai",
+   "aliases": [
+    "siu mai"
+   ],
+   "wiki": "Shumai",
+   "popularity": 15254
+  },
+  {
+   "name": "Harumaki",
+   "aliases": [],
+   "wiki": "Spring roll",
+   "popularity": 16070
+  },
+  {
+   "name": "Edamame",
+   "aliases": [],
+   "wiki": "Edamame",
+   "popularity": 73274
+  },
+  {
+   "name": "Yakiimo",
+   "aliases": [],
+   "wiki": "Yakiimo",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Musubi",
+   "aliases": [],
+   "wiki": "Musubi",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Spam musubi",
+   "aliases": [],
+   "wiki": "Spam musubi",
+   "popularity": 17057
+  },
+  {
+   "name": "Saimin",
+   "aliases": [],
+   "wiki": "Saimin",
+   "popularity": 4687
   }
  ]
 }

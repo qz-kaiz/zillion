@@ -1,6 +1,6 @@
 {
  "id": "food-breakfast-food",
- "fetchedAt": "2026-12-06T10:09:19.000Z",
+ "fetchedAt": "2026-12-06T12:01:01.921Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -242,7 +242,7 @@
    "name": "Chilaquiles",
    "aliases": [],
    "wiki": "Chilaquiles",
-   "popularity": 25681
+   "popularity": 26026
   },
   {
    "name": "Huevos rancheros",
@@ -331,6 +331,709 @@
    "aliases": [],
    "wiki": "Chicken and waffles",
    "popularity": 11953
+  },
+  {
+   "name": "Frittata",
+   "aliases": [],
+   "wiki": "Frittata",
+   "popularity": 12931
+  },
+  {
+   "name": "Breakfast tacos",
+   "aliases": [
+    "breakfast taco"
+   ],
+   "wiki": "Taco",
+   "popularity": 39652
+  },
+  {
+   "name": "Toaster Strudel",
+   "aliases": [],
+   "wiki": "Toaster Strudel",
+   "popularity": 5084
+  },
+  {
+   "name": "Eggo",
+   "aliases": [
+    "eggo waffles"
+   ],
+   "wiki": "Eggo",
+   "popularity": 5789
+  },
+  {
+   "name": "English muffin",
+   "aliases": [],
+   "wiki": "English muffin",
+   "popularity": 15744
+  },
+  {
+   "name": "Danish",
+   "aliases": [
+    "danish pastry"
+   ],
+   "wiki": "Danish pastry",
+   "popularity": 18251
+  },
+  {
+   "name": "Coffee cake",
+   "aliases": [],
+   "wiki": "Coffee cake",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Pain au chocolat",
+   "aliases": [
+    "chocolate croissant"
+   ],
+   "wiki": "Pain au chocolat",
+   "popularity": 18170
+  },
+  {
+   "name": "Kolache",
+   "aliases": [
+    "kolaches"
+   ],
+   "wiki": "Kolach (cake)",
+   "popularity": 14616
+  },
+  {
+   "name": "Bear claw",
+   "aliases": [],
+   "wiki": "Bear claw",
+   "popularity": 16203
+  },
+  {
+   "name": "Sticky bun",
+   "aliases": [
+    "sticky buns"
+   ],
+   "wiki": "Sticky bun",
+   "popularity": 3382
+  },
+  {
+   "name": "Monkey bread",
+   "aliases": [],
+   "wiki": "Monkey bread",
+   "popularity": 14656
+  },
+  {
+   "name": "Banana bread",
+   "aliases": [],
+   "wiki": "Banana bread",
+   "popularity": 12136
+  },
+  {
+   "name": "Zucchini bread",
+   "aliases": [],
+   "wiki": "Zucchini bread",
+   "popularity": 541
+  },
+  {
+   "name": "Dutch baby",
+   "aliases": [
+    "dutch baby pancake"
+   ],
+   "wiki": "Dutch baby pancake",
+   "popularity": 22320
+  },
+  {
+   "name": "Blintz",
+   "aliases": [
+    "blintzes"
+   ],
+   "wiki": "Blintz",
+   "popularity": 5770
+  },
+  {
+   "name": "Latke",
+   "aliases": [
+    "latkes"
+   ],
+   "wiki": "Latke",
+   "popularity": 16670
+  },
+  {
+   "name": "Bubble and squeak",
+   "aliases": [],
+   "wiki": "Bubble and squeak",
+   "popularity": 20537
+  },
+  {
+   "name": "Full English breakfast",
+   "aliases": [
+    "full breakfast",
+    "english breakfast"
+   ],
+   "wiki": "Full breakfast",
+   "popularity": 36924
+  },
+  {
+   "name": "Black pudding",
+   "aliases": [],
+   "wiki": "Black pudding",
+   "popularity": 49670
+  },
+  {
+   "name": "Baked beans",
+   "aliases": [],
+   "wiki": "Baked beans",
+   "popularity": 23660
+  },
+  {
+   "name": "Kippers",
+   "aliases": [
+    "kipper"
+   ],
+   "wiki": "Kipper",
+   "popularity": 19634
+  },
+  {
+   "name": "Steak and eggs",
+   "aliases": [],
+   "wiki": "Steak and eggs",
+   "popularity": 3563
+  },
+  {
+   "name": "Country fried steak",
+   "aliases": [
+    "chicken fried steak"
+   ],
+   "wiki": "Chicken-fried steak",
+   "popularity": 14012
+  },
+  {
+   "name": "Scrapple",
+   "aliases": [],
+   "wiki": "Scrapple",
+   "popularity": 27830
+  },
+  {
+   "name": "Pork roll",
+   "aliases": [
+    "taylor ham"
+   ],
+   "wiki": "Pork roll",
+   "popularity": 12058
+  },
+  {
+   "name": "Ham",
+   "aliases": [],
+   "wiki": "Ham",
+   "popularity": 26425
+  },
+  {
+   "name": "Breakfast sausage",
+   "aliases": [
+    "sausage links",
+    "sausage patty"
+   ],
+   "wiki": "Breakfast sausage",
+   "popularity": 4672
+  },
+  {
+   "name": "Canadian bacon",
+   "aliases": [
+    "back bacon"
+   ],
+   "wiki": "Back bacon",
+   "popularity": 8599
+  },
+  {
+   "name": "Lox",
+   "aliases": [
+    "bagel and lox"
+   ],
+   "wiki": "Lox",
+   "popularity": 15654
+  },
+  {
+   "name": "Cream cheese",
+   "aliases": [],
+   "wiki": "Cream cheese",
+   "popularity": 23748
+  },
+  {
+   "name": "Peanut butter",
+   "aliases": [],
+   "wiki": "Peanut butter",
+   "popularity": 32745
+  },
+  {
+   "name": "Jam",
+   "aliases": [
+    "jelly"
+   ],
+   "wiki": "Fruit preserves",
+   "popularity": 10351
+  },
+  {
+   "name": "Nutella",
+   "aliases": [],
+   "wiki": "Nutella",
+   "popularity": 36565
+  },
+  {
+   "name": "Honey",
+   "aliases": [],
+   "wiki": "Honey",
+   "popularity": 49512
+  },
+  {
+   "name": "Maple syrup",
+   "aliases": [
+    "syrup"
+   ],
+   "wiki": "Maple syrup",
+   "popularity": 33011
+  },
+  {
+   "name": "Butter",
+   "aliases": [],
+   "wiki": "Butter",
+   "popularity": 33745
+  },
+  {
+   "name": "Cottage cheese",
+   "aliases": [],
+   "wiki": "Cottage cheese",
+   "popularity": 37513
+  },
+  {
+   "name": "Overnight oats",
+   "aliases": [],
+   "wiki": "Muesli",
+   "popularity": 34819
+  },
+  {
+   "name": "Chia pudding",
+   "aliases": [
+    "chia seed pudding"
+   ],
+   "wiki": "Chia seed",
+   "popularity": 52063
+  },
+  {
+   "name": "Parfait",
+   "aliases": [
+    "yogurt parfait"
+   ],
+   "wiki": "Parfait",
+   "popularity": 15229
+  },
+  {
+   "name": "Cream of Wheat",
+   "aliases": [
+    "farina"
+   ],
+   "wiki": "Cream of Wheat",
+   "popularity": 13272
+  },
+  {
+   "name": "Muesli",
+   "aliases": [],
+   "wiki": "Muesli",
+   "popularity": 34819
+  },
+  {
+   "name": "Bran flakes",
+   "aliases": [],
+   "wiki": "Bran flakes",
+   "popularity": 2267
+  },
+  {
+   "name": "Fruit salad",
+   "aliases": [],
+   "wiki": "Fruit salad",
+   "popularity": 5454
+  },
+  {
+   "name": "Grapefruit",
+   "aliases": [],
+   "wiki": "Grapefruit",
+   "popularity": 37147
+  },
+  {
+   "name": "Apple",
+   "aliases": [],
+   "wiki": "Apple",
+   "popularity": 133384
+  },
+  {
+   "name": "Strawberries",
+   "aliases": [
+    "strawberry"
+   ],
+   "wiki": "Strawberry",
+   "popularity": 54749
+  },
+  {
+   "name": "Blueberries",
+   "aliases": [
+    "blueberry"
+   ],
+   "wiki": "Blueberry",
+   "popularity": 43955
+  },
+  {
+   "name": "Hard-boiled egg",
+   "aliases": [
+    "hard boiled egg",
+    "boiled egg"
+   ],
+   "wiki": "Boiled egg",
+   "popularity": 12138
+  },
+  {
+   "name": "Poached egg",
+   "aliases": [
+    "poached eggs"
+   ],
+   "wiki": "Poached egg",
+   "popularity": 14075
+  },
+  {
+   "name": "Deviled eggs",
+   "aliases": [
+    "deviled egg"
+   ],
+   "wiki": "Deviled egg",
+   "popularity": 44421
+  },
+  {
+   "name": "Egg bites",
+   "aliases": [
+    "sous vide egg bites"
+   ],
+   "wiki": "Sous vide",
+   "popularity": 31404
+  },
+  {
+   "name": "Egg McMuffin",
+   "aliases": [],
+   "wiki": "McMuffin",
+   "popularity": 8193
+  },
+  {
+   "name": "Croissant sandwich",
+   "aliases": [
+    "croissan'wich"
+   ],
+   "wiki": "Burger King breakfast sandwiches",
+   "popularity": 1205
+  },
+  {
+   "name": "Bacon egg and cheese",
+   "aliases": [
+    "BEC"
+   ],
+   "wiki": "Bacon, egg and cheese sandwich",
+   "popularity": 5845
+  },
+  {
+   "name": "Sausage biscuit",
+   "aliases": [],
+   "wiki": "Breakfast sandwich",
+   "popularity": 5035
+  },
+  {
+   "name": "Chicken biscuit",
+   "aliases": [],
+   "wiki": "Chicken and Biscuits",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tamagoyaki",
+   "aliases": [],
+   "wiki": "Tamagoyaki",
+   "popularity": 9789
+  },
+  {
+   "name": "Natto",
+   "aliases": [],
+   "wiki": "Natto",
+   "popularity": 32033
+  },
+  {
+   "name": "Miso soup",
+   "aliases": [],
+   "wiki": "Miso soup",
+   "popularity": 24077
+  },
+  {
+   "name": "Rice",
+   "aliases": [],
+   "wiki": "Rice",
+   "popularity": 59705
+  },
+  {
+   "name": "Onigiri",
+   "aliases": [],
+   "wiki": "Onigiri",
+   "popularity": 29269
+  },
+  {
+   "name": "Japanese breakfast",
+   "aliases": [],
+   "wiki": "Breakfast by country",
+   "popularity": 6402
+  },
+  {
+   "name": "Dim sum",
+   "aliases": [],
+   "wiki": "Dim sum",
+   "popularity": 42559
+  },
+  {
+   "name": "Youtiao",
+   "aliases": [
+    "chinese donut"
+   ],
+   "wiki": "Youtiao",
+   "popularity": 16842
+  },
+  {
+   "name": "Baozi",
+   "aliases": [
+    "bao",
+    "steamed bun"
+   ],
+   "wiki": "Baozi",
+   "popularity": 24887
+  },
+  {
+   "name": "Jook",
+   "aliases": [],
+   "wiki": "Jook",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Silog",
+   "aliases": [
+    "tapsilog",
+    "longsilog"
+   ],
+   "wiki": "Silog",
+   "popularity": 2211
+  },
+  {
+   "name": "Longganisa",
+   "aliases": [],
+   "wiki": "Longaniza",
+   "popularity": 6908
+  },
+  {
+   "name": "Tocino",
+   "aliases": [],
+   "wiki": "Tocino",
+   "popularity": 4408
+  },
+  {
+   "name": "Pandesal",
+   "aliases": [
+    "pan de sal"
+   ],
+   "wiki": "Pandesal",
+   "popularity": 5504
+  },
+  {
+   "name": "Champorado",
+   "aliases": [],
+   "wiki": "Champorado",
+   "popularity": 6228
+  },
+  {
+   "name": "Arroz caldo",
+   "aliases": [],
+   "wiki": "Arroz caldo",
+   "popularity": 3709
+  },
+  {
+   "name": "Idli",
+   "aliases": [],
+   "wiki": "Idli",
+   "popularity": 13969
+  },
+  {
+   "name": "Dosa",
+   "aliases": [],
+   "wiki": "Dosa",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Paratha",
+   "aliases": [],
+   "wiki": "Paratha",
+   "popularity": 14591
+  },
+  {
+   "name": "Poha",
+   "aliases": [],
+   "wiki": "Poha",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Upma",
+   "aliases": [],
+   "wiki": "Upma",
+   "popularity": 7621
+  },
+  {
+   "name": "Menemen",
+   "aliases": [],
+   "wiki": "Menemen",
+   "popularity": 944
+  },
+  {
+   "name": "Ful medames",
+   "aliases": [],
+   "wiki": "Ful medames",
+   "popularity": 10200
+  },
+  {
+   "name": "Arepa",
+   "aliases": [
+    "arepas"
+   ],
+   "wiki": "Arepa",
+   "popularity": 24652
+  },
+  {
+   "name": "Gallo pinto",
+   "aliases": [],
+   "wiki": "Gallo pinto",
+   "popularity": 7250
+  },
+  {
+   "name": "Migas",
+   "aliases": [],
+   "wiki": "Migas",
+   "popularity": 10610
+  },
+  {
+   "name": "Breakfast casserole",
+   "aliases": [],
+   "wiki": "Breakfast casserole",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Toad in the hole",
+   "aliases": [],
+   "wiki": "Toad in the hole",
+   "popularity": 26823
+  },
+  {
+   "name": "Egg in a basket",
+   "aliases": [
+    "egg in a hole"
+   ],
+   "wiki": "Egg in the basket",
+   "popularity": 4481
+  },
+  {
+   "name": "Spam and eggs",
+   "aliases": [],
+   "wiki": "Spam and eggs",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Spam musubi",
+   "aliases": [],
+   "wiki": "Spam musubi",
+   "popularity": 17057
+  },
+  {
+   "name": "Portuguese sweet bread",
+   "aliases": [
+    "sweet bread"
+   ],
+   "wiki": "Portuguese sweet bread",
+   "popularity": 2637
+  },
+  {
+   "name": "Banana pancakes",
+   "aliases": [],
+   "wiki": "Pancake",
+   "popularity": 34233
+  },
+  {
+   "name": "Blueberry muffin",
+   "aliases": [],
+   "wiki": "Muffin",
+   "popularity": 11161
+  },
+  {
+   "name": "Belgian waffle",
+   "aliases": [
+    "belgian waffles"
+   ],
+   "wiki": "Belgian waffle",
+   "popularity": 8223
+  },
+  {
+   "name": "Cinnamon toast",
+   "aliases": [],
+   "wiki": "Cinnamon sugar",
+   "popularity": 1013
+  },
+  {
+   "name": "Hot chocolate",
+   "aliases": [],
+   "wiki": "Hot chocolate",
+   "popularity": 18575
+  },
+  {
+   "name": "Tea",
+   "aliases": [],
+   "wiki": "Tea",
+   "popularity": 99189
+  },
+  {
+   "name": "Milk",
+   "aliases": [],
+   "wiki": "Milk",
+   "popularity": 48251
+  },
+  {
+   "name": "Apple juice",
+   "aliases": [],
+   "wiki": "Apple juice",
+   "popularity": 5227
+  },
+  {
+   "name": "Protein shake",
+   "aliases": [],
+   "wiki": "Protein supplement",
+   "popularity": 1903
+  },
+  {
+   "name": "Energy bar",
+   "aliases": [
+    "protein bar",
+    "granola bar"
+   ],
+   "wiki": "Granola",
+   "popularity": 16245
+  },
+  {
+   "name": "Leftover pizza",
+   "aliases": [
+    "pizza"
+   ],
+   "wiki": "Pizza",
+   "popularity": 91488
+  },
+  {
+   "name": "Kimchi fried rice",
+   "aliases": [],
+   "wiki": "Kimchi fried rice",
+   "popularity": 2676
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "science-constellation",
- "fetchedAt": "2026-12-06T10:11:42.057Z",
+ "fetchedAt": "2026-12-06T12:09:42.876Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -352,6 +352,476 @@
    "aliases": [],
    "wiki": "Tucana",
    "popularity": 2149
+  },
+  {
+   "name": "Antlia",
+   "aliases": [],
+   "wiki": "Antlia",
+   "popularity": 2973
+  },
+  {
+   "name": "Apus",
+   "aliases": [],
+   "wiki": "Apus",
+   "popularity": 2808
+  },
+  {
+   "name": "Ara",
+   "aliases": [],
+   "wiki": "Ara (constellation)",
+   "popularity": 3572
+  },
+  {
+   "name": "Caelum",
+   "aliases": [],
+   "wiki": "Caelum",
+   "popularity": 3680
+  },
+  {
+   "name": "Canes Venatici",
+   "aliases": [],
+   "wiki": "Canes Venatici",
+   "popularity": 7969
+  },
+  {
+   "name": "Chamaeleon",
+   "aliases": [],
+   "wiki": "Chamaeleon",
+   "popularity": 1945
+  },
+  {
+   "name": "Circinus",
+   "aliases": [],
+   "wiki": "Circinus",
+   "popularity": 2595
+  },
+  {
+   "name": "Coma Berenices",
+   "aliases": [],
+   "wiki": "Coma Berenices",
+   "popularity": 5696
+  },
+  {
+   "name": "Corona Australis",
+   "aliases": [],
+   "wiki": "Corona Australis",
+   "popularity": 2486
+  },
+  {
+   "name": "Dorado",
+   "aliases": [],
+   "wiki": "Dorado",
+   "popularity": 4402
+  },
+  {
+   "name": "Equuleus",
+   "aliases": [],
+   "wiki": "Equuleus",
+   "popularity": 2531
+  },
+  {
+   "name": "Fornax",
+   "aliases": [],
+   "wiki": "Fornax",
+   "popularity": 4093
+  },
+  {
+   "name": "Grus",
+   "aliases": [],
+   "wiki": "Grus (constellation)",
+   "popularity": 2954
+  },
+  {
+   "name": "Horologium",
+   "aliases": [],
+   "wiki": "Horologium (constellation)",
+   "popularity": 3371
+  },
+  {
+   "name": "Hydrus",
+   "aliases": [],
+   "wiki": "Hydrus",
+   "popularity": 2339
+  },
+  {
+   "name": "Indus",
+   "aliases": [],
+   "wiki": "Indus (constellation)",
+   "popularity": 1983
+  },
+  {
+   "name": "Lacerta",
+   "aliases": [],
+   "wiki": "Lacerta",
+   "popularity": 3378
+  },
+  {
+   "name": "Leo Minor",
+   "aliases": [],
+   "wiki": "Leo Minor",
+   "popularity": 2417
+  },
+  {
+   "name": "Mensa",
+   "aliases": [],
+   "wiki": "Mensa (constellation)",
+   "popularity": 2305
+  },
+  {
+   "name": "Microscopium",
+   "aliases": [],
+   "wiki": "Microscopium",
+   "popularity": 1518
+  },
+  {
+   "name": "Musca",
+   "aliases": [],
+   "wiki": "Musca",
+   "popularity": 2402
+  },
+  {
+   "name": "Norma",
+   "aliases": [],
+   "wiki": "Norma (constellation)",
+   "popularity": 2062
+  },
+  {
+   "name": "Octans",
+   "aliases": [],
+   "wiki": "Octans",
+   "popularity": 2268
+  },
+  {
+   "name": "Pictor",
+   "aliases": [],
+   "wiki": "Pictor",
+   "popularity": 2043
+  },
+  {
+   "name": "Piscis Austrinus",
+   "aliases": [],
+   "wiki": "Piscis Austrinus",
+   "popularity": 2907
+  },
+  {
+   "name": "Pyxis",
+   "aliases": [],
+   "wiki": "Pyxis (constellation)",
+   "popularity": 711
+  },
+  {
+   "name": "Reticulum",
+   "aliases": [],
+   "wiki": "Reticulum",
+   "popularity": 2961
+  },
+  {
+   "name": "Sculptor",
+   "aliases": [],
+   "wiki": "Sculptor (constellation)",
+   "popularity": 2223
+  },
+  {
+   "name": "Scutum",
+   "aliases": [],
+   "wiki": "Scutum (constellation)",
+   "popularity": 3793
+  },
+  {
+   "name": "Serpens",
+   "aliases": [],
+   "wiki": "Serpens",
+   "popularity": 6728
+  },
+  {
+   "name": "Sextans",
+   "aliases": [],
+   "wiki": "Sextans",
+   "popularity": 2446
+  },
+  {
+   "name": "Telescopium",
+   "aliases": [],
+   "wiki": "Telescopium",
+   "popularity": 1474
+  },
+  {
+   "name": "Triangulum Australe",
+   "aliases": [],
+   "wiki": "Triangulum Australe",
+   "popularity": 1693
+  },
+  {
+   "name": "Volans",
+   "aliases": [],
+   "wiki": "Volans",
+   "popularity": 2214
+  },
+  {
+   "name": "Southern Cross",
+   "aliases": [],
+   "wiki": "Crux",
+   "popularity": 24584
+  },
+  {
+   "name": "Orion's Belt",
+   "aliases": [],
+   "wiki": "Orion's Belt (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Summer Triangle",
+   "aliases": [],
+   "wiki": "Summer Triangle (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Winter Triangle",
+   "aliases": [],
+   "wiki": "Winter Triangle (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Great Square of Pegasus",
+   "aliases": [],
+   "wiki": "Great Square of Pegasus (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pleiades",
+   "aliases": [
+    "seven sisters"
+   ],
+   "wiki": "Pleiades",
+   "popularity": 94687
+  },
+  {
+   "name": "Hyades",
+   "aliases": [],
+   "wiki": "Hyades (star cluster)",
+   "popularity": 9957
+  },
+  {
+   "name": "Plough",
+   "aliases": [],
+   "wiki": "Big Dipper",
+   "popularity": 31221
+  },
+  {
+   "name": "The Plough",
+   "aliases": [],
+   "wiki": "Big Dipper",
+   "popularity": 31221
+  },
+  {
+   "name": "Great Bear",
+   "aliases": [],
+   "wiki": "Ursa Major",
+   "popularity": 38740
+  },
+  {
+   "name": "Little Bear",
+   "aliases": [],
+   "wiki": "Ursa Minor",
+   "popularity": 18671
+  },
+  {
+   "name": "Scorpio",
+   "aliases": [],
+   "wiki": "Scorpius",
+   "popularity": 17930
+  },
+  {
+   "name": "Capricorn",
+   "aliases": [],
+   "wiki": "Capricornus",
+   "popularity": 15692
+  },
+  {
+   "name": "Argo Navis",
+   "aliases": [],
+   "wiki": "Argo Navis (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Teapot",
+   "aliases": [],
+   "wiki": "Sagittarius (constellation)",
+   "popularity": 26636
+  },
+  {
+   "name": "Northern Cross",
+   "aliases": [],
+   "wiki": "Cygnus (constellation)",
+   "popularity": 20969
+  },
+  {
+   "name": "False Cross",
+   "aliases": [],
+   "wiki": "False Cross (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Diamond Cross",
+   "aliases": [],
+   "wiki": "Diamond Cross (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Makaliʻi",
+   "aliases": [],
+   "wiki": "Pleiades",
+   "popularity": 94687
+  },
+  {
+   "name": "Matariki",
+   "aliases": [],
+   "wiki": "Pleiades",
+   "popularity": 94687
+  },
+  {
+   "name": "Subaru",
+   "aliases": [],
+   "wiki": "Pleiades",
+   "popularity": 94687
+  },
+  {
+   "name": "Polaris",
+   "aliases": [],
+   "wiki": "Polaris (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "North Star",
+   "aliases": [],
+   "wiki": "Polaris",
+   "popularity": 69432
+  },
+  {
+   "name": "Sirius",
+   "aliases": [],
+   "wiki": "Sirius (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Betelgeuse",
+   "aliases": [],
+   "wiki": "Betelgeuse (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Rigel",
+   "aliases": [],
+   "wiki": "Rigel (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Vega",
+   "aliases": [],
+   "wiki": "Vega (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Antares",
+   "aliases": [],
+   "wiki": "Antares (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Arcturus",
+   "aliases": [],
+   "wiki": "Arcturus (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Aldebaran",
+   "aliases": [],
+   "wiki": "Aldebaran (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Spica",
+   "aliases": [],
+   "wiki": "Spica (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Deneb",
+   "aliases": [],
+   "wiki": "Deneb (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Altair",
+   "aliases": [],
+   "wiki": "Altair (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Canopus",
+   "aliases": [],
+   "wiki": "Canopus (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Hōkūleʻa",
+   "aliases": [],
+   "wiki": "Arcturus",
+   "popularity": 26845
+  },
+  {
+   "name": "Milky Way",
+   "aliases": [],
+   "wiki": "Milky Way (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Andromeda Galaxy",
+   "aliases": [],
+   "wiki": "Andromeda Galaxy (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Magellanic Clouds",
+   "aliases": [],
+   "wiki": "Magellanic Clouds (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Orion Nebula",
+   "aliases": [],
+   "wiki": "Orion Nebula (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Crab Nebula",
+   "aliases": [],
+   "wiki": "Crab Nebula (constellation)",
+   "popularity": null,
+   "flag": "missing-page"
   }
  ]
 }

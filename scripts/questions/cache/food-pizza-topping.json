@@ -1,6 +1,6 @@
 {
  "id": "food-pizza-topping",
- "fetchedAt": "2026-12-06T10:09:15.221Z",
+ "fetchedAt": "2026-12-06T12:00:43.859Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -306,6 +306,554 @@
    "aliases": [],
    "wiki": "Buffalo wing",
    "popularity": 27905
+  },
+  {
+   "name": "Chorizo",
+   "aliases": [],
+   "wiki": "Chorizo",
+   "popularity": 30540
+  },
+  {
+   "name": "Pancetta",
+   "aliases": [],
+   "wiki": "Pancetta",
+   "popularity": 15914
+  },
+  {
+   "name": "Capers",
+   "aliases": [
+    "caper"
+   ],
+   "wiki": "Caper",
+   "popularity": 50645
+  },
+  {
+   "name": "Roasted red peppers",
+   "aliases": [
+    "red peppers",
+    "red pepper"
+   ],
+   "wiki": "Bell pepper",
+   "popularity": 35437
+  },
+  {
+   "name": "Green olives",
+   "aliases": [
+    "green olive"
+   ],
+   "wiki": "Olive",
+   "popularity": 42073
+  },
+  {
+   "name": "Kalamata olives",
+   "aliases": [
+    "kalamata"
+   ],
+   "wiki": "Kalamata olive",
+   "popularity": 8295
+  },
+  {
+   "name": "Goat cheese",
+   "aliases": [
+    "chevre"
+   ],
+   "wiki": "Goat cheese",
+   "popularity": 8352
+  },
+  {
+   "name": "Gorgonzola",
+   "aliases": [],
+   "wiki": "Gorgonzola",
+   "popularity": 16959
+  },
+  {
+   "name": "Provolone",
+   "aliases": [],
+   "wiki": "Provolone",
+   "popularity": 15023
+  },
+  {
+   "name": "Cheddar",
+   "aliases": [
+    "cheddar cheese"
+   ],
+   "wiki": "Cheddar",
+   "popularity": 6159
+  },
+  {
+   "name": "Burrata",
+   "aliases": [],
+   "wiki": "Burrata",
+   "popularity": 30082
+  },
+  {
+   "name": "Fresh mozzarella",
+   "aliases": [
+    "buffalo mozzarella"
+   ],
+   "wiki": "Mozzarella di bufala Campana",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pepperoncini",
+   "aliases": [],
+   "wiki": "Friggitello",
+   "popularity": 3990
+  },
+  {
+   "name": "Caramelized onions",
+   "aliases": [
+    "caramelized onion"
+   ],
+   "wiki": "Caramelization",
+   "popularity": 7913
+  },
+  {
+   "name": "Roasted garlic",
+   "aliases": [],
+   "wiki": "Roasted garlic",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Truffle",
+   "aliases": [
+    "truffles",
+    "truffle oil"
+   ],
+   "wiki": "Truffle",
+   "popularity": 54219
+  },
+  {
+   "name": "Potato",
+   "aliases": [
+    "potatoes"
+   ],
+   "wiki": "Potato",
+   "popularity": 102628
+  },
+  {
+   "name": "Sweet potato",
+   "aliases": [],
+   "wiki": "Sweet potato",
+   "popularity": 73333
+  },
+  {
+   "name": "Clams",
+   "aliases": [
+    "clam"
+   ],
+   "wiki": "Clam",
+   "popularity": 21944
+  },
+  {
+   "name": "Tuna",
+   "aliases": [],
+   "wiki": "Tuna",
+   "popularity": 40772
+  },
+  {
+   "name": "Smoked salmon",
+   "aliases": [
+    "salmon"
+   ],
+   "wiki": "Smoked salmon",
+   "popularity": 7794
+  },
+  {
+   "name": "Crab",
+   "aliases": [],
+   "wiki": "Crab",
+   "popularity": 44587
+  },
+  {
+   "name": "Lobster",
+   "aliases": [],
+   "wiki": "Lobster",
+   "popularity": 42389
+  },
+  {
+   "name": "Calamari",
+   "aliases": [
+    "squid"
+   ],
+   "wiki": "Squid as food",
+   "popularity": 17397
+  },
+  {
+   "name": "Mussels",
+   "aliases": [
+    "mussel"
+   ],
+   "wiki": "Mussel",
+   "popularity": 24377
+  },
+  {
+   "name": "Steak",
+   "aliases": [
+    "philly cheesesteak"
+   ],
+   "wiki": "Steak",
+   "popularity": 22690
+  },
+  {
+   "name": "Pulled pork",
+   "aliases": [],
+   "wiki": "Pulled pork",
+   "popularity": 6038
+  },
+  {
+   "name": "Carnitas",
+   "aliases": [],
+   "wiki": "Carnitas",
+   "popularity": 16915
+  },
+  {
+   "name": "Gyro meat",
+   "aliases": [
+    "gyro"
+   ],
+   "wiki": "Gyros",
+   "popularity": 38550
+  },
+  {
+   "name": "Pastrami",
+   "aliases": [],
+   "wiki": "Pastrami",
+   "popularity": 47317
+  },
+  {
+   "name": "Brisket",
+   "aliases": [],
+   "wiki": "Brisket",
+   "popularity": 34808
+  },
+  {
+   "name": "Hot dog",
+   "aliases": [
+    "hot dogs"
+   ],
+   "wiki": "Hot dog",
+   "popularity": 145343
+  },
+  {
+   "name": "Mortadella",
+   "aliases": [],
+   "wiki": "Mortadella",
+   "popularity": 34717
+  },
+  {
+   "name": "Nduja",
+   "aliases": [
+    "'nduja"
+   ],
+   "wiki": "'Nduja",
+   "popularity": 35918
+  },
+  {
+   "name": "Soppressata",
+   "aliases": [],
+   "wiki": "Soppressata",
+   "popularity": 11086
+  },
+  {
+   "name": "Capicola",
+   "aliases": [
+    "capocollo",
+    "gabagool"
+   ],
+   "wiki": "Capocollo",
+   "popularity": 37762
+  },
+  {
+   "name": "Chicken tikka",
+   "aliases": [
+    "tikka masala"
+   ],
+   "wiki": "Chicken tikka masala",
+   "popularity": 65074
+  },
+  {
+   "name": "Bulgogi",
+   "aliases": [],
+   "wiki": "Bulgogi",
+   "popularity": 24939
+  },
+  {
+   "name": "Kimchi",
+   "aliases": [],
+   "wiki": "Kimchi",
+   "popularity": 60270
+  },
+  {
+   "name": "Paneer",
+   "aliases": [],
+   "wiki": "Paneer",
+   "popularity": 33875
+  },
+  {
+   "name": "Kale",
+   "aliases": [],
+   "wiki": "Kale",
+   "popularity": 35541
+  },
+  {
+   "name": "Cauliflower",
+   "aliases": [],
+   "wiki": "Cauliflower",
+   "popularity": 27290
+  },
+  {
+   "name": "Asparagus",
+   "aliases": [],
+   "wiki": "Asparagus",
+   "popularity": 26253
+  },
+  {
+   "name": "Brussels sprouts",
+   "aliases": [
+    "brussel sprouts"
+   ],
+   "wiki": "Brussels sprout",
+   "popularity": 49639
+  },
+  {
+   "name": "Butternut squash",
+   "aliases": [],
+   "wiki": "Butternut squash",
+   "popularity": 44257
+  },
+  {
+   "name": "Peas",
+   "aliases": [
+    "pea"
+   ],
+   "wiki": "Pea",
+   "popularity": 32495
+  },
+  {
+   "name": "Cherry tomatoes",
+   "aliases": [
+    "cherry tomato"
+   ],
+   "wiki": "Cherry tomato",
+   "popularity": 9284
+  },
+  {
+   "name": "Avocado",
+   "aliases": [],
+   "wiki": "Avocado",
+   "popularity": 85560
+  },
+  {
+   "name": "Fig",
+   "aliases": [
+    "figs"
+   ],
+   "wiki": "Fig",
+   "popularity": 63952
+  },
+  {
+   "name": "Pear",
+   "aliases": [],
+   "wiki": "Pear",
+   "popularity": 32226
+  },
+  {
+   "name": "Apple",
+   "aliases": [],
+   "wiki": "Apple",
+   "popularity": 133384
+  },
+  {
+   "name": "Peach",
+   "aliases": [],
+   "wiki": "Peach",
+   "popularity": 32674
+  },
+  {
+   "name": "Mango",
+   "aliases": [],
+   "wiki": "Mango",
+   "popularity": 51562
+  },
+  {
+   "name": "Cranberries",
+   "aliases": [
+    "cranberry"
+   ],
+   "wiki": "Cranberry",
+   "popularity": 57633
+  },
+  {
+   "name": "Walnuts",
+   "aliases": [
+    "walnut"
+   ],
+   "wiki": "Walnut",
+   "popularity": 32404
+  },
+  {
+   "name": "Pine nuts",
+   "aliases": [
+    "pine nut"
+   ],
+   "wiki": "Pine nut",
+   "popularity": 30125
+  },
+  {
+   "name": "Oregano",
+   "aliases": [],
+   "wiki": "Oregano",
+   "popularity": 26690
+  },
+  {
+   "name": "Red pepper flakes",
+   "aliases": [
+    "crushed red pepper",
+    "chili flakes"
+   ],
+   "wiki": "Crushed red pepper",
+   "popularity": 5953
+  },
+  {
+   "name": "Ranch",
+   "aliases": [
+    "ranch dressing"
+   ],
+   "wiki": "Ranch dressing",
+   "popularity": 66988
+  },
+  {
+   "name": "Barbecue sauce",
+   "aliases": [
+    "bbq sauce"
+   ],
+   "wiki": "Barbecue sauce",
+   "popularity": 11512
+  },
+  {
+   "name": "Alfredo sauce",
+   "aliases": [
+    "alfredo"
+   ],
+   "wiki": "Fettuccine Alfredo",
+   "popularity": 40341
+  },
+  {
+   "name": "Buffalo sauce",
+   "aliases": [
+    "hot sauce"
+   ],
+   "wiki": "Hot sauce",
+   "popularity": 9163
+  },
+  {
+   "name": "Sriracha",
+   "aliases": [],
+   "wiki": "Sriracha",
+   "popularity": 48628
+  },
+  {
+   "name": "Honey",
+   "aliases": [],
+   "wiki": "Honey",
+   "popularity": 49512
+  },
+  {
+   "name": "Balsamic glaze",
+   "aliases": [
+    "balsamic"
+   ],
+   "wiki": "Balsamic vinegar",
+   "popularity": 18356
+  },
+  {
+   "name": "Macaroni and cheese",
+   "aliases": [
+    "mac and cheese"
+   ],
+   "wiki": "Macaroni and cheese",
+   "popularity": 78769
+  },
+  {
+   "name": "French fries",
+   "aliases": [
+    "fries"
+   ],
+   "wiki": "French fries",
+   "popularity": 60161
+  },
+  {
+   "name": "Taco meat",
+   "aliases": [
+    "taco"
+   ],
+   "wiki": "Taco",
+   "popularity": 39652
+  },
+  {
+   "name": "Refried beans",
+   "aliases": [
+    "beans"
+   ],
+   "wiki": "Refried beans",
+   "popularity": 12683
+  },
+  {
+   "name": "Black beans",
+   "aliases": [
+    "black bean"
+   ],
+   "wiki": "Black turtle bean",
+   "popularity": 14545
+  },
+  {
+   "name": "Jalapeño poppers",
+   "aliases": [
+    "poppers"
+   ],
+   "wiki": "Jalapeño popper",
+   "popularity": 6137
+  },
+  {
+   "name": "Fried egg",
+   "aliases": [],
+   "wiki": "Fried egg",
+   "popularity": 11553
+  },
+  {
+   "name": "Ham and pineapple",
+   "aliases": [
+    "hawaiian"
+   ],
+   "wiki": "Hawaiian pizza",
+   "popularity": 22994
+  },
+  {
+   "name": "Portuguese sausage",
+   "aliases": [],
+   "wiki": "Linguiça",
+   "popularity": 5889
+  },
+  {
+   "name": "Teriyaki chicken",
+   "aliases": [],
+   "wiki": "Teriyaki",
+   "popularity": 17925
+  },
+  {
+   "name": "Char siu",
+   "aliases": [],
+   "wiki": "Char siu",
+   "popularity": 21747
+  },
+  {
+   "name": "Furikake",
+   "aliases": [],
+   "wiki": "Furikake",
+   "popularity": 26957
   }
  ]
 }

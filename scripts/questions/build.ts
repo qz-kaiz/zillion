@@ -6,31 +6,47 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { GENRES } from '../../src/core/genre';
 import type { Question, ValidAnswer } from '../../src/core/model';
+import { compactKey, keyVariants } from '../../src/core/normalize';
 import { handRatingToPopularity } from '../../src/core/popularity';
 import { slug } from './build-hand-rated';
 import { allSpecs } from './specs';
 import type { CacheFile, QuestionSpec } from './spec';
 
 const CACHE = 'scripts/questions/cache';
-const norm = (s: string) =>
-  s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const compact = (s: string) => compactKey(s);
 
 const capitalize = (s: string) => (s[0] ?? '').toUpperCase() + s.slice(1);
 
 export function questionFromCache(spec: QuestionSpec, cache: CacheFile): Question {
   const validAnswers: ValidAnswer[] = [];
   const owner = new Map<string, string>();
+  const byWiki = new Map<string, ValidAnswer>();
+  // Spellings compare without spaces and with plural endings stripped, as the
+  // in-game matcher does, so "Lau lau" or "Malasadas" can't become a second answer.
+  const owned = (s: string) => keyVariants(compact(s)).some((k) => owner.has(k));
   for (const a of cache.answers) {
     const canonical = spec.popularity === 'frequency' ? capitalize(a.name) : a.name;
+    // Two names for the same Wikipedia article are one answer: the later one becomes an alias.
+    const same = a.wiki && !a.flag ? byWiki.get(a.wiki) : undefined;
+    if (same) {
+      for (const s of [canonical, ...a.aliases]) {
+        if (owned(s)) continue;
+        same.aliases.push(s);
+        owner.set(compact(s), same.id);
+      }
+      continue;
+    }
     let id = slug(canonical) || slug(a.name) || `a${validAnswers.length}`;
     for (let n = 2; validAnswers.some((v) => v.id === id); n++) id = `${slug(canonical)}-${n}`;
     // A spelling may belong to one answer only: first answer wins.
-    if (owner.has(norm(canonical))) continue;
-    const aliases = a.aliases.filter((s) => !owner.has(norm(s)) && norm(s) !== norm(canonical));
-    for (const s of [canonical, ...aliases]) owner.set(norm(s), id);
+    if (owned(canonical)) continue;
+    const aliases = a.aliases.filter((s) => !owned(s) && compact(s) !== compact(canonical));
+    for (const s of [canonical, ...aliases]) owner.set(compact(s), id);
     const popularity =
       a.popularity === null ? undefined : spec.popularity === 'hand' ? handRatingToPopularity(a.popularity) : a.popularity;
-    validAnswers.push({ id, canonical, aliases, ...(popularity === undefined ? {} : { popularity }) });
+    const v: ValidAnswer = { id, canonical, aliases, ...(popularity === undefined ? {} : { popularity }) };
+    validAnswers.push(v);
+    if (a.wiki && !a.flag) byWiki.set(a.wiki, v);
   }
   return {
     id: spec.id,

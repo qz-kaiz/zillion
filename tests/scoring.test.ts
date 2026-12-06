@@ -31,7 +31,7 @@ describe('pointsFor', () => {
     expect(pointsFor(0.6)).toBe(10);
     expect(pointsFor(0.1)).toBe(20);
     expect(pointsFor(0.01)).toBe(60);
-    expect(pointsFor(0.001)).toBe(100);
+    expect(pointsFor(0.0005)).toBe(100);
     expect(pointsFor(0)).toBe(MAX_POINTS);
   });
   it('steps by 10 or 15 between planets', () => {
@@ -71,8 +71,8 @@ describe('destinationFor', () => {
     expect(destinationFor(0.015)!.id).toBe('jupiter');
     expect(destinationFor(0.01)!.id).toBe('saturn');
     expect(destinationFor(0.005)!.id).toBe('uranus');
-    expect(destinationFor(0.002)!.id).toBe('neptune');
-    expect(destinationFor(0.001)!.id).toBe('pluto');
+    expect(destinationFor(0.001)!.id).toBe('neptune');
+    expect(destinationFor(0.0005)!.id).toBe('pluto');
     expect(destinationFor(0)!.id).toBe('pluto');
   });
 

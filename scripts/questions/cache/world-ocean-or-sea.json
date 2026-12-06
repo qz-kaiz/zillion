@@ -1,6 +1,6 @@
 {
  "id": "world-ocean-or-sea",
- "fetchedAt": "2026-12-06T10:10:21.029Z",
+ "fetchedAt": "2026-12-06T12:04:39.231Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -274,6 +274,566 @@
    "aliases": [],
    "wiki": "Andaman Sea",
    "popularity": 11261
+  },
+  {
+   "name": "Pacific",
+   "aliases": [
+    "pacific"
+   ],
+   "wiki": "Pacific Ocean",
+   "popularity": 133968
+  },
+  {
+   "name": "Atlantic",
+   "aliases": [],
+   "wiki": "Atlantic Ocean",
+   "popularity": 116879
+  },
+  {
+   "name": "Indian",
+   "aliases": [],
+   "wiki": "Indian",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Arctic",
+   "aliases": [],
+   "wiki": "Arctic",
+   "popularity": 41978
+  },
+  {
+   "name": "Antarctic Ocean",
+   "aliases": [
+    "antarctic"
+   ],
+   "wiki": "Southern Ocean",
+   "popularity": 41425
+  },
+  {
+   "name": "Gulf of California",
+   "aliases": [
+    "sea of cortez"
+   ],
+   "wiki": "Gulf of California",
+   "popularity": 22296
+  },
+  {
+   "name": "Gulf of Alaska",
+   "aliases": [],
+   "wiki": "Gulf of Alaska",
+   "popularity": 3643
+  },
+  {
+   "name": "Gulf of Maine",
+   "aliases": [],
+   "wiki": "Gulf of Maine",
+   "popularity": 6126
+  },
+  {
+   "name": "Gulf of St. Lawrence",
+   "aliases": [],
+   "wiki": "Gulf of St. Lawrence",
+   "popularity": 6861
+  },
+  {
+   "name": "Hudson Bay",
+   "aliases": [],
+   "wiki": "Hudson Bay",
+   "popularity": 34919
+  },
+  {
+   "name": "Baffin Bay",
+   "aliases": [],
+   "wiki": "Baffin Bay",
+   "popularity": 5274
+  },
+  {
+   "name": "Beaufort Sea",
+   "aliases": [],
+   "wiki": "Beaufort Sea",
+   "popularity": 6927
+  },
+  {
+   "name": "Chukchi Sea",
+   "aliases": [],
+   "wiki": "Chukchi Sea",
+   "popularity": 6071
+  },
+  {
+   "name": "Laptev Sea",
+   "aliases": [],
+   "wiki": "Laptev Sea",
+   "popularity": 3463
+  },
+  {
+   "name": "Kara Sea",
+   "aliases": [],
+   "wiki": "Kara Sea",
+   "popularity": 7397
+  },
+  {
+   "name": "East Siberian Sea",
+   "aliases": [],
+   "wiki": "East Siberian Sea",
+   "popularity": 1964
+  },
+  {
+   "name": "White Sea",
+   "aliases": [],
+   "wiki": "White Sea",
+   "popularity": 14131
+  },
+  {
+   "name": "Greenland Sea",
+   "aliases": [],
+   "wiki": "Greenland Sea",
+   "popularity": 1981
+  },
+  {
+   "name": "Pechora Sea",
+   "aliases": [],
+   "wiki": "Pechora Sea",
+   "popularity": 615
+  },
+  {
+   "name": "Lincoln Sea",
+   "aliases": [],
+   "wiki": "Lincoln Sea",
+   "popularity": 1277
+  },
+  {
+   "name": "Bay of Biscay",
+   "aliases": [],
+   "wiki": "Bay of Biscay",
+   "popularity": 22465
+  },
+  {
+   "name": "Alboran Sea",
+   "aliases": [],
+   "wiki": "Alboran Sea",
+   "popularity": 3844
+  },
+  {
+   "name": "Balearic Sea",
+   "aliases": [],
+   "wiki": "Balearic Sea",
+   "popularity": 3395
+  },
+  {
+   "name": "Ligurian Sea",
+   "aliases": [],
+   "wiki": "Ligurian Sea",
+   "popularity": 4555
+  },
+  {
+   "name": "Sea of Marmara",
+   "aliases": [],
+   "wiki": "Sea of Marmara",
+   "popularity": 18176
+  },
+  {
+   "name": "Sea of Azov",
+   "aliases": [],
+   "wiki": "Sea of Azov",
+   "popularity": 22699
+  },
+  {
+   "name": "Levantine Sea",
+   "aliases": [],
+   "wiki": "Levantine Sea",
+   "popularity": 5485
+  },
+  {
+   "name": "Libyan Sea",
+   "aliases": [],
+   "wiki": "Libyan Sea",
+   "popularity": 2063
+  },
+  {
+   "name": "Sea of Crete",
+   "aliases": [],
+   "wiki": "Sea of Crete",
+   "popularity": 1611
+  },
+  {
+   "name": "Gulf of Aden",
+   "aliases": [],
+   "wiki": "Gulf of Aden",
+   "popularity": 13564
+  },
+  {
+   "name": "Gulf of Oman",
+   "aliases": [],
+   "wiki": "Gulf of Oman",
+   "popularity": 8739
+  },
+  {
+   "name": "Gulf of Aqaba",
+   "aliases": [],
+   "wiki": "Gulf of Aqaba",
+   "popularity": 12258
+  },
+  {
+   "name": "Gulf of Suez",
+   "aliases": [],
+   "wiki": "Gulf of Suez",
+   "popularity": 3122
+  },
+  {
+   "name": "Gulf of Thailand",
+   "aliases": [],
+   "wiki": "Gulf of Thailand",
+   "popularity": 8496
+  },
+  {
+   "name": "Gulf of Tonkin",
+   "aliases": [],
+   "wiki": "Gulf of Tonkin",
+   "popularity": 5720
+  },
+  {
+   "name": "Gulf of Carpentaria",
+   "aliases": [],
+   "wiki": "Gulf of Carpentaria",
+   "popularity": 20723
+  },
+  {
+   "name": "Gulf of Guinea",
+   "aliases": [],
+   "wiki": "Gulf of Guinea",
+   "popularity": 12395
+  },
+  {
+   "name": "Gulf of Bothnia",
+   "aliases": [],
+   "wiki": "Gulf of Bothnia",
+   "popularity": 8548
+  },
+  {
+   "name": "Gulf of Finland",
+   "aliases": [],
+   "wiki": "Gulf of Finland",
+   "popularity": 14765
+  },
+  {
+   "name": "Gulf of Riga",
+   "aliases": [],
+   "wiki": "Gulf of Riga",
+   "popularity": 1490
+  },
+  {
+   "name": "Bohai Sea",
+   "aliases": [],
+   "wiki": "Bohai Sea",
+   "popularity": 6924
+  },
+  {
+   "name": "Seto Inland Sea",
+   "aliases": [],
+   "wiki": "Seto Inland Sea",
+   "popularity": 10080
+  },
+  {
+   "name": "Celebes Sea",
+   "aliases": [],
+   "wiki": "Celebes Sea",
+   "popularity": 3195
+  },
+  {
+   "name": "Sulu Sea",
+   "aliases": [],
+   "wiki": "Sulu Sea",
+   "popularity": 3383
+  },
+  {
+   "name": "Banda Sea",
+   "aliases": [],
+   "wiki": "Banda Sea",
+   "popularity": 2861
+  },
+  {
+   "name": "Flores Sea",
+   "aliases": [],
+   "wiki": "Flores Sea",
+   "popularity": 1198
+  },
+  {
+   "name": "Timor Sea",
+   "aliases": [],
+   "wiki": "Timor Sea",
+   "popularity": 3035
+  },
+  {
+   "name": "Arafura Sea",
+   "aliases": [],
+   "wiki": "Arafura Sea",
+   "popularity": 4288
+  },
+  {
+   "name": "Solomon Sea",
+   "aliases": [],
+   "wiki": "Solomon Sea",
+   "popularity": 1254
+  },
+  {
+   "name": "Bismarck Sea",
+   "aliases": [],
+   "wiki": "Bismarck Sea",
+   "popularity": 2040
+  },
+  {
+   "name": "Halmahera Sea",
+   "aliases": [],
+   "wiki": "Halmahera Sea",
+   "popularity": 389
+  },
+  {
+   "name": "Molucca Sea",
+   "aliases": [],
+   "wiki": "Molucca Sea",
+   "popularity": 973
+  },
+  {
+   "name": "Savu Sea",
+   "aliases": [],
+   "wiki": "Savu Sea",
+   "popularity": 448
+  },
+  {
+   "name": "Bali Sea",
+   "aliases": [],
+   "wiki": "Bali Sea",
+   "popularity": 866
+  },
+  {
+   "name": "Ceram Sea",
+   "aliases": [],
+   "wiki": "Seram Sea",
+   "popularity": 367
+  },
+  {
+   "name": "Mindanao Sea",
+   "aliases": [],
+   "wiki": "Mindanao Sea",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Visayan Sea",
+   "aliases": [],
+   "wiki": "Visayan Sea",
+   "popularity": 392
+  },
+  {
+   "name": "Sibuyan Sea",
+   "aliases": [],
+   "wiki": "Sibuyan Sea",
+   "popularity": 651
+  },
+  {
+   "name": "Camotes Sea",
+   "aliases": [],
+   "wiki": "Camotes Sea",
+   "popularity": 294
+  },
+  {
+   "name": "Bohol Sea",
+   "aliases": [],
+   "wiki": "Bohol Sea",
+   "popularity": 608
+  },
+  {
+   "name": "Laccadive Sea",
+   "aliases": [],
+   "wiki": "Laccadive Sea",
+   "popularity": 5842
+  },
+  {
+   "name": "Scotia Sea",
+   "aliases": [],
+   "wiki": "Scotia Sea",
+   "popularity": 2024
+  },
+  {
+   "name": "Bellingshausen Sea",
+   "aliases": [],
+   "wiki": "Bellingshausen Sea",
+   "popularity": 1259
+  },
+  {
+   "name": "Amundsen Sea",
+   "aliases": [],
+   "wiki": "Amundsen Sea",
+   "popularity": 991
+  },
+  {
+   "name": "Argentine Sea",
+   "aliases": [],
+   "wiki": "Argentine Sea",
+   "popularity": 1224
+  },
+  {
+   "name": "Sea of the Hebrides",
+   "aliases": [],
+   "wiki": "Sea of the Hebrides",
+   "popularity": 1095
+  },
+  {
+   "name": "Wadden Sea",
+   "aliases": [],
+   "wiki": "Wadden Sea",
+   "popularity": 10314
+  },
+  {
+   "name": "Kattegat",
+   "aliases": [],
+   "wiki": "Kattegat",
+   "popularity": 16359
+  },
+  {
+   "name": "Skagerrak",
+   "aliases": [],
+   "wiki": "Skagerrak",
+   "popularity": 7606
+  },
+  {
+   "name": "Bothnian Sea",
+   "aliases": [],
+   "wiki": "Bothnian Sea",
+   "popularity": 1072
+  },
+  {
+   "name": "Archipelago Sea",
+   "aliases": [],
+   "wiki": "Archipelago Sea",
+   "popularity": 3638
+  },
+  {
+   "name": "Sea of Åland",
+   "aliases": [],
+   "wiki": "Sea of Åland",
+   "popularity": 566
+  },
+  {
+   "name": "Great Australian Bight",
+   "aliases": [],
+   "wiki": "Great Australian Bight",
+   "popularity": 8434
+  },
+  {
+   "name": "Salish Sea",
+   "aliases": [],
+   "wiki": "Salish Sea",
+   "popularity": 14452
+  },
+  {
+   "name": "Chesapeake Bay",
+   "aliases": [],
+   "wiki": "Chesapeake Bay",
+   "popularity": 34453
+  },
+  {
+   "name": "Cape Cod Bay",
+   "aliases": [],
+   "wiki": "Cape Cod Bay",
+   "popularity": 1856
+  },
+  {
+   "name": "Massachusetts Bay",
+   "aliases": [],
+   "wiki": "Massachusetts Bay",
+   "popularity": 2359
+  },
+  {
+   "name": "Monterey Bay",
+   "aliases": [],
+   "wiki": "Monterey Bay",
+   "popularity": 10530
+  },
+  {
+   "name": "San Francisco Bay",
+   "aliases": [],
+   "wiki": "San Francisco Bay",
+   "popularity": 15566
+  },
+  {
+   "name": "Mar Menor",
+   "aliases": [],
+   "wiki": "Mar Menor",
+   "popularity": 3812
+  },
+  {
+   "name": "Thracian Sea",
+   "aliases": [],
+   "wiki": "Thracian Sea",
+   "popularity": 837
+  },
+  {
+   "name": "Myrtoan Sea",
+   "aliases": [],
+   "wiki": "Myrtoan Sea",
+   "popularity": 687
+  },
+  {
+   "name": "Icarian Sea",
+   "aliases": [],
+   "wiki": "Icarian Sea",
+   "popularity": 2058
+  },
+  {
+   "name": "Sea of Sardinia",
+   "aliases": [],
+   "wiki": "Sea of Sardinia",
+   "popularity": 629
+  },
+  {
+   "name": "Sea of Sicily",
+   "aliases": [],
+   "wiki": "Strait of Sicily",
+   "popularity": 2769
+  },
+  {
+   "name": "Cantabrian Sea",
+   "aliases": [],
+   "wiki": "Cantabrian Sea",
+   "popularity": 4491
+  },
+  {
+   "name": "Bay of Fundy",
+   "aliases": [],
+   "wiki": "Bay of Fundy",
+   "popularity": 19255
+  },
+  {
+   "name": "World Ocean",
+   "aliases": [],
+   "wiki": "Ocean",
+   "popularity": 77032
+  },
+  {
+   "name": "Panthalassa",
+   "aliases": [],
+   "wiki": "Panthalassa",
+   "popularity": 9876
+  },
+  {
+   "name": "Tethys Ocean",
+   "aliases": [],
+   "wiki": "Tethys Ocean",
+   "popularity": 19790
+  },
+  {
+   "name": "Iapetus Ocean",
+   "aliases": [],
+   "wiki": "Iapetus Ocean",
+   "popularity": 4290
+  },
+  {
+   "name": "Western Interior Seaway",
+   "aliases": [],
+   "wiki": "Western Interior Seaway",
+   "popularity": 16778
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "entertainment-marvel-hero",
- "fetchedAt": "2026-12-06T10:09:59.691Z",
+ "fetchedAt": "2026-12-06T12:03:27.220Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -440,6 +440,822 @@
    "aliases": [],
    "wiki": "Echo (Marvel Comics)",
    "popularity": 14005
+  },
+  {
+   "name": "Spider-Woman",
+   "aliases": [],
+   "wiki": "Spider-Woman",
+   "popularity": 7028
+  },
+  {
+   "name": "Silk",
+   "aliases": [],
+   "wiki": "Silk (character)",
+   "popularity": 19560
+  },
+  {
+   "name": "Spider-Man 2099",
+   "aliases": [],
+   "wiki": "Spider-Man 2099",
+   "popularity": 22563
+  },
+  {
+   "name": "Cloak and Dagger",
+   "aliases": [],
+   "wiki": "Cloak and Dagger",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hulkling",
+   "aliases": [],
+   "wiki": "Hulkling",
+   "popularity": 31759
+  },
+  {
+   "name": "Wiccan",
+   "aliases": [],
+   "wiki": "Wiccan (character)",
+   "popularity": 96986
+  },
+  {
+   "name": "Speed",
+   "aliases": [],
+   "wiki": "Speed (character)",
+   "popularity": 124240
+  },
+  {
+   "name": "Kate Bishop",
+   "aliases": [],
+   "wiki": "Hawkeye (Kate Bishop)",
+   "popularity": 32250
+  },
+  {
+   "name": "Patriot",
+   "aliases": [],
+   "wiki": "Patriot (Marvel Comics)",
+   "popularity": 8898
+  },
+  {
+   "name": "Stature",
+   "aliases": [],
+   "wiki": "Cassie Lang",
+   "popularity": 17076
+  },
+  {
+   "name": "Ironheart",
+   "aliases": [],
+   "wiki": "Iron Heart",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Riri Williams",
+   "aliases": [],
+   "wiki": "Ironheart (character)",
+   "popularity": 25247
+  },
+  {
+   "name": "Shuri",
+   "aliases": [],
+   "wiki": "Shuri",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Okoye",
+   "aliases": [],
+   "wiki": "Okoye",
+   "popularity": 229
+  },
+  {
+   "name": "M'Baku",
+   "aliases": [],
+   "wiki": "Man-Ape",
+   "popularity": 7850
+  },
+  {
+   "name": "White Wolf",
+   "aliases": [],
+   "wiki": "Bucky Barnes",
+   "popularity": 38039
+  },
+  {
+   "name": "U.S. Agent",
+   "aliases": [
+    "john walker"
+   ],
+   "wiki": "John Walker (character)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Quake",
+   "aliases": [],
+   "wiki": "Daisy Johnson",
+   "popularity": 11265
+  },
+  {
+   "name": "Mockingbird",
+   "aliases": [],
+   "wiki": "Mockingbird (character)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Black Knight",
+   "aliases": [],
+   "wiki": "Black Knight (Dane Whitman)",
+   "popularity": 30228
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "wiki": "Hercules (Marvel Comics)",
+   "popularity": 12016
+  },
+  {
+   "name": "Valkyrie",
+   "aliases": [],
+   "wiki": "Valkyrie (Marvel Comics)",
+   "popularity": 10658
+  },
+  {
+   "name": "Sif",
+   "aliases": [],
+   "wiki": "Sif (character)",
+   "popularity": 5940
+  },
+  {
+   "name": "Beta Ray Bill",
+   "aliases": [],
+   "wiki": "Beta Ray Bill",
+   "popularity": 18649
+  },
+  {
+   "name": "Quicksilver",
+   "aliases": [],
+   "wiki": "Quicksilver (Marvel Comics)",
+   "popularity": 45154
+  },
+  {
+   "name": "Wonder Man",
+   "aliases": [],
+   "wiki": "Wonder Man",
+   "popularity": 40253
+  },
+  {
+   "name": "Tigra",
+   "aliases": [],
+   "wiki": "Tigra",
+   "popularity": 9565
+  },
+  {
+   "name": "Hellcat",
+   "aliases": [],
+   "wiki": "Patsy Walker",
+   "popularity": 11086
+  },
+  {
+   "name": "Monica Rambeau",
+   "aliases": [],
+   "wiki": "Monica Rambeau",
+   "popularity": 26682
+  },
+  {
+   "name": "Photon",
+   "aliases": [],
+   "wiki": "Monica Rambeau",
+   "popularity": 26682
+  },
+  {
+   "name": "Spectrum",
+   "aliases": [],
+   "wiki": "Monica Rambeau",
+   "popularity": 26682
+  },
+  {
+   "name": "Blue Marvel",
+   "aliases": [],
+   "wiki": "Blue Marvel",
+   "popularity": 12411
+  },
+  {
+   "name": "Hyperion",
+   "aliases": [],
+   "wiki": "Hyperion (character)",
+   "popularity": 10847
+  },
+  {
+   "name": "Captain Britain",
+   "aliases": [],
+   "wiki": "Captain Britain",
+   "popularity": 13659
+  },
+  {
+   "name": "Psylocke",
+   "aliases": [],
+   "wiki": "Psylocke",
+   "popularity": 17335
+  },
+  {
+   "name": "Jubilee",
+   "aliases": [],
+   "wiki": "Jubilee (character)",
+   "popularity": 35210
+  },
+  {
+   "name": "Kitty Pryde",
+   "aliases": [],
+   "wiki": "Kitty Pryde",
+   "popularity": 47415
+  },
+  {
+   "name": "Shadowcat",
+   "aliases": [],
+   "wiki": "Kitty Pryde",
+   "popularity": 47415
+  },
+  {
+   "name": "Emma Frost",
+   "aliases": [],
+   "wiki": "Emma Frost",
+   "popularity": 43877
+  },
+  {
+   "name": "Magik",
+   "aliases": [],
+   "wiki": "Magik",
+   "popularity": 33567
+  },
+  {
+   "name": "Angel",
+   "aliases": [],
+   "wiki": "List of Marvel Comics characters: A",
+   "popularity": 9038
+  },
+  {
+   "name": "Archangel",
+   "aliases": [],
+   "wiki": "List of Marvel Comics characters: A",
+   "popularity": 9038
+  },
+  {
+   "name": "Havok",
+   "aliases": [],
+   "wiki": "Havok (character)",
+   "popularity": 34090
+  },
+  {
+   "name": "Polaris",
+   "aliases": [],
+   "wiki": "Polaris (Marvel Comics)",
+   "popularity": 29768
+  },
+  {
+   "name": "Banshee",
+   "aliases": [],
+   "wiki": "Banshee (Marvel Comics)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Bishop",
+   "aliases": [],
+   "wiki": "Bishop (Marvel Comics)",
+   "popularity": 19569
+  },
+  {
+   "name": "Cable",
+   "aliases": [],
+   "wiki": "Cable (character)",
+   "popularity": 46729
+  },
+  {
+   "name": "Domino",
+   "aliases": [],
+   "wiki": "Domino (Marvel Comics)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "X-23",
+   "aliases": [],
+   "wiki": "X-23",
+   "popularity": 35672
+  },
+  {
+   "name": "Laura Kinney",
+   "aliases": [],
+   "wiki": "X-23",
+   "popularity": 35672
+  },
+  {
+   "name": "Forge",
+   "aliases": [],
+   "wiki": "Forge (character)",
+   "popularity": 15006
+  },
+  {
+   "name": "Dazzler",
+   "aliases": [],
+   "wiki": "Dazzler",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Sunspot",
+   "aliases": [],
+   "wiki": "Sunspot (character)",
+   "popularity": 9818
+  },
+  {
+   "name": "Wolfsbane",
+   "aliases": [],
+   "wiki": "Wolfsbane (Marvel Comics)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cannonball",
+   "aliases": [],
+   "wiki": "Cannonball (Marvel Comics)",
+   "popularity": 11505
+  },
+  {
+   "name": "Mirage",
+   "aliases": [],
+   "wiki": "Danielle Moonstar",
+   "popularity": 17065
+  },
+  {
+   "name": "Multiple Man",
+   "aliases": [],
+   "wiki": "Jamie Madrox",
+   "popularity": 9442
+  },
+  {
+   "name": "Longshot",
+   "aliases": [],
+   "wiki": "Longshot (character)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Armor",
+   "aliases": [],
+   "wiki": "Armor (Hisako Ichiki)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Negasonic Teenage Warhead",
+   "aliases": [],
+   "wiki": "Negasonic Teenage Warhead",
+   "popularity": 12467
+  },
+  {
+   "name": "Colossus",
+   "aliases": [],
+   "wiki": "Colossus",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Firestar",
+   "aliases": [],
+   "wiki": "Firestar (Marvel Comics)",
+   "popularity": 9890
+  },
+  {
+   "name": "Namora",
+   "aliases": [],
+   "wiki": "Namora",
+   "popularity": 7468
+  },
+  {
+   "name": "Black Bolt",
+   "aliases": [],
+   "wiki": "Black Bolt",
+   "popularity": 23596
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "wiki": "Medusa (Marvel Comics)",
+   "popularity": 6876
+  },
+  {
+   "name": "Crystal",
+   "aliases": [],
+   "wiki": "Crystal (Marvel Comics)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Karnak",
+   "aliases": [],
+   "wiki": "Karnak (character)",
+   "popularity": 4146
+  },
+  {
+   "name": "Gorgon",
+   "aliases": [],
+   "wiki": "Gorgon (Marvel Comics)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kamala Khan",
+   "aliases": [],
+   "wiki": "Kamala Khan",
+   "popularity": 27217
+  },
+  {
+   "name": "Moon Girl",
+   "aliases": [],
+   "wiki": "Moon Girl and Devil Dinosaur",
+   "popularity": 17777
+  },
+  {
+   "name": "Werewolf by Night",
+   "aliases": [],
+   "wiki": "Werewolf by Night",
+   "popularity": 14599
+  },
+  {
+   "name": "Man-Thing",
+   "aliases": [],
+   "wiki": "Man-Thing",
+   "popularity": 18644
+  },
+  {
+   "name": "Elsa Bloodstone",
+   "aliases": [],
+   "wiki": "Elsa Bloodstone",
+   "popularity": 12009
+  },
+  {
+   "name": "Doctor Voodoo",
+   "aliases": [
+    "brother voodoo"
+   ],
+   "wiki": "Jericho Drumm",
+   "popularity": 6248
+  },
+  {
+   "name": "White Tiger",
+   "aliases": [],
+   "wiki": "White Tiger (comics)",
+   "popularity": 2234
+  },
+  {
+   "name": "Misty Knight",
+   "aliases": [],
+   "wiki": "Misty Knight",
+   "popularity": 11696
+  },
+  {
+   "name": "Colleen Wing",
+   "aliases": [],
+   "wiki": "Colleen Wing",
+   "popularity": 6923
+  },
+  {
+   "name": "Elektra",
+   "aliases": [],
+   "wiki": "Elektra (character)",
+   "popularity": 25981
+  },
+  {
+   "name": "Power Man",
+   "aliases": [],
+   "wiki": "Luke Cage",
+   "popularity": 29811
+  },
+  {
+   "name": "Spider-Ham",
+   "aliases": [],
+   "wiki": "Spider-Ham",
+   "popularity": 9863
+  },
+  {
+   "name": "Peni Parker",
+   "aliases": [],
+   "wiki": "Peni Parker",
+   "popularity": 17474
+  },
+  {
+   "name": "Spider-Punk",
+   "aliases": [],
+   "wiki": "Spider-Punk",
+   "popularity": 12560
+  },
+  {
+   "name": "Ultimate Spider-Man",
+   "aliases": [],
+   "wiki": "Ultimate Spider-Man",
+   "popularity": 14912
+  },
+  {
+   "name": "Captain Universe",
+   "aliases": [],
+   "wiki": "Captain Universe",
+   "popularity": 6717
+  },
+  {
+   "name": "Quasar",
+   "aliases": [],
+   "wiki": "Quasar (Marvel Comics)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sersi",
+   "aliases": [],
+   "wiki": "Sersi",
+   "popularity": 6354
+  },
+  {
+   "name": "Ikaris",
+   "aliases": [],
+   "wiki": "Ikaris",
+   "popularity": 5271
+  },
+  {
+   "name": "Thena",
+   "aliases": [],
+   "wiki": "Thena",
+   "popularity": 3618
+  },
+  {
+   "name": "Kingo",
+   "aliases": [],
+   "wiki": "Kingo",
+   "popularity": 90
+  },
+  {
+   "name": "Makkari",
+   "aliases": [],
+   "wiki": "Makkari",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Phastos",
+   "aliases": [],
+   "wiki": "Phastos",
+   "popularity": 3045
+  },
+  {
+   "name": "Gilgamesh",
+   "aliases": [],
+   "wiki": "Forgotten One (character)",
+   "popularity": 4708
+  },
+  {
+   "name": "Ajak",
+   "aliases": [],
+   "wiki": "Ajak",
+   "popularity": 3515
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "wiki": "Sprite (Eternals)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Druig",
+   "aliases": [],
+   "wiki": "Druig",
+   "popularity": 3183
+  },
+  {
+   "name": "Starfox",
+   "aliases": [],
+   "wiki": "Starfox (character)",
+   "popularity": 18955
+  },
+  {
+   "name": "Gladiator",
+   "aliases": [],
+   "wiki": "Gladiator (Kallark)",
+   "popularity": 5665
+  },
+  {
+   "name": "Jessica Drew",
+   "aliases": [],
+   "wiki": "Spider-Woman (Jessica Drew)",
+   "popularity": 19420
+  },
+  {
+   "name": "Julia Carpenter",
+   "aliases": [],
+   "wiki": "Julia Carpenter",
+   "popularity": 10101
+  },
+  {
+   "name": "Sam Wilson",
+   "aliases": [],
+   "wiki": "Samuel Wilson (disambiguation)",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Bucky Barnes",
+   "aliases": [],
+   "wiki": "Bucky Barnes",
+   "popularity": 38039
+  },
+  {
+   "name": "Steve Rogers",
+   "aliases": [],
+   "wiki": "Captain America",
+   "popularity": 92003
+  },
+  {
+   "name": "Tony Stark",
+   "aliases": [],
+   "wiki": "Iron Man",
+   "popularity": 85153
+  },
+  {
+   "name": "Bruce Banner",
+   "aliases": [],
+   "wiki": "Hulk",
+   "popularity": 81980
+  },
+  {
+   "name": "Peter Parker",
+   "aliases": [],
+   "wiki": "Spider-Man",
+   "popularity": 248524
+  },
+  {
+   "name": "Natasha Romanoff",
+   "aliases": [],
+   "wiki": "Black Widow (Natasha Romanova)",
+   "popularity": 29611
+  },
+  {
+   "name": "Clint Barton",
+   "aliases": [],
+   "wiki": "Hawkeye (Clint Barton)",
+   "popularity": 29066
+  },
+  {
+   "name": "Wanda Maximoff",
+   "aliases": [],
+   "wiki": "Scarlet Witch",
+   "popularity": 130198
+  },
+  {
+   "name": "Carol Danvers",
+   "aliases": [],
+   "wiki": "Carol Danvers",
+   "popularity": 36423
+  },
+  {
+   "name": "Scott Lang",
+   "aliases": [],
+   "wiki": "Ant-Man (Scott Lang)",
+   "popularity": 12535
+  },
+  {
+   "name": "Hope van Dyne",
+   "aliases": [],
+   "wiki": "Hope van Dyne",
+   "popularity": 11859
+  },
+  {
+   "name": "Hank Pym",
+   "aliases": [],
+   "wiki": "Hank Pym",
+   "popularity": 36659
+  },
+  {
+   "name": "Janet van Dyne",
+   "aliases": [],
+   "wiki": "Wasp (character)",
+   "popularity": 22807
+  },
+  {
+   "name": "Stephen Strange",
+   "aliases": [],
+   "wiki": "Doctor Strange",
+   "popularity": 52746
+  },
+  {
+   "name": "T'Challa",
+   "aliases": [],
+   "wiki": "Black Panther (character)",
+   "popularity": 37475
+  },
+  {
+   "name": "Matt Murdock",
+   "aliases": [],
+   "wiki": "Daredevil (Marvel Comics character)",
+   "popularity": 39522
+  },
+  {
+   "name": "Frank Castle",
+   "aliases": [],
+   "wiki": "Punisher",
+   "popularity": 82942
+  },
+  {
+   "name": "Danny Rand",
+   "aliases": [],
+   "wiki": "Iron Fist (character)",
+   "popularity": 20954
+  },
+  {
+   "name": "Marc Spector",
+   "aliases": [],
+   "wiki": "Moon Knight",
+   "popularity": 53323
+  },
+  {
+   "name": "Logan",
+   "aliases": [],
+   "wiki": "Wolverine (character)",
+   "popularity": 81857
+  },
+  {
+   "name": "Charles Xavier",
+   "aliases": [],
+   "wiki": "Professor X",
+   "popularity": 63239
+  },
+  {
+   "name": "Scott Summers",
+   "aliases": [],
+   "wiki": "Cyclops (Marvel Comics)",
+   "popularity": 82556
+  },
+  {
+   "name": "Ororo Munroe",
+   "aliases": [],
+   "wiki": "Storm (Marvel Comics)",
+   "popularity": 43266
+  },
+  {
+   "name": "Hank McCoy",
+   "aliases": [],
+   "wiki": "Beast (Marvel Comics)",
+   "popularity": 39465
+  },
+  {
+   "name": "Bobby Drake",
+   "aliases": [],
+   "wiki": "Bob Drake",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kurt Wagner",
+   "aliases": [],
+   "wiki": "Kurt Wagner",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Remy LeBeau",
+   "aliases": [],
+   "wiki": "Gambit (Marvel Comics)",
+   "popularity": 72422
+  },
+  {
+   "name": "Johnny Storm",
+   "aliases": [],
+   "wiki": "Human Torch",
+   "popularity": 41983
+  },
+  {
+   "name": "Sue Storm",
+   "aliases": [],
+   "wiki": "Invisible Woman",
+   "popularity": 25471
+  },
+  {
+   "name": "Reed Richards",
+   "aliases": [],
+   "wiki": "Mister Fantastic",
+   "popularity": 45512
+  },
+  {
+   "name": "Ben Grimm",
+   "aliases": [],
+   "wiki": "Thing (Marvel Comics)",
+   "popularity": 30223
+  },
+  {
+   "name": "Norrin Radd",
+   "aliases": [],
+   "wiki": "Silver Surfer",
+   "popularity": 46300
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-new-york-city",
- "fetchedAt": "2026-12-06T10:10:55.498Z",
+ "fetchedAt": "2026-12-06T12:05:48.160Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -261,6 +261,771 @@
    "aliases": [],
    "wiki": "Little Italy, Manhattan",
    "popularity": 17171
+  },
+  {
+   "name": "Top of the Rock",
+   "aliases": [],
+   "wiki": "30 Rockefeller Plaza",
+   "popularity": 28489
+  },
+  {
+   "name": "Rockefeller Center Christmas Tree",
+   "aliases": [
+    "rockefeller tree"
+   ],
+   "wiki": "Rockefeller Center Christmas Tree",
+   "popularity": 34513
+  },
+  {
+   "name": "Edge",
+   "aliases": [],
+   "wiki": "Edge (Hudson Yards)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Statue of Liberty National Monument",
+   "aliases": [],
+   "wiki": "Statue of Liberty National Monument",
+   "popularity": 6040
+  },
+  {
+   "name": "Liberty Island",
+   "aliases": [],
+   "wiki": "Liberty Island",
+   "popularity": 13545
+  },
+  {
+   "name": "Governors Island",
+   "aliases": [],
+   "wiki": "Governors Island",
+   "popularity": 15323
+  },
+  {
+   "name": "Battery Park",
+   "aliases": [],
+   "wiki": "The Battery (Manhattan)",
+   "popularity": 9188
+  },
+  {
+   "name": "Brooklyn Heights Promenade",
+   "aliases": [],
+   "wiki": "Brooklyn Heights Promenade",
+   "popularity": 2233
+  },
+  {
+   "name": "DUMBO",
+   "aliases": [],
+   "wiki": "Dumbo, Brooklyn",
+   "popularity": 16343
+  },
+  {
+   "name": "Brooklyn Bridge Park",
+   "aliases": [],
+   "wiki": "Brooklyn Bridge Park",
+   "popularity": 2067
+  },
+  {
+   "name": "Prospect Park",
+   "aliases": [],
+   "wiki": "Prospect Park",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Brooklyn Museum",
+   "aliases": [],
+   "wiki": "Brooklyn Museum",
+   "popularity": 8542
+  },
+  {
+   "name": "Barclays Center",
+   "aliases": [],
+   "wiki": "Barclays Center",
+   "popularity": 34626
+  },
+  {
+   "name": "Williamsburg",
+   "aliases": [],
+   "wiki": "Williamsburg, Brooklyn",
+   "popularity": 23365
+  },
+  {
+   "name": "Manhattan Bridge",
+   "aliases": [],
+   "wiki": "Manhattan Bridge",
+   "popularity": 13763
+  },
+  {
+   "name": "Williamsburg Bridge",
+   "aliases": [],
+   "wiki": "Williamsburg Bridge",
+   "popularity": 10032
+  },
+  {
+   "name": "Queensboro Bridge",
+   "aliases": [],
+   "wiki": "Queensboro Bridge",
+   "popularity": 13384
+  },
+  {
+   "name": "George Washington Bridge",
+   "aliases": [],
+   "wiki": "George Washington Bridge",
+   "popularity": 37779
+  },
+  {
+   "name": "Verrazzano-Narrows Bridge",
+   "aliases": [],
+   "wiki": "Verrazzano–Narrows Bridge",
+   "popularity": 39067
+  },
+  {
+   "name": "Roosevelt Island Tramway",
+   "aliases": [
+    "roosevelt island"
+   ],
+   "wiki": "Roosevelt Island Tramway",
+   "popularity": 9798
+  },
+  {
+   "name": "Flushing Meadows–Corona Park",
+   "aliases": [
+    "flushing meadows"
+   ],
+   "wiki": "Flushing Meadows–Corona Park",
+   "popularity": 11644
+  },
+  {
+   "name": "Unisphere",
+   "aliases": [],
+   "wiki": "Unisphere",
+   "popularity": 10777
+  },
+  {
+   "name": "Citi Field",
+   "aliases": [],
+   "wiki": "Citi Field",
+   "popularity": 19419
+  },
+  {
+   "name": "Arthur Ashe Stadium",
+   "aliases": [],
+   "wiki": "Arthur Ashe Stadium",
+   "popularity": 5632
+  },
+  {
+   "name": "Bronx Zoo",
+   "aliases": [],
+   "wiki": "Bronx Zoo",
+   "popularity": 11456
+  },
+  {
+   "name": "New York Botanical Garden",
+   "aliases": [],
+   "wiki": "New York Botanical Garden",
+   "popularity": 3427
+  },
+  {
+   "name": "Yankee Stadium",
+   "aliases": [],
+   "wiki": "Yankee Stadium",
+   "popularity": 32302
+  },
+  {
+   "name": "Apollo Theater",
+   "aliases": [],
+   "wiki": "Apollo Theater",
+   "popularity": 13062
+  },
+  {
+   "name": "Harlem",
+   "aliases": [],
+   "wiki": "Harlem",
+   "popularity": 51669
+  },
+  {
+   "name": "Columbia University",
+   "aliases": [],
+   "wiki": "Columbia University",
+   "popularity": 144788
+  },
+  {
+   "name": "Cathedral of St. John the Divine",
+   "aliases": [],
+   "wiki": "Cathedral of St. John the Divine",
+   "popularity": 20836
+  },
+  {
+   "name": "Grant's Tomb",
+   "aliases": [],
+   "wiki": "Grant's Tomb",
+   "popularity": 19995
+  },
+  {
+   "name": "Riverside Church",
+   "aliases": [],
+   "wiki": "Riverside Church",
+   "popularity": 8499
+  },
+  {
+   "name": "The Cloisters",
+   "aliases": [],
+   "wiki": "The Cloisters",
+   "popularity": 18696
+  },
+  {
+   "name": "Fort Tryon Park",
+   "aliases": [],
+   "wiki": "Fort Tryon Park",
+   "popularity": 2668
+  },
+  {
+   "name": "Little Island",
+   "aliases": [],
+   "wiki": "Little Island",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Chelsea Market",
+   "aliases": [],
+   "wiki": "Chelsea Market",
+   "popularity": 3659
+  },
+  {
+   "name": "Meatpacking District",
+   "aliases": [],
+   "wiki": "Meatpacking District, Manhattan",
+   "popularity": 7017
+  },
+  {
+   "name": "Greenwich Village",
+   "aliases": [],
+   "wiki": "Greenwich Village",
+   "popularity": 52050
+  },
+  {
+   "name": "SoHo",
+   "aliases": [],
+   "wiki": "SoHo, Manhattan",
+   "popularity": 39574
+  },
+  {
+   "name": "Tribeca",
+   "aliases": [],
+   "wiki": "Tribeca",
+   "popularity": 33945
+  },
+  {
+   "name": "Stonewall Inn",
+   "aliases": [],
+   "wiki": "Stonewall Inn",
+   "popularity": 13730
+  },
+  {
+   "name": "Union Square",
+   "aliases": [],
+   "wiki": "Union Square",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Gramercy Park",
+   "aliases": [],
+   "wiki": "Gramercy Park",
+   "popularity": 16978
+  },
+  {
+   "name": "Madison Square Park",
+   "aliases": [],
+   "wiki": "Madison Square and Madison Square Park",
+   "popularity": 3635
+  },
+  {
+   "name": "Macy's Herald Square",
+   "aliases": [
+    "macy's"
+   ],
+   "wiki": "Macy's Herald Square",
+   "popularity": 17518
+  },
+  {
+   "name": "Penn Station",
+   "aliases": [],
+   "wiki": "New York Penn Station",
+   "popularity": 31468
+  },
+  {
+   "name": "New York Public Library Main Branch",
+   "aliases": [
+    "new york public library"
+   ],
+   "wiki": "New York Public Library Main Branch",
+   "popularity": 8295
+  },
+  {
+   "name": "Morgan Library & Museum",
+   "aliases": [],
+   "wiki": "Morgan Library & Museum",
+   "popularity": 11229
+  },
+  {
+   "name": "Whitney Museum",
+   "aliases": [],
+   "wiki": "Whitney Museum of American Art",
+   "popularity": 9666
+  },
+  {
+   "name": "New Museum",
+   "aliases": [],
+   "wiki": "New Museum",
+   "popularity": 2353
+  },
+  {
+   "name": "Frick Collection",
+   "aliases": [],
+   "wiki": "Frick Collection",
+   "popularity": 15088
+  },
+  {
+   "name": "Intrepid Museum",
+   "aliases": [
+    "intrepid"
+   ],
+   "wiki": "Intrepid Museum",
+   "popularity": 10131
+  },
+  {
+   "name": "Museum of the City of New York",
+   "aliases": [],
+   "wiki": "Museum of the City of New York",
+   "popularity": 2367
+  },
+  {
+   "name": "Tenement Museum",
+   "aliases": [],
+   "wiki": "Tenement Museum",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Neue Galerie",
+   "aliases": [],
+   "wiki": "Neue Galerie",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Cooper Hewitt",
+   "aliases": [],
+   "wiki": "Cooper Hewitt",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Jewish Museum",
+   "aliases": [],
+   "wiki": "List of Jewish museums",
+   "popularity": 307
+  },
+  {
+   "name": "Museum of Natural History",
+   "aliases": [],
+   "wiki": "Natural History Museum",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "The Met",
+   "aliases": [
+    "met"
+   ],
+   "wiki": "Metropolitan Museum of Art",
+   "popularity": 54040
+  },
+  {
+   "name": "MoMA",
+   "aliases": [],
+   "wiki": "Museum of Modern Art",
+   "popularity": 30513
+  },
+  {
+   "name": "Met Cloisters",
+   "aliases": [],
+   "wiki": "The Cloisters",
+   "popularity": 18696
+  },
+  {
+   "name": "Met Opera",
+   "aliases": [
+    "metropolitan opera"
+   ],
+   "wiki": "Metropolitan Opera",
+   "popularity": 24165
+  },
+  {
+   "name": "Juilliard School",
+   "aliases": [],
+   "wiki": "Juilliard School",
+   "popularity": 82541
+  },
+  {
+   "name": "Strawberry Fields",
+   "aliases": [],
+   "wiki": "Strawberry Fields (memorial)",
+   "popularity": 5492
+  },
+  {
+   "name": "Bethesda Terrace",
+   "aliases": [],
+   "wiki": "Bethesda Terrace and Fountain",
+   "popularity": 5213
+  },
+  {
+   "name": "Bow Bridge",
+   "aliases": [],
+   "wiki": "Bow Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Central Park Zoo",
+   "aliases": [],
+   "wiki": "Central Park Zoo",
+   "popularity": 6644
+  },
+  {
+   "name": "Belvedere Castle",
+   "aliases": [],
+   "wiki": "Belvedere Castle",
+   "popularity": 6043
+  },
+  {
+   "name": "Wollman Rink",
+   "aliases": [],
+   "wiki": "Wollman Rink",
+   "popularity": 3815
+  },
+  {
+   "name": "Sheep Meadow",
+   "aliases": [],
+   "wiki": "Sheep Meadow",
+   "popularity": 1422
+  },
+  {
+   "name": "Great Lawn",
+   "aliases": [],
+   "wiki": "Great Lawn and Turtle Pond",
+   "popularity": 1447
+  },
+  {
+   "name": "The Dakota",
+   "aliases": [],
+   "wiki": "The Dakota",
+   "popularity": 49761
+  },
+  {
+   "name": "Plaza Hotel",
+   "aliases": [
+    "the plaza"
+   ],
+   "wiki": "Plaza Hotel",
+   "popularity": 63726
+  },
+  {
+   "name": "Waldorf Astoria New York",
+   "aliases": [
+    "waldorf"
+   ],
+   "wiki": "Waldorf Astoria New York",
+   "popularity": 32469
+  },
+  {
+   "name": "Trump Tower",
+   "aliases": [],
+   "wiki": "Trump Tower",
+   "popularity": 41439
+  },
+  {
+   "name": "Tiffany & Co.",
+   "aliases": [
+    "tiffany's"
+   ],
+   "wiki": "Tiffany & Co.",
+   "popularity": 27734
+  },
+  {
+   "name": "Saks Fifth Avenue",
+   "aliases": [],
+   "wiki": "Saks Fifth Avenue",
+   "popularity": 18013
+  },
+  {
+   "name": "Bergdorf Goodman",
+   "aliases": [],
+   "wiki": "Bergdorf Goodman",
+   "popularity": 10517
+  },
+  {
+   "name": "FAO Schwarz",
+   "aliases": [],
+   "wiki": "FAO Schwarz",
+   "popularity": 19836
+  },
+  {
+   "name": "Apple Fifth Avenue",
+   "aliases": [],
+   "wiki": "Apple Fifth Avenue",
+   "popularity": 3948
+  },
+  {
+   "name": "Dylan's Candy Bar",
+   "aliases": [],
+   "wiki": "Dylan's Candy Bar",
+   "popularity": 4837
+  },
+  {
+   "name": "Seagram Building",
+   "aliases": [],
+   "wiki": "Seagram Building",
+   "popularity": 15308
+  },
+  {
+   "name": "MetLife Building",
+   "aliases": [],
+   "wiki": "MetLife Building",
+   "popularity": 15134
+  },
+  {
+   "name": "Woolworth Building",
+   "aliases": [],
+   "wiki": "Woolworth Building",
+   "popularity": 30220
+  },
+  {
+   "name": "New York Stock Exchange",
+   "aliases": [],
+   "wiki": "New York Stock Exchange",
+   "popularity": 66169
+  },
+  {
+   "name": "Federal Hall",
+   "aliases": [],
+   "wiki": "Federal Hall",
+   "popularity": 9174
+  },
+  {
+   "name": "Trinity Church",
+   "aliases": [],
+   "wiki": "Trinity Church (Manhattan)",
+   "popularity": 20383
+  },
+  {
+   "name": "St. Paul's Chapel",
+   "aliases": [],
+   "wiki": "St. Paul's Chapel",
+   "popularity": 5515
+  },
+  {
+   "name": "Oculus",
+   "aliases": [
+    "world trade center station"
+   ],
+   "wiki": "World Trade Center station (PATH)",
+   "popularity": 11211
+  },
+  {
+   "name": "South Street Seaport",
+   "aliases": [],
+   "wiki": "South Street Seaport",
+   "popularity": 6205
+  },
+  {
+   "name": "Brooklyn Navy Yard",
+   "aliases": [],
+   "wiki": "Brooklyn Navy Yard",
+   "popularity": 10894
+  },
+  {
+   "name": "Coney Island Boardwalk",
+   "aliases": [
+    "boardwalk"
+   ],
+   "wiki": "Riegelmann Boardwalk",
+   "popularity": 1312
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [],
+   "wiki": "Coney Island Cyclone",
+   "popularity": 7387
+  },
+  {
+   "name": "Wonder Wheel",
+   "aliases": [],
+   "wiki": "Wonder Wheel",
+   "popularity": 3324
+  },
+  {
+   "name": "Luna Park",
+   "aliases": [],
+   "wiki": "Luna Park (Coney Island)",
+   "popularity": 24
+  },
+  {
+   "name": "Nathan's Famous",
+   "aliases": [],
+   "wiki": "Nathan's Famous",
+   "popularity": 8161
+  },
+  {
+   "name": "Katz's Delicatessen",
+   "aliases": [
+    "katz's"
+   ],
+   "wiki": "Katz's Delicatessen",
+   "popularity": 19397
+  },
+  {
+   "name": "Carnegie Deli",
+   "aliases": [],
+   "wiki": "Carnegie Deli",
+   "popularity": 10028
+  },
+  {
+   "name": "Junior's",
+   "aliases": [],
+   "wiki": "Junior's",
+   "popularity": 2309
+  },
+  {
+   "name": "Grand Army Plaza",
+   "aliases": [],
+   "wiki": "Grand Army Plaza",
+   "popularity": 3336
+  },
+  {
+   "name": "Green-Wood Cemetery",
+   "aliases": [],
+   "wiki": "Green-Wood Cemetery",
+   "popularity": 14987
+  },
+  {
+   "name": "Snug Harbor",
+   "aliases": [],
+   "wiki": "Snug Harbor",
+   "popularity": 1266
+  },
+  {
+   "name": "Astoria",
+   "aliases": [],
+   "wiki": "Astoria, Queens",
+   "popularity": 25368
+  },
+  {
+   "name": "Flushing",
+   "aliases": [],
+   "wiki": "Flushing, Queens",
+   "popularity": 20658
+  },
+  {
+   "name": "Arthur Avenue",
+   "aliases": [],
+   "wiki": "Arthur Avenue",
+   "popularity": 2870
+  },
+  {
+   "name": "Little Italy",
+   "aliases": [],
+   "wiki": "Little Italy, Manhattan",
+   "popularity": 17171
+  },
+  {
+   "name": "Koreatown",
+   "aliases": [],
+   "wiki": "Koreatown, Manhattan",
+   "popularity": 4134
+  },
+  {
+   "name": "Hell's Kitchen",
+   "aliases": [],
+   "wiki": "Hell's Kitchen, Manhattan",
+   "popularity": 85426
+  },
+  {
+   "name": "Ellis Island Immigration Museum",
+   "aliases": [],
+   "wiki": "Ellis Island",
+   "popularity": 47972
+  },
+  {
+   "name": "Bowling Green",
+   "aliases": [],
+   "wiki": "Bowling Green (New York City)",
+   "popularity": 5040
+  },
+  {
+   "name": "Fearless Girl",
+   "aliases": [],
+   "wiki": "Fearless Girl",
+   "popularity": 13116
+  },
+  {
+   "name": "LOVE sculpture",
+   "aliases": [],
+   "wiki": "Love (image)",
+   "popularity": 6061
+  },
+  {
+   "name": "Alice in Wonderland statue",
+   "aliases": [],
+   "wiki": "Alice in Wonderland statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Columbus Circle",
+   "aliases": [],
+   "wiki": "Columbus Circle",
+   "popularity": 6472
+  },
+  {
+   "name": "Washington Square Arch",
+   "aliases": [],
+   "wiki": "Washington Square Arch",
+   "popularity": 8515
+  },
+  {
+   "name": "One Vanderbilt",
+   "aliases": [],
+   "wiki": "One Vanderbilt",
+   "popularity": 19978
+  },
+  {
+   "name": "432 Park Avenue",
+   "aliases": [],
+   "wiki": "432 Park Avenue",
+   "popularity": 26643
+  },
+  {
+   "name": "Steinway Tower",
+   "aliases": [],
+   "wiki": "111 West 57th Street",
+   "popularity": 31798
+  },
+  {
+   "name": "Central Park Tower",
+   "aliases": [],
+   "wiki": "Central Park Tower",
+   "popularity": 38661
+  },
+  {
+   "name": "World Trade Center",
+   "aliases": [],
+   "wiki": "World Trade Center",
+   "popularity": null,
+   "flag": "disambiguation"
   }
  ]
 }

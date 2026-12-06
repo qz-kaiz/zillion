@@ -1,6 +1,6 @@
 {
  "id": "wordplay-synonym-happy",
- "fetchedAt": "2026-12-06T10:10:33.893Z",
+ "fetchedAt": "2026-12-06T12:05:01.540Z",
  "popularity": "frequency",
  "answers": [
   {
@@ -230,6 +230,186 @@
    "aliases": [],
    "wiki": null,
    "popularity": 348.15727
+  },
+  {
+   "name": "Cheery",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.662631
+  },
+  {
+   "name": "Peppy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.074701
+  },
+  {
+   "name": "Perky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.19706
+  },
+  {
+   "name": "Bubbly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.324866
+  },
+  {
+   "name": "Bouncy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.156775
+  },
+  {
+   "name": "Beaming",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.091302
+  },
+  {
+   "name": "Grinning",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.246376
+  },
+  {
+   "name": "Rapturous",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.336841
+  },
+  {
+   "name": "Contented",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.52335
+  },
+  {
+   "name": "Thankful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.854697
+  },
+  {
+   "name": "Blessed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.26046
+  },
+  {
+   "name": "Lucky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 11.058571
+  },
+  {
+   "name": "Fortunate",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.807732
+  },
+  {
+   "name": "Enthusiastic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.978928
+  },
+  {
+   "name": "Amused",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.295561
+  },
+  {
+   "name": "Tickled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.674313
+  },
+  {
+   "name": "Pumped",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.842877
+  },
+  {
+   "name": "Hyped",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.114194
+  },
+  {
+   "name": "Psyched",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.065897
+  },
+  {
+   "name": "Jazzed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.039584
+  },
+  {
+   "name": "Amped",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.011662
+  },
+  {
+   "name": "Swell",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.501865
+  },
+  {
+   "name": "Dandy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.007666
+  },
+  {
+   "name": "Peachy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.110131
+  },
+  {
+   "name": "Groovy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.134989
+  },
+  {
+   "name": "Beatific",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.259477
+  },
+  {
+   "name": "Blithe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.260484
+  },
+  {
+   "name": "Sanguine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.113698
+  },
+  {
+   "name": "Jocund",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.060783
+  },
+  {
+   "name": "Gay",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 17.528519
   }
  ]
 }

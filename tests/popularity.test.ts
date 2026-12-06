@@ -3,6 +3,7 @@ import type { Question } from '../src/core/model';
 import {
   TARGET_TOP_SHARE,
   estimatedShares,
+  unscoredFloor,
   fitAlpha,
   estimatedStats,
   handRatingToPopularity,
@@ -93,5 +94,12 @@ describe('createPopularityRarityProvider', () => {
     expect(await createPopularityRarityProvider([]).getStats('nope')).toEqual({
       questionId: 'nope', counts: {}, total: 0,
     });
+  });
+});
+
+describe('unscoredFloor', () => {
+  it('is the 10th percentile of the scored answers, not the minimum', () => {
+    expect(unscoredFloor([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1000])).toBe(2);
+    expect(unscoredFloor([7])).toBe(7);
   });
 });

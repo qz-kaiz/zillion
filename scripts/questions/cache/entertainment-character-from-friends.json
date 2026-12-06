@@ -1,11 +1,12 @@
 {
  "id": "entertainment-character-from-friends",
- "fetchedAt": "2026-12-06T10:10:10.298Z",
+ "fetchedAt": "2026-12-06T12:13:54.677Z",
  "popularity": "hand",
  "answers": [
   {
    "name": "Rachel Green",
    "aliases": [
+    "Rachel",
     "Rachel"
    ],
    "wiki": null,
@@ -14,6 +15,7 @@
   {
    "name": "Ross Geller",
    "aliases": [
+    "Ross",
     "Ross"
    ],
    "wiki": null,
@@ -22,6 +24,7 @@
   {
    "name": "Monica Geller",
    "aliases": [
+    "Monica",
     "Monica"
    ],
    "wiki": null,
@@ -30,6 +33,7 @@
   {
    "name": "Chandler Bing",
    "aliases": [
+    "Chandler",
     "Chandler"
    ],
    "wiki": null,
@@ -38,6 +42,7 @@
   {
    "name": "Joey Tribbiani",
    "aliases": [
+    "Joey",
     "Joey"
    ],
    "wiki": null,
@@ -46,6 +51,7 @@
   {
    "name": "Phoebe Buffay",
    "aliases": [
+    "Phoebe",
     "Phoebe"
    ],
    "wiki": null,
@@ -66,6 +72,7 @@
   {
    "name": "Mike Hannigan",
    "aliases": [
+    "Mike",
     "Mike"
    ],
    "wiki": null,
@@ -74,6 +81,7 @@
   {
    "name": "Richard Burke",
    "aliases": [
+    "Richard",
     "Richard"
    ],
    "wiki": null,
@@ -82,6 +90,7 @@
   {
    "name": "Emily Waltham",
    "aliases": [
+    "Emily",
     "Emily"
    ],
    "wiki": null,
@@ -90,6 +99,7 @@
   {
    "name": "Carol Willick",
    "aliases": [
+    "Carol",
     "Carol"
    ],
    "wiki": null,
@@ -98,6 +108,7 @@
   {
    "name": "Susan Bunch",
    "aliases": [
+    "Susan",
     "Susan"
    ],
    "wiki": null,
@@ -106,6 +117,7 @@
   {
    "name": "Ben Geller",
    "aliases": [
+    "Ben",
     "Ben"
    ],
    "wiki": null,
@@ -114,6 +126,7 @@
   {
    "name": "Emma Geller-Green",
    "aliases": [
+    "Emma",
     "Emma"
    ],
    "wiki": null,
@@ -122,6 +135,7 @@
   {
    "name": "Ursula Buffay",
    "aliases": [
+    "Ursula",
     "Ursula"
    ],
    "wiki": null,
@@ -130,6 +144,7 @@
   {
    "name": "Jack Geller",
    "aliases": [
+    "Jack",
     "Jack"
    ],
    "wiki": null,
@@ -138,6 +153,7 @@
   {
    "name": "Judy Geller",
    "aliases": [
+    "Judy",
     "Judy"
    ],
    "wiki": null,
@@ -154,6 +170,7 @@
   {
    "name": "Tag Jones",
    "aliases": [
+    "Tag",
     "Tag"
    ],
    "wiki": null,
@@ -162,6 +179,7 @@
   {
    "name": "Paul Stevens",
    "aliases": [
+    "Paul",
     "Paul"
    ],
    "wiki": null,
@@ -170,6 +188,7 @@
   {
    "name": "Charlie Wheeler",
    "aliases": [
+    "Charlie",
     "Charlie"
    ],
    "wiki": null,
@@ -190,6 +209,7 @@
   {
    "name": "Mr. Heckles",
    "aliases": [
+    "Heckles",
     "Heckles"
    ],
    "wiki": null,
@@ -198,6 +218,8 @@
   {
    "name": "Joshua Burgin",
    "aliases": [
+    "Joshua",
+    "Joshua",
     "Joshua"
    ],
    "wiki": null,
@@ -206,6 +228,7 @@
   {
    "name": "Barry Farber",
    "aliases": [
+    "Barry",
     "Barry"
    ],
    "wiki": null,
@@ -220,6 +243,7 @@
   {
    "name": "Eddie Menuek",
    "aliases": [
+    "Eddie",
     "Eddie"
    ],
    "wiki": null,
@@ -228,6 +252,7 @@
   {
    "name": "Estelle Leonard",
    "aliases": [
+    "Estelle",
     "Estelle"
    ],
    "wiki": null,
@@ -236,6 +261,7 @@
   {
    "name": "Amy Green",
    "aliases": [
+    "Amy",
     "Amy"
    ],
    "wiki": null,
@@ -244,6 +270,7 @@
   {
    "name": "Jill Green",
    "aliases": [
+    "Jill",
     "Jill"
    ],
    "wiki": null,
@@ -252,6 +279,7 @@
   {
    "name": "Gavin Mitchell",
    "aliases": [
+    "Gavin",
     "Gavin"
    ],
    "wiki": null,
@@ -260,6 +288,7 @@
   {
    "name": "Pete Becker",
    "aliases": [
+    "Pete",
     "Pete"
    ],
    "wiki": null,
@@ -276,6 +305,334 @@
    "aliases": [],
    "wiki": null,
    "popularity": 3
+  },
+  {
+   "name": "Janice Litman-Goralnik",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Frank Jr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mr. Treeger",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Treeger",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Elizabeth Stevens",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Julie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Bonnie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fun Bobby",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dr. Drake Ramoray",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Drake Ramoray",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Erica",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Jack Bing",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nora Tyler Bing",
+   "aliases": [
+    "Nora Bing"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Frank Buffay Sr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Phoebe Abbott",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Lily Buffay",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "David the Scientist Guy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mark Robinson",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Kristen Leigh",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Elizabeth",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hugsy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Chick Jr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Chick",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Marcel the monkey",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Mrs. Whiskerson",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Gina Tribbiani",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Joey Tribbiani Sr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Gloria Tribbiani",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nana",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Aunt Iris",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dr. Green",
+   "aliases": [
+    "Leonard Green"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sandra Green",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Will Colbert",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Kip",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ralph Lauren",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Joanna",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sophie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Mr. Zelner",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Kim Clozzi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Melissa Warburton",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dr. Long",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dr. Oberman",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Doug",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Tim Burke",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Barbara Burke",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Mr. Geller",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mrs. Geller",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Alice Knight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Frank Jr. Jr.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Erica Bing",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Gary",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Officer Gary",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Parker",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dr. Burke",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
   }
  ]
 }

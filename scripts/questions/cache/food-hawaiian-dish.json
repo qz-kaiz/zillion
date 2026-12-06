@@ -1,15 +1,29 @@
 {
  "id": "food-hawaiian-dish",
- "fetchedAt": "2026-12-06T10:09:40.471Z",
- "popularity": "pageviews",
+ "fetchedAt": "2026-12-06T10:12:08.225Z",
+ "popularity": "hand",
  "answers": [
   {
    "name": "Poke",
    "aliases": [
     "poké"
    ],
-   "wiki": "Poke (dish)",
-   "popularity": 29177
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Spam musubi",
+   "aliases": [
+    "musubi"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Loco moco",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
   },
   {
    "name": "Kalua pig",
@@ -17,37 +31,34 @@
     "kalua pork",
     "kalua"
    ],
-   "wiki": "Kālua",
-   "popularity": 2654
+   "wiki": null,
+   "popularity": 5
   },
   {
    "name": "Laulau",
    "aliases": [
     "lau lau"
    ],
-   "wiki": "Lūʻau (food)",
-   "popularity": 3049
-  },
-  {
-   "name": "Loco moco",
-   "aliases": [],
-   "wiki": "Loco moco",
-   "popularity": 11201
-  },
-  {
-   "name": "Spam musubi",
-   "aliases": [
-    "musubi"
-   ],
-   "wiki": "Spam musubi",
-   "popularity": 17057
+   "wiki": null,
+   "popularity": 5
   },
   {
    "name": "Poi",
    "aliases": [],
-   "wiki": "Poi",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Plate lunch",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Haupia",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
   },
   {
    "name": "Lomi-lomi salmon",
@@ -55,34 +66,14 @@
     "lomi salmon",
     "lomi lomi salmon"
    ],
-   "wiki": "Lomi-lomi salmon",
-   "popularity": 1698
-  },
-  {
-   "name": "Haupia",
-   "aliases": [],
-   "wiki": "Haupia",
-   "popularity": 3014
-  },
-  {
-   "name": "Chicken long rice",
-   "aliases": [
-    "long rice"
-   ],
-   "wiki": "Glass noodles",
-   "popularity": 15777
-  },
-  {
-   "name": "Plate lunch",
-   "aliases": [],
-   "wiki": "Plate lunch",
-   "popularity": 4139
+   "wiki": null,
+   "popularity": 4
   },
   {
    "name": "Saimin",
    "aliases": [],
-   "wiki": "Saimin",
-   "popularity": 4687
+   "wiki": null,
+   "popularity": 4
   },
   {
    "name": "Huli-huli chicken",
@@ -90,66 +81,74 @@
     "huli huli chicken",
     "huli huli"
    ],
-   "wiki": "Huli-huli chicken",
-   "popularity": 2356
+   "wiki": null,
+   "popularity": 4
   },
   {
    "name": "Shave ice",
    "aliases": [
     "shaved ice"
    ],
-   "wiki": "Hawaiian shave ice",
-   "popularity": 1963
+   "wiki": null,
+   "popularity": 4
   },
   {
    "name": "Malasada",
    "aliases": [
     "malasadas"
    ],
-   "wiki": "Malassada",
-   "popularity": 6287
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Chicken long rice",
+   "aliases": [
+    "long rice"
+   ],
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Garlic shrimp",
    "aliases": [
     "shrimp truck"
    ],
-   "wiki": "Shrimp and prawn as food",
-   "popularity": 12013
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Mac salad",
    "aliases": [
     "macaroni salad"
    ],
-   "wiki": "Macaroni salad",
-   "popularity": 5891
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Squid luau",
    "aliases": [
     "luau"
    ],
-   "wiki": "Lūʻau (food)",
-   "popularity": 3049
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Pipikaula",
    "aliases": [],
-   "wiki": "Pipikaula",
-   "popularity": 568
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Poi mochi",
    "aliases": [],
-   "wiki": "Mochi donut",
-   "popularity": 5837
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Butter mochi",
    "aliases": [],
-   "wiki": "Butter mochi",
-   "popularity": 2414
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Manapua",
@@ -157,158 +156,188 @@
     "char siu bao",
     "bao"
    ],
-   "wiki": "Cha siu bao",
-   "popularity": 4564
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Spam fried rice",
    "aliases": [
     "fried rice"
    ],
-   "wiki": "Fried rice",
-   "popularity": 17693
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Teriyaki beef",
    "aliases": [
     "teri beef"
    ],
-   "wiki": "Teriyaki",
-   "popularity": 17925
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Kalbi",
    "aliases": [
     "galbi"
    ],
-   "wiki": "Galbi",
-   "popularity": 7887
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Chicken katsu",
    "aliases": [
     "katsu"
    ],
-   "wiki": "Tonkatsu",
-   "popularity": 19755
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Mochiko chicken",
    "aliases": [],
-   "wiki": "Mochiko chicken",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Pastele",
    "aliases": [
     "pasteles"
    ],
-   "wiki": "Pasteles",
-   "popularity": 8406
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Opihi",
    "aliases": [],
-   "wiki": "Opihi",
-   "popularity": null,
-   "flag": "disambiguation"
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Tako poke",
    "aliases": [],
-   "wiki": "Tako poke",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Ahi poke",
    "aliases": [],
-   "wiki": "Poke (dish)",
-   "popularity": 29177
+   "wiki": null,
+   "popularity": 3
   },
   {
    "name": "Kulolo",
    "aliases": [],
-   "wiki": "Kūlolo",
-   "popularity": 809
+   "wiki": null,
+   "popularity": 1
   },
   {
-   "name": "Sweet potato",
+   "name": "Okinawan sweet potato",
    "aliases": [
-    "Okinawan sweet potato"
+    "sweet potato"
    ],
-   "wiki": "Sweet potato",
-   "popularity": 73333
+   "wiki": null,
+   "popularity": 1
   },
   {
    "name": "Portuguese bean soup",
    "aliases": [],
-   "wiki": "Portuguese bean soup",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Oxtail soup",
    "aliases": [],
-   "wiki": "Oxtail soup",
-   "popularity": 5886
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Beef stew",
    "aliases": [],
-   "wiki": "Stew",
-   "popularity": 18940
+   "wiki": null,
+   "popularity": 2
   },
   {
    "name": "Lumpia",
    "aliases": [],
-   "wiki": "Lumpia",
-   "popularity": 13365
+   "wiki": null,
+   "popularity": 1
   },
   {
    "name": "Chili and rice",
    "aliases": [
     "chili rice"
    ],
-   "wiki": "Chili and rice",
-   "popularity": null,
-   "flag": "missing-page"
+   "wiki": null,
+   "popularity": 1
   },
   {
    "name": "Andagi",
    "aliases": [
-    "andagi"
+    "sata andagi"
    ],
-   "wiki": "Sata andagi",
-   "popularity": 4260
+   "wiki": null,
+   "popularity": 1
   },
   {
    "name": "Li hing mango",
    "aliases": [],
-   "wiki": "Li hing mango",
-   "popularity": null,
-   "flag": "missing-page"
-  },
-  {
-   "name": "Musubi",
-   "aliases": [],
-   "wiki": "Onigiri",
-   "popularity": 29269
+   "wiki": null,
+   "popularity": 1
   },
   {
    "name": "Kalo",
    "aliases": [
     "taro"
    ],
-   "wiki": "Taro",
-   "popularity": 70075
+   "wiki": null,
+   "popularity": 1
   },
   {
    "name": "Hawaiian pizza",
    "aliases": [],
-   "wiki": "Hawaiian pizza",
-   "popularity": 22994
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fish and poi",
+   "aliases": [
+    "poi and fish"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Spam and eggs",
+   "aliases": [
+    "Spam eggs and rice"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Portuguese sausage",
+   "aliases": [
+    "Portuguese sausage eggs and rice"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Furikake salmon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ahi katsu",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Smoked meat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
   }
  ]
 }

@@ -125,17 +125,17 @@ export const food: QuestionSpec[] = [
     ],
   },
   {
-    id: 'food-hawaiian-dish', genre: g, prompt: 'Name a Hawaiian dish.', popularity: 'pageviews',
+    id: 'food-hawaiian-dish', genre: g, prompt: 'Name a Hawaiian dish.', popularity: 'hand',
     answers: [
-      'Poke|poké@Poke (dish)', 'Kalua pig|kalua pork|kalua@Kalua', 'Laulau|lau lau', 'Loco moco', 'Spam musubi|musubi', 'Poi@Poi (food)', 'Lomi-lomi salmon|lomi salmon|lomi lomi salmon@Lomi-lomi salmon',
-      'Haupia', 'Chicken long rice|long rice@Chicken long rice', 'Plate lunch', 'Saimin', 'Huli-huli chicken|huli huli chicken|huli huli@Huli-huli chicken',
-      'Shave ice|shaved ice@Shave ice', 'Malasada|malasadas', 'Garlic shrimp|shrimp truck@Garlic shrimp', 'Mac salad|macaroni salad@Macaroni salad', 'Squid luau|luau@Lūʻau (food)',
-      'Pipikaula', 'Poi mochi', 'Butter mochi', 'Manapua|char siu bao|bao@Char siu bao', 'Spam fried rice|fried rice@Fried rice', 'Teriyaki beef|teri beef@Teriyaki',
-      'Kalbi|galbi@Galbi', 'Chicken katsu|katsu@Tonkatsu', 'Mochiko chicken', 'Pastele|pasteles@Pasteles', 'Opihi', 'Tako poke', 'Ahi poke', 'Kulolo',
-      'Sweet potato|Okinawan sweet potato@Sweet potato', 'Portuguese bean soup', 'Oxtail soup', 'Beef stew', 'Lumpia', 'Chili and rice|chili rice',
-      'Andagi|andagi@Sata andagi', 'Li hing mango', 'Musubi@Onigiri', 'Kalo|taro@Taro', 'Hawaiian pizza',
+      'Poke|poké#6', 'Spam musubi|musubi#5', 'Loco moco#5', 'Kalua pig|kalua pork|kalua#5', 'Laulau|lau lau#5', 'Poi#5', 'Plate lunch#4', 'Haupia#4',
+      'Lomi-lomi salmon|lomi salmon|lomi lomi salmon#4', 'Saimin#4', 'Huli-huli chicken|huli huli chicken|huli huli#4', 'Shave ice|shaved ice#4', 'Malasada|malasadas#4',
+      'Chicken long rice|long rice#3', 'Garlic shrimp|shrimp truck#3', 'Mac salad|macaroni salad#3', 'Squid luau|luau#2', 'Pipikaula#2', 'Poi mochi#2', 'Butter mochi#3',
+      'Manapua|char siu bao|bao#3', 'Spam fried rice|fried rice#2', 'Teriyaki beef|teri beef#2', 'Kalbi|galbi#2', 'Chicken katsu|katsu#3', 'Mochiko chicken#2',
+      'Pastele|pasteles#2', 'Opihi#2', 'Tako poke#2', 'Ahi poke#3', 'Kulolo#1', 'Okinawan sweet potato|sweet potato#1', 'Portuguese bean soup#2', 'Oxtail soup#2',
+      'Beef stew#2', 'Lumpia#1', 'Chili and rice|chili rice#1', 'Andagi|sata andagi#1', 'Li hing mango#1', 'Kalo|taro#1', 'Hawaiian pizza#2', 'Fish and poi|poi and fish#1',
+      'Spam and eggs|Spam eggs and rice#2', 'Portuguese sausage|Portuguese sausage eggs and rice#2', 'Furikake salmon#1', 'Ahi katsu#1', 'Smoked meat#1',
     ],
-    notes: 'Local favourites that came from other cultures count, as most players would answer them.',
+    notes: 'Hand-rated by Claude; Kaiz to adjust. Local favourites from other cultures count.',
   },
   ...template({ genre: g, popularity: 'pageviews' }, 'food-dish-from', (c) => `Name a dish from ${c}.`, {
     Japan: [

@@ -3430,7 +3430,7 @@
       "prompt": "Name a Hawaiian dish.",
       "tags": [
         "genre:food",
-        "source:pageviews"
+        "source:hand"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
@@ -3438,7 +3438,21 @@
           "id": "poke",
           "canonical": "Poke",
           "aliases": [],
-          "popularity": 29177
+          "popularity": 2000
+        },
+        {
+          "id": "spam-musubi",
+          "canonical": "Spam musubi",
+          "aliases": [
+            "musubi"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "loco-moco",
+          "canonical": "Loco moco",
+          "aliases": [],
+          "popularity": 100
         },
         {
           "id": "kalua-pig",
@@ -3447,7 +3461,7 @@
             "kalua pork",
             "kalua"
           ],
-          "popularity": 2654
+          "popularity": 100
         },
         {
           "id": "laulau",
@@ -3455,26 +3469,25 @@
           "aliases": [
             "lau lau"
           ],
-          "popularity": 3049
-        },
-        {
-          "id": "loco-moco",
-          "canonical": "Loco moco",
-          "aliases": [],
-          "popularity": 11201
-        },
-        {
-          "id": "spam-musubi",
-          "canonical": "Spam musubi",
-          "aliases": [
-            "musubi"
-          ],
-          "popularity": 17057
+          "popularity": 100
         },
         {
           "id": "poi",
           "canonical": "Poi",
-          "aliases": []
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "plate-lunch",
+          "canonical": "Plate lunch",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "haupia",
+          "canonical": "Haupia",
+          "aliases": [],
+          "popularity": 30
         },
         {
           "id": "lomi-lomi-salmon",
@@ -3482,33 +3495,13 @@
           "aliases": [
             "lomi salmon"
           ],
-          "popularity": 1698
-        },
-        {
-          "id": "haupia",
-          "canonical": "Haupia",
-          "aliases": [],
-          "popularity": 3014
-        },
-        {
-          "id": "chicken-long-rice",
-          "canonical": "Chicken long rice",
-          "aliases": [
-            "long rice"
-          ],
-          "popularity": 15777
-        },
-        {
-          "id": "plate-lunch",
-          "canonical": "Plate lunch",
-          "aliases": [],
-          "popularity": 4139
+          "popularity": 30
         },
         {
           "id": "saimin",
           "canonical": "Saimin",
           "aliases": [],
-          "popularity": 4687
+          "popularity": 30
         },
         {
           "id": "huli-huli-chicken",
@@ -3516,7 +3509,7 @@
           "aliases": [
             "huli huli"
           ],
-          "popularity": 2356
+          "popularity": 30
         },
         {
           "id": "shave-ice",
@@ -3524,7 +3517,7 @@
           "aliases": [
             "shaved ice"
           ],
-          "popularity": 1963
+          "popularity": 30
         },
         {
           "id": "malasada",
@@ -3532,7 +3525,15 @@
           "aliases": [
             "malasadas"
           ],
-          "popularity": 6287
+          "popularity": 30
+        },
+        {
+          "id": "chicken-long-rice",
+          "canonical": "Chicken long rice",
+          "aliases": [
+            "long rice"
+          ],
+          "popularity": 10
         },
         {
           "id": "garlic-shrimp",
@@ -3540,7 +3541,7 @@
           "aliases": [
             "shrimp truck"
           ],
-          "popularity": 12013
+          "popularity": 10
         },
         {
           "id": "mac-salad",
@@ -3548,7 +3549,7 @@
           "aliases": [
             "macaroni salad"
           ],
-          "popularity": 5891
+          "popularity": 10
         },
         {
           "id": "squid-luau",
@@ -3556,25 +3557,25 @@
           "aliases": [
             "luau"
           ],
-          "popularity": 3049
+          "popularity": 3
         },
         {
           "id": "pipikaula",
           "canonical": "Pipikaula",
           "aliases": [],
-          "popularity": 568
+          "popularity": 3
         },
         {
           "id": "poi-mochi",
           "canonical": "Poi mochi",
           "aliases": [],
-          "popularity": 5837
+          "popularity": 3
         },
         {
           "id": "butter-mochi",
           "canonical": "Butter mochi",
           "aliases": [],
-          "popularity": 2414
+          "popularity": 10
         },
         {
           "id": "manapua",
@@ -3583,7 +3584,7 @@
             "char siu bao",
             "bao"
           ],
-          "popularity": 4564
+          "popularity": 10
         },
         {
           "id": "spam-fried-rice",
@@ -3591,7 +3592,7 @@
           "aliases": [
             "fried rice"
           ],
-          "popularity": 17693
+          "popularity": 3
         },
         {
           "id": "teriyaki-beef",
@@ -3599,7 +3600,7 @@
           "aliases": [
             "teri beef"
           ],
-          "popularity": 17925
+          "popularity": 3
         },
         {
           "id": "kalbi",
@@ -3607,7 +3608,7 @@
           "aliases": [
             "galbi"
           ],
-          "popularity": 7887
+          "popularity": 3
         },
         {
           "id": "chicken-katsu",
@@ -3615,12 +3616,13 @@
           "aliases": [
             "katsu"
           ],
-          "popularity": 19755
+          "popularity": 10
         },
         {
           "id": "mochiko-chicken",
           "canonical": "Mochiko chicken",
-          "aliases": []
+          "aliases": [],
+          "popularity": 3
         },
         {
           "id": "pastele",
@@ -3628,78 +3630,85 @@
           "aliases": [
             "pasteles"
           ],
-          "popularity": 8406
+          "popularity": 3
         },
         {
           "id": "opihi",
           "canonical": "Opihi",
-          "aliases": []
+          "aliases": [],
+          "popularity": 3
         },
         {
           "id": "tako-poke",
           "canonical": "Tako poke",
-          "aliases": []
+          "aliases": [],
+          "popularity": 3
         },
         {
           "id": "ahi-poke",
           "canonical": "Ahi poke",
           "aliases": [],
-          "popularity": 29177
+          "popularity": 10
         },
         {
           "id": "kulolo",
           "canonical": "Kulolo",
           "aliases": [],
-          "popularity": 809
+          "popularity": 1
         },
         {
-          "id": "sweet-potato",
-          "canonical": "Sweet potato",
+          "id": "okinawan-sweet-potato",
+          "canonical": "Okinawan sweet potato",
           "aliases": [
-            "Okinawan sweet potato"
+            "sweet potato"
           ],
-          "popularity": 73333
+          "popularity": 1
         },
         {
           "id": "portuguese-bean-soup",
           "canonical": "Portuguese bean soup",
-          "aliases": []
+          "aliases": [],
+          "popularity": 3
         },
         {
           "id": "oxtail-soup",
           "canonical": "Oxtail soup",
           "aliases": [],
-          "popularity": 5886
+          "popularity": 3
         },
         {
           "id": "beef-stew",
           "canonical": "Beef stew",
           "aliases": [],
-          "popularity": 18940
+          "popularity": 3
         },
         {
           "id": "lumpia",
           "canonical": "Lumpia",
           "aliases": [],
-          "popularity": 13365
+          "popularity": 1
         },
         {
           "id": "chili-and-rice",
           "canonical": "Chili and rice",
           "aliases": [
             "chili rice"
-          ]
+          ],
+          "popularity": 1
         },
         {
           "id": "andagi",
           "canonical": "Andagi",
-          "aliases": [],
-          "popularity": 4260
+          "aliases": [
+            "sata andagi"
+          ],
+          "popularity": 1
         },
         {
           "id": "li-hing-mango",
           "canonical": "Li hing mango",
-          "aliases": []
+          "aliases": [],
+          "popularity": 1
         },
         {
           "id": "kalo",
@@ -3707,13 +3716,55 @@
           "aliases": [
             "taro"
           ],
-          "popularity": 70075
+          "popularity": 1
         },
         {
           "id": "hawaiian-pizza",
           "canonical": "Hawaiian pizza",
           "aliases": [],
-          "popularity": 22994
+          "popularity": 3
+        },
+        {
+          "id": "fish-and-poi",
+          "canonical": "Fish and poi",
+          "aliases": [
+            "poi and fish"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "spam-and-eggs",
+          "canonical": "Spam and eggs",
+          "aliases": [
+            "Spam eggs and rice"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "portuguese-sausage",
+          "canonical": "Portuguese sausage",
+          "aliases": [
+            "Portuguese sausage eggs and rice"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "furikake-salmon",
+          "canonical": "Furikake salmon",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ahi-katsu",
+          "canonical": "Ahi katsu",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "smoked-meat",
+          "canonical": "Smoked meat",
+          "aliases": [],
+          "popularity": 1
         }
       ]
     },

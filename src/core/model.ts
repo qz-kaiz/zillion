@@ -1,0 +1,72 @@
+// Core data model. Pure types only: no DOM, no network, no framework.
+// Everything else in the app (UI, services, future multiplayer) speaks these types.
+
+export type QuestionId = string;
+export type AnswerId = string;
+export type PlayerId = string;
+export type RoundId = string;
+
+/** One accepted answer to a question, with the alternative spellings/names that also count. */
+export interface ValidAnswer {
+  id: AnswerId;
+  canonical: string;
+  aliases: string[];
+}
+
+export interface Question {
+  id: QuestionId;
+  prompt: string;
+  tags: string[];
+  timeLimitSec: number;
+  validAnswers: ValidAnswer[];
+}
+
+export interface QuestionBank {
+  version: number;
+  questions: Question[];
+}
+
+export interface Player {
+  id: PlayerId;
+  displayName: string;
+}
+
+/** What a player submitted for one question, and how it was judged. */
+export interface Answer {
+  questionId: QuestionId;
+  playerId: PlayerId;
+  /** Exactly what the player typed ('' if the timer ran out). */
+  raw: string;
+  /** The ValidAnswer it matched, or null when invalid or blank. */
+  matchedAnswerId: AnswerId | null;
+  /** Time from question shown to submit, in milliseconds. */
+  elapsedMs: number;
+  /** Fraction of players who gave the same answer (0..1), or null when invalid. */
+  share: number | null;
+  points: number;
+}
+
+/** How often each valid answer to a question has been given. */
+export interface RarityStats {
+  questionId: QuestionId;
+  counts: Record<AnswerId, number>;
+  total: number;
+}
+
+export type RoundStatus = 'ready' | 'in-question' | 'between-questions' | 'finished';
+
+export interface Round {
+  id: RoundId;
+  playerId: PlayerId;
+  questionIds: QuestionId[];
+  /** Index into questionIds of the current (or next) question. */
+  currentIndex: number;
+  answers: Answer[];
+  status: RoundStatus;
+  /** Epoch ms; set when the round starts. */
+  startedAt: number | null;
+  /** Epoch ms when the current question was shown. */
+  questionStartedAt: number | null;
+}
+
+export const QUESTIONS_PER_ROUND = 7;

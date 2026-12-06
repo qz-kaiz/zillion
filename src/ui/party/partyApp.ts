@@ -20,6 +20,8 @@ import { h } from '../dom';
 import { BODY_COLOR } from '../space/pixels';
 import { PartyScene } from '../space/partyScene';
 import { rocketColor, rocketDataUrl } from '../space/rockets';
+import { LiveBoxes } from './liveBox';
+import { ufoDeliver } from './ufo';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -42,8 +44,11 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   const layer = h('div', { class: 'layer party' });
   const tags = h('div', { class: 'rocket-tags', 'aria-hidden': 'true' });
   const toasts = h('div', { class: 'toasts', 'aria-live': 'polite' });
-  root.replaceChildren(canvas, tags, layer, toasts);
+  const liveLayer = h('div', { class: 'live-layer', 'aria-hidden': 'true' });
+  root.replaceChildren(canvas, tags, liveLayer, layer, toasts);
   const scene = new PartyScene(canvas);
+  const live = new LiveBoxes(liveLayer, (id) => scene.rocketNoseCss(id));
+  let shownPrompt = '';
 
   let ctl: PartyController | null = null;
   let view: PartyView | null = null;
@@ -66,6 +71,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     input: HTMLInputElement;
     notice: HTMLElement;
     status: HTMLElement;
+    cardWrap: HTMLElement;
+    strike: HTMLElement;
   } | null = null;
 
   const show = (screen: HTMLElement) => {
@@ -84,6 +91,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     window.clearTimeout(resultsTimer);
     ctl?.leave();
     scene.destroy();
+    live.clear();
     window.removeEventListener('resize', placeTags);
     deps.onExit();
   };
@@ -96,6 +104,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     scene.setRockets([]);
     scene.setBaseline(window.innerHeight * 0.78);
     tags.replaceChildren();
+    live.clear();
     const name = h('input', {
       class: 'answer-input',
       placeholder: 'Your name',
@@ -199,6 +208,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       view = v;
       render();
     });
+    ctl.onTyping((pid, text, seq) => live.type(pid, text, seq));
+    ctl.onVerdict((v) => live.verdict(v.player, v.kind, v.by));
     ctl.onNotice((text) => {
       if (gameEls) {
         const n = gameEls.notice;
@@ -293,6 +304,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   function lobby(s: PartyState) {
     scene.setGround();
     gameEls = null;
+    live.clear();
     const isHost = view?.isHost ?? false;
     const seated = seatedPlayers(s);
     const watching = s.players.filter((p) => p.spectator);
@@ -395,19 +407,27 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       notice,
       h('div', { class: 'answer-row' }, input, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch')),
     );
-    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status };
+    input.addEventListener('input', () => ctl?.typing(input.value));
+    const strike = h('p', { class: 'strike-note' }, '');
+    const cardWrap = h(
+      'div',
+      { class: 'party-card-wrap' },
+      h(
+        'section',
+        { class: 'panel party-card' },
+        h('div', { class: 'party-card-head' }, promptNo, h('span', { class: 'room-mini' }, s.roomCode)),
+        prompt,
+        chips,
+      ),
+    );
+    shownPrompt = '';
+    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status, cardWrap, strike };
     show(
       h(
         'main',
         { class: 'screen party-game' },
-        h(
-          'section',
-          { class: 'panel party-card' },
-          h('div', { class: 'party-card-head' }, promptNo, h('span', { class: 'room-mini' }, s.roomCode)),
-          prompt,
-          chips,
-        ),
-        h('div', { class: 'turn' }, banner, h('div', { class: 'timer' }, secs, h('div', { class: 'timer-track' }, bar))),
+        cardWrap,
+        h('div', { class: 'turn' }, banner, h('div', { class: 'timer' }, secs, h('div', { class: 'timer-track' }, bar)), strike),
         h('div', { class: 'spacer' }),
         h('div', { class: 'party-bottom' }, status, answer),
       ),
@@ -429,12 +449,20 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const me = playerById(s, view!.me);
     const myTurn = cur === view!.me && !launching && s.phase === 'playing';
 
-    if (gameEls.prompt.textContent !== (q?.prompt ?? '')) {
-      gameEls.prompt.textContent = q?.prompt ?? '';
-      gameEls.prompt.classList.remove('pop');
-      void gameEls.prompt.offsetWidth;
-      gameEls.prompt.classList.add('pop');
+    const promptText = launching ? '' : (q?.prompt ?? '');
+    if (promptText !== shownPrompt) {
+      shownPrompt = promptText;
+      if (promptText) ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
+      else gameEls.prompt.textContent = '';
     }
+    if (s.phase === 'playing' && !launching && cur && curP) live.turn(cur, s.turnStartedAt, rocketColor(curP.color).main);
+    else live.hide();
+    const striker = s.strike ? playerById(s, s.strike.by) : undefined;
+    gameEls.strike.textContent =
+      striker && s.phase === 'playing' && !launching
+        ? `${striker.id === view!.me ? 'You' : striker.name} missed · new prompt when it’s back to ${striker.id === view!.me ? 'you' : 'them'} or someone else misses`
+        : '';
+    gameEls.strike.hidden = !gameEls.strike.textContent;
     gameEls.promptNo.textContent = `Prompt ${s.promptNumber}`;
     gameEls.chips.replaceChildren(
       ...s.said
@@ -468,6 +496,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   }
 
   function tick() {
+    live.place();
     const s = view?.state;
     if (!s || !gameEls || !ctl) return;
     const now = ctl.now();
@@ -518,11 +547,13 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       case 'answer': {
         scene.boost(e.playerId);
         const d = destinationFor(pointsToShare(e.points));
-        toast(`${name(e.playerId)}: ${e.canonical}  +${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#ffd23f');
+        // The answer shows on the player's live box, so no toast here.
+        live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a');
         break;
       }
       case 'heart-lost':
         scene.hit(e.playerId);
+        live.timeout(e.playerId);
         if (e.hearts > 0) toast(`${name(e.playerId)} ran out of time! −♥`, '#ff4f7b');
         navigator.vibrate?.(e.playerId === view?.me ? [80, 40, 80] : 0);
         break;
@@ -553,6 +584,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
     const isHost = view?.isHost ?? false;
     tags.replaceChildren();
+    live.clear();
     show(
       h(
         'main',

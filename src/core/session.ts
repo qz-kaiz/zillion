@@ -3,7 +3,7 @@
 // Both dependencies are injected, so tests use a fake clock and fake data,
 // and Phase 2 swaps in Supabase without changing this file.
 
-import type { RarityProvider } from '../services/rarity';
+import type { PlayMode, RarityProvider } from '../services/rarity';
 import { createMatcher, type Matcher } from './match';
 import type { Answer, Player, Question, QuestionId, Round } from './model';
 import {
@@ -24,6 +24,7 @@ export interface SessionDeps {
   questions: readonly Question[];
   rarity: RarityProvider;
   clock?: Clock;
+  mode?: PlayMode;
 }
 
 export interface GameSession {
@@ -75,8 +76,15 @@ export function createGameSession(
   async function judge(raw: string): Promise<Judgement> {
     const q = question()!;
     const { answerId } = matchers.get(q.id)!.match(raw);
+    // Read counts first, then store the answer without waiting on it, so a
+    // player is compared against everyone else and not themselves.
+    const share = answerId ? shareOf(await deps.rarity.getStats(q.id), answerId) : null;
+    if (raw.trim()) {
+      void deps.rarity
+        .recordAnswer?.({ playerId: player.id, questionId: q.id, answerId, raw, mode: deps.mode ?? 'solo' })
+        ?.catch(() => {});
+    }
     if (!answerId) return { raw, matchedAnswerId: null, share: null, points: 0 };
-    const share = shareOf(await deps.rarity.getStats(q.id), answerId);
     return { raw, matchedAnswerId: answerId, share, points: pointsFor(share) };
   }
 

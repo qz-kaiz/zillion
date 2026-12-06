@@ -31,3 +31,13 @@ tests/        Vitest unit tests
 2. Real backend (Supabase) storing answer counts and computing rarity
 3. Daily mode: same 7 questions for everyone, one play per day
 4. Party mode: rooms, shared timer, up to ~10 players
+
+## Backend (Supabase)
+
+Answers and counts live in Supabase. To set up a project, open its SQL editor and run
+`supabase/migrations/001_answers.sql` once. The browser only uses the publishable key and can
+only call two functions: `get_stats` and `submit_answer`.
+
+Until a question has a few hundred real answers, rarity is blended with a seeded estimate
+(`src/services/blendedRarity.ts`). If the backend is unreachable, the game falls back to the
+estimate and keeps working.

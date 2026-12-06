@@ -94,6 +94,30 @@ describe('game session', () => {
     expect(top[0]!.share).toBe(0.5);
   });
 
+  it('stores each answer after reading counts, so players are not compared with themselves', async () => {
+    const order: string[] = [];
+    const recorded: unknown[] = [];
+    let now = 0;
+    const s = createGameSession({ id: 'p', displayName: 'P' }, ['q1', 'q2'], {
+      questions,
+      clock: () => now,
+      mode: 'daily',
+      rarity: {
+        getStats: async (id) => (order.push('read'), stats[id]!),
+        recordAnswer: async (sub) => void (order.push('write'), recorded.push(sub)),
+      },
+    });
+    s.start();
+    await s.submit('Blue');
+    s.next();
+    await s.submit('Pluto');
+    expect(order.slice(0, 2)).toEqual(['read', 'write']);
+    expect(recorded).toEqual([
+      { playerId: 'p', questionId: 'q1', answerId: 'blue', raw: 'Blue', mode: 'daily' },
+      { playerId: 'p', questionId: 'q2', answerId: null, raw: 'Pluto', mode: 'daily' },
+    ]);
+  });
+
   it('rejects unknown question ids up front', () => {
     expect(() =>
       createGameSession({ id: 'p', displayName: 'P' }, ['nope'], { questions, rarity }),

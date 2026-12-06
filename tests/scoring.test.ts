@@ -3,7 +3,8 @@ import type { Answer, RarityStats } from '../src/core/model';
 import {
   destinationFor,
   destinationIndex,
-  MIN_VALID_POINTS,
+  DESTINATIONS,
+  MAX_POINTS,
   pointsFor,
   shareOf,
   totalScore,
@@ -25,22 +26,25 @@ describe('shareOf', () => {
 });
 
 describe('pointsFor', () => {
-  it('follows the steep curve', () => {
-    expect(pointsFor(0)).toBe(100);
-    expect(pointsFor(0.01)).toBe(97);
-    expect(pointsFor(0.1)).toBe(73);
-    expect(pointsFor(0.5)).toBe(13);
+  it('gives each planet a fixed value, Moon 10 up to Pluto 100', () => {
+    expect(DESTINATIONS.map((d) => d.points)).toEqual([10, 20, 30, 40, 50, 60, 70, 85, 100]);
+    expect(pointsFor(0.6)).toBe(10);
+    expect(pointsFor(0.1)).toBe(30);
+    expect(pointsFor(0.01)).toBe(70);
+    expect(pointsFor(0.001)).toBe(100);
+    expect(pointsFor(0)).toBe(MAX_POINTS);
   });
-  it('gives every valid answer at least the minimum', () => {
-    expect(pointsFor(0.9)).toBe(MIN_VALID_POINTS);
-    expect(pointsFor(1)).toBe(MIN_VALID_POINTS);
+  it('steps by 10 or 15 between planets', () => {
+    for (let i = 1; i < DESTINATIONS.length; i++) {
+      expect([10, 15]).toContain(DESTINATIONS[i]!.points - DESTINATIONS[i - 1]!.points);
+    }
   });
   it('gives invalid answers zero', () => {
     expect(pointsFor(null)).toBe(0);
   });
   it('never rewards a more common answer more', () => {
     let last = Infinity;
-    for (let s = 0; s <= 1; s += 0.01) {
+    for (let s = 0; s <= 1; s += 0.001) {
       const p = pointsFor(s);
       expect(p).toBeLessThanOrEqual(last);
       last = p;

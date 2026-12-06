@@ -3,10 +3,6 @@
 import type { Answer, AnswerId, RarityStats } from './model';
 
 export const MAX_POINTS = 100;
-/** Any valid answer earns at least this much, even the most common one. */
-export const MIN_VALID_POINTS = 5;
-/** Curve steepness: higher rewards rare answers more sharply. */
-export const CURVE_EXPONENT = 3;
 
 /**
  * Fraction of other players who gave this answer (0..1).
@@ -19,13 +15,11 @@ export function shareOf(stats: RarityStats, answerId: AnswerId): number {
 }
 
 /**
- * Points for one answer: 100 × (1 − share)³, floored at MIN_VALID_POINTS.
- * share 0.5 → 13, 0.1 → 73, 0.01 → 97. Invalid answers (share null) score 0.
+ * Points for one answer: the fixed value of the planet it lands on
+ * (Moon 10 … Pluto 100). Invalid answers (share null) score 0.
  */
 export function pointsFor(share: number | null): number {
-  if (share === null) return 0;
-  const raw = MAX_POINTS * Math.pow(1 - share, CURVE_EXPONENT);
-  return Math.max(MIN_VALID_POINTS, Math.round(raw));
+  return destinationFor(share)?.points ?? 0;
 }
 
 export function totalScore(answers: readonly Answer[]): number {
@@ -37,15 +31,15 @@ export function totalScore(answers: readonly Answer[]): number {
  * farther from the Sun it travels. Ordered from most common to rarest.
  */
 export const DESTINATIONS = [
-  { id: 'moon', name: 'Moon', minShare: 0.25 },
-  { id: 'mercury', name: 'Mercury', minShare: 0.15 },
-  { id: 'venus', name: 'Venus', minShare: 0.09 },
-  { id: 'mars', name: 'Mars', minShare: 0.05 },
-  { id: 'jupiter', name: 'Jupiter', minShare: 0.025 },
-  { id: 'saturn', name: 'Saturn', minShare: 0.012 },
-  { id: 'uranus', name: 'Uranus', minShare: 0.006 },
-  { id: 'neptune', name: 'Neptune', minShare: 0.0025 },
-  { id: 'pluto', name: 'Pluto', minShare: 0 },
+  { id: 'moon', name: 'Moon', minShare: 0.25, points: 10 },
+  { id: 'mercury', name: 'Mercury', minShare: 0.15, points: 20 },
+  { id: 'venus', name: 'Venus', minShare: 0.09, points: 30 },
+  { id: 'mars', name: 'Mars', minShare: 0.05, points: 40 },
+  { id: 'jupiter', name: 'Jupiter', minShare: 0.025, points: 50 },
+  { id: 'saturn', name: 'Saturn', minShare: 0.012, points: 60 },
+  { id: 'uranus', name: 'Uranus', minShare: 0.006, points: 70 },
+  { id: 'neptune', name: 'Neptune', minShare: 0.0025, points: 85 },
+  { id: 'pluto', name: 'Pluto', minShare: 0, points: 100 },
 ] as const;
 
 export type DestinationId = (typeof DESTINATIONS)[number]['id'];

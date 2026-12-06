@@ -33,6 +33,8 @@ export interface RoomTransport {
  * several tabs (open the site with ?local in the address).
  */
 export function createLocalTransport(): RoomTransport {
+  // Test scripts can set window.zillionOffline = true to cut this tab off, like a dropped connection.
+  const offline = () => (window as unknown as { zillionOffline?: boolean }).zillionOffline === true;
   let channel: BroadcastChannel | null = null;
   let self = '';
   const msgCbs: ((m: RoomMessage) => void)[] = [];
@@ -52,6 +54,7 @@ export function createLocalTransport(): RoomTransport {
       self = selfId;
       channel = new BroadcastChannel(`zillion-room-${roomCode}`);
       channel.onmessage = (e: MessageEvent) => {
+        if (offline()) return;
         const data = e.data as { kind: 'msg'; msg: RoomMessage } | { kind: 'beat'; id: string; gone?: boolean };
         if (data.kind === 'beat') {
           if (data.gone) seen.delete(data.id);
@@ -64,14 +67,14 @@ export function createLocalTransport(): RoomTransport {
       seen.set(self, Date.now());
       const tick = () => {
         seen.set(self, Date.now());
-        channel?.postMessage({ kind: 'beat', id: self });
+        if (!offline()) channel?.postMessage({ kind: 'beat', id: self });
         emitPresence();
       };
       tick();
       beat = window.setInterval(tick, 1000);
     },
     send(msg) {
-      channel?.postMessage({ kind: 'msg', msg });
+      if (!offline()) channel?.postMessage({ kind: 'msg', msg });
     },
     onMessage(cb) {
       msgCbs.push(cb);

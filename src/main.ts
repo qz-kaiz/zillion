@@ -51,13 +51,17 @@ async function party() {
   stopSolo?.();
   stopSolo = null;
   mountParty(root, {
-    controller: () =>
-      new PartyController({
+    controller: () => {
+      const c = new PartyController({
         questions,
         rarity,
         playerId: localRooms ? `${player.id.slice(0, 24)}${Math.random().toString(16).slice(2, 14).padEnd(12, '0')}` : player.id,
         transport: () => (localRooms ? createLocalTransport() : createSupabaseTransport(SUPABASE_URL, SUPABASE_KEY)),
-      }),
+      });
+      // Local test rooms expose the controller so test scripts can read the room state.
+      if (localRooms) (window as unknown as { zillionParty?: PartyController }).zillionParty = c;
+      return c;
+    },
     onExit: solo,
   });
 }

@@ -250,6 +250,16 @@ describe('leaving and rematch', () => {
     expect(again.players.every((p) => !p.spectator && !p.eliminated && p.hearts === 1 && p.score === 0)).toBe(true);
     expect(again.order).toHaveLength(3);
   });
+
+  it('back in the lobby, spectators take open seats but not more than the room holds', () => {
+    let { s, src } = started(2, { startingHearts: 1, maxPlayers: 3 });
+    s = joinParty(s, { id: 'late1', name: 'Late1' });
+    s = joinParty(s, { id: 'late2', name: 'Late2' });
+    s = timeoutTurn(s, 15_000, src);
+    const l = backToLobby(s);
+    expect(playerById(l, 'late1')?.spectator).toBe(false);
+    expect(playerById(l, 'late2')?.spectator).toBe(true);
+  });
 });
 
 describe('points mode', () => {

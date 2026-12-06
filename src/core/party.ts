@@ -555,7 +555,16 @@ export function leaveParty(state: PartyState, id: PlayerId, now: number, _prompt
 
 /** Back to the lobby with the same settings and everyone still in the room. */
 export function backToLobby(state: PartyState): PartyState {
-  return { ...state, phase: 'lobby', order: [], promptId: null, said: [], winnerId: null };
+  // Spectators (late joiners, or players who dropped and came back) take any open seats.
+  let seated = seatedPlayers(state).length;
+  const players = state.players.map((p) => {
+    if (p.spectator && seated < state.settings.maxPlayers) {
+      seated++;
+      return { ...p, spectator: false };
+    }
+    return p;
+  });
+  return { ...state, players, phase: 'lobby', order: [], promptId: null, said: [], winnerId: null };
 }
 
 /** Final placing: winner first, then by how long they survived, then score. */

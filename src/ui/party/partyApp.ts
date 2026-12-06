@@ -32,6 +32,14 @@ export interface PartyAppDeps {
 }
 
 const NAME_KEY = 'zillion.name';
+/** The room this tab was last in, so a reload can get back in with one tap. */
+const ROOM_KEY = 'zillion.room';
+const lastRoom = (): string => {
+  const [code, at] = (sessionStorage.getItem(ROOM_KEY) ?? '').split('|');
+  return code && Date.now() - Number(at) < 30 * 60_000 ? code : '';
+};
+const rememberRoom = (code: string | null) =>
+  code ? sessionStorage.setItem(ROOM_KEY, `${code}|${Date.now()}`) : sessionStorage.removeItem(ROOM_KEY);
 const SETTING_LABELS: { key: NumericSetting; label: string; unit?: string; mode?: PartyMode }[] = [
   { key: 'maxPlayers', label: 'Max players' },
   { key: 'rounds', label: 'Rounds', mode: 'points' },
@@ -142,6 +150,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   };
 
   const exit = () => {
+    rememberRoom(null);
     cancelAnimationFrame(raf);
     window.clearTimeout(resultsTimer);
     ctl?.leave();
@@ -173,6 +182,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       class: 'answer-input code-input',
       placeholder: 'CODE',
       maxlength: 4,
+      value: lastRoom(),
       autocomplete: 'off',
       autocapitalize: 'characters',
       'aria-label': 'Room code',
@@ -197,7 +207,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       err.textContent = 'Opening a room…';
       try {
         start();
-        await ctl!.host(n);
+        rememberRoom(await ctl!.host(n));
       } catch (e) {
         busy(false);
         err.textContent = e instanceof Error ? e.message : 'Could not open a room.';
@@ -217,6 +227,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       try {
         start();
         await ctl!.join(c, n);
+        rememberRoom(c);
       } catch (e) {
         busy(false);
         err.textContent = e instanceof Error ? e.message : 'Could not join.';

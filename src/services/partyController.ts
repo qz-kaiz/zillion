@@ -76,6 +76,21 @@ export function partyPrompts(questions: readonly Question[], rand = Math.random)
   };
 }
 
+/**
+ * When two phones each hold their own copy of the room and both claim to run
+ * it, decide whether `theirs` should replace `mine`. Every phone reaches the
+ * same answer for the same pair: a copy that already saw the other leader
+ * leave wins, then the copy with more players, then the more advanced one.
+ */
+export function roomWins(theirs: PartyState, mine: PartyState): boolean {
+  const theyDroppedMe = !playerById(theirs, mine.hostId);
+  const iDroppedThem = !playerById(mine, theirs.hostId);
+  if (theyDroppedMe !== iDroppedThem) return theyDroppedMe;
+  if (theirs.players.length !== mine.players.length) return theirs.players.length > mine.players.length;
+  if (theirs.seq !== mine.seq) return theirs.seq > mine.seq;
+  return theirs.hostId < mine.hostId;
+}
+
 export class PartyController {
   private transport: RoomTransport | null = null;
   private state: PartyState | null = null;
@@ -101,6 +116,7 @@ export class PartyController {
   private judging = false;
   private handoff: number | undefined;
   private ticks = 0;
+  private rejoinAt = 0;
 
   constructor(private deps: PartyDeps) {
     this.byId = new Map(deps.questions.map((q) => [q.id, q]));
@@ -282,6 +298,12 @@ export class PartyController {
   private receive(m: RoomMessage) {
     if (m.t === 'state') {
       if (this.isHost && m.from !== this.me && this.state && m.state.hostId === this.me) return;
+      // Two phones both think they run the room, e.g. after one lost its
+      // connection for a while. Both sides pick the same winner; the other steps down.
+      if (this.isHost && this.state && m.state.hostId !== this.me && !roomWins(m.state, this.state)) {
+        this.broadcast();
+        return;
+      }
       const cur = this.state;
       if (!cur || m.state.seq >= cur.seq || m.state.hostId !== cur.hostId || m.state.phase !== cur.phase) {
         this.clockOffset = m.hostNow - Date.now();
@@ -289,6 +311,11 @@ export class PartyController {
         if (m.state.hostId === this.me && !this.isHost) this.becomeHost();
         else if (m.state.hostId !== this.me && this.isHost) this.stepDown();
         this.changed();
+      }
+      // Dropped from the room (lost connection too long): ask back in, as a spectator mid-game.
+      if (!this.isHost && this.state && !playerById(this.state, this.me) && Date.now() - this.rejoinAt > 2000) {
+        this.rejoinAt = Date.now();
+        this.send({ t: 'hello', from: this.me, name: this.name });
       }
       return;
     }

@@ -1,20 +1,34 @@
-// The background space scene: one low-resolution canvas, scaled up with
-// crisp pixels, that shows a parallax starfield, Earth with the rocket on
-// its pad, and the launch out to a destination planet.
+// The solo space scene. A high-detail cosmos backdrop with Earth and the
+// rocket on its pad; launching lifts off with a smooth ignition and climb,
+// flies past each planet and eases into orbit around the destination.
+// Starting the next question flies the rocket home for a powered landing.
+//
+// Everything is drawn at device resolution. The rocket stays pixel art but
+// moves and rotates at sub-pixel precision.
 
 import { DESTINATIONS, type DestinationId } from '../../core/scoring';
-import { BODY_COLOR, bodySprite, drawFlame, rocketSprite, type BodyId } from './pixels';
+import { Cosmos } from './cosmos';
+import {
+  clamp01,
+  drawParticle,
+  easeInCubic,
+  easeInOutSine,
+  easeOutCubic,
+  fitCanvas,
+  glow,
+  hermite,
+  lerp,
+  particle,
+  plume,
+  smoother,
+  stepParticles,
+  type Particle,
+} from './fx';
+import { BODY_COLOR, rocketSprite, type BodyId } from './pixels';
+import { drawEarth, prepareEarth } from './earth';
+import { drawPlanet } from './planets';
 
-type Mode = 'drift' | 'pad' | 'launch' | 'parked' | 'abort';
-
-interface Star {
-  x: number;
-  y: number;
-  z: number;
-  phase: number;
-  color: string;
-  bright: boolean;
-}
+type Mode = 'drift' | 'pad' | 'launch' | 'orbit' | 'abort' | 'return';
 
 export interface LaunchOptions {
   /** Index into DESTINATIONS, or -1 for an invalid answer (failed launch). */
@@ -36,74 +50,131 @@ const BODY_SCALE: Record<BodyId, number> = {
   pluto: 0.5,
 };
 
-const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
+/** Ignition before the rocket leaves the pad. */
+const IGNITION = 650;
+/** Final stretch: the curve from the climb into orbit. */
+const INSERTION = 1000;
+/** One lap of the parking orbit. */
+const ORBIT_MS = 6500;
+const RETURN_MS = 1500;
+const ABORT_MS = 1900;
+const FADE_MS = 700;
 
 export class SpaceScene {
   private ctx: CanvasRenderingContext2D;
+  private cosmos = new Cosmos();
   private W = 0;
   private H = 0;
-  private stars: Star[] = [];
+  private scale = 3;
+  private dpr = 1;
   private mode: Mode = 'drift';
-  private camY = 0;
-  private lastCamY = 0;
-  private drift = 0;
   private t = 0;
   private last = 0;
   private raf = 0;
   private reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Launch state
-  private launchStart = 0;
+  // Camera (art px, world space: up is negative y, so camY grows negative… we
+  // keep camY positive-up for readability and subtract it when drawing).
+  private camY = 0;
+  private camFrom = 0;
+  private camTarget = 0;
+  private idle = 0;
+  private speed = 0;
+  private particles: Particle[] = [];
+  private quake = 0;
+
+  // Rocket pose in screen space (art px).
+  private rx = 0;
+  private ry = 0;
+  private angle = 0;
+  private size = 1;
+  private power = 0;
+  private behind = false;
+
+  // Launch / orbit state.
+  private modeStart = 0;
   private launchDur = 0;
   private dest = -1;
-  private camTarget = 0;
-  private rocketY = 0;
-  private rocketPower = 0;
   private passed = -1;
+  private theta = Math.PI;
+  private insertFrom = { x: 0, y: 0 };
   private resolveLaunch: (() => void) | null = null;
   private onPass?: (id: DestinationId) => void;
+  private ghost: Mode | null = null;
+  private ghostAt = 0;
+  private landedAt = -1e9;
+  private lastNozzle: { x: number; y: number } | null = null;
 
   constructor(private canvas: HTMLCanvasElement) {
     this.ctx = canvas.getContext('2d')!;
     this.resize();
-    window.addEventListener('resize', () => this.resize());
+    window.addEventListener('resize', this.onResize);
     this.raf = requestAnimationFrame((ts) => this.frame(ts));
   }
 
+  private onResize = () => this.resize();
+
   destroy() {
     cancelAnimationFrame(this.raf);
+    window.removeEventListener('resize', this.onResize);
   }
 
-  /** Free-floating stars (start and results screens). */
+  /** Deep space only (start and results screens). The world fades away. */
   setDrift() {
+    if (this.mode !== 'drift') {
+      this.ghost = this.mode;
+      this.ghostAt = this.t;
+    }
+    this.finishLaunch();
     this.mode = 'drift';
-    this.camY = 0;
   }
 
   /** Earth at the bottom with the rocket ready on the pad. */
   setPad() {
+    const from = this.mode;
+    this.finishLaunch();
+    this.ghost = null;
+    this.particles = [];
+    if ((from === 'orbit' || from === 'launch') && !this.reduced) {
+      // Fly home and land.
+      this.mode = 'return';
+      this.lastNozzle = null;
+      this.modeStart = this.t;
+      this.camFrom = this.camY;
+      this.insertFrom = { x: this.rx, y: this.ry };
+      this.returnAngle = this.angle;
+      this.returnSize = this.size;
+      return;
+    }
     this.mode = 'pad';
-    this.camY = 0;
-    this.rocketY = this.padY();
-    this.rocketPower = 0;
+    this.modeStart = this.t;
+    // Coming from deep space, Earth rises into view from below.
+    this.camFrom = from === 'drift' && !this.reduced ? this.H * 0.9 : 0;
+    this.camY = this.camFrom;
+    this.placeOnPad();
   }
 
-  /** Fly to a destination; resolves when the rocket arrives (or falls back). */
+  private returnAngle = 0;
+  private returnSize = 1;
+
+  /** Fly to a destination; resolves when the rocket settles into orbit. */
   launch(opts: LaunchOptions): Promise<void> {
     this.finishLaunch();
     this.dest = opts.destination;
     this.onPass = opts.onPass;
     this.passed = -1;
-    this.launchStart = this.t;
-    this.rocketY = this.padY();
+    this.lastNozzle = null;
+    this.modeStart = this.t;
+    this.camFrom = 0;
+    this.camY = 0;
+    this.placeOnPad();
     if (opts.destination < 0) {
       this.mode = 'abort';
-      this.launchDur = 1800;
+      this.launchDur = ABORT_MS;
     } else {
       this.mode = 'launch';
-      this.launchDur = 1300 + 420 * (opts.destination + 1);
-      this.camTarget = this.bodyWorldY(opts.destination) - this.H * 0.22;
+      this.launchDur = 1900 + 450 * (opts.destination + 1);
+      this.camTarget = this.H * 0.34 - this.bodyWorldY(opts.destination);
     }
     if (this.reduced) this.launchDur = 1;
     return new Promise((resolve) => {
@@ -113,56 +184,67 @@ export class SpaceScene {
 
   /** Jump to the end of the current launch (tap to skip). */
   skip() {
-    if (this.mode === 'launch' || this.mode === 'abort') this.launchStart = this.t - this.launchDur;
+    if (this.mode === 'launch' || this.mode === 'abort') this.modeStart = this.t - this.launchDur;
   }
 
   // ---------- Layout ----------
 
   private resize() {
-    const scale = window.innerWidth >= 720 ? 4 : 3;
-    this.W = Math.ceil(window.innerWidth / scale);
-    this.H = Math.ceil(window.innerHeight / scale);
-    this.canvas.width = this.W;
-    this.canvas.height = this.H;
-    this.ctx.imageSmoothingEnabled = false;
-    const count = Math.round((this.W * this.H) / 55);
-    const colors = ['#ffffff', '#cfe3ff', '#ffe9c7', '#ffc2e6', '#b7fff3'];
-    this.stars = Array.from({ length: count }, () => {
-      const z = 1 + Math.floor(Math.random() * 3);
-      return {
-        x: Math.random(),
-        y: Math.random(),
-        z,
-        phase: Math.random() * Math.PI * 2,
-        color: colors[Math.floor(Math.random() * colors.length)]!,
-        bright: Math.random() < 0.05,
-      };
-    });
-    if (this.mode === 'pad') this.rocketY = this.padY();
+    const fit = fitCanvas(this.canvas);
+    this.W = fit.W;
+    this.H = fit.H;
+    this.scale = fit.scale;
+    this.dpr = fit.dpr;
+    this.cosmos.resize(fit.cssW, fit.cssH, fit.dpr);
+    prepareEarth(this.earthR());
+    if (this.mode === 'pad') this.placeOnPad();
   }
 
   private earthR() {
-    return Math.round(Math.max(this.W * 0.9, 90));
+    return Math.max(this.W * 0.9, 90);
   }
-  /** Earth's center in world space (below the bottom edge). */
-  private earthY() {
-    // Earth's horizon sits about 72% of the way down the screen.
-    return Math.round(this.H * 0.72) + this.earthR();
+  /** Screen y of Earth's horizon when the camera is at rest. */
+  private groundOffset() {
+    return this.H * 0.74;
   }
-  private padY() {
-    return this.earthY() - this.earthR() - rocketSprite().height + 1;
-  }
+  /** World y (camera at 0) of a body's centre; negative is up. */
   private bodyWorldY(i: number) {
     const spacing = Math.max(this.H * 0.75, 150);
-    return this.earthY() - this.earthR() - spacing * (i + 1);
+    return this.groundOffset() - this.H * 0.32 - spacing * (i + 1);
   }
   private bodyX(i: number) {
     if (i === this.dest && this.mode !== 'abort') return this.W / 2;
-    return i % 2 === 0 ? this.W * 0.24 : this.W * 0.76;
+    return i % 2 === 0 ? this.W * 0.22 : this.W * 0.78;
   }
   private bodyR(id: BodyId, isDest: boolean) {
     const base = isDest ? Math.min(this.W * 0.2, 30) : Math.min(this.W * 0.1, 14);
-    return Math.max(4, Math.round(base * BODY_SCALE[id]));
+    return Math.max(4, base * BODY_SCALE[id]);
+  }
+  private rocketH() {
+    return rocketSprite().height;
+  }
+  /** Screen y of the rocket's centre when it stands on the pad. */
+  private padY() {
+    return this.groundOffset() + this.camY - this.rocketH() / 2 + 0.5;
+  }
+  private placeOnPad() {
+    this.rx = this.W / 2;
+    this.ry = this.padY();
+    this.angle = 0;
+    this.size = 1;
+    this.power = 0;
+    this.behind = false;
+  }
+  private orbitShape() {
+    const id = DESTINATIONS[this.dest]!.id;
+    const R = this.bodyR(id, true);
+    return {
+      R,
+      rx: Math.min(R * 1.75, this.W * 0.42),
+      ry: Math.max(R * 0.42, 6),
+      cx: this.W / 2,
+      cy: this.bodyWorldY(this.dest) + this.camY,
+    };
   }
 
   // ---------- Frame ----------
@@ -171,50 +253,201 @@ export class SpaceScene {
     const dt = this.last ? Math.min(50, ts - this.last) : 16;
     this.last = ts;
     this.t += dt;
+    const prevCam = this.camY;
     this.update(dt);
-    this.draw();
+    this.idle += dt * 0.012;
+    this.speed = ((this.camY - prevCam) * this.scale) / dt;
+    const view = { travel: this.camY * this.scale + this.idle, speed: this.speed };
+    this.cosmos.update(dt, view);
+    this.draw(view);
     this.raf = requestAnimationFrame((n) => this.frame(n));
   }
 
   private update(dt: number) {
-    this.lastCamY = this.camY;
-    this.drift += dt * 0.004;
-    const p = Math.min(1, (this.t - this.launchStart) / this.launchDur);
+    const e = this.t - this.modeStart;
+    this.quake = Math.max(0, this.quake - dt * 0.002);
+    this.particles = stepParticles(this.particles, dt);
 
-    if (this.mode === 'launch') {
-      const lift = easeOut(Math.min(1, p / 0.3));
-      const targetRocket = this.H * 0.41;
-      this.rocketY = this.padY() + (targetRocket - this.padY()) * lift;
-      this.camY = this.camTarget * easeInOut(p);
-      this.rocketPower = p < 0.85 ? 1 : 1 - (p - 0.85) / 0.15 * 0.7;
-      // Which body is the rocket passing?
-      for (let i = this.passed + 1; i <= this.dest; i++) {
-        if (this.bodyWorldY(i) - this.camY > this.rocketY - 4) {
-          this.passed = i;
-          this.onPass?.(DESTINATIONS[i]!.id);
-        } else break;
+    switch (this.mode) {
+      case 'pad': {
+        // Settle the camera (rising out of deep space on the first question).
+        this.camY = this.camFrom * (1 - smoother(e / 1100));
+        this.placeOnPad();
+        // Vent steam now and then.
+        if (Math.random() < dt * 0.004) this.vent();
+        break;
       }
-      if (p >= 1) {
-        this.mode = 'parked';
-        this.finishLaunch();
-      }
-    } else if (this.mode === 'abort') {
-      const up = this.H * 0.14;
-      if (p < 0.4) {
-        this.rocketY = this.padY() - up * easeOut(p / 0.4);
-        this.rocketPower = 0.8 * (Math.sin(this.t * 0.06) > -0.3 ? 1 : 0);
-      } else {
-        const q = (p - 0.4) / 0.6;
-        this.rocketY = this.padY() - up * (1 - q * q);
-        this.rocketPower = 0;
-      }
-      if (p >= 1) {
-        this.rocketY = this.padY();
-        this.mode = 'pad';
-        this.finishLaunch();
-      }
-    } else if (this.mode === 'parked') {
-      this.rocketPower = 0.25;
+      case 'launch':
+        this.updateLaunch(e, dt);
+        break;
+      case 'orbit':
+        this.updateOrbit(dt);
+        break;
+      case 'abort':
+        this.updateAbort(e, dt);
+        break;
+      case 'return':
+        this.updateReturn(e, dt);
+        break;
+      case 'drift':
+        if (this.ghost === 'orbit') this.updateOrbit(dt);
+        if (this.t - this.ghostAt > FADE_MS) this.ghost = null;
+        break;
+    }
+  }
+
+  private updateLaunch(e: number, dt: number) {
+    const T = this.launchDur;
+    const camStart = IGNITION + 80;
+    const camEnd = T - INSERTION * 0.35;
+    this.camY = this.camTarget * smoother((e - camStart) / (camEnd - camStart));
+
+    // Ignition rumble, then the climb.
+    const ign = clamp01(e / IGNITION);
+    this.power = easeInCubic(ign) * 1.1 + 0.15 * clamp01((e - IGNITION) / 400);
+    this.quake = Math.max(this.quake, e < IGNITION + 500 ? 0.35 * Math.sin(Math.PI * clamp01(e / (IGNITION + 500))) : 0);
+    const riseStart = IGNITION * 0.75;
+    const riseEnd = IGNITION + 1100;
+    const cruiseY = this.H * 0.58;
+    const pad = this.padY();
+    const tIns = T - INSERTION;
+
+    if (e < tIns) {
+      const w = easeInOutSine(clamp01((e - riseStart) / (riseEnd - riseStart)));
+      this.rx = this.W / 2 + Math.sin(e * 0.011) * 0.25 * ign * (1 - w);
+      this.ry = lerp(pad, cruiseY, easeInCubic(Math.min(1, w * 1.4)) * 0.35 + w * 0.65);
+      this.angle = Math.sin(e * 0.004) * 0.025 * w;
+      this.size = 1;
+      this.insertFrom = { x: this.rx, y: this.ry };
+    } else {
+      // Curve into orbit, matching the orbit's speed at the entry point.
+      const s = clamp01((e - tIns) / INSERTION);
+      const o = this.orbitShape();
+      const p0 = this.insertFrom;
+      const p3 = { x: o.cx - o.rx, y: o.cy };
+      const a = Math.max(6, (p0.y - p3.y) * 0.45);
+      const b = Math.max(4, (p0.y - p3.y) * 0.3);
+      const p1 = { x: p0.x, y: p0.y - a };
+      const p2 = { x: p3.x, y: p3.y + b };
+      const omega = (Math.PI * 2) / ORBIT_MS;
+      const v1 = (o.ry * omega * INSERTION) / (3 * b);
+      const u = hermite(s, 0.4, v1);
+      const pt = bez(p0, p1, p2, p3, u);
+      const d = bezD(p0, p1, p2, p3, u);
+      this.rx = pt.x;
+      this.ry = pt.y;
+      this.angle = Math.atan2(d.x, -d.y);
+      this.size = lerp(1, 0.78, easeInOutSine(s));
+      this.power = lerp(1.1, 0.45, s);
+    }
+
+    // Which body is the rocket passing?
+    for (let i = this.passed + 1; i <= this.dest; i++) {
+      if (this.bodyWorldY(i) + this.camY > this.ry - 4) {
+        this.passed = i;
+        this.onPass?.(DESTINATIONS[i]!.id);
+      } else break;
+    }
+
+    this.exhaust(dt, e < IGNITION + 900);
+
+    if (e >= T) {
+      this.mode = 'orbit';
+      this.theta = Math.PI;
+      this.modeStart = this.t;
+      this.updateOrbit(0);
+      this.finishLaunch();
+    }
+  }
+
+  private updateOrbit(dt: number) {
+    const o = this.orbitShape();
+    this.theta += ((Math.PI * 2) / ORBIT_MS) * dt;
+    const th = this.theta;
+    this.rx = o.cx + Math.cos(th) * o.rx;
+    this.ry = o.cy + Math.sin(th) * o.ry;
+    const vx = -Math.sin(th) * o.rx;
+    const vy = Math.cos(th) * o.ry;
+    this.angle = Math.atan2(vx, -vy);
+    this.behind = Math.sin(th) < 0;
+    this.size = 0.78 * (0.9 + 0.1 * Math.sin(th));
+    this.power = 0.32;
+    if (Math.random() < dt * 0.02) {
+      const n = this.nozzle();
+      this.particles.push(
+        particle({
+          kind: 'ember',
+          x: n.x,
+          y: n.y - this.camY,
+          vx: (n.x - this.rx) * 0.004,
+          vy: (n.y - this.ry) * 0.004,
+          size: 1.2,
+          max: 500,
+          color: '#ffb35c',
+        }),
+      );
+    }
+  }
+
+  private updateAbort(e: number, dt: number) {
+    const pad = this.padY();
+    const top = pad - Math.min(26, this.H * 0.1);
+    const sputter = 0.55 + 0.45 * Math.sin(e * 0.05) * Math.sin(e * 0.021 + 1);
+    if (e < 300) {
+      this.power = easeInCubic(e / 300) * 0.7 * sputter;
+      this.ry = pad;
+      this.quake = Math.max(this.quake, 0.25);
+    } else if (e < 900) {
+      const s = (e - 300) / 600;
+      this.ry = lerp(pad, top, easeOutCubic(s));
+      this.power = (0.7 - s * 0.4) * sputter;
+      this.angle = Math.sin(e * 0.012) * 0.12 * s;
+      if (e > 700 && Math.random() < 0.3) this.puffAtNozzle('#8e88a8');
+    } else if (e < 1500) {
+      const s = (e - 900) / 600;
+      this.ry = lerp(top, pad, easeInCubic(s));
+      this.power = 0;
+      this.angle = Math.sin(e * 0.012) * 0.12 * (1 - s);
+      if (e - dt < 900) for (let i = 0; i < 6; i++) this.puffAtNozzle('#6e6888');
+    } else {
+      const s = clamp01((e - 1500) / 400);
+      if (this.landedAt < this.modeStart) this.touchdown();
+      this.ry = pad - Math.abs(Math.sin(s * Math.PI * 2)) * 3 * (1 - s);
+      this.angle = 0;
+    }
+    this.rx = this.W / 2;
+    if (e >= ABORT_MS) {
+      this.mode = 'pad';
+      this.modeStart = this.t;
+      this.camFrom = 0;
+      this.placeOnPad();
+      this.finishLaunch();
+    }
+  }
+
+  private updateReturn(e: number, dt: number) {
+    const s = clamp01(e / RETURN_MS);
+    this.camY = this.camFrom * (1 - smoother(e / (RETURN_MS * 0.78)));
+    const hoverY = this.H * 0.4;
+    const padFinal = this.groundOffset() - this.rocketH() / 2 + 0.5;
+    // Swing upright and drop to a hover, then a powered landing.
+    const turn = easeInOutSine(clamp01(e / 500));
+    this.angle = lerp(this.returnAngle, 0, turn);
+    this.size = lerp(this.returnSize, 1, turn);
+    this.rx = lerp(this.insertFrom.x, this.W / 2, turn);
+    const toHover = lerp(this.insertFrom.y, hoverY, turn);
+    const land = easeOutCubic(clamp01((e - 450) / (RETURN_MS - 450)));
+    this.ry = lerp(toHover, padFinal, land);
+    this.behind = false;
+    this.power = s < 0.92 ? lerp(0.9, 0.35, land) : 0;
+    if (s > 0.6 && s < 0.95) this.exhaust(dt, true);
+    if (e >= RETURN_MS) {
+      this.touchdown();
+      this.mode = 'pad';
+      this.modeStart = this.t;
+      this.camFrom = 0;
+      this.camY = 0;
+      this.placeOnPad();
     }
   }
 
@@ -224,93 +457,270 @@ export class SpaceScene {
     r?.();
   }
 
-  private draw() {
-    const { ctx, W, H } = this;
-    ctx.clearRect(0, 0, W, H);
+  // ---------- Particles ----------
 
-    // Stars with parallax and speed streaks.
-    const vel = this.camY - this.lastCamY;
-    for (const s of this.stars) {
-      const yOff = (this.camY / (s.z * 2) - this.drift / s.z) % H;
-      let y = (s.y * H - yOff) % H;
-      if (y < 0) y += H;
-      const x = Math.floor(s.x * W);
-      const tw = 0.55 + 0.45 * Math.sin(this.t * 0.003 * (4 - s.z) + s.phase);
-      ctx.globalAlpha = (0.35 + 0.65 / s.z) * tw;
-      ctx.fillStyle = s.color;
-      const streak = Math.min(16, Math.abs(vel) / s.z);
-      if (streak > 1.2) {
-        ctx.fillRect(x, Math.floor(y), 1, Math.ceil(streak));
-      } else {
-        ctx.fillRect(x, Math.floor(y), 1, 1);
-        if (s.bright && s.z === 1) {
-          ctx.globalAlpha *= 0.6;
-          ctx.fillRect(x - 1, Math.floor(y), 3, 1);
-          ctx.fillRect(x, Math.floor(y) - 1, 1, 3);
-        }
+  private nozzle() {
+    const h = (this.rocketH() / 2) * this.size;
+    return { x: this.rx - Math.sin(this.angle) * h, y: this.ry + Math.cos(this.angle) * h };
+  }
+
+  /** Exhaust: billowing smoke near the ground, a fiery trail higher up. */
+  private exhaust(dt: number, nearGround: boolean) {
+    const n = this.nozzle();
+    const groundScreen = this.groundOffset() + this.camY;
+    if (nearGround && n.y > groundScreen - 30) {
+      const count = Math.random() < dt * 0.25 ? 2 : 1;
+      for (let i = 0; i < count; i++) {
+        const side = Math.random() < 0.5 ? -1 : 1;
+        this.particles.push(
+          particle({
+            kind: 'smoke',
+            x: this.W / 2 + (Math.random() - 0.5) * 6,
+            y: groundScreen - 2 - this.camY,
+            vx: side * (0.02 + Math.random() * 0.05),
+            vy: -0.004 - Math.random() * 0.01,
+            drag: 0.01,
+            size: 3 + Math.random() * 4,
+            grow: 2.4,
+            max: 1600 + Math.random() * 1200,
+            color: Math.random() < 0.5 ? '#d8d4ea' : '#a8a2c6',
+          }),
+        );
       }
     }
+    // Fill the gap since last frame so the trail stays continuous at speed.
+    const wy = n.y - this.camY;
+    const prev = this.lastNozzle ?? { x: n.x, y: wy };
+    const gap = Math.hypot(n.x - prev.x, wy - prev.y);
+    const steps = Math.min(10, Math.max(1, Math.round(gap / 1.6)));
+    if (this.power > 0.2) {
+      for (let i = 0; i < steps; i++) {
+        const f = (i + Math.random()) / steps;
+        this.particles.push(
+          particle({
+            kind: 'fire',
+            x: lerp(prev.x, n.x, f) + (Math.random() - 0.5) * 1.6,
+            y: lerp(prev.y, wy, f),
+            vx: -Math.sin(this.angle) * 0.04 + (Math.random() - 0.5) * 0.02,
+            vy: Math.cos(this.angle) * 0.04,
+            size: 1.2 + Math.random() * 1.1,
+            grow: 1.5,
+            max: (320 + Math.random() * 260) * (steps > 3 ? 1.6 : 1),
+          }),
+        );
+      }
+    }
+    this.lastNozzle = { x: n.x, y: wy };
+  }
+
+  private vent() {
+    const side = Math.random() < 0.5 ? -1 : 1;
+    this.particles.push(
+      particle({
+        kind: 'smoke',
+        x: this.W / 2 + side * 4,
+        y: this.groundOffset() - this.rocketH() * 0.35,
+        vx: side * 0.012,
+        vy: -0.006,
+        size: 1.5,
+        grow: 3,
+        max: 1800,
+        color: '#e8e6f4',
+      }),
+    );
+  }
+
+  private puffAtNozzle(color: string) {
+    const n = this.nozzle();
+    this.particles.push(
+      particle({
+        kind: 'smoke',
+        x: n.x,
+        y: n.y - this.camY,
+        vx: (Math.random() - 0.5) * 0.03,
+        vy: 0.01,
+        size: 2 + Math.random() * 2,
+        grow: 2,
+        max: 1000,
+        color,
+      }),
+    );
+  }
+
+  private touchdown() {
+    this.landedAt = this.t;
+    const gy = this.groundOffset() - 1;
+    for (let i = 0; i < 16; i++) {
+      const side = i % 2 ? 1 : -1;
+      this.particles.push(
+        particle({
+          kind: 'smoke',
+          x: this.W / 2 + side * (2 + Math.random() * 3),
+          y: gy,
+          vx: side * (0.03 + Math.random() * 0.06),
+          vy: -0.005 - Math.random() * 0.01,
+          drag: 0.02,
+          size: 2 + Math.random() * 3,
+          grow: 2,
+          max: 900 + Math.random() * 600,
+          color: '#bdb8d4',
+        }),
+      );
+    }
+  }
+
+  // ---------- Drawing ----------
+
+  private draw(view: { travel: number; speed: number }) {
+    const { ctx } = this;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    this.cosmos.draw(ctx, view);
+
+    const k = this.scale * this.dpr;
+    let qx = 0;
+    let qy = 0;
+    if (this.quake > 0) {
+      qx = Math.sin(this.t * 0.09) * this.quake * 0.8 + Math.sin(this.t * 0.23) * this.quake * 0.4;
+      qy = Math.cos(this.t * 0.11) * this.quake * 0.6;
+    }
+    ctx.setTransform(k, 0, 0, k, qx * k, qy * k);
+    ctx.imageSmoothingEnabled = false;
+
+    let alpha = 1;
+    let mode = this.mode;
+    if (mode === 'drift') {
+      if (!this.ghost) return;
+      mode = this.ghost;
+      alpha = 1 - clamp01((this.t - this.ghostAt) / FADE_MS);
+    }
+    ctx.globalAlpha = alpha;
+    this.drawWorld(mode, alpha);
     ctx.globalAlpha = 1;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+  }
 
-    if (this.mode === 'drift') return;
+  private drawWorld(mode: Mode, alpha: number) {
+    const { ctx, W, H } = this;
+    const pxPerUnit = this.scale * this.dpr;
+    const showPlanets = mode === 'launch' || mode === 'orbit' || mode === 'return';
+    const inOrbit = mode === 'orbit';
 
-    // Planets on the way (only during/after a launch).
-    if (this.mode === 'launch' || this.mode === 'parked') {
+    if (showPlanets && this.dest >= 0) {
       for (let i = 0; i <= this.dest; i++) {
         const id = DESTINATIONS[i]!.id;
         const isDest = i === this.dest;
-        const sy = this.bodyWorldY(i) - this.camY;
+        const sy = this.bodyWorldY(i) + this.camY;
         const r = this.bodyR(id, isDest);
         if (sy < -r * 3 || sy > H + r * 3) continue;
-        this.drawBody(id, this.bodyX(i), sy, r);
-        if (isDest && this.mode === 'parked') {
-          this.drawHalo(this.bodyX(i), sy, bodySprite(id, r).width / 2, BODY_COLOR[id]);
+        const x = this.bodyX(i);
+        if (isDest) {
+          const arrive = inOrbit ? clamp01((this.t - this.modeStart) / 900) : 0;
+          const pulse = 0.5 + 0.5 * Math.sin(this.t * 0.003);
+          glow(ctx, x, sy, r * (2.1 + pulse * 0.3), BODY_COLOR[id], 0.12 + 0.22 * arrive * alpha);
+          if (inOrbit) this.drawOrbitPath(false, arrive * alpha);
+          if (inOrbit && this.behind) this.drawRocket();
+          drawPlanet(ctx, id, x, sy, r, pxPerUnit);
+          if (inOrbit) this.drawOrbitPath(true, arrive * alpha);
+        } else {
+          drawPlanet(ctx, id, x, sy, r, pxPerUnit);
         }
       }
     }
 
-    // Earth.
-    const ey = this.earthY() - this.camY;
+    // Earth and the launch pad.
     const er = this.earthR();
-    if (ey - er * 1.2 < H) this.drawBody('earth', W / 2, ey, er);
-
-    // Rocket.
-    const rocket = rocketSprite();
-    const bob = this.mode === 'parked' ? Math.round(Math.sin(this.t * 0.004)) : 0;
-    const shake = this.mode === 'launch' && this.t - this.launchStart < 500 ? Math.round(Math.random() - 0.5) : 0;
-    const rx = Math.round(W / 2 - rocket.width / 2) + shake;
-    const ry = Math.round(this.rocketY) + bob;
-    drawFlame(ctx, W / 2 + shake, ry + rocket.height, this.rocketPower, this.t);
-    ctx.drawImage(rocket, rx, ry);
-
-    // Smoke puff on a failed launch landing.
-    if (this.mode === 'pad' && this.t - this.launchStart < 2600 && this.t - this.launchStart > 1800) {
-      const k = (this.t - this.launchStart - 1800) / 800;
-      ctx.globalAlpha = 1 - k;
-      ctx.fillStyle = '#c9c6d6';
-      for (let i = -3; i <= 3; i++) {
-        ctx.fillRect(Math.round(W / 2 + i * (3 + k * 6)), Math.round(this.padY() + rocket.height - k * 4), 2, 2);
-      }
-      ctx.globalAlpha = 1;
+    const top = this.groundOffset() + this.camY;
+    if (top - er * 0.25 < H) {
+      drawEarth(ctx, W / 2, top + er, er);
+      this.drawPad(top, alpha);
     }
+
+    for (const p of this.particles) if (p.kind === 'smoke') this.drawWorldParticle(p, alpha);
+    if (!(inOrbit && this.behind)) this.drawRocket();
+    for (const p of this.particles) if (p.kind !== 'smoke') this.drawWorldParticle(p, alpha);
   }
 
-  private drawBody(id: BodyId, x: number, y: number, r: number) {
-    const s = bodySprite(id, r);
-    this.ctx.drawImage(s, Math.round(x - s.width / 2), Math.round(y - s.height / 2));
+  private drawWorldParticle(p: Particle, alpha: number) {
+    const y = p.y;
+    p.y = y + this.camY;
+    drawParticle(this.ctx, p);
+    p.y = y;
+    void alpha;
   }
 
-  private drawHalo(x: number, y: number, r: number, color: string) {
+  private drawPad(top: number, alpha: number) {
     const { ctx } = this;
-    const pulse = 0.5 + 0.5 * Math.sin(this.t * 0.004);
-    ctx.fillStyle = color;
-    const n = 20;
-    for (let i = 0; i < n; i++) {
-      const a = (i / n) * Math.PI * 2 + this.t * 0.0006;
-      const rr = r + 2 + pulse * 2;
-      ctx.globalAlpha = 0.5 + 0.5 * pulse;
-      ctx.fillRect(Math.round(x + Math.cos(a) * rr), Math.round(y + Math.sin(a) * rr * 0.98), 1, 1);
+    const cx = this.W / 2;
+    const rh = this.rocketH();
+    ctx.globalAlpha = alpha;
+    // Platform.
+    ctx.fillStyle = '#5d5980';
+    ctx.fillRect(cx - 10, top - 1.5, 20, 1.5);
+    ctx.fillStyle = '#9894bd';
+    ctx.fillRect(cx - 10, top - 1.5, 20, 0.5);
+    // Service tower with a lattice.
+    const tx = cx + 9;
+    ctx.fillStyle = '#4a4670';
+    ctx.fillRect(tx, top - rh - 3, 2.2, rh + 2);
+    ctx.strokeStyle = '#6e6a96';
+    ctx.lineWidth = 0.35;
+    ctx.beginPath();
+    for (let y = top - rh - 3; y < top - 2; y += 2.2) {
+      ctx.moveTo(tx, y);
+      ctx.lineTo(tx + 2.2, y + 2.2);
     }
-    ctx.globalAlpha = 1;
+    ctx.stroke();
+    // Beacon.
+    const on = 0.5 + 0.5 * Math.sin(this.t * 0.004);
+    ctx.fillStyle = '#ff4f7b';
+    ctx.fillRect(tx + 0.6, top - rh - 4, 1, 1);
+    glow(ctx, tx + 1.1, top - rh - 3.5, 5, '#ff4f7b', 0.5 * on * alpha);
+    ctx.globalAlpha = alpha;
   }
+
+  private drawRocket() {
+    const { ctx } = this;
+    const sprite = rocketSprite();
+    const n = this.nozzle();
+    plume(ctx, n.x, n.y - 0.5 * this.size, this.angle, 4 * this.size, this.power, this.t);
+    ctx.save();
+    ctx.translate(this.rx, this.ry);
+    ctx.rotate(this.angle);
+    ctx.scale(this.size, this.size);
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(sprite, -sprite.width / 2, -sprite.height / 2);
+    ctx.restore();
+  }
+
+  private drawOrbitPath(front: boolean, alpha: number) {
+    if (alpha <= 0.01) return;
+    const { ctx } = this;
+    const o = this.orbitShape();
+    ctx.save();
+    ctx.strokeStyle = `rgba(160,230,255,${0.32 * alpha})`;
+    ctx.lineWidth = 0.4;
+    ctx.setLineDash([1.5, 2]);
+    ctx.lineDashOffset = -this.t * 0.004;
+    ctx.beginPath();
+    if (front) ctx.ellipse(o.cx, o.cy, o.rx, o.ry, 0, 0, Math.PI);
+    else ctx.ellipse(o.cx, o.cy, o.rx, o.ry, 0, Math.PI, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+  }
+}
+
+type Pt = { x: number; y: number };
+function bez(a: Pt, b: Pt, c: Pt, d: Pt, u: number): Pt {
+  const m = 1 - u;
+  return {
+    x: m * m * m * a.x + 3 * m * m * u * b.x + 3 * m * u * u * c.x + u * u * u * d.x,
+    y: m * m * m * a.y + 3 * m * m * u * b.y + 3 * m * u * u * c.y + u * u * u * d.y,
+  };
+}
+function bezD(a: Pt, b: Pt, c: Pt, d: Pt, u: number): Pt {
+  const m = 1 - u;
+  return {
+    x: 3 * m * m * (b.x - a.x) + 6 * m * u * (c.x - b.x) + 3 * u * u * (d.x - c.x),
+    y: 3 * m * m * (b.y - a.y) + 6 * m * u * (c.y - b.y) + 3 * u * u * (d.y - c.y),
+  };
 }

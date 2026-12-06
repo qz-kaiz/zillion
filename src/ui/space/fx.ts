@@ -3,6 +3,7 @@
 // scene's art units at sub-pixel precision so motion stays smooth.
 
 import { hexA } from './cosmos';
+import { dprCap } from './quality';
 
 export const clamp01 = (t: number) => Math.max(0, Math.min(1, t));
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -258,7 +259,7 @@ export function drawParticle(ctx: CanvasRenderingContext2D, p: Particle) {
  * `scale` CSS px and `scale * dpr` device px.
  */
 export function fitCanvas(canvas: HTMLCanvasElement) {
-  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const dpr = Math.min(dprCap(), window.devicePixelRatio || 1);
   const cssW = window.innerWidth;
   const cssH = window.innerHeight;
   canvas.width = Math.round(cssW * dpr);

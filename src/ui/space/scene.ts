@@ -8,6 +8,7 @@
 
 import { DESTINATIONS, type DestinationId } from '../../core/scoring';
 import { Cosmos } from './cosmos';
+import { FrameBudget } from './quality';
 import {
   clamp01,
   drawParticle,
@@ -113,6 +114,7 @@ export class SpaceScene {
   }
 
   private onResize = () => this.resize();
+  private budget = new FrameBudget(() => this.resize());
 
   destroy() {
     cancelAnimationFrame(this.raf);
@@ -252,6 +254,7 @@ export class SpaceScene {
   // ---------- Frame ----------
 
   private frame(ts: number) {
+    if (this.last) this.budget.tick(ts - this.last);
     const dt = this.last ? Math.min(50, ts - this.last) : 16;
     this.last = ts;
     this.t += dt;

@@ -29,6 +29,7 @@ export interface SessionDeps {
 export interface GameSession {
   readonly round: Round;
   currentQuestion(): Question | null;
+  questionById(id: QuestionId): Question | undefined;
   timeRemainingMs(): number;
   start(): void;
   /** Judge and record the player's answer. Late submissions count as blank. */
@@ -37,6 +38,14 @@ export interface GameSession {
   timeout(): Promise<Answer>;
   next(): void;
   totalScore(): number;
+  /** Most common valid answers for a question, for the reveal and end screens. */
+  topAnswers(questionId: QuestionId, n?: number): Promise<RankedAnswer[]>;
+}
+
+export interface RankedAnswer {
+  answerId: string;
+  canonical: string;
+  share: number;
 }
 
 export function createGameSession(
@@ -96,6 +105,7 @@ export function createGameSession(
       return round;
     },
     currentQuestion: question,
+    questionById: (id) => byId.get(id),
     timeRemainingMs() {
       const q = question();
       return q ? timeRemainingMs(round, q.timeLimitSec, clock()) : 0;
@@ -109,5 +119,15 @@ export function createGameSession(
       round = nextQuestion(round, clock());
     },
     totalScore: () => totalScore(round.answers),
+    async topAnswers(questionId, n = 3) {
+      const q = byId.get(questionId);
+      if (!q) return [];
+      const stats = await deps.rarity.getStats(questionId);
+      return q.validAnswers
+        .map((a) => ({ answerId: a.id, canonical: a.canonical, share: shareOf(stats, a.id) }))
+        .filter((a) => a.share > 0)
+        .sort((a, b) => b.share - a.share)
+        .slice(0, n);
+    },
   };
 }

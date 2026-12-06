@@ -87,6 +87,13 @@ describe('game session', () => {
     expect(s.round.answers).toHaveLength(1);
   });
 
+  it('lists the most common answers', async () => {
+    const { s } = setup();
+    const top = await s.topAnswers('q1', 2);
+    expect(top.map((t) => t.answerId)).toEqual(['red', 'blue']);
+    expect(top[0]!.share).toBe(0.5);
+  });
+
   it('rejects unknown question ids up front', () => {
     expect(() =>
       createGameSession({ id: 'p', displayName: 'P' }, ['nope'], { questions, rarity }),

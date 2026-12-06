@@ -1,0 +1,303 @@
+{
+ "id": "landmarks-skyscraper",
+ "fetchedAt": "2026-12-06T10:04:23.629Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Burj Khalifa",
+   "aliases": [],
+   "wiki": "Burj Khalifa",
+   "popularity": 199979
+  },
+  {
+   "name": "Empire State Building",
+   "aliases": [],
+   "wiki": "Empire State Building",
+   "popularity": 152785
+  },
+  {
+   "name": "One World Trade Center",
+   "aliases": [
+    "Freedom Tower",
+    "World Trade Center"
+   ],
+   "wiki": "One World Trade Center",
+   "popularity": 100676
+  },
+  {
+   "name": "Willis Tower",
+   "aliases": [
+    "Sears Tower"
+   ],
+   "wiki": "Willis Tower",
+   "popularity": 80280
+  },
+  {
+   "name": "Chrysler Building",
+   "aliases": [],
+   "wiki": "Chrysler Building",
+   "popularity": 65205
+  },
+  {
+   "name": "Petronas Towers",
+   "aliases": [
+    "Petronas Twin Towers"
+   ],
+   "wiki": "Petronas Towers",
+   "popularity": 53188
+  },
+  {
+   "name": "Taipei 101",
+   "aliases": [],
+   "wiki": "Taipei 101",
+   "popularity": 69128
+  },
+  {
+   "name": "Shanghai Tower",
+   "aliases": [],
+   "wiki": "Shanghai Tower",
+   "popularity": 45225
+  },
+  {
+   "name": "Burj Al Arab",
+   "aliases": [],
+   "wiki": "Burj Al Arab",
+   "popularity": 29914
+  },
+  {
+   "name": "The Shard",
+   "aliases": [
+    "Shard"
+   ],
+   "wiki": "The Shard",
+   "popularity": 48809
+  },
+  {
+   "name": "CN Tower",
+   "aliases": [],
+   "wiki": "CN Tower",
+   "popularity": 54072
+  },
+  {
+   "name": "Space Needle",
+   "aliases": [],
+   "wiki": "Space Needle",
+   "popularity": 33885
+  },
+  {
+   "name": "Tokyo Skytree",
+   "aliases": [
+    "Skytree"
+   ],
+   "wiki": "Tokyo Skytree",
+   "popularity": 48586
+  },
+  {
+   "name": "Tokyo Tower",
+   "aliases": [],
+   "wiki": "Tokyo Tower",
+   "popularity": 30849
+  },
+  {
+   "name": "Lotte World Tower",
+   "aliases": [],
+   "wiki": "Lotte World Tower",
+   "popularity": 24817
+  },
+  {
+   "name": "Merdeka 118",
+   "aliases": [],
+   "wiki": "Merdeka Maybank",
+   "popularity": 19428
+  },
+  {
+   "name": "Jeddah Tower",
+   "aliases": [
+    "Kingdom Tower"
+   ],
+   "wiki": "Jeddah Tower",
+   "popularity": 138074
+  },
+  {
+   "name": "Abraj Al-Bait",
+   "aliases": [
+    "Makkah Clock Tower",
+    "Mecca Clock Tower"
+   ],
+   "wiki": "The Clock Towers",
+   "popularity": 50938
+  },
+  {
+   "name": "Ping An Finance Centre",
+   "aliases": [
+    "Ping An Finance Center"
+   ],
+   "wiki": "Ping An Finance Centre",
+   "popularity": 11910
+  },
+  {
+   "name": "Shanghai World Financial Center",
+   "aliases": [
+    "bottle opener building"
+   ],
+   "wiki": "Shanghai World Financial Center",
+   "popularity": 12092
+  },
+  {
+   "name": "Jin Mao Tower",
+   "aliases": [],
+   "wiki": "Jin Mao Tower",
+   "popularity": 8673
+  },
+  {
+   "name": "Oriental Pearl Tower",
+   "aliases": [],
+   "wiki": "Oriental Pearl Tower",
+   "popularity": 17046
+  },
+  {
+   "name": "Canton Tower",
+   "aliases": [],
+   "wiki": "Canton Tower",
+   "popularity": 20603
+  },
+  {
+   "name": "Marina Bay Sands",
+   "aliases": [],
+   "wiki": "Marina Bay Sands",
+   "popularity": 38307
+  },
+  {
+   "name": "The Gherkin",
+   "aliases": [
+    "Gherkin",
+    "30 St Mary Axe"
+   ],
+   "wiki": "The Gherkin",
+   "popularity": 33708
+  },
+  {
+   "name": "Flatiron Building",
+   "aliases": [],
+   "wiki": "Flatiron Building",
+   "popularity": 89504
+  },
+  {
+   "name": "Transamerica Pyramid",
+   "aliases": [],
+   "wiki": "Transamerica Pyramid",
+   "popularity": 17578
+  },
+  {
+   "name": "John Hancock Center",
+   "aliases": [
+    "875 North Michigan Avenue"
+   ],
+   "wiki": "John Hancock Center",
+   "popularity": 19091
+  },
+  {
+   "name": "Trump Tower",
+   "aliases": [],
+   "wiki": "Trump Tower",
+   "popularity": 41439
+  },
+  {
+   "name": "Central Park Tower",
+   "aliases": [],
+   "wiki": "Central Park Tower",
+   "popularity": 39208
+  },
+  {
+   "name": "Salesforce Tower",
+   "aliases": [],
+   "wiki": "Salesforce Tower",
+   "popularity": 17579
+  },
+  {
+   "name": "Wilshire Grand Center",
+   "aliases": [],
+   "wiki": "Wilshire Grand Center",
+   "popularity": 11694
+  },
+  {
+   "name": "Torre Agbar",
+   "aliases": [
+    "Torre Glòries"
+   ],
+   "wiki": "Torre Glòries",
+   "popularity": 6312
+  },
+  {
+   "name": "Turning Torso",
+   "aliases": [],
+   "wiki": "Turning Torso",
+   "popularity": 7925
+  },
+  {
+   "name": "Eiffel Tower",
+   "aliases": [],
+   "wiki": "Eiffel Tower",
+   "popularity": 230644
+  },
+  {
+   "name": "Leaning Tower of Pisa",
+   "aliases": [
+    "Tower of Pisa"
+   ],
+   "wiki": "Leaning Tower of Pisa",
+   "popularity": 86922
+  },
+  {
+   "name": "Big Ben",
+   "aliases": [
+    "Elizabeth Tower"
+   ],
+   "wiki": "Big Ben",
+   "popularity": 100462
+  },
+  {
+   "name": "Stratosphere",
+   "aliases": [
+    "The Strat"
+   ],
+   "wiki": "The Strat",
+   "popularity": 12660
+  },
+  {
+   "name": "International Commerce Centre",
+   "aliases": [
+    "ICC"
+   ],
+   "wiki": "International Commerce Centre",
+   "popularity": 8886
+  },
+  {
+   "name": "Bank of China Tower",
+   "aliases": [],
+   "wiki": "Bank of China Tower",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Lakhta Center",
+   "aliases": [],
+   "wiki": "Lakhta Center",
+   "popularity": 20204
+  },
+  {
+   "name": "Q1 Tower",
+   "aliases": [
+    "Q1"
+   ],
+   "wiki": "Q1 (building)",
+   "popularity": 8687
+  },
+  {
+   "name": "Burj Azizi",
+   "aliases": [],
+   "wiki": "Burj Azizi",
+   "popularity": 15257
+  }
+ ]
+}

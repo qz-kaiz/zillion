@@ -1,0 +1,340 @@
+{
+ "id": "world-currency",
+ "fetchedAt": "2026-12-06T10:03:39.629Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "US dollar",
+   "aliases": [
+    "dollar",
+    "American dollar",
+    "USD"
+   ],
+   "wiki": "United States dollar",
+   "popularity": 138273
+  },
+  {
+   "name": "Euro",
+   "aliases": [],
+   "wiki": "Euro",
+   "popularity": 111001
+  },
+  {
+   "name": "Japanese yen",
+   "aliases": [
+    "yen"
+   ],
+   "wiki": "Japanese yen",
+   "popularity": 50141
+  },
+  {
+   "name": "Pound sterling",
+   "aliases": [
+    "pound",
+    "British pound",
+    "GBP"
+   ],
+   "wiki": "Pound sterling",
+   "popularity": 96462
+  },
+  {
+   "name": "Chinese yuan",
+   "aliases": [
+    "yuan",
+    "renminbi",
+    "RMB"
+   ],
+   "wiki": "Renminbi",
+   "popularity": 72954
+  },
+  {
+   "name": "Indian rupee",
+   "aliases": [
+    "rupee"
+   ],
+   "wiki": "Indian rupee",
+   "popularity": 55072
+  },
+  {
+   "name": "Swiss franc",
+   "aliases": [
+    "franc"
+   ],
+   "wiki": "Swiss franc",
+   "popularity": 31535
+  },
+  {
+   "name": "Canadian dollar",
+   "aliases": [],
+   "wiki": "Canadian dollar",
+   "popularity": 39397
+  },
+  {
+   "name": "Australian dollar",
+   "aliases": [],
+   "wiki": "Australian dollar",
+   "popularity": 27562
+  },
+  {
+   "name": "Mexican peso",
+   "aliases": [
+    "peso"
+   ],
+   "wiki": "Mexican peso",
+   "popularity": 24740
+  },
+  {
+   "name": "South Korean won",
+   "aliases": [
+    "won",
+    "Korean won"
+   ],
+   "wiki": "South Korean won",
+   "popularity": 32881
+  },
+  {
+   "name": "Russian ruble",
+   "aliases": [
+    "ruble",
+    "rouble"
+   ],
+   "wiki": "Russian ruble",
+   "popularity": 32339
+  },
+  {
+   "name": "Brazilian real",
+   "aliases": [
+    "real"
+   ],
+   "wiki": "Brazilian real",
+   "popularity": 26832
+  },
+  {
+   "name": "Bitcoin",
+   "aliases": [],
+   "wiki": "Bitcoin",
+   "popularity": 211090
+  },
+  {
+   "name": "Ethereum",
+   "aliases": [],
+   "wiki": "Ethereum",
+   "popularity": 37201
+  },
+  {
+   "name": "Dogecoin",
+   "aliases": [],
+   "wiki": "Dogecoin",
+   "popularity": 16667
+  },
+  {
+   "name": "Philippine peso",
+   "aliases": [],
+   "wiki": "Philippine peso",
+   "popularity": 19120
+  },
+  {
+   "name": "Thai baht",
+   "aliases": [
+    "baht"
+   ],
+   "wiki": "Thai baht",
+   "popularity": 23135
+  },
+  {
+   "name": "Vietnamese dong",
+   "aliases": [
+    "dong",
+    "đồng"
+   ],
+   "wiki": "Vietnamese đồng",
+   "popularity": 24056
+  },
+  {
+   "name": "Indonesian rupiah",
+   "aliases": [
+    "rupiah"
+   ],
+   "wiki": "Indonesian rupiah",
+   "popularity": 26553
+  },
+  {
+   "name": "Turkish lira",
+   "aliases": [
+    "lira"
+   ],
+   "wiki": "Turkish lira",
+   "popularity": 22565
+  },
+  {
+   "name": "Israeli new shekel",
+   "aliases": [
+    "shekel",
+    "shekels"
+   ],
+   "wiki": "Israeli new shekel",
+   "popularity": 36405
+  },
+  {
+   "name": "Saudi riyal",
+   "aliases": [
+    "riyal"
+   ],
+   "wiki": "Saudi riyal",
+   "popularity": 21623
+  },
+  {
+   "name": "UAE dirham",
+   "aliases": [
+    "dirham"
+   ],
+   "wiki": "United Arab Emirates dirham",
+   "popularity": 28791
+  },
+  {
+   "name": "South African rand",
+   "aliases": [
+    "rand"
+   ],
+   "wiki": "South African rand",
+   "popularity": 21889
+  },
+  {
+   "name": "Hong Kong dollar",
+   "aliases": [],
+   "wiki": "Hong Kong dollar",
+   "popularity": 17705
+  },
+  {
+   "name": "Singapore dollar",
+   "aliases": [],
+   "wiki": "Singapore dollar",
+   "popularity": 17557
+  },
+  {
+   "name": "New Zealand dollar",
+   "aliases": [],
+   "wiki": "New Zealand dollar",
+   "popularity": 18453
+  },
+  {
+   "name": "Swedish krona",
+   "aliases": [
+    "krona"
+   ],
+   "wiki": "Swedish krona",
+   "popularity": 24659
+  },
+  {
+   "name": "Norwegian krone",
+   "aliases": [
+    "krone"
+   ],
+   "wiki": "Norwegian krone",
+   "popularity": 13198
+  },
+  {
+   "name": "Danish krone",
+   "aliases": [],
+   "wiki": "Danish krone",
+   "popularity": 15134
+  },
+  {
+   "name": "Polish złoty",
+   "aliases": [
+    "zloty",
+    "złoty"
+   ],
+   "wiki": "Polish złoty",
+   "popularity": 28648
+  },
+  {
+   "name": "Egyptian pound",
+   "aliases": [],
+   "wiki": "Egyptian pound",
+   "popularity": 19157
+  },
+  {
+   "name": "Nigerian naira",
+   "aliases": [
+    "naira"
+   ],
+   "wiki": "Nigerian naira",
+   "popularity": 16585
+  },
+  {
+   "name": "Argentine peso",
+   "aliases": [],
+   "wiki": "Argentine peso",
+   "popularity": 13811
+  },
+  {
+   "name": "Deutsche Mark",
+   "aliases": [
+    "deutschmark",
+    "mark"
+   ],
+   "wiki": "Deutsche Mark",
+   "popularity": 24961
+  },
+  {
+   "name": "Italian lira",
+   "aliases": [],
+   "wiki": "Italian lira",
+   "popularity": 16551
+  },
+  {
+   "name": "Peseta",
+   "aliases": [
+    "Spanish peseta"
+   ],
+   "wiki": "Spanish peseta",
+   "popularity": 24458
+  },
+  {
+   "name": "Drachma",
+   "aliases": [
+    "Greek drachma"
+   ],
+   "wiki": "Drachma",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "French franc",
+   "aliases": [],
+   "wiki": "French franc",
+   "popularity": 21006
+  },
+  {
+   "name": "Kenyan shilling",
+   "aliases": [
+    "shilling"
+   ],
+   "wiki": "Kenyan shilling",
+   "popularity": 7377
+  },
+  {
+   "name": "Malaysian ringgit",
+   "aliases": [
+    "ringgit"
+   ],
+   "wiki": "Malaysian ringgit",
+   "popularity": 18929
+  },
+  {
+   "name": "Pakistani rupee",
+   "aliases": [],
+   "wiki": "Pakistani rupee",
+   "popularity": 15663
+  },
+  {
+   "name": "Iranian rial",
+   "aliases": [
+    "rial"
+   ],
+   "wiki": "Iranian rial",
+   "popularity": 20101
+  }
+ ]
+}

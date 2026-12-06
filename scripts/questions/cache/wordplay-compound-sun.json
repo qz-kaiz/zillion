@@ -1,0 +1,193 @@
+{
+ "id": "wordplay-compound-sun",
+ "fetchedAt": "2026-12-06T10:03:51.783Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Sunflower",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Sunshine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Sunset",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sunrise",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sunglasses",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sunburn",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sunscreen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Sunday",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Sundae",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sunlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Sunbathe",
+   "aliases": [
+    "sunbathing"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sunbeam",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sundial",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sunroof",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sunspot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sunstroke",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Suntan",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sunblock",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Sundown",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sunfish",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunlit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunhat",
+   "aliases": [
+    "sun hat"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sundress",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sunrays",
+   "aliases": [
+    "sun rays"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunporch",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunroom",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sunlamp",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunbird",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunbelt",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sunflower seeds",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

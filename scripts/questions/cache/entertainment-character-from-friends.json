@@ -1,0 +1,281 @@
+{
+ "id": "entertainment-character-from-friends",
+ "fetchedAt": "2026-12-06T10:03:31.514Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Rachel Green",
+   "aliases": [
+    "Rachel"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Ross Geller",
+   "aliases": [
+    "Ross"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Monica Geller",
+   "aliases": [
+    "Monica"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Chandler Bing",
+   "aliases": [
+    "Chandler"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Joey Tribbiani",
+   "aliases": [
+    "Joey"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Phoebe Buffay",
+   "aliases": [
+    "Phoebe"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Gunther",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Janice",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Mike Hannigan",
+   "aliases": [
+    "Mike"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Richard Burke",
+   "aliases": [
+    "Richard"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Emily Waltham",
+   "aliases": [
+    "Emily"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Carol Willick",
+   "aliases": [
+    "Carol"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Susan Bunch",
+   "aliases": [
+    "Susan"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ben Geller",
+   "aliases": [
+    "Ben"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Emma Geller-Green",
+   "aliases": [
+    "Emma"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ursula Buffay",
+   "aliases": [
+    "Ursula"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Jack Geller",
+   "aliases": [
+    "Jack"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Judy Geller",
+   "aliases": [
+    "Judy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Frank Buffay Jr.",
+   "aliases": [
+    "Frank Jr"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Tag Jones",
+   "aliases": [
+    "Tag"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Paul Stevens",
+   "aliases": [
+    "Paul"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Charlie Wheeler",
+   "aliases": [
+    "Charlie"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Kathy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "David",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mr. Heckles",
+   "aliases": [
+    "Heckles"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Joshua Burgin",
+   "aliases": [
+    "Joshua"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Barry Farber",
+   "aliases": [
+    "Barry"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mona",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Eddie Menuek",
+   "aliases": [
+    "Eddie"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Estelle Leonard",
+   "aliases": [
+    "Estelle"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Amy Green",
+   "aliases": [
+    "Amy"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Jill Green",
+   "aliases": [
+    "Jill"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Gavin Mitchell",
+   "aliases": [
+    "Gavin"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pete Becker",
+   "aliases": [
+    "Pete"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ugly Naked Guy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Marcel",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  }
+ ]
+}

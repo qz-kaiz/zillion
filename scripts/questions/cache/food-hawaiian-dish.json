@@ -1,0 +1,315 @@
+{
+ "id": "food-hawaiian-dish",
+ "fetchedAt": "2026-12-06T10:02:50.334Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Poke",
+   "aliases": [
+    "poké"
+   ],
+   "wiki": "Poke (dish)",
+   "popularity": 29177
+  },
+  {
+   "name": "Kalua pig",
+   "aliases": [
+    "kalua pork",
+    "kalua"
+   ],
+   "wiki": "Kālua",
+   "popularity": 2690
+  },
+  {
+   "name": "Laulau",
+   "aliases": [
+    "lau lau"
+   ],
+   "wiki": "Lūʻau (food)",
+   "popularity": 3049
+  },
+  {
+   "name": "Loco moco",
+   "aliases": [],
+   "wiki": "Loco moco",
+   "popularity": 11379
+  },
+  {
+   "name": "Spam musubi",
+   "aliases": [
+    "musubi"
+   ],
+   "wiki": "Spam musubi",
+   "popularity": 17057
+  },
+  {
+   "name": "Poi",
+   "aliases": [],
+   "wiki": "Poi",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Lomi-lomi salmon",
+   "aliases": [
+    "lomi salmon",
+    "lomi lomi salmon"
+   ],
+   "wiki": "Lomi-lomi salmon",
+   "popularity": 1698
+  },
+  {
+   "name": "Haupia",
+   "aliases": [],
+   "wiki": "Haupia",
+   "popularity": 3014
+  },
+  {
+   "name": "Chicken long rice",
+   "aliases": [
+    "long rice"
+   ],
+   "wiki": "Glass noodles",
+   "popularity": 15546
+  },
+  {
+   "name": "Plate lunch",
+   "aliases": [],
+   "wiki": "Plate lunch",
+   "popularity": 4139
+  },
+  {
+   "name": "Saimin",
+   "aliases": [],
+   "wiki": "Saimin",
+   "popularity": 4687
+  },
+  {
+   "name": "Huli-huli chicken",
+   "aliases": [
+    "huli huli chicken",
+    "huli huli"
+   ],
+   "wiki": "Huli-huli chicken",
+   "popularity": 2356
+  },
+  {
+   "name": "Shave ice",
+   "aliases": [
+    "shaved ice"
+   ],
+   "wiki": "Hawaiian shave ice",
+   "popularity": 1963
+  },
+  {
+   "name": "Malasada",
+   "aliases": [
+    "malasadas"
+   ],
+   "wiki": "Malassada",
+   "popularity": 6287
+  },
+  {
+   "name": "Garlic shrimp",
+   "aliases": [
+    "shrimp truck"
+   ],
+   "wiki": "Shrimp and prawn as food",
+   "popularity": 11779
+  },
+  {
+   "name": "Mac salad",
+   "aliases": [
+    "macaroni salad"
+   ],
+   "wiki": "Macaroni salad",
+   "popularity": 5891
+  },
+  {
+   "name": "Squid luau",
+   "aliases": [
+    "luau"
+   ],
+   "wiki": "Lūʻau (food)",
+   "popularity": 3049
+  },
+  {
+   "name": "Pipikaula",
+   "aliases": [],
+   "wiki": "Pipikaula",
+   "popularity": 583
+  },
+  {
+   "name": "Poi mochi",
+   "aliases": [],
+   "wiki": "Mochi donut",
+   "popularity": 5837
+  },
+  {
+   "name": "Butter mochi",
+   "aliases": [],
+   "wiki": "Butter mochi",
+   "popularity": 2414
+  },
+  {
+   "name": "Manapua",
+   "aliases": [
+    "char siu bao",
+    "bao"
+   ],
+   "wiki": "Cha siu bao",
+   "popularity": 4644
+  },
+  {
+   "name": "Spam fried rice",
+   "aliases": [
+    "fried rice"
+   ],
+   "wiki": "Fried rice",
+   "popularity": 17693
+  },
+  {
+   "name": "Teriyaki beef",
+   "aliases": [
+    "teri beef"
+   ],
+   "wiki": "Teriyaki",
+   "popularity": 17925
+  },
+  {
+   "name": "Kalbi",
+   "aliases": [
+    "galbi"
+   ],
+   "wiki": "Galbi",
+   "popularity": 7887
+  },
+  {
+   "name": "Chicken katsu",
+   "aliases": [
+    "katsu"
+   ],
+   "wiki": "Tonkatsu",
+   "popularity": 19755
+  },
+  {
+   "name": "Mochiko chicken",
+   "aliases": [],
+   "wiki": "Mochiko chicken",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pastele",
+   "aliases": [
+    "pasteles"
+   ],
+   "wiki": "Pasteles",
+   "popularity": 8406
+  },
+  {
+   "name": "Opihi",
+   "aliases": [],
+   "wiki": "Opihi",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tako poke",
+   "aliases": [],
+   "wiki": "Tako poke",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Ahi poke",
+   "aliases": [],
+   "wiki": "Poke (dish)",
+   "popularity": 29177
+  },
+  {
+   "name": "Kulolo",
+   "aliases": [],
+   "wiki": "Kūlolo",
+   "popularity": 809
+  },
+  {
+   "name": "Sweet potato",
+   "aliases": [
+    "Okinawan sweet potato"
+   ],
+   "wiki": "Sweet potato",
+   "popularity": 73333
+  },
+  {
+   "name": "Portuguese bean soup",
+   "aliases": [],
+   "wiki": "Portuguese bean soup",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Oxtail soup",
+   "aliases": [],
+   "wiki": "Oxtail soup",
+   "popularity": 5956
+  },
+  {
+   "name": "Beef stew",
+   "aliases": [],
+   "wiki": "Stew",
+   "popularity": 18940
+  },
+  {
+   "name": "Lumpia",
+   "aliases": [],
+   "wiki": "Lumpia",
+   "popularity": 13365
+  },
+  {
+   "name": "Chili and rice",
+   "aliases": [
+    "chili rice"
+   ],
+   "wiki": "Chili and rice",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Andagi",
+   "aliases": [
+    "andagi"
+   ],
+   "wiki": "Sata andagi",
+   "popularity": 4316
+  },
+  {
+   "name": "Li hing mango",
+   "aliases": [],
+   "wiki": "Li hing mango",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Musubi",
+   "aliases": [],
+   "wiki": "Musubi",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kalo",
+   "aliases": [
+    "taro"
+   ],
+   "wiki": "Taro",
+   "popularity": 70075
+  },
+  {
+   "name": "Hawaiian pizza",
+   "aliases": [],
+   "wiki": "Hawaiian pizza",
+   "popularity": 22994
+  }
+ ]
+}

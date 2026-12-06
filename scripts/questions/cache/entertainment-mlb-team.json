@@ -1,0 +1,254 @@
+{
+ "id": "entertainment-mlb-team",
+ "fetchedAt": "2026-12-06T10:02:57.511Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Arizona Diamondbacks",
+   "aliases": [
+    "Diamondbacks",
+    "D-backs"
+   ],
+   "wiki": "Arizona Diamondbacks",
+   "popularity": 31968
+  },
+  {
+   "name": "Atlanta Braves",
+   "aliases": [
+    "Braves"
+   ],
+   "wiki": "Atlanta Braves",
+   "popularity": 85054
+  },
+  {
+   "name": "Baltimore Orioles",
+   "aliases": [
+    "Orioles",
+    "O's"
+   ],
+   "wiki": "Baltimore Orioles",
+   "popularity": 48185
+  },
+  {
+   "name": "Boston Red Sox",
+   "aliases": [
+    "Red Sox"
+   ],
+   "wiki": "Boston Red Sox",
+   "popularity": 89480
+  },
+  {
+   "name": "Chicago Cubs",
+   "aliases": [
+    "Cubs"
+   ],
+   "wiki": "Chicago Cubs",
+   "popularity": 72886
+  },
+  {
+   "name": "Chicago White Sox",
+   "aliases": [
+    "White Sox"
+   ],
+   "wiki": "Chicago White Sox",
+   "popularity": 88693
+  },
+  {
+   "name": "Cincinnati Reds",
+   "aliases": [
+    "Reds"
+   ],
+   "wiki": "Cincinnati Reds",
+   "popularity": 46060
+  },
+  {
+   "name": "Cleveland Guardians",
+   "aliases": [
+    "Guardians",
+    "Cleveland Indians"
+   ],
+   "wiki": "Cleveland Guardians",
+   "popularity": 243248
+  },
+  {
+   "name": "Colorado Rockies",
+   "aliases": [
+    "Rockies"
+   ],
+   "wiki": "Colorado Rockies",
+   "popularity": 37514
+  },
+  {
+   "name": "Detroit Tigers",
+   "aliases": [
+    "Tigers"
+   ],
+   "wiki": "Detroit Tigers",
+   "popularity": 44716
+  },
+  {
+   "name": "Houston Astros",
+   "aliases": [
+    "Astros"
+   ],
+   "wiki": "Houston Astros",
+   "popularity": 50168
+  },
+  {
+   "name": "Kansas City Royals",
+   "aliases": [
+    "Royals"
+   ],
+   "wiki": "Kansas City Royals",
+   "popularity": 34155
+  },
+  {
+   "name": "Los Angeles Angels",
+   "aliases": [
+    "Angels"
+   ],
+   "wiki": "Los Angeles Angels",
+   "popularity": 58678
+  },
+  {
+   "name": "Los Angeles Dodgers",
+   "aliases": [
+    "Dodgers",
+    "LA Dodgers"
+   ],
+   "wiki": "Los Angeles Dodgers",
+   "popularity": 148297
+  },
+  {
+   "name": "Miami Marlins",
+   "aliases": [
+    "Marlins"
+   ],
+   "wiki": "Miami Marlins",
+   "popularity": 53937
+  },
+  {
+   "name": "Milwaukee Brewers",
+   "aliases": [
+    "Brewers"
+   ],
+   "wiki": "Milwaukee Brewers",
+   "popularity": 868880
+  },
+  {
+   "name": "Minnesota Twins",
+   "aliases": [
+    "Twins"
+   ],
+   "wiki": "Minnesota Twins",
+   "popularity": 42638
+  },
+  {
+   "name": "New York Mets",
+   "aliases": [
+    "Mets"
+   ],
+   "wiki": "New York Mets",
+   "popularity": 79092
+  },
+  {
+   "name": "New York Yankees",
+   "aliases": [
+    "Yankees"
+   ],
+   "wiki": "New York Yankees",
+   "popularity": 151670
+  },
+  {
+   "name": "Athletics",
+   "aliases": [
+    "A's",
+    "Oakland Athletics",
+    "Oakland A's"
+   ],
+   "wiki": "Athletics",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Philadelphia Phillies",
+   "aliases": [
+    "Phillies"
+   ],
+   "wiki": "Philadelphia Phillies",
+   "popularity": 50672
+  },
+  {
+   "name": "Pittsburgh Pirates",
+   "aliases": [
+    "Pirates"
+   ],
+   "wiki": "Pittsburgh Pirates",
+   "popularity": 39710
+  },
+  {
+   "name": "San Diego Padres",
+   "aliases": [
+    "Padres"
+   ],
+   "wiki": "San Diego Padres",
+   "popularity": 76704
+  },
+  {
+   "name": "San Francisco Giants",
+   "aliases": [
+    "SF Giants"
+   ],
+   "wiki": "San Francisco Giants",
+   "popularity": 55592
+  },
+  {
+   "name": "Seattle Mariners",
+   "aliases": [
+    "Mariners"
+   ],
+   "wiki": "Seattle Mariners",
+   "popularity": 60874
+  },
+  {
+   "name": "St. Louis Cardinals",
+   "aliases": [
+    "St Louis Cardinals"
+   ],
+   "wiki": "St. Louis Cardinals",
+   "popularity": 57815
+  },
+  {
+   "name": "Tampa Bay Rays",
+   "aliases": [
+    "Rays"
+   ],
+   "wiki": "Tampa Bay Rays",
+   "popularity": 435041
+  },
+  {
+   "name": "Texas Rangers",
+   "aliases": [],
+   "wiki": "Texas Rangers (baseball)@Texas Rangers@Texas Rangers (baseball)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Toronto Blue Jays",
+   "aliases": [
+    "Blue Jays"
+   ],
+   "wiki": "Toronto Blue Jays",
+   "popularity": 51826
+  },
+  {
+   "name": "Washington Nationals",
+   "aliases": [
+    "Nationals",
+    "Nats"
+   ],
+   "wiki": "Washington Nationals",
+   "popularity": 38632
+  }
+ ]
+}

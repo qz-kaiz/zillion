@@ -1,0 +1,409 @@
+{
+ "id": "science-famous-scientist",
+ "fetchedAt": "2026-12-06T10:04:49.565Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "wiki": "Albert Einstein",
+   "popularity": 546290
+  },
+  {
+   "name": "Isaac Newton",
+   "aliases": [
+    "Newton",
+    "Sir Isaac Newton"
+   ],
+   "wiki": "Isaac Newton",
+   "popularity": 333436
+  },
+  {
+   "name": "Marie Curie",
+   "aliases": [
+    "Curie",
+    "Madame Curie"
+   ],
+   "wiki": "Marie Curie",
+   "popularity": 301142
+  },
+  {
+   "name": "Thomas Edison",
+   "aliases": [
+    "Edison"
+   ],
+   "wiki": "Thomas Edison",
+   "popularity": 179057
+  },
+  {
+   "name": "Nikola Tesla",
+   "aliases": [
+    "Tesla"
+   ],
+   "wiki": "Nikola Tesla",
+   "popularity": 380122
+  },
+  {
+   "name": "Charles Darwin",
+   "aliases": [
+    "Darwin"
+   ],
+   "wiki": "Charles Darwin",
+   "popularity": 159841
+  },
+  {
+   "name": "Galileo Galilei",
+   "aliases": [
+    "Galileo"
+   ],
+   "wiki": "Galileo Galilei",
+   "popularity": 172975
+  },
+  {
+   "name": "Stephen Hawking",
+   "aliases": [
+    "Hawking"
+   ],
+   "wiki": "Stephen Hawking",
+   "popularity": 316798
+  },
+  {
+   "name": "Leonardo da Vinci",
+   "aliases": [
+    "da Vinci"
+   ],
+   "wiki": "Leonardo da Vinci",
+   "popularity": 313426
+  },
+  {
+   "name": "Benjamin Franklin",
+   "aliases": [
+    "Ben Franklin"
+   ],
+   "wiki": "Benjamin Franklin",
+   "popularity": 299795
+  },
+  {
+   "name": "Alexander Graham Bell",
+   "aliases": [
+    "Graham Bell"
+   ],
+   "wiki": "Alexander Graham Bell",
+   "popularity": 107291
+  },
+  {
+   "name": "Louis Pasteur",
+   "aliases": [
+    "Pasteur"
+   ],
+   "wiki": "Louis Pasteur",
+   "popularity": 64847
+  },
+  {
+   "name": "Nicolaus Copernicus",
+   "aliases": [
+    "Copernicus"
+   ],
+   "wiki": "Nicolaus Copernicus",
+   "popularity": 97653
+  },
+  {
+   "name": "Johannes Kepler",
+   "aliases": [
+    "Kepler"
+   ],
+   "wiki": "Johannes Kepler",
+   "popularity": 48105
+  },
+  {
+   "name": "Gregor Mendel",
+   "aliases": [
+    "Mendel"
+   ],
+   "wiki": "Gregor Mendel",
+   "popularity": 44576
+  },
+  {
+   "name": "Michael Faraday",
+   "aliases": [
+    "Faraday"
+   ],
+   "wiki": "Michael Faraday",
+   "popularity": 63968
+  },
+  {
+   "name": "James Watt",
+   "aliases": [],
+   "wiki": "James Watt",
+   "popularity": 30993
+  },
+  {
+   "name": "Alan Turing",
+   "aliases": [
+    "Turing"
+   ],
+   "wiki": "Alan Turing",
+   "popularity": 348363
+  },
+  {
+   "name": "Ada Lovelace",
+   "aliases": [
+    "Lovelace"
+   ],
+   "wiki": "Ada Lovelace",
+   "popularity": 258071
+  },
+  {
+   "name": "Rosalind Franklin",
+   "aliases": [],
+   "wiki": "Rosalind Franklin",
+   "popularity": 65086
+  },
+  {
+   "name": "Neil deGrasse Tyson",
+   "aliases": [
+    "Neil Degrasse Tyson"
+   ],
+   "wiki": "Neil deGrasse Tyson",
+   "popularity": 172388
+  },
+  {
+   "name": "Carl Sagan",
+   "aliases": [
+    "Sagan"
+   ],
+   "wiki": "Carl Sagan",
+   "popularity": 176085
+  },
+  {
+   "name": "Richard Feynman",
+   "aliases": [
+    "Feynman"
+   ],
+   "wiki": "Richard Feynman",
+   "popularity": 142684
+  },
+  {
+   "name": "Niels Bohr",
+   "aliases": [
+    "Bohr"
+   ],
+   "wiki": "Niels Bohr",
+   "popularity": 100303
+  },
+  {
+   "name": "Max Planck",
+   "aliases": [
+    "Planck"
+   ],
+   "wiki": "Max Planck",
+   "popularity": 50612
+  },
+  {
+   "name": "Werner Heisenberg",
+   "aliases": [
+    "Heisenberg"
+   ],
+   "wiki": "Werner Heisenberg",
+   "popularity": 95888
+  },
+  {
+   "name": "Erwin Schrödinger",
+   "aliases": [
+    "Schrodinger",
+    "Schroedinger"
+   ],
+   "wiki": "Erwin Schrödinger",
+   "popularity": 72753
+  },
+  {
+   "name": "Dmitri Mendeleev",
+   "aliases": [
+    "Mendeleev"
+   ],
+   "wiki": "Dmitri Mendeleev",
+   "popularity": 43030
+  },
+  {
+   "name": "J. Robert Oppenheimer",
+   "aliases": [
+    "Oppenheimer",
+    "Robert Oppenheimer"
+   ],
+   "wiki": "J. Robert Oppenheimer",
+   "popularity": 344987
+  },
+  {
+   "name": "Archimedes",
+   "aliases": [],
+   "wiki": "Archimedes",
+   "popularity": 80122
+  },
+  {
+   "name": "Aristotle",
+   "aliases": [],
+   "wiki": "Aristotle",
+   "popularity": 173037
+  },
+  {
+   "name": "Pythagoras",
+   "aliases": [],
+   "wiki": "Pythagoras",
+   "popularity": 77955
+  },
+  {
+   "name": "Wright brothers",
+   "aliases": [
+    "Wright Brothers",
+    "Orville Wright",
+    "Wilbur Wright"
+   ],
+   "wiki": "Wright brothers",
+   "popularity": 142262
+  },
+  {
+   "name": "George Washington Carver",
+   "aliases": [],
+   "wiki": "George Washington Carver",
+   "popularity": 65260
+  },
+  {
+   "name": "Jane Goodall",
+   "aliases": [
+    "Goodall"
+   ],
+   "wiki": "Jane Goodall",
+   "popularity": 118218
+  },
+  {
+   "name": "Rachel Carson",
+   "aliases": [],
+   "wiki": "Rachel Carson",
+   "popularity": 30050
+  },
+  {
+   "name": "Alfred Nobel",
+   "aliases": [
+    "Nobel"
+   ],
+   "wiki": "Alfred Nobel",
+   "popularity": 100235
+  },
+  {
+   "name": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "wiki": "Guglielmo Marconi",
+   "popularity": 40909
+  },
+  {
+   "name": "Robert Hooke",
+   "aliases": [
+    "Hooke"
+   ],
+   "wiki": "Robert Hooke",
+   "popularity": 31216
+  },
+  {
+   "name": "Edwin Hubble",
+   "aliases": [
+    "Hubble"
+   ],
+   "wiki": "Edwin Hubble",
+   "popularity": 24718
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Tim Berners Lee"
+   ],
+   "wiki": "Tim Berners-Lee",
+   "popularity": 105830
+  },
+  {
+   "name": "Katherine Johnson",
+   "aliases": [],
+   "wiki": "Katherine Johnson",
+   "popularity": 114628
+  },
+  {
+   "name": "Elon Musk",
+   "aliases": [
+    "Musk"
+   ],
+   "wiki": "Elon Musk",
+   "popularity": 1511842
+  },
+  {
+   "name": "Steve Jobs",
+   "aliases": [],
+   "wiki": "Steve Jobs",
+   "popularity": 554976
+  },
+  {
+   "name": "Bill Nye",
+   "aliases": [],
+   "wiki": "Bill Nye",
+   "popularity": 143720
+  },
+  {
+   "name": "Antoine Lavoisier",
+   "aliases": [
+    "Lavoisier"
+   ],
+   "wiki": "Antoine Lavoisier",
+   "popularity": 38230
+  },
+  {
+   "name": "Ernest Rutherford",
+   "aliases": [
+    "Rutherford"
+   ],
+   "wiki": "Ernest Rutherford",
+   "popularity": 47030
+  },
+  {
+   "name": "James Clerk Maxwell",
+   "aliases": [
+    "Maxwell"
+   ],
+   "wiki": "James Clerk Maxwell",
+   "popularity": 45695
+  },
+  {
+   "name": "Alexander Fleming",
+   "aliases": [
+    "Fleming"
+   ],
+   "wiki": "Alexander Fleming",
+   "popularity": 55269
+  },
+  {
+   "name": "Jonas Salk",
+   "aliases": [
+    "Salk"
+   ],
+   "wiki": "Jonas Salk",
+   "popularity": 38039
+  },
+  {
+   "name": "Sigmund Freud",
+   "aliases": [
+    "Freud"
+   ],
+   "wiki": "Sigmund Freud",
+   "popularity": 224667
+  },
+  {
+   "name": "Enrico Fermi",
+   "aliases": [
+    "Fermi"
+   ],
+   "wiki": "Enrico Fermi",
+   "popularity": 55516
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+Dataset used for comparison between the present norms (Banks & Connell, 2021) and Van Overschelde et al's norms (2003)
+
+A. Category: category presented to participants
+
+B. VanOver_Category: Category presented to participants by Van Overschelde et al.
+
+C. category.member = member concept produced by participants for that category
+
+D. matched.category.member = member concept matched with Van Overschelde et al's data (this column includes all category members produced in either set of norms, and formed the basis of the reported correlations)
+
+E. prod.freq: production frequency (number of participants who named the category member within its category; NB - value is 0 where the item was only present in the Van Overschelde et al norms)   
+
+F. prod.freq.percent: production frequency expressed as a percentage (i.e. divided by total number of participants)
+
+G. mean.rank: mean ordinal position of the category member within its category
+
+H. first.rank.freq: number of participants who named the category member first within its category
+ 
+I. first.rank.freq.percent: first rank frequency expressed as a percentage (i.e. divided by total number of participants)
+
+J. VanOver_prod.freq: production frequency from Van Overschelde et al. (NB - value is 0 where the item was only present in the Banks & Connell norms)
+
+K. VanOver_first.rank.freq: first rank frequency from Van Overschelde et al.
+
+L. VanOver_mean.rank: mean rank from Van Overschelde et al. 
+
+
+##############################
+Dataset used for comparison between the present norms (Banks & Connell, 2021) and Hampton & Gardiner's norms (1983)
+
+A. Category: category presented to participants
+
+B. HG_Category: Category presented to participants by Hampton & Gardiner
+
+C. category.member = member concept produced by participants for that category
+
+D. matched.category.member = member concept matched with Hampton & Gardiner's data (this column includes all category members produced in either set of norms, and formed the basis of the reported correlations)
+
+E. prod.freq: production frequency (number of participants who named the category member within its category; NB - value is 0 where the item was only present in the Hampton & Gardiner norms)   
+
+F. prod.freq.percent: production frequency expressed as a percentage (i.e. divided by total number of participants)
+
+G. mean.rank: mean ordinal position of the category member within its category
+
+H. first.rank.freq: number of participants who named the catgeory member first within its category
+ 
+I. first.rank.freq.percent: first rank frequency expressed as a percentage (i.e. divided by total number of participants)
+
+J. HG_prod.freq: production frequency from Hampton & Gardiner (NB - value is 0 where the item was only present in the Banks & Connell norms)
+
+K. HG_first.rank.freq: first rank frequency from Hampton & Gardiner
+
+L. HG_prod.freq.percent: production frequency from Hampton & Gardiner expressed as a percentage for comparison between norms
+
+M. HG_first.rank.freq.percent: first rank frequency from Hampton & Gardiner expressed as a percentage for comparison between norms 
+
+

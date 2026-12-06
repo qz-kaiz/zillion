@@ -1,0 +1,260 @@
+{
+ "id": "food-dish-from-italy",
+ "fetchedAt": "2026-12-06T10:02:53.902Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Pizza",
+   "aliases": [],
+   "wiki": "Pizza",
+   "popularity": 91488
+  },
+  {
+   "name": "Spaghetti",
+   "aliases": [],
+   "wiki": "Spaghetti",
+   "popularity": 25731
+  },
+  {
+   "name": "Lasagna",
+   "aliases": [
+    "lasagne"
+   ],
+   "wiki": "Lasagna",
+   "popularity": 35399
+  },
+  {
+   "name": "Risotto",
+   "aliases": [],
+   "wiki": "Risotto",
+   "popularity": 35673
+  },
+  {
+   "name": "Ravioli",
+   "aliases": [],
+   "wiki": "Ravioli",
+   "popularity": 13376
+  },
+  {
+   "name": "Gnocchi",
+   "aliases": [],
+   "wiki": "Gnocchi",
+   "popularity": 44425
+  },
+  {
+   "name": "Carbonara",
+   "aliases": [
+    "spaghetti carbonara"
+   ],
+   "wiki": "Carbonara",
+   "popularity": 54131
+  },
+  {
+   "name": "Fettuccine Alfredo",
+   "aliases": [
+    "alfredo"
+   ],
+   "wiki": "Fettuccine Alfredo",
+   "popularity": 40341
+  },
+  {
+   "name": "Tiramisu",
+   "aliases": [],
+   "wiki": "Tiramisu",
+   "popularity": 86977
+  },
+  {
+   "name": "Gelato",
+   "aliases": [],
+   "wiki": "Gelato",
+   "popularity": 27709
+  },
+  {
+   "name": "Cannoli",
+   "aliases": [],
+   "wiki": "Cannoli",
+   "popularity": 27351
+  },
+  {
+   "name": "Bruschetta",
+   "aliases": [],
+   "wiki": "Bruschetta",
+   "popularity": 24306
+  },
+  {
+   "name": "Caprese salad",
+   "aliases": [
+    "caprese"
+   ],
+   "wiki": "Caprese salad",
+   "popularity": 13075
+  },
+  {
+   "name": "Minestrone",
+   "aliases": [],
+   "wiki": "Minestrone",
+   "popularity": 37300
+  },
+  {
+   "name": "Pesto",
+   "aliases": [],
+   "wiki": "Pesto",
+   "popularity": 25404
+  },
+  {
+   "name": "Osso buco",
+   "aliases": [],
+   "wiki": "Ossobuco",
+   "popularity": 45714
+  },
+  {
+   "name": "Chicken parmesan",
+   "aliases": [
+    "chicken parm",
+    "chicken parmigiana"
+   ],
+   "wiki": "Parmigiana",
+   "popularity": 12319
+  },
+  {
+   "name": "Arancini",
+   "aliases": [],
+   "wiki": "Arancini",
+   "popularity": 23527
+  },
+  {
+   "name": "Focaccia",
+   "aliases": [],
+   "wiki": "Focaccia",
+   "popularity": 25548
+  },
+  {
+   "name": "Calzone",
+   "aliases": [],
+   "wiki": "Calzone",
+   "popularity": 23884
+  },
+  {
+   "name": "Panna cotta",
+   "aliases": [],
+   "wiki": "Panna cotta",
+   "popularity": 35147
+  },
+  {
+   "name": "Polenta",
+   "aliases": [],
+   "wiki": "Polenta",
+   "popularity": 62029
+  },
+  {
+   "name": "Prosciutto",
+   "aliases": [],
+   "wiki": "Prosciutto",
+   "popularity": 37518
+  },
+  {
+   "name": "Bolognese",
+   "aliases": [
+    "spaghetti bolognese"
+   ],
+   "wiki": "Bolognese sauce",
+   "popularity": 52145
+  },
+  {
+   "name": "Cacio e pepe",
+   "aliases": [],
+   "wiki": "Cacio e pepe",
+   "popularity": 25015
+  },
+  {
+   "name": "Penne alla vodka",
+   "aliases": [
+    "vodka pasta"
+   ],
+   "wiki": "Penne alla vodka",
+   "popularity": 14030
+  },
+  {
+   "name": "Margherita pizza",
+   "aliases": [
+    "pizza margherita"
+   ],
+   "wiki": "Pizza Margherita",
+   "popularity": 37796
+  },
+  {
+   "name": "Biscotti",
+   "aliases": [],
+   "wiki": "Biscotti",
+   "popularity": 14306
+  },
+  {
+   "name": "Antipasto",
+   "aliases": [],
+   "wiki": "Antipasto",
+   "popularity": 12792
+  },
+  {
+   "name": "Ciabatta",
+   "aliases": [],
+   "wiki": "Ciabatta",
+   "popularity": 16276
+  },
+  {
+   "name": "Panettone",
+   "aliases": [],
+   "wiki": "Panettone",
+   "popularity": 42702
+  },
+  {
+   "name": "Saltimbocca",
+   "aliases": [],
+   "wiki": "Saltimbocca",
+   "popularity": 7960
+  },
+  {
+   "name": "Carpaccio",
+   "aliases": [],
+   "wiki": "Carpaccio",
+   "popularity": 19049
+  },
+  {
+   "name": "Stromboli",
+   "aliases": [],
+   "wiki": "Stromboli (food)",
+   "popularity": 15283
+  },
+  {
+   "name": "Tortellini",
+   "aliases": [],
+   "wiki": "Tortellini",
+   "popularity": 12625
+  },
+  {
+   "name": "Affogato",
+   "aliases": [],
+   "wiki": "Affogato",
+   "popularity": 29807
+  },
+  {
+   "name": "Cacciatore",
+   "aliases": [
+    "chicken cacciatore"
+   ],
+   "wiki": "Cacciatore",
+   "popularity": 19349
+  },
+  {
+   "name": "Limoncello",
+   "aliases": [],
+   "wiki": "Limoncello",
+   "popularity": 30347
+  },
+  {
+   "name": "Espresso",
+   "aliases": [],
+   "wiki": "Espresso",
+   "popularity": 42473
+  }
+ ]
+}

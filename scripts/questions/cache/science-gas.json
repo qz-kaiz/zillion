@@ -1,0 +1,210 @@
+{
+ "id": "science-gas",
+ "fetchedAt": "2026-12-06T10:05:10.082Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Oxygen",
+   "aliases": [],
+   "wiki": "Oxygen",
+   "popularity": 76368
+  },
+  {
+   "name": "Hydrogen",
+   "aliases": [],
+   "wiki": "Hydrogen",
+   "popularity": 88992
+  },
+  {
+   "name": "Nitrogen",
+   "aliases": [],
+   "wiki": "Nitrogen",
+   "popularity": 58719
+  },
+  {
+   "name": "Helium",
+   "aliases": [],
+   "wiki": "Helium",
+   "popularity": 71123
+  },
+  {
+   "name": "Carbon dioxide",
+   "aliases": [
+    "CO2"
+   ],
+   "wiki": "Carbon dioxide",
+   "popularity": 53845
+  },
+  {
+   "name": "Carbon monoxide",
+   "aliases": [
+    "CO"
+   ],
+   "wiki": "Carbon monoxide",
+   "popularity": 38702
+  },
+  {
+   "name": "Methane",
+   "aliases": [],
+   "wiki": "Methane",
+   "popularity": 41549
+  },
+  {
+   "name": "Neon",
+   "aliases": [],
+   "wiki": "Neon",
+   "popularity": 37714
+  },
+  {
+   "name": "Argon",
+   "aliases": [],
+   "wiki": "Argon",
+   "popularity": 40447
+  },
+  {
+   "name": "Krypton",
+   "aliases": [],
+   "wiki": "Krypton",
+   "popularity": 25752
+  },
+  {
+   "name": "Xenon",
+   "aliases": [],
+   "wiki": "Xenon",
+   "popularity": 37043
+  },
+  {
+   "name": "Radon",
+   "aliases": [],
+   "wiki": "Radon",
+   "popularity": 45521
+  },
+  {
+   "name": "Chlorine",
+   "aliases": [],
+   "wiki": "Chlorine",
+   "popularity": 49249
+  },
+  {
+   "name": "Fluorine",
+   "aliases": [],
+   "wiki": "Fluorine",
+   "popularity": 32200
+  },
+  {
+   "name": "Ozone",
+   "aliases": [],
+   "wiki": "Ozone",
+   "popularity": 29065
+  },
+  {
+   "name": "Ammonia",
+   "aliases": [],
+   "wiki": "Ammonia",
+   "popularity": 64332
+  },
+  {
+   "name": "Propane",
+   "aliases": [],
+   "wiki": "Propane",
+   "popularity": 22784
+  },
+  {
+   "name": "Butane",
+   "aliases": [],
+   "wiki": "Butane",
+   "popularity": 16148
+  },
+  {
+   "name": "Water vapor",
+   "aliases": [
+    "steam",
+    "water vapour"
+   ],
+   "wiki": "Water vapor",
+   "popularity": 11228
+  },
+  {
+   "name": "Nitrous oxide",
+   "aliases": [
+    "laughing gas"
+   ],
+   "wiki": "Nitrous oxide",
+   "popularity": 56006
+  },
+  {
+   "name": "Hydrogen sulfide",
+   "aliases": [
+    "hydrogen sulphide"
+   ],
+   "wiki": "Hydrogen sulfide",
+   "popularity": 48307
+  },
+  {
+   "name": "Sulfur dioxide",
+   "aliases": [
+    "sulphur dioxide"
+   ],
+   "wiki": "Sulfur dioxide",
+   "popularity": 22365
+  },
+  {
+   "name": "Ethylene",
+   "aliases": [],
+   "wiki": "Ethylene",
+   "popularity": 19077
+  },
+  {
+   "name": "Acetylene",
+   "aliases": [],
+   "wiki": "Acetylene",
+   "popularity": 19230
+  },
+  {
+   "name": "Natural gas",
+   "aliases": [],
+   "wiki": "Natural gas",
+   "popularity": 37493
+  },
+  {
+   "name": "Tear gas",
+   "aliases": [],
+   "wiki": "Tear gas",
+   "popularity": 26206
+  },
+  {
+   "name": "Mustard gas",
+   "aliases": [],
+   "wiki": "Mustard gas",
+   "popularity": 45237
+  },
+  {
+   "name": "Sarin",
+   "aliases": [],
+   "wiki": "Sarin",
+   "popularity": 46368
+  },
+  {
+   "name": "Nitrogen dioxide",
+   "aliases": [],
+   "wiki": "Nitrogen dioxide",
+   "popularity": 16072
+  },
+  {
+   "name": "Ethane",
+   "aliases": [],
+   "wiki": "Ethane",
+   "popularity": 10623
+  },
+  {
+   "name": "Chlorofluorocarbon",
+   "aliases": [
+    "CFC",
+    "CFCs",
+    "freon"
+   ],
+   "wiki": "Chlorofluorocarbon",
+   "popularity": 18594
+  }
+ ]
+}

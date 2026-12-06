@@ -1,0 +1,1377 @@
+category,VanOver_category,category.member,matched.category.member,prod.freq,prod.freq.percent,mean.rank,first.rank.freq,first.rank.freq.percent,VanOver_prod.freq,VanOver_first.rank.freq,VanOver_mean.rank
+alcoholic drink,alcoholic beverage,absinthe,absinthe,2,0.1,7,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,alcopop,alcopop,2,0.1,7.5,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,ale,ale,2,0.1,7,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,bacardi,bacardi,2,0.1,4.5,1,0.05,0.06,0.01,4
+alcoholic drink,alcoholic beverage,baileys,baileys,3,0.15,7.666666667,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,beer,beer,16,0.8,3.25,6,0.3,0.87,0.63,1.5
+alcoholic drink,alcoholic beverage,NA,bourbon,0,0,NA,NA,NA,0.05,NA,5.2
+alcoholic drink,alcoholic beverage,brandy,brandy,3,0.15,6.666666667,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,NA,budweiser,0,0,NA,NA,NA,0.08,0.01,3.8
+alcoholic drink,alcoholic beverage,champagne,champagne,6,0.3,7.666666667,NA,NA,0.09,NA,4.6
+alcoholic drink,alcoholic beverage,cider,cider,9,0.45,5.444444444,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,cocktail,cocktail,5,0.25,6.2,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,NA,daiquiri,0,0,NA,NA,NA,0.05,NA,4.9
+alcoholic drink,alcoholic beverage,gin,gin,13,0.65,5.615384615,1,0.05,0.23,0.01,4.6
+alcoholic drink,alcoholic beverage,NA,jack daniels,0,0,NA,NA,NA,0.06,NA,4.3
+alcoholic drink,alcoholic beverage,jagerbomb,jagerbomb,2,0.1,4.5,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,jagermeister,jagermeister,4,0.2,9.25,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,lager,lager,4,0.2,5.75,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,liqueur,liqueur,2,0.1,9,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,NA,liquor,0,0,NA,NA,NA,0.11,NA,3.5
+alcoholic drink,alcoholic beverage,malibu,malibu,4,0.2,5.5,1,0.05,0,NA,NA
+alcoholic drink,alcoholic beverage,NA,margarita,0,0,NA,NA,NA,0.12,0.01,4.1
+alcoholic drink,alcoholic beverage,NA,martini,0,0,NA,NA,NA,0.06,0.01,4
+alcoholic drink,alcoholic beverage,mead,mead,2,0.1,6.5,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,pink wine,pink wine,2,0.1,12,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,port,port,3,0.15,8.666666667,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,red wine,red wine,7,0.35,5.142857143,1,0.05,0,NA,NA
+alcoholic drink,alcoholic beverage,rum,rum,12,0.6,5.5,NA,NA,0.43,0.03,3.9
+alcoholic drink,alcoholic beverage,schnapps,schnapps,2,0.1,3,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,NA,scotch,0,0,NA,NA,NA,0.09,NA,5
+alcoholic drink,alcoholic beverage,sex on the beach,sex on the beach,3,0.15,9,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,sherry,sherry,2,0.1,9,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,NA,smirnoff,0,0,NA,NA,NA,0.06,0.01,3.6
+alcoholic drink,alcoholic beverage,southern comfort,southern comfort,2,0.1,7,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,tequila,tequila,5,0.25,7.2,NA,NA,0.24,0.01,4.5
+alcoholic drink,alcoholic beverage,vodka,vodka,19,0.95,3.421052632,9,0.45,0.62,0.09,3
+alcoholic drink,alcoholic beverage,whiskey,whiskey,12,0.6,4.083333333,1,0.05,0.32,0.01,4
+alcoholic drink,alcoholic beverage,white wine,white wine,7,0.35,5.857142857,NA,NA,0,NA,NA
+alcoholic drink,alcoholic beverage,wine,wine,12,0.6,5,NA,NA,0.54,0.05,2.8
+alcoholic drink,alcoholic beverage,NA,wine cooler,0,0,NA,NA,NA,0.07,NA,4.2
+bird,bird,blackbird,blackbird,8,0.4,3.625,1,0.05,0.06,0.01,4.1
+bird,bird,blue tit,blue tit,9,0.45,4.555555556,NA,NA,0,NA,NA
+bird,bird,bluebird,bluebird,8,0.4,4.625,4,0.2,0.29,0.08,2.7
+bird,bird,NA,bluejay,0,0,NA,NA,NA,0.4,0.07,3
+bird,bird,budgie,budgie,4,0.2,9.75,NA,NA,0,NA,NA
+bird,bird,canary,canary,5,0.25,7.6,1,0.05,0.1,0.04,2.9
+bird,bird,NA,cardinal,0,0,NA,NA,NA,0.38,0.11,2.9
+bird,bird,chicken,chicken,4,0.2,7.5,NA,NA,0.06,NA,5.2
+bird,bird,crow,crow,8,0.4,8.25,NA,NA,0.24,0.02,4.2
+bird,bird,dove,dove,5,0.25,6,NA,NA,0.12,0.01,4.3
+bird,bird,duck,duck,9,0.45,8.666666667,NA,NA,0.08,0.01,4.8
+bird,bird,eagle,eagle,8,0.4,5,3,0.15,0.47,0.1,3.5
+bird,bird,NA,falcon,0,0,NA,NA,NA,0.11,0.01,4.1
+bird,bird,finch,finch,2,0.1,6,NA,NA,0.08,0.01,4.3
+bird,bird,flamingo,flamingo,5,0.25,7.4,NA,NA,0.07,0.01,4.4
+bird,bird,gannet,gannet,2,0.1,5.5,NA,NA,0,NA,NA
+bird,bird,goldfinch,goldfinch,2,0.1,6.5,NA,NA,0,NA,NA
+bird,bird,goose,goose,4,0.2,10.25,NA,NA,0,NA,NA
+bird,bird,great tit,great tit,2,0.1,4,NA,NA,0,NA,NA
+bird,bird,hawk,hawk,5,0.25,7.4,NA,NA,0.3,0.03,4.5
+bird,bird,hummingbird,hummingbird,2,0.1,6,1,0.05,0.23,0.04,3.6
+bird,bird,jackdaw,jackdaw,3,0.15,14.33333333,NA,NA,0,NA,NA
+bird,bird,magpie,magpie,2,0.1,6,NA,NA,0,NA,NA
+bird,bird,NA,mockingbird,0,0,NA,NA,NA,0.08,0.01,3.8
+bird,bird,NA,oriole,0,0,NA,NA,NA,0.07,0.01,3.8
+bird,bird,ostrich,ostrich,4,0.2,3,2,0.1,0.09,0.01,4.4
+bird,bird,owl,owl,7,0.35,5.142857143,3,0.15,0.1,0.01,4.8
+bird,bird,NA,parakeet,0,0,NA,NA,NA,0.12,0.02,3.5
+bird,bird,parrot,parrot,8,0.4,9,NA,NA,0.22,0.04,3.5
+bird,bird,penguin,penguin,5,0.25,6.6,NA,NA,0.09,0.01,4.1
+bird,bird,pigeon,pigeon,14,0.7,3.785714286,2,0.1,0.2,0.04,3.9
+bird,bird,raven,raven,7,0.35,8.857142857,NA,NA,0.09,NA,4.5
+bird,bird,robin,robin,8,0.4,4.625,1,0.05,0.43,0.1,3.1
+bird,bird,seagull,seagull,8,0.4,7.5,NA,NA,0.13,0.01,4.2
+bird,bird,sparrow,sparrow,4,0.2,6,NA,NA,0.21,0.03,3.5
+bird,bird,starling,starling,2,0.1,5.5,1,0.05,0,NA,NA
+bird,bird,stork,stork,2,0.1,11.5,NA,NA,0,NA,NA
+bird,bird,swallow,swallow,2,0.1,10.5,NA,NA,0,NA,NA
+bird,bird,swan,swan,5,0.25,8,NA,NA,0,NA,NA
+bird,bird,toucan,toucan,2,0.1,8,NA,NA,0,NA,NA
+bird,bird,turkey,turkey,3,0.15,10.33333333,NA,NA,0,NA,NA
+bird,bird,vulture,vulture,2,0.1,10,NA,NA,0.05,NA,5.5
+bird,bird,wagtail,wagtail,2,0.1,3.5,1,0.05,0,NA,NA
+bird,bird,woodpecker,woodpecker,3,0.15,6.333333333,NA,NA,0.08,0.01,4.4
+boat,type of ship/boat,NA,aircraft carrier,0,0,NA,NA,NA,0.11,0.02,3
+boat,type of ship/boat,NA,barge,0,0,NA,NA,NA,0.06,0.01,3.4
+boat,type of ship/boat,NA,battleship,0,0,NA,NA,NA,0.11,0.01,3.1
+boat,type of ship/boat,canal boat,canal boat,2,0.1,6.5,NA,NA,0,NA,NA
+boat,type of ship/boat,canoe,canoe,7,0.35,3.142857143,1,0.05,0.21,0.03,3.8
+boat,type of ship/boat,NA,cargo,0,0,NA,NA,NA,0.06,NA,3.6
+boat,type of ship/boat,NA,catamaran,0,0,NA,NA,NA,0.06,0.01,2.8
+boat,type of ship/boat,cruise ship,cruise ship,10,0.5,4,NA,NA,0.52,0.06,2.7
+boat,type of ship/boat,dinghy,dinghy,3,0.15,2.666666667,NA,NA,0.06,0.01,3.3
+boat,type of ship/boat,ferry,ferry,8,0.4,4,1,0.05,0.05,0.01,3.4
+boat,type of ship/boat,fishing boat,fishing boat,6,0.3,4.166666667,NA,NA,0.22,0.02,3.5
+boat,type of ship/boat,kayak,kayak,3,0.15,5.333333333,NA,NA,0.08,NA,4.3
+boat,type of ship/boat,lifeboat,lifeboat,2,0.1,7,NA,NA,0,NA,NA
+boat,type of ship/boat,motorboat,motorboat,2,0.1,3,NA,NA,0.13,0.01,3.3
+boat,type of ship/boat,paddle boat,paddle boat,2,0.1,6.5,NA,NA,0.07,NA,4
+boat,type of ship/boat,pedalo,pedalo,2,0.1,8,NA,NA,0,NA,NA
+boat,type of ship/boat,NA,pontoon,0,0,NA,NA,NA,0.06,0.01,3.4
+boat,type of ship/boat,NA,raft,0,0,NA,NA,NA,0.07,NA,4
+boat,type of ship/boat,NA,rowboat,0,0,NA,NA,NA,0.18,0.03,3.5
+boat,type of ship/boat,rowing boat,rowing boat,7,0.35,3,NA,NA,0,NA,NA
+boat,type of ship/boat,NA,sailboat,0,0,NA,NA,NA,0.53,0.22,2.3
+boat,type of ship/boat,sailing boat,sailing boat,9,0.45,3,4,0.2,0,NA,NA
+boat,type of ship/boat,NA,schooner,0,0,NA,NA,NA,0.05,0.02,2
+boat,type of ship/boat,ship,ship,8,0.4,3.875,2,0.1,0,NA,NA
+boat,type of ship/boat,NA,ski,0,0,NA,NA,NA,0.05,0.01,3.4
+boat,type of ship/boat,speedboat,speedboat,8,0.4,2.25,4,0.2,0.23,0.05,2.9
+boat,type of ship/boat,NA,steam,0,0,NA,NA,NA,0.06,NA,3.1
+boat,type of ship/boat,NA,submarine,0,0,NA,NA,NA,0.12,0.02,3.6
+boat,type of ship/boat,NA,titanic,0,0,NA,NA,NA,0.07,0.03,2.2
+boat,type of ship/boat,NA,tugboat,0,0,NA,NA,NA,0.13,0.05,2.6
+boat,type of ship/boat,yacht,yacht,8,0.4,2.375,3,0.15,0.29,0.12,2.3
+carpenter's tool,carpenter's tool,chainsaw,chainsaw,2,0.1,5,NA,NA,0,NA,NA
+carpenter's tool,carpenter's tool,chisel,chisel,3,0.15,2.333333333,NA,NA,0.06,0.01,3.1
+carpenter's tool,carpenter's tool,drill,drill,5,0.25,5.6,NA,NA,0.23,0.01,3.9
+carpenter's tool,carpenter's tool,file,file,3,0.15,4.666666667,NA,NA,0,NA,NA
+carpenter's tool,carpenter's tool,hammer,hammer,18,0.9,1.388888889,14,0.7,0.93,0.71,1.4
+carpenter's tool,carpenter's tool,knife,knife,2,0.1,4.5,NA,NA,0.07,0.02,2.7
+carpenter's tool,carpenter's tool,NA,level,0,0,NA,NA,NA,0.13,0.01,4.2
+carpenter's tool,carpenter's tool,NA,measuring tape,0,0,NA,NA,NA,0.06,NA,4.2
+carpenter's tool,carpenter's tool,NA,nail gun,0,0,NA,NA,NA,0.05,NA,4.1
+carpenter's tool,carpenter's tool,nails,nail,10,0.5,5.4,NA,NA,0.63,0.02,3.1
+carpenter's tool,carpenter's tool,NA,pencil,0,0,NA,NA,NA,0.06,NA,5.1
+carpenter's tool,carpenter's tool,pliers,pliers,2,0.1,3.5,NA,NA,0.05,NA,4.1
+carpenter's tool,carpenter's tool,ruler,ruler,3,0.15,6.333333333,NA,NA,0.12,0.01,3.9
+carpenter's tool,carpenter's tool,NA,sander,0,0,NA,NA,NA,0.1,NA,4.3
+carpenter's tool,carpenter's tool,NA,sandpaper,0,0,NA,NA,NA,0.06,NA,4.6
+carpenter's tool,carpenter's tool,saw,saw,10,0.5,2.1,2,0.1,0.57,0.09,3.2
+carpenter's tool,carpenter's tool,screws,screw,2,0.1,4.5,NA,NA,0.18,NA,4.6
+carpenter's tool,carpenter's tool,screwdriver,screwdriver,8,0.4,4.375,NA,NA,0.48,0.01,3.5
+carpenter's tool,carpenter's tool,spanner,spanner,3,0.15,2,1,0.05,0,NA,NA
+carpenter's tool,carpenter's tool,spirit level,spirit level,2,0.1,8,NA,NA,0,NA,NA
+carpenter's tool,carpenter's tool,tape measure,tape measure,4,0.2,5.5,NA,NA,0.12,0.01,4.2
+carpenter's tool,carpenter's tool,wood,wood,2,0.1,6,NA,NA,0.11,0.01,4.4
+carpenter's tool,carpenter's tool,NA,wrench,0,0,NA,NA,NA,0.2,0.02,3.3
+chemical element,chemical element,aluminium,aluminium,6,0.3,7.666666667,NA,NA,0.08,0.01,4.1
+chemical element,chemical element,argon,argon,2,0.1,11.5,NA,NA,0.06,0.01,4.2
+chemical element,chemical element,arsenic,arsenic,3,0.15,9,NA,NA,0,NA,NA
+chemical element,chemical element,beryllium,beryllium,4,0.2,7,NA,NA,0,NA,NA
+chemical element,chemical element,boron,boron,5,0.25,11.8,NA,NA,0.08,0.02,4.1
+chemical element,chemical element,bromine,bromine,3,0.15,8.666666667,1,0.05,0,NA,NA
+chemical element,chemical element,caesium,caesium,2,0.1,7.5,NA,NA,0,NA,NA
+chemical element,chemical element,calcium,calcium,4,0.2,8,NA,NA,0.09,NA,4.5
+chemical element,chemical element,carbon,carbon,8,0.4,6.75,NA,NA,0.35,0.08,3.3
+chemical element,chemical element,chlorine,chlorine,3,0.15,6.333333333,NA,NA,0.1,0.02,4.2
+chemical element,chemical element,cobalt,cobalt,2,0.1,9.5,NA,NA,0,NA,NA
+chemical element,chemical element,copper,copper,3,0.15,11.33333333,NA,NA,0.11,0.01,4
+chemical element,chemical element,fluoride,fluoride,3,0.15,6.333333333,NA,NA,0,NA,NA
+chemical element,chemical element,NA,fluorine,0,0,NA,NA,NA,0.05,NA,6.1
+chemical element,chemical element,gold,gold,8,0.4,7.625,NA,NA,0.24,0.03,4.1
+chemical element,chemical element,h2o,h2o,2,0.1,4,1,0.05,0,NA,NA
+chemical element,chemical element,helium,helium,11,0.55,4.454545455,NA,NA,0.31,0.03,3.3
+chemical element,chemical element,hydrogen,hydrogen,14,0.7,2.071428571,9,0.45,0.56,0.19,2.6
+chemical element,chemical element,iodine,iodine,2,0.1,13,NA,NA,0,NA,NA
+chemical element,chemical element,iron,iron,9,0.45,8.333333333,NA,NA,0.2,0.05,3.5
+chemical element,chemical element,lead,lead,3,0.15,9.333333333,NA,NA,0.05,NA,4.8
+chemical element,chemical element,lithium,lithium,4,0.2,6.25,NA,NA,0.08,NA,4
+chemical element,chemical element,magnesium,magnesium,7,0.35,6.428571429,1,0.05,0.07,NA,4.3
+chemical element,chemical element,NA,mercury,0,0,NA,NA,NA,0.08,0.02,3.7
+chemical element,chemical element,neon,neon,2,0.1,7,NA,NA,0.1,0.01,4.5
+chemical element,chemical element,nickel,nickel,3,0.15,3.666666667,1,0.05,0.05,0.01,4.6
+chemical element,chemical element,nitrogen,nitrogen,8,0.4,4.875,NA,NA,0.28,0.05,3.7
+chemical element,chemical element,oxygen,oxygen,15,0.75,3.6,3,0.15,0.58,0.13,3
+chemical element,chemical element,potassium,potassium,10,0.5,9.2,NA,NA,0.13,0.02,4
+chemical element,chemical element,selenium,selenium,2,0.1,7,NA,NA,0,NA,NA
+chemical element,chemical element,silver,silver,5,0.25,10.4,NA,NA,0.19,0.01,4.8
+chemical element,chemical element,sodium,sodium,5,0.25,8.2,1,0.05,0.15,0.04,3.4
+chemical element,chemical element,sulphur,sulphur,7,0.35,6.142857143,2,0.1,0.13,0.02,3.7
+chemical element,chemical element,tin,tin,2,0.1,16,NA,NA,0,NA,NA
+chemical element,chemical element,titanium,titanium,3,0.15,9.333333333,NA,NA,0,NA,NA
+chemical element,chemical element,uranium,uranium,3,0.15,5,NA,NA,0.05,0.01,3.8
+chemical element,chemical element,NA,water,0,0,NA,NA,NA,0.07,0.03,1.9
+chemical element,chemical element,zinc,zinc,2,0.1,7,NA,NA,0.12,0.03,3.8
+clothing,article of clothing,belt,belt,4,0.2,16.25,NA,NA,0.1,NA,6.3
+clothing,article of clothing,blouse,blouse,3,0.15,11,NA,NA,0.12,NA,6.2
+clothing,article of clothing,boots,boot,3,0.15,10,NA,NA,0,NA,NA
+clothing,article of clothing,NA,boxers,0,0,NA,NA,NA,0.14,NA,6
+clothing,article of clothing,bra,bra,5,0.25,4.8,NA,NA,0.31,NA,6.2
+clothing,article of clothing,cap,cap,2,0.1,4.5,NA,NA,0,NA,NA
+clothing,article of clothing,cardigan,cardigan,6,0.3,9.5,NA,NA,0,NA,NA
+clothing,article of clothing,chinos,chinos,2,0.1,10.5,NA,NA,0,NA,NA
+clothing,article of clothing,coat,coat,13,0.65,7.846153846,1,0.05,0.19,0.01,6.1
+clothing,article of clothing,dress,dress,11,0.55,11.72727273,NA,NA,0.19,0.01,5.9
+clothing,article of clothing,dungarees,dungarees,2,0.1,13.5,NA,NA,0,NA,NA
+clothing,article of clothing,evening dress,evening dress,2,0.1,16.5,NA,NA,0,NA,NA
+clothing,article of clothing,gilet,gilet,2,0.1,20,NA,NA,0,NA,NA
+clothing,article of clothing,gloves,glove,10,0.5,11.2,NA,NA,0.17,NA,7.3
+clothing,article of clothing,hat,hat,13,0.65,8.076923077,4,0.2,0.44,0.08,5.2
+clothing,article of clothing,heels,heels,2,0.1,17,NA,NA,0,NA,NA
+clothing,article of clothing,hoodie,hoodie,9,0.45,10.44444444,NA,NA,0,NA,NA
+clothing,article of clothing,jacket,jacket,10,0.5,7.5,NA,NA,0.33,0.03,5.7
+clothing,article of clothing,jeans,jeans,14,0.7,5.857142857,1,0.05,0.2,0.02,3.7
+clothing,article of clothing,joggers,joggers,5,0.25,9.6,1,0.05,0,NA,NA
+clothing,article of clothing,jumper,jumper,14,0.7,6.5,1,0.05,0,NA,NA
+clothing,article of clothing,knickers,knickers,2,0.1,3,NA,NA,0,NA,NA
+clothing,article of clothing,leggings,leggings,8,0.4,9,NA,NA,0,NA,NA
+clothing,article of clothing,overcoat,overcoat,2,0.1,12.5,NA,NA,0,NA,NA
+clothing,article of clothing,NA,panties,0,0,NA,NA,NA,0.05,NA,5.8
+clothing,article of clothing,pants,pants,2,0.1,6,NA,NA,0.85,0.08,3
+clothing,article of clothing,scarf,scarf,11,0.55,8.818181818,NA,NA,0.14,NA,6.6
+clothing,article of clothing,shirt,shirt,11,0.55,6.272727273,2,0.1,0.9,0.58,1.8
+clothing,article of clothing,shoes,shoe,10,0.5,5.8,3,0.15,0.53,0.03,4.8
+clothing,article of clothing,shorts,shorts,11,0.55,10.90909091,NA,NA,0.34,0.02,4.8
+clothing,article of clothing,skirt,skirt,13,0.65,12,NA,NA,0.3,0.01,5.1
+clothing,article of clothing,skort,skort,2,0.1,14.5,NA,NA,0,NA,NA
+clothing,article of clothing,socks,sock,14,0.7,8.428571429,1,0.05,0.76,0.01,5.1
+clothing,article of clothing,sportswear,sportswear,3,0.15,12,NA,NA,0,NA,NA
+clothing,article of clothing,suit,suit,3,0.15,16.66666667,NA,NA,0,NA,NA
+clothing,article of clothing,sweater,sweater,4,0.2,10,NA,NA,0.33,0.03,5.3
+clothing,article of clothing,sweatshirt,sweatshirt,3,0.15,11.66666667,NA,NA,0.17,0.01,6.2
+clothing,article of clothing,swimming costume,swimming costume,3,0.15,15.33333333,NA,NA,0,NA,NA
+clothing,article of clothing,t-shirt,t-shirt,14,0.7,5.071428571,3,0.15,0.18,0.02,5.3
+clothing,article of clothing,tank top,tank top,2,0.1,14,NA,NA,0.14,NA,6.3
+clothing,article of clothing,tie,tie,2,0.1,15.5,NA,NA,0.12,NA,6.6
+clothing,article of clothing,tights,tights,3,0.15,16.33333333,NA,NA,0,NA,NA
+clothing,article of clothing,top,top,4,0.2,3,2,0.1,0,NA,NA
+clothing,article of clothing,tracksuit,tracksuit,2,0.1,16,NA,NA,0,NA,NA
+clothing,article of clothing,trainers,trainers,2,0.1,8,NA,NA,0,NA,NA
+clothing,article of clothing,trousers,trousers,10,0.5,6.3,NA,NA,0,NA,NA
+clothing,article of clothing,NA,undershirt,0,0,NA,NA,NA,0.05,NA,7.2
+clothing,article of clothing,underwear,underwear,9,0.45,7.222222222,NA,NA,0.57,NA,5.7
+clothing,article of clothing,vest,vest,6,0.3,6.5,1,0.05,0,NA,NA
+clothing,article of clothing,vest top,vest top,2,0.1,9,NA,NA,0,NA,NA
+colour,color,amber,amber,2,0.1,19,NA,NA,0,NA,NA
+colour,color,NA,aqua,0,0,NA,NA,NA,0.05,NA,8.7
+colour,color,beige,beige,3,0.15,13,NA,NA,0,NA,NA
+colour,color,black,black,17,0.85,7.764705882,NA,NA,0.77,0.02,6.4
+colour,color,blue,blue,20,1,2.5,5,0.25,1,0.35,2.6
+colour,color,brown,brown,9,0.45,9.888888889,NA,NA,0.4,NA,7.5
+colour,color,burgundy,burgundy,3,0.15,12,NA,NA,0,NA,NA
+colour,color,NA,fuchsia,0,0,NA,NA,NA,0.05,NA,8.3
+colour,color,gold,gold,8,0.4,14.125,NA,NA,0.13,NA,8.9
+colour,color,green,green,20,1,5.1,NA,NA,0.93,0.07,4
+colour,color,grey,grey,12,0.6,9.833333333,NA,NA,0.26,NA,8.3
+colour,color,indigo,indigo,8,0.4,11.125,NA,NA,0.11,NA,7.7
+colour,color,lilac,lilac,2,0.1,12,NA,NA,0,NA,NA
+colour,color,magenta,magenta,3,0.15,16,NA,NA,0.11,NA,8.4
+colour,color,maroon,maroon,3,0.15,14.66666667,NA,NA,0.08,NA,8.9
+colour,color,navy,navy,3,0.15,12.33333333,NA,NA,0,NA,NA
+colour,color,orange,orange,18,0.9,4.555555556,2,0.1,0.82,NA,5.5
+colour,color,pink,pink,17,0.85,5.764705882,1,0.05,0.54,NA,6.9
+colour,color,purple,purple,19,0.95,7.894736842,NA,NA,0.83,0.05,5.5
+colour,color,red,red,19,0.95,1.684210526,12,0.6,0.96,0.46,2.3
+colour,color,silver,silver,8,0.4,13.625,NA,NA,0.15,NA,9.1
+colour,color,NA,tan,0,0,NA,NA,NA,0.06,NA,9.2
+colour,color,teal,teal,2,0.1,19,NA,NA,0.08,NA,8.6
+colour,color,turquoise,turquoise,12,0.6,12.83333333,NA,NA,0.09,NA,8.6
+colour,color,violet,violet,11,0.55,11.81818182,NA,NA,0.2,NA,7.5
+colour,color,white,white,16,0.8,8.0625,NA,NA,0.6,NA,7.1
+colour,color,yellow,yellow,20,1,4.25,NA,NA,0.92,0.02,4.9
+crime,crime,antisocial behaviour,antisocial behaviour,2,0.1,5.5,NA,NA,0,NA,NA
+crime,crime,arson,arson,4,0.2,4.5,1,0.05,0.12,0.01,3.5
+crime,crime,assault,assault,7,0.35,4.714285714,NA,NA,0.24,0.01,3.8
+crime,crime,attempted murder,attempted murder,2,0.1,8.5,NA,NA,0,NA,NA
+crime,crime,NA,battery,0,0,NA,NA,NA,0.05,NA,4.5
+crime,crime,NA,breaking and entering,0,0,NA,NA,NA,0.08,0.01,3.4
+crime,crime,burglary,burglary,12,0.6,2.666666667,1,0.05,0.14,0.05,2.6
+crime,crime,domestic violence,domestic violence,2,0.1,4.5,1,0.05,0,NA,NA
+crime,crime,NA,drug dealing,0,0,NA,NA,NA,0.05,NA,4.4
+crime,crime,NA,drugs,0,0,NA,NA,NA,0.07,NA,3.9
+crime,crime,NA,dui,0,0,NA,NA,NA,0.07,NA,4.2
+crime,crime,embezzlement,embezzlement,2,0.1,7,NA,NA,0,NA,NA
+crime,crime,fraud,fraud,11,0.55,6,1,0.05,0,NA,NA
+crime,crime,NA,grand theft auto,0,0,NA,NA,NA,0.05,NA,4.1
+crime,crime,grievous bodily harm,grievous bodily harm,6,0.3,4.666666667,NA,NA,0,NA,NA
+crime,crime,hate crime,hate crime,2,0.1,4,NA,NA,0,NA,NA
+crime,crime,kidnap,kidnap,2,0.1,4,NA,NA,0,NA,NA
+crime,crime,NA,kidnapping,0,0,NA,NA,NA,0.06,NA,4.3
+crime,crime,knife crime,knife crime,2,0.1,6,1,0.05,0,NA,NA
+crime,crime,NA,larceny,0,0,NA,NA,NA,0.07,0.01,3.3
+crime,crime,littering,littering,2,0.1,9.5,NA,NA,0,NA,NA
+crime,crime,manslaughter,manslaughter,3,0.15,7.333333333,NA,NA,0,NA,NA
+crime,crime,murder,murder,18,0.9,2.833333333,6,0.3,0.97,0.42,1.9
+crime,crime,possession of drugs,possession of drugs,2,0.1,5.5,NA,NA,0,NA,NA
+crime,crime,rape,rape,8,0.4,5.625,NA,NA,0.44,0.05,3
+crime,crime,robbery,robbery,12,0.6,2.666666667,2,0.1,0.34,0.1,2.5
+crime,crime,sexual assault,sexual assault,5,0.25,6.2,NA,NA,0,NA,NA
+crime,crime,shoplifting,shoplifting,4,0.2,5.25,NA,NA,0,NA,NA
+crime,crime,NA,speeding,0,0,NA,NA,NA,0.11,NA,4.4
+crime,crime,stealing,stealing,3,0.15,1.666666667,1,0.05,0.36,0.14,2.4
+crime,crime,tax evasion,tax evasion,3,0.15,9.333333333,NA,NA,0,NA,NA
+crime,crime,theft,theft,10,0.5,3.1,5,0.25,0.3,0.06,2.6
+crime,crime,vandalism,vandalism,3,0.15,4,1,0.05,0.06,0.01,3.7
+crime,crime,violence,violence,2,0.1,3,NA,NA,0,NA,NA
+disease,disease,aids,aids,7,0.35,4.428571429,NA,NA,0.67,0.32,2
+disease,disease,NA,alzheimer's,0,0,NA,NA,NA,0.1,0.01,3.5
+disease,disease,cancer,cancer,13,0.65,2.923076923,6,0.3,0.64,0.26,2.1
+disease,disease,chickenpox,chickenpox,5,0.25,6.2,NA,NA,0.07,0.01,3.5
+disease,disease,chlamydia,chlamydia,3,0.15,6.333333333,NA,NA,0,NA,NA
+disease,disease,cholera,cholera,5,0.25,4,1,0.05,0,NA,NA
+disease,disease,cold,cold,5,0.25,5,NA,NA,0.11,0.01,3.3
+disease,disease,diabetes,diabetes,2,0.1,10,NA,NA,0.12,0.02,3.1
+disease,disease,ebola,ebola,3,0.15,3.333333333,2,0.1,0,NA,NA
+disease,disease,flu,flu,8,0.4,3.625,1,0.05,0.15,0.03,3.1
+disease,disease,NA,gonorrhea,0,0,NA,NA,NA,0.06,NA,4
+disease,disease,heart disease,heart disease,3,0.15,7.666666667,NA,NA,0.09,0.01,3.2
+disease,disease,NA,hepatitis,0,0,NA,NA,NA,0.07,NA,3.3
+disease,disease,NA,herpes,0,0,NA,NA,NA,0.12,0.02,3.5
+disease,disease,hiv,hiv,8,0.4,3.5,1,0.05,0.21,0.04,2.8
+disease,disease,leukemia,leukemia,2,0.1,3,NA,NA,0.1,0.01,3
+disease,disease,malaria,malaria,6,0.3,3,1,0.05,0.06,0.02,2.9
+disease,disease,measles,measles,7,0.35,5.428571429,NA,NA,0.05,0.01,2.7
+disease,disease,meningitis,meningitis,3,0.15,7.666666667,NA,NA,0,NA,NA
+disease,disease,NA,mono,0,0,NA,NA,NA,0.05,0.01,3.3
+disease,disease,NA,ms,0,0,NA,NA,NA,0.07,0.01,3.3
+disease,disease,mumps,mumps,4,0.2,7.25,NA,NA,0,NA,NA
+disease,disease,NA,parkinson's,0,0,NA,NA,NA,0.11,0.02,2.9
+disease,disease,plague,plague,3,0.15,4.666666667,1,0.05,0,NA,NA
+disease,disease,polio,polio,5,0.25,6.4,NA,NA,0,NA,NA
+disease,disease,rubella,rubella,3,0.15,7,NA,NA,0,NA,NA
+disease,disease,smallpox,smallpox,5,0.25,5.8,1,0.05,0.06,0.01,3.2
+disease,disease,std,std,3,0.15,8.333333333,NA,NA,0.05,NA,3.3
+disease,disease,NA,syphilis,0,0,NA,NA,NA,0.06,NA,3.7
+disease,disease,tb,tb,3,0.15,6.333333333,NA,NA,0,NA,NA
+disease,disease,NA,tuberculosis,0,0,NA,NA,NA,0.05,NA,3.5
+disease,disease,tumour,tumour,2,0.1,2.5,NA,NA,0,NA,NA
+disease,disease,typhoid,typhoid,3,0.15,4,1,0.05,0,NA,NA
+drug,drug,NA,acid,0,0,NA,NA,NA,0.12,NA,4.5
+drug,drug,NA,advil,0,0,NA,NA,NA,0.11,NA,3.6
+drug,drug,alcohol,alcohol,5,0.25,5,NA,NA,0.25,0.04,3.6
+drug,drug,antibiotics,antibiotics,3,0.15,9,NA,NA,0,NA,NA
+drug,drug,NA,aspirin,0,0,NA,NA,NA,0.14,0.06,2.6
+drug,drug,benzodiazepine,benzodiazepine,3,0.15,7.666666667,NA,NA,0,NA,NA
+drug,drug,caffeine,caffeine,2,0.1,4,NA,NA,0.07,0.01,3.6
+drug,drug,calpol,calpol,2,0.1,4.5,NA,NA,0,NA,NA
+drug,drug,cannabis,cannabis,16,0.8,4.4375,4,0.2,0,NA,NA
+drug,drug,cocaine,cocaine,17,0.85,4.352941176,1,0.05,0.7,0.12,2.8
+drug,drug,cocodamol,cocodamol,2,0.1,8.5,NA,NA,0,NA,NA
+drug,drug,codeine,codeine,5,0.25,4.2,NA,NA,0,NA,NA
+drug,drug,NA,crack,0,0,NA,NA,NA,0.22,0.01,4
+drug,drug,ecstasy,ecstasy,9,0.45,8.111111111,NA,NA,0.34,0.06,3.5
+drug,drug,heroin,heroin,15,0.75,4.866666667,2,0.1,0.46,0.04,3.8
+drug,drug,ibuprofen,ibuprofen,15,0.75,5,NA,NA,0,NA,NA
+drug,drug,illegal,illegal,2,0.1,8,NA,NA,0,NA,NA
+drug,drug,legal,legal,3,0.15,8.666666667,1,0.05,0,NA,NA
+drug,drug,lsd,lsd,3,0.15,10.66666667,NA,NA,0.23,0.02,3.9
+drug,drug,NA,marijuana,0,0,NA,NA,NA,0.88,0.29,2.1
+drug,drug,mdma,mdma,5,0.25,10,NA,NA,0,NA,NA
+drug,drug,medicine,medicine,4,0.2,2.75,2,0.1,0,NA,NA
+drug,drug,meth,meth,5,0.25,4.6,NA,NA,0,NA,NA
+drug,drug,morphine,morphine,2,0.1,10,NA,NA,0.06,0.02,3.3
+drug,drug,NA,mushroom,0,0,NA,NA,NA,0.13,NA,5.1
+drug,drug,naproxen,naproxen,2,0.1,6,NA,NA,0,NA,NA
+drug,drug,nicotine,nicotine,2,0.1,5.5,NA,NA,0.08,0.01,4.2
+drug,drug,opium,opium,2,0.1,11.5,NA,NA,0.05,0.01,4.5
+drug,drug,paracetamol,paracetamol,17,0.85,3,8,0.4,0,NA,NA
+drug,drug,NA,pcp,0,0,NA,NA,NA,0.06,NA,4.4
+drug,drug,NA,penicillin,0,0,NA,NA,NA,0.05,0.01,3.1
+drug,drug,speed,speed,4,0.2,5.75,NA,NA,0.09,NA,4.3
+drug,drug,NA,tylenol,0,0,NA,NA,NA,0.2,0.05,3.1
+drug,drug,NA,vicaden,0,0,NA,NA,NA,0.05,NA,4.4
+fabric,type of fabric,cashmere,cashmere,3,0.15,7.333333333,NA,NA,0.07,NA,4
+fabric,type of fabric,cloth,cloth,2,0.1,3,1,0.05,0.06,0.03,2.2
+fabric,type of fabric,cotton,cotton,18,0.9,2.444444444,7,0.35,0.96,0.45,2
+fabric,type of fabric,denim,denim,6,0.3,4.833333333,NA,NA,0.14,0.01,4.3
+fabric,type of fabric,felt,felt,3,0.15,4.666666667,NA,NA,0,NA,NA
+fabric,type of fabric,NA,flannel,0,0,NA,NA,NA,0.05,0.01,3.9
+fabric,type of fabric,NA,fleece,0,0,NA,NA,NA,0.11,0.01,4
+fabric,type of fabric,fur,fur,3,0.15,6,NA,NA,0,NA,NA
+fabric,type of fabric,NA,jean,0,0,NA,NA,NA,0.08,NA,4.3
+fabric,type of fabric,NA,lace,0,0,NA,NA,NA,0.05,0.01,4.1
+fabric,type of fabric,leather,leather,6,0.3,5.333333333,NA,NA,0.13,0.01,4.5
+fabric,type of fabric,linen,linen,4,0.2,3.75,NA,NA,0.12,0.02,3.4
+fabric,type of fabric,lycra,lycra,4,0.2,5,NA,NA,0.05,NA,4.6
+fabric,type of fabric,nylon,nylon,4,0.2,4.5,NA,NA,0.26,0.02,3.8
+fabric,type of fabric,polyester,polyester,10,0.5,4.5,NA,NA,0.58,0.02,3.6
+fabric,type of fabric,NA,rayon,0,0,NA,NA,NA,0.19,0.01,3.7
+fabric,type of fabric,satin,satin,5,0.25,4.4,NA,NA,0.17,0.02,3.6
+fabric,type of fabric,silk,silk,13,0.65,2,9,0.45,0.7,0.2,2.6
+fabric,type of fabric,NA,spandex,0,0,NA,NA,NA,0.17,NA,4.8
+fabric,type of fabric,NA,suede,0,0,NA,NA,NA,0.08,0.01,4.1
+fabric,type of fabric,velvet,velvet,8,0.4,3.25,NA,NA,0.1,0.02,3.7
+fabric,type of fabric,wool,wool,10,0.5,3.5,2,0.1,0.5,0.1,3.2
+family relationship,relative,NA,aunt,0,0,NA,NA,NA,0.93,0.27,3.6
+family relationship,relative,auntie,auntie,16,0.8,7.25,NA,NA,0,NA,NA
+family relationship,relative,brother,brother,16,0.8,3.0625,5,0.25,0.72,0.02,5.1
+family relationship,relative,brother-in-law,brother-in-law,2,0.1,16,NA,NA,0,NA,NA
+family relationship,relative,children,children,2,0.1,15.5,NA,NA,0,NA,NA
+family relationship,relative,cousin,cousin,16,0.8,9.1875,NA,NA,0.85,0.12,5.4
+family relationship,relative,NA,dad,0,0,NA,NA,NA,0.77,0.01,3.5
+family relationship,relative,daughter,daughter,11,0.55,9.545454545,NA,NA,0.07,NA,8.4
+family relationship,relative,distant relatives,distant relatives,2,0.1,12.5,NA,NA,0,NA,NA
+family relationship,relative,father,father,19,0.95,2.789473684,2,0.1,0,NA,NA
+family relationship,relative,father-in-law,father-in-law,4,0.2,14.25,NA,NA,0,NA,NA
+family relationship,relative,granddaughter,granddaughter,2,0.1,20,NA,NA,0,NA,NA
+family relationship,relative,grandfather,grandfather,12,0.6,10.66666667,NA,NA,0.74,NA,6.7
+family relationship,relative,grandma,grandma,12,0.6,10.33333333,NA,NA,0.79,0.03,5.6
+family relationship,relative,grandparents,grandparent,4,0.2,8,NA,NA,0.08,NA,5.6
+family relationship,relative,grandson,grandson,2,0.1,20,NA,NA,0,NA,NA
+family relationship,relative,great aunt,great aunt,3,0.15,12.33333333,NA,NA,0.09,NA,8.7
+family relationship,relative,great grandfather,great grandfather,3,0.15,21.66666667,NA,NA,0.05,NA,10.1
+family relationship,relative,NA,great grandma,0,0,NA,NA,NA,0.08,NA,8.6
+family relationship,relative,great grandmother,great grandmother,3,0.15,22,NA,NA,0,NA,NA
+family relationship,relative,great grandparents,great grandparents,3,0.15,9.333333333,NA,NA,0,NA,NA
+family relationship,relative,great nephew,great nephew,2,0.1,16.5,NA,NA,0,NA,NA
+family relationship,relative,great niece,great niece,2,0.1,15.5,NA,NA,0,NA,NA
+family relationship,relative,great uncle,great uncle,3,0.15,13.33333333,NA,NA,0.05,NA,9.6
+family relationship,relative,half brother,half brother,2,0.1,9.5,NA,NA,0,NA,NA
+family relationship,relative,half sister,half sister,3,0.15,12,NA,NA,0,NA,NA
+family relationship,relative,husband,husband,7,0.35,10,NA,NA,0,NA,NA
+family relationship,relative,NA,mom,0,0,NA,NA,NA,0.8,0.22,2.6
+family relationship,relative,mother,mother,19,0.95,2,10,0.5,0,NA,NA
+family relationship,relative,mother-in-law,mother-in-law,4,0.2,12.75,NA,NA,0,NA,NA
+family relationship,relative,nephew,nephew,11,0.55,10.27272727,NA,NA,0.3,NA,7.9
+family relationship,relative,niece,niece,11,0.55,9.636363636,NA,NA,0.32,NA,8
+family relationship,relative,parents,parents,2,0.1,6.5,1,0.05,0,NA,NA
+family relationship,relative,second cousin,second cousin,5,0.25,13.8,NA,NA,0.06,NA,8.4
+family relationship,relative,siblings,siblings,2,0.1,7,NA,NA,0,NA,NA
+family relationship,relative,sister,sister,16,0.8,3.3125,1,0.05,0.74,0.03,5
+family relationship,relative,sister-in-law,sister-in-law,2,0.1,16,NA,NA,0,NA,NA
+family relationship,relative,son,son,11,0.55,10.36363636,NA,NA,0.08,NA,8.3
+family relationship,relative,stepbrother,stepbrother,5,0.25,13.2,NA,NA,0,NA,NA
+family relationship,relative,stepdad,stepdad,6,0.3,12.5,NA,NA,0,NA,NA
+family relationship,relative,stepmum,stepmum,6,0.3,12,NA,NA,0,NA,NA
+family relationship,relative,stepparents,stepparent,2,0.1,10.5,NA,NA,0,NA,NA
+family relationship,relative,stepsister,stepsister,5,0.25,13.4,NA,NA,0,NA,NA
+family relationship,relative,third cousins,third cousin,3,0.15,14.33333333,NA,NA,0,NA,NA
+family relationship,relative,uncle,uncle,16,0.8,7.5,NA,NA,0.95,0.1,4.2
+family relationship,relative,wife,wife,7,0.35,10.14285714,1,0.05,0,NA,NA
+fish,fish,angelfish,angelfish,5,0.25,7.4,NA,NA,0.08,0.01,4.1
+fish,fish,bass,bass,2,0.1,5.5,NA,NA,0.33,0.07,3.1
+fish,fish,NA,beta,0,0,NA,NA,NA,0.09,NA,4.1
+fish,fish,NA,blowfish,0,0,NA,NA,NA,0.07,0.02,3.3
+fish,fish,carp,carp,2,0.1,6,NA,NA,0.1,0.03,3
+fish,fish,catfish,catfish,2,0.1,7,NA,NA,0.27,0.05,3.5
+fish,fish,clownfish,clownfish,8,0.4,5.75,1,0.05,0,NA,NA
+fish,fish,cod,cod,10,0.5,3.8,2,0.1,0.09,0.03,3.1
+fish,fish,NA,dolphin,0,0,NA,NA,NA,0.08,0.01,3.7
+fish,fish,NA,flounder,0,0,NA,NA,NA,0.18,0.05,3.1
+fish,fish,goldfish,goldfish,10,0.5,3.8,6,0.3,0.44,0.13,3
+fish,fish,NA,guppy,0,0,NA,NA,NA,0.07,0.01,4
+fish,fish,haddock,haddock,6,0.3,3.333333333,2,0.1,0,NA,NA
+fish,fish,hake,hake,2,0.1,3.5,NA,NA,0,NA,NA
+fish,fish,NA,halibut,0,0,NA,NA,NA,0.07,NA,4.3
+fish,fish,herring,herring,2,0.1,3,1,0.05,0.11,0.03,3.2
+fish,fish,jellyfish,jellyfish,4,0.2,7,NA,NA,0,NA,NA
+fish,fish,koi carp,koi carp,2,0.1,4,NA,NA,0,NA,NA
+fish,fish,lobster,lobster,2,0.1,7.5,NA,NA,0,NA,NA
+fish,fish,mackerel,mackerel,5,0.25,5,NA,NA,0,NA,NA
+fish,fish,NA,mahi mahi,0,0,NA,NA,NA,0.08,NA,4.2
+fish,fish,NA,marlin,0,0,NA,NA,NA,0.05,NA,4.6
+fish,fish,NA,minnow,0,0,NA,NA,NA,0.05,NA,4.3
+fish,fish,mussel,mussel,2,0.1,8.5,NA,NA,0,NA,NA
+fish,fish,parrotfish,parrotfish,2,0.1,5,NA,NA,0,NA,NA
+fish,fish,NA,perch,0,0,NA,NA,NA,0.07,0.01,4
+fish,fish,NA,pike,0,0,NA,NA,NA,0.05,0.01,3.3
+fish,fish,NA,piranha,0,0,NA,NA,NA,0.05,NA,4.1
+fish,fish,plaice,plaice,3,0.15,6,NA,NA,0,NA,NA
+fish,fish,prawn,prawn,3,0.15,4.666666667,NA,NA,0,NA,NA
+fish,fish,pufferfish,pufferfish,3,0.15,5,NA,NA,0,NA,NA
+fish,fish,NA,rainbow trout,0,0,NA,NA,NA,0.06,0.01,3.3
+fish,fish,salmon,salmon,9,0.45,4.333333333,NA,NA,0.51,0.11,3
+fish,fish,sardine,sardine,4,0.2,5.25,NA,NA,0,NA,NA
+fish,fish,shark,shark,5,0.25,4.8,NA,NA,0.24,0.03,4
+fish,fish,NA,snapper,0,0,NA,NA,NA,0.05,NA,4.3
+fish,fish,squid,squid,3,0.15,8.333333333,NA,NA,0,NA,NA
+fish,fish,swordfish,swordfish,5,0.25,6.2,NA,NA,0.15,0.01,4.1
+fish,fish,trout,trout,3,0.15,1.666666667,2,0.1,0.51,0.17,2.7
+fish,fish,tuna,tuna,12,0.6,2.666666667,5,0.25,0.25,0.03,3.7
+fish,fish,NA,whale,0,0,NA,NA,NA,0.05,NA,4.4
+flower,flower,bluebell,bluebell,7,0.35,7.571428571,NA,NA,0,NA,NA
+flower,flower,buttercup,buttercup,6,0.3,6.666666667,NA,NA,0,NA,NA
+flower,flower,carnation,carnation,2,0.1,7.5,NA,NA,0.29,0.01,3.9
+flower,flower,NA,columbine,0,0,NA,NA,NA,0.05,0.01,3.4
+flower,flower,daffodil,daffodil,11,0.55,3.727272727,1,0.05,0.23,0.02,3.6
+flower,flower,daisy,daisy,14,0.7,3.214285714,6,0.3,0.59,0.18,2.7
+flower,flower,dandelion,dandelion,7,0.35,5.285714286,NA,NA,0.2,0.03,3.6
+flower,flower,NA,iris,0,0,NA,NA,NA,0.08,0.01,4
+flower,flower,lavender,lavender,3,0.15,3.666666667,NA,NA,0,NA,NA
+flower,flower,NA,lilac,0,0,NA,NA,NA,0.08,0.01,3.7
+flower,flower,lily,lily,12,0.6,4.583333333,1,0.05,0.3,0.03,3.7
+flower,flower,orchid,orchid,3,0.15,5,NA,NA,0.09,0.01,4.1
+flower,flower,pansy,pansy,2,0.1,10,NA,NA,0.11,0.01,4
+flower,flower,petunia,petunia,4,0.2,4,NA,NA,0.09,0.02,3.2
+flower,flower,poppy,poppy,3,0.15,2.333333333,1,0.05,0,NA,NA
+flower,flower,rhododendron,rhododendron,2,0.1,4.5,NA,NA,0,NA,NA
+flower,flower,rose,rose,19,0.95,3.052631579,6,0.3,0.96,0.48,1.8
+flower,flower,snowdrop,snowdrop,2,0.1,10,NA,NA,0,NA,NA
+flower,flower,NA,sun,0,0,NA,NA,NA,0.09,0.01,3.6
+flower,flower,sunflower,sunflower,12,0.6,4.416666667,NA,NA,0.23,0.02,3.7
+flower,flower,tulip,tulip,8,0.4,2.5,3,0.15,0.53,0.07,3
+flower,flower,violets,violet,3,0.15,4,NA,NA,0.09,NA,3.9
+four-legged animal,four-footed animal,anteater,anteater,2,0.1,15.5,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,antelope,antelope,4,0.2,10.5,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,bear,bear,9,0.45,9.333333333,NA,NA,0.37,0.03,5.1
+four-legged animal,four-footed animal,bison,bison,2,0.1,8.5,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,cat,cat,18,0.9,2.111111111,5,0.25,0.97,0.14,2.3
+four-legged animal,four-footed animal,cheetah,cheetah,2,0.1,15,NA,NA,0.09,NA,5.8
+four-legged animal,four-footed animal,cow,cow,12,0.6,6.5,1,0.05,0.35,0.02,5
+four-legged animal,four-footed animal,crocodile,crocodile,3,0.15,9.666666667,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,deer,deer,5,0.25,10,NA,NA,0.23,0.02,5.5
+four-legged animal,four-footed animal,dog,dog,18,0.9,1.5,11,0.55,0.98,0.65,1.6
+four-legged animal,four-footed animal,donkey,donkey,6,0.3,12.16666667,NA,NA,0.07,NA,5.7
+four-legged animal,four-footed animal,elephant,elephant,13,0.65,8.461538462,NA,NA,0.28,0.01,5.4
+four-legged animal,four-footed animal,NA,elk,0,0,NA,NA,NA,0.07,NA,7
+four-legged animal,four-footed animal,fox,fox,5,0.25,8.2,NA,NA,0.08,NA,6.1
+four-legged animal,four-footed animal,frog,frog,3,0.15,9.666666667,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,gazelle,gazelle,3,0.15,10.33333333,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,gerbil,gerbil,2,0.1,15,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,giraffe,giraffe,8,0.4,9.125,NA,NA,0.16,NA,6
+four-legged animal,four-footed animal,goat,goat,6,0.3,8.666666667,NA,NA,0.13,NA,5.7
+four-legged animal,four-footed animal,guinea pig,guinea pig,3,0.15,16.66666667,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,hamster,hamster,7,0.35,9.857142857,NA,NA,0.08,NA,6.2
+four-legged animal,four-footed animal,hippo,hippo,5,0.25,11.4,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,horse,horse,14,0.7,5.642857143,1,0.05,0.52,0.07,4
+four-legged animal,four-footed animal,leopard,leopard,3,0.15,11.66666667,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,lion,lion,16,0.8,5.5625,2,0.1,0.41,NA,5.4
+four-legged animal,four-footed animal,NA,lizard,0,0,NA,NA,NA,0.06,NA,5.6
+four-legged animal,four-footed animal,monkey,monkey,2,0.1,8.5,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,NA,moose,0,0,NA,NA,NA,0.11,NA,6.5
+four-legged animal,four-footed animal,mouse,mouse,6,0.3,9.833333333,NA,NA,0.23,NA,5.4
+four-legged animal,four-footed animal,panda,panda,2,0.1,11.5,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,pig,pig,9,0.45,9,NA,NA,0.21,0.01,5.5
+four-legged animal,four-footed animal,polar bear,polar bear,3,0.15,7.666666667,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,puma,puma,2,0.1,7,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,rabbit,rabbit,4,0.2,9.25,NA,NA,0.14,NA,5.4
+four-legged animal,four-footed animal,NA,raccoon,0,0,NA,NA,NA,0.09,NA,6.1
+four-legged animal,four-footed animal,rat,rat,6,0.3,9.833333333,NA,NA,0.19,NA,5.5
+four-legged animal,four-footed animal,reindeer,reindeer,2,0.1,11,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,rhino,rhino,5,0.25,10.6,NA,NA,0,NA,NA
+four-legged animal,four-footed animal,sheep,sheep,11,0.55,8.090909091,NA,NA,0.1,NA,6.8
+four-legged animal,four-footed animal,NA,squirrel,0,0,NA,NA,NA,0.15,NA,5.9
+four-legged animal,four-footed animal,tiger,tiger,13,0.65,5.923076923,NA,NA,0.36,0.01,5.7
+four-legged animal,four-footed animal,NA,turtle,0,0,NA,NA,NA,0.06,NA,5.5
+four-legged animal,four-footed animal,wolf,wolf,5,0.25,7.6,NA,NA,0.09,NA,5.8
+four-legged animal,four-footed animal,zebra,zebra,7,0.35,8.714285714,NA,NA,0.13,NA,5.6
+fruit,fruit,apple,apple,20,1,1.8,15,0.75,0.95,0.58,1.7
+fruit,fruit,apricot,apricot,3,0.15,5,NA,NA,0.05,NA,6.4
+fruit,fruit,avocado,avocado,4,0.2,11,NA,NA,0,NA,NA
+fruit,fruit,banana,banana,18,0.9,3.222222222,1,0.05,0.71,0.07,3.6
+fruit,fruit,blackberries,blackberry,9,0.45,12.77777778,NA,NA,0,NA,NA
+fruit,fruit,blackcurrants,blackcurrant,3,0.15,14,NA,NA,0,NA,NA
+fruit,fruit,blueberries,blueberry,12,0.6,10.75,NA,NA,0.14,NA,6.7
+fruit,fruit,NA,cantaloupe,0,0,NA,NA,NA,0.14,NA,6.4
+fruit,fruit,cherries,cherry,5,0.25,8.6,NA,NA,0.15,0.01,5.5
+fruit,fruit,clementine,clementine,2,0.1,9.5,NA,NA,0,NA,NA
+fruit,fruit,coconut,coconut,2,0.1,18.5,NA,NA,0,NA,NA
+fruit,fruit,cucumber,cucumber,2,0.1,24,NA,NA,0,NA,NA
+fruit,fruit,dates,date,3,0.15,16.66666667,NA,NA,0,NA,NA
+fruit,fruit,dragon fruit,dragon fruit,3,0.15,15,NA,NA,0,NA,NA
+fruit,fruit,gooseberry,gooseberry,4,0.2,15.75,NA,NA,0,NA,NA
+fruit,fruit,grape,grape,15,0.75,7.8,NA,NA,0.52,0.02,4.9
+fruit,fruit,grapefruit,grapefruit,9,0.45,9.555555556,NA,NA,0.18,NA,5.7
+fruit,fruit,guava,guava,5,0.25,8.4,1,0.05,0,NA,NA
+fruit,fruit,NA,honeydew,0,0,NA,NA,NA,0.05,NA,7.1
+fruit,fruit,kiwi,kiwi,11,0.55,9.454545455,NA,NA,0.3,NA,5.7
+fruit,fruit,lemon,lemon,6,0.3,10.33333333,NA,NA,0.15,NA,5.8
+fruit,fruit,lime,lime,4,0.2,12.5,NA,NA,0.11,NA,6.7
+fruit,fruit,mango,mango,13,0.65,8.153846154,NA,NA,0.18,0.01,5.6
+fruit,fruit,melon,melon,11,0.55,8.909090909,NA,NA,0.08,NA,6.2
+fruit,fruit,nectarine,nectarine,2,0.1,9,NA,NA,0.06,NA,6.7
+fruit,fruit,orange,orange,15,0.75,4.2,2,0.1,0.86,0.14,2.8
+fruit,fruit,papaya,papaya,5,0.25,11.6,NA,NA,0.06,0.01,5.7
+fruit,fruit,passion fruit,passion fruit,7,0.35,12.71428571,NA,NA,0,NA,NA
+fruit,fruit,peach,peach,9,0.45,6.333333333,1,0.05,0.4,0.04,4.9
+fruit,fruit,pear,pear,14,0.7,2.857142857,NA,NA,0.5,0.03,4.2
+fruit,fruit,pineapple,pineapple,11,0.55,7.636363636,NA,NA,0.26,0.01,5.1
+fruit,fruit,plum,plum,8,0.4,9,NA,NA,0.21,NA,5.6
+fruit,fruit,pomegranate,pomegranate,4,0.2,10.75,NA,NA,0,NA,NA
+fruit,fruit,raisin,raisin,2,0.1,15,NA,NA,0,NA,NA
+fruit,fruit,raspberries,raspberry,8,0.4,11.125,NA,NA,0.12,NA,6.5
+fruit,fruit,redcurrant,redcurrant,2,0.1,12.5,NA,NA,0,NA,NA
+fruit,fruit,satsuma,satsuma,2,0.1,3.5,NA,NA,0,NA,NA
+fruit,fruit,NA,star fruit,0,0,NA,NA,NA,0.05,NA,6
+fruit,fruit,strawberry,strawberry,16,0.8,9.25,NA,NA,0.4,0.04,4.9
+fruit,fruit,sultanas,sultanas,2,0.1,10.5,NA,NA,0,NA,NA
+fruit,fruit,tangerine,tangerine,3,0.15,6.666666667,NA,NA,0.09,NA,6
+fruit,fruit,tomato,tomato,10,0.5,14.1,NA,NA,0.23,0.03,4.8
+fruit,fruit,watermelon,watermelon,7,0.35,7.857142857,NA,NA,0.24,0.01,5.7
+fuel,type of fuel,biofuel,biofuel,2,0.1,2,1,0.05,0,NA,NA
+fuel,type of fuel,butane,butane,3,0.15,5.333333333,NA,NA,0,NA,NA
+fuel,type of fuel,coal,coal,2,0.1,4,NA,NA,0.2,0.01,3.4
+fuel,type of fuel,diesel,diesel,16,0.8,2,4,0.2,0.38,0.13,2.4
+fuel,type of fuel,electricity,electricity,2,0.1,4.5,NA,NA,0.11,NA,4.1
+fuel,type of fuel,food,food,3,0.15,3.333333333,1,0.05,0.12,NA,3.7
+fuel,type of fuel,NA,fossil,0,0,NA,NA,NA,0.07,0.01,2.8
+fuel,type of fuel,gas,gas,4,0.2,3.5,NA,NA,0,NA,NA
+fuel,type of fuel,gasoline,gasoline,3,0.15,1.333333333,2,0.1,0.79,0.34,1.6
+fuel,type of fuel,NA,hydrogen,0,0,NA,NA,NA,0.05,NA,3.2
+fuel,type of fuel,jet fuel,jet fuel,2,0.1,5.5,NA,NA,0,NA,NA
+fuel,type of fuel,kerosene,kerosene,4,0.2,4,NA,NA,0.11,0.01,3.2
+fuel,type of fuel,NA,leaded,0,0,NA,NA,NA,0.07,0.01,3.2
+fuel,type of fuel,NA,natural gas,0,0,NA,NA,NA,0.12,0.01,3.3
+fuel,type of fuel,oil,oil,3,0.15,2.666666667,NA,NA,0.33,0.05,2.9
+fuel,type of fuel,petrol,petrol,18,0.9,1.5,12,0.6,0,NA,NA
+fuel,type of fuel,NA,petroleum,0,0,NA,NA,NA,0.13,0.03,2.6
+fuel,type of fuel,NA,premium,0,0,NA,NA,NA,0.09,0.01,3.2
+fuel,type of fuel,NA,propane,0,0,NA,NA,NA,0.1,0.02,2.9
+fuel,type of fuel,NA,regular,0,0,NA,NA,NA,0.08,0.01,3.1
+fuel,type of fuel,rocket fuel,rocket fuel,2,0.1,4.5,NA,NA,0,NA,NA
+fuel,type of fuel,NA,solar,0,0,NA,NA,NA,0.14,NA,4
+fuel,type of fuel,NA,unleaded,0,0,NA,NA,NA,0.21,0.05,2.4
+fuel,type of fuel,NA,water,0,0,NA,NA,NA,0.1,NA,4.1
+fuel,type of fuel,wood,wood,3,0.15,4.333333333,NA,NA,0.07,NA,4
+furniture,article of furniture,armchair,armchair,3,0.15,5.333333333,NA,NA,0,NA,NA
+furniture,article of furniture,NA,armoire,0,0,NA,NA,NA,0.07,NA,5.6
+furniture,article of furniture,bed,bed,14,0.7,6.071428571,NA,NA,0.58,0.03,4.2
+furniture,article of furniture,bedside table,bedside table,4,0.2,7,NA,NA,0,NA,NA
+furniture,article of furniture,bookcase,bookcase,2,0.1,8,NA,NA,0,NA,NA
+furniture,article of furniture,bookshelf,bookshelf,2,0.1,7,NA,NA,0.06,NA,5.9
+furniture,article of furniture,cabinet,cabinet,4,0.2,5.5,NA,NA,0.06,NA,5.6
+furniture,article of furniture,chair,chair,20,1,1.7,9,0.45,0.9,0.41,2
+furniture,article of furniture,chest of drawers,chest of drawers,3,0.15,8.333333333,NA,NA,0,NA,NA
+furniture,article of furniture,coffee table,coffee table,5,0.25,11.4,NA,NA,0.19,NA,5.2
+furniture,article of furniture,NA,couch,0,0,NA,NA,NA,0.7,0.31,2.3
+furniture,article of furniture,cupboard,cupboard,3,0.15,8,NA,NA,0,NA,NA
+furniture,article of furniture,desk,desk,12,0.6,5.25,1,0.05,0.49,0.05,4
+furniture,article of furniture,dining table,dining table,2,0.1,3.5,NA,NA,0,NA,NA
+furniture,article of furniture,drawers,drawers,6,0.3,7,NA,NA,0,NA,NA
+furniture,article of furniture,NA,dresser,0,0,NA,NA,NA,0.28,0.01,5.2
+furniture,article of furniture,NA,end table,0,0,NA,NA,NA,0.1,NA,5.5
+furniture,article of furniture,NA,foot rest,0,0,NA,NA,NA,0.06,NA,5.4
+furniture,article of furniture,footstool,footstool,4,0.2,6.75,NA,NA,0,NA,NA
+furniture,article of furniture,fridge,fridge,2,0.1,8.5,NA,NA,0,NA,NA
+furniture,article of furniture,futon,futon,2,0.1,10,NA,NA,0.08,NA,4.7
+furniture,article of furniture,lamp,lamp,4,0.2,6,NA,NA,0.17,NA,5.2
+furniture,article of furniture,NA,loveseat,0,0,NA,NA,NA,0.26,NA,4.3
+furniture,article of furniture,NA,nightstand,0,0,NA,NA,NA,0.13,NA,5.9
+furniture,article of furniture,NA,ottoman,0,0,NA,NA,NA,0.12,NA,4.8
+furniture,article of furniture,NA,recliner,0,0,NA,NA,NA,0.12,NA,4.8
+furniture,article of furniture,shelves,shelves,4,0.2,9.75,NA,NA,0.05,NA,6.1
+furniture,article of furniture,sofa,sofa,17,0.85,3.117647059,5,0.25,0.32,0.08,2.9
+furniture,article of furniture,stool,stool,4,0.2,6.75,NA,NA,0.11,NA,5.1
+furniture,article of furniture,table,table,18,0.9,2.166666667,5,0.25,0.75,0.05,3.5
+furniture,article of furniture,tv,tv,2,0.1,3.5,NA,NA,0,NA,NA
+furniture,article of furniture,tv stand,tv stand,4,0.2,11,NA,NA,0,NA,NA
+furniture,article of furniture,wardrobe,wardrobe,13,0.65,6.769230769,NA,NA,0,NA,NA
+gardening tool,gardener's tool,brush,brush,3,0.15,5,NA,NA,0,NA,NA
+gardening tool,gardener's tool,bucket,bucket,2,0.1,4,NA,NA,0.05,NA,4.4
+gardening tool,gardener's tool,chainsaw,chainsaw,2,0.1,11.5,NA,NA,0,NA,NA
+gardening tool,gardener's tool,NA,clipper,0,0,NA,NA,NA,0.06,NA,3.5
+gardening tool,gardener's tool,NA,dirt,0,0,NA,NA,NA,0.07,NA,4.5
+gardening tool,gardener's tool,fork,fork,7,0.35,2.285714286,1,0.05,0,NA,NA
+gardening tool,gardener's tool,gardening gloves,gardening gloves,2,0.1,7,NA,NA,0,NA,NA
+gardening tool,gardener's tool,NA,glove,0,0,NA,NA,NA,0.27,0.01,4
+gardening tool,gardener's tool,hedge trimmer,hedge trimmer,5,0.25,6.2,NA,NA,0,NA,NA
+gardening tool,gardener's tool,hoe,hoe,4,0.2,3.75,NA,NA,0.69,0.43,1.6
+gardening tool,gardener's tool,hose,hose,2,0.1,4.5,NA,NA,0.27,0.02,3.8
+gardening tool,gardener's tool,lawnmower,lawnmower,9,0.45,5.333333333,NA,NA,0.08,NA,4.2
+gardening tool,gardener's tool,pesticides,pesticides,2,0.1,3,NA,NA,0,NA,NA
+gardening tool,gardener's tool,NA,pick,0,0,NA,NA,NA,0.1,0.01,3.2
+gardening tool,gardener's tool,NA,pitchfork,0,0,NA,NA,NA,0.05,0.01,3.3
+gardening tool,gardener's tool,NA,plow,0,0,NA,NA,NA,0.07,0.01,3.2
+gardening tool,gardener's tool,rake,rake,11,0.55,3.454545455,3,0.15,0.62,0.13,2.5
+gardening tool,gardener's tool,saw,saw,2,0.1,6.5,NA,NA,0,NA,NA
+gardening tool,gardener's tool,secateurs,secateurs,2,0.1,7.5,NA,NA,0,NA,NA
+gardening tool,gardener's tool,NA,seeds,0,0,NA,NA,NA,0.07,NA,4.6
+gardening tool,gardener's tool,shears,shears,6,0.3,5.833333333,NA,NA,0,NA,NA
+gardening tool,gardener's tool,shovel,shovel,13,0.65,2,7,0.35,0.86,0.25,2.2
+gardening tool,gardener's tool,spade,spade,13,0.65,1.538461538,7,0.35,0.16,0.06,2.3
+gardening tool,gardener's tool,strimmer,strimmer,4,0.2,8,NA,NA,0,NA,NA
+gardening tool,gardener's tool,trowel,trowel,3,0.15,2.333333333,NA,NA,0.07,0.01,2.9
+gardening tool,gardener's tool,NA,water,0,0,NA,NA,NA,0.05,NA,4.7
+gardening tool,gardener's tool,NA,watering can,0,0,NA,NA,NA,0.07,NA,4.2
+gardening tool,gardener's tool,NA,wheel barrow,0,0,NA,NA,NA,0.06,NA,4.4
+gemstone,precious stone,amber,amber,2,0.1,1,2,0.1,0,NA,NA
+gemstone,precious stone,amethyst,amethyst,5,0.25,4.8,NA,NA,0.18,0.02,3.9
+gemstone,precious stone,diamond,diamond,10,0.5,3.7,NA,NA,0.92,0.5,1.8
+gemstone,precious stone,emerald,emerald,7,0.35,2.428571429,2,0.1,0.51,0.06,3.1
+gemstone,precious stone,garnet,garnet,3,0.15,4.333333333,NA,NA,0.11,0.01,4.6
+gemstone,precious stone,NA,gem,0,0,NA,NA,NA,0.17,0.11,1.7
+gemstone,precious stone,NA,gold,0,0,NA,NA,NA,0.14,0.02,3.4
+gemstone,precious stone,NA,jade,0,0,NA,NA,NA,0.06,NA,4
+gemstone,precious stone,onyx,onyx,2,0.1,5.5,NA,NA,0,NA,NA
+gemstone,precious stone,opal,opal,6,0.3,3,2,0.1,0.18,0.01,4.1
+gemstone,precious stone,pearl,pearl,5,0.25,2.8,3,0.15,0.22,0.01,3.9
+gemstone,precious stone,quartz,quartz,2,0.1,2.5,1,0.05,0.06,NA,4.1
+gemstone,precious stone,ruby,ruby,13,0.65,2.461538462,6,0.3,0.78,0.15,2.5
+gemstone,precious stone,sapphire,sapphire,13,0.65,3.384615385,1,0.05,0.49,0.02,3.6
+gemstone,precious stone,NA,silver,0,0,NA,NA,NA,0.08,NA,4.5
+gemstone,precious stone,topaz,topaz,7,0.35,4.571428571,NA,NA,0.12,0.01,4.2
+gemstone,precious stone,NA,turquoise,0,0,NA,NA,NA,0.05,0.01,4.3
+herb,herb,basil,basil,10,0.5,2.9,4,0.2,0.31,0.13,2.1
+herb,herb,bay leaf,bay leaf,3,0.15,7,NA,NA,0,NA,NA
+herb,herb,NA,cilantro,0,0,NA,NA,NA,0.07,0.02,2.4
+herb,herb,cinnamon,cinnamon,2,0.1,5,NA,NA,0.07,0.02,3.1
+herb,herb,coriander,coriander,8,0.4,4,1,0.05,0,NA,NA
+herb,herb,dill,dill,3,0.15,3.333333333,1,0.05,0.06,0.01,2.9
+herb,herb,NA,echinacea,0,0,NA,NA,NA,0.05,0.03,2
+herb,herb,fennel,fennel,2,0.1,10.5,NA,NA,0,NA,NA
+herb,herb,garlic,garlic,2,0.1,3.5,1,0.05,0.18,0.07,2.5
+herb,herb,NA,ginseng,0,0,NA,NA,NA,0.06,0.04,1.9
+herb,herb,lavender,lavender,2,0.1,5.5,NA,NA,0,NA,NA
+herb,herb,NA,marijuana,0,0,NA,NA,NA,0.13,0.06,1.8
+herb,herb,mint,mint,8,0.4,4.125,1,0.05,0.1,0.02,2.7
+herb,herb,oregano,oregano,9,0.45,3.111111111,2,0.1,0.39,0.15,2.2
+herb,herb,NA,paprika,0,0,NA,NA,NA,0.06,0.01,3.1
+herb,herb,parsley,parsley,9,0.45,2.666666667,2,0.1,0.23,0.07,2.5
+herb,herb,pepper,pepper,3,0.15,3.666666667,NA,NA,0.11,0.01,3.6
+herb,herb,rosemary,rosemary,11,0.55,4.090909091,NA,NA,0.22,0.07,2.4
+herb,herb,sage,sage,5,0.25,5,1,0.05,0.09,0.02,2.9
+herb,herb,salt,salt,2,0.1,3,NA,NA,0.05,0.01,3.6
+herb,herb,thyme,thyme,11,0.55,3.818181818,2,0.1,0.27,0.07,2.5
+human dwelling,type of human dwelling,apartment,apartment,4,0.2,4.75,NA,NA,0.67,0.03,3
+human dwelling,type of human dwelling,attic,attic,2,0.1,5,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,NA,boat,0,0,NA,NA,NA,0.05,NA,4.7
+human dwelling,type of human dwelling,NA,box,0,0,NA,NA,NA,0.05,NA,5.2
+human dwelling,type of human dwelling,bungalow,bungalow,7,0.35,4.428571429,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,NA,cabin,0,0,NA,NA,NA,0.09,NA,4.8
+human dwelling,type of human dwelling,NA,car,0,0,NA,NA,NA,0.08,NA,4.7
+human dwelling,type of human dwelling,caravan,caravan,4,0.2,6.25,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,castle,castle,3,0.15,5,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,caves,cave,2,0.1,5.5,NA,NA,0.24,0.04,3.3
+human dwelling,type of human dwelling,NA,condo,0,0,NA,NA,NA,0.32,NA,4.4
+human dwelling,type of human dwelling,cottage,cottage,2,0.1,2,1,0.05,0,NA,NA
+human dwelling,type of human dwelling,NA,dorm,0,0,NA,NA,NA,0.15,NA,4.4
+human dwelling,type of human dwelling,flat,flat,4,0.2,2.5,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,hotel,hotel,2,0.1,7,NA,NA,0.09,NA,5.5
+human dwelling,type of human dwelling,house,house,11,0.55,1.090909091,10,0.5,0.96,0.7,1.3
+human dwelling,type of human dwelling,hut,hut,3,0.15,4.666666667,NA,NA,0.19,0.03,3.3
+human dwelling,type of human dwelling,igloo,igloo,3,0.15,3.333333333,NA,NA,0.07,0.01,3.5
+human dwelling,type of human dwelling,mansion,mansion,5,0.25,3.2,NA,NA,0.35,0.01,4.3
+human dwelling,type of human dwelling,mobile home,mobile home,2,0.1,4.5,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,NA,shack,0,0,NA,NA,NA,0.22,0.01,4
+human dwelling,type of human dwelling,teepee,teepee,2,0.1,5.5,NA,NA,0.11,NA,4.4
+human dwelling,type of human dwelling,tent,tent,4,0.2,3.25,1,0.05,0.19,NA,4.5
+human dwelling,type of human dwelling,town,town,2,0.1,4.5,NA,NA,0,NA,NA
+human dwelling,type of human dwelling,NA,townhouse,0,0,NA,NA,NA,0.15,NA,4.4
+human dwelling,type of human dwelling,NA,trailer,0,0,NA,NA,NA,0.13,NA,4.4
+human dwelling,type of human dwelling,village,village,2,0.1,5.5,NA,NA,0,NA,NA
+insect,insect,ant,ant,10,0.5,2.9,1,0.05,0.57,0.18,2.7
+insect,insect,bee,bee,10,0.5,6.5,1,0.05,0.41,0.11,3.1
+insect,insect,beetle,beetle,8,0.4,5.25,1,0.05,0.31,0.05,3.4
+insect,insect,NA,bug,0,0,NA,NA,NA,0.1,0.07,1.9
+insect,insect,bumblebee,bumblebee,3,0.15,6,NA,NA,0,NA,NA
+insect,insect,butterfly,butterfly,8,0.4,6,NA,NA,0.19,0.02,4.3
+insect,insect,caterpillar,caterpillar,3,0.15,6,NA,NA,0.11,0.01,4.1
+insect,insect,centipede,centipede,6,0.3,6.833333333,2,0.1,0.09,NA,4
+insect,insect,cockroach,cockroach,12,0.6,4.583333333,NA,NA,0.12,0.01,3.7
+insect,insect,cricket,cricket,5,0.25,4.6,1,0.05,0.09,0.01,3.8
+insect,insect,daddy-long-legs,daddy-long-legs,2,0.1,5.5,NA,NA,0,NA,NA
+insect,insect,dragonfly,dragonfly,3,0.15,6.666666667,NA,NA,0.06,NA,4.3
+insect,insect,dung beetle,dung beetle,2,0.1,6.5,NA,NA,0,NA,NA
+insect,insect,earwig,earwig,2,0.1,11.5,NA,NA,0,NA,NA
+insect,insect,NA,flea,0,0,NA,NA,NA,0.05,NA,4.4
+insect,insect,fly,fly,10,0.5,4.1,1,0.05,0.61,0.19,2.6
+insect,insect,NA,gnat,0,0,NA,NA,NA,0.14,NA,4.3
+insect,insect,grasshopper,grasshopper,8,0.4,4.375,1,0.05,0.2,0.04,3.4
+insect,insect,greenfly,greenfly,2,0.1,7.5,NA,NA,0,NA,NA
+insect,insect,NA,hornet,0,0,NA,NA,NA,0.05,NA,5
+insect,insect,housefly,housefly,2,0.1,4.5,NA,NA,0,NA,NA
+insect,insect,NA,lady bug,0,0,NA,NA,NA,0.27,0.06,3.1
+insect,insect,ladybird,ladybird,9,0.45,4.222222222,2,0.1,0,NA,NA
+insect,insect,millipede,millipede,4,0.2,7,NA,NA,0,NA,NA
+insect,insect,mosquito,mosquito,4,0.2,4.25,2,0.1,0.33,0.07,3.1
+insect,insect,moth,moth,5,0.25,7.2,NA,NA,0.15,NA,4.6
+insect,insect,NA,praying mantis,0,0,NA,NA,NA,0.08,0.01,3.8
+insect,insect,NA,roach,0,0,NA,NA,NA,0.16,0.01,3.6
+insect,insect,scorpions,scorpion,2,0.1,7,NA,NA,0,NA,NA
+insect,insect,spider,spider,14,0.7,3.285714286,5,0.25,0.43,0.11,2.9
+insect,insect,stick insect,stick insect,3,0.15,9.333333333,NA,NA,0,NA,NA
+insect,insect,wasp,wasp,9,0.45,6.888888889,NA,NA,0.17,NA,4.9
+insect,insect,woodlouse,woodlouse,4,0.2,6.25,1,0.05,0,NA,NA
+insect,insect,worm,worm,3,0.15,6.666666667,NA,NA,0.09,NA,4.8
+kitchen utensil,kitchen utensil,blender,blender,3,0.15,9.666666667,NA,NA,0.14,NA,5.3
+kitchen utensil,kitchen utensil,bottle opener,bottle opener,2,0.1,9.5,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,bowl,bowl,3,0.15,4.666666667,1,0.05,0.14,NA,5.7
+kitchen utensil,kitchen utensil,bread knife,bread knife,3,0.15,7,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,butter knife,butter knife,2,0.1,2.5,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,can opener,can opener,2,0.1,6.5,NA,NA,0.07,NA,5.3
+kitchen utensil,kitchen utensil,carving knife,carving knife,2,0.1,12,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,chopping board,chopping board,3,0.15,9.666666667,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,colander,colander,2,0.1,9,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,NA,cup,0,0,NA,NA,NA,0.06,NA,6.1
+kitchen utensil,kitchen utensil,NA,cutting board,0,0,NA,NA,NA,0.09,NA,5.5
+kitchen utensil,kitchen utensil,fork,fork,16,0.8,2.625,4,0.2,0.93,0.52,1.8
+kitchen utensil,kitchen utensil,frying pan,frying pan,4,0.2,4.25,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,kettle,kettle,2,0.1,7.5,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,knife,knife,16,0.8,1.75,9,0.45,0.95,0.18,2.4
+kitchen utensil,kitchen utensil,ladle,ladle,5,0.25,5,1,0.05,0.14,NA,4.6
+kitchen utensil,kitchen utensil,NA,measuring cup,0,0,NA,NA,NA,0.06,NA,5.6
+kitchen utensil,kitchen utensil,NA,mixer,0,0,NA,NA,NA,0.07,NA,5.5
+kitchen utensil,kitchen utensil,pan,pan,7,0.35,6.571428571,NA,NA,0.22,0.01,5.3
+kitchen utensil,kitchen utensil,plates,plate,3,0.15,5.333333333,NA,NA,0.13,NA,5.5
+kitchen utensil,kitchen utensil,pots,pot,6,0.3,5.833333333,NA,NA,0.2,0.01,5
+kitchen utensil,kitchen utensil,rolling pin,rolling pin,4,0.2,7.25,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,sieve,sieve,4,0.2,9,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,spatula,spatula,12,0.6,3.75,3,0.15,0.55,0.06,4
+kitchen utensil,kitchen utensil,spoon,spoon,15,0.75,3.266666667,1,0.05,0.93,0.2,2.5
+kitchen utensil,kitchen utensil,NA,stove,0,0,NA,NA,NA,0.05,NA,5.7
+kitchen utensil,kitchen utensil,NA,strainer,0,0,NA,NA,NA,0.07,NA,5.7
+kitchen utensil,kitchen utensil,tablespoon,tablespoon,3,0.15,4.666666667,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,teaspoon,teaspoon,6,0.3,4.666666667,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,tongs,tongs,6,0.3,5.333333333,NA,NA,0.08,NA,5
+kitchen utensil,kitchen utensil,weighing scales,weighing scales,2,0.1,8.5,NA,NA,0,NA,NA
+kitchen utensil,kitchen utensil,whisk,whisk,7,0.35,5.857142857,1,0.05,0.15,NA,5.1
+kitchen utensil,kitchen utensil,wooden spoon,wooden spoon,8,0.4,8,NA,NA,0,NA,NA
+metal,metal,aluminium,aluminium,13,0.65,4.461538462,2,0.1,0.43,0.08,3.3
+metal,metal,brass,brass,3,0.15,9,NA,NA,0.09,0.01,3.6
+metal,metal,bronze,bronze,5,0.25,4.6,NA,NA,0.14,0.01,4.3
+metal,metal,cobalt,cobalt,2,0.1,8.5,NA,NA,0,NA,NA
+metal,metal,copper,copper,10,0.5,2.8,3,0.15,0.53,0.11,2.9
+metal,metal,gold,gold,14,0.7,3.214285714,3,0.15,0.53,0.09,3.1
+metal,metal,iron,iron,16,0.8,2.125,7,0.35,0.57,0.23,2.4
+metal,metal,NA,lead,0,0,NA,NA,NA,0.1,0.01,3.6
+metal,metal,nickel,nickel,2,0.1,2,1,0.05,0.13,0.02,3.8
+metal,metal,platinum,platinum,5,0.25,5.6,NA,NA,0.17,0.01,4.6
+metal,metal,potassium,potassium,2,0.1,8.5,NA,NA,0,NA,NA
+metal,metal,silver,silver,15,0.75,3.533333333,1,0.05,0.55,0.06,3.5
+metal,metal,sodium,sodium,2,0.1,8.5,NA,NA,0,NA,NA
+metal,metal,steel,steel,7,0.35,4.428571429,2,0.1,0.62,0.21,2.6
+metal,metal,tin,tin,7,0.35,5.142857143,NA,NA,0.15,0.03,3.6
+metal,metal,titanium,titanium,8,0.4,7.25,NA,NA,0.17,0.02,4
+metal,metal,zinc,zinc,5,0.25,4.8,NA,NA,0.09,0.02,3.8
+military title,military title,NA,admiral,0,0,NA,NA,NA,0.09,0.01,3.8
+military title,military title,NA,cadet,0,0,NA,NA,NA,0.06,0.01,3.7
+military title,military title,captain,captain,6,0.3,3.333333333,NA,NA,0.43,0.15,2.5
+military title,military title,chief,chief,2,0.1,5,NA,NA,0.08,NA,3.7
+military title,military title,colonel,colonel,5,0.25,2.8,1,0.05,0.33,0.08,2.6
+military title,military title,commander,commander,6,0.3,2.5,1,0.05,0.16,0.03,3.3
+military title,military title,corporal,corporal,2,0.1,3.5,1,0.05,0.18,0.01,3.4
+military title,military title,general,general,7,0.35,3.142857143,2,0.1,0.55,0.21,2.4
+military title,military title,lieutenant,lieutenant,10,0.5,3.2,3,0.15,0.55,0.09,2.9
+military title,military title,major,major,3,0.15,4,NA,NA,0.2,0.02,3.5
+military title,military title,officer,officer,6,0.3,3.833333333,1,0.05,0.18,0.05,2.9
+military title,military title,private,private,5,0.25,4.8,1,0.05,0.4,0.03,3.4
+military title,military title,senior,senior,2,0.1,3,NA,NA,0,NA,NA
+military title,military title,sergeant,sergeant,15,0.75,2,5,0.25,0.6,0.24,2.3
+military title,military title,sergeant major,sergeant major,2,0.1,5.5,NA,NA,0,NA,NA
+military title,military title,soldier,soldier,4,0.2,2.5,2,0.1,0.08,0.01,3.7
+musical instrument,musical instrument,NA,banjo,0,0,NA,NA,NA,0.06,NA,5.5
+musical instrument,musical instrument,bass,bass,5,0.25,6.6,NA,NA,0.12,NA,5.6
+musical instrument,musical instrument,bass guitar,bass guitar,8,0.4,6.125,NA,NA,0.23,NA,5.6
+musical instrument,musical instrument,bassoon,bassoon,2,0.1,7.5,NA,NA,0,NA,NA
+musical instrument,musical instrument,bongos,bongos,2,0.1,15,NA,NA,0,NA,NA
+musical instrument,musical instrument,cello,cello,10,0.5,8,1,0.05,0.21,0.01,5.3
+musical instrument,musical instrument,clarinet,clarinet,12,0.6,5.75,1,0.05,0.46,0.07,4.4
+musical instrument,musical instrument,cornet,cornet,4,0.2,9.75,NA,NA,0,NA,NA
+musical instrument,musical instrument,NA,cymbal,0,0,NA,NA,NA,0.05,NA,6.1
+musical instrument,musical instrument,double bass,double bass,4,0.2,9,NA,NA,0,NA,NA
+musical instrument,musical instrument,drums,drum,17,0.85,6.235294118,1,0.05,0.75,0.04,4.6
+musical instrument,musical instrument,electric guitar,electric guitar,5,0.25,5.8,NA,NA,0,NA,NA
+musical instrument,musical instrument,flute,flute,15,0.75,6.266666667,2,0.1,0.71,0.17,3.7
+musical instrument,musical instrument,french horn,french horn,3,0.15,13.66666667,NA,NA,0.08,NA,6.7
+musical instrument,musical instrument,guitar,guitar,18,0.9,2.555555556,9,0.45,0.72,0.14,3.5
+musical instrument,musical instrument,harmonica,harmonica,5,0.25,13.2,NA,NA,0.06,NA,5.6
+musical instrument,musical instrument,harp,harp,6,0.3,11.16666667,NA,NA,0.1,NA,5.4
+musical instrument,musical instrument,NA,horn,0,0,NA,NA,NA,0.09,0.03,3.9
+musical instrument,musical instrument,keyboard,keyboard,9,0.45,7,NA,NA,0.09,NA,6.4
+musical instrument,musical instrument,maracas,maracas,2,0.1,13,NA,NA,0,NA,NA
+musical instrument,musical instrument,oboe,oboe,8,0.4,8.625,NA,NA,0.17,0.02,5.4
+musical instrument,musical instrument,organ,organ,3,0.15,6.333333333,NA,NA,0.05,NA,5.8
+musical instrument,musical instrument,percussion,percussion,2,0.1,9.5,NA,NA,0,NA,NA
+musical instrument,musical instrument,piano,piano,16,0.8,5.375,1,0.05,0.6,0.13,3.3
+musical instrument,musical instrument,NA,piccolo,0,0,NA,NA,NA,0.07,NA,6.8
+musical instrument,musical instrument,recorder,recorder,7,0.35,10.42857143,NA,NA,0,NA,NA
+musical instrument,musical instrument,saxophone,saxophone,10,0.5,6.2,NA,NA,0.46,0.05,4.5
+musical instrument,musical instrument,NA,tambourine,0,0,NA,NA,NA,0.05,NA,6.5
+musical instrument,musical instrument,triangle,triangle,9,0.45,11.66666667,NA,NA,0,NA,NA
+musical instrument,musical instrument,trombone,trombone,9,0.45,5.444444444,2,0.1,0.35,0.03,4.8
+musical instrument,musical instrument,trumpet,trumpet,15,0.75,6.4,2,0.1,0.55,0.14,3.7
+musical instrument,musical instrument,tuba,tuba,2,0.1,4.5,NA,NA,0.33,0.03,5.1
+musical instrument,musical instrument,viola,viola,5,0.25,12.8,NA,NA,0.12,0.01,5.4
+musical instrument,musical instrument,violin,violin,19,0.95,8.684210526,1,0.05,0.44,0.09,4.1
+musical instrument,musical instrument,voice,voice,2,0.1,7.5,NA,NA,0,NA,NA
+musical instrument,musical instrument,xylophone,xylophone,5,0.25,9.8,NA,NA,0,NA,NA
+natural landform,natural earth formation,beaches,beach,5,0.25,7.2,NA,NA,0.05,NA,5.5
+natural landform,natural earth formation,NA,canyon,0,0,NA,NA,NA,0.2,0.02,4.1
+natural landform,natural earth formation,cave,cave,3,0.15,7.666666667,NA,NA,0.08,0.01,4.2
+natural landform,natural earth formation,cliff,cliff,7,0.35,4.714285714,2,0.1,0.07,0.01,4
+natural landform,natural earth formation,desert,desert,3,0.15,5.666666667,1,0.05,0.06,NA,5.6
+natural landform,natural earth formation,NA,dirt,0,0,NA,NA,NA,0.05,0.01,3.9
+natural landform,natural earth formation,drumlin,drumlin,2,0.1,3,NA,NA,0,NA,NA
+natural landform,natural earth formation,glaciers,glacier,5,0.25,6.2,NA,NA,0.08,0.01,3.7
+natural landform,natural earth formation,NA,grand canyon,0,0,NA,NA,NA,0.08,0.02,3
+natural landform,natural earth formation,NA,grass,0,0,NA,NA,NA,0.05,NA,4.5
+natural landform,natural earth formation,hill,hill,12,0.6,3.833333333,3,0.15,0.26,0.02,3.8
+natural landform,natural earth formation,island,island,3,0.15,3.333333333,NA,NA,0.08,NA,4.5
+natural landform,natural earth formation,lake,lake,5,0.25,4,1,0.05,0.34,NA,3.9
+natural landform,natural earth formation,mountain,mountain,15,0.75,1.466666667,10,0.5,0.83,0.47,1.8
+natural landform,natural earth formation,oceans,ocean,2,0.1,3.5,NA,NA,0.35,0.01,4.1
+natural landform,natural earth formation,NA,plain,0,0,NA,NA,NA,0.09,NA,4.8
+natural landform,natural earth formation,NA,plateau,0,0,NA,NA,NA,0.15,NA,4.5
+natural landform,natural earth formation,river,river,7,0.35,4.714285714,NA,NA,0.39,0.01,3.7
+natural landform,natural earth formation,NA,rock,0,0,NA,NA,NA,0.23,0.12,2.4
+natural landform,natural earth formation,NA,stream,0,0,NA,NA,NA,0.08,NA,4.6
+natural landform,natural earth formation,NA,tree,0,0,NA,NA,NA,0.11,0.02,3.6
+natural landform,natural earth formation,valley,valley,6,0.3,5.833333333,NA,NA,0.3,0.01,4
+natural landform,natural earth formation,volcano,volcano,8,0.4,3.625,NA,NA,0.35,0.12,2.9
+natural landform,natural earth formation,NA,waterfall,0,0,NA,NA,NA,0.05,NA,4.7
+part of a building,part of a building,attic,attic,2,0.1,4.5,NA,NA,0.05,NA,5.1
+part of a building,part of a building,NA,basement,0,0,NA,NA,NA,0.25,0.08,3.3
+part of a building,part of a building,bathroom,bathroom,2,0.1,4,NA,NA,0.16,0.02,4.6
+part of a building,part of a building,beams,beam,2,0.1,9.5,NA,NA,0,NA,NA
+part of a building,part of a building,bricks,brick,7,0.35,5,3,0.15,0.11,0.01,4.9
+part of a building,part of a building,carpet,carpet,2,0.1,10.5,NA,NA,0.05,NA,6.8
+part of a building,part of a building,ceiling,ceiling,8,0.4,4.875,NA,NA,0.27,0.01,4.5
+part of a building,part of a building,corridor,corridor,3,0.15,4.333333333,NA,NA,0,NA,NA
+part of a building,part of a building,door,door,13,0.65,4.615384615,3,0.15,0.59,0.19,3
+part of a building,part of a building,elevators,elevator,3,0.15,9,NA,NA,0.35,0.02,4.1
+part of a building,part of a building,entrance,entrance,5,0.25,5,2,0.1,0.06,0.01,4.2
+part of a building,part of a building,exit,exit,3,0.15,4.666666667,NA,NA,0,NA,NA
+part of a building,part of a building,floor,floor,7,0.35,5.142857143,1,0.05,0.44,0.06,3.9
+part of a building,part of a building,foundations,foundation,3,0.15,5.333333333,NA,NA,0.08,0.02,3.8
+part of a building,part of a building,hall,hall,2,0.1,5,NA,NA,0,NA,NA
+part of a building,part of a building,NA,hallway,0,0,NA,NA,NA,0.14,0.01,4.1
+part of a building,part of a building,insulation,insulation,3,0.15,8,NA,NA,0,NA,NA
+part of a building,part of a building,NA,lobby,0,0,NA,NA,NA,0.12,0.02,3.3
+part of a building,part of a building,mortar,mortar,2,0.1,6.5,NA,NA,0,NA,NA
+part of a building,part of a building,office,office,1,0.05,1,1,0.05,0.15,0.01,4.4
+part of a building,part of a building,outer wall,outer wall,2,0.1,4,NA,NA,0,NA,NA
+part of a building,part of a building,plaster,plaster,2,0.1,16.5,NA,NA,0,NA,NA
+part of a building,part of a building,reception,reception,2,0.1,6.5,NA,NA,0,NA,NA
+part of a building,part of a building,roof,roof,12,0.6,4.166666667,3,0.15,0.4,0.11,3.6
+part of a building,part of a building,rooms,room,7,0.35,5.714285714,1,0.05,0.31,0.04,4.2
+part of a building,part of a building,stairs,stairs,6,0.3,6.166666667,NA,NA,0.39,0.04,4.1
+part of a building,part of a building,tiles,tiles,4,0.2,14.5,NA,NA,0,NA,NA
+part of a building,part of a building,timber,timber,2,0.1,17.5,NA,NA,0,NA,NA
+part of a building,part of a building,wall,wall,10,0.5,2.7,2,0.1,0.42,0.05,3.7
+part of a building,part of a building,window,window,13,0.65,4.153846154,1,0.05,0.6,0.13,3.4
+part of a building,part of a building,window frame,window frame,2,0.1,10.5,NA,NA,0,NA,NA
+part of the body,part of the human body,ankle,ankle,6,0.3,12.33333333,NA,NA,0.1,NA,8.5
+part of the body,part of the human body,arm,arm,16,0.8,3.0625,6,0.3,0.82,0.32,3.3
+part of the body,part of the human body,back,back,5,0.25,13.8,NA,NA,0.11,NA,8.7
+part of the body,part of the human body,blood,blood,2,0.1,13.5,NA,NA,0,NA,NA
+part of the body,part of the human body,bones,bone,3,0.15,10.33333333,NA,NA,0.06,NA,7.5
+part of the body,part of the human body,brain,brain,4,0.2,10.75,1,0.05,0.18,0.02,5.8
+part of the body,part of the human body,NA,breast,0,0,NA,NA,NA,0.05,0.01,6.9
+part of the body,part of the human body,NA,butt,0,0,NA,NA,NA,0.11,NA,9.1
+part of the body,part of the human body,calf,calf,4,0.2,9.5,NA,NA,0,NA,NA
+part of the body,part of the human body,chest,chest,5,0.25,9.2,NA,NA,0.16,NA,7.3
+part of the body,part of the human body,ears,ear,16,0.8,11.25,NA,NA,0.49,0.03,7.1
+part of the body,part of the human body,elbows,elbow,9,0.45,10.11111111,NA,NA,0.17,NA,8.6
+part of the body,part of the human body,eyes,eye,14,0.7,10.07142857,NA,NA,0.59,0.04,6.3
+part of the body,part of the human body,face,face,3,0.15,8,NA,NA,0.1,NA,6
+part of the body,part of the human body,fingers,finger,12,0.6,6.25,3,0.15,0.67,0.02,6.5
+part of the body,part of the human body,feet,foot,15,0.75,10.13333333,NA,NA,0.71,0.05,5.7
+part of the body,part of the human body,genitals,genitals,2,0.1,14,NA,NA,0,NA,NA
+part of the body,part of the human body,hair,hair,7,0.35,12.28571429,NA,NA,0.18,NA,8.6
+part of the body,part of the human body,hands,hand,16,0.8,4.125,5,0.25,0.54,0.1,5.1
+part of the body,part of the human body,head,head,16,0.8,5.875,3,0.15,0.61,0.13,4.4
+part of the body,part of the human body,heart,heart,6,0.3,15.33333333,NA,NA,0.27,0.04,5.9
+part of the body,part of the human body,hip,hip,7,0.35,11.85714286,NA,NA,0.05,NA,8.8
+part of the body,part of the human body,intestines,intestines,2,0.1,16.5,NA,NA,0,NA,NA
+part of the body,part of the human body,kidney,kidney,2,0.1,22.5,NA,NA,0,NA,NA
+part of the body,part of the human body,knees,knee,12,0.6,11.5,NA,NA,0.26,NA,8.4
+part of the body,part of the human body,legs,leg,19,0.95,5.631578947,1,0.05,0.87,0.12,3.8
+part of the body,part of the human body,NA,lip,0,0,NA,NA,NA,0.11,NA,8.7
+part of the body,part of the human body,liver,liver,2,0.1,22,NA,NA,0.1,NA,8.5
+part of the body,part of the human body,lungs,lung,6,0.3,15.33333333,NA,NA,0.1,NA,6.7
+part of the body,part of the human body,mouth,mouth,15,0.75,10.73333333,NA,NA,0.38,NA,7.4
+part of the body,part of the human body,NA,muscle,0,0,NA,NA,NA,0.05,NA,8.1
+part of the body,part of the human body,NA,nail,0,0,NA,NA,NA,0.05,NA,10.2
+part of the body,part of the human body,neck,neck,8,0.4,10.75,NA,NA,0.22,0.01,7.1
+part of the body,part of the human body,nose,nose,15,0.75,10.6,1,0.05,0.53,0.04,6.3
+part of the body,part of the human body,organs,organs,2,0.1,14.5,NA,NA,0,NA,NA
+part of the body,part of the human body,pelvis,pelvis,2,0.1,14.5,NA,NA,0,NA,NA
+part of the body,part of the human body,NA,penis,0,0,NA,NA,NA,0.06,0.01,5.1
+part of the body,part of the human body,ribs,ribs,2,0.1,13.5,NA,NA,0,NA,NA
+part of the body,part of the human body,shin,shin,2,0.1,15,NA,NA,0,NA,NA
+part of the body,part of the human body,shoulders,shoulder,13,0.65,8.230769231,NA,NA,0.17,NA,7.2
+part of the body,part of the human body,skeleton,skeleton,2,0.1,18.5,NA,NA,0,NA,NA
+part of the body,part of the human body,skin,skin,3,0.15,19.33333333,NA,NA,0,NA,NA
+part of the body,part of the human body,spine,spine,3,0.15,20.66666667,NA,NA,0,NA,NA
+part of the body,part of the human body,stomach,stomach,6,0.3,11.16666667,NA,NA,0.35,NA,7.8
+part of the body,part of the human body,thighs,thigh,7,0.35,10.28571429,NA,NA,0.11,NA,9.1
+part of the body,part of the human body,toes,toe,13,0.65,8.538461538,NA,NA,0.61,0.01,7.5
+part of the body,part of the human body,tongue,tongue,3,0.15,10,NA,NA,0.1,0.01,7.6
+part of the body,part of the human body,teeth,tooth,4,0.2,13.25,NA,NA,0.07,NA,9
+part of the body,part of the human body,torso,torso,9,0.45,7.555555556,NA,NA,0.07,NA,7
+part of the body,part of the human body,waist,waist,2,0.1,11,NA,NA,0,NA,NA
+part of the body,part of the human body,NA,wrist,0,0,NA,NA,NA,0.07,NA,9.4
+profession,occupation or profession,NA,accountant,0,0,NA,NA,NA,0.13,0.01,4.5
+profession,occupation or profession,actor,actor,2,0.1,10,NA,NA,0,NA,NA
+profession,occupation or profession,actress,actress,2,0.1,9.5,NA,NA,0,NA,NA
+profession,occupation or profession,NA,athlete,0,0,NA,NA,NA,0.05,NA,4.5
+profession,occupation or profession,babysitter,babysitter,2,0.1,11,NA,NA,0,NA,NA
+profession,occupation or profession,baker,baker,2,0.1,9.5,NA,NA,0,NA,NA
+profession,occupation or profession,NA,banker,0,0,NA,NA,NA,0.05,NA,4.5
+profession,occupation or profession,bartender,bartender,4,0.2,10.75,NA,NA,0,NA,NA
+profession,occupation or profession,builder,builder,4,0.2,12.5,NA,NA,0,NA,NA
+profession,occupation or profession,bus driver,bus driver,3,0.15,13.66666667,NA,NA,0,NA,NA
+profession,occupation or profession,businessman,businessman,2,0.1,6,NA,NA,0.05,0.01,3.8
+profession,occupation or profession,carpenter,carpenter,2,0.1,7,NA,NA,0.05,0.01,4.2
+profession,occupation or profession,cashier,cashier,2,0.1,14.5,NA,NA,0,NA,NA
+profession,occupation or profession,ceo,ceo,2,0.1,13,NA,NA,0,NA,NA
+profession,occupation or profession,chef,chef,6,0.3,11.66666667,NA,NA,0,NA,NA
+profession,occupation or profession,cleaner,cleaner,2,0.1,15,NA,NA,0,NA,NA
+profession,occupation or profession,NA,cook,0,0,NA,NA,NA,0.07,NA,4.5
+profession,occupation or profession,dancer,dancer,2,0.1,8.5,NA,NA,0,NA,NA
+profession,occupation or profession,dentist,dentist,3,0.15,9,NA,NA,0.12,0.01,3.7
+profession,occupation or profession,doctor,doctor,16,0.8,2.3125,7,0.35,0.72,0.33,2.1
+profession,occupation or profession,driver,driver,2,0.1,8,NA,NA,0,NA,NA
+profession,occupation or profession,engineer,engineer,2,0.1,7.5,NA,NA,0.1,0.02,4
+profession,occupation or profession,firefighter,firefighter,7,0.35,8.142857143,NA,NA,0,NA,NA
+profession,occupation or profession,NA,fireman,0,0,NA,NA,NA,0.14,NA,4.5
+profession,occupation or profession,hairdresser,hairdresser,2,0.1,7,NA,NA,0,NA,NA
+profession,occupation or profession,NA,janitor,0,0,NA,NA,NA,0.05,NA,5.5
+profession,occupation or profession,lawyer,lawyer,9,0.45,3.222222222,2,0.1,0.54,0.1,2.8
+profession,occupation or profession,lecturer,lecturer,9,0.45,8.111111111,NA,NA,0,NA,NA
+profession,occupation or profession,librarian,librarian,2,0.1,9,NA,NA,0,NA,NA
+profession,occupation or profession,manager,manager,6,0.3,8.5,NA,NA,0.09,NA,5
+profession,occupation or profession,nurse,nurse,13,0.65,5.076923077,NA,NA,0.25,0.04,3.2
+profession,occupation or profession,paramedic,paramedic,2,0.1,7,NA,NA,0,NA,NA
+profession,occupation or profession,NA,physical therapist,0,0,NA,NA,NA,0.05,0.01,3.6
+profession,occupation or profession,physio,physio,2,0.1,5.5,NA,NA,0,NA,NA
+profession,occupation or profession,plumber,plumber,2,0.1,15,NA,NA,0,NA,NA
+profession,occupation or profession,NA,police officer,0,0,NA,NA,NA,0.05,NA,4.5
+profession,occupation or profession,policeman,policeman,7,0.35,7.714285714,NA,NA,0.06,NA,4.8
+profession,occupation or profession,politician,politician,2,0.1,4,NA,NA,0,NA,NA
+profession,occupation or profession,professor,professor,4,0.2,6.75,NA,NA,0.14,0.01,4.2
+profession,occupation or profession,psychologist,psychologist,6,0.3,6.333333333,NA,NA,0.13,0.02,3.9
+profession,occupation or profession,receptionist,receptionist,3,0.15,14,NA,NA,0,NA,NA
+profession,occupation or profession,scientist,scientist,2,0.1,5,NA,NA,0.05,NA,4.6
+profession,occupation or profession,secretary,secretary,3,0.15,12.66666667,NA,NA,0.1,0.01,4.2
+profession,occupation or profession,shop assistant,shop assistant,4,0.2,10,NA,NA,0,NA,NA
+profession,occupation or profession,singer,singer,2,0.1,7.5,NA,NA,0,NA,NA
+profession,occupation or profession,soldier,soldier,2,0.1,3.5,NA,NA,0,NA,NA
+profession,occupation or profession,solicitor,solicitor,2,0.1,4.5,NA,NA,0,NA,NA
+profession,occupation or profession,NA,student,0,0,NA,NA,NA,0.05,0.02,3.5
+profession,occupation or profession,teacher,teacher,16,0.8,2.1875,6,0.3,0.66,0.22,2.9
+profession,occupation or profession,technician,technician,2,0.1,10,NA,NA,0,NA,NA
+profession,occupation or profession,waitress,waitress,7,0.35,11,NA,NA,0,NA,NA
+profession,occupation or profession,writer,writer,2,0.1,5.5,NA,NA,0,NA,NA
+reading material,type of reading material,article,article,11,0.55,3.363636364,NA,NA,0.17,NA,4.2
+reading material,type of reading material,blog,blog,4,0.2,7.25,NA,NA,0,NA,NA
+reading material,type of reading material,book,book,19,0.95,1.105263158,18,0.9,0.92,0.77,1.3
+reading material,type of reading material,comic,comic,2,0.1,4.5,NA,NA,0.06,NA,4.6
+reading material,type of reading material,diary,diary,3,0.15,8,NA,NA,0,NA,NA
+reading material,type of reading material,email,email,2,0.1,10.5,NA,NA,0,NA,NA
+reading material,type of reading material,NA,encyclopedia,0,0,NA,NA,NA,0.06,NA,4.4
+reading material,type of reading material,NA,essay,0,0,NA,NA,NA,0.06,NA,4.5
+reading material,type of reading material,flyer,flyer,2,0.1,7,NA,NA,0.06,NA,4.7
+reading material,type of reading material,instructions,instructions,1,0.05,5,NA,NA,0,NA,NA
+reading material,type of reading material,NA,internet,0,0,NA,NA,NA,0.09,NA,4.5
+reading material,type of reading material,internet article,internet article,2,0.1,5.5,NA,NA,0,NA,NA
+reading material,type of reading material,journal,journal,10,0.5,3.7,1,0.05,0.21,NA,4.1
+reading material,type of reading material,journal article,journal article,4,0.2,5.25,NA,NA,0,NA,NA
+reading material,type of reading material,leaflets,leaflets,3,0.15,6.333333333,NA,NA,0,NA,NA
+reading material,type of reading material,letter,letter,2,0.1,7.5,NA,NA,0.06,NA,4.7
+reading material,type of reading material,magazine,magazine,14,0.7,3.714285714,NA,NA,0.93,0.11,2.3
+reading material,type of reading material,newspaper,newspaper,14,0.7,3.857142857,NA,NA,0.71,0.04,3.2
+reading material,type of reading material,novel,novel,4,0.2,6.25,NA,NA,0.26,0.04,3.5
+reading material,type of reading material,pamphlet,pamphlet,5,0.25,6.6,NA,NA,0.13,NA,4.2
+reading material,type of reading material,NA,paper,0,0,NA,NA,NA,0.08,NA,4.2
+reading material,type of reading material,NA,periodical,0,0,NA,NA,NA,0.06,NA,4.1
+reading material,type of reading material,poetry,poetry,2,0.1,5.5,NA,NA,0,NA,NA
+reading material,type of reading material,poster,poster,3,0.15,8,NA,NA,0,NA,NA
+reading material,type of reading material,script,script,3,0.15,4.666666667,NA,NA,0,NA,NA
+reading material,type of reading material,NA,short story,0,0,NA,NA,NA,0.05,NA,4.5
+reading material,type of reading material,story,story,2,0.1,5,1,0.05,0,NA,NA
+reading material,type of reading material,textbook,textbook,4,0.2,5.5,NA,NA,0.17,0.01,4.2
+reading material,type of reading material,transcript,transcript,2,0.1,3,NA,NA,0,NA,NA
+reading material,type of reading material,website,website,5,0.25,5.2,NA,NA,0,NA,NA
+religious building,building for religious services,cathedral,cathedral,7,0.35,3.142857143,NA,NA,0.2,NA,3.2
+religious building,building for religious services,chapel,chapel,5,0.25,2.8,1,0.05,0.18,0.02,3.1
+religious building,building for religious services,church,church,19,0.95,1.421052632,13,0.65,1,0.79,1.3
+religious building,building for religious services,gurdwara,gurdwara,2,0.1,4.5,NA,NA,0,NA,NA
+religious building,building for religious services,NA,house,0,0,NA,NA,NA,0.05,NA,4
+religious building,building for religious services,monastery,monastery,2,0.1,4,NA,NA,0.07,NA,3.3
+religious building,building for religious services,mosque,mosque,17,0.85,2.294117647,4,0.2,0.41,0.02,2.9
+religious building,building for religious services,prayer room,prayer room,2,0.1,5.5,NA,NA,0,NA,NA
+religious building,building for religious services,NA,sanctuary,0,0,NA,NA,NA,0.05,NA,3.2
+religious building,building for religious services,synagogue,synagogue,10,0.5,3,NA,NA,0.54,0.04,2.6
+religious building,building for religious services,temple,temple,12,0.6,3.75,NA,NA,0.67,0.11,2.5
+religious building,building for religious services,vatican,vatican,3,0.15,5.666666667,NA,NA,0,NA,NA
+science,science,NA,anatomy,0,0,NA,NA,NA,0.12,0.01,4.2
+science,science,NA,anthropology,0,0,NA,NA,NA,0.06,0.01,4.1
+science,science,astrology,astrology,2,0.1,5,NA,NA,0,NA,NA
+science,science,astronomy,astronomy,2,0.1,6,NA,NA,0.21,0.01,3.8
+science,science,astrophysics,astrophysics,4,0.2,7.25,NA,NA,0,NA,NA
+science,science,biochemistry,biochemistry,4,0.2,5.5,NA,NA,0.06,NA,4.5
+science,science,biology,biology,17,0.85,2.058823529,6,0.3,0.9,0.43,1.9
+science,science,biomedical science,biomedical science,2,0.1,7,NA,NA,0,NA,NA
+science,science,chemistry,chemistry,17,0.85,2.411764706,3,0.15,0.8,0.17,2.6
+science,science,computer science,computer science,2,0.1,9.5,NA,NA,0,NA,NA
+science,science,NA,earth,0,0,NA,NA,NA,0.14,0.02,3.6
+science,science,engineering,engineering,4,0.2,3.75,1,0.05,0,NA,NA
+science,science,geology,geology,2,0.1,4.5,NA,NA,0.17,0.02,3.6
+science,science,NA,kinesiology,0,0,NA,NA,NA,0.09,0.01,3.9
+science,science,maths,maths,3,0.15,3,NA,NA,0,NA,NA
+science,science,medicine,medicine,3,0.15,6.666666667,NA,NA,0,NA,NA
+science,science,neuroscience,neuroscience,2,0.1,5.5,NA,NA,0,NA,NA
+science,science,NA,physical,0,0,NA,NA,NA,0.06,0.01,3.5
+science,science,physics,physics,18,0.9,2.777777778,5,0.25,0.58,0.06,3.3
+science,science,NA,physiology,0,0,NA,NA,NA,0.08,NA,4.3
+science,science,political science,political science,2,0.1,3.5,NA,NA,0,NA,NA
+science,science,psychology,psychology,13,0.65,3.615384615,3,0.15,0.53,0.13,2.8
+science,science,sociology,sociology,2,0.1,5,NA,NA,0.11,NA,4
+snake,snake,adder,adder,2,0.1,4.5,NA,NA,0,NA,NA
+snake,snake,anaconda,anaconda,3,0.15,2.333333333,1,0.05,0.21,0.02,3.8
+snake,snake,NA,black snake,0,0,NA,NA,NA,0.14,0.01,3.5
+snake,snake,boa constrictor,boa constrictor,6,0.3,4,1,0.05,0.36,0.05,2.9
+snake,snake,cobra,cobra,11,0.55,2.272727273,5,0.25,0.5,0.14,2.5
+snake,snake,NA,copperhead,0,0,NA,NA,NA,0.17,0.04,3
+snake,snake,NA,coral snake,0,0,NA,NA,NA,0.06,0.01,4.1
+snake,snake,corn snake,corn snake,3,0.15,3,NA,NA,0.05,0.01,3.8
+snake,snake,NA,cottonmouth,0,0,NA,NA,NA,0.05,0.01,3.6
+snake,snake,NA,diamondback,0,0,NA,NA,NA,0.08,NA,3.6
+snake,snake,NA,gardener snake,0,0,NA,NA,NA,0.54,0.04,3.1
+snake,snake,grass snake,grass snake,5,0.25,4.2,NA,NA,0,NA,NA
+snake,snake,NA,green snake,0,0,NA,NA,NA,0.06,NA,4.2
+snake,snake,NA,king snake,0,0,NA,NA,NA,0.08,0.01,3.7
+snake,snake,NA,poisonous,0,0,NA,NA,NA,0.06,0.01,3.4
+snake,snake,python,python,15,0.75,1.666666667,8,0.4,0.42,0.07,3.1
+snake,snake,rattlesnake,rattlesnake,10,0.5,2.4,3,0.15,0.75,0.26,1.8
+snake,snake,sand snake,sand snake,2,0.1,5,NA,NA,0,NA,NA
+snake,snake,sea snake,sea snake,2,0.1,5,NA,NA,0,NA,NA
+snake,snake,viper,viper,3,0.15,4,NA,NA,0.13,0.03,3
+snake,snake,water snake,water snake,3,0.15,3.333333333,NA,NA,0.09,NA,4.2
+sport,sport,american football,american football,4,0.2,5.5,NA,NA,0,NA,NA
+sport,sport,athletics,athletics,7,0.35,11.14285714,NA,NA,0,NA,NA
+sport,sport,badminton,badminton,9,0.45,7.555555556,NA,NA,0.05,NA,7.1
+sport,sport,baseball,baseball,5,0.25,6.2,NA,NA,0.73,0.12,3.4
+sport,sport,basketball,basketball,16,0.8,5.9375,NA,NA,0.75,0.15,3.1
+sport,sport,NA,bowling,0,0,NA,NA,NA,0.06,NA,7.1
+sport,sport,cheerleading,cheerleading,2,0.1,4.5,NA,NA,0.09,NA,5.8
+sport,sport,cricket,cricket,8,0.4,6.875,NA,NA,0.05,NA,6.1
+sport,sport,croquet,croquet,2,0.1,7.5,NA,NA,0,NA,NA
+sport,sport,NA,cross-country,0,0,NA,NA,NA,0.06,NA,6.1
+sport,sport,curling,curling,2,0.1,10,NA,NA,0,NA,NA
+sport,sport,cycling,cycling,2,0.1,13.5,NA,NA,0,NA,NA
+sport,sport,dance,dance,4,0.2,9,NA,NA,0,NA,NA
+sport,sport,darts,darts,4,0.2,10.75,NA,NA,0,NA,NA
+sport,sport,diving,diving,5,0.25,13.6,NA,NA,0,NA,NA
+sport,sport,dodgeball,dodgeball,3,0.15,9.333333333,NA,NA,0,NA,NA
+sport,sport,fencing,fencing,3,0.15,10.33333333,NA,NA,0,NA,NA
+sport,sport,NA,field hockey,0,0,NA,NA,NA,0.12,0.01,5.8
+sport,sport,football,football,18,0.9,2.055555556,9,0.45,0.87,0.26,2.7
+sport,sport,futsal,futsal,2,0.1,11,NA,NA,0,NA,NA
+sport,sport,golf,golf,6,0.3,6.166666667,NA,NA,0.29,0.03,5.4
+sport,sport,gymnastics,gymnastics,9,0.45,9.222222222,1,0.05,0.08,0.01,5.6
+sport,sport,handball,handball,4,0.2,7.5,NA,NA,0,NA,NA
+sport,sport,hiking,hiking,2,0.1,7.5,NA,NA,0,NA,NA
+sport,sport,hockey,hockey,9,0.45,6.555555556,NA,NA,0.45,0.06,4.3
+sport,sport,horse riding,horse riding,3,0.15,6,NA,NA,0,NA,NA
+sport,sport,ice hockey,ice hockey,3,0.15,6.666666667,NA,NA,0,NA,NA
+sport,sport,ice skating,ice skating,2,0.1,6.5,NA,NA,0,NA,NA
+sport,sport,javelin,javelin,2,0.1,9,NA,NA,0,NA,NA
+sport,sport,judo,judo,3,0.15,14.33333333,NA,NA,0,NA,NA
+sport,sport,karate,karate,4,0.2,14.5,NA,NA,0,NA,NA
+sport,sport,lacrosse,lacrosse,6,0.3,11.33333333,NA,NA,0.28,0.01,5.3
+sport,sport,netball,netball,11,0.55,5.272727273,1,0.05,0,NA,NA
+sport,sport,polo,polo,2,0.1,15.5,NA,NA,0.07,NA,6.8
+sport,sport,pool,pool,4,0.2,11,NA,NA,0,NA,NA
+sport,sport,NA,racquetball,0,0,NA,NA,NA,0.07,NA,5.9
+sport,sport,rounders,rounders,3,0.15,12,NA,NA,0,NA,NA
+sport,sport,rugby,rugby,15,0.75,4.6,4,0.2,0.19,NA,6
+sport,sport,rugby league,rugby league,2,0.1,4.5,1,0.05,0,NA,NA
+sport,sport,running,running,8,0.4,9.625,NA,NA,0.09,NA,6.1
+sport,sport,sailing,sailing,2,0.1,15.5,NA,NA,0,NA,NA
+sport,sport,skiing,skiing,3,0.15,9.333333333,NA,NA,0.11,NA,6.1
+sport,sport,snooker,snooker,4,0.2,12,NA,NA,0,NA,NA
+sport,sport,snowboarding,snowboarding,2,0.1,13,NA,NA,0,NA,NA
+sport,sport,NA,soccer,0,0,NA,NA,NA,0.75,0.2,3.2
+sport,sport,NA,softball,0,0,NA,NA,NA,0.15,0.01,5.3
+sport,sport,sprinting,sprinting,2,0.1,10.5,NA,NA,0,NA,NA
+sport,sport,squash,squash,4,0.2,15.25,NA,NA,0,NA,NA
+sport,sport,swimming,swimming,15,0.75,7.266666667,2,0.1,0.34,0.01,5.8
+sport,sport,tennis,tennis,11,0.55,7.454545455,1,0.05,0.54,0.04,4.9
+sport,sport,NA,track,0,0,NA,NA,NA,0.21,NA,6.5
+sport,sport,volleyball,volleyball,6,0.3,7.833333333,1,0.05,0.29,0.03,5.1
+sport,sport,water polo,water polo,5,0.25,8.4,NA,NA,0.05,NA,6.2
+sport,sport,NA,wrestling,0,0,NA,NA,NA,0.07,NA,6
+tree,tree,apple tree,apple tree,9,0.45,4.333333333,1,0.05,0.31,0.03,4.3
+tree,tree,ash,ash,4,0.2,3.75,1,0.05,0,NA,NA
+tree,tree,NA,aspen,0,0,NA,NA,NA,0.2,0.02,3.4
+tree,tree,birch,birch,4,0.2,3.25,NA,NA,0.13,0.03,3.4
+tree,tree,NA,blue spruce,0,0,NA,NA,NA,0.05,0.01,3.8
+tree,tree,cedar,cedar,2,0.1,2.5,NA,NA,0.09,NA,4.3
+tree,tree,cherry,cherry,2,0.1,9.5,NA,NA,0.13,NA,4.8
+tree,tree,chestnut,chestnut,3,0.15,2.666666667,NA,NA,0,NA,NA
+tree,tree,christmas tree,christmas tree,2,0.1,5,NA,NA,0.06,NA,4
+tree,tree,conifer,conifer,3,0.15,4.666666667,NA,NA,0,NA,NA
+tree,tree,NA,dogwood,0,0,NA,NA,NA,0.18,0.05,3.4
+tree,tree,elm,elm,3,0.15,5.666666667,NA,NA,0.1,0.03,3.4
+tree,tree,evergreen,evergreen,2,0.1,2,1,0.05,0.15,0.02,4
+tree,tree,fir,fir,3,0.15,3.333333333,NA,NA,0.1,0.01,4
+tree,tree,NA,green,0,0,NA,NA,NA,0.05,0.01,3.4
+tree,tree,horse chestnut,horse chestnut,2,0.1,5.5,NA,NA,0,NA,NA
+tree,tree,NA,leaf,0,0,NA,NA,NA,0.08,0.03,2.3
+tree,tree,maple,maple,3,0.15,2,2,0.1,0.45,0.1,3
+tree,tree,oak,oak,17,0.85,2.176470588,7,0.35,0.68,0.31,2.2
+tree,tree,NA,orange,0,0,NA,NA,NA,0.12,NA,5.5
+tree,tree,palm tree,palm tree,2,0.1,4,NA,NA,0.1,0.01,4.1
+tree,tree,NA,peach,0,0,NA,NA,NA,0.06,NA,4.9
+tree,tree,pear,pear,4,0.2,6.5,1,0.05,0.09,NA,5.5
+tree,tree,pine,pine,9,0.45,3.111111111,2,0.1,0.63,0.1,3
+tree,tree,NA,redwood,0,0,NA,NA,NA,0.2,0.02,3.7
+tree,tree,silver birch,silver birch,3,0.15,6,NA,NA,0,NA,NA
+tree,tree,spruce,spruce,2,0.1,12,NA,NA,0.16,0.05,2.9
+tree,tree,sycamore,sycamore,5,0.25,4,1,0.05,0.05,0.01,3.1
+tree,tree,NA,weeping willow,0,0,NA,NA,NA,0.13,0.02,3.9
+tree,tree,willow,willow,7,0.35,2.428571429,3,0.15,0.07,0.01,3.5
+type of word,part of speech,adjective,adjective,17,0.85,2.764705882,2,0.1,0.56,0.02,3.4
+type of word,part of speech,adverb,adverb,10,0.5,3.6,NA,NA,0.41,0.01,4.2
+type of word,part of speech,NA,conjunction,0,0,NA,NA,NA,0.1,NA,5.2
+type of word,part of speech,connecting word,connecting word,3,0.15,5,NA,NA,0,NA,NA
+type of word,part of speech,noun,noun,17,0.85,1.647058824,13,0.65,0.7,0.36,1.8
+type of word,part of speech,NA,participle,0,0,NA,NA,NA,0.06,NA,4.3
+type of word,part of speech,NA,preposition,0,0,NA,NA,NA,0.11,0.01,4.4
+type of word,part of speech,pronoun,pronoun,6,0.3,3.833333333,NA,NA,0.36,NA,4
+type of word,part of speech,NA,sentence,0,0,NA,NA,NA,0.08,0.02,3.3
+type of word,part of speech,NA,subject,0,0,NA,NA,NA,0.1,0.01,4.2
+type of word,part of speech,verb,verb,14,0.7,2.928571429,NA,NA,0.7,0.24,2.1
+type of word,part of speech,NA,vowel,0,0,NA,NA,NA,0.05,0.03,2.2
+type of word,part of speech,NA,word,0,0,NA,NA,NA,0.09,0.04,2.2
+unit of length,unit of distance,centimetre,centimetre,19,0.95,2.473684211,4,0.2,0.73,0.04,4.3
+unit of length,unit of distance,NA,decimetre,0,0,NA,NA,NA,0.08,NA,6.4
+unit of length,unit of distance,foot,foot,18,0.9,4.944444444,NA,NA,0.79,0.13,3.5
+unit of length,unit of distance,inches,inch,17,0.85,5.117647059,NA,NA,0.82,0.1,3.5
+unit of length,unit of distance,kilometre,kilometre,14,0.7,4.857142857,1,0.05,0.74,0.04,4.3
+unit of length,unit of distance,light year,light year,3,0.15,8,NA,NA,0.05,NA,6.3
+unit of length,unit of distance,metre,metre,19,0.95,2.526315789,7,0.35,0.85,0.35,2.6
+unit of length,unit of distance,micrometre,micrometre,2,0.1,9,NA,NA,0,NA,NA
+unit of length,unit of distance,mile,mile,15,0.75,5.066666667,2,0.1,0.89,0.29,3.1
+unit of length,unit of distance,millimetre,millimetre,17,0.85,2.470588235,6,0.3,0.45,0.01,5.3
+unit of length,unit of distance,nanometre,nanometre,4,0.2,6.5,NA,NA,0,NA,NA
+unit of length,unit of distance,parsec,parsec,2,0.1,5.5,NA,NA,0,NA,NA
+unit of length,unit of distance,yard,yard,10,0.5,6.4,NA,NA,0.65,0.02,4.4
+unit of time,unit of time,century,century,11,0.55,8.727272727,NA,NA,0.46,NA,8
+unit of time,unit of time,days,day,16,0.8,4.75,NA,NA,0.8,NA,4.4
+unit of time,unit of time,decades,decade,7,0.35,8.285714286,NA,NA,0.51,NA,7.5
+unit of time,unit of time,NA,eon,0,0,NA,NA,NA,0.05,NA,7.1
+unit of time,unit of time,epoch,epoch,2,0.1,12.5,NA,NA,0,NA,NA
+unit of time,unit of time,fortnight,fortnight,2,0.1,10,NA,NA,0,NA,NA
+unit of time,unit of time,hours,hour,20,1,2.75,4,0.2,0.98,0.12,2.8
+unit of time,unit of time,millennia,millennium,8,0.4,9.625,NA,NA,0.25,NA,8.5
+unit of time,unit of time,milliseconds,millisecond,12,0.6,4.666666667,1,0.05,0.39,0.01,5.5
+unit of time,unit of time,minutes,minute,19,0.95,2.315789474,2,0.1,0.96,0.36,1.9
+unit of time,unit of time,months,month,12,0.6,6.25,NA,NA,0.64,NA,6
+unit of time,unit of time,nanosecond,nanosecond,2,0.1,8.5,NA,NA,0.07,NA,6.7
+unit of time,unit of time,seconds,second,19,0.95,1.842105263,10,0.5,0.97,0.45,1.9
+unit of time,unit of time,weeks,week,12,0.6,6.083333333,NA,NA,0.46,NA,6
+unit of time,unit of time,years,year,15,0.75,7.066666667,NA,NA,0.82,NA,6
+vegetable,vegetable,asparagus,asparagus,3,0.15,9,NA,NA,0.09,NA,4
+vegetable,vegetable,aubergine,aubergine,9,0.45,5.666666667,1,0.05,0,NA,NA
+vegetable,vegetable,beans,bean,2,0.1,6.5,NA,NA,0.12,0.01,4.3
+vegetable,vegetable,bean sprouts,bean sprout,3,0.15,8.666666667,NA,NA,0,NA,NA
+vegetable,vegetable,NA,beet,0,0,NA,NA,NA,0.06,NA,4.8
+vegetable,vegetable,beetroot,beetroot,4,0.2,6,1,0.05,0,NA,NA
+vegetable,vegetable,broccoli,broccoli,15,0.75,5.466666667,2,0.1,0.42,0.1,3.1
+vegetable,vegetable,brussels sprouts,brussels sprout,5,0.25,6.8,NA,NA,0,NA,NA
+vegetable,vegetable,butternut squash,butternut squash,3,0.15,7.666666667,NA,NA,0,NA,NA
+vegetable,vegetable,cabbage,cabbage,12,0.6,5.666666667,1,0.05,0.1,0.01,4.4
+vegetable,vegetable,carrot,carrot,18,0.9,2.666666667,8,0.4,0.77,0.38,2.2
+vegetable,vegetable,cauliflower,cauliflower,10,0.5,7.2,1,0.05,0.12,NA,4.7
+vegetable,vegetable,NA,celery,0,0,NA,NA,NA,0.27,0.04,3.3
+vegetable,vegetable,NA,corn,0,0,NA,NA,NA,0.3,0.06,3.5
+vegetable,vegetable,courgette,courgette,4,0.2,8.5,NA,NA,0,NA,NA
+vegetable,vegetable,cucumber,cucumber,9,0.45,5.333333333,2,0.1,0.31,0.04,3.7
+vegetable,vegetable,green beans,green bean,5,0.25,9.8,NA,NA,0.2,0.03,3.6
+vegetable,vegetable,NA,green pepper,0,0,NA,NA,NA,0.05,NA,4
+vegetable,vegetable,kale,kale,3,0.15,6.333333333,NA,NA,0,NA,NA
+vegetable,vegetable,leek,leek,2,0.1,5,NA,NA,0,NA,NA
+vegetable,vegetable,lettuce,lettuce,10,0.5,5.4,1,0.05,0.49,0.06,3.5
+vegetable,vegetable,mange tout,mange tout,2,0.1,19.5,NA,NA,0,NA,NA
+vegetable,vegetable,mushrooms,mushroom,2,0.1,6.5,NA,NA,0,NA,NA
+vegetable,vegetable,onion,onion,8,0.4,4.625,1,0.05,0.24,0.01,4.3
+vegetable,vegetable,parsnips,parsnip,10,0.5,7.6,NA,NA,0,NA,NA
+vegetable,vegetable,peas,pea,9,0.45,8.333333333,NA,NA,0.31,0.03,3.6
+vegetable,vegetable,pepper,pepper,8,0.4,6.125,NA,NA,0.07,NA,4.7
+vegetable,vegetable,potato,potato,6,0.3,9.333333333,NA,NA,0.28,0.04,3.4
+vegetable,vegetable,pumpkin,pumpkin,2,0.1,9.5,NA,NA,0,NA,NA
+vegetable,vegetable,radish,radish,2,0.1,9.5,NA,NA,0.1,NA,5
+vegetable,vegetable,spinach,spinach,9,0.45,7.888888889,NA,NA,0.14,0.01,4.3
+vegetable,vegetable,sprouts,sprout,4,0.2,10,NA,NA,0,NA,NA
+vegetable,vegetable,NA,squash,0,0,NA,NA,NA,0.14,0.01,4.3
+vegetable,vegetable,swede,swede,6,0.3,6.5,1,0.05,0,NA,NA
+vegetable,vegetable,sweet potato,sweet potato,3,0.15,9.666666667,NA,NA,0,NA,NA
+vegetable,vegetable,sweetcorn,sweetcorn,6,0.3,9.166666667,NA,NA,0,NA,NA
+vegetable,vegetable,tomato,tomato,5,0.25,3.4,1,0.05,0.36,0.11,2.9
+vegetable,vegetable,turnip,turnip,5,0.25,7.6,NA,NA,0.05,NA,4.7
+vegetable,vegetable,NA,zucchini,0,0,NA,NA,NA,0.05,NA,4.2
+vehicle,type of vehicle,NA,airplane,0,0,NA,NA,NA,0.54,NA,4.4
+vehicle,type of vehicle,ambulance,ambulance,2,0.1,6.5,1,0.05,0,NA,NA
+vehicle,type of vehicle,bicycle,bicycle,10,0.5,5.2,NA,NA,0,NA,NA
+vehicle,type of vehicle,NA,bike,0,0,NA,NA,NA,0.42,0.01,4.7
+vehicle,type of vehicle,boat,boat,6,0.3,6.666666667,NA,NA,0.3,NA,5.2
+vehicle,type of vehicle,bus,bus,11,0.55,4.636363636,NA,NA,0.58,0.11,2.8
+vehicle,type of vehicle,car,car,19,0.95,1.052631579,18,0.9,0.89,0.69,1.4
+vehicle,type of vehicle,coach,coach,4,0.2,7.5,NA,NA,0,NA,NA
+vehicle,type of vehicle,NA,ford,0,0,NA,NA,NA,0.05,NA,5.2
+vehicle,type of vehicle,four-by-four,four-by-four,4,0.2,8.75,NA,NA,0,NA,NA
+vehicle,type of vehicle,heavy goods vehicle,heavy goods vehicle,2,0.1,5.5,NA,NA,0,NA,NA
+vehicle,type of vehicle,helicopter,helicopter,6,0.3,7.833333333,NA,NA,0.08,NA,5.6
+vehicle,type of vehicle,NA,jeep,0,0,NA,NA,NA,0.07,0.01,4.1
+vehicle,type of vehicle,lorry,lorry,13,0.65,3.538461538,NA,NA,0,NA,NA
+vehicle,type of vehicle,minibus,minibus,4,0.2,6.25,NA,NA,0,NA,NA
+vehicle,type of vehicle,NA,minivan,0,0,NA,NA,NA,0.05,NA,4.5
+vehicle,type of vehicle,moped,moped,3,0.15,12.66666667,NA,NA,0.07,NA,5.3
+vehicle,type of vehicle,motorbike,motorbike,14,0.7,5.571428571,NA,NA,0,NA,NA
+vehicle,type of vehicle,NA,motorcycle,0,0,NA,NA,NA,0.3,NA,4.7
+vehicle,type of vehicle,plane,plane,14,0.7,6.571428571,NA,NA,0,NA,NA
+vehicle,type of vehicle,police van,police van,2,0.1,5.5,NA,NA,0,NA,NA
+vehicle,type of vehicle,scooter,scooter,4,0.2,8,NA,NA,0.09,NA,6.2
+vehicle,type of vehicle,skateboard,skateboard,2,0.1,9.5,NA,NA,0.1,NA,6.2
+vehicle,type of vehicle,NA,sports car,0,0,NA,NA,NA,0.05,NA,4.2
+vehicle,type of vehicle,NA,subway,0,0,NA,NA,NA,0.1,NA,5.8
+vehicle,type of vehicle,NA,suv,0,0,NA,NA,NA,0.2,0.02,4
+vehicle,type of vehicle,taxi,taxi,3,0.15,5.666666667,NA,NA,0.1,NA,5
+vehicle,type of vehicle,tractor,tractor,3,0.15,7.333333333,NA,NA,0,NA,NA
+vehicle,type of vehicle,train,train,8,0.4,7.625,NA,NA,0.44,NA,4.5
+vehicle,type of vehicle,truck,truck,9,0.45,3.333333333,NA,NA,0.56,0.05,3.1
+vehicle,type of vehicle,van,van,11,0.55,4.727272727,NA,NA,0.32,0.02,3.6
+vehicle,type of vehicle,wagon,wagon,2,0.1,2.5,NA,NA,0,NA,NA
+weapon,weapon,air rifle,air rifle,2,0.1,7,NA,NA,0,NA,NA
+weapon,weapon,arrow,arrow,2,0.1,8.5,NA,NA,0,NA,NA
+weapon,weapon,axe,axe,3,0.15,4,NA,NA,0.08,NA,4.9
+weapon,weapon,baseball bat,baseball bat,4,0.2,5.75,NA,NA,0,NA,NA
+weapon,weapon,NA,bat,0,0,NA,NA,NA,0.22,NA,4
+weapon,weapon,NA,bazooka,0,0,NA,NA,NA,0.05,NA,4.3
+weapon,weapon,NA,blade,0,0,NA,NA,NA,0.05,NA,4.5
+weapon,weapon,bomb,bomb,3,0.15,3.666666667,NA,NA,0.18,NA,4.6
+weapon,weapon,bow and arrow,bow and arrow,2,0.1,3.5,NA,NA,0.11,NA,4.1
+weapon,weapon,NA,brass knuckle,0,0,NA,NA,NA,0.06,NA,4.4
+weapon,weapon,NA,club,0,0,NA,NA,NA,0.06,NA,5
+weapon,weapon,crossbow,crossbow,3,0.15,8.333333333,NA,NA,0,NA,NA
+weapon,weapon,crowbar,crowbar,2,0.1,4,NA,NA,0,NA,NA
+weapon,weapon,dagger,dagger,4,0.2,5.75,NA,NA,0,NA,NA
+weapon,weapon,fists,fist,3,0.15,4.666666667,NA,NA,0.13,NA,4.9
+weapon,weapon,NA,grenade,0,0,NA,NA,NA,0.08,NA,4.6
+weapon,weapon,gun,gun,19,0.95,1.842105263,10,0.5,0.96,0.69,1.4
+weapon,weapon,hammer,hammer,2,0.1,6.5,NA,NA,0.06,NA,4.7
+weapon,weapon,knife,knife,18,0.9,1.722222222,8,0.4,0.95,0.23,2
+weapon,weapon,NA,mace,0,0,NA,NA,NA,0.09,NA,4.8
+weapon,weapon,machine gun,machine gun,3,0.15,8,NA,NA,0,NA,NA
+weapon,weapon,NA,missile,0,0,NA,NA,NA,0.08,NA,4.8
+weapon,weapon,NA,nunchucks,0,0,NA,NA,NA,0.06,NA,4.5
+weapon,weapon,NA,pistol,0,0,NA,NA,NA,0.08,0.01,3.4
+weapon,weapon,rifle,rifle,2,0.1,3,NA,NA,0.12,0.01,3.7
+weapon,weapon,rock,rock,2,0.1,7,NA,NA,0,NA,NA
+weapon,weapon,NA,rope,0,0,NA,NA,NA,0.1,NA,4.4
+weapon,weapon,shield,shield,3,0.15,5,NA,NA,0,NA,NA
+weapon,weapon,shotgun,shotgun,2,0.1,7.5,NA,NA,0,NA,NA
+weapon,weapon,spear,spear,2,0.1,3.5,NA,NA,0.05,NA,4.7
+weapon,weapon,NA,stick,0,0,NA,NA,NA,0.06,NA,4.5
+weapon,weapon,sword,sword,12,0.6,3.75,1,0.05,0.28,0.02,3.8
+weapon,weapon,taser,taser,3,0.15,5.333333333,NA,NA,0,NA,NA
+weapon,weapon,words,words,2,0.1,5,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,blizzard,0,0,NA,NA,NA,0.18,0.01,4.2
+weather,weather phenomenon,breezy,breezy,3,0.15,11,NA,NA,0,NA,NA
+weather,weather phenomenon,bright,bright,2,0.1,6,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,cloud,0,0,NA,NA,NA,0.08,0.01,4.2
+weather,weather phenomenon,cloudy,cloudy,13,0.65,4.153846154,NA,NA,0,NA,NA
+weather,weather phenomenon,cold,cold,6,0.3,5.833333333,1,0.05,0,NA,NA
+weather,weather phenomenon,drizzle,drizzle,2,0.1,4.5,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,drought,0,0,NA,NA,NA,0.1,NA,5.5
+weather,weather phenomenon,dry,dry,4,0.2,12.75,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,earthquake,0,0,NA,NA,NA,0.18,0.02,3.7
+weather,weather phenomenon,NA,el nino,0,0,NA,NA,NA,0.07,0.02,3.6
+weather,weather phenomenon,NA,flood,0,0,NA,NA,NA,0.21,0.01,4.3
+weather,weather phenomenon,fog,fog,4,0.2,7,NA,NA,0,NA,NA
+weather,weather phenomenon,frosty,frosty,2,0.1,5.5,NA,NA,0,NA,NA
+weather,weather phenomenon,hail,hail,11,0.55,6.181818182,NA,NA,0.24,NA,5
+weather,weather phenomenon,hot,hot,7,0.35,8,1,0.05,0,NA,NA
+weather,weather phenomenon,humid,humid,4,0.2,14.25,NA,NA,0,NA,NA
+weather,weather phenomenon,hurricane,hurricane,2,0.1,11,NA,NA,0.83,0.25,2.7
+weather,weather phenomenon,icy,icy,3,0.15,8.333333333,NA,NA,0,NA,NA
+weather,weather phenomenon,lightning,lightning,6,0.3,6.333333333,NA,NA,0.21,0.03,4
+weather,weather phenomenon,NA,monsoon,0,0,NA,NA,NA,0.14,0.01,4.1
+weather,weather phenomenon,overcast,overcast,3,0.15,7.666666667,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,rain,0,0,NA,NA,NA,0.42,0.17,2.8
+weather,weather phenomenon,rainy,rainy,18,0.9,1.833333333,8,0.4,0,NA,NA
+weather,weather phenomenon,sleet,sleet,2,0.1,6,NA,NA,0.18,NA,5
+weather,weather phenomenon,snow,snow,12,0.6,5.583333333,NA,NA,0.37,0.02,4
+weather,weather phenomenon,snowstorm,snowstorm,2,0.1,8,NA,NA,0,NA,NA
+weather,weather phenomenon,still,still,2,0.1,13,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,storm,0,0,NA,NA,NA,0.12,0.04,2.8
+weather,weather phenomenon,stormy,stormy,7,0.35,7.857142857,NA,NA,0,NA,NA
+weather,weather phenomenon,sunny,sunny,18,0.9,2.277777778,8,0.4,0,NA,NA
+weather,weather phenomenon,NA,sunshine,0,0,NA,NA,NA,0.08,NA,5.5
+weather,weather phenomenon,temperate,temperate,2,0.1,14.5,NA,NA,0,NA,NA
+weather,weather phenomenon,thunder,thunder,4,0.2,5.75,NA,NA,0.14,0.01,4.3
+weather,weather phenomenon,thunderstorm,thunderstorm,3,0.15,5,NA,NA,0.11,0.01,3.8
+weather,weather phenomenon,NA,tidal wave,0,0,NA,NA,NA,0.05,NA,3.8
+weather,weather phenomenon,NA,tornado,0,0,NA,NA,NA,0.85,0.32,2.5
+weather,weather phenomenon,NA,tsunami,0,0,NA,NA,NA,0.13,0.01,4.3
+weather,weather phenomenon,NA,typhoon,0,0,NA,NA,NA,0.11,0.02,3.6
+weather,weather phenomenon,warm,warm,3,0.15,13,NA,NA,0,NA,NA
+weather,weather phenomenon,wet,wet,2,0.1,4.5,NA,NA,0,NA,NA
+weather,weather phenomenon,NA,wind,0,0,NA,NA,NA,0.14,0.01,4.6
+weather,weather phenomenon,windy,windy,14,0.7,5.071428571,1,0.05,0,NA,NA

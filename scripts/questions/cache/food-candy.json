@@ -1,0 +1,432 @@
+{
+ "id": "food-candy",
+ "fetchedAt": "2026-12-06T10:02:39.510Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Snickers",
+   "aliases": [],
+   "wiki": "Snickers",
+   "popularity": 35874
+  },
+  {
+   "name": "Skittles",
+   "aliases": [],
+   "wiki": "Skittles",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "M&M's",
+   "aliases": [
+    "M&Ms",
+    "MnMs",
+    "M and Ms"
+   ],
+   "wiki": "M&M's",
+   "popularity": 60240
+  },
+  {
+   "name": "Reese's Peanut Butter Cups",
+   "aliases": [
+    "Reeses",
+    "Reese's",
+    "Reese's Cups"
+   ],
+   "wiki": "Reese's Peanut Butter Cups",
+   "popularity": 33760
+  },
+  {
+   "name": "Kit Kat",
+   "aliases": [
+    "KitKat"
+   ],
+   "wiki": "KitKat",
+   "popularity": 30955
+  },
+  {
+   "name": "Twix",
+   "aliases": [],
+   "wiki": "Twix",
+   "popularity": 23573
+  },
+  {
+   "name": "Hershey bar",
+   "aliases": [
+    "Hershey's",
+    "Hersheys"
+   ],
+   "wiki": "Hershey bar",
+   "popularity": 10983
+  },
+  {
+   "name": "Starburst",
+   "aliases": [],
+   "wiki": "Starburst (candy)",
+   "popularity": 16121
+  },
+  {
+   "name": "Sour Patch Kids",
+   "aliases": [],
+   "wiki": "Sour Patch Kids",
+   "popularity": 15729
+  },
+  {
+   "name": "Swedish Fish",
+   "aliases": [],
+   "wiki": "Swedish Fish",
+   "popularity": 17224
+  },
+  {
+   "name": "Twizzlers",
+   "aliases": [],
+   "wiki": "Twizzlers",
+   "popularity": 12428
+  },
+  {
+   "name": "Nerds",
+   "aliases": [],
+   "wiki": "Nerds (candy)",
+   "popularity": 18318
+  },
+  {
+   "name": "Milky Way",
+   "aliases": [],
+   "wiki": "Milky Way (chocolate bar)",
+   "popularity": 31071
+  },
+  {
+   "name": "3 Musketeers",
+   "aliases": [
+    "Three Musketeers"
+   ],
+   "wiki": "3 Musketeers (chocolate bar)",
+   "popularity": 34709
+  },
+  {
+   "name": "Butterfinger",
+   "aliases": [],
+   "wiki": "Butterfinger",
+   "popularity": 25010
+  },
+  {
+   "name": "Baby Ruth",
+   "aliases": [],
+   "wiki": "Baby Ruth",
+   "popularity": 17208
+  },
+  {
+   "name": "Almond Joy",
+   "aliases": [],
+   "wiki": "Almond Joy",
+   "popularity": 8851
+  },
+  {
+   "name": "Mounds",
+   "aliases": [],
+   "wiki": "Mounds (candy bar)",
+   "popularity": 7447
+  },
+  {
+   "name": "Jolly Rancher",
+   "aliases": [],
+   "wiki": "Jolly Rancher",
+   "popularity": 14291
+  },
+  {
+   "name": "Laffy Taffy",
+   "aliases": [],
+   "wiki": "Laffy Taffy",
+   "popularity": 5393
+  },
+  {
+   "name": "Airheads",
+   "aliases": [
+    "AirHeads"
+   ],
+   "wiki": "Airheads",
+   "popularity": 22231
+  },
+  {
+   "name": "Warheads",
+   "aliases": [
+    "Warheads candy"
+   ],
+   "wiki": "Warheads (candy)",
+   "popularity": 6589
+  },
+  {
+   "name": "Hi-Chew",
+   "aliases": [
+    "Hi Chew"
+   ],
+   "wiki": "Hi-Chew",
+   "popularity": 8469
+  },
+  {
+   "name": "Haribo",
+   "aliases": [
+    "gummy bears"
+   ],
+   "wiki": "Haribo",
+   "popularity": 39105
+  },
+  {
+   "name": "Gummy worms",
+   "aliases": [
+    "gummy worm"
+   ],
+   "wiki": "Gummy worms",
+   "popularity": 2538
+  },
+  {
+   "name": "Tootsie Roll",
+   "aliases": [],
+   "wiki": "Tootsie Roll",
+   "popularity": 30382
+  },
+  {
+   "name": "Tootsie Pop",
+   "aliases": [],
+   "wiki": "Tootsie Pop",
+   "popularity": 10719
+  },
+  {
+   "name": "Dum Dums",
+   "aliases": [],
+   "wiki": "Dum Dums",
+   "popularity": 6113
+  },
+  {
+   "name": "Blow Pop",
+   "aliases": [],
+   "wiki": "Charms Candy Company",
+   "popularity": 2783
+  },
+  {
+   "name": "Life Savers",
+   "aliases": [
+    "Lifesavers"
+   ],
+   "wiki": "Life Savers",
+   "popularity": 10650
+  },
+  {
+   "name": "Jelly Belly",
+   "aliases": [
+    "jelly beans"
+   ],
+   "wiki": "Jelly Belly",
+   "popularity": 7834
+  },
+  {
+   "name": "Candy corn",
+   "aliases": [],
+   "wiki": "Candy corn",
+   "popularity": 66013
+  },
+  {
+   "name": "Peeps",
+   "aliases": [],
+   "wiki": "Peeps",
+   "popularity": 5688
+  },
+  {
+   "name": "Hershey's Kisses",
+   "aliases": [
+    "Kisses",
+    "Hershey Kisses"
+   ],
+   "wiki": "Hershey's Kisses",
+   "popularity": 9299
+  },
+  {
+   "name": "Lindt",
+   "aliases": [
+    "Lindor"
+   ],
+   "wiki": "Lindt",
+   "popularity": 24558
+  },
+  {
+   "name": "Ferrero Rocher",
+   "aliases": [],
+   "wiki": "Ferrero Rocher",
+   "popularity": 42750
+  },
+  {
+   "name": "Toblerone",
+   "aliases": [],
+   "wiki": "Toblerone",
+   "popularity": 48641
+  },
+  {
+   "name": "Kinder Bueno",
+   "aliases": [
+    "Kinder"
+   ],
+   "wiki": "Kinder Bueno",
+   "popularity": 15804
+  },
+  {
+   "name": "Mike and Ike",
+   "aliases": [
+    "Mike & Ike"
+   ],
+   "wiki": "Mike and Ike",
+   "popularity": 8257
+  },
+  {
+   "name": "Junior Mints",
+   "aliases": [],
+   "wiki": "Junior Mints",
+   "popularity": 3113
+  },
+  {
+   "name": "Milk Duds",
+   "aliases": [],
+   "wiki": "Milk Duds",
+   "popularity": 9163
+  },
+  {
+   "name": "Whoppers",
+   "aliases": [],
+   "wiki": "Whoppers (candy)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Rolo",
+   "aliases": [],
+   "wiki": "Rolo",
+   "popularity": 7485
+  },
+  {
+   "name": "PayDay",
+   "aliases": [],
+   "wiki": "PayDay (candy bar)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Heath bar",
+   "aliases": [
+    "Heath"
+   ],
+   "wiki": "Heath bar",
+   "popularity": 8789
+  },
+  {
+   "name": "York Peppermint Pattie",
+   "aliases": [
+    "York"
+   ],
+   "wiki": "York Peppermint Pattie",
+   "popularity": 6028
+  },
+  {
+   "name": "Pop Rocks",
+   "aliases": [],
+   "wiki": "Pop Rocks",
+   "popularity": 10415
+  },
+  {
+   "name": "Ring Pop",
+   "aliases": [],
+   "wiki": "Ring Pop",
+   "popularity": 3109
+  },
+  {
+   "name": "Push Pop",
+   "aliases": [],
+   "wiki": "Push Pop",
+   "popularity": 1869
+  },
+  {
+   "name": "Fun Dip",
+   "aliases": [],
+   "wiki": "Fun Dip",
+   "popularity": 5029
+  },
+  {
+   "name": "Pocky",
+   "aliases": [],
+   "wiki": "Pocky",
+   "popularity": 12461
+  },
+  {
+   "name": "Pez",
+   "aliases": [],
+   "wiki": "Pez",
+   "popularity": 10713
+  },
+  {
+   "name": "Smarties",
+   "aliases": [],
+   "wiki": "Smarties (tablet candy)",
+   "popularity": 15349
+  },
+  {
+   "name": "Sweet Tarts",
+   "aliases": [
+    "SweeTarts"
+   ],
+   "wiki": "SweeTarts",
+   "popularity": 6101
+  },
+  {
+   "name": "Werther's Original",
+   "aliases": [
+    "Werthers"
+   ],
+   "wiki": "Werther's Original",
+   "popularity": 13816
+  },
+  {
+   "name": "Cotton candy",
+   "aliases": [],
+   "wiki": "Cotton candy",
+   "popularity": 14397
+  },
+  {
+   "name": "Lollipop",
+   "aliases": [],
+   "wiki": "Lollipop",
+   "popularity": 20162
+  },
+  {
+   "name": "Caramel",
+   "aliases": [],
+   "wiki": "Caramel",
+   "popularity": 20278
+  },
+  {
+   "name": "Fudge",
+   "aliases": [],
+   "wiki": "Fudge",
+   "popularity": 19545
+  },
+  {
+   "name": "Rock candy",
+   "aliases": [],
+   "wiki": "Rock candy",
+   "popularity": 10443
+  },
+  {
+   "name": "Li hing mui",
+   "aliases": [
+    "li hing"
+   ],
+   "wiki": "Li hing mui",
+   "popularity": 7237
+  },
+  {
+   "name": "White Rabbit",
+   "aliases": [
+    "White Rabbit candy"
+   ],
+   "wiki": "White Rabbit (candy)",
+   "popularity": 16852
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "science-3d-shape",
+ "fetchedAt": "2026-12-06T10:05:15.991Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Cube",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Sphere",
+   "aliases": [
+    "ball"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Cone",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Cylinder",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pyramid",
+   "aliases": [
+    "square pyramid"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Prism",
+   "aliases": [
+    "triangular prism",
+    "rectangular prism"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Cuboid",
+   "aliases": [
+    "rectangular box",
+    "box"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Tetrahedron",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Octahedron",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dodecahedron",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Icosahedron",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Torus",
+   "aliases": [
+    "donut",
+    "doughnut"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Hemisphere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ellipsoid",
+   "aliases": [
+    "ovoid"
+   ],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hexagonal prism",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pentagonal prism",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Triangular pyramid",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Frustum",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Möbius strip",
+   "aliases": [
+    "Mobius strip"
+   ],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

@@ -1,0 +1,585 @@
+category,HG_category,category.member,matched.category.member,prod.freq,prod.freq.percent,mean.rank,first.rank.freq,first.rank.freq.percent,HG_prod.freq,HG_first.rank.freq,HG_prod.freq.percent,HG_first.rank.freq.percent
+bird,birds,NA,albatross,0,0,NA,NA,NA,4,NA,0.055555556,NA
+bird,birds,blackbird,blackbird,8,0.4,3.625,1,0.05,45,9,0.625,0.125
+bird,birds,blue tit,blue tit,9,0.45,4.555555556,NA,NA,34,1,0.472222222,0.013888889
+bird,birds,bluebird,bluebird,8,0.4,4.625,4,0.2,0,NA,0,NA
+bird,birds,NA,budgerigar,0,0,NA,NA,NA,19,1,0.263888889,0.013888889
+bird,birds,budgie,budgie,4,0.2,9.75,NA,NA,0,NA,0,NA
+bird,birds,NA,buzzard,0,0,NA,NA,NA,2,NA,0.027777778,NA
+bird,birds,canary,canary,5,0.25,7.6,1,0.05,14,NA,0.194444444,NA
+bird,birds,NA,chaffinch,0,0,NA,NA,NA,12,NA,0.166666667,NA
+bird,birds,chicken,chicken,4,0.2,7.5,NA,NA,8,NA,0.111111111,NA
+bird,birds,NA,cockatoo,0,0,NA,NA,NA,2,NA,0.027777778,NA
+bird,birds,NA,crane,0,0,NA,NA,NA,4,1,0.055555556,0.013888889
+bird,birds,crow,crow,8,0.4,8.25,NA,NA,20,2,0.277777778,0.027777778
+bird,birds,NA,cuckoo,0,0,NA,NA,NA,6,NA,0.083333333,NA
+bird,birds,dove,dove,5,0.25,6,NA,NA,8,1,0.111111111,0.013888889
+bird,birds,duck,duck,9,0.45,8.666666667,NA,NA,21,NA,0.291666667,NA
+bird,birds,eagle,eagle,8,0.4,5,3,0.15,45,3,0.625,0.041666667
+bird,birds,NA,emu,0,0,NA,NA,NA,4,NA,0.055555556,NA
+bird,birds,NA,falcon,0,0,NA,NA,NA,5,NA,0.069444444,NA
+bird,birds,finch,finch,2,0.1,6,NA,NA,10,1,0.138888889,0.013888889
+bird,birds,flamingo,flamingo,5,0.25,7.4,NA,NA,8,1,0.111111111,0.013888889
+bird,birds,gannet,gannet,2,0.1,5.5,NA,NA,0,NA,0,NA
+bird,birds,goldfinch,goldfinch,2,0.1,6.5,NA,NA,0,NA,0,NA
+bird,birds,goose,goose,4,0.2,10.25,NA,NA,10,NA,0.138888889,NA
+bird,birds,great tit,great tit,2,0.1,4,NA,NA,0,NA,0,NA
+bird,birds,NA,greenfinch,0,0,NA,NA,NA,5,NA,0.069444444,NA
+bird,birds,hawk,hawk,5,0.25,7.4,NA,NA,25,1,0.347222222,0.013888889
+bird,birds,NA,hen,0,0,NA,NA,NA,7,1,0.097222222,0.013888889
+bird,birds,NA,heron,0,0,NA,NA,NA,10,NA,0.138888889,NA
+bird,birds,NA,house martin,0,0,NA,NA,NA,8,NA,0.111111111,NA
+bird,birds,hummingbird,hummingbird,2,0.1,6,1,0.05,0,NA,0,NA
+bird,birds,jackdaw,jackdaw,3,0.15,14.33333333,NA,NA,5,NA,0.069444444,NA
+bird,birds,NA,jay,0,0,NA,NA,NA,8,NA,0.111111111,NA
+bird,birds,NA,kestrel,0,0,NA,NA,NA,8,NA,0.111111111,NA
+bird,birds,NA,kingfisher,0,0,NA,NA,NA,10,1,0.138888889,0.013888889
+bird,birds,NA,lark,0,0,NA,NA,NA,7,NA,0.097222222,NA
+bird,birds,magpie,magpie,2,0.1,6,NA,NA,10,1,0.138888889,0.013888889
+bird,birds,NA,nightingale,0,0,NA,NA,NA,9,1,0.125,0.013888889
+bird,birds,NA,osprey,0,0,NA,NA,NA,6,1,0.083333333,0.013888889
+bird,birds,ostrich,ostrich,4,0.2,3,2,0.1,12,NA,0.166666667,NA
+bird,birds,owl,owl,7,0.35,5.142857143,3,0.15,22,NA,0.305555556,NA
+bird,birds,NA,parakeet,0,0,NA,NA,NA,4,NA,0.055555556,NA
+bird,birds,parrot,parrot,8,0.4,9,NA,NA,20,NA,0.277777778,NA
+bird,birds,NA,peacock,0,0,NA,NA,NA,2,NA,0.027777778,NA
+bird,birds,NA,pelican,0,0,NA,NA,NA,8,NA,0.111111111,NA
+bird,birds,penguin,penguin,5,0.25,6.6,NA,NA,9,NA,0.125,NA
+bird,birds,NA,pheasant,0,0,NA,NA,NA,4,NA,0.055555556,NA
+bird,birds,pigeon,pigeon,14,0.7,3.785714286,2,0.1,26,3,0.361111111,0.041666667
+bird,birds,NA,puffin,0,0,NA,NA,NA,4,NA,0.055555556,NA
+bird,birds,raven,raven,7,0.35,8.857142857,NA,NA,7,NA,0.097222222,NA
+bird,birds,robin,robin,8,0.4,4.625,1,0.05,45,6,0.625,0.083333333
+bird,birds,NA,rook,0,0,NA,NA,NA,8,NA,0.111111111,NA
+bird,birds,seagull,seagull,8,0.4,7.5,NA,NA,25,2,0.347222222,0.027777778
+bird,birds,sparrow,sparrow,4,0.2,6,NA,NA,48,14,0.666666667,0.194444444
+bird,birds,starling,starling,2,0.1,5.5,1,0.05,23,2,0.319444444,0.027777778
+bird,birds,stork,stork,2,0.1,11.5,NA,NA,3,NA,0.041666667,NA
+bird,birds,swallow,swallow,2,0.1,10.5,NA,NA,29,7,0.402777778,0.097222222
+bird,birds,swan,swan,5,0.25,8,NA,NA,19,3,0.263888889,0.041666667
+bird,birds,NA,swift,0,0,NA,NA,NA,6,NA,0.083333333,NA
+bird,birds,NA,thrush,0,0,NA,NA,NA,21,2,0.291666667,0.027777778
+bird,birds,toucan,toucan,2,0.1,8,NA,NA,3,NA,0.041666667,NA
+bird,birds,turkey,turkey,3,0.15,10.33333333,NA,NA,3,NA,0.041666667,NA
+bird,birds,vulture,vulture,2,0.1,10,NA,NA,10,NA,0.138888889,NA
+bird,birds,wagtail,wagtail,2,0.1,3.5,1,0.05,0,NA,0,NA
+bird,birds,NA,warbler,0,0,NA,NA,NA,3,NA,0.041666667,NA
+bird,birds,woodpecker,woodpecker,3,0.15,6.333333333,NA,NA,9,NA,0.125,NA
+bird,birds,NA,wren,0,0,NA,NA,NA,11,NA,0.152777778,NA
+clothing,clothing,NA,anorak,0,0,NA,NA,NA,5,NA,0.069444444,NA
+clothing,clothing,belt,belt,4,0.2,16.25,NA,NA,7,NA,0.097222222,NA
+clothing,clothing,NA,bikini,0,0,NA,NA,NA,2,NA,0.027777778,NA
+clothing,clothing,blouse,blouse,3,0.15,11,NA,NA,36,2,0.5,0.027777778
+clothing,clothing,boots,boot,3,0.15,10,NA,NA,15,NA,0.208333333,NA
+clothing,clothing,bra,bra,5,0.25,4.8,NA,NA,22,2,0.305555556,0.027777778
+clothing,clothing,cap,cap,2,0.1,4.5,NA,NA,0,NA,0,NA
+clothing,clothing,cardigan,cardigan,6,0.3,9.5,NA,NA,24,1,0.333333333,0.013888889
+clothing,clothing,chinos,chinos,2,0.1,10.5,NA,NA,0,NA,0,NA
+clothing,clothing,coat,coat,13,0.65,7.846153846,1,0.05,45,2,0.625,0.027777778
+clothing,clothing,NA,corset,0,0,NA,NA,NA,2,NA,0.027777778,NA
+clothing,clothing,dress,dress,11,0.55,11.72727273,NA,NA,41,7,0.569444444,0.097222222
+clothing,clothing,dungarees,dungarees,2,0.1,13.5,NA,NA,7,NA,0.097222222,NA
+clothing,clothing,evening dress,evening dress,2,0.1,16.5,NA,NA,0,NA,0,NA
+clothing,clothing,gilet,gilet,2,0.1,20,NA,NA,0,NA,0,NA
+clothing,clothing,gloves,glove,10,0.5,11.2,NA,NA,19,NA,0.263888889,NA
+clothing,clothing,hat,hat,13,0.65,8.076923077,4,0.2,37,14,0.513888889,0.194444444
+clothing,clothing,heels,heels,2,0.1,17,NA,NA,0,NA,0,NA
+clothing,clothing,hoodie,hoodie,9,0.45,10.44444444,NA,NA,0,NA,0,NA
+clothing,clothing,jacket,jacket,10,0.5,7.5,NA,NA,38,3,0.527777778,0.041666667
+clothing,clothing,jeans,jeans,14,0.7,5.857142857,1,0.05,17,4,0.236111111,0.055555556
+clothing,clothing,joggers,joggers,5,0.25,9.6,1,0.05,0,NA,0,NA
+clothing,clothing,jumper,jumper,14,0.7,6.5,1,0.05,44,6,0.611111111,0.083333333
+clothing,clothing,knickers,knickers,2,0.1,3,NA,NA,12,NA,0.166666667,NA
+clothing,clothing,NA,leg warmers,0,0,NA,NA,NA,6,NA,0.083333333,NA
+clothing,clothing,leggings,leggings,8,0.4,9,NA,NA,0,NA,0,NA
+clothing,clothing,NA,mackintosh,0,0,NA,NA,NA,11,NA,0.152777778,NA
+clothing,clothing,overcoat,overcoat,2,0.1,12.5,NA,NA,6,NA,0.083333333,NA
+clothing,clothing,pants,pants,2,0.1,6,NA,NA,21,2,0.291666667,0.027777778
+clothing,clothing,NA,petticoat,0,0,NA,NA,NA,11,NA,0.152777778,NA
+clothing,clothing,NA,pullover,0,0,NA,NA,NA,11,2,0.152777778,0.027777778
+clothing,clothing,NA,pyjamas,0,0,NA,NA,NA,2,NA,0.027777778,NA
+clothing,clothing,NA,raincoat,0,0,NA,NA,NA,4,NA,0.055555556,NA
+clothing,clothing,NA,sandals,0,0,NA,NA,NA,5,NA,0.069444444,NA
+clothing,clothing,scarf,scarf,11,0.55,8.818181818,NA,NA,24,NA,0.333333333,NA
+clothing,clothing,NA,shawl,0,0,NA,NA,NA,2,NA,0.027777778,NA
+clothing,clothing,shirt,shirt,11,0.55,6.272727273,2,0.1,57,6,0.791666667,0.083333333
+clothing,clothing,shoes,shoe,10,0.5,5.8,3,0.15,45,6,0.625,0.083333333
+clothing,clothing,shorts,shorts,11,0.55,10.90909091,NA,NA,20,NA,0.277777778,NA
+clothing,clothing,skirt,skirt,13,0.65,12,NA,NA,49,3,0.680555556,0.041666667
+clothing,clothing,skort,skort,2,0.1,14.5,NA,NA,0,NA,0,NA
+clothing,clothing,NA,slip,0,0,NA,NA,NA,4,NA,0.055555556,NA
+clothing,clothing,socks,sock,14,0.7,8.428571429,1,0.05,60,3,0.833333333,0.041666667
+clothing,clothing,sportswear,sportswear,3,0.15,12,NA,NA,0,NA,0,NA
+clothing,clothing,NA,stockings,0,0,NA,NA,NA,18,NA,0.25,NA
+clothing,clothing,suit,suit,3,0.15,16.66666667,NA,NA,4,1,0.055555556,0.013888889
+clothing,clothing,sweater,sweater,4,0.2,10,NA,NA,6,1,0.083333333,0.013888889
+clothing,clothing,sweatshirt,sweatshirt,3,0.15,11.66666667,NA,NA,0,NA,0,NA
+clothing,clothing,swimming costume,swimming costume,3,0.15,15.33333333,NA,NA,0,NA,0,NA
+clothing,clothing,t-shirt,t-shirt,14,0.7,5.071428571,3,0.15,22,NA,0.305555556,NA
+clothing,clothing,tank top,tank top,2,0.1,14,NA,NA,0,NA,0,NA
+clothing,clothing,tie,tie,2,0.1,15.5,NA,NA,32,NA,0.444444444,NA
+clothing,clothing,tights,tights,3,0.15,16.33333333,NA,NA,26,NA,0.361111111,NA
+clothing,clothing,top,top,4,0.2,3,2,0.1,0,NA,0,NA
+clothing,clothing,tracksuit,tracksuit,2,0.1,16,NA,NA,0,NA,0,NA
+clothing,clothing,trainers,trainers,2,0.1,8,NA,NA,0,NA,0,NA
+clothing,clothing,trousers,trousers,10,0.5,6.3,NA,NA,55,2,0.763888889,0.027777778
+clothing,clothing,NA,underpants,0,0,NA,NA,NA,6,NA,0.083333333,NA
+clothing,clothing,underwear,underwear,9,0.45,7.222222222,NA,NA,6,NA,0.083333333,NA
+clothing,clothing,vest,vest,6,0.3,6.5,1,0.05,25,NA,0.347222222,NA
+clothing,clothing,vest top,vest top,2,0.1,9,NA,NA,0,NA,0,NA
+clothing,clothing,NA,waistcoat,0,0,NA,NA,NA,15,NA,0.208333333,NA
+fish,fish,angelfish,angelfish,5,0.25,7.4,NA,NA,11,NA,0.152777778,NA
+fish,fish,bass,bass,2,0.1,5.5,NA,NA,5,NA,0.069444444,NA
+fish,fish,NA,bream,0,0,NA,NA,NA,12,2,0.166666667,0.027777778
+fish,fish,carp,carp,2,0.1,6,NA,NA,10,2,0.138888889,0.027777778
+fish,fish,catfish,catfish,2,0.1,7,NA,NA,12,NA,0.166666667,NA
+fish,fish,NA,chub,0,0,NA,NA,NA,2,NA,0.027777778,NA
+fish,fish,clownfish,clownfish,8,0.4,5.75,1,0.05,0,NA,0,NA
+fish,fish,cod,cod,10,0.5,3.8,2,0.1,53,14,0.736111111,0.194444444
+fish,fish,NA,coley,0,0,NA,NA,NA,4,NA,0.055555556,NA
+fish,fish,NA,crab,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fish,fish,NA,dace,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fish,fish,NA,dogfish,0,0,NA,NA,NA,14,1,0.194444444,0.013888889
+fish,fish,NA,dolphin,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fish,fish,NA,eel,0,0,NA,NA,NA,17,1,0.236111111,0.013888889
+fish,fish,goldfish,goldfish,10,0.5,3.8,6,0.3,26,5,0.361111111,0.069444444
+fish,fish,NA,guppy,0,0,NA,NA,NA,6,NA,0.083333333,NA
+fish,fish,haddock,haddock,6,0.3,3.333333333,2,0.1,31,2,0.430555556,0.027777778
+fish,fish,hake,hake,2,0.1,3.5,NA,NA,5,1,0.069444444,0.013888889
+fish,fish,NA,halibut,0,0,NA,NA,NA,15,1,0.208333333,0.013888889
+fish,fish,herring,herring,2,0.1,3,1,0.05,32,3,0.444444444,0.041666667
+fish,fish,jellyfish,jellyfish,4,0.2,7,NA,NA,4,NA,0.055555556,NA
+fish,fish,NA,kipper,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fish,fish,koi carp,koi carp,2,0.1,4,NA,NA,0,NA,0,NA
+fish,fish,lobster,lobster,2,0.1,7.5,NA,NA,4,NA,0.055555556,NA
+fish,fish,mackerel,mackerel,5,0.25,5,NA,NA,32,1,0.444444444,0.013888889
+fish,fish,NA,minnow,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fish,fish,NA,mullet,0,0,NA,NA,NA,3,NA,0.041666667,NA
+fish,fish,mussel,mussel,2,0.1,8.5,NA,NA,0,NA,0,NA
+fish,fish,parrotfish,parrotfish,2,0.1,5,NA,NA,0,NA,0,NA
+fish,fish,NA,perch,0,0,NA,NA,NA,14,NA,0.194444444,NA
+fish,fish,NA,pike,0,0,NA,NA,NA,21,5,0.291666667,0.069444444
+fish,fish,NA,pilchard,0,0,NA,NA,NA,9,NA,0.125,NA
+fish,fish,NA,piranha,0,0,NA,NA,NA,6,NA,0.083333333,NA
+fish,fish,plaice,plaice,3,0.15,6,NA,NA,42,2,0.583333333,0.027777778
+fish,fish,prawn,prawn,3,0.15,4.666666667,NA,NA,8,NA,0.111111111,NA
+fish,fish,pufferfish,pufferfish,3,0.15,5,NA,NA,0,NA,0,NA
+fish,fish,NA,roach,0,0,NA,NA,NA,14,2,0.194444444,0.027777778
+fish,fish,NA,rock fish,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fish,fish,salmon,salmon,9,0.45,4.333333333,NA,NA,47,5,0.652777778,0.069444444
+fish,fish,sardine,sardine,4,0.2,5.25,NA,NA,18,NA,0.25,NA
+fish,fish,shark,shark,5,0.25,4.8,NA,NA,34,3,0.472222222,0.041666667
+fish,fish,NA,shrimp,0,0,NA,NA,NA,7,NA,0.097222222,NA
+fish,fish,NA,skate,0,0,NA,NA,NA,9,NA,0.125,NA
+fish,fish,NA,sole,0,0,NA,NA,NA,13,1,0.180555556,0.013888889
+fish,fish,NA,sprat,0,0,NA,NA,NA,4,NA,0.055555556,NA
+fish,fish,squid,squid,3,0.15,8.333333333,NA,NA,0,NA,0,NA
+fish,fish,NA,stickleback,0,0,NA,NA,NA,12,NA,0.166666667,NA
+fish,fish,NA,sturgeon,0,0,NA,NA,NA,2,NA,0.027777778,NA
+fish,fish,swordfish,swordfish,5,0.25,6.2,NA,NA,10,1,0.138888889,0.013888889
+fish,fish,NA,tench,0,0,NA,NA,NA,4,1,0.055555556,0.013888889
+fish,fish,trout,trout,3,0.15,1.666666667,2,0.1,43,11,0.597222222,0.152777778
+fish,fish,tuna,tuna,12,0.6,2.666666667,5,0.25,14,1,0.194444444,0.013888889
+fish,fish,NA,whale,0,0,NA,NA,NA,7,1,0.097222222,0.013888889
+fish,fish,NA,whitebait,0,0,NA,NA,NA,6,1,0.083333333,0.013888889
+fish,fish,NA,whiting,0,0,NA,NA,NA,8,NA,0.111111111,NA
+flower,flowers,NA,anemone,0,0,NA,NA,NA,5,1,0.069444444,0.013888889
+flower,flowers,NA,aster,0,0,NA,NA,NA,2,NA,0.027777778,NA
+flower,flowers,NA,azalea,0,0,NA,NA,NA,3,1,0.041666667,0.013888889
+flower,flowers,NA,begonia,0,0,NA,NA,NA,6,1,0.083333333,0.013888889
+flower,flowers,bluebell,bluebell,7,0.35,7.571428571,NA,NA,15,1,0.208333333,0.013888889
+flower,flowers,buttercup,buttercup,6,0.3,6.666666667,NA,NA,32,1,0.444444444,0.013888889
+flower,flowers,carnation,carnation,2,0.1,7.5,NA,NA,20,1,0.277777778,0.013888889
+flower,flowers,NA,chrysanthemum,0,0,NA,NA,NA,26,NA,0.361111111,NA
+flower,flowers,NA,cornflower,0,0,NA,NA,NA,5,1,0.069444444,0.013888889
+flower,flowers,NA,cowslip,0,0,NA,NA,NA,4,NA,0.055555556,NA
+flower,flowers,NA,crocus,0,0,NA,NA,NA,12,NA,0.166666667,NA
+flower,flowers,daffodil,daffodil,11,0.55,3.727272727,1,0.05,48,9,0.666666667,0.125
+flower,flowers,NA,dahlia,0,0,NA,NA,NA,16,1,0.222222222,0.013888889
+flower,flowers,daisy,daisy,14,0.7,3.214285714,6,0.3,46,12,0.638888889,0.166666667
+flower,flowers,dandelion,dandelion,7,0.35,5.285714286,NA,NA,17,NA,0.236111111,NA
+flower,flowers,NA,forget-me-not,0,0,NA,NA,NA,5,NA,0.069444444,NA
+flower,flowers,NA,foxglove,0,0,NA,NA,NA,4,NA,0.055555556,NA
+flower,flowers,NA,freesia,0,0,NA,NA,NA,5,NA,0.069444444,NA
+flower,flowers,NA,fuchsia,0,0,NA,NA,NA,6,NA,0.083333333,NA
+flower,flowers,NA,geranium,0,0,NA,NA,NA,10,NA,0.138888889,NA
+flower,flowers,NA,gladioli,0,0,NA,NA,NA,7,1,0.097222222,0.013888889
+flower,flowers,NA,honeysuckle,0,0,NA,NA,NA,5,NA,0.069444444,NA
+flower,flowers,NA,hyacinth,0,0,NA,NA,NA,9,9,0.125,0.125
+flower,flowers,NA,hydrangea,0,0,NA,NA,NA,8,1,0.111111111,0.013888889
+flower,flowers,NA,iris,0,0,NA,NA,NA,14,1,0.194444444,0.013888889
+flower,flowers,lavender,lavender,3,0.15,3.666666667,NA,NA,4,NA,0.055555556,NA
+flower,flowers,NA,lilac,0,0,NA,NA,NA,3,NA,0.041666667,NA
+flower,flowers,lily,lily,12,0.6,4.583333333,1,0.05,16,NA,0.222222222,NA
+flower,flowers,NA,lily of the valley,0,0,NA,NA,NA,6,NA,0.083333333,NA
+flower,flowers,NA,marigold,0,0,NA,NA,NA,12,NA,0.166666667,NA
+flower,flowers,NA,narcissus,0,0,NA,NA,NA,6,NA,0.083333333,NA
+flower,flowers,NA,nasturtium,0,0,NA,NA,NA,6,NA,0.083333333,NA
+flower,flowers,orchid,orchid,3,0.15,5,NA,NA,11,NA,0.152777778,NA
+flower,flowers,pansy,pansy,2,0.1,10,NA,NA,20,5,0.277777778,0.069444444
+flower,flowers,NA,peony,0,0,NA,NA,NA,2,NA,0.027777778,NA
+flower,flowers,petunia,petunia,4,0.2,4,NA,NA,6,NA,0.083333333,NA
+flower,flowers,poppy,poppy,3,0.15,2.333333333,1,0.05,11,1,0.152777778,0.013888889
+flower,flowers,NA,primrose,0,0,NA,NA,NA,11,4,0.152777778,0.055555556
+flower,flowers,rhododendron,rhododendron,2,0.1,4.5,NA,NA,7,NA,0.097222222,NA
+flower,flowers,rose,rose,19,0.95,3.052631579,6,0.3,64,22,0.888888889,0.305555556
+flower,flowers,snowdrop,snowdrop,2,0.1,10,NA,NA,13,NA,0.180555556,NA
+flower,flowers,sunflower,sunflower,12,0.6,4.416666667,NA,NA,12,2,0.166666667,0.027777778
+flower,flowers,NA,sweetpea,0,0,NA,NA,NA,5,NA,0.069444444,NA
+flower,flowers,tulip,tulip,8,0.4,2.5,3,0.15,39,3,0.541666667,0.041666667
+flower,flowers,violets,violet,3,0.15,4,NA,NA,14,NA,0.194444444,NA
+flower,flowers,NA,wallflower,0,0,NA,NA,NA,5,NA,0.069444444,NA
+fruit,fruit,apple,apple,20,1,1.8,15,0.75,69,30,0.958333333,0.416666667
+fruit,fruit,apricot,apricot,3,0.15,5,NA,NA,10,NA,0.138888889,NA
+fruit,fruit,avocado,avocado,4,0.2,11,NA,NA,11,NA,0.152777778,NA
+fruit,fruit,banana,banana,18,0.9,3.222222222,1,0.05,53,4,0.736111111,0.055555556
+fruit,fruit,blackberries,blackberry,9,0.45,12.77777778,NA,NA,26,NA,0.361111111,NA
+fruit,fruit,blackcurrants,blackcurrant,3,0.15,14,NA,NA,13,NA,0.180555556,NA
+fruit,fruit,blueberries,blueberry,12,0.6,10.75,NA,NA,7,NA,0.097222222,NA
+fruit,fruit,cherries,cherry,5,0.25,8.6,NA,NA,19,NA,0.263888889,NA
+fruit,fruit,clementine,clementine,2,0.1,9.5,NA,NA,0,NA,0,NA
+fruit,fruit,coconut,coconut,2,0.1,18.5,NA,NA,3,NA,0.041666667,NA
+fruit,fruit,cucumber,cucumber,2,0.1,24,NA,NA,0,NA,0,NA
+fruit,fruit,NA,damson,0,0,NA,NA,NA,6,NA,0.083333333,NA
+fruit,fruit,dates,date,3,0.15,16.66666667,NA,NA,7,NA,0.097222222,NA
+fruit,fruit,dragon fruit,dragon fruit,3,0.15,15,NA,NA,0,NA,0,NA
+fruit,fruit,NA,elderberry,0,0,NA,NA,NA,3,NA,0.041666667,NA
+fruit,fruit,NA,fig,0,0,NA,NA,NA,7,NA,0.097222222,NA
+fruit,fruit,gooseberry,gooseberry,4,0.2,15.75,NA,NA,13,NA,0.180555556,NA
+fruit,fruit,grape,grape,15,0.75,7.8,NA,NA,38,NA,0.527777778,NA
+fruit,fruit,grapefruit,grapefruit,9,0.45,9.555555556,NA,NA,24,NA,0.333333333,NA
+fruit,fruit,NA,greengage,0,0,NA,NA,NA,3,NA,0.041666667,NA
+fruit,fruit,guava,guava,5,0.25,8.4,1,0.05,2,NA,0.027777778,NA
+fruit,fruit,kiwi,kiwi,11,0.55,9.454545455,NA,NA,6,NA,0.083333333,NA
+fruit,fruit,lemon,lemon,6,0.3,10.33333333,NA,NA,31,NA,0.430555556,NA
+fruit,fruit,lime,lime,4,0.2,12.5,NA,NA,17,NA,0.236111111,NA
+fruit,fruit,NA,loganberry,0,0,NA,NA,NA,6,NA,0.083333333,NA
+fruit,fruit,NA,lychee,0,0,NA,NA,NA,4,NA,0.055555556,NA
+fruit,fruit,NA,mandarin,0,0,NA,NA,NA,7,NA,0.097222222,NA
+fruit,fruit,mango,mango,13,0.65,8.153846154,NA,NA,17,4,0.236111111,0.055555556
+fruit,fruit,melon,melon,11,0.55,8.909090909,NA,NA,26,3,0.361111111,0.041666667
+fruit,fruit,nectarine,nectarine,2,0.1,9,NA,NA,16,NA,0.222222222,NA
+fruit,fruit,orange,orange,15,0.75,4.2,2,0.1,63,18,0.875,0.25
+fruit,fruit,papaya,papaya,5,0.25,11.6,NA,NA,0,NA,0,NA
+fruit,fruit,passion fruit,passion fruit,7,0.35,12.71428571,NA,NA,16,NA,0.222222222,NA
+fruit,fruit,NA,pawpaw,0,0,NA,NA,NA,4,NA,0.055555556,NA
+fruit,fruit,peach,peach,9,0.45,6.333333333,1,0.05,39,NA,0.541666667,NA
+fruit,fruit,pear,pear,14,0.7,2.857142857,NA,NA,61,3,0.847222222,0.041666667
+fruit,fruit,pineapple,pineapple,11,0.55,7.636363636,NA,NA,29,1,0.402777778,0.013888889
+fruit,fruit,plum,plum,8,0.4,9,NA,NA,33,1,0.458333333,0.013888889
+fruit,fruit,pomegranate,pomegranate,4,0.2,10.75,NA,NA,16,NA,0.222222222,NA
+fruit,fruit,NA,prune,0,0,NA,NA,NA,3,1,0.041666667,0.013888889
+fruit,fruit,raisin,raisin,2,0.1,15,NA,NA,0,NA,0,NA
+fruit,fruit,raspberries,raspberry,8,0.4,11.125,NA,NA,27,NA,0.375,NA
+fruit,fruit,redcurrant,redcurrant,2,0.1,12.5,NA,NA,4,NA,0.055555556,NA
+fruit,fruit,satsuma,satsuma,2,0.1,3.5,NA,NA,7,NA,0.097222222,NA
+fruit,fruit,strawberry,strawberry,16,0.8,9.25,NA,NA,30,NA,0.416666667,NA
+fruit,fruit,sultanas,sultanas,2,0.1,10.5,NA,NA,0,NA,0,NA
+fruit,fruit,tangerine,tangerine,3,0.15,6.666666667,NA,NA,17,NA,0.236111111,NA
+fruit,fruit,tomato,tomato,10,0.5,14.1,NA,NA,0,NA,0,NA
+fruit,fruit,watermelon,watermelon,7,0.35,7.857142857,NA,NA,2,NA,0.027777778,NA
+furniture,furniture,armchair,armchair,3,0.15,5.333333333,NA,NA,22,3,0.305555556,0.041666667
+furniture,furniture,NA,bath,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,bed,bed,14,0.7,6.071428571,NA,NA,50,2,0.694444444,0.027777778
+furniture,furniture,bedside table,bedside table,4,0.2,7,NA,NA,8,NA,0.111111111,NA
+furniture,furniture,NA,bench,0,0,NA,NA,NA,3,NA,0.041666667,NA
+furniture,furniture,bookcase,bookcase,2,0.1,8,NA,NA,13,NA,0.180555556,NA
+furniture,furniture,bookshelf,bookshelf,2,0.1,7,NA,NA,0,NA,0,NA
+furniture,furniture,NA,bureau,0,0,NA,NA,NA,5,NA,0.069444444,NA
+furniture,furniture,cabinet,cabinet,4,0.2,5.5,NA,NA,17,NA,0.236111111,NA
+furniture,furniture,NA,carpet,0,0,NA,NA,NA,17,NA,0.236111111,NA
+furniture,furniture,chair,chair,20,1,1.7,9,0.45,66,45,0.916666667,0.625
+furniture,furniture,NA,chest,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,chest of drawers,chest of drawers,3,0.15,8.333333333,NA,NA,24,NA,0.333333333,NA
+furniture,furniture,coffee table,coffee table,5,0.25,11.4,NA,NA,13,NA,0.180555556,NA
+furniture,furniture,NA,cooker,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,NA,couch,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,cupboard,cupboard,3,0.15,8,NA,NA,26,NA,0.361111111,NA
+furniture,furniture,NA,curtains,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,desk,desk,12,0.6,5.25,1,0.05,31,1,0.430555556,0.013888889
+furniture,furniture,dining table,dining table,2,0.1,3.5,NA,NA,0,NA,0,NA
+furniture,furniture,drawers,drawers,6,0.3,7,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,NA,dresser,0,0,NA,NA,NA,8,NA,0.111111111,NA
+furniture,furniture,NA,dressing table,0,0,NA,NA,NA,20,NA,0.277777778,NA
+furniture,furniture,footstool,footstool,4,0.2,6.75,NA,NA,0,NA,0,NA
+furniture,furniture,fridge,fridge,2,0.1,8.5,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,futon,futon,2,0.1,10,NA,NA,0,NA,0,NA
+furniture,furniture,lamp,lamp,4,0.2,6,NA,NA,25,NA,0.347222222,NA
+furniture,furniture,NA,pouffe,0,0,NA,NA,NA,5,NA,0.069444444,NA
+furniture,furniture,NA,rug,0,0,NA,NA,NA,7,NA,0.097222222,NA
+furniture,furniture,NA,settee,0,0,NA,NA,NA,23,NA,0.319444444,NA
+furniture,furniture,shelves,shelves,4,0.2,9.75,NA,NA,10,NA,0.138888889,NA
+furniture,furniture,NA,sideboard,0,0,NA,NA,NA,23,NA,0.319444444,NA
+furniture,furniture,NA,sink unit,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,sofa,sofa,17,0.85,3.117647059,5,0.25,22,1,0.305555556,0.013888889
+furniture,furniture,stool,stool,4,0.2,6.75,NA,NA,28,1,0.388888889,0.013888889
+furniture,furniture,table,table,18,0.9,2.166666667,5,0.25,67,15,0.930555556,0.208333333
+furniture,furniture,NA,tallboy,0,0,NA,NA,NA,4,NA,0.055555556,NA
+furniture,furniture,NA,television,0,0,NA,NA,NA,9,NA,0.125,NA
+furniture,furniture,tv,tv,2,0.1,3.5,NA,NA,0,NA,0,NA
+furniture,furniture,tv stand,tv stand,4,0.2,11,NA,NA,0,NA,0,NA
+furniture,furniture,wardrobe,wardrobe,13,0.65,6.769230769,NA,NA,40,1,0.555555556,0.013888889
+insect,insects,ant,ant,10,0.5,2.9,1,0.05,49,22,0.680555556,0.305555556
+insect,insects,NA,aphid,0,0,NA,NA,NA,3,NA,0.041666667,NA
+insect,insects,bee,bee,10,0.5,6.5,1,0.05,45,3,0.625,0.041666667
+insect,insects,beetle,beetle,8,0.4,5.25,1,0.05,34,3,0.472222222,0.041666667
+insect,insects,NA,bluebottle,0,0,NA,NA,NA,7,NA,0.097222222,NA
+insect,insects,bumblebee,bumblebee,3,0.15,6,NA,NA,0,NA,0,NA
+insect,insects,butterfly,butterfly,8,0.4,6,NA,NA,30,2,0.416666667,0.027777778
+insect,insects,caterpillar,caterpillar,3,0.15,6,NA,NA,10,NA,0.138888889,NA
+insect,insects,centipede,centipede,6,0.3,6.833333333,2,0.1,10,NA,0.138888889,NA
+insect,insects,cockroach,cockroach,12,0.6,4.583333333,NA,NA,28,4,0.388888889,0.055555556
+insect,insects,cricket,cricket,5,0.25,4.6,1,0.05,3,NA,0.041666667,NA
+insect,insects,daddy-long-legs,daddy-long-legs,2,0.1,5.5,NA,NA,8,NA,0.111111111,NA
+insect,insects,dragonfly,dragonfly,3,0.15,6.666666667,NA,NA,24,NA,0.333333333,NA
+insect,insects,dung beetle,dung beetle,2,0.1,6.5,NA,NA,0,NA,0,NA
+insect,insects,earwig,earwig,2,0.1,11.5,NA,NA,10,NA,0.138888889,NA
+insect,insects,NA,flea,0,0,NA,NA,NA,14,1,0.194444444,0.013888889
+insect,insects,fly,fly,10,0.5,4.1,1,0.05,44,15,0.611111111,0.208333333
+insect,insects,NA,gnat,0,0,NA,NA,NA,8,NA,0.111111111,NA
+insect,insects,grasshopper,grasshopper,8,0.4,4.375,1,0.05,8,NA,0.111111111,NA
+insect,insects,greenfly,greenfly,2,0.1,7.5,NA,NA,7,NA,0.097222222,NA
+insect,insects,NA,hornet,0,0,NA,NA,NA,9,NA,0.125,NA
+insect,insects,NA,horsefly,0,0,NA,NA,NA,5,NA,0.069444444,NA
+insect,insects,housefly,housefly,2,0.1,4.5,NA,NA,13,2,0.180555556,0.027777778
+insect,insects,ladybird,ladybird,9,0.45,4.222222222,2,0.1,17,2,0.236111111,0.027777778
+insect,insects,NA,locust,0,0,NA,NA,NA,7,NA,0.097222222,NA
+insect,insects,NA,louse,0,0,NA,NA,NA,7,NA,0.097222222,NA
+insect,insects,NA,midge,0,0,NA,NA,NA,4,NA,0.055555556,NA
+insect,insects,millipede,millipede,4,0.2,7,NA,NA,4,NA,0.055555556,NA
+insect,insects,NA,mite,0,0,NA,NA,NA,3,NA,0.041666667,NA
+insect,insects,mosquito,mosquito,4,0.2,4.25,2,0.1,29,NA,0.402777778,NA
+insect,insects,moth,moth,5,0.25,7.2,NA,NA,19,NA,0.263888889,NA
+insect,insects,scorpions,scorpion,2,0.1,7,NA,NA,3,NA,0.041666667,NA
+insect,insects,spider,spider,14,0.7,3.285714286,5,0.25,40,9,0.555555556,0.125
+insect,insects,stick insect,stick insect,3,0.15,9.333333333,NA,NA,7,NA,0.097222222,NA
+insect,insects,NA,termite,0,0,NA,NA,NA,7,NA,0.097222222,NA
+insect,insects,NA,tick,0,0,NA,NA,NA,5,NA,0.069444444,NA
+insect,insects,wasp,wasp,9,0.45,6.888888889,NA,NA,41,3,0.569444444,0.041666667
+insect,insects,woodlouse,woodlouse,4,0.2,6.25,1,0.05,9,NA,0.125,NA
+insect,insects,worm,worm,3,0.15,6.666666667,NA,NA,4,NA,0.055555556,NA
+sport,sports,american football,american football,4,0.2,5.5,NA,NA,0,NA,0,NA
+sport,sports,NA,archery,0,0,NA,NA,NA,6,NA,0.083333333,NA
+sport,sports,athletics,athletics,7,0.35,11.14285714,NA,NA,24,NA,0.333333333,NA
+sport,sports,badminton,badminton,9,0.45,7.555555556,NA,NA,41,3,0.569444444,0.041666667
+sport,sports,baseball,baseball,5,0.25,6.2,NA,NA,13,NA,0.180555556,NA
+sport,sports,basketball,basketball,16,0.8,5.9375,NA,NA,19,NA,0.263888889,NA
+sport,sports,NA,bowls,0,0,NA,NA,NA,6,NA,0.083333333,NA
+sport,sports,NA,boxing,0,0,NA,NA,NA,9,1,0.125,0.013888889
+sport,sports,NA,canoeing,0,0,NA,NA,NA,13,NA,0.180555556,NA
+sport,sports,cheerleading,cheerleading,2,0.1,4.5,NA,NA,0,NA,0,NA
+sport,sports,NA,climbing,0,0,NA,NA,NA,4,NA,0.055555556,NA
+sport,sports,cricket,cricket,8,0.4,6.875,NA,NA,36,6,0.5,0.083333333
+sport,sports,croquet,croquet,2,0.1,7.5,NA,NA,4,NA,0.055555556,NA
+sport,sports,NA,cross-country,0,0,NA,NA,NA,5,NA,0.069444444,NA
+sport,sports,curling,curling,2,0.1,10,NA,NA,0,NA,0,NA
+sport,sports,cycling,cycling,2,0.1,13.5,NA,NA,4,NA,0.055555556,NA
+sport,sports,dance,dance,4,0.2,9,NA,NA,0,NA,0,NA
+sport,sports,darts,darts,4,0.2,10.75,NA,NA,8,NA,0.111111111,NA
+sport,sports,NA,discus,0,0,NA,NA,NA,5,NA,0.069444444,NA
+sport,sports,diving,diving,5,0.25,13.6,NA,NA,5,NA,0.069444444,NA
+sport,sports,dodgeball,dodgeball,3,0.15,9.333333333,NA,NA,0,NA,0,NA
+sport,sports,fencing,fencing,3,0.15,10.33333333,NA,NA,7,NA,0.097222222,NA
+sport,sports,NA,fishing,0,0,NA,NA,NA,6,NA,0.083333333,NA
+sport,sports,football,football,18,0.9,2.055555556,9,0.45,0,NA,0,NA
+sport,sports,futsal,futsal,2,0.1,11,NA,NA,0,NA,0,NA
+sport,sports,golf,golf,6,0.3,6.166666667,NA,NA,17,3,0.236111111,0.041666667
+sport,sports,gymnastics,gymnastics,9,0.45,9.222222222,1,0.05,12,1,0.166666667,0.013888889
+sport,sports,handball,handball,4,0.2,7.5,NA,NA,2,NA,0.027777778,NA
+sport,sports,NA,hang-gliding,0,0,NA,NA,NA,5,NA,0.069444444,NA
+sport,sports,NA,high jump,0,0,NA,NA,NA,8,NA,0.111111111,NA
+sport,sports,hiking,hiking,2,0.1,7.5,NA,NA,0,NA,0,NA
+sport,sports,hockey,hockey,9,0.45,6.555555556,NA,NA,45,5,0.625,0.069444444
+sport,sports,horse riding,horse riding,3,0.15,6,NA,NA,0,NA,0,NA
+sport,sports,NA,hunting,0,0,NA,NA,NA,2,NA,0.027777778,NA
+sport,sports,NA,hurdling,0,0,NA,NA,NA,7,NA,0.097222222,NA
+sport,sports,ice hockey,ice hockey,3,0.15,6.666666667,NA,NA,6,NA,0.083333333,NA
+sport,sports,ice skating,ice skating,2,0.1,6.5,NA,NA,4,NA,0.055555556,NA
+sport,sports,javelin,javelin,2,0.1,9,NA,NA,7,NA,0.097222222,NA
+sport,sports,NA,jogging,0,0,NA,NA,NA,4,NA,0.055555556,NA
+sport,sports,judo,judo,3,0.15,14.33333333,NA,NA,6,1,0.083333333,0.013888889
+sport,sports,karate,karate,4,0.2,14.5,NA,NA,5,NA,0.069444444,NA
+sport,sports,lacrosse,lacrosse,6,0.3,11.33333333,NA,NA,15,NA,0.208333333,NA
+sport,sports,NA,long jump,0,0,NA,NA,NA,9,NA,0.125,NA
+sport,sports,NA,motor racing,0,0,NA,NA,NA,4,NA,0.055555556,NA
+sport,sports,NA,mountaineering,0,0,NA,NA,NA,3,NA,0.041666667,NA
+sport,sports,netball,netball,11,0.55,5.272727273,1,0.05,0,NA,0,NA
+sport,sports,NA,parachuting,0,0,NA,NA,NA,5,NA,0.069444444,NA
+sport,sports,polo,polo,2,0.1,15.5,NA,NA,4,NA,0.055555556,NA
+sport,sports,pool,pool,4,0.2,11,NA,NA,0,NA,0,NA
+sport,sports,NA,riding,0,0,NA,NA,NA,17,1,0.236111111,0.013888889
+sport,sports,NA,rifleshooting,0,0,NA,NA,NA,2,NA,0.027777778,NA
+sport,sports,rounders,rounders,3,0.15,12,NA,NA,11,1,0.152777778,0.013888889
+sport,sports,NA,rowing,0,0,NA,NA,NA,6,NA,0.083333333,NA
+sport,sports,rugby,rugby,15,0.75,4.6,4,0.2,47,3,0.652777778,0.041666667
+sport,sports,rugby league,rugby league,2,0.1,4.5,1,0.05,0,NA,0,NA
+sport,sports,running,running,8,0.4,9.625,NA,NA,19,1,0.263888889,0.013888889
+sport,sports,sailing,sailing,2,0.1,15.5,NA,NA,9,NA,0.125,NA
+sport,sports,NA,scuba-diving,0,0,NA,NA,NA,4,NA,0.055555556,NA
+sport,sports,NA,skating,0,0,NA,NA,NA,3,NA,0.041666667,NA
+sport,sports,skiing,skiing,3,0.15,9.333333333,NA,NA,14,1,0.194444444,0.013888889
+sport,sports,snooker,snooker,4,0.2,12,NA,NA,0,NA,0,NA
+sport,sports,snowboarding,snowboarding,2,0.1,13,NA,NA,0,NA,0,NA
+sport,sports,NA,soccer,0,0,NA,NA,NA,11,2,0.152777778,0.027777778
+sport,sports,sprinting,sprinting,2,0.1,10.5,NA,NA,0,NA,0,NA
+sport,sports,squash,squash,4,0.2,15.25,NA,NA,42,9,0.583333333,0.125
+sport,sports,swimming,swimming,15,0.75,7.266666667,2,0.1,49,3,0.680555556,0.041666667
+sport,sports,tennis,tennis,11,0.55,7.454545455,1,0.05,53,15,0.736111111,0.208333333
+sport,sports,volleyball,volleyball,6,0.3,7.833333333,1,0.05,17,NA,0.236111111,NA
+sport,sports,water polo,water polo,5,0.25,8.4,NA,NA,4,NA,0.055555556,NA
+sport,sports,NA,wind surfing,0,0,NA,NA,NA,6,NA,0.083333333,NA
+sport,sports,NA,wrestling,0,0,NA,NA,NA,5,NA,0.069444444,NA
+vegetable,vegetables,NA,artichoke,0,0,NA,NA,NA,6,1,0.083333333,0.013888889
+vegetable,vegetables,asparagus,asparagus,3,0.15,9,NA,NA,11,NA,0.152777778,NA
+vegetable,vegetables,aubergine,aubergine,9,0.45,5.666666667,1,0.05,17,2,0.236111111,0.027777778
+vegetable,vegetables,beans,bean,2,0.1,6.5,NA,NA,32,NA,0.444444444,NA
+vegetable,vegetables,bean sprouts,bean sprout,3,0.15,8.666666667,NA,NA,0,NA,0,NA
+vegetable,vegetables,beetroot,beetroot,4,0.2,6,1,0.05,15,1,0.208333333,0.013888889
+vegetable,vegetables,NA,broad bean,0,0,NA,NA,NA,8,NA,0.111111111,NA
+vegetable,vegetables,broccoli,broccoli,15,0.75,5.466666667,2,0.1,20,1,0.277777778,0.013888889
+vegetable,vegetables,brussels sprouts,brussels sprout,5,0.25,6.8,NA,NA,0,NA,0,NA
+vegetable,vegetables,butternut squash,butternut squash,3,0.15,7.666666667,NA,NA,0,NA,0,NA
+vegetable,vegetables,cabbage,cabbage,12,0.6,5.666666667,1,0.05,56,10,0.777777778,0.138888889
+vegetable,vegetables,carrot,carrot,18,0.9,2.666666667,8,0.4,62,21,0.861111111,0.291666667
+vegetable,vegetables,cauliflower,cauliflower,10,0.5,7.2,1,0.05,41,3,0.569444444,0.041666667
+vegetable,vegetables,NA,celery,0,0,NA,NA,NA,16,NA,0.222222222,NA
+vegetable,vegetables,NA,chilli,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vegetable,vegetables,NA,corn,0,0,NA,NA,NA,8,NA,0.111111111,NA
+vegetable,vegetables,courgette,courgette,4,0.2,8.5,NA,NA,12,NA,0.166666667,NA
+vegetable,vegetables,cucumber,cucumber,9,0.45,5.333333333,2,0.1,14,NA,0.194444444,NA
+vegetable,vegetables,NA,french bean,0,0,NA,NA,NA,5,NA,0.069444444,NA
+vegetable,vegetables,NA,garlic,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vegetable,vegetables,green beans,green bean,5,0.25,9.8,NA,NA,0,NA,0,NA
+vegetable,vegetables,NA,green pepper,0,0,NA,NA,NA,5,NA,0.069444444,NA
+vegetable,vegetables,kale,kale,3,0.15,6.333333333,NA,NA,4,NA,0.055555556,NA
+vegetable,vegetables,NA,kidney beans,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vegetable,vegetables,leek,leek,2,0.1,5,NA,NA,18,1,0.25,0.013888889
+vegetable,vegetables,NA,lentils,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vegetable,vegetables,lettuce,lettuce,10,0.5,5.4,1,0.05,32,1,0.444444444,0.013888889
+vegetable,vegetables,mange tout,mange tout,2,0.1,19.5,NA,NA,0,NA,0,NA
+vegetable,vegetables,NA,marrow,0,0,NA,NA,NA,17,2,0.236111111,0.027777778
+vegetable,vegetables,mushrooms,mushroom,2,0.1,6.5,NA,NA,5,NA,0.069444444,NA
+vegetable,vegetables,onion,onion,8,0.4,4.625,1,0.05,38,7,0.527777778,0.097222222
+vegetable,vegetables,parsnips,parsnip,10,0.5,7.6,NA,NA,18,NA,0.25,NA
+vegetable,vegetables,peas,pea,9,0.45,8.333333333,NA,NA,50,2,0.694444444,0.027777778
+vegetable,vegetables,pepper,pepper,8,0.4,6.125,NA,NA,16,NA,0.222222222,NA
+vegetable,vegetables,potato,potato,6,0.3,9.333333333,NA,NA,57,11,0.791666667,0.152777778
+vegetable,vegetables,pumpkin,pumpkin,2,0.1,9.5,NA,NA,2,NA,0.027777778,NA
+vegetable,vegetables,radish,radish,2,0.1,9.5,NA,NA,7,NA,0.097222222,NA
+vegetable,vegetables,NA,runner bean,0,0,NA,NA,NA,13,NA,0.180555556,NA
+vegetable,vegetables,spinach,spinach,9,0.45,7.888888889,NA,NA,15,2,0.208333333,0.027777778
+vegetable,vegetables,NA,spring greens,0,0,NA,NA,NA,6,NA,0.083333333,NA
+vegetable,vegetables,NA,spring onion,0,0,NA,NA,NA,5,NA,0.069444444,NA
+vegetable,vegetables,sprouts,sprout,4,0.2,10,NA,NA,20,NA,0.277777778,NA
+vegetable,vegetables,swede,swede,6,0.3,6.5,1,0.05,29,1,0.402777778,0.013888889
+vegetable,vegetables,sweet potato,sweet potato,3,0.15,9.666666667,NA,NA,0,NA,0,NA
+vegetable,vegetables,sweetcorn,sweetcorn,6,0.3,9.166666667,NA,NA,10,NA,0.138888889,NA
+vegetable,vegetables,tomato,tomato,5,0.25,3.4,1,0.05,33,1,0.458333333,0.013888889
+vegetable,vegetables,turnip,turnip,5,0.25,7.6,NA,NA,31,NA,0.430555556,NA
+vegetable,vegetables,NA,watercress,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vegetable,vegetables,NA,yam,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vehicle,vehicles,NA,aeroplane,0,0,NA,NA,NA,23,NA,0.319444444,NA
+vehicle,vehicles,NA,airship,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vehicle,vehicles,ambulance,ambulance,2,0.1,6.5,1,0.05,3,NA,0.041666667,NA
+vehicle,vehicles,NA,barge,0,0,NA,NA,NA,5,NA,0.069444444,NA
+vehicle,vehicles,bicycle,bicycle,10,0.5,5.2,NA,NA,45,NA,0.625,NA
+vehicle,vehicles,boat,boat,6,0.3,6.666666667,NA,NA,17,NA,0.236111111,NA
+vehicle,vehicles,NA,buggy,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,bus,bus,11,0.55,4.636363636,NA,NA,45,2,0.625,0.027777778
+vehicle,vehicles,NA,canoe,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vehicle,vehicles,car,car,19,0.95,1.052631579,18,0.9,66,58,0.916666667,0.805555556
+vehicle,vehicles,NA,carriage,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,NA,cart,0,0,NA,NA,NA,10,NA,0.138888889,NA
+vehicle,vehicles,coach,coach,4,0.2,7.5,NA,NA,17,NA,0.236111111,NA
+vehicle,vehicles,NA,ferry,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vehicle,vehicles,NA,fire engine,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,NA,Ford/Fiesta/Mini,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,NA,forklift truck,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,four-by-four,four-by-four,4,0.2,8.75,NA,NA,0,NA,0,NA
+vehicle,vehicles,heavy goods vehicle,heavy goods vehicle,2,0.1,5.5,NA,NA,0,NA,0,NA
+vehicle,vehicles,helicopter,helicopter,6,0.3,7.833333333,NA,NA,7,NA,0.097222222,NA
+vehicle,vehicles,NA,horse,0,0,NA,NA,NA,7,NA,0.097222222,NA
+vehicle,vehicles,NA,hovercraft,0,0,NA,NA,NA,9,NA,0.125,NA
+vehicle,vehicles,NA,jeep,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vehicle,vehicles,NA,juggernaut,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,lorry,lorry,13,0.65,3.538461538,NA,NA,50,2,0.694444444,0.027777778
+vehicle,vehicles,NA,milk float,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,minibus,minibus,4,0.2,6.25,NA,NA,0,NA,0,NA
+vehicle,vehicles,moped,moped,3,0.15,12.66666667,NA,NA,10,NA,0.138888889,NA
+vehicle,vehicles,motorbike,motorbike,14,0.7,5.571428571,NA,NA,34,1,0.472222222,0.013888889
+vehicle,vehicles,NA,motorcycle,0,0,NA,NA,NA,9,NA,0.125,NA
+vehicle,vehicles,plane,plane,14,0.7,6.571428571,NA,NA,13,1,0.180555556,0.013888889
+vehicle,vehicles,police van,police van,2,0.1,5.5,NA,NA,0,NA,0,NA
+vehicle,vehicles,NA,pram,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vehicle,vehicles,NA,pushbike,0,0,NA,NA,NA,7,NA,0.097222222,NA
+vehicle,vehicles,NA,raft,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vehicle,vehicles,NA,rickshaw,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vehicle,vehicles,NA,rocket,0,0,NA,NA,NA,4,NA,0.055555556,NA
+vehicle,vehicles,scooter,scooter,4,0.2,8,NA,NA,7,NA,0.097222222,NA
+vehicle,vehicles,NA,ship,0,0,NA,NA,NA,19,NA,0.263888889,NA
+vehicle,vehicles,skateboard,skateboard,2,0.1,9.5,NA,NA,3,NA,0.041666667,NA
+vehicle,vehicles,NA,spaceship,0,0,NA,NA,NA,3,NA,0.041666667,NA
+vehicle,vehicles,NA,steamroller,0,0,NA,NA,NA,2,NA,0.027777778,NA
+vehicle,vehicles,NA,tandem,0,0,NA,NA,NA,7,NA,0.097222222,NA
+vehicle,vehicles,NA,tank,0,0,NA,NA,NA,12,NA,0.166666667,NA
+vehicle,vehicles,taxi,taxi,3,0.15,5.666666667,NA,NA,5,1,0.069444444,0.013888889
+vehicle,vehicles,tractor,tractor,3,0.15,7.333333333,NA,NA,10,NA,0.138888889,NA
+vehicle,vehicles,train,train,8,0.4,7.625,NA,NA,41,NA,0.569444444,NA
+vehicle,vehicles,NA,tram,0,0,NA,NA,NA,18,NA,0.25,NA
+vehicle,vehicles,NA,tricycle,0,0,NA,NA,NA,7,NA,0.097222222,NA
+vehicle,vehicles,truck,truck,9,0.45,3.333333333,NA,NA,20,NA,0.277777778,NA
+vehicle,vehicles,van,van,11,0.55,4.727272727,NA,NA,35,1,0.486111111,0.013888889
+vehicle,vehicles,wagon,wagon,2,0.1,2.5,NA,NA,6,NA,0.083333333,NA
+weapon,weapons,air rifle,air rifle,2,0.1,7,NA,NA,0,NA,0,NA
+weapon,weapons,NA,airgun,0,0,NA,NA,NA,4,NA,0.055555556,NA
+weapon,weapons,arrow,arrow,2,0.1,8.5,NA,NA,15,1,0.208333333,0.013888889
+weapon,weapons,NA,atom bomb,0,0,NA,NA,NA,4,1,0.055555556,0.013888889
+weapon,weapons,axe,axe,3,0.15,4,NA,NA,8,NA,0.111111111,NA
+weapon,weapons,baseball bat,baseball bat,4,0.2,5.75,NA,NA,0,NA,0,NA
+weapon,weapons,NA,bayonet,0,0,NA,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,NA,bazooka,0,0,NA,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,bomb,bomb,3,0.15,3.666666667,NA,NA,37,3,0.513888889,0.041666667
+weapon,weapons,bow and arrow,bow and arrow,2,0.1,3.5,NA,NA,18,NA,0.25,NA
+weapon,weapons,NA,brick,0,0,NA,NA,NA,4,NA,0.055555556,NA
+weapon,weapons,NA,cannon,0,0,NA,NA,NA,19,NA,0.263888889,NA
+weapon,weapons,NA,catapult,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,NA,chain,0,0,NA,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,NA,club,0,0,NA,NA,NA,16,NA,0.222222222,NA
+weapon,weapons,crossbow,crossbow,3,0.15,8.333333333,NA,NA,7,NA,0.097222222,NA
+weapon,weapons,crowbar,crowbar,2,0.1,4,NA,NA,0,NA,0,NA
+weapon,weapons,NA,cutlass,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,dagger,dagger,4,0.2,5.75,NA,NA,20,1,0.277777778,0.013888889
+weapon,weapons,NA,explosive,0,0,NA,NA,NA,2,NA,0.027777778,NA
+weapon,weapons,fists,fist,3,0.15,4.666666667,NA,NA,6,NA,0.083333333,NA
+weapon,weapons,NA,grenade,0,0,NA,NA,NA,15,NA,0.208333333,NA
+weapon,weapons,gun,gun,19,0.95,1.842105263,10,0.5,59,37,0.819444444,0.513888889
+weapon,weapons,hammer,hammer,2,0.1,6.5,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,NA,hatchet,0,0,NA,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,knife,knife,18,0.9,1.722222222,8,0.4,53,7,0.736111111,0.097222222
+weapon,weapons,NA,lance,0,0,NA,NA,NA,6,NA,0.083333333,NA
+weapon,weapons,NA,longbow,0,0,NA,NA,NA,4,NA,0.055555556,NA
+weapon,weapons,NA,machete,0,0,NA,NA,NA,2,NA,0.027777778,NA
+weapon,weapons,machine gun,machine gun,3,0.15,8,NA,NA,9,NA,0.125,NA
+weapon,weapons,NA,missile,0,0,NA,NA,NA,7,NA,0.097222222,NA
+weapon,weapons,NA,mortar,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,NA,nuclear bomb,0,0,NA,NA,NA,7,1,0.097222222,0.013888889
+weapon,weapons,NA,pistol,0,0,NA,NA,NA,22,2,0.305555556,0.027777778
+weapon,weapons,NA,razor blade,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,NA,revolver,0,0,NA,NA,NA,6,NA,0.083333333,NA
+weapon,weapons,rifle,rifle,2,0.1,3,NA,NA,34,4,0.472222222,0.055555556
+weapon,weapons,rock,rock,2,0.1,7,NA,NA,0,NA,0,NA
+weapon,weapons,NA,rocket,0,0,NA,NA,NA,8,NA,0.111111111,NA
+weapon,weapons,NA,rope,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,NA,sabre,0,0,NA,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,shield,shield,3,0.15,5,NA,NA,0,NA,0,NA
+weapon,weapons,shotgun,shotgun,2,0.1,7.5,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,NA,slingshot,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,spear,spear,2,0.1,3.5,NA,NA,24,2,0.333333333,0.027777778
+weapon,weapons,NA,stick,0,0,NA,NA,NA,7,1,0.097222222,0.013888889
+weapon,weapons,NA,stone,0,0,NA,NA,NA,7,NA,0.097222222,NA
+weapon,weapons,sword,sword,12,0.6,3.75,1,0.05,38,5,0.527777778,0.069444444
+weapon,weapons,taser,taser,3,0.15,5.333333333,NA,NA,0,NA,0,NA
+weapon,weapons,NA,torpedo,0,0,NA,NA,NA,5,NA,0.069444444,NA
+weapon,weapons,NA,truncheon,0,0,NA,NA,NA,8,NA,0.111111111,NA
+weapon,weapons,NA,whip,0,0,NA,NA,NA,3,NA,0.041666667,NA
+weapon,weapons,words,words,2,0.1,5,NA,NA,0,NA,0,NA

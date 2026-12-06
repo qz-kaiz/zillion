@@ -1,0 +1,425 @@
+{
+ "id": "entertainment-halftime-performer",
+ "fetchedAt": "2026-12-06T10:03:16.735Z",
+ "popularity": "pageviews",
+ "answers": [
+  {
+   "name": "Michael Jackson",
+   "aliases": [],
+   "wiki": "Michael Jackson",
+   "popularity": 1181168
+  },
+  {
+   "name": "Prince",
+   "aliases": [],
+   "wiki": "Prince (musician)",
+   "popularity": 490405
+  },
+  {
+   "name": "Beyoncé",
+   "aliases": [
+    "Beyonce"
+   ],
+   "wiki": "Beyoncé",
+   "popularity": 346753
+  },
+  {
+   "name": "Rihanna",
+   "aliases": [],
+   "wiki": "Rihanna",
+   "popularity": 425764
+  },
+  {
+   "name": "Usher",
+   "aliases": [],
+   "wiki": "Usher",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kendrick Lamar",
+   "aliases": [
+    "Kendrick"
+   ],
+   "wiki": "Kendrick Lamar",
+   "popularity": 202402
+  },
+  {
+   "name": "The Weeknd",
+   "aliases": [
+    "Weeknd"
+   ],
+   "wiki": "The Weeknd",
+   "popularity": 355118
+  },
+  {
+   "name": "Shakira",
+   "aliases": [],
+   "wiki": "Shakira",
+   "popularity": 336172
+  },
+  {
+   "name": "Jennifer Lopez",
+   "aliases": [
+    "J.Lo",
+    "JLo"
+   ],
+   "wiki": "Jennifer Lopez",
+   "popularity": 619397
+  },
+  {
+   "name": "Dr. Dre",
+   "aliases": [
+    "Dr Dre"
+   ],
+   "wiki": "Dr. Dre",
+   "popularity": 163025
+  },
+  {
+   "name": "Snoop Dogg",
+   "aliases": [
+    "Snoop"
+   ],
+   "wiki": "Snoop Dogg",
+   "popularity": 265344
+  },
+  {
+   "name": "Eminem",
+   "aliases": [],
+   "wiki": "Eminem",
+   "popularity": 516786
+  },
+  {
+   "name": "50 Cent",
+   "aliases": [],
+   "wiki": "50 Cent",
+   "popularity": 314323
+  },
+  {
+   "name": "Mary J. Blige",
+   "aliases": [
+    "Mary J Blige"
+   ],
+   "wiki": "Mary J. Blige",
+   "popularity": 102495
+  },
+  {
+   "name": "Lady Gaga",
+   "aliases": [],
+   "wiki": "Lady Gaga",
+   "popularity": 396472
+  },
+  {
+   "name": "Katy Perry",
+   "aliases": [],
+   "wiki": "Katy Perry",
+   "popularity": 888899
+  },
+  {
+   "name": "Bruno Mars",
+   "aliases": [],
+   "wiki": "Bruno Mars",
+   "popularity": 509391
+  },
+  {
+   "name": "Coldplay",
+   "aliases": [],
+   "wiki": "Coldplay",
+   "popularity": 119000
+  },
+  {
+   "name": "Justin Timberlake",
+   "aliases": [],
+   "wiki": "Justin Timberlake",
+   "popularity": 402970
+  },
+  {
+   "name": "Madonna",
+   "aliases": [],
+   "wiki": "Madonna",
+   "popularity": 526583
+  },
+  {
+   "name": "Maroon 5",
+   "aliases": [],
+   "wiki": "Maroon 5",
+   "popularity": 92949
+  },
+  {
+   "name": "Travis Scott",
+   "aliases": [],
+   "wiki": "Travis Scott",
+   "popularity": 303182
+  },
+  {
+   "name": "Big Boi",
+   "aliases": [],
+   "wiki": "Big Boi",
+   "popularity": 36689
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "aliases": [],
+   "wiki": "Red Hot Chili Peppers",
+   "popularity": 225905
+  },
+  {
+   "name": "Missy Elliott",
+   "aliases": [],
+   "wiki": "Missy Elliott",
+   "popularity": 69776
+  },
+  {
+   "name": "Lenny Kravitz",
+   "aliases": [],
+   "wiki": "Lenny Kravitz",
+   "popularity": 352938
+  },
+  {
+   "name": "The Black Eyed Peas",
+   "aliases": [
+    "Black Eyed Peas"
+   ],
+   "wiki": "Black Eyed Peas",
+   "popularity": 135241
+  },
+  {
+   "name": "The Who",
+   "aliases": [],
+   "wiki": "The Who",
+   "popularity": 151965
+  },
+  {
+   "name": "Bruce Springsteen",
+   "aliases": [],
+   "wiki": "Bruce Springsteen",
+   "popularity": 242248
+  },
+  {
+   "name": "Tom Petty",
+   "aliases": [
+    "Tom Petty and the Heartbreakers"
+   ],
+   "wiki": "Tom Petty",
+   "popularity": 230429
+  },
+  {
+   "name": "Rolling Stones",
+   "aliases": [
+    "The Rolling Stones"
+   ],
+   "wiki": "The Rolling Stones",
+   "popularity": 287067
+  },
+  {
+   "name": "Paul McCartney",
+   "aliases": [],
+   "wiki": "Paul McCartney",
+   "popularity": 652636
+  },
+  {
+   "name": "Janet Jackson",
+   "aliases": [],
+   "wiki": "Janet Jackson",
+   "popularity": 272446
+  },
+  {
+   "name": "U2",
+   "aliases": [],
+   "wiki": "U2",
+   "popularity": 420063
+  },
+  {
+   "name": "Aerosmith",
+   "aliases": [],
+   "wiki": "Aerosmith",
+   "popularity": 149671
+  },
+  {
+   "name": "NSYNC",
+   "aliases": [
+    "N Sync",
+    "*NSYNC"
+   ],
+   "wiki": "NSYNC",
+   "popularity": 124679
+  },
+  {
+   "name": "Britney Spears",
+   "aliases": [],
+   "wiki": "Britney Spears",
+   "popularity": 419711
+  },
+  {
+   "name": "Gloria Estefan",
+   "aliases": [],
+   "wiki": "Gloria Estefan",
+   "popularity": 79812
+  },
+  {
+   "name": "Stevie Wonder",
+   "aliases": [],
+   "wiki": "Stevie Wonder",
+   "popularity": 396185
+  },
+  {
+   "name": "Christina Aguilera",
+   "aliases": [],
+   "wiki": "Christina Aguilera",
+   "popularity": 225056
+  },
+  {
+   "name": "Phil Collins",
+   "aliases": [],
+   "wiki": "Phil Collins",
+   "popularity": 774397
+  },
+  {
+   "name": "Diana Ross",
+   "aliases": [],
+   "wiki": "Diana Ross",
+   "popularity": 235943
+  },
+  {
+   "name": "Gwen Stefani",
+   "aliases": [
+    "No Doubt"
+   ],
+   "wiki": "No Doubt",
+   "popularity": 77603
+  },
+  {
+   "name": "Sting",
+   "aliases": [],
+   "wiki": "Sting",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Shania Twain",
+   "aliases": [],
+   "wiki": "Shania Twain",
+   "popularity": 196485
+  },
+  {
+   "name": "Kid Rock",
+   "aliases": [],
+   "wiki": "Kid Rock",
+   "popularity": 222579
+  },
+  {
+   "name": "Bad Bunny",
+   "aliases": [],
+   "wiki": "Bad Bunny",
+   "popularity": 194818
+  },
+  {
+   "name": "Tom Jones",
+   "aliases": [],
+   "wiki": "Tom Jones",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Nelly",
+   "aliases": [],
+   "wiki": "Nelly",
+   "popularity": 238841
+  },
+  {
+   "name": "P. Diddy",
+   "aliases": [
+    "Diddy",
+    "Puff Daddy"
+   ],
+   "wiki": "Sean Combs",
+   "popularity": 424131
+  },
+  {
+   "name": "Anderson .Paak",
+   "aliases": [
+    "Anderson Paak"
+   ],
+   "wiki": "Anderson .Paak",
+   "popularity": 114628
+  },
+  {
+   "name": "SZA",
+   "aliases": [],
+   "wiki": "SZA",
+   "popularity": 172865
+  },
+  {
+   "name": "Ludacris",
+   "aliases": [],
+   "wiki": "Ludacris",
+   "popularity": 105439
+  },
+  {
+   "name": "Lil Jon",
+   "aliases": [],
+   "wiki": "Lil Jon",
+   "popularity": 83810
+  },
+  {
+   "name": "Toni Braxton",
+   "aliases": [],
+   "wiki": "Toni Braxton",
+   "popularity": 91645
+  },
+  {
+   "name": "Boyz II Men",
+   "aliases": [],
+   "wiki": "Boyz II Men",
+   "popularity": 71911
+  },
+  {
+   "name": "Smokey Robinson",
+   "aliases": [],
+   "wiki": "Smokey Robinson",
+   "popularity": 71797
+  },
+  {
+   "name": "Martha Reeves",
+   "aliases": [],
+   "wiki": "Martha Reeves",
+   "popularity": 14927
+  },
+  {
+   "name": "Queen Latifah",
+   "aliases": [],
+   "wiki": "Queen Latifah",
+   "popularity": 352863
+  },
+  {
+   "name": "Savion Glover",
+   "aliases": [],
+   "wiki": "Savion Glover",
+   "popularity": 9772
+  },
+  {
+   "name": "Lil Wayne",
+   "aliases": [],
+   "wiki": "Lil Wayne",
+   "popularity": 195873
+  },
+  {
+   "name": "Pink",
+   "aliases": [],
+   "wiki": "Pink (singer)",
+   "popularity": 249927
+  },
+  {
+   "name": "Jessie J",
+   "aliases": [],
+   "wiki": "Jessie J",
+   "popularity": 71395
+  },
+  {
+   "name": "Chris Stapleton",
+   "aliases": [],
+   "wiki": "Chris Stapleton",
+   "popularity": 113542
+  }
+ ]
+}

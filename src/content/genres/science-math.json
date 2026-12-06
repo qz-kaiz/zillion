@@ -2,914 +2,5585 @@
   "genre": "science-math",
   "questions": [
     {
-      "id": "q003",
-      "prompt": "Name a chemical element whose symbol is a single letter.",
+      "id": "science-chemical-element",
+      "prompt": "Name a chemical element.",
       "tags": [
         "genre:science-math",
-        "category:science"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "hydrogen",
-          "canonical": "Hydrogen",
+          "id": "aluminium",
+          "canonical": "Aluminium",
           "aliases": [
-            "H"
-          ]
+            "Aluminum"
+          ],
+          "popularity": 90016
         },
         {
-          "id": "boron",
-          "canonical": "Boron",
+          "id": "caesium",
+          "canonical": "Caesium",
           "aliases": [
-            "B"
-          ]
-        },
-        {
-          "id": "carbon",
-          "canonical": "Carbon",
-          "aliases": [
-            "C"
-          ]
-        },
-        {
-          "id": "nitrogen",
-          "canonical": "Nitrogen",
-          "aliases": [
-            "N"
-          ]
-        },
-        {
-          "id": "oxygen",
-          "canonical": "Oxygen",
-          "aliases": [
-            "O"
-          ]
-        },
-        {
-          "id": "fluorine",
-          "canonical": "Fluorine",
-          "aliases": [
-            "F"
-          ]
-        },
-        {
-          "id": "phosphorus",
-          "canonical": "Phosphorus",
-          "aliases": [
-            "P"
-          ]
+            "Cesium"
+          ],
+          "popularity": 32374
         },
         {
           "id": "sulfur",
           "canonical": "Sulfur",
           "aliases": [
-            "S",
             "Sulphur"
-          ]
+          ],
+          "popularity": 72053
+        },
+        {
+          "id": "hydrogen",
+          "canonical": "hydrogen",
+          "aliases": [],
+          "popularity": 88992
+        },
+        {
+          "id": "samarium",
+          "canonical": "samarium",
+          "aliases": [],
+          "popularity": 11498
+        },
+        {
+          "id": "gadolinium",
+          "canonical": "gadolinium",
+          "aliases": [],
+          "popularity": 15981
+        },
+        {
+          "id": "helium",
+          "canonical": "helium",
+          "aliases": [],
+          "popularity": 71123
+        },
+        {
+          "id": "lithium",
+          "canonical": "lithium",
+          "aliases": [],
+          "popularity": 54259
+        },
+        {
+          "id": "neon",
+          "canonical": "neon",
+          "aliases": [],
+          "popularity": 37714
+        },
+        {
+          "id": "americium",
+          "canonical": "americium",
+          "aliases": [],
+          "popularity": 18054
+        },
+        {
+          "id": "curium",
+          "canonical": "curium",
+          "aliases": [],
+          "popularity": 11908
+        },
+        {
+          "id": "nitrogen",
+          "canonical": "nitrogen",
+          "aliases": [],
+          "popularity": 58719
+        },
+        {
+          "id": "oxygen",
+          "canonical": "oxygen",
+          "aliases": [],
+          "popularity": 76368
+        },
+        {
+          "id": "fluorine",
+          "canonical": "fluorine",
+          "aliases": [],
+          "popularity": 32200
+        },
+        {
+          "id": "ytterbium",
+          "canonical": "ytterbium",
+          "aliases": [],
+          "popularity": 12654
+        },
+        {
+          "id": "thulium",
+          "canonical": "thulium",
+          "aliases": [],
+          "popularity": 8151
+        },
+        {
+          "id": "lutetium",
+          "canonical": "lutetium",
+          "aliases": [],
+          "popularity": 11316
+        },
+        {
+          "id": "boron",
+          "canonical": "boron",
+          "aliases": [],
+          "popularity": 42624
+        },
+        {
+          "id": "carbon",
+          "canonical": "carbon",
+          "aliases": [],
+          "popularity": 71161
+        },
+        {
+          "id": "erbium",
+          "canonical": "erbium",
+          "aliases": [],
+          "popularity": 8841
+        },
+        {
+          "id": "beryllium",
+          "canonical": "beryllium",
+          "aliases": [],
+          "popularity": 35907
+        },
+        {
+          "id": "terbium",
+          "canonical": "terbium",
+          "aliases": [],
+          "popularity": 7443
+        },
+        {
+          "id": "dysprosium",
+          "canonical": "dysprosium",
+          "aliases": [],
+          "popularity": 9868
+        },
+        {
+          "id": "holmium",
+          "canonical": "holmium",
+          "aliases": [],
+          "popularity": 10169
+        },
+        {
+          "id": "sodium",
+          "canonical": "sodium",
+          "aliases": [],
+          "popularity": 57123
+        },
+        {
+          "id": "magnesium",
+          "canonical": "magnesium",
+          "aliases": [],
+          "popularity": 42645
+        },
+        {
+          "id": "silicon",
+          "canonical": "silicon",
+          "aliases": [],
+          "popularity": 56872
+        },
+        {
+          "id": "berkelium",
+          "canonical": "berkelium",
+          "aliases": [],
+          "popularity": 8252
+        },
+        {
+          "id": "californium",
+          "canonical": "californium",
+          "aliases": [],
+          "popularity": 21407
+        },
+        {
+          "id": "francium",
+          "canonical": "francium",
+          "aliases": [],
+          "popularity": 24952
+        },
+        {
+          "id": "phosphorus",
+          "canonical": "phosphorus",
+          "aliases": [],
+          "popularity": 46909
+        },
+        {
+          "id": "iron",
+          "canonical": "iron",
+          "aliases": [],
+          "popularity": 75386
+        },
+        {
+          "id": "einsteinium",
+          "canonical": "einsteinium",
+          "aliases": [],
+          "popularity": 17167
+        },
+        {
+          "id": "mendelevium",
+          "canonical": "mendelevium",
+          "aliases": [],
+          "popularity": 7294
+        },
+        {
+          "id": "fermium",
+          "canonical": "fermium",
+          "aliases": [],
+          "popularity": 8392
         },
         {
           "id": "potassium",
-          "canonical": "Potassium",
-          "aliases": [
-            "K"
-          ]
+          "canonical": "potassium",
+          "aliases": [],
+          "popularity": 53471
         },
         {
-          "id": "vanadium",
-          "canonical": "Vanadium",
-          "aliases": [
-            "V"
-          ]
+          "id": "calcium",
+          "canonical": "calcium",
+          "aliases": [],
+          "popularity": 32761
         },
         {
-          "id": "yttrium",
-          "canonical": "Yttrium",
-          "aliases": [
-            "Y"
-          ]
+          "id": "chlorine",
+          "canonical": "chlorine",
+          "aliases": [],
+          "popularity": 49249
         },
         {
-          "id": "iodine",
-          "canonical": "Iodine",
-          "aliases": [
-            "I"
-          ]
+          "id": "argon",
+          "canonical": "argon",
+          "aliases": [],
+          "popularity": 40447
+        },
+        {
+          "id": "nobelium",
+          "canonical": "nobelium",
+          "aliases": [],
+          "popularity": 7749
+        },
+        {
+          "id": "lawrencium",
+          "canonical": "lawrencium",
+          "aliases": [],
+          "popularity": 8997
+        },
+        {
+          "id": "platinum",
+          "canonical": "platinum",
+          "aliases": [],
+          "popularity": 61302
+        },
+        {
+          "id": "krypton",
+          "canonical": "krypton",
+          "aliases": [],
+          "popularity": 25752
+        },
+        {
+          "id": "rubidium",
+          "canonical": "rubidium",
+          "aliases": [],
+          "popularity": 18593
+        },
+        {
+          "id": "gold",
+          "canonical": "gold",
+          "aliases": [],
+          "popularity": 118526
+        },
+        {
+          "id": "rhenium",
+          "canonical": "rhenium",
+          "aliases": [],
+          "popularity": 23533
         },
         {
           "id": "tungsten",
-          "canonical": "Tungsten",
-          "aliases": [
-            "W",
-            "Wolfram"
-          ]
+          "canonical": "tungsten",
+          "aliases": [],
+          "popularity": 83856
+        },
+        {
+          "id": "cobalt",
+          "canonical": "cobalt",
+          "aliases": [],
+          "popularity": 55303
+        },
+        {
+          "id": "nickel",
+          "canonical": "nickel",
+          "aliases": [],
+          "popularity": 39815
+        },
+        {
+          "id": "osmium",
+          "canonical": "osmium",
+          "aliases": [],
+          "popularity": 38342
+        },
+        {
+          "id": "copper",
+          "canonical": "copper",
+          "aliases": [],
+          "popularity": 82122
+        },
+        {
+          "id": "zinc",
+          "canonical": "zinc",
+          "aliases": [],
+          "popularity": 45543
+        },
+        {
+          "id": "gallium",
+          "canonical": "gallium",
+          "aliases": [],
+          "popularity": 35145
+        },
+        {
+          "id": "germanium",
+          "canonical": "germanium",
+          "aliases": [],
+          "popularity": 22712
+        },
+        {
+          "id": "arsenic",
+          "canonical": "arsenic",
+          "aliases": [],
+          "popularity": 50817
+        },
+        {
+          "id": "bromine",
+          "canonical": "bromine",
+          "aliases": [],
+          "popularity": 38474
+        },
+        {
+          "id": "selenium",
+          "canonical": "selenium",
+          "aliases": [],
+          "popularity": 38280
+        },
+        {
+          "id": "iridium",
+          "canonical": "iridium",
+          "aliases": [],
+          "popularity": 38859
+        },
+        {
+          "id": "lead",
+          "canonical": "lead",
+          "aliases": [],
+          "popularity": 77494
+        },
+        {
+          "id": "scandium",
+          "canonical": "scandium",
+          "aliases": [],
+          "popularity": 17313
+        },
+        {
+          "id": "titanium",
+          "canonical": "titanium",
+          "aliases": [],
+          "popularity": 51201
+        },
+        {
+          "id": "vanadium",
+          "canonical": "vanadium",
+          "aliases": [],
+          "popularity": 27421
+        },
+        {
+          "id": "chromium",
+          "canonical": "chromium",
+          "aliases": [],
+          "popularity": 43212
+        },
+        {
+          "id": "manganese",
+          "canonical": "manganese",
+          "aliases": [],
+          "popularity": 38775
+        },
+        {
+          "id": "palladium",
+          "canonical": "palladium",
+          "aliases": [],
+          "popularity": 38489
+        },
+        {
+          "id": "plutonium",
+          "canonical": "plutonium",
+          "aliases": [],
+          "popularity": 46591
+        },
+        {
+          "id": "iodine",
+          "canonical": "iodine",
+          "aliases": [],
+          "popularity": 47186
+        },
+        {
+          "id": "tellurium",
+          "canonical": "tellurium",
+          "aliases": [],
+          "popularity": 21917
+        },
+        {
+          "id": "mercury",
+          "canonical": "mercury",
+          "aliases": [],
+          "popularity": 90261
+        },
+        {
+          "id": "thallium",
+          "canonical": "thallium",
+          "aliases": [],
+          "popularity": 29916
+        },
+        {
+          "id": "strontium",
+          "canonical": "strontium",
+          "aliases": [],
+          "popularity": 20187
+        },
+        {
+          "id": "bismuth",
+          "canonical": "bismuth",
+          "aliases": [],
+          "popularity": 57076
+        },
+        {
+          "id": "yttrium",
+          "canonical": "yttrium",
+          "aliases": [],
+          "popularity": 24704
+        },
+        {
+          "id": "polonium",
+          "canonical": "polonium",
+          "aliases": [],
+          "popularity": 36027
+        },
+        {
+          "id": "astatine",
+          "canonical": "astatine",
+          "aliases": [],
+          "popularity": 29419
+        },
+        {
+          "id": "zirconium",
+          "canonical": "zirconium",
+          "aliases": [],
+          "popularity": 22572
+        },
+        {
+          "id": "niobium",
+          "canonical": "niobium",
+          "aliases": [],
+          "popularity": 23871
+        },
+        {
+          "id": "technetium",
+          "canonical": "technetium",
+          "aliases": [],
+          "popularity": 26712
+        },
+        {
+          "id": "molybdenum",
+          "canonical": "molybdenum",
+          "aliases": [],
+          "popularity": 36822
+        },
+        {
+          "id": "ruthenium",
+          "canonical": "ruthenium",
+          "aliases": [],
+          "popularity": 16196
+        },
+        {
+          "id": "rhodium",
+          "canonical": "rhodium",
+          "aliases": [],
+          "popularity": 23931
+        },
+        {
+          "id": "silver",
+          "canonical": "silver",
+          "aliases": [],
+          "popularity": 79371
+        },
+        {
+          "id": "cadmium",
+          "canonical": "cadmium",
+          "aliases": [],
+          "popularity": 27414
+        },
+        {
+          "id": "indium",
+          "canonical": "indium",
+          "aliases": [],
+          "popularity": 16932
         },
         {
           "id": "uranium",
-          "canonical": "Uranium",
-          "aliases": [
-            "U"
-          ]
+          "canonical": "uranium",
+          "aliases": [],
+          "popularity": 64977
+        },
+        {
+          "id": "antimony",
+          "canonical": "antimony",
+          "aliases": [],
+          "popularity": 52939
+        },
+        {
+          "id": "tin",
+          "canonical": "tin",
+          "aliases": [],
+          "popularity": 55325
+        },
+        {
+          "id": "xenon",
+          "canonical": "xenon",
+          "aliases": [],
+          "popularity": 37043
+        },
+        {
+          "id": "neptunium",
+          "canonical": "neptunium",
+          "aliases": [],
+          "popularity": 14487
+        },
+        {
+          "id": "protactinium",
+          "canonical": "protactinium",
+          "aliases": [],
+          "popularity": 8807
+        },
+        {
+          "id": "barium",
+          "canonical": "barium",
+          "aliases": [],
+          "popularity": 18568
+        },
+        {
+          "id": "thorium",
+          "canonical": "thorium",
+          "aliases": [],
+          "popularity": 26246
+        },
+        {
+          "id": "hafnium",
+          "canonical": "hafnium",
+          "aliases": [],
+          "popularity": 14603
+        },
+        {
+          "id": "tantalum",
+          "canonical": "tantalum",
+          "aliases": [],
+          "popularity": 28376
+        },
+        {
+          "id": "actinium",
+          "canonical": "actinium",
+          "aliases": [],
+          "popularity": 10258
+        },
+        {
+          "id": "radium",
+          "canonical": "radium",
+          "aliases": [],
+          "popularity": 40214
+        },
+        {
+          "id": "radon",
+          "canonical": "radon",
+          "aliases": [],
+          "popularity": 45521
+        },
+        {
+          "id": "rutherfordium",
+          "canonical": "rutherfordium",
+          "aliases": [],
+          "popularity": 8332
+        },
+        {
+          "id": "promethium",
+          "canonical": "promethium",
+          "aliases": [],
+          "popularity": 14756
+        },
+        {
+          "id": "seaborgium",
+          "canonical": "seaborgium",
+          "aliases": [],
+          "popularity": 9062
+        },
+        {
+          "id": "dubnium",
+          "canonical": "dubnium",
+          "aliases": [],
+          "popularity": 6587
+        },
+        {
+          "id": "bohrium",
+          "canonical": "bohrium",
+          "aliases": [],
+          "popularity": 6428
+        },
+        {
+          "id": "hassium",
+          "canonical": "hassium",
+          "aliases": [],
+          "popularity": 7261
+        },
+        {
+          "id": "meitnerium",
+          "canonical": "meitnerium",
+          "aliases": [],
+          "popularity": 7404
+        },
+        {
+          "id": "darmstadtium",
+          "canonical": "darmstadtium",
+          "aliases": [],
+          "popularity": 9298
+        },
+        {
+          "id": "roentgenium",
+          "canonical": "roentgenium",
+          "aliases": [],
+          "popularity": 9511
+        },
+        {
+          "id": "copernicium",
+          "canonical": "copernicium",
+          "aliases": [],
+          "popularity": 10383
+        },
+        {
+          "id": "flerovium",
+          "canonical": "flerovium",
+          "aliases": [],
+          "popularity": 10847
+        },
+        {
+          "id": "moscovium",
+          "canonical": "moscovium",
+          "aliases": [],
+          "popularity": 20884
+        },
+        {
+          "id": "nihonium",
+          "canonical": "nihonium",
+          "aliases": [],
+          "popularity": 11804
+        },
+        {
+          "id": "livermorium",
+          "canonical": "livermorium",
+          "aliases": [],
+          "popularity": 12098
+        },
+        {
+          "id": "tennessine",
+          "canonical": "tennessine",
+          "aliases": [],
+          "popularity": 43502
+        },
+        {
+          "id": "oganesson",
+          "canonical": "oganesson",
+          "aliases": [],
+          "popularity": 63368
+        },
+        {
+          "id": "praseodymium",
+          "canonical": "praseodymium",
+          "aliases": [],
+          "popularity": 11313
+        },
+        {
+          "id": "cerium",
+          "canonical": "cerium",
+          "aliases": [],
+          "popularity": 12619
+        },
+        {
+          "id": "neodymium",
+          "canonical": "neodymium",
+          "aliases": [],
+          "popularity": 19776
+        },
+        {
+          "id": "europium",
+          "canonical": "europium",
+          "aliases": [],
+          "popularity": 9426
+        },
+        {
+          "id": "lanthanum",
+          "canonical": "lanthanum",
+          "aliases": [],
+          "popularity": 12687
         }
       ]
     },
     {
-      "id": "q008",
-      "prompt": "Name a bird that cannot fly.",
+      "id": "science-planet-or-moon",
+      "prompt": "Name a planet or moon in our solar system.",
       "tags": [
         "genre:science-math",
-        "category:nature"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "ostrich",
-          "canonical": "Ostrich",
-          "aliases": []
+          "id": "mercury",
+          "canonical": "Mercury",
+          "aliases": [],
+          "popularity": 144149
         },
         {
-          "id": "emu",
-          "canonical": "Emu",
-          "aliases": []
+          "id": "venus",
+          "canonical": "Venus",
+          "aliases": [],
+          "popularity": 161913
         },
         {
-          "id": "penguin",
-          "canonical": "Penguin",
-          "aliases": []
+          "id": "earth",
+          "canonical": "Earth",
+          "aliases": [],
+          "popularity": 405885
         },
         {
-          "id": "kiwi",
-          "canonical": "Kiwi",
-          "aliases": []
+          "id": "mars",
+          "canonical": "Mars",
+          "aliases": [],
+          "popularity": 175778
         },
         {
-          "id": "cassowary",
-          "canonical": "Cassowary",
-          "aliases": []
+          "id": "jupiter",
+          "canonical": "Jupiter",
+          "aliases": [],
+          "popularity": 206724
+        },
+        {
+          "id": "saturn",
+          "canonical": "Saturn",
+          "aliases": [],
+          "popularity": 158601
+        },
+        {
+          "id": "uranus",
+          "canonical": "Uranus",
+          "aliases": [],
+          "popularity": 116035
+        },
+        {
+          "id": "neptune",
+          "canonical": "Neptune",
+          "aliases": [],
+          "popularity": 135556
+        },
+        {
+          "id": "pluto",
+          "canonical": "Pluto",
+          "aliases": [],
+          "popularity": 165455
+        },
+        {
+          "id": "the-moon",
+          "canonical": "The Moon",
+          "aliases": [
+            "Moon",
+            "Luna"
+          ],
+          "popularity": 474482
+        },
+        {
+          "id": "phobos",
+          "canonical": "Phobos",
+          "aliases": [],
+          "popularity": 43140
+        },
+        {
+          "id": "deimos",
+          "canonical": "Deimos",
+          "aliases": [],
+          "popularity": 22517
+        },
+        {
+          "id": "io",
+          "canonical": "Io",
+          "aliases": [],
+          "popularity": 58927
+        },
+        {
+          "id": "europa",
+          "canonical": "Europa",
+          "aliases": [],
+          "popularity": 69040
+        },
+        {
+          "id": "ganymede",
+          "canonical": "Ganymede",
+          "aliases": [],
+          "popularity": 68467
+        },
+        {
+          "id": "callisto",
+          "canonical": "Callisto",
+          "aliases": [],
+          "popularity": 27993
+        },
+        {
+          "id": "titan",
+          "canonical": "Titan",
+          "aliases": [],
+          "popularity": 96425
+        },
+        {
+          "id": "enceladus",
+          "canonical": "Enceladus",
+          "aliases": [],
+          "popularity": 33604
+        },
+        {
+          "id": "mimas",
+          "canonical": "Mimas",
+          "aliases": [],
+          "popularity": 12390
         },
         {
           "id": "rhea",
           "canonical": "Rhea",
-          "aliases": []
+          "aliases": [],
+          "popularity": 12224
         },
         {
-          "id": "kakapo",
-          "canonical": "Kakapo",
-          "aliases": []
+          "id": "iapetus",
+          "canonical": "Iapetus",
+          "aliases": [],
+          "popularity": 16444
         },
         {
-          "id": "dodo",
-          "canonical": "Dodo",
-          "aliases": []
+          "id": "dione",
+          "canonical": "Dione",
+          "aliases": [],
+          "popularity": 7095
         },
         {
-          "id": "takahe",
-          "canonical": "Takahe",
-          "aliases": []
+          "id": "tethys",
+          "canonical": "Tethys",
+          "aliases": [],
+          "popularity": 8854
         },
         {
-          "id": "moa",
-          "canonical": "Moa",
-          "aliases": []
+          "id": "hyperion",
+          "canonical": "Hyperion",
+          "aliases": [],
+          "popularity": 15276
         },
         {
-          "id": "great-auk",
-          "canonical": "Great auk",
-          "aliases": []
+          "id": "miranda",
+          "canonical": "Miranda",
+          "aliases": [],
+          "popularity": 12234
         },
         {
-          "id": "weka",
-          "canonical": "Weka",
-          "aliases": []
+          "id": "titania",
+          "canonical": "Titania",
+          "aliases": [],
+          "popularity": 12072
         },
         {
-          "id": "steamer-duck",
-          "canonical": "Steamer duck",
-          "aliases": []
+          "id": "oberon",
+          "canonical": "Oberon",
+          "aliases": [],
+          "popularity": 8534
         },
         {
-          "id": "flightless-cormorant",
-          "canonical": "Flightless cormorant",
-          "aliases": [
-            "Galapagos cormorant"
-          ]
+          "id": "ariel",
+          "canonical": "Ariel",
+          "aliases": [],
+          "popularity": 8285
         },
         {
-          "id": "elephant-bird",
-          "canonical": "Elephant bird",
-          "aliases": []
+          "id": "umbriel",
+          "canonical": "Umbriel",
+          "aliases": [],
+          "popularity": 9390
+        },
+        {
+          "id": "triton",
+          "canonical": "Triton",
+          "aliases": [],
+          "popularity": 38316
+        },
+        {
+          "id": "nereid",
+          "canonical": "Nereid",
+          "aliases": [],
+          "popularity": 4875
+        },
+        {
+          "id": "charon",
+          "canonical": "Charon",
+          "aliases": [],
+          "popularity": 29181
+        },
+        {
+          "id": "ceres",
+          "canonical": "Ceres",
+          "aliases": [],
+          "popularity": 86473
+        },
+        {
+          "id": "eris",
+          "canonical": "Eris",
+          "aliases": [],
+          "popularity": 66775
+        },
+        {
+          "id": "makemake",
+          "canonical": "Makemake",
+          "aliases": [],
+          "popularity": 30030
+        },
+        {
+          "id": "haumea",
+          "canonical": "Haumea",
+          "aliases": [],
+          "popularity": 33506
+        },
+        {
+          "id": "amalthea",
+          "canonical": "Amalthea",
+          "aliases": [],
+          "popularity": 9205
+        },
+        {
+          "id": "proteus",
+          "canonical": "Proteus",
+          "aliases": [],
+          "popularity": 4926
+        },
+        {
+          "id": "pandora",
+          "canonical": "Pandora",
+          "aliases": [],
+          "popularity": 2525
+        },
+        {
+          "id": "puck",
+          "canonical": "Puck",
+          "aliases": [],
+          "popularity": 3389
         }
       ]
     },
     {
-      "id": "q012",
-      "prompt": "Name a breed of dog.",
+      "id": "science-famous-scientist",
+      "prompt": "Name a famous scientist or inventor.",
       "tags": [
         "genre:science-math",
-        "category:nature"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "labrador-retriever",
-          "canonical": "Labrador Retriever",
+          "id": "albert-einstein",
+          "canonical": "Albert Einstein",
           "aliases": [
-            "Labrador",
-            "Lab"
-          ]
+            "Einstein"
+          ],
+          "popularity": 546290
         },
         {
-          "id": "golden-retriever",
-          "canonical": "Golden Retriever",
-          "aliases": []
-        },
-        {
-          "id": "german-shepherd",
-          "canonical": "German Shepherd",
+          "id": "isaac-newton",
+          "canonical": "Isaac Newton",
           "aliases": [
-            "Alsatian"
-          ]
+            "Newton",
+            "Sir Isaac Newton"
+          ],
+          "popularity": 333436
         },
         {
-          "id": "bulldog",
-          "canonical": "Bulldog",
+          "id": "marie-curie",
+          "canonical": "Marie Curie",
           "aliases": [
-            "English Bulldog"
-          ]
+            "Curie",
+            "Madame Curie"
+          ],
+          "popularity": 301142
         },
         {
-          "id": "french-bulldog",
-          "canonical": "French Bulldog",
+          "id": "thomas-edison",
+          "canonical": "Thomas Edison",
           "aliases": [
-            "Frenchie"
-          ]
+            "Edison"
+          ],
+          "popularity": 179057
         },
         {
-          "id": "poodle",
-          "canonical": "Poodle",
-          "aliases": []
-        },
-        {
-          "id": "beagle",
-          "canonical": "Beagle",
-          "aliases": []
-        },
-        {
-          "id": "rottweiler",
-          "canonical": "Rottweiler",
-          "aliases": []
-        },
-        {
-          "id": "dachshund",
-          "canonical": "Dachshund",
+          "id": "nikola-tesla",
+          "canonical": "Nikola Tesla",
           "aliases": [
-            "Sausage dog"
-          ]
+            "Tesla"
+          ],
+          "popularity": 380122
         },
         {
-          "id": "boxer",
-          "canonical": "Boxer",
-          "aliases": []
-        },
-        {
-          "id": "chihuahua",
-          "canonical": "Chihuahua",
-          "aliases": []
-        },
-        {
-          "id": "pug",
-          "canonical": "Pug",
-          "aliases": []
-        },
-        {
-          "id": "shih-tzu",
-          "canonical": "Shih Tzu",
-          "aliases": []
-        },
-        {
-          "id": "siberian-husky",
-          "canonical": "Siberian Husky",
+          "id": "charles-darwin",
+          "canonical": "Charles Darwin",
           "aliases": [
-            "Husky"
-          ]
+            "Darwin"
+          ],
+          "popularity": 159841
         },
         {
-          "id": "great-dane",
-          "canonical": "Great Dane",
-          "aliases": []
-        },
-        {
-          "id": "doberman",
-          "canonical": "Doberman",
+          "id": "galileo-galilei",
+          "canonical": "Galileo Galilei",
           "aliases": [
-            "Doberman Pinscher"
-          ]
+            "Galileo"
+          ],
+          "popularity": 172975
         },
         {
-          "id": "border-collie",
-          "canonical": "Border Collie",
-          "aliases": []
-        },
-        {
-          "id": "collie",
-          "canonical": "Collie",
+          "id": "stephen-hawking",
+          "canonical": "Stephen Hawking",
           "aliases": [
-            "Rough Collie"
-          ]
+            "Hawking"
+          ],
+          "popularity": 316798
         },
         {
-          "id": "corgi",
-          "canonical": "Corgi",
+          "id": "leonardo-da-vinci",
+          "canonical": "Leonardo da Vinci",
           "aliases": [
-            "Welsh Corgi"
-          ]
+            "da Vinci"
+          ],
+          "popularity": 313426
         },
         {
-          "id": "yorkshire-terrier",
-          "canonical": "Yorkshire Terrier",
+          "id": "benjamin-franklin",
+          "canonical": "Benjamin Franklin",
           "aliases": [
-            "Yorkie"
-          ]
+            "Ben Franklin"
+          ],
+          "popularity": 299795
         },
         {
-          "id": "pomeranian",
-          "canonical": "Pomeranian",
-          "aliases": []
-        },
-        {
-          "id": "dalmatian",
-          "canonical": "Dalmatian",
-          "aliases": []
-        },
-        {
-          "id": "greyhound",
-          "canonical": "Greyhound",
-          "aliases": []
-        },
-        {
-          "id": "whippet",
-          "canonical": "Whippet",
-          "aliases": []
-        },
-        {
-          "id": "saint-bernard",
-          "canonical": "Saint Bernard",
+          "id": "alexander-graham-bell",
+          "canonical": "Alexander Graham Bell",
           "aliases": [
-            "St Bernard"
-          ]
+            "Graham Bell"
+          ],
+          "popularity": 107291
         },
         {
-          "id": "bernese-mountain-dog",
-          "canonical": "Bernese Mountain Dog",
-          "aliases": []
-        },
-        {
-          "id": "cocker-spaniel",
-          "canonical": "Cocker Spaniel",
-          "aliases": []
-        },
-        {
-          "id": "springer-spaniel",
-          "canonical": "Springer Spaniel",
-          "aliases": []
-        },
-        {
-          "id": "cavalier-king-charles-spaniel",
-          "canonical": "Cavalier King Charles Spaniel",
+          "id": "louis-pasteur",
+          "canonical": "Louis Pasteur",
           "aliases": [
-            "Cavalier"
-          ]
+            "Pasteur"
+          ],
+          "popularity": 64847
         },
         {
-          "id": "basset-hound",
-          "canonical": "Basset Hound",
-          "aliases": []
-        },
-        {
-          "id": "bloodhound",
-          "canonical": "Bloodhound",
-          "aliases": []
-        },
-        {
-          "id": "akita",
-          "canonical": "Akita",
-          "aliases": []
-        },
-        {
-          "id": "shiba-inu",
-          "canonical": "Shiba Inu",
+          "id": "nicolaus-copernicus",
+          "canonical": "Nicolaus Copernicus",
           "aliases": [
-            "Shiba"
-          ]
+            "Copernicus"
+          ],
+          "popularity": 97653
         },
         {
-          "id": "chow-chow",
-          "canonical": "Chow Chow",
-          "aliases": []
-        },
-        {
-          "id": "shar-pei",
-          "canonical": "Shar Pei",
-          "aliases": []
-        },
-        {
-          "id": "maltese",
-          "canonical": "Maltese",
-          "aliases": []
-        },
-        {
-          "id": "bichon-frise",
-          "canonical": "Bichon Frise",
-          "aliases": []
-        },
-        {
-          "id": "schnauzer",
-          "canonical": "Schnauzer",
-          "aliases": []
-        },
-        {
-          "id": "pit-bull",
-          "canonical": "Pit Bull",
+          "id": "johannes-kepler",
+          "canonical": "Johannes Kepler",
           "aliases": [
-            "American Pit Bull Terrier"
-          ]
+            "Kepler"
+          ],
+          "popularity": 48105
         },
         {
-          "id": "staffordshire-bull-terrier",
-          "canonical": "Staffordshire Bull Terrier",
+          "id": "gregor-mendel",
+          "canonical": "Gregor Mendel",
           "aliases": [
-            "Staffy"
-          ]
+            "Mendel"
+          ],
+          "popularity": 44576
         },
         {
-          "id": "jack-russell-terrier",
-          "canonical": "Jack Russell Terrier",
+          "id": "michael-faraday",
+          "canonical": "Michael Faraday",
           "aliases": [
-            "Jack Russell"
-          ]
+            "Faraday"
+          ],
+          "popularity": 63968
         },
         {
-          "id": "bull-terrier",
-          "canonical": "Bull Terrier",
-          "aliases": []
+          "id": "james-watt",
+          "canonical": "James Watt",
+          "aliases": [],
+          "popularity": 30993
         },
         {
-          "id": "west-highland-terrier",
-          "canonical": "West Highland Terrier",
+          "id": "alan-turing",
+          "canonical": "Alan Turing",
           "aliases": [
-            "Westie"
-          ]
+            "Turing"
+          ],
+          "popularity": 348363
         },
         {
-          "id": "scottish-terrier",
-          "canonical": "Scottish Terrier",
+          "id": "ada-lovelace",
+          "canonical": "Ada Lovelace",
           "aliases": [
-            "Scottie"
-          ]
+            "Lovelace"
+          ],
+          "popularity": 258071
         },
         {
-          "id": "airedale-terrier",
-          "canonical": "Airedale Terrier",
-          "aliases": []
+          "id": "rosalind-franklin",
+          "canonical": "Rosalind Franklin",
+          "aliases": [],
+          "popularity": 65086
         },
         {
-          "id": "newfoundland",
-          "canonical": "Newfoundland",
-          "aliases": []
+          "id": "neil-degrasse-tyson",
+          "canonical": "Neil deGrasse Tyson",
+          "aliases": [],
+          "popularity": 172388
         },
         {
-          "id": "mastiff",
-          "canonical": "Mastiff",
-          "aliases": []
-        },
-        {
-          "id": "weimaraner",
-          "canonical": "Weimaraner",
-          "aliases": []
-        },
-        {
-          "id": "vizsla",
-          "canonical": "Vizsla",
-          "aliases": []
-        },
-        {
-          "id": "pointer",
-          "canonical": "Pointer",
-          "aliases": []
-        },
-        {
-          "id": "setter",
-          "canonical": "Setter",
+          "id": "carl-sagan",
+          "canonical": "Carl Sagan",
           "aliases": [
-            "Irish Setter"
-          ]
+            "Sagan"
+          ],
+          "popularity": 176085
         },
         {
-          "id": "afghan-hound",
-          "canonical": "Afghan Hound",
-          "aliases": []
-        },
-        {
-          "id": "irish-wolfhound",
-          "canonical": "Irish Wolfhound",
-          "aliases": []
-        },
-        {
-          "id": "samoyed",
-          "canonical": "Samoyed",
-          "aliases": []
-        },
-        {
-          "id": "alaskan-malamute",
-          "canonical": "Alaskan Malamute",
+          "id": "richard-feynman",
+          "canonical": "Richard Feynman",
           "aliases": [
-            "Malamute"
-          ]
+            "Feynman"
+          ],
+          "popularity": 142684
         },
         {
-          "id": "australian-shepherd",
-          "canonical": "Australian Shepherd",
+          "id": "niels-bohr",
+          "canonical": "Niels Bohr",
           "aliases": [
-            "Aussie"
-          ]
+            "Bohr"
+          ],
+          "popularity": 100303
         },
         {
-          "id": "basenji",
-          "canonical": "Basenji",
-          "aliases": []
-        },
-        {
-          "id": "papillon",
-          "canonical": "Papillon",
-          "aliases": []
-        },
-        {
-          "id": "lhasa-apso",
-          "canonical": "Lhasa Apso",
-          "aliases": []
-        },
-        {
-          "id": "pekingese",
-          "canonical": "Pekingese",
-          "aliases": []
-        },
-        {
-          "id": "borzoi",
-          "canonical": "Borzoi",
-          "aliases": []
-        },
-        {
-          "id": "saluki",
-          "canonical": "Saluki",
-          "aliases": []
-        },
-        {
-          "id": "rhodesian-ridgeback",
-          "canonical": "Rhodesian Ridgeback",
-          "aliases": []
-        },
-        {
-          "id": "shetland-sheepdog",
-          "canonical": "Shetland Sheepdog",
+          "id": "max-planck",
+          "canonical": "Max Planck",
           "aliases": [
-            "Sheltie"
-          ]
+            "Planck"
+          ],
+          "popularity": 50612
         },
         {
-          "id": "old-english-sheepdog",
-          "canonical": "Old English Sheepdog",
-          "aliases": []
+          "id": "werner-heisenberg",
+          "canonical": "Werner Heisenberg",
+          "aliases": [
+            "Heisenberg"
+          ],
+          "popularity": 95888
         },
         {
-          "id": "labradoodle",
-          "canonical": "Labradoodle",
-          "aliases": []
+          "id": "erwin-schrodinger",
+          "canonical": "Erwin Schrödinger",
+          "aliases": [
+            "Schrodinger",
+            "Schroedinger"
+          ],
+          "popularity": 72753
         },
         {
-          "id": "cockapoo",
-          "canonical": "Cockapoo",
-          "aliases": []
+          "id": "dmitri-mendeleev",
+          "canonical": "Dmitri Mendeleev",
+          "aliases": [
+            "Mendeleev"
+          ],
+          "popularity": 43030
         },
         {
-          "id": "havanese",
-          "canonical": "Havanese",
-          "aliases": []
+          "id": "j-robert-oppenheimer",
+          "canonical": "J. Robert Oppenheimer",
+          "aliases": [
+            "Oppenheimer",
+            "Robert Oppenheimer"
+          ],
+          "popularity": 344987
+        },
+        {
+          "id": "archimedes",
+          "canonical": "Archimedes",
+          "aliases": [],
+          "popularity": 80122
+        },
+        {
+          "id": "aristotle",
+          "canonical": "Aristotle",
+          "aliases": [],
+          "popularity": 173037
+        },
+        {
+          "id": "pythagoras",
+          "canonical": "Pythagoras",
+          "aliases": [],
+          "popularity": 77955
+        },
+        {
+          "id": "wright-brothers",
+          "canonical": "Wright brothers",
+          "aliases": [
+            "Orville Wright",
+            "Wilbur Wright"
+          ],
+          "popularity": 142262
+        },
+        {
+          "id": "george-washington-carver",
+          "canonical": "George Washington Carver",
+          "aliases": [],
+          "popularity": 65260
+        },
+        {
+          "id": "jane-goodall",
+          "canonical": "Jane Goodall",
+          "aliases": [
+            "Goodall"
+          ],
+          "popularity": 118218
+        },
+        {
+          "id": "rachel-carson",
+          "canonical": "Rachel Carson",
+          "aliases": [],
+          "popularity": 30050
+        },
+        {
+          "id": "alfred-nobel",
+          "canonical": "Alfred Nobel",
+          "aliases": [
+            "Nobel"
+          ],
+          "popularity": 100235
+        },
+        {
+          "id": "guglielmo-marconi",
+          "canonical": "Guglielmo Marconi",
+          "aliases": [
+            "Marconi"
+          ],
+          "popularity": 40909
+        },
+        {
+          "id": "robert-hooke",
+          "canonical": "Robert Hooke",
+          "aliases": [
+            "Hooke"
+          ],
+          "popularity": 31216
+        },
+        {
+          "id": "edwin-hubble",
+          "canonical": "Edwin Hubble",
+          "aliases": [
+            "Hubble"
+          ],
+          "popularity": 24718
+        },
+        {
+          "id": "tim-berners-lee",
+          "canonical": "Tim Berners-Lee",
+          "aliases": [],
+          "popularity": 105830
+        },
+        {
+          "id": "katherine-johnson",
+          "canonical": "Katherine Johnson",
+          "aliases": [],
+          "popularity": 114628
+        },
+        {
+          "id": "elon-musk",
+          "canonical": "Elon Musk",
+          "aliases": [
+            "Musk"
+          ],
+          "popularity": 1511842
+        },
+        {
+          "id": "steve-jobs",
+          "canonical": "Steve Jobs",
+          "aliases": [],
+          "popularity": 554976
+        },
+        {
+          "id": "bill-nye",
+          "canonical": "Bill Nye",
+          "aliases": [],
+          "popularity": 143720
+        },
+        {
+          "id": "antoine-lavoisier",
+          "canonical": "Antoine Lavoisier",
+          "aliases": [
+            "Lavoisier"
+          ],
+          "popularity": 38230
+        },
+        {
+          "id": "ernest-rutherford",
+          "canonical": "Ernest Rutherford",
+          "aliases": [
+            "Rutherford"
+          ],
+          "popularity": 47030
+        },
+        {
+          "id": "james-clerk-maxwell",
+          "canonical": "James Clerk Maxwell",
+          "aliases": [
+            "Maxwell"
+          ],
+          "popularity": 45695
+        },
+        {
+          "id": "alexander-fleming",
+          "canonical": "Alexander Fleming",
+          "aliases": [
+            "Fleming"
+          ],
+          "popularity": 55269
+        },
+        {
+          "id": "jonas-salk",
+          "canonical": "Jonas Salk",
+          "aliases": [
+            "Salk"
+          ],
+          "popularity": 38039
+        },
+        {
+          "id": "sigmund-freud",
+          "canonical": "Sigmund Freud",
+          "aliases": [
+            "Freud"
+          ],
+          "popularity": 224667
+        },
+        {
+          "id": "enrico-fermi",
+          "canonical": "Enrico Fermi",
+          "aliases": [
+            "Fermi"
+          ],
+          "popularity": 55516
         }
       ]
     },
     {
-      "id": "q015",
-      "prompt": "Name a polygon (a flat shape with straight sides).",
+      "id": "science-bone",
+      "prompt": "Name a bone in the human body.",
       "tags": [
         "genre:science-math",
-        "category:math"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "triangle",
-          "canonical": "Triangle",
-          "aliases": []
-        },
-        {
-          "id": "square",
-          "canonical": "Square",
-          "aliases": []
-        },
-        {
-          "id": "rectangle",
-          "canonical": "Rectangle",
-          "aliases": []
-        },
-        {
-          "id": "rhombus",
-          "canonical": "Rhombus",
+          "id": "femur",
+          "canonical": "Femur",
           "aliases": [
-            "Diamond"
-          ]
+            "thigh bone"
+          ],
+          "popularity": 24438
         },
         {
-          "id": "parallelogram",
-          "canonical": "Parallelogram",
-          "aliases": []
-        },
-        {
-          "id": "trapezoid",
-          "canonical": "Trapezoid",
+          "id": "tibia",
+          "canonical": "Tibia",
           "aliases": [
-            "Trapezium"
-          ]
+            "shin bone",
+            "shinbone"
+          ],
+          "popularity": 21580
         },
         {
-          "id": "kite",
-          "canonical": "Kite",
-          "aliases": []
+          "id": "fibula",
+          "canonical": "Fibula",
+          "aliases": [],
+          "popularity": 38922
         },
         {
-          "id": "quadrilateral",
-          "canonical": "Quadrilateral",
-          "aliases": []
-        },
-        {
-          "id": "pentagon",
-          "canonical": "Pentagon",
-          "aliases": []
-        },
-        {
-          "id": "hexagon",
-          "canonical": "Hexagon",
-          "aliases": []
-        },
-        {
-          "id": "heptagon",
-          "canonical": "Heptagon",
+          "id": "humerus",
+          "canonical": "Humerus",
           "aliases": [
-            "Septagon"
-          ]
+            "funny bone"
+          ],
+          "popularity": 17547
         },
         {
-          "id": "octagon",
-          "canonical": "Octagon",
-          "aliases": []
+          "id": "radius",
+          "canonical": "Radius",
+          "aliases": [],
+          "popularity": 8641
         },
         {
-          "id": "nonagon",
-          "canonical": "Nonagon",
+          "id": "ulna",
+          "canonical": "Ulna",
+          "aliases": [],
+          "popularity": 10756
+        },
+        {
+          "id": "skull",
+          "canonical": "Skull",
+          "aliases": [],
+          "popularity": 21810
+        },
+        {
+          "id": "cranium",
+          "canonical": "Cranium",
           "aliases": [
-            "Enneagon"
-          ]
+            "Neurocranium"
+          ],
+          "popularity": 7908
         },
         {
-          "id": "decagon",
-          "canonical": "Decagon",
-          "aliases": []
-        },
-        {
-          "id": "hendecagon",
-          "canonical": "Hendecagon",
+          "id": "mandible",
+          "canonical": "Mandible",
           "aliases": [
-            "Undecagon"
-          ]
+            "jawbone",
+            "jaw bone",
+            "jaw"
+          ],
+          "popularity": 15485
         },
         {
-          "id": "dodecagon",
-          "canonical": "Dodecagon",
-          "aliases": []
+          "id": "maxilla",
+          "canonical": "Maxilla",
+          "aliases": [],
+          "popularity": 13778
         },
         {
-          "id": "icosagon",
-          "canonical": "Icosagon",
-          "aliases": []
+          "id": "clavicle",
+          "canonical": "Clavicle",
+          "aliases": [
+            "collarbone",
+            "collar bone"
+          ],
+          "popularity": 30993
         },
         {
-          "id": "pentagram",
-          "canonical": "Pentagram",
-          "aliases": []
+          "id": "scapula",
+          "canonical": "Scapula",
+          "aliases": [
+            "shoulder blade"
+          ],
+          "popularity": 25240
         },
         {
-          "id": "hexagram",
-          "canonical": "Hexagram",
-          "aliases": []
+          "id": "sternum",
+          "canonical": "Sternum",
+          "aliases": [
+            "breastbone"
+          ],
+          "popularity": 29893
         },
         {
-          "id": "star-polygon",
-          "canonical": "Star polygon",
-          "aliases": []
+          "id": "rib",
+          "canonical": "Rib",
+          "aliases": [
+            "ribs"
+          ],
+          "popularity": 6572
         },
         {
-          "id": "chiliagon",
-          "canonical": "Chiliagon",
-          "aliases": []
+          "id": "vertebra",
+          "canonical": "Vertebra",
+          "aliases": [
+            "vertebrae",
+            "spine",
+            "backbone",
+            "vertebral column"
+          ],
+          "popularity": 19791
         },
         {
-          "id": "myriagon",
-          "canonical": "Myriagon",
-          "aliases": []
+          "id": "pelvis",
+          "canonical": "Pelvis",
+          "aliases": [
+            "hip bone",
+            "hip"
+          ],
+          "popularity": 25514
         },
         {
-          "id": "megagon",
-          "canonical": "Megagon",
-          "aliases": []
+          "id": "patella",
+          "canonical": "Patella",
+          "aliases": [
+            "kneecap",
+            "knee cap"
+          ],
+          "popularity": 14974
         },
         {
-          "id": "tridecagon",
-          "canonical": "Tridecagon",
-          "aliases": []
+          "id": "coccyx",
+          "canonical": "Coccyx",
+          "aliases": [
+            "tailbone",
+            "tail bone"
+          ],
+          "popularity": 21480
         },
         {
-          "id": "tetradecagon",
-          "canonical": "Tetradecagon",
-          "aliases": []
+          "id": "sacrum",
+          "canonical": "Sacrum",
+          "aliases": [],
+          "popularity": 21831
         },
         {
-          "id": "pentadecagon",
-          "canonical": "Pentadecagon",
-          "aliases": []
+          "id": "carpal-bones",
+          "canonical": "Carpal bones",
+          "aliases": [
+            "carpals",
+            "carpal"
+          ],
+          "popularity": 13426
+        },
+        {
+          "id": "metacarpal-bones",
+          "canonical": "Metacarpal bones",
+          "aliases": [
+            "metacarpals",
+            "metacarpal"
+          ],
+          "popularity": 6110
+        },
+        {
+          "id": "phalanx-bone",
+          "canonical": "Phalanx bone",
+          "aliases": [
+            "phalanges",
+            "phalanx",
+            "finger bones"
+          ],
+          "popularity": 19098
+        },
+        {
+          "id": "tarsal-bones",
+          "canonical": "Tarsal bones",
+          "aliases": [
+            "tarsals",
+            "tarsal"
+          ],
+          "popularity": 4711
+        },
+        {
+          "id": "metatarsal-bones",
+          "canonical": "Metatarsal bones",
+          "aliases": [
+            "metatarsals",
+            "metatarsal"
+          ],
+          "popularity": 9316
+        },
+        {
+          "id": "calcaneus",
+          "canonical": "Calcaneus",
+          "aliases": [
+            "heel bone"
+          ],
+          "popularity": 5471
+        },
+        {
+          "id": "talus-bone",
+          "canonical": "Talus bone",
+          "aliases": [
+            "talus",
+            "ankle bone"
+          ],
+          "popularity": 7697
+        },
+        {
+          "id": "stapes",
+          "canonical": "Stapes",
+          "aliases": [
+            "stirrup"
+          ],
+          "popularity": 10011
+        },
+        {
+          "id": "incus",
+          "canonical": "Incus",
+          "aliases": [
+            "anvil"
+          ],
+          "popularity": 3355
+        },
+        {
+          "id": "malleus",
+          "canonical": "Malleus",
+          "aliases": [
+            "hammer"
+          ],
+          "popularity": 3188
+        },
+        {
+          "id": "hyoid-bone",
+          "canonical": "Hyoid bone",
+          "aliases": [
+            "hyoid"
+          ],
+          "popularity": 22472
+        },
+        {
+          "id": "zygomatic-bone",
+          "canonical": "Zygomatic bone",
+          "aliases": [
+            "cheekbone",
+            "cheek bone",
+            "zygomatic"
+          ],
+          "popularity": 11612
+        },
+        {
+          "id": "nasal-bone",
+          "canonical": "Nasal bone",
+          "aliases": [
+            "nose bone"
+          ],
+          "popularity": 4486
+        },
+        {
+          "id": "frontal-bone",
+          "canonical": "Frontal bone",
+          "aliases": [
+            "frontal"
+          ],
+          "popularity": 3350
+        },
+        {
+          "id": "parietal-bone",
+          "canonical": "Parietal bone",
+          "aliases": [
+            "parietal"
+          ],
+          "popularity": 5887
+        },
+        {
+          "id": "temporal-bone",
+          "canonical": "Temporal bone",
+          "aliases": [
+            "temporal"
+          ],
+          "popularity": 6180
+        },
+        {
+          "id": "occipital-bone",
+          "canonical": "Occipital bone",
+          "aliases": [
+            "occipital"
+          ],
+          "popularity": 9820
+        },
+        {
+          "id": "sphenoid-bone",
+          "canonical": "Sphenoid bone",
+          "aliases": [
+            "sphenoid"
+          ],
+          "popularity": 7751
+        },
+        {
+          "id": "ethmoid-bone",
+          "canonical": "Ethmoid bone",
+          "aliases": [
+            "ethmoid"
+          ],
+          "popularity": 5311
+        },
+        {
+          "id": "scaphoid-bone",
+          "canonical": "Scaphoid bone",
+          "aliases": [
+            "scaphoid"
+          ],
+          "popularity": 4751
+        },
+        {
+          "id": "atlas",
+          "canonical": "Atlas",
+          "aliases": [],
+          "popularity": 6046
+        },
+        {
+          "id": "axis",
+          "canonical": "Axis",
+          "aliases": [],
+          "popularity": 3479
+        },
+        {
+          "id": "ilium",
+          "canonical": "Ilium",
+          "aliases": [],
+          "popularity": 8741
+        },
+        {
+          "id": "ischium",
+          "canonical": "Ischium",
+          "aliases": [],
+          "popularity": 6200
+        },
+        {
+          "id": "pubis",
+          "canonical": "Pubis",
+          "aliases": [],
+          "popularity": 7715
         }
       ]
     },
     {
-      "id": "q019",
-      "prompt": "Name a mammal that lives in the ocean.",
+      "id": "science-organ",
+      "prompt": "Name an organ in the human body.",
       "tags": [
         "genre:science-math",
-        "category:nature"
+        "source:pageviews"
       ],
       "timeLimitSec": 25,
       "validAnswers": [
         {
-          "id": "whale",
-          "canonical": "Whale",
-          "aliases": []
+          "id": "heart",
+          "canonical": "Heart",
+          "aliases": [],
+          "popularity": 55895
         },
         {
-          "id": "blue-whale",
-          "canonical": "Blue whale",
-          "aliases": []
+          "id": "brain",
+          "canonical": "Brain",
+          "aliases": [],
+          "popularity": 43658
         },
         {
-          "id": "humpback-whale",
-          "canonical": "Humpback whale",
-          "aliases": []
-        },
-        {
-          "id": "sperm-whale",
-          "canonical": "Sperm whale",
-          "aliases": []
-        },
-        {
-          "id": "orca",
-          "canonical": "Orca",
+          "id": "lung",
+          "canonical": "Lung",
           "aliases": [
-            "Killer whale"
-          ]
+            "lungs"
+          ],
+          "popularity": 29827
         },
         {
-          "id": "beluga",
-          "canonical": "Beluga",
-          "aliases": []
+          "id": "liver",
+          "canonical": "Liver",
+          "aliases": [],
+          "popularity": 55652
         },
         {
-          "id": "narwhal",
-          "canonical": "Narwhal",
-          "aliases": []
-        },
-        {
-          "id": "dolphin",
-          "canonical": "Dolphin",
-          "aliases": []
-        },
-        {
-          "id": "bottlenose-dolphin",
-          "canonical": "Bottlenose dolphin",
-          "aliases": []
-        },
-        {
-          "id": "porpoise",
-          "canonical": "Porpoise",
-          "aliases": []
-        },
-        {
-          "id": "seal",
-          "canonical": "Seal",
-          "aliases": []
-        },
-        {
-          "id": "sea-lion",
-          "canonical": "Sea lion",
-          "aliases": []
-        },
-        {
-          "id": "walrus",
-          "canonical": "Walrus",
-          "aliases": []
-        },
-        {
-          "id": "manatee",
-          "canonical": "Manatee",
+          "id": "kidney",
+          "canonical": "Kidney",
           "aliases": [
-            "Sea cow"
-          ]
+            "kidneys"
+          ],
+          "popularity": 43057
         },
         {
-          "id": "dugong",
-          "canonical": "Dugong",
-          "aliases": []
+          "id": "stomach",
+          "canonical": "Stomach",
+          "aliases": [],
+          "popularity": 19591
         },
         {
-          "id": "sea-otter",
-          "canonical": "Sea otter",
+          "id": "skin",
+          "canonical": "Skin",
+          "aliases": [],
+          "popularity": 16849
+        },
+        {
+          "id": "pancreas",
+          "canonical": "Pancreas",
+          "aliases": [],
+          "popularity": 57509
+        },
+        {
+          "id": "spleen",
+          "canonical": "Spleen",
+          "aliases": [],
+          "popularity": 50639
+        },
+        {
+          "id": "gallbladder",
+          "canonical": "Gallbladder",
           "aliases": [
-            "Otter"
-          ]
+            "gall bladder"
+          ],
+          "popularity": 50349
         },
         {
-          "id": "polar-bear",
-          "canonical": "Polar bear",
-          "aliases": []
-        },
-        {
-          "id": "fur-seal",
-          "canonical": "Fur seal",
-          "aliases": []
-        },
-        {
-          "id": "elephant-seal",
-          "canonical": "Elephant seal",
-          "aliases": []
-        },
-        {
-          "id": "leopard-seal",
-          "canonical": "Leopard seal",
-          "aliases": []
-        },
-        {
-          "id": "gray-whale",
-          "canonical": "Gray whale",
+          "id": "small-intestine",
+          "canonical": "Small intestine",
           "aliases": [
-            "Grey whale"
-          ]
+            "small intestines"
+          ],
+          "popularity": 18358
         },
         {
-          "id": "minke-whale",
-          "canonical": "Minke whale",
-          "aliases": []
-        },
-        {
-          "id": "fin-whale",
-          "canonical": "Fin whale",
-          "aliases": []
-        },
-        {
-          "id": "right-whale",
-          "canonical": "Right whale",
-          "aliases": []
-        },
-        {
-          "id": "bowhead-whale",
-          "canonical": "Bowhead whale",
-          "aliases": []
-        },
-        {
-          "id": "pilot-whale",
-          "canonical": "Pilot whale",
-          "aliases": []
-        },
-        {
-          "id": "vaquita",
-          "canonical": "Vaquita",
-          "aliases": []
-        },
-        {
-          "id": "monk-seal",
-          "canonical": "Monk seal",
-          "aliases": []
-        },
-        {
-          "id": "harbor-seal",
-          "canonical": "Harbor seal",
+          "id": "large-intestine",
+          "canonical": "Large intestine",
           "aliases": [
-            "Harbour seal"
-          ]
+            "large intestines",
+            "colon"
+          ],
+          "popularity": 22122
+        },
+        {
+          "id": "intestine",
+          "canonical": "Intestine",
+          "aliases": [
+            "intestines",
+            "gut"
+          ],
+          "popularity": 22424
+        },
+        {
+          "id": "bladder",
+          "canonical": "Bladder",
+          "aliases": [
+            "urinary bladder"
+          ],
+          "popularity": 14663
+        },
+        {
+          "id": "appendix",
+          "canonical": "Appendix",
+          "aliases": [
+            "vermiform appendix"
+          ],
+          "popularity": 38421
+        },
+        {
+          "id": "esophagus",
+          "canonical": "Esophagus",
+          "aliases": [
+            "oesophagus"
+          ],
+          "popularity": 26132
+        },
+        {
+          "id": "thyroid",
+          "canonical": "Thyroid",
+          "aliases": [
+            "thyroid gland"
+          ],
+          "popularity": 34374
+        },
+        {
+          "id": "eye",
+          "canonical": "Eye",
+          "aliases": [
+            "eyes"
+          ],
+          "popularity": 27896
+        },
+        {
+          "id": "ear",
+          "canonical": "Ear",
+          "aliases": [
+            "ears"
+          ],
+          "popularity": 18265
+        },
+        {
+          "id": "tongue",
+          "canonical": "Tongue",
+          "aliases": [],
+          "popularity": 19081
+        },
+        {
+          "id": "nose",
+          "canonical": "Nose",
+          "aliases": [],
+          "popularity": 10126
+        },
+        {
+          "id": "uterus",
+          "canonical": "Uterus",
+          "aliases": [
+            "womb"
+          ],
+          "popularity": 35780
+        },
+        {
+          "id": "ovary",
+          "canonical": "Ovary",
+          "aliases": [
+            "ovaries"
+          ],
+          "popularity": 15338
+        },
+        {
+          "id": "testicle",
+          "canonical": "Testicle",
+          "aliases": [
+            "testicles",
+            "testes",
+            "testis"
+          ],
+          "popularity": 46963
+        },
+        {
+          "id": "prostate",
+          "canonical": "Prostate",
+          "aliases": [],
+          "popularity": 56093
+        },
+        {
+          "id": "thymus",
+          "canonical": "Thymus",
+          "aliases": [],
+          "popularity": 28893
+        },
+        {
+          "id": "adrenal-gland",
+          "canonical": "Adrenal gland",
+          "aliases": [
+            "adrenal glands",
+            "adrenals"
+          ],
+          "popularity": 17961
+        },
+        {
+          "id": "pituitary-gland",
+          "canonical": "Pituitary gland",
+          "aliases": [
+            "pituitary"
+          ],
+          "popularity": 34735
+        },
+        {
+          "id": "trachea",
+          "canonical": "Trachea",
+          "aliases": [
+            "windpipe"
+          ],
+          "popularity": 13631
+        },
+        {
+          "id": "larynx",
+          "canonical": "Larynx",
+          "aliases": [
+            "voice box"
+          ],
+          "popularity": 24625
+        },
+        {
+          "id": "pharynx",
+          "canonical": "Pharynx",
+          "aliases": [
+            "throat"
+          ],
+          "popularity": 16841
+        },
+        {
+          "id": "rectum",
+          "canonical": "Rectum",
+          "aliases": [],
+          "popularity": 29426
+        },
+        {
+          "id": "diaphragm",
+          "canonical": "Diaphragm",
+          "aliases": [],
+          "popularity": 12207
+        },
+        {
+          "id": "spinal-cord",
+          "canonical": "Spinal cord",
+          "aliases": [],
+          "popularity": 23882
+        },
+        {
+          "id": "tonsil",
+          "canonical": "Tonsil",
+          "aliases": [
+            "tonsils"
+          ],
+          "popularity": 25199
+        },
+        {
+          "id": "bone-marrow",
+          "canonical": "Bone marrow",
+          "aliases": [],
+          "popularity": 20219
+        },
+        {
+          "id": "hypothalamus",
+          "canonical": "Hypothalamus",
+          "aliases": [],
+          "popularity": 22972
+        },
+        {
+          "id": "pineal-gland",
+          "canonical": "Pineal gland",
+          "aliases": [],
+          "popularity": 29468
+        },
+        {
+          "id": "salivary-gland",
+          "canonical": "Salivary gland",
+          "aliases": [
+            "salivary glands"
+          ],
+          "popularity": 8004
+        },
+        {
+          "id": "placenta",
+          "canonical": "Placenta",
+          "aliases": [],
+          "popularity": 18709
+        },
+        {
+          "id": "mouth",
+          "canonical": "Mouth",
+          "aliases": [],
+          "popularity": 6983
+        },
+        {
+          "id": "teeth",
+          "canonical": "Teeth",
+          "aliases": [
+            "tooth"
+          ],
+          "popularity": 18025
+        }
+      ]
+    },
+    {
+      "id": "science-dinosaur",
+      "prompt": "Name a dinosaur.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "tyrannosaurus",
+          "canonical": "Tyrannosaurus",
+          "aliases": [
+            "T. rex",
+            "T rex",
+            "Trex",
+            "Tyrannosaurus rex"
+          ],
+          "popularity": 140994
+        },
+        {
+          "id": "triceratops",
+          "canonical": "Triceratops",
+          "aliases": [],
+          "popularity": 53870
+        },
+        {
+          "id": "velociraptor",
+          "canonical": "Velociraptor",
+          "aliases": [
+            "raptor"
+          ],
+          "popularity": 55232
+        },
+        {
+          "id": "stegosaurus",
+          "canonical": "Stegosaurus",
+          "aliases": [],
+          "popularity": 55177
+        },
+        {
+          "id": "brachiosaurus",
+          "canonical": "Brachiosaurus",
+          "aliases": [],
+          "popularity": 36061
+        },
+        {
+          "id": "spinosaurus",
+          "canonical": "Spinosaurus",
+          "aliases": [],
+          "popularity": 70466
+        },
+        {
+          "id": "ankylosaurus",
+          "canonical": "Ankylosaurus",
+          "aliases": [],
+          "popularity": 38988
+        },
+        {
+          "id": "diplodocus",
+          "canonical": "Diplodocus",
+          "aliases": [],
+          "popularity": 27478
+        },
+        {
+          "id": "brontosaurus",
+          "canonical": "Brontosaurus",
+          "aliases": [],
+          "popularity": 30310
+        },
+        {
+          "id": "allosaurus",
+          "canonical": "Allosaurus",
+          "aliases": [],
+          "popularity": 65240
+        },
+        {
+          "id": "parasaurolophus",
+          "canonical": "Parasaurolophus",
+          "aliases": [],
+          "popularity": 30884
+        },
+        {
+          "id": "pachycephalosaurus",
+          "canonical": "Pachycephalosaurus",
+          "aliases": [],
+          "popularity": 27212
+        },
+        {
+          "id": "iguanodon",
+          "canonical": "Iguanodon",
+          "aliases": [],
+          "popularity": 21960
+        },
+        {
+          "id": "apatosaurus",
+          "canonical": "Apatosaurus",
+          "aliases": [],
+          "popularity": 19421
+        },
+        {
+          "id": "giganotosaurus",
+          "canonical": "Giganotosaurus",
+          "aliases": [],
+          "popularity": 37809
+        },
+        {
+          "id": "carnotaurus",
+          "canonical": "Carnotaurus",
+          "aliases": [],
+          "popularity": 31202
+        },
+        {
+          "id": "dilophosaurus",
+          "canonical": "Dilophosaurus",
+          "aliases": [],
+          "popularity": 32570
+        },
+        {
+          "id": "gallimimus",
+          "canonical": "Gallimimus",
+          "aliases": [],
+          "popularity": 9096
+        },
+        {
+          "id": "compsognathus",
+          "canonical": "Compsognathus",
+          "aliases": [],
+          "popularity": 17110
+        },
+        {
+          "id": "utahraptor",
+          "canonical": "Utahraptor",
+          "aliases": [],
+          "popularity": 29932
+        },
+        {
+          "id": "deinonychus",
+          "canonical": "Deinonychus",
+          "aliases": [],
+          "popularity": 30463
+        },
+        {
+          "id": "archaeopteryx",
+          "canonical": "Archaeopteryx",
+          "aliases": [],
+          "popularity": 48641
+        },
+        {
+          "id": "argentinosaurus",
+          "canonical": "Argentinosaurus",
+          "aliases": [],
+          "popularity": 31073
+        },
+        {
+          "id": "therizinosaurus",
+          "canonical": "Therizinosaurus",
+          "aliases": [],
+          "popularity": 35722
+        },
+        {
+          "id": "baryonyx",
+          "canonical": "Baryonyx",
+          "aliases": [],
+          "popularity": 18281
+        },
+        {
+          "id": "oviraptor",
+          "canonical": "Oviraptor",
+          "aliases": [],
+          "popularity": 9270
+        },
+        {
+          "id": "maiasaura",
+          "canonical": "Maiasaura",
+          "aliases": [],
+          "popularity": 10074
+        },
+        {
+          "id": "edmontosaurus",
+          "canonical": "Edmontosaurus",
+          "aliases": [],
+          "popularity": 12919
+        },
+        {
+          "id": "megalosaurus",
+          "canonical": "Megalosaurus",
+          "aliases": [],
+          "popularity": 25102
+        },
+        {
+          "id": "mosasaurus",
+          "canonical": "Mosasaurus",
+          "aliases": [],
+          "popularity": 40373
+        },
+        {
+          "id": "pteranodon",
+          "canonical": "Pteranodon",
+          "aliases": [],
+          "popularity": 30391
+        },
+        {
+          "id": "plesiosaurus",
+          "canonical": "Plesiosaurus",
+          "aliases": [],
+          "popularity": 12424
+        },
+        {
+          "id": "quetzalcoatlus",
+          "canonical": "Quetzalcoatlus",
+          "aliases": [],
+          "popularity": 60367
+        },
+        {
+          "id": "coelophysis",
+          "canonical": "Coelophysis",
+          "aliases": [],
+          "popularity": 43593
+        },
+        {
+          "id": "corythosaurus",
+          "canonical": "Corythosaurus",
+          "aliases": [],
+          "popularity": 5592
+        },
+        {
+          "id": "styracosaurus",
+          "canonical": "Styracosaurus",
+          "aliases": [],
+          "popularity": 12274
+        },
+        {
+          "id": "protoceratops",
+          "canonical": "Protoceratops",
+          "aliases": [],
+          "popularity": 10355
+        },
+        {
+          "id": "microraptor",
+          "canonical": "Microraptor",
+          "aliases": [],
+          "popularity": 14835
+        },
+        {
+          "id": "troodon",
+          "canonical": "Troodon",
+          "aliases": [],
+          "popularity": 13147
+        },
+        {
+          "id": "albertosaurus",
+          "canonical": "Albertosaurus",
+          "aliases": [],
+          "popularity": 15255
+        },
+        {
+          "id": "ceratosaurus",
+          "canonical": "Ceratosaurus",
+          "aliases": [],
+          "popularity": 17043
+        },
+        {
+          "id": "kentrosaurus",
+          "canonical": "Kentrosaurus",
+          "aliases": [],
+          "popularity": 7429
+        },
+        {
+          "id": "amargasaurus",
+          "canonical": "Amargasaurus",
+          "aliases": [],
+          "popularity": 8637
+        },
+        {
+          "id": "sauropelta",
+          "canonical": "Sauropelta",
+          "aliases": [],
+          "popularity": 2528
+        },
+        {
+          "id": "dreadnoughtus",
+          "canonical": "Dreadnoughtus",
+          "aliases": [],
+          "popularity": 12641
+        },
+        {
+          "id": "mamenchisaurus",
+          "canonical": "Mamenchisaurus",
+          "aliases": [],
+          "popularity": 6807
+        },
+        {
+          "id": "herrerasaurus",
+          "canonical": "Herrerasaurus",
+          "aliases": [],
+          "popularity": 13087
+        },
+        {
+          "id": "indominus-rex",
+          "canonical": "Indominus rex",
+          "aliases": [
+            "Indominus"
+          ],
+          "popularity": 9144
+        },
+        {
+          "id": "dimetrodon",
+          "canonical": "Dimetrodon",
+          "aliases": [],
+          "popularity": 30608
+        },
+        {
+          "id": "pachyrhinosaurus",
+          "canonical": "Pachyrhinosaurus",
+          "aliases": [],
+          "popularity": 7459
+        },
+        {
+          "id": "nodosaurus",
+          "canonical": "Nodosaurus",
+          "aliases": [],
+          "popularity": 2698
+        },
+        {
+          "id": "euoplocephalus",
+          "canonical": "Euoplocephalus",
+          "aliases": [],
+          "popularity": 4847
+        }
+      ]
+    },
+    {
+      "id": "science-unit-of-measurement",
+      "prompt": "Name a unit of measurement.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "meter",
+          "canonical": "Meter",
+          "aliases": [
+            "metre",
+            "meters",
+            "metres"
+          ],
+          "popularity": 35075
+        },
+        {
+          "id": "centimeter",
+          "canonical": "Centimeter",
+          "aliases": [
+            "centimetre",
+            "cm"
+          ],
+          "popularity": 9042
+        },
+        {
+          "id": "millimeter",
+          "canonical": "Millimeter",
+          "aliases": [
+            "millimetre",
+            "mm"
+          ],
+          "popularity": 53928
+        },
+        {
+          "id": "kilometer",
+          "canonical": "Kilometer",
+          "aliases": [
+            "kilometre",
+            "km"
+          ],
+          "popularity": 21585
+        },
+        {
+          "id": "inch",
+          "canonical": "Inch",
+          "aliases": [
+            "inches"
+          ],
+          "popularity": 25786
+        },
+        {
+          "id": "foot",
+          "canonical": "Foot",
+          "aliases": [
+            "feet",
+            "ft"
+          ],
+          "popularity": 18925
+        },
+        {
+          "id": "yard",
+          "canonical": "Yard",
+          "aliases": [
+            "yards"
+          ],
+          "popularity": 9783
+        },
+        {
+          "id": "mile",
+          "canonical": "Mile",
+          "aliases": [
+            "miles"
+          ],
+          "popularity": 23602
+        },
+        {
+          "id": "gram",
+          "canonical": "Gram",
+          "aliases": [
+            "grams",
+            "g"
+          ],
+          "popularity": 10796
+        },
+        {
+          "id": "kilogram",
+          "canonical": "Kilogram",
+          "aliases": [
+            "kilograms",
+            "kg",
+            "kilo"
+          ],
+          "popularity": 29992
+        },
+        {
+          "id": "pound",
+          "canonical": "Pound",
+          "aliases": [
+            "pounds",
+            "lb",
+            "lbs"
+          ],
+          "popularity": 27809
+        },
+        {
+          "id": "ounce",
+          "canonical": "Ounce",
+          "aliases": [
+            "ounces",
+            "oz"
+          ],
+          "popularity": 10400
+        },
+        {
+          "id": "ton",
+          "canonical": "Ton",
+          "aliases": [
+            "tons",
+            "tonne",
+            "tonnes"
+          ],
+          "popularity": 11882
+        },
+        {
+          "id": "liter",
+          "canonical": "Liter",
+          "aliases": [
+            "litre",
+            "liters",
+            "litres"
+          ],
+          "popularity": 16112
+        },
+        {
+          "id": "milliliter",
+          "canonical": "Milliliter",
+          "aliases": [
+            "millilitre",
+            "ml"
+          ],
+          "popularity": 16112
+        },
+        {
+          "id": "gallon",
+          "canonical": "Gallon",
+          "aliases": [
+            "gallons"
+          ],
+          "popularity": 15041
+        },
+        {
+          "id": "quart",
+          "canonical": "Quart",
+          "aliases": [
+            "quarts"
+          ],
+          "popularity": 8666
+        },
+        {
+          "id": "pint",
+          "canonical": "Pint",
+          "aliases": [
+            "pints"
+          ],
+          "popularity": 20285
+        },
+        {
+          "id": "cup",
+          "canonical": "Cup",
+          "aliases": [
+            "cups"
+          ],
+          "popularity": 12921
+        },
+        {
+          "id": "teaspoon",
+          "canonical": "Teaspoon",
+          "aliases": [
+            "tsp"
+          ],
+          "popularity": 11044
+        },
+        {
+          "id": "tablespoon",
+          "canonical": "Tablespoon",
+          "aliases": [
+            "tbsp"
+          ],
+          "popularity": 22805
+        },
+        {
+          "id": "second",
+          "canonical": "Second",
+          "aliases": [
+            "seconds"
+          ],
+          "popularity": 31610
+        },
+        {
+          "id": "minute",
+          "canonical": "Minute",
+          "aliases": [
+            "minutes"
+          ],
+          "popularity": 5347
+        },
+        {
+          "id": "hour",
+          "canonical": "Hour",
+          "aliases": [
+            "hours"
+          ],
+          "popularity": 8761
+        },
+        {
+          "id": "day",
+          "canonical": "Day",
+          "aliases": [
+            "days"
+          ],
+          "popularity": 20345
+        },
+        {
+          "id": "week",
+          "canonical": "Week",
+          "aliases": [
+            "weeks"
+          ],
+          "popularity": 41250
+        },
+        {
+          "id": "year",
+          "canonical": "Year",
+          "aliases": [
+            "years"
+          ],
+          "popularity": 34922
+        },
+        {
+          "id": "light-year",
+          "canonical": "Light-year",
+          "aliases": [
+            "lightyear"
+          ],
+          "popularity": 54965
+        },
+        {
+          "id": "celsius",
+          "canonical": "Celsius",
+          "aliases": [
+            "degrees Celsius"
+          ],
+          "popularity": 49555
+        },
+        {
+          "id": "fahrenheit",
+          "canonical": "Fahrenheit",
+          "aliases": [
+            "degrees Fahrenheit"
+          ],
+          "popularity": 52464
+        },
+        {
+          "id": "kelvin",
+          "canonical": "Kelvin",
+          "aliases": [],
+          "popularity": 43913
+        },
+        {
+          "id": "volt",
+          "canonical": "Volt",
+          "aliases": [
+            "volts"
+          ],
+          "popularity": 20294
+        },
+        {
+          "id": "watt",
+          "canonical": "Watt",
+          "aliases": [
+            "watts"
+          ],
+          "popularity": 35672
+        },
+        {
+          "id": "amp",
+          "canonical": "Amp",
+          "aliases": [
+            "ampere",
+            "amps"
+          ],
+          "popularity": 27618
+        },
+        {
+          "id": "ohm",
+          "canonical": "Ohm",
+          "aliases": [
+            "ohms"
+          ],
+          "popularity": 31884
+        },
+        {
+          "id": "joule",
+          "canonical": "Joule",
+          "aliases": [
+            "joules"
+          ],
+          "popularity": 49440
+        },
+        {
+          "id": "newton",
+          "canonical": "Newton",
+          "aliases": [
+            "newtons"
+          ],
+          "popularity": 35089
+        },
+        {
+          "id": "calorie",
+          "canonical": "Calorie",
+          "aliases": [
+            "calories"
+          ],
+          "popularity": 33845
+        },
+        {
+          "id": "hertz",
+          "canonical": "Hertz",
+          "aliases": [],
+          "popularity": 32185
+        },
+        {
+          "id": "pascal",
+          "canonical": "Pascal",
+          "aliases": [
+            "pascals"
+          ],
+          "popularity": 34454
+        },
+        {
+          "id": "mole",
+          "canonical": "Mole",
+          "aliases": [
+            "moles"
+          ],
+          "popularity": 36292
+        },
+        {
+          "id": "decibel",
+          "canonical": "Decibel",
+          "aliases": [
+            "decibels",
+            "dB"
+          ],
+          "popularity": 39431
+        },
+        {
+          "id": "acre",
+          "canonical": "Acre",
+          "aliases": [
+            "acres"
+          ],
+          "popularity": 36747
+        },
+        {
+          "id": "hectare",
+          "canonical": "Hectare",
+          "aliases": [
+            "hectares"
+          ],
+          "popularity": 25215
+        },
+        {
+          "id": "knot",
+          "canonical": "Knot",
+          "aliases": [
+            "knots"
+          ],
+          "popularity": 24813
+        },
+        {
+          "id": "horsepower",
+          "canonical": "Horsepower",
+          "aliases": [],
+          "popularity": 44085
+        },
+        {
+          "id": "byte",
+          "canonical": "Byte",
+          "aliases": [
+            "bytes"
+          ],
+          "popularity": 27750
+        },
+        {
+          "id": "bit",
+          "canonical": "Bit",
+          "aliases": [
+            "bits"
+          ],
+          "popularity": 19571
+        },
+        {
+          "id": "nautical-mile",
+          "canonical": "Nautical mile",
+          "aliases": [
+            "nautical miles"
+          ],
+          "popularity": 28781
+        }
+      ]
+    },
+    {
+      "id": "science-branch-of-science",
+      "prompt": "Name a branch of science.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "biology",
+          "canonical": "Biology",
+          "aliases": [],
+          "popularity": 73199
+        },
+        {
+          "id": "chemistry",
+          "canonical": "Chemistry",
+          "aliases": [],
+          "popularity": 59417
+        },
+        {
+          "id": "physics",
+          "canonical": "Physics",
+          "aliases": [],
+          "popularity": 100428
+        },
+        {
+          "id": "astronomy",
+          "canonical": "Astronomy",
+          "aliases": [],
+          "popularity": 49664
+        },
+        {
+          "id": "geology",
+          "canonical": "Geology",
+          "aliases": [],
+          "popularity": 20783
+        },
+        {
+          "id": "ecology",
+          "canonical": "Ecology",
+          "aliases": [],
+          "popularity": 22161
+        },
+        {
+          "id": "zoology",
+          "canonical": "Zoology",
+          "aliases": [],
+          "popularity": 18585
+        },
+        {
+          "id": "botany",
+          "canonical": "Botany",
+          "aliases": [],
+          "popularity": 23560
+        },
+        {
+          "id": "genetics",
+          "canonical": "Genetics",
+          "aliases": [],
+          "popularity": 25986
+        },
+        {
+          "id": "psychology",
+          "canonical": "Psychology",
+          "aliases": [],
+          "popularity": 113061
+        },
+        {
+          "id": "neuroscience",
+          "canonical": "Neuroscience",
+          "aliases": [],
+          "popularity": 25700
+        },
+        {
+          "id": "anatomy",
+          "canonical": "Anatomy",
+          "aliases": [],
+          "popularity": 29991
+        },
+        {
+          "id": "physiology",
+          "canonical": "Physiology",
+          "aliases": [],
+          "popularity": 26297
+        },
+        {
+          "id": "microbiology",
+          "canonical": "Microbiology",
+          "aliases": [],
+          "popularity": 9462
+        },
+        {
+          "id": "biochemistry",
+          "canonical": "Biochemistry",
+          "aliases": [],
+          "popularity": 22151
+        },
+        {
+          "id": "meteorology",
+          "canonical": "Meteorology",
+          "aliases": [],
+          "popularity": 16085
+        },
+        {
+          "id": "oceanography",
+          "canonical": "Oceanography",
+          "aliases": [],
+          "popularity": 10152
+        },
+        {
+          "id": "paleontology",
+          "canonical": "Paleontology",
+          "aliases": [
+            "palaeontology"
+          ],
+          "popularity": 22860
+        },
+        {
+          "id": "astrophysics",
+          "canonical": "Astrophysics",
+          "aliases": [],
+          "popularity": 22393
+        },
+        {
+          "id": "quantum-mechanics",
+          "canonical": "Quantum mechanics",
+          "aliases": [
+            "quantum physics"
+          ],
+          "popularity": 115687
+        },
+        {
+          "id": "thermodynamics",
+          "canonical": "Thermodynamics",
+          "aliases": [],
+          "popularity": 32300
+        },
+        {
+          "id": "organic-chemistry",
+          "canonical": "Organic chemistry",
+          "aliases": [],
+          "popularity": 25585
+        },
+        {
+          "id": "earth-science",
+          "canonical": "Earth science",
+          "aliases": [
+            "earth sciences"
+          ],
+          "popularity": 10080
+        },
+        {
+          "id": "environmental-science",
+          "canonical": "Environmental science",
+          "aliases": [],
+          "popularity": 7371
+        },
+        {
+          "id": "marine-biology",
+          "canonical": "Marine biology",
+          "aliases": [],
+          "popularity": 11808
+        },
+        {
+          "id": "entomology",
+          "canonical": "Entomology",
+          "aliases": [],
+          "popularity": 21324
+        },
+        {
+          "id": "seismology",
+          "canonical": "Seismology",
+          "aliases": [],
+          "popularity": 5872
+        },
+        {
+          "id": "volcanology",
+          "canonical": "Volcanology",
+          "aliases": [
+            "vulcanology"
+          ],
+          "popularity": 1810
+        },
+        {
+          "id": "immunology",
+          "canonical": "Immunology",
+          "aliases": [],
+          "popularity": 7372
+        },
+        {
+          "id": "virology",
+          "canonical": "Virology",
+          "aliases": [],
+          "popularity": 6523
+        },
+        {
+          "id": "anthropology",
+          "canonical": "Anthropology",
+          "aliases": [],
+          "popularity": 66487
+        },
+        {
+          "id": "archaeology",
+          "canonical": "Archaeology",
+          "aliases": [
+            "archeology"
+          ],
+          "popularity": 28194
+        },
+        {
+          "id": "sociology",
+          "canonical": "Sociology",
+          "aliases": [],
+          "popularity": 48334
+        },
+        {
+          "id": "mycology",
+          "canonical": "Mycology",
+          "aliases": [],
+          "popularity": 10387
+        },
+        {
+          "id": "ornithology",
+          "canonical": "Ornithology",
+          "aliases": [],
+          "popularity": 19385
+        },
+        {
+          "id": "herpetology",
+          "canonical": "Herpetology",
+          "aliases": [],
+          "popularity": 11113
+        },
+        {
+          "id": "ichthyology",
+          "canonical": "Ichthyology",
+          "aliases": [],
+          "popularity": 6649
+        },
+        {
+          "id": "cosmology",
+          "canonical": "Cosmology",
+          "aliases": [],
+          "popularity": 25074
+        },
+        {
+          "id": "pharmacology",
+          "canonical": "Pharmacology",
+          "aliases": [],
+          "popularity": 14078
+        },
+        {
+          "id": "nuclear-physics",
+          "canonical": "Nuclear physics",
+          "aliases": [],
+          "popularity": 11408
+        },
+        {
+          "id": "computer-science",
+          "canonical": "Computer science",
+          "aliases": [],
+          "popularity": 60212
+        },
+        {
+          "id": "mathematics",
+          "canonical": "Mathematics",
+          "aliases": [
+            "math",
+            "maths"
+          ],
+          "popularity": 188200
+        },
+        {
+          "id": "optics",
+          "canonical": "Optics",
+          "aliases": [],
+          "popularity": 15983
+        },
+        {
+          "id": "mechanics",
+          "canonical": "Mechanics",
+          "aliases": [],
+          "popularity": 10516
+        },
+        {
+          "id": "hydrology",
+          "canonical": "Hydrology",
+          "aliases": [],
+          "popularity": 6895
+        },
+        {
+          "id": "epidemiology",
+          "canonical": "Epidemiology",
+          "aliases": [],
+          "popularity": 210187
+        }
+      ]
+    },
+    {
+      "id": "science-gas",
+      "prompt": "Name a gas.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "oxygen",
+          "canonical": "Oxygen",
+          "aliases": [],
+          "popularity": 76368
+        },
+        {
+          "id": "hydrogen",
+          "canonical": "Hydrogen",
+          "aliases": [],
+          "popularity": 88992
+        },
+        {
+          "id": "nitrogen",
+          "canonical": "Nitrogen",
+          "aliases": [],
+          "popularity": 58719
+        },
+        {
+          "id": "helium",
+          "canonical": "Helium",
+          "aliases": [],
+          "popularity": 71123
+        },
+        {
+          "id": "carbon-dioxide",
+          "canonical": "Carbon dioxide",
+          "aliases": [
+            "CO2"
+          ],
+          "popularity": 53845
+        },
+        {
+          "id": "carbon-monoxide",
+          "canonical": "Carbon monoxide",
+          "aliases": [
+            "CO"
+          ],
+          "popularity": 38702
+        },
+        {
+          "id": "methane",
+          "canonical": "Methane",
+          "aliases": [],
+          "popularity": 41549
+        },
+        {
+          "id": "neon",
+          "canonical": "Neon",
+          "aliases": [],
+          "popularity": 37714
+        },
+        {
+          "id": "argon",
+          "canonical": "Argon",
+          "aliases": [],
+          "popularity": 40447
+        },
+        {
+          "id": "krypton",
+          "canonical": "Krypton",
+          "aliases": [],
+          "popularity": 25752
+        },
+        {
+          "id": "xenon",
+          "canonical": "Xenon",
+          "aliases": [],
+          "popularity": 37043
+        },
+        {
+          "id": "radon",
+          "canonical": "Radon",
+          "aliases": [],
+          "popularity": 45521
+        },
+        {
+          "id": "chlorine",
+          "canonical": "Chlorine",
+          "aliases": [],
+          "popularity": 49249
+        },
+        {
+          "id": "fluorine",
+          "canonical": "Fluorine",
+          "aliases": [],
+          "popularity": 32200
+        },
+        {
+          "id": "ozone",
+          "canonical": "Ozone",
+          "aliases": [],
+          "popularity": 29065
+        },
+        {
+          "id": "ammonia",
+          "canonical": "Ammonia",
+          "aliases": [],
+          "popularity": 64332
+        },
+        {
+          "id": "propane",
+          "canonical": "Propane",
+          "aliases": [],
+          "popularity": 22784
+        },
+        {
+          "id": "butane",
+          "canonical": "Butane",
+          "aliases": [],
+          "popularity": 16148
+        },
+        {
+          "id": "water-vapor",
+          "canonical": "Water vapor",
+          "aliases": [
+            "steam",
+            "water vapour"
+          ],
+          "popularity": 11228
+        },
+        {
+          "id": "nitrous-oxide",
+          "canonical": "Nitrous oxide",
+          "aliases": [
+            "laughing gas"
+          ],
+          "popularity": 56006
+        },
+        {
+          "id": "hydrogen-sulfide",
+          "canonical": "Hydrogen sulfide",
+          "aliases": [
+            "hydrogen sulphide"
+          ],
+          "popularity": 48307
+        },
+        {
+          "id": "sulfur-dioxide",
+          "canonical": "Sulfur dioxide",
+          "aliases": [
+            "sulphur dioxide"
+          ],
+          "popularity": 22365
+        },
+        {
+          "id": "ethylene",
+          "canonical": "Ethylene",
+          "aliases": [],
+          "popularity": 19077
+        },
+        {
+          "id": "acetylene",
+          "canonical": "Acetylene",
+          "aliases": [],
+          "popularity": 19230
+        },
+        {
+          "id": "natural-gas",
+          "canonical": "Natural gas",
+          "aliases": [],
+          "popularity": 37493
+        },
+        {
+          "id": "tear-gas",
+          "canonical": "Tear gas",
+          "aliases": [],
+          "popularity": 26206
+        },
+        {
+          "id": "mustard-gas",
+          "canonical": "Mustard gas",
+          "aliases": [],
+          "popularity": 45237
+        },
+        {
+          "id": "sarin",
+          "canonical": "Sarin",
+          "aliases": [],
+          "popularity": 46368
+        },
+        {
+          "id": "nitrogen-dioxide",
+          "canonical": "Nitrogen dioxide",
+          "aliases": [],
+          "popularity": 16072
+        },
+        {
+          "id": "ethane",
+          "canonical": "Ethane",
+          "aliases": [],
+          "popularity": 10623
+        },
+        {
+          "id": "chlorofluorocarbon",
+          "canonical": "Chlorofluorocarbon",
+          "aliases": [
+            "CFC",
+            "CFCs",
+            "freon"
+          ],
+          "popularity": 18594
+        }
+      ]
+    },
+    {
+      "id": "science-rock-or-mineral",
+      "prompt": "Name a rock or mineral.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "granite",
+          "canonical": "Granite",
+          "aliases": [],
+          "popularity": 38749
+        },
+        {
+          "id": "basalt",
+          "canonical": "Basalt",
+          "aliases": [],
+          "popularity": 37456
+        },
+        {
+          "id": "marble",
+          "canonical": "Marble",
+          "aliases": [],
+          "popularity": 27750
+        },
+        {
+          "id": "limestone",
+          "canonical": "Limestone",
+          "aliases": [],
+          "popularity": 51080
+        },
+        {
+          "id": "sandstone",
+          "canonical": "Sandstone",
+          "aliases": [],
+          "popularity": 21020
+        },
+        {
+          "id": "obsidian",
+          "canonical": "Obsidian",
+          "aliases": [],
+          "popularity": 65449
+        },
+        {
+          "id": "pumice",
+          "canonical": "Pumice",
+          "aliases": [],
+          "popularity": 19921
+        },
+        {
+          "id": "slate",
+          "canonical": "Slate",
+          "aliases": [],
+          "popularity": 17315
+        },
+        {
+          "id": "shale",
+          "canonical": "Shale",
+          "aliases": [],
+          "popularity": 16526
+        },
+        {
+          "id": "quartz",
+          "canonical": "Quartz",
+          "aliases": [],
+          "popularity": 53276
+        },
+        {
+          "id": "diamond",
+          "canonical": "Diamond",
+          "aliases": [],
+          "popularity": 66302
+        },
+        {
+          "id": "gold",
+          "canonical": "Gold",
+          "aliases": [],
+          "popularity": 118526
+        },
+        {
+          "id": "silver",
+          "canonical": "Silver",
+          "aliases": [],
+          "popularity": 79371
+        },
+        {
+          "id": "copper",
+          "canonical": "Copper",
+          "aliases": [],
+          "popularity": 82122
+        },
+        {
+          "id": "iron",
+          "canonical": "Iron",
+          "aliases": [],
+          "popularity": 75386
+        },
+        {
+          "id": "coal",
+          "canonical": "Coal",
+          "aliases": [],
+          "popularity": 42039
+        },
+        {
+          "id": "graphite",
+          "canonical": "Graphite",
+          "aliases": [],
+          "popularity": 32574
+        },
+        {
+          "id": "talc",
+          "canonical": "Talc",
+          "aliases": [],
+          "popularity": 20472
+        },
+        {
+          "id": "gypsum",
+          "canonical": "Gypsum",
+          "aliases": [],
+          "popularity": 45532
+        },
+        {
+          "id": "calcite",
+          "canonical": "Calcite",
+          "aliases": [],
+          "popularity": 22330
+        },
+        {
+          "id": "feldspar",
+          "canonical": "Feldspar",
+          "aliases": [],
+          "popularity": 26033
+        },
+        {
+          "id": "mica",
+          "canonical": "Mica",
+          "aliases": [],
+          "popularity": 32615
+        },
+        {
+          "id": "fluorite",
+          "canonical": "Fluorite",
+          "aliases": [],
+          "popularity": 17330
+        },
+        {
+          "id": "topaz",
+          "canonical": "Topaz",
+          "aliases": [],
+          "popularity": 24833
+        },
+        {
+          "id": "corundum",
+          "canonical": "Corundum",
+          "aliases": [],
+          "popularity": 26683
+        },
+        {
+          "id": "ruby",
+          "canonical": "Ruby",
+          "aliases": [],
+          "popularity": 35502
+        },
+        {
+          "id": "sapphire",
+          "canonical": "Sapphire",
+          "aliases": [],
+          "popularity": 55385
+        },
+        {
+          "id": "emerald",
+          "canonical": "Emerald",
+          "aliases": [],
+          "popularity": 38775
+        },
+        {
+          "id": "amethyst",
+          "canonical": "Amethyst",
+          "aliases": [],
+          "popularity": 59799
+        },
+        {
+          "id": "jade",
+          "canonical": "Jade",
+          "aliases": [],
+          "popularity": 41565
+        },
+        {
+          "id": "opal",
+          "canonical": "Opal",
+          "aliases": [],
+          "popularity": 38844
+        },
+        {
+          "id": "garnet",
+          "canonical": "Garnet",
+          "aliases": [],
+          "popularity": 34545
+        },
+        {
+          "id": "turquoise",
+          "canonical": "Turquoise",
+          "aliases": [],
+          "popularity": 29743
+        },
+        {
+          "id": "pyrite",
+          "canonical": "Pyrite",
+          "aliases": [
+            "fool's gold"
+          ],
+          "popularity": 39221
+        },
+        {
+          "id": "hematite",
+          "canonical": "Hematite",
+          "aliases": [],
+          "popularity": 25709
+        },
+        {
+          "id": "magnetite",
+          "canonical": "Magnetite",
+          "aliases": [],
+          "popularity": 19208
+        },
+        {
+          "id": "halite",
+          "canonical": "Halite",
+          "aliases": [
+            "rock salt",
+            "salt"
+          ],
+          "popularity": 16224
+        },
+        {
+          "id": "gneiss",
+          "canonical": "Gneiss",
+          "aliases": [],
+          "popularity": 15757
+        },
+        {
+          "id": "schist",
+          "canonical": "Schist",
+          "aliases": [],
+          "popularity": 13267
+        },
+        {
+          "id": "chalk",
+          "canonical": "Chalk",
+          "aliases": [],
+          "popularity": 20307
+        },
+        {
+          "id": "flint",
+          "canonical": "Flint",
+          "aliases": [],
+          "popularity": 24690
+        },
+        {
+          "id": "jasper",
+          "canonical": "Jasper",
+          "aliases": [],
+          "popularity": 25439
+        },
+        {
+          "id": "onyx",
+          "canonical": "Onyx",
+          "aliases": [],
+          "popularity": 28605
+        },
+        {
+          "id": "agate",
+          "canonical": "Agate",
+          "aliases": [],
+          "popularity": 27933
+        },
+        {
+          "id": "malachite",
+          "canonical": "Malachite",
+          "aliases": [],
+          "popularity": 25033
+        },
+        {
+          "id": "lapis-lazuli",
+          "canonical": "Lapis lazuli",
+          "aliases": [],
+          "popularity": 68853
+        },
+        {
+          "id": "olivine",
+          "canonical": "Olivine",
+          "aliases": [
+            "peridot"
+          ],
+          "popularity": 19622
+        },
+        {
+          "id": "tourmaline",
+          "canonical": "Tourmaline",
+          "aliases": [],
+          "popularity": 26095
+        },
+        {
+          "id": "asbestos",
+          "canonical": "Asbestos",
+          "aliases": [],
+          "popularity": 102429
+        },
+        {
+          "id": "bauxite",
+          "canonical": "Bauxite",
+          "aliases": [],
+          "popularity": 26716
+        },
+        {
+          "id": "conglomerate",
+          "canonical": "Conglomerate",
+          "aliases": [],
+          "popularity": 5797
+        },
+        {
+          "id": "lava-rock",
+          "canonical": "Lava rock",
+          "aliases": [
+            "scoria"
+          ],
+          "popularity": 6974
+        }
+      ]
+    },
+    {
+      "id": "science-constellation",
+      "prompt": "Name a constellation.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "orion",
+          "canonical": "Orion",
+          "aliases": [],
+          "popularity": 111340
+        },
+        {
+          "id": "ursa-major",
+          "canonical": "Ursa Major",
+          "aliases": [
+            "Great Bear"
+          ],
+          "popularity": 38740
+        },
+        {
+          "id": "ursa-minor",
+          "canonical": "Ursa Minor",
+          "aliases": [
+            "Little Bear"
+          ],
+          "popularity": 18671
+        },
+        {
+          "id": "big-dipper",
+          "canonical": "Big Dipper",
+          "aliases": [
+            "the Big Dipper"
+          ],
+          "popularity": 31614
+        },
+        {
+          "id": "little-dipper",
+          "canonical": "Little Dipper",
+          "aliases": [],
+          "popularity": 18671
+        },
+        {
+          "id": "cassiopeia",
+          "canonical": "Cassiopeia",
+          "aliases": [],
+          "popularity": 31833
+        },
+        {
+          "id": "scorpius",
+          "canonical": "Scorpius",
+          "aliases": [
+            "Scorpio"
+          ],
+          "popularity": 17930
+        },
+        {
+          "id": "leo",
+          "canonical": "Leo",
+          "aliases": [],
+          "popularity": 16847
+        },
+        {
+          "id": "taurus",
+          "canonical": "Taurus",
+          "aliases": [],
+          "popularity": 21836
+        },
+        {
+          "id": "gemini",
+          "canonical": "Gemini",
+          "aliases": [],
+          "popularity": 23120
+        },
+        {
+          "id": "cancer",
+          "canonical": "Cancer",
+          "aliases": [],
+          "popularity": 10967
+        },
+        {
+          "id": "virgo",
+          "canonical": "Virgo",
+          "aliases": [],
+          "popularity": 16537
+        },
+        {
+          "id": "libra",
+          "canonical": "Libra",
+          "aliases": [],
+          "popularity": 10903
+        },
+        {
+          "id": "sagittarius",
+          "canonical": "Sagittarius",
+          "aliases": [],
+          "popularity": 27076
+        },
+        {
+          "id": "capricornus",
+          "canonical": "Capricornus",
+          "aliases": [
+            "Capricorn"
+          ],
+          "popularity": 15692
+        },
+        {
+          "id": "aquarius",
+          "canonical": "Aquarius",
+          "aliases": [],
+          "popularity": 15272
+        },
+        {
+          "id": "pisces",
+          "canonical": "Pisces",
+          "aliases": [],
+          "popularity": 10996
+        },
+        {
+          "id": "aries",
+          "canonical": "Aries",
+          "aliases": [],
+          "popularity": 14434
+        },
+        {
+          "id": "draco",
+          "canonical": "Draco",
+          "aliases": [],
+          "popularity": 23995
+        },
+        {
+          "id": "cygnus",
+          "canonical": "Cygnus",
+          "aliases": [],
+          "popularity": 20969
+        },
+        {
+          "id": "lyra",
+          "canonical": "Lyra",
+          "aliases": [],
+          "popularity": 20878
+        },
+        {
+          "id": "aquila",
+          "canonical": "Aquila",
+          "aliases": [],
+          "popularity": 14670
+        },
+        {
+          "id": "pegasus",
+          "canonical": "Pegasus",
+          "aliases": [],
+          "popularity": 9737
+        },
+        {
+          "id": "andromeda",
+          "canonical": "Andromeda",
+          "aliases": [],
+          "popularity": 17132
+        },
+        {
+          "id": "perseus",
+          "canonical": "Perseus",
+          "aliases": [],
+          "popularity": 8156
+        },
+        {
+          "id": "hercules",
+          "canonical": "Hercules",
+          "aliases": [],
+          "popularity": 7262
+        },
+        {
+          "id": "centaurus",
+          "canonical": "Centaurus",
+          "aliases": [],
+          "popularity": 10070
+        },
+        {
+          "id": "crux",
+          "canonical": "Crux",
+          "aliases": [
+            "Southern Cross"
+          ],
+          "popularity": 24255
+        },
+        {
+          "id": "canis-major",
+          "canonical": "Canis Major",
+          "aliases": [],
+          "popularity": 16394
+        },
+        {
+          "id": "canis-minor",
+          "canonical": "Canis Minor",
+          "aliases": [],
+          "popularity": 5785
+        },
+        {
+          "id": "bootes",
+          "canonical": "Boötes",
+          "aliases": [],
+          "popularity": 14419
+        },
+        {
+          "id": "cepheus",
+          "canonical": "Cepheus",
+          "aliases": [],
+          "popularity": 9085
+        },
+        {
+          "id": "auriga",
+          "canonical": "Auriga",
+          "aliases": [],
+          "popularity": 7615
+        },
+        {
+          "id": "corona-borealis",
+          "canonical": "Corona Borealis",
+          "aliases": [],
+          "popularity": 7531
+        },
+        {
+          "id": "hydra",
+          "canonical": "Hydra",
+          "aliases": [],
+          "popularity": 9071
+        },
+        {
+          "id": "lupus",
+          "canonical": "Lupus",
+          "aliases": [],
+          "popularity": 3989
+        },
+        {
+          "id": "ophiuchus",
+          "canonical": "Ophiuchus",
+          "aliases": [],
+          "popularity": 29944
+        },
+        {
+          "id": "phoenix",
+          "canonical": "Phoenix",
+          "aliases": [],
+          "popularity": 5014
+        },
+        {
+          "id": "monoceros",
+          "canonical": "Monoceros",
+          "aliases": [],
+          "popularity": 5212
+        },
+        {
+          "id": "lepus",
+          "canonical": "Lepus",
+          "aliases": [],
+          "popularity": 5027
+        },
+        {
+          "id": "columba",
+          "canonical": "Columba",
+          "aliases": [],
+          "popularity": 2592
+        },
+        {
+          "id": "delphinus",
+          "canonical": "Delphinus",
+          "aliases": [],
+          "popularity": 4455
+        },
+        {
+          "id": "sagitta",
+          "canonical": "Sagitta",
+          "aliases": [],
+          "popularity": 3535
+        },
+        {
+          "id": "vulpecula",
+          "canonical": "Vulpecula",
+          "aliases": [],
+          "popularity": 5887
+        },
+        {
+          "id": "carina",
+          "canonical": "Carina",
+          "aliases": [],
+          "popularity": 8672
+        },
+        {
+          "id": "vela",
+          "canonical": "Vela",
+          "aliases": [],
+          "popularity": 4779
+        },
+        {
+          "id": "puppis",
+          "canonical": "Puppis",
+          "aliases": [],
+          "popularity": 3837
+        },
+        {
+          "id": "eridanus",
+          "canonical": "Eridanus",
+          "aliases": [],
+          "popularity": 8068
+        },
+        {
+          "id": "cetus",
+          "canonical": "Cetus",
+          "aliases": [],
+          "popularity": 14552
+        },
+        {
+          "id": "triangulum",
+          "canonical": "Triangulum",
+          "aliases": [],
+          "popularity": 5762
+        },
+        {
+          "id": "lynx",
+          "canonical": "Lynx",
+          "aliases": [],
+          "popularity": 4093
+        },
+        {
+          "id": "camelopardalis",
+          "canonical": "Camelopardalis",
+          "aliases": [],
+          "popularity": 8802
+        },
+        {
+          "id": "corvus",
+          "canonical": "Corvus",
+          "aliases": [],
+          "popularity": 5724
+        },
+        {
+          "id": "crater",
+          "canonical": "Crater",
+          "aliases": [],
+          "popularity": 2493
+        },
+        {
+          "id": "pavo",
+          "canonical": "Pavo",
+          "aliases": [],
+          "popularity": 3783
+        },
+        {
+          "id": "tucana",
+          "canonical": "Tucana",
+          "aliases": [],
+          "popularity": 2149
+        }
+      ]
+    },
+    {
+      "id": "science-weather",
+      "prompt": "Name a type of weather or natural disaster.",
+      "tags": [
+        "genre:science-math",
+        "source:pageviews"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "rain",
+          "canonical": "Rain",
+          "aliases": [],
+          "popularity": 22901
+        },
+        {
+          "id": "snow",
+          "canonical": "Snow",
+          "aliases": [],
+          "popularity": 25292
+        },
+        {
+          "id": "hail",
+          "canonical": "Hail",
+          "aliases": [],
+          "popularity": 15247
+        },
+        {
+          "id": "sleet",
+          "canonical": "Sleet",
+          "aliases": []
+        },
+        {
+          "id": "fog",
+          "canonical": "Fog",
+          "aliases": [],
+          "popularity": 26103
+        },
+        {
+          "id": "wind",
+          "canonical": "Wind",
+          "aliases": [],
+          "popularity": 20064
+        },
+        {
+          "id": "thunderstorm",
+          "canonical": "Thunderstorm",
+          "aliases": [
+            "thunder",
+            "storm"
+          ],
+          "popularity": 22672
+        },
+        {
+          "id": "lightning",
+          "canonical": "Lightning",
+          "aliases": [],
+          "popularity": 45370
+        },
+        {
+          "id": "tornado",
+          "canonical": "Tornado",
+          "aliases": [
+            "twister"
+          ],
+          "popularity": 82537
+        },
+        {
+          "id": "hurricane",
+          "canonical": "Hurricane",
+          "aliases": [
+            "typhoon",
+            "cyclone"
+          ],
+          "popularity": 62414
+        },
+        {
+          "id": "blizzard",
+          "canonical": "Blizzard",
+          "aliases": [],
+          "popularity": 17056
+        },
+        {
+          "id": "earthquake",
+          "canonical": "Earthquake",
+          "aliases": [],
+          "popularity": 61753
+        },
+        {
+          "id": "tsunami",
+          "canonical": "Tsunami",
+          "aliases": [
+            "tidal wave"
+          ],
+          "popularity": 61861
+        },
+        {
+          "id": "flood",
+          "canonical": "Flood",
+          "aliases": [
+            "flooding"
+          ],
+          "popularity": 20032
+        },
+        {
+          "id": "drought",
+          "canonical": "Drought",
+          "aliases": [],
+          "popularity": 15298
+        },
+        {
+          "id": "wildfire",
+          "canonical": "Wildfire",
+          "aliases": [
+            "forest fire",
+            "bushfire"
+          ],
+          "popularity": 26366
+        },
+        {
+          "id": "volcanic-eruption",
+          "canonical": "Volcanic eruption",
+          "aliases": [
+            "eruption",
+            "volcano"
+          ],
+          "popularity": 18655
+        },
+        {
+          "id": "avalanche",
+          "canonical": "Avalanche",
+          "aliases": [],
+          "popularity": 17279
+        },
+        {
+          "id": "landslide",
+          "canonical": "Landslide",
+          "aliases": [
+            "mudslide"
+          ],
+          "popularity": 13200
+        },
+        {
+          "id": "heat-wave",
+          "canonical": "Heat wave",
+          "aliases": [
+            "heatwave"
+          ],
+          "popularity": 9781
+        },
+        {
+          "id": "monsoon",
+          "canonical": "Monsoon",
+          "aliases": [],
+          "popularity": 38488
+        },
+        {
+          "id": "sandstorm",
+          "canonical": "Sandstorm",
+          "aliases": [
+            "dust storm"
+          ],
+          "popularity": 9613
+        },
+        {
+          "id": "ice-storm",
+          "canonical": "Ice storm",
+          "aliases": [],
+          "popularity": 4360
+        },
+        {
+          "id": "drizzle",
+          "canonical": "Drizzle",
+          "aliases": [],
+          "popularity": 3719
+        },
+        {
+          "id": "sunshine",
+          "canonical": "Sunshine",
+          "aliases": [
+            "sunny",
+            "sun"
+          ],
+          "popularity": 17963
+        },
+        {
+          "id": "cloud",
+          "canonical": "Cloud",
+          "aliases": [
+            "clouds",
+            "cloudy"
+          ],
+          "popularity": 30951
+        },
+        {
+          "id": "rainbow",
+          "canonical": "Rainbow",
+          "aliases": [],
+          "popularity": 59307
+        },
+        {
+          "id": "frost",
+          "canonical": "Frost",
+          "aliases": [],
+          "popularity": 10805
+        },
+        {
+          "id": "dew",
+          "canonical": "Dew",
+          "aliases": [],
+          "popularity": 7516
+        },
+        {
+          "id": "smog",
+          "canonical": "Smog",
+          "aliases": [],
+          "popularity": 12230
+        },
+        {
+          "id": "waterspout",
+          "canonical": "Waterspout",
+          "aliases": [],
+          "popularity": 27841
+        },
+        {
+          "id": "sinkhole",
+          "canonical": "Sinkhole",
+          "aliases": [],
+          "popularity": 19066
+        },
+        {
+          "id": "mist",
+          "canonical": "Mist",
+          "aliases": [],
+          "popularity": 8597
+        },
+        {
+          "id": "humidity",
+          "canonical": "Humidity",
+          "aliases": [],
+          "popularity": 22320
+        }
+      ]
+    },
+    {
+      "id": "science-number-1-to-100",
+      "prompt": "Name a whole number between 1 and 100.",
+      "tags": [
+        "genre:science-math",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "1",
+          "canonical": "1",
+          "aliases": [
+            "one"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "2",
+          "canonical": "2",
+          "aliases": [
+            "two"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "3",
+          "canonical": "3",
+          "aliases": [
+            "three"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "4",
+          "canonical": "4",
+          "aliases": [
+            "four"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "5",
+          "canonical": "5",
+          "aliases": [
+            "five"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "6",
+          "canonical": "6",
+          "aliases": [
+            "six"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "7",
+          "canonical": "7",
+          "aliases": [
+            "seven"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "8",
+          "canonical": "8",
+          "aliases": [
+            "eight"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "9",
+          "canonical": "9",
+          "aliases": [
+            "nine"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "10",
+          "canonical": "10",
+          "aliases": [
+            "ten"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "11",
+          "canonical": "11",
+          "aliases": [
+            "eleven"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "12",
+          "canonical": "12",
+          "aliases": [
+            "twelve"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "13",
+          "canonical": "13",
+          "aliases": [
+            "thirteen"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "14",
+          "canonical": "14",
+          "aliases": [
+            "fourteen"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "15",
+          "canonical": "15",
+          "aliases": [
+            "fifteen"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "16",
+          "canonical": "16",
+          "aliases": [
+            "sixteen"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "17",
+          "canonical": "17",
+          "aliases": [
+            "seventeen"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "18",
+          "canonical": "18",
+          "aliases": [
+            "eighteen"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "19",
+          "canonical": "19",
+          "aliases": [
+            "nineteen"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "20",
+          "canonical": "20",
+          "aliases": [
+            "twenty"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "21",
+          "canonical": "21",
+          "aliases": [
+            "twenty one"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "22",
+          "canonical": "22",
+          "aliases": [
+            "twenty two"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "23",
+          "canonical": "23",
+          "aliases": [
+            "twenty three"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "24",
+          "canonical": "24",
+          "aliases": [
+            "twenty four"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "25",
+          "canonical": "25",
+          "aliases": [
+            "twenty five"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "26",
+          "canonical": "26",
+          "aliases": [
+            "twenty six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "27",
+          "canonical": "27",
+          "aliases": [
+            "twenty seven"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "28",
+          "canonical": "28",
+          "aliases": [
+            "twenty eight"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "29",
+          "canonical": "29",
+          "aliases": [
+            "twenty nine"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "30",
+          "canonical": "30",
+          "aliases": [
+            "thirty"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "31",
+          "canonical": "31",
+          "aliases": [
+            "thirty one"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "32",
+          "canonical": "32",
+          "aliases": [
+            "thirty two"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "33",
+          "canonical": "33",
+          "aliases": [
+            "thirty three"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "34",
+          "canonical": "34",
+          "aliases": [
+            "thirty four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "35",
+          "canonical": "35",
+          "aliases": [
+            "thirty five"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "36",
+          "canonical": "36",
+          "aliases": [
+            "thirty six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "37",
+          "canonical": "37",
+          "aliases": [
+            "thirty seven"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "38",
+          "canonical": "38",
+          "aliases": [
+            "thirty eight"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "39",
+          "canonical": "39",
+          "aliases": [
+            "thirty nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "40",
+          "canonical": "40",
+          "aliases": [
+            "forty"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "41",
+          "canonical": "41",
+          "aliases": [
+            "forty one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "42",
+          "canonical": "42",
+          "aliases": [
+            "forty two"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "43",
+          "canonical": "43",
+          "aliases": [
+            "forty three"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "44",
+          "canonical": "44",
+          "aliases": [
+            "forty four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "45",
+          "canonical": "45",
+          "aliases": [
+            "forty five"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "46",
+          "canonical": "46",
+          "aliases": [
+            "forty six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "47",
+          "canonical": "47",
+          "aliases": [
+            "forty seven"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "48",
+          "canonical": "48",
+          "aliases": [
+            "forty eight"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "49",
+          "canonical": "49",
+          "aliases": [
+            "forty nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "50",
+          "canonical": "50",
+          "aliases": [
+            "fifty"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "51",
+          "canonical": "51",
+          "aliases": [
+            "fifty one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "52",
+          "canonical": "52",
+          "aliases": [
+            "fifty two"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "53",
+          "canonical": "53",
+          "aliases": [
+            "fifty three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "54",
+          "canonical": "54",
+          "aliases": [
+            "fifty four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "55",
+          "canonical": "55",
+          "aliases": [
+            "fifty five"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "56",
+          "canonical": "56",
+          "aliases": [
+            "fifty six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "57",
+          "canonical": "57",
+          "aliases": [
+            "fifty seven"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "58",
+          "canonical": "58",
+          "aliases": [
+            "fifty eight"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "59",
+          "canonical": "59",
+          "aliases": [
+            "fifty nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "60",
+          "canonical": "60",
+          "aliases": [
+            "sixty"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "61",
+          "canonical": "61",
+          "aliases": [
+            "sixty one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "62",
+          "canonical": "62",
+          "aliases": [
+            "sixty two"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "63",
+          "canonical": "63",
+          "aliases": [
+            "sixty three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "64",
+          "canonical": "64",
+          "aliases": [
+            "sixty four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "65",
+          "canonical": "65",
+          "aliases": [
+            "sixty five"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "66",
+          "canonical": "66",
+          "aliases": [
+            "sixty six"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "67",
+          "canonical": "67",
+          "aliases": [
+            "sixty seven"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "68",
+          "canonical": "68",
+          "aliases": [
+            "sixty eight"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "69",
+          "canonical": "69",
+          "aliases": [
+            "sixty nine"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "70",
+          "canonical": "70",
+          "aliases": [
+            "seventy"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "71",
+          "canonical": "71",
+          "aliases": [
+            "seventy one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "72",
+          "canonical": "72",
+          "aliases": [
+            "seventy two"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "73",
+          "canonical": "73",
+          "aliases": [
+            "seventy three"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "74",
+          "canonical": "74",
+          "aliases": [
+            "seventy four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "75",
+          "canonical": "75",
+          "aliases": [
+            "seventy five"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "76",
+          "canonical": "76",
+          "aliases": [
+            "seventy six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "77",
+          "canonical": "77",
+          "aliases": [
+            "seventy seven"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "78",
+          "canonical": "78",
+          "aliases": [
+            "seventy eight"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "79",
+          "canonical": "79",
+          "aliases": [
+            "seventy nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "80",
+          "canonical": "80",
+          "aliases": [
+            "eighty"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "81",
+          "canonical": "81",
+          "aliases": [
+            "eighty one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "82",
+          "canonical": "82",
+          "aliases": [
+            "eighty two"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "83",
+          "canonical": "83",
+          "aliases": [
+            "eighty three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "84",
+          "canonical": "84",
+          "aliases": [
+            "eighty four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "85",
+          "canonical": "85",
+          "aliases": [
+            "eighty five"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "86",
+          "canonical": "86",
+          "aliases": [
+            "eighty six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "87",
+          "canonical": "87",
+          "aliases": [
+            "eighty seven"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "88",
+          "canonical": "88",
+          "aliases": [
+            "eighty eight"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "89",
+          "canonical": "89",
+          "aliases": [
+            "eighty nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "90",
+          "canonical": "90",
+          "aliases": [
+            "ninety"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "91",
+          "canonical": "91",
+          "aliases": [
+            "ninety one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "92",
+          "canonical": "92",
+          "aliases": [
+            "ninety two"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "93",
+          "canonical": "93",
+          "aliases": [
+            "ninety three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "94",
+          "canonical": "94",
+          "aliases": [
+            "ninety four"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "95",
+          "canonical": "95",
+          "aliases": [
+            "ninety five"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "96",
+          "canonical": "96",
+          "aliases": [
+            "ninety six"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "97",
+          "canonical": "97",
+          "aliases": [
+            "ninety seven"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "98",
+          "canonical": "98",
+          "aliases": [
+            "ninety eight"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "99",
+          "canonical": "99",
+          "aliases": [
+            "ninety nine"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "100",
+          "canonical": "100",
+          "aliases": [
+            "one hundred"
+          ],
+          "popularity": 100
+        }
+      ]
+    },
+    {
+      "id": "science-prime-under-100",
+      "prompt": "Name a prime number under 100.",
+      "tags": [
+        "genre:science-math",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "2",
+          "canonical": "2",
+          "aliases": [
+            "two"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "3",
+          "canonical": "3",
+          "aliases": [
+            "three"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "5",
+          "canonical": "5",
+          "aliases": [
+            "five"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "7",
+          "canonical": "7",
+          "aliases": [
+            "seven"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "11",
+          "canonical": "11",
+          "aliases": [
+            "eleven"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "13",
+          "canonical": "13",
+          "aliases": [
+            "thirteen"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "17",
+          "canonical": "17",
+          "aliases": [
+            "seventeen"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "19",
+          "canonical": "19",
+          "aliases": [
+            "nineteen"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "23",
+          "canonical": "23",
+          "aliases": [
+            "twenty three"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "29",
+          "canonical": "29",
+          "aliases": [
+            "twenty nine"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "31",
+          "canonical": "31",
+          "aliases": [
+            "thirty one"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "37",
+          "canonical": "37",
+          "aliases": [
+            "thirty seven"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "41",
+          "canonical": "41",
+          "aliases": [
+            "forty one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "43",
+          "canonical": "43",
+          "aliases": [
+            "forty three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "47",
+          "canonical": "47",
+          "aliases": [
+            "forty seven"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "53",
+          "canonical": "53",
+          "aliases": [
+            "fifty three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "59",
+          "canonical": "59",
+          "aliases": [
+            "fifty nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "61",
+          "canonical": "61",
+          "aliases": [
+            "sixty one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "67",
+          "canonical": "67",
+          "aliases": [
+            "sixty seven"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "71",
+          "canonical": "71",
+          "aliases": [
+            "seventy one"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "73",
+          "canonical": "73",
+          "aliases": [
+            "seventy three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "79",
+          "canonical": "79",
+          "aliases": [
+            "seventy nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "83",
+          "canonical": "83",
+          "aliases": [
+            "eighty three"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "89",
+          "canonical": "89",
+          "aliases": [
+            "eighty nine"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "97",
+          "canonical": "97",
+          "aliases": [
+            "ninety seven"
+          ],
+          "popularity": 10
+        }
+      ]
+    },
+    {
+      "id": "science-perfect-square-under-500",
+      "prompt": "Name a perfect square under 500.",
+      "tags": [
+        "genre:science-math",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "1",
+          "canonical": "1",
+          "aliases": [
+            "one"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "4",
+          "canonical": "4",
+          "aliases": [
+            "four"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "9",
+          "canonical": "9",
+          "aliases": [
+            "nine"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "16",
+          "canonical": "16",
+          "aliases": [
+            "sixteen"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "25",
+          "canonical": "25",
+          "aliases": [
+            "twenty five"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "36",
+          "canonical": "36",
+          "aliases": [
+            "thirty six"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "49",
+          "canonical": "49",
+          "aliases": [
+            "forty nine"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "64",
+          "canonical": "64",
+          "aliases": [
+            "sixty four"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "81",
+          "canonical": "81",
+          "aliases": [
+            "eighty one"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "100",
+          "canonical": "100",
+          "aliases": [
+            "one hundred"
+          ],
+          "popularity": 2000
+        },
+        {
+          "id": "121",
+          "canonical": "121",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "144",
+          "canonical": "144",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "169",
+          "canonical": "169",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "196",
+          "canonical": "196",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "225",
+          "canonical": "225",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "256",
+          "canonical": "256",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "289",
+          "canonical": "289",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "324",
+          "canonical": "324",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "361",
+          "canonical": "361",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "400",
+          "canonical": "400",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "441",
+          "canonical": "441",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "484",
+          "canonical": "484",
+          "aliases": [],
+          "popularity": 1
+        }
+      ]
+    },
+    {
+      "id": "science-3d-shape",
+      "prompt": "Name a 3D shape.",
+      "tags": [
+        "genre:science-math",
+        "source:hand"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "cube",
+          "canonical": "Cube",
+          "aliases": [],
+          "popularity": 2000
+        },
+        {
+          "id": "sphere",
+          "canonical": "Sphere",
+          "aliases": [
+            "ball"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "cone",
+          "canonical": "Cone",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "cylinder",
+          "canonical": "Cylinder",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "pyramid",
+          "canonical": "Pyramid",
+          "aliases": [
+            "square pyramid"
+          ],
+          "popularity": 100
+        },
+        {
+          "id": "prism",
+          "canonical": "Prism",
+          "aliases": [
+            "triangular prism",
+            "rectangular prism"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "cuboid",
+          "canonical": "Cuboid",
+          "aliases": [
+            "rectangular box",
+            "box"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "tetrahedron",
+          "canonical": "Tetrahedron",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "octahedron",
+          "canonical": "Octahedron",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "dodecahedron",
+          "canonical": "Dodecahedron",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "icosahedron",
+          "canonical": "Icosahedron",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "torus",
+          "canonical": "Torus",
+          "aliases": [
+            "donut",
+            "doughnut"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "hemisphere",
+          "canonical": "Hemisphere",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ellipsoid",
+          "canonical": "Ellipsoid",
+          "aliases": [
+            "ovoid"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "hexagonal-prism",
+          "canonical": "Hexagonal prism",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "pentagonal-prism",
+          "canonical": "Pentagonal prism",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "triangular-pyramid",
+          "canonical": "Triangular pyramid",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "frustum",
+          "canonical": "Frustum",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "mobius-strip",
+          "canonical": "Möbius strip",
+          "aliases": [],
+          "popularity": 1
         }
       ]
     }

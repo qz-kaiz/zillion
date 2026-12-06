@@ -1,0 +1,361 @@
+{
+ "id": "wordplay-food-starting-with-p",
+ "fetchedAt": "2026-12-06T10:04:06.763Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Pizza",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Pasta",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pancake",
+   "aliases": [
+    "pancakes"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Pineapple",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Potato",
+   "aliases": [
+    "potatoes"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Popcorn",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "peaches"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pear",
+   "aliases": [
+    "pears"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pickle",
+   "aliases": [
+    "pickles"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pepperoni",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pretzel",
+   "aliases": [
+    "pretzels"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Pork",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Peanut",
+   "aliases": [
+    "peanuts"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Peanut butter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Pepper",
+   "aliases": [
+    "peppers"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Plum",
+   "aliases": [
+    "plums"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Pumpkin",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Pudding",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Poke",
+   "aliases": [
+    "poké"
+   ],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Poi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Papaya",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Passion fruit",
+   "aliases": [
+    "passionfruit"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pomegranate",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Pistachio",
+   "aliases": [
+    "pistachios"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pecan",
+   "aliases": [
+    "pecans"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Peas",
+   "aliases": [
+    "pea"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Parsley",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Parmesan",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pita",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pho",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Pad thai",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Paella",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pierogi",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Prosciutto",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Panini",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pot pie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pot sticker",
+   "aliases": [
+    "potstickers"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pork chop",
+   "aliases": [
+    "pork chops"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pastrami",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pesto",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Polenta",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pomelo",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Persimmon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Parsnip",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Plantain",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pupusa",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pozole",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Pop-Tart",
+   "aliases": [
+    "pop tarts"
+   ],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pringles",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Pastry",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Praline",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Prawn",
+   "aliases": [
+    "prawns"
+   ],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

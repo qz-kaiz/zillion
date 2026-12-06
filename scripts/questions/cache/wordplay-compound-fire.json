@@ -1,0 +1,199 @@
+{
+ "id": "wordplay-compound-fire",
+ "fetchedAt": "2026-12-06T10:03:51.783Z",
+ "popularity": "hand",
+ "answers": [
+  {
+   "name": "Firefighter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Fireworks",
+   "aliases": [
+    "firework"
+   ],
+   "wiki": null,
+   "popularity": 6
+  },
+  {
+   "name": "Fireplace",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Firetruck",
+   "aliases": [
+    "fire truck"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Firefly",
+   "aliases": [
+    "fireflies"
+   ],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Fireman",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Firewood",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Firehouse",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fireball",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Firewall",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fireproof",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Firepit",
+   "aliases": [
+    "fire pit"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fireside",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fire alarm",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fire drill",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fire hydrant",
+   "aliases": [
+    "hydrant"
+   ],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Firearm",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fireboat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Firebird",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Firebrand",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Firelight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Fire escape",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fire ant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Firestarter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Fireside chat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Fire station",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fire extinguisher",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fireflower",
+   "aliases": [
+    "fire flower"
+   ],
+   "wiki": null,
+   "popularity": 1
+  }
+ ]
+}

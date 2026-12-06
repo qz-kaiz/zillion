@@ -1,0 +1,235 @@
+{
+ "id": "wordplay-synonym-happy",
+ "fetchedAt": "2026-12-06T10:03:56.271Z",
+ "popularity": "frequency",
+ "answers": [
+  {
+   "name": "Glad",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 21.389943
+  },
+  {
+   "name": "Joyful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.185022
+  },
+  {
+   "name": "Cheerful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.055682
+  },
+  {
+   "name": "Content",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 73.803356
+  },
+  {
+   "name": "Delighted",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.868488
+  },
+  {
+   "name": "Pleased",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 19.640009
+  },
+  {
+   "name": "Elated",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.107772
+  },
+  {
+   "name": "Ecstatic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.849599
+  },
+  {
+   "name": "Jolly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.301875
+  },
+  {
+   "name": "Merry",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4.39971
+  },
+  {
+   "name": "Thrilled",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.204647
+  },
+  {
+   "name": "Overjoyed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.813194
+  },
+  {
+   "name": "Blissful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.859597
+  },
+  {
+   "name": "Upbeat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.562454
+  },
+  {
+   "name": "Joyous",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.050441
+  },
+  {
+   "name": "Gleeful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.220333
+  },
+  {
+   "name": "Jovial",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.667146
+  },
+  {
+   "name": "Chipper",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.162241
+  },
+  {
+   "name": "Sunny",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.982559
+  },
+  {
+   "name": "Satisfied",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 22.599557
+  },
+  {
+   "name": "Excited",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 14.426046
+  },
+  {
+   "name": "Euphoric",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.468104
+  },
+  {
+   "name": "Giddy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.82509
+  },
+  {
+   "name": "Buoyant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.153413
+  },
+  {
+   "name": "Lighthearted",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.440626
+  },
+  {
+   "name": "Carefree",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.940866
+  },
+  {
+   "name": "Grateful",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.577862
+  },
+  {
+   "name": "Stoked",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.207751
+  },
+  {
+   "name": "Chuffed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.026261
+  },
+  {
+   "name": "Jubilant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.618877
+  },
+  {
+   "name": "Exuberant",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.119204
+  },
+  {
+   "name": "Ebullient",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.276637
+  },
+  {
+   "name": "Positive",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 82.390224
+  },
+  {
+   "name": "Optimistic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.233267
+  },
+  {
+   "name": "Smiling",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.187761
+  },
+  {
+   "name": "Fine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 69.643965
+  },
+  {
+   "name": "Good",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 414.056577
+  },
+  {
+   "name": "Great",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 348.15727
+  }
+ ]
+}

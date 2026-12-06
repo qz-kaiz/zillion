@@ -1,6 +1,6 @@
 {
  "id": "entertainment-song-by-taylor-swift",
- "fetchedAt": "2026-12-06T10:09:57.269Z",
+ "fetchedAt": "2026-12-06T12:03:16.277Z",
  "popularity": "hand",
  "answers": [
   {
@@ -173,7 +173,7 @@
    "name": "Exile",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Betty",
@@ -309,13 +309,907 @@
    "name": "Tim McGraw",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 3
   },
   {
    "name": "Out of the Woods",
    "aliases": [],
    "wiki": null,
    "popularity": 2
+  },
+  {
+   "name": "Fearless",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Speak Now",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sparks Fly",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Story of Us",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ours",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Long Live",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Dear John",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Innocent",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Haunted",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Last Kiss",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Never Grow Up",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Better than Revenge",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Should've Said No",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Picture to Burn",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Tim McGraw",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Stay Stay Stay",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Begin Again",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Everything Has Changed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "State of Grace",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Treacherous",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Holy Ground",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sad Beautiful Tragic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Last Time",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "I Almost Do",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Starlight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Come Back... Be Here",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Nothing New",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Message in a Bottle",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "I Bet You Think About Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Welcome to New York",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Clean",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "This Love",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Know Places",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "How You Get the Girl",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Wish You Would",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Wonderland",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "New Romantics",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Now That We Don't Talk",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Say Don't Go",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Slut!",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Is It Over Now",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "...Ready for It?",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "End Game",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Did Something Bad",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Don't Blame Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "So It Goes...",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "King of My Heart",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dancing with Our Hands Tied",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dress",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "This Is Why We Can't Have Nice Things",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Call It What You Want",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "New Year's Day",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Forgot That You Existed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Man",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "The Archer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Think He Knows",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Miss Americana & the Heartbreak Prince",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Death by a Thousand Cuts",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "London Boy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Soon You'll Get Better",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "False God",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Afterglow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Daylight",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cornelia Street",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "It's Nice to Have a Friend",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The 1",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "My Tears Ricochet",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mirrorball",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Seven",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Mad Woman",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Epiphany",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Peace",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hoax",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "This Is Me Trying",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Illicit Affairs",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Invisible String",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Last Great American Dynasty",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Gold Rush",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "'Tis the Damn Season",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Tolerate It",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "No Body, No Crime",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Happiness",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dorothea",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Coney Island",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Ivy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cowboy Like Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Long Story Short",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Marjorie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Closure",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Evermore",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Right Where You Left Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "It's Time to Go",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Maroon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Midnight Rain",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Question...?",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Vigilante Shit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Labyrinth",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Sweet Nothing",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "You're On Your Own, Kid",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Would've, Could've, Should've",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Bigger Than the Whole Sky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Great War",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Hits Different",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dear Reader",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Florida!!!",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Tortured Poets Department",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "So Long, London",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "But Daddy I Love Him",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fresh Out the Slammer",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Guilty as Sin?",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Who's Afraid of Little Old Me?",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Can Fix Him (No Really I Can)",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "LOML",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Can Do It With a Broken Heart",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Smallest Man Who Ever Lived",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Alchemy",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Clara Bow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "The Black Dog",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Peter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Bolter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Robin",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Manuscript",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "thanK you aIMee",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Actually Romantic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Eldest Daughter",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Ruin the Friendship",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Cancelled!",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Honey",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Wi$h Li$t",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Life of a Showgirl",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Safe & Sound",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Eyes Open",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sweeter than Fiction",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Crazier",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Today Was a Fairytale",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "I Don't Wanna Live Forever",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Renegade",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Joker and the Queen",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Exile",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Highway Don't Care",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Two Is Better Than One",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Babe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Better Man",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Christmas Tree Farm",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Only the Young",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Beautiful Ghosts",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Carolina",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Sweet Escape",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
   }
  ]
 }

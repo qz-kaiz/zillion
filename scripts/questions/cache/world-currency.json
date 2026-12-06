@@ -1,6 +1,6 @@
 {
  "id": "world-currency",
- "fetchedAt": "2026-12-06T10:10:18.695Z",
+ "fetchedAt": "2026-12-06T12:04:24.699Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -335,6 +335,1268 @@
    ],
    "wiki": "Iranian rial",
    "popularity": 20101
+  },
+  {
+   "name": "Dollar",
+   "aliases": [],
+   "wiki": "Dollar",
+   "popularity": 22250
+  },
+  {
+   "name": "Pound",
+   "aliases": [],
+   "wiki": "Pound (currency)",
+   "popularity": 8793
+  },
+  {
+   "name": "Peso",
+   "aliases": [],
+   "wiki": "Peso",
+   "popularity": 10710
+  },
+  {
+   "name": "Franc",
+   "aliases": [],
+   "wiki": "Franc",
+   "popularity": 7710
+  },
+  {
+   "name": "Rupee",
+   "aliases": [],
+   "wiki": "Rupee",
+   "popularity": 9941
+  },
+  {
+   "name": "Yen",
+   "aliases": [
+    "japanese yen"
+   ],
+   "wiki": "Japanese yen",
+   "popularity": 50141
+  },
+  {
+   "name": "Yuan",
+   "aliases": [
+    "renminbi",
+    "RMB"
+   ],
+   "wiki": "Renminbi",
+   "popularity": 71918
+  },
+  {
+   "name": "Won",
+   "aliases": [
+    "korean won"
+   ],
+   "wiki": "Won",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Ruble",
+   "aliases": [
+    "rouble"
+   ],
+   "wiki": "Ruble",
+   "popularity": 4673
+  },
+  {
+   "name": "Lira",
+   "aliases": [],
+   "wiki": "Lira",
+   "popularity": 5580
+  },
+  {
+   "name": "Krona",
+   "aliases": [],
+   "wiki": "Krona",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Krone",
+   "aliases": [],
+   "wiki": "Krone",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Real",
+   "aliases": [
+    "reais"
+   ],
+   "wiki": "Real",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Dinar",
+   "aliases": [],
+   "wiki": "Dinar",
+   "popularity": 10271
+  },
+  {
+   "name": "Dirham",
+   "aliases": [],
+   "wiki": "Dirham",
+   "popularity": 9401
+  },
+  {
+   "name": "Riyal",
+   "aliases": [],
+   "wiki": "Rial",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Rial",
+   "aliases": [],
+   "wiki": "Rial",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Shekel",
+   "aliases": [],
+   "wiki": "Shekel",
+   "popularity": 13991
+  },
+  {
+   "name": "Rand",
+   "aliases": [],
+   "wiki": "Rand",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Naira",
+   "aliases": [],
+   "wiki": "Nigerian naira",
+   "popularity": 16739
+  },
+  {
+   "name": "Shilling",
+   "aliases": [],
+   "wiki": "Shilling",
+   "popularity": 17540
+  },
+  {
+   "name": "Cedi",
+   "aliases": [
+    "ghanaian cedi"
+   ],
+   "wiki": "Ghanaian cedi",
+   "popularity": 13379
+  },
+  {
+   "name": "Birr",
+   "aliases": [
+    "ethiopian birr"
+   ],
+   "wiki": "Ethiopian birr",
+   "popularity": 6669
+  },
+  {
+   "name": "Kwacha",
+   "aliases": [],
+   "wiki": "Kwacha",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Kwanza",
+   "aliases": [
+    "angolan kwanza"
+   ],
+   "wiki": "Angolan kwanza",
+   "popularity": 3811
+  },
+  {
+   "name": "Dalasi",
+   "aliases": [],
+   "wiki": "Gambian dalasi",
+   "popularity": 2654
+  },
+  {
+   "name": "Leone",
+   "aliases": [
+    "sierra leonean leone"
+   ],
+   "wiki": "Sierra Leonean leone",
+   "popularity": 3090
+  },
+  {
+   "name": "Ariary",
+   "aliases": [
+    "malagasy ariary"
+   ],
+   "wiki": "Malagasy ariary",
+   "popularity": 4090
+  },
+  {
+   "name": "Pula",
+   "aliases": [
+    "botswana pula"
+   ],
+   "wiki": "Botswana pula",
+   "popularity": 4389
+  },
+  {
+   "name": "Loti",
+   "aliases": [],
+   "wiki": "Loti",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Lilangeni",
+   "aliases": [],
+   "wiki": "Swazi lilangeni",
+   "popularity": 2744
+  },
+  {
+   "name": "Nakfa",
+   "aliases": [],
+   "wiki": "Nakfa",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Ouguiya",
+   "aliases": [],
+   "wiki": "Mauritanian ouguiya",
+   "popularity": 3510
+  },
+  {
+   "name": "CFA franc",
+   "aliases": [],
+   "wiki": "CFA franc",
+   "popularity": 14065
+  },
+  {
+   "name": "West African CFA franc",
+   "aliases": [],
+   "wiki": "West African CFA franc",
+   "popularity": 26041
+  },
+  {
+   "name": "Central African CFA franc",
+   "aliases": [],
+   "wiki": "Central African CFA franc",
+   "popularity": 11667
+  },
+  {
+   "name": "Moroccan dirham",
+   "aliases": [],
+   "wiki": "Moroccan dirham",
+   "popularity": 8686
+  },
+  {
+   "name": "Tunisian dinar",
+   "aliases": [],
+   "wiki": "Tunisian dinar",
+   "popularity": 4812
+  },
+  {
+   "name": "Algerian dinar",
+   "aliases": [],
+   "wiki": "Algerian dinar",
+   "popularity": 4411
+  },
+  {
+   "name": "Kuwaiti dinar",
+   "aliases": [],
+   "wiki": "Kuwaiti dinar",
+   "popularity": 15163
+  },
+  {
+   "name": "Bahraini dinar",
+   "aliases": [],
+   "wiki": "Bahraini dinar",
+   "popularity": 6867
+  },
+  {
+   "name": "Jordanian dinar",
+   "aliases": [],
+   "wiki": "Jordanian dinar",
+   "popularity": 7353
+  },
+  {
+   "name": "Iraqi dinar",
+   "aliases": [],
+   "wiki": "Iraqi dinar",
+   "popularity": 10843
+  },
+  {
+   "name": "Serbian dinar",
+   "aliases": [],
+   "wiki": "Serbian dinar",
+   "popularity": 9577
+  },
+  {
+   "name": "Qatari riyal",
+   "aliases": [],
+   "wiki": "Qatari riyal",
+   "popularity": 5932
+  },
+  {
+   "name": "Omani rial",
+   "aliases": [],
+   "wiki": "Omani rial",
+   "popularity": 9244
+  },
+  {
+   "name": "Yemeni rial",
+   "aliases": [],
+   "wiki": "Yemeni rial",
+   "popularity": 3564
+  },
+  {
+   "name": "Lebanese pound",
+   "aliases": [],
+   "wiki": "Lebanese pound",
+   "popularity": 5805
+  },
+  {
+   "name": "Syrian pound",
+   "aliases": [],
+   "wiki": "Syrian pound",
+   "popularity": 7645
+  },
+  {
+   "name": "Sudanese pound",
+   "aliases": [],
+   "wiki": "Sudanese pound",
+   "popularity": 3120
+  },
+  {
+   "name": "Afghan afghani",
+   "aliases": [
+    "afghani"
+   ],
+   "wiki": "Afghan afghani",
+   "popularity": 10310
+  },
+  {
+   "name": "Bangladeshi taka",
+   "aliases": [
+    "taka"
+   ],
+   "wiki": "Bangladeshi taka",
+   "popularity": 11681
+  },
+  {
+   "name": "Nepalese rupee",
+   "aliases": [],
+   "wiki": "Nepalese rupee",
+   "popularity": 7657
+  },
+  {
+   "name": "Sri Lankan rupee",
+   "aliases": [],
+   "wiki": "Sri Lankan rupee",
+   "popularity": 7302
+  },
+  {
+   "name": "Maldivian rufiyaa",
+   "aliases": [
+    "rufiyaa"
+   ],
+   "wiki": "Maldivian rufiyaa",
+   "popularity": 4595
+  },
+  {
+   "name": "Bhutanese ngultrum",
+   "aliases": [
+    "ngultrum"
+   ],
+   "wiki": "Bhutanese ngultrum",
+   "popularity": 5909
+  },
+  {
+   "name": "Burmese kyat",
+   "aliases": [
+    "kyat"
+   ],
+   "wiki": "Myanmar kyat",
+   "popularity": 6012
+  },
+  {
+   "name": "Cambodian riel",
+   "aliases": [
+    "riel"
+   ],
+   "wiki": "Cambodian riel",
+   "popularity": 7878
+  },
+  {
+   "name": "Lao kip",
+   "aliases": [
+    "kip"
+   ],
+   "wiki": "Lao kip",
+   "popularity": 5290
+  },
+  {
+   "name": "Mongolian tögrög",
+   "aliases": [
+    "tugrik"
+   ],
+   "wiki": "Mongolian tögrög",
+   "popularity": 7323
+  },
+  {
+   "name": "Kazakhstani tenge",
+   "aliases": [
+    "tenge"
+   ],
+   "wiki": "Kazakhstani tenge",
+   "popularity": 8057
+  },
+  {
+   "name": "Uzbekistani sum",
+   "aliases": [
+    "som"
+   ],
+   "wiki": "Uzbekistani sum",
+   "popularity": 4653
+  },
+  {
+   "name": "Kyrgyzstani som",
+   "aliases": [],
+   "wiki": "Kyrgyz som",
+   "popularity": 2756
+  },
+  {
+   "name": "Tajikistani somoni",
+   "aliases": [],
+   "wiki": "Tajikistani somoni",
+   "popularity": 2668
+  },
+  {
+   "name": "Turkmenistan manat",
+   "aliases": [
+    "manat"
+   ],
+   "wiki": "Turkmen manat",
+   "popularity": 2367
+  },
+  {
+   "name": "Azerbaijani manat",
+   "aliases": [],
+   "wiki": "Azerbaijani manat",
+   "popularity": 8404
+  },
+  {
+   "name": "Georgian lari",
+   "aliases": [
+    "lari"
+   ],
+   "wiki": "Georgian lari",
+   "popularity": 6935
+  },
+  {
+   "name": "Armenian dram",
+   "aliases": [
+    "dram"
+   ],
+   "wiki": "Armenian dram",
+   "popularity": 7072
+  },
+  {
+   "name": "Belarusian ruble",
+   "aliases": [],
+   "wiki": "Belarusian ruble",
+   "popularity": 6406
+  },
+  {
+   "name": "Ukrainian hryvnia",
+   "aliases": [
+    "hryvnia"
+   ],
+   "wiki": "Ukrainian hryvnia",
+   "popularity": 14112
+  },
+  {
+   "name": "Moldovan leu",
+   "aliases": [],
+   "wiki": "Moldovan leu",
+   "popularity": 4014
+  },
+  {
+   "name": "Romanian leu",
+   "aliases": [
+    "leu"
+   ],
+   "wiki": "Romanian leu",
+   "popularity": 14291
+  },
+  {
+   "name": "Bulgarian lev",
+   "aliases": [
+    "lev"
+   ],
+   "wiki": "Bulgarian lev",
+   "popularity": 8074
+  },
+  {
+   "name": "Hungarian forint",
+   "aliases": [
+    "forint"
+   ],
+   "wiki": "Hungarian forint",
+   "popularity": 15487
+  },
+  {
+   "name": "Czech koruna",
+   "aliases": [
+    "koruna"
+   ],
+   "wiki": "Czech koruna",
+   "popularity": 18052
+  },
+  {
+   "name": "Croatian kuna",
+   "aliases": [
+    "kuna"
+   ],
+   "wiki": "Croatian kuna",
+   "popularity": 5658
+  },
+  {
+   "name": "Icelandic króna",
+   "aliases": [],
+   "wiki": "Icelandic króna",
+   "popularity": 8168
+  },
+  {
+   "name": "Albanian lek",
+   "aliases": [
+    "lek"
+   ],
+   "wiki": "Albanian lek",
+   "popularity": 7950
+  },
+  {
+   "name": "Macedonian denar",
+   "aliases": [
+    "denar"
+   ],
+   "wiki": "Macedonian denar",
+   "popularity": 4791
+  },
+  {
+   "name": "Bosnia and Herzegovina convertible mark",
+   "aliases": [
+    "convertible mark"
+   ],
+   "wiki": "Bosnia and Herzegovina convertible mark",
+   "popularity": 10761
+  },
+  {
+   "name": "Taiwan dollar",
+   "aliases": [
+    "new taiwan dollar",
+    "NTD"
+   ],
+   "wiki": "New Taiwan dollar",
+   "popularity": 18669
+  },
+  {
+   "name": "Macanese pataca",
+   "aliases": [
+    "pataca"
+   ],
+   "wiki": "Macanese pataca",
+   "popularity": 9192
+  },
+  {
+   "name": "Brunei dollar",
+   "aliases": [],
+   "wiki": "Brunei dollar",
+   "popularity": 8291
+  },
+  {
+   "name": "Papua New Guinean kina",
+   "aliases": [
+    "kina"
+   ],
+   "wiki": "Papua New Guinean kina",
+   "popularity": 4171
+  },
+  {
+   "name": "Fijian dollar",
+   "aliases": [],
+   "wiki": "Fijian dollar",
+   "popularity": 4020
+  },
+  {
+   "name": "Tongan paʻanga",
+   "aliases": [
+    "pa'anga"
+   ],
+   "wiki": "Tongan paʻanga",
+   "popularity": 1917
+  },
+  {
+   "name": "Samoan tālā",
+   "aliases": [
+    "tala"
+   ],
+   "wiki": "Samoan tālā",
+   "popularity": 1354
+  },
+  {
+   "name": "Vanuatu vatu",
+   "aliases": [
+    "vatu"
+   ],
+   "wiki": "Vanuatu vatu",
+   "popularity": 2135
+  },
+  {
+   "name": "Solomon Islands dollar",
+   "aliases": [],
+   "wiki": "Solomon Islands dollar",
+   "popularity": 1779
+  },
+  {
+   "name": "CFP franc",
+   "aliases": [],
+   "wiki": "CFP franc",
+   "popularity": 9284
+  },
+  {
+   "name": "Jamaican dollar",
+   "aliases": [],
+   "wiki": "Jamaican dollar",
+   "popularity": 5766
+  },
+  {
+   "name": "Bahamian dollar",
+   "aliases": [],
+   "wiki": "Bahamian dollar",
+   "popularity": 5597
+  },
+  {
+   "name": "Barbadian dollar",
+   "aliases": [],
+   "wiki": "Barbadian dollar",
+   "popularity": 3471
+  },
+  {
+   "name": "Eastern Caribbean dollar",
+   "aliases": [],
+   "wiki": "Eastern Caribbean dollar",
+   "popularity": 12771
+  },
+  {
+   "name": "Trinidad and Tobago dollar",
+   "aliases": [],
+   "wiki": "Trinidad and Tobago dollar",
+   "popularity": 3233
+  },
+  {
+   "name": "Cayman Islands dollar",
+   "aliases": [],
+   "wiki": "Cayman Islands dollar",
+   "popularity": 3515
+  },
+  {
+   "name": "Bermudian dollar",
+   "aliases": [],
+   "wiki": "Bermudian dollar",
+   "popularity": 4330
+  },
+  {
+   "name": "Belize dollar",
+   "aliases": [],
+   "wiki": "Belize dollar",
+   "popularity": 3464
+  },
+  {
+   "name": "Guatemalan quetzal",
+   "aliases": [
+    "quetzal"
+   ],
+   "wiki": "Guatemalan quetzal",
+   "popularity": 5495
+  },
+  {
+   "name": "Honduran lempira",
+   "aliases": [
+    "lempira"
+   ],
+   "wiki": "Honduran lempira",
+   "popularity": 3687
+  },
+  {
+   "name": "Nicaraguan córdoba",
+   "aliases": [
+    "cordoba"
+   ],
+   "wiki": "Nicaraguan córdoba",
+   "popularity": 3407
+  },
+  {
+   "name": "Costa Rican colón",
+   "aliases": [
+    "colon"
+   ],
+   "wiki": "Costa Rican colón",
+   "popularity": 7416
+  },
+  {
+   "name": "Panamanian balboa",
+   "aliases": [
+    "balboa"
+   ],
+   "wiki": "Panamanian balboa",
+   "popularity": 7143
+  },
+  {
+   "name": "Cuban peso",
+   "aliases": [],
+   "wiki": "Cuban peso",
+   "popularity": 6776
+  },
+  {
+   "name": "Dominican peso",
+   "aliases": [],
+   "wiki": "Dominican peso",
+   "popularity": 5443
+  },
+  {
+   "name": "Haitian gourde",
+   "aliases": [
+    "gourde"
+   ],
+   "wiki": "Haitian gourde",
+   "popularity": 4610
+  },
+  {
+   "name": "Colombian peso",
+   "aliases": [],
+   "wiki": "Colombian peso",
+   "popularity": 8771
+  },
+  {
+   "name": "Venezuelan bolívar",
+   "aliases": [
+    "bolivar"
+   ],
+   "wiki": "Venezuelan bolívar",
+   "popularity": 10156
+  },
+  {
+   "name": "Ecuadorian sucre",
+   "aliases": [
+    "sucre"
+   ],
+   "wiki": "Ecuadorian sucre",
+   "popularity": 2176
+  },
+  {
+   "name": "Peruvian sol",
+   "aliases": [
+    "sol"
+   ],
+   "wiki": "Peruvian sol",
+   "popularity": 8949
+  },
+  {
+   "name": "Bolivian boliviano",
+   "aliases": [
+    "boliviano"
+   ],
+   "wiki": "Bolivian boliviano",
+   "popularity": 3818
+  },
+  {
+   "name": "Chilean peso",
+   "aliases": [],
+   "wiki": "Chilean peso",
+   "popularity": 7462
+  },
+  {
+   "name": "Paraguayan guaraní",
+   "aliases": [
+    "guarani"
+   ],
+   "wiki": "Paraguayan guaraní",
+   "popularity": 6356
+  },
+  {
+   "name": "Uruguayan peso",
+   "aliases": [],
+   "wiki": "Uruguayan peso",
+   "popularity": 3366
+  },
+  {
+   "name": "Guyanese dollar",
+   "aliases": [],
+   "wiki": "Guyanese dollar",
+   "popularity": 3476
+  },
+  {
+   "name": "Surinamese dollar",
+   "aliases": [],
+   "wiki": "Surinamese dollar",
+   "popularity": 2348
+  },
+  {
+   "name": "Falkland Islands pound",
+   "aliases": [],
+   "wiki": "Falkland Islands pound",
+   "popularity": 4288
+  },
+  {
+   "name": "Ethiopian birr",
+   "aliases": [],
+   "wiki": "Ethiopian birr",
+   "popularity": 6669
+  },
+  {
+   "name": "Tanzanian shilling",
+   "aliases": [],
+   "wiki": "Tanzanian shilling",
+   "popularity": 4713
+  },
+  {
+   "name": "Ugandan shilling",
+   "aliases": [],
+   "wiki": "Ugandan shilling",
+   "popularity": 5708
+  },
+  {
+   "name": "Somali shilling",
+   "aliases": [],
+   "wiki": "Somali shilling",
+   "popularity": 4411
+  },
+  {
+   "name": "Rwandan franc",
+   "aliases": [],
+   "wiki": "Rwandan franc",
+   "popularity": 4513
+  },
+  {
+   "name": "Burundian franc",
+   "aliases": [],
+   "wiki": "Burundian franc",
+   "popularity": 2094
+  },
+  {
+   "name": "Congolese franc",
+   "aliases": [],
+   "wiki": "Congolese franc",
+   "popularity": 4006
+  },
+  {
+   "name": "Djiboutian franc",
+   "aliases": [],
+   "wiki": "Djiboutian franc",
+   "popularity": 2034
+  },
+  {
+   "name": "Comorian franc",
+   "aliases": [],
+   "wiki": "Comorian franc",
+   "popularity": 1617
+  },
+  {
+   "name": "Guinean franc",
+   "aliases": [],
+   "wiki": "Guinean franc",
+   "popularity": 1935
+  },
+  {
+   "name": "Mozambican metical",
+   "aliases": [
+    "metical"
+   ],
+   "wiki": "Mozambican metical",
+   "popularity": 2428
+  },
+  {
+   "name": "Zambian kwacha",
+   "aliases": [],
+   "wiki": "Zambian kwacha",
+   "popularity": 4000
+  },
+  {
+   "name": "Malawian kwacha",
+   "aliases": [],
+   "wiki": "Malawian kwacha",
+   "popularity": 2742
+  },
+  {
+   "name": "Zimbabwean dollar",
+   "aliases": [],
+   "wiki": "Zimbabwean dollar",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Namibian dollar",
+   "aliases": [],
+   "wiki": "Namibian dollar",
+   "popularity": 3225
+  },
+  {
+   "name": "Mauritian rupee",
+   "aliases": [],
+   "wiki": "Mauritian rupee",
+   "popularity": 5453
+  },
+  {
+   "name": "Seychellois rupee",
+   "aliases": [],
+   "wiki": "Seychellois rupee",
+   "popularity": 3288
+  },
+  {
+   "name": "Cape Verdean escudo",
+   "aliases": [
+    "escudo"
+   ],
+   "wiki": "Cape Verdean escudo",
+   "popularity": 3496
+  },
+  {
+   "name": "São Tomé and Príncipe dobra",
+   "aliases": [
+    "dobra"
+   ],
+   "wiki": "São Tomé and Príncipe dobra",
+   "popularity": 1810
+  },
+  {
+   "name": "North Korean won",
+   "aliases": [],
+   "wiki": "North Korean won",
+   "popularity": 15530
+  },
+  {
+   "name": "Iranian toman",
+   "aliases": [
+    "toman"
+   ],
+   "wiki": "Iranian toman",
+   "popularity": 5741
+  },
+  {
+   "name": "Ecu",
+   "aliases": [],
+   "wiki": "European Currency Unit",
+   "popularity": 3973
+  },
+  {
+   "name": "Austrian schilling",
+   "aliases": [
+    "schilling"
+   ],
+   "wiki": "Austrian schilling",
+   "popularity": 5013
+  },
+  {
+   "name": "Belgian franc",
+   "aliases": [],
+   "wiki": "Belgian franc",
+   "popularity": 3287
+  },
+  {
+   "name": "Dutch guilder",
+   "aliases": [
+    "guilder"
+   ],
+   "wiki": "Dutch guilder",
+   "popularity": 10847
+  },
+  {
+   "name": "Finnish markka",
+   "aliases": [
+    "markka"
+   ],
+   "wiki": "Finnish markka",
+   "popularity": 5179
+  },
+  {
+   "name": "Irish pound",
+   "aliases": [
+    "punt"
+   ],
+   "wiki": "Irish pound",
+   "popularity": 10359
+  },
+  {
+   "name": "Portuguese escudo",
+   "aliases": [],
+   "wiki": "Portuguese escudo",
+   "popularity": 5166
+  },
+  {
+   "name": "Spanish peseta",
+   "aliases": [],
+   "wiki": "Spanish peseta",
+   "popularity": 24272
+  },
+  {
+   "name": "Greek drachma",
+   "aliases": [],
+   "wiki": "Drachma",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Slovenian tolar",
+   "aliases": [
+    "tolar"
+   ],
+   "wiki": "Slovenian tolar",
+   "popularity": 2071
+  },
+  {
+   "name": "Estonian kroon",
+   "aliases": [
+    "kroon"
+   ],
+   "wiki": "Estonian kroon",
+   "popularity": 3141
+  },
+  {
+   "name": "Latvian lats",
+   "aliases": [
+    "lats"
+   ],
+   "wiki": "Latvian lats",
+   "popularity": 2747
+  },
+  {
+   "name": "Lithuanian litas",
+   "aliases": [
+    "litas"
+   ],
+   "wiki": "Lithuanian litas",
+   "popularity": 3011
+  },
+  {
+   "name": "Slovak koruna",
+   "aliases": [],
+   "wiki": "Slovak koruna",
+   "popularity": 2208
+  },
+  {
+   "name": "Maltese lira",
+   "aliases": [],
+   "wiki": "Maltese lira",
+   "popularity": 3073
+  },
+  {
+   "name": "Cypriot pound",
+   "aliases": [],
+   "wiki": "Cypriot pound",
+   "popularity": 2839
+  },
+  {
+   "name": "Reichsmark",
+   "aliases": [],
+   "wiki": "Reichsmark",
+   "popularity": 30701
+  },
+  {
+   "name": "East German mark",
+   "aliases": [],
+   "wiki": "East German mark",
+   "popularity": 5742
+  },
+  {
+   "name": "Soviet ruble",
+   "aliases": [],
+   "wiki": "Soviet ruble",
+   "popularity": 13002
+  },
+  {
+   "name": "Confederate dollar",
+   "aliases": [],
+   "wiki": "Confederate States dollar",
+   "popularity": 7220
+  },
+  {
+   "name": "Continental currency",
+   "aliases": [],
+   "wiki": "Early American currency",
+   "popularity": 6016
+  },
+  {
+   "name": "Spanish dollar",
+   "aliases": [
+    "pieces of eight"
+   ],
+   "wiki": "Spanish dollar",
+   "popularity": 21333
+  },
+  {
+   "name": "Ducat",
+   "aliases": [],
+   "wiki": "Ducat",
+   "popularity": 11324
+  },
+  {
+   "name": "Florin",
+   "aliases": [],
+   "wiki": "Florin",
+   "popularity": 6822
+  },
+  {
+   "name": "Denarius",
+   "aliases": [],
+   "wiki": "Denarius",
+   "popularity": 19648
+  },
+  {
+   "name": "Drachma",
+   "aliases": [],
+   "wiki": "Drachma",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Sestertius",
+   "aliases": [],
+   "wiki": "Sestertius",
+   "popularity": 7605
+  },
+  {
+   "name": "Shilling (British coin)",
+   "aliases": [
+    "bob"
+   ],
+   "wiki": "Shilling (British coin)",
+   "popularity": 16305
+  },
+  {
+   "name": "Guinea",
+   "aliases": [],
+   "wiki": "Guinea (coin)",
+   "popularity": 24439
+  },
+  {
+   "name": "Farthing",
+   "aliases": [],
+   "wiki": "Farthing (British coin)",
+   "popularity": 9745
+  },
+  {
+   "name": "Doubloon",
+   "aliases": [],
+   "wiki": "Doubloon",
+   "popularity": 13130
+  },
+  {
+   "name": "Thaler",
+   "aliases": [],
+   "wiki": "Thaler",
+   "popularity": 10383
+  },
+  {
+   "name": "Solidus",
+   "aliases": [],
+   "wiki": "Solidus",
+   "popularity": 7947
+  },
+  {
+   "name": "Litecoin",
+   "aliases": [],
+   "wiki": "Litecoin",
+   "popularity": 9011
+  },
+  {
+   "name": "Solana",
+   "aliases": [],
+   "wiki": "Solana",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Ripple",
+   "aliases": [
+    "XRP"
+   ],
+   "wiki": "XRP Ledger",
+   "popularity": 8227
+  },
+  {
+   "name": "Tether",
+   "aliases": [],
+   "wiki": "Tether (cryptocurrency)",
+   "popularity": 32691
+  },
+  {
+   "name": "Cardano",
+   "aliases": [],
+   "wiki": "Cardano (blockchain platform)",
+   "popularity": 3378
+  },
+  {
+   "name": "Shiba Inu coin",
+   "aliases": [
+    "shiba inu"
+   ],
+   "wiki": "Shiba Inu (cryptocurrency)",
+   "popularity": 3914
+  },
+  {
+   "name": "USD Coin",
+   "aliases": [
+    "USDC"
+   ],
+   "wiki": "USDC (cryptocurrency)",
+   "popularity": 13657
+  },
+  {
+   "name": "Binance Coin",
+   "aliases": [
+    "BNB"
+   ],
+   "wiki": "Binance",
+   "popularity": 192023
+  },
+  {
+   "name": "Monero",
+   "aliases": [],
+   "wiki": "Monero",
+   "popularity": 13451
+  },
+  {
+   "name": "Bitcoin Cash",
+   "aliases": [],
+   "wiki": "Bitcoin Cash",
+   "popularity": 3806
+  },
+  {
+   "name": "Stellar",
+   "aliases": [],
+   "wiki": "Stellar (payment network)",
+   "popularity": 2176
+  },
+  {
+   "name": "Polkadot",
+   "aliases": [],
+   "wiki": "Polkadot (blockchain platform)",
+   "popularity": 1754
+  },
+  {
+   "name": "Chainlink",
+   "aliases": [],
+   "wiki": "Chainlink (blockchain oracle)",
+   "popularity": 1854
+  },
+  {
+   "name": "Avalanche",
+   "aliases": [],
+   "wiki": "Avalanche (blockchain platform)",
+   "popularity": 3332
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "science-planet-or-moon",
- "fetchedAt": "2026-12-06T10:11:21.710Z",
+ "fetchedAt": "2026-12-06T12:08:22.579Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -245,6 +245,549 @@
    "aliases": [],
    "wiki": "Puck (moon)",
    "popularity": 3389
+  },
+  {
+   "name": "Luna",
+   "aliases": [],
+   "wiki": "Moon",
+   "popularity": 474482
+  },
+  {
+   "name": "Moon",
+   "aliases": [],
+   "wiki": "Moon",
+   "popularity": 474482
+  },
+  {
+   "name": "Earth's moon",
+   "aliases": [],
+   "wiki": "Moon",
+   "popularity": 474482
+  },
+  {
+   "name": "Thebe",
+   "aliases": [],
+   "wiki": "Thebe (moon)",
+   "popularity": 4115
+  },
+  {
+   "name": "Adrastea",
+   "aliases": [],
+   "wiki": "Adrastea (moon)",
+   "popularity": 4658
+  },
+  {
+   "name": "Metis",
+   "aliases": [],
+   "wiki": "Metis (moon)",
+   "popularity": 6204
+  },
+  {
+   "name": "Himalia",
+   "aliases": [],
+   "wiki": "Himalia (moon)",
+   "popularity": 9748
+  },
+  {
+   "name": "Elara",
+   "aliases": [],
+   "wiki": "Elara (moon)",
+   "popularity": 2513
+  },
+  {
+   "name": "Pasiphae",
+   "aliases": [],
+   "wiki": "Pasiphaë",
+   "popularity": 28072
+  },
+  {
+   "name": "Sinope",
+   "aliases": [],
+   "wiki": "Sinope (moon)",
+   "popularity": 893
+  },
+  {
+   "name": "Lysithea",
+   "aliases": [],
+   "wiki": "Lysithea (moon)",
+   "popularity": 973
+  },
+  {
+   "name": "Carme",
+   "aliases": [],
+   "wiki": "Carme (moon)",
+   "popularity": 979
+  },
+  {
+   "name": "Ananke",
+   "aliases": [],
+   "wiki": "Ananke (moon)",
+   "popularity": 916
+  },
+  {
+   "name": "Leda",
+   "aliases": [],
+   "wiki": "Leda (moon)",
+   "popularity": 919
+  },
+  {
+   "name": "Callirrhoe",
+   "aliases": [],
+   "wiki": "Callirrhoe (moon)",
+   "popularity": 633
+  },
+  {
+   "name": "Themisto",
+   "aliases": [],
+   "wiki": "Themisto (moon)",
+   "popularity": 1774
+  },
+  {
+   "name": "Valetudo",
+   "aliases": [],
+   "wiki": "Valetudo (moon)",
+   "popularity": 1470
+  },
+  {
+   "name": "Phoebe",
+   "aliases": [],
+   "wiki": "Phoebe (moon)",
+   "popularity": 9306
+  },
+  {
+   "name": "Janus",
+   "aliases": [],
+   "wiki": "Janus (moon)",
+   "popularity": 3973
+  },
+  {
+   "name": "Epimetheus",
+   "aliases": [],
+   "wiki": "Epimetheus (moon)",
+   "popularity": 3055
+  },
+  {
+   "name": "Helene",
+   "aliases": [],
+   "wiki": "Helene (moon)",
+   "popularity": 1894
+  },
+  {
+   "name": "Telesto",
+   "aliases": [],
+   "wiki": "Telesto",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Calypso",
+   "aliases": [],
+   "wiki": "Calypso (moon)",
+   "popularity": 2208
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "wiki": "Atlas (moon)",
+   "popularity": 3782
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [],
+   "wiki": "Prometheus (moon)",
+   "popularity": 2733
+  },
+  {
+   "name": "Pan",
+   "aliases": [],
+   "wiki": "Pan (moon)",
+   "popularity": 7536
+  },
+  {
+   "name": "Daphnis",
+   "aliases": [],
+   "wiki": "Daphnis (moon)",
+   "popularity": 3579
+  },
+  {
+   "name": "Ymir",
+   "aliases": [],
+   "wiki": "Ymir (moon)",
+   "popularity": 739
+  },
+  {
+   "name": "Paaliaq",
+   "aliases": [],
+   "wiki": "Paaliaq",
+   "popularity": 582
+  },
+  {
+   "name": "Tarvos",
+   "aliases": [],
+   "wiki": "Tarvos (moon)",
+   "popularity": 425
+  },
+  {
+   "name": "Ijiraq",
+   "aliases": [],
+   "wiki": "Ijiraq",
+   "popularity": 2735
+  },
+  {
+   "name": "Kiviuq",
+   "aliases": [],
+   "wiki": "Kiviuq",
+   "popularity": 908
+  },
+  {
+   "name": "Mundilfari",
+   "aliases": [],
+   "wiki": "Mundilfari",
+   "popularity": 602
+  },
+  {
+   "name": "Albiorix",
+   "aliases": [],
+   "wiki": "Albiorix",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Skathi",
+   "aliases": [],
+   "wiki": "Skathi",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Siarnaq",
+   "aliases": [],
+   "wiki": "Siarnaq",
+   "popularity": 857
+  },
+  {
+   "name": "Methone",
+   "aliases": [],
+   "wiki": "Methone (moon)",
+   "popularity": 2300
+  },
+  {
+   "name": "Pallene",
+   "aliases": [],
+   "wiki": "Pallene (moon)",
+   "popularity": 1378
+  },
+  {
+   "name": "Anthe",
+   "aliases": [],
+   "wiki": "Anthe (moon)",
+   "popularity": 1042
+  },
+  {
+   "name": "Aegaeon",
+   "aliases": [],
+   "wiki": "Aegaeon (moon)",
+   "popularity": 1753
+  },
+  {
+   "name": "Cordelia",
+   "aliases": [],
+   "wiki": "Cordelia (moon)",
+   "popularity": 1405
+  },
+  {
+   "name": "Ophelia",
+   "aliases": [],
+   "wiki": "Ophelia (moon)",
+   "popularity": 1091
+  },
+  {
+   "name": "Bianca",
+   "aliases": [],
+   "wiki": "Bianca (moon)",
+   "popularity": 737
+  },
+  {
+   "name": "Cressida",
+   "aliases": [],
+   "wiki": "Cressida (moon)",
+   "popularity": 761
+  },
+  {
+   "name": "Desdemona",
+   "aliases": [],
+   "wiki": "Desdemona (moon)",
+   "popularity": 1084
+  },
+  {
+   "name": "Juliet",
+   "aliases": [],
+   "wiki": "Juliet (moon)",
+   "popularity": 958
+  },
+  {
+   "name": "Portia",
+   "aliases": [],
+   "wiki": "Portia (moon)",
+   "popularity": 742
+  },
+  {
+   "name": "Rosalind",
+   "aliases": [],
+   "wiki": "Rosalind (moon)",
+   "popularity": 827
+  },
+  {
+   "name": "Belinda",
+   "aliases": [],
+   "wiki": "Belinda (moon)",
+   "popularity": 898
+  },
+  {
+   "name": "Perdita",
+   "aliases": [],
+   "wiki": "Perdita (moon)",
+   "popularity": 658
+  },
+  {
+   "name": "Cupid",
+   "aliases": [],
+   "wiki": "Cupid (moon)",
+   "popularity": 1007
+  },
+  {
+   "name": "Mab",
+   "aliases": [],
+   "wiki": "Mab (moon)",
+   "popularity": 855
+  },
+  {
+   "name": "Caliban",
+   "aliases": [],
+   "wiki": "Caliban (moon)",
+   "popularity": 748
+  },
+  {
+   "name": "Sycorax",
+   "aliases": [],
+   "wiki": "Sycorax (moon)",
+   "popularity": 1111
+  },
+  {
+   "name": "Prospero",
+   "aliases": [],
+   "wiki": "Prospero (moon)",
+   "popularity": 412
+  },
+  {
+   "name": "Setebos",
+   "aliases": [],
+   "wiki": "Setebos (moon)",
+   "popularity": 415
+  },
+  {
+   "name": "Stephano",
+   "aliases": [],
+   "wiki": "Stephano (moon)",
+   "popularity": 373
+  },
+  {
+   "name": "Trinculo",
+   "aliases": [],
+   "wiki": "Trinculo (moon)",
+   "popularity": 421
+  },
+  {
+   "name": "Francisco",
+   "aliases": [],
+   "wiki": "Francisco (moon)",
+   "popularity": 485
+  },
+  {
+   "name": "Margaret",
+   "aliases": [],
+   "wiki": "Margaret (moon)",
+   "popularity": 705
+  },
+  {
+   "name": "Ferdinand",
+   "aliases": [],
+   "wiki": "Ferdinand (moon)",
+   "popularity": 568
+  },
+  {
+   "name": "Naiad",
+   "aliases": [],
+   "wiki": "Naiad (moon)",
+   "popularity": 1512
+  },
+  {
+   "name": "Thalassa",
+   "aliases": [],
+   "wiki": "Thalassa (moon)",
+   "popularity": 1132
+  },
+  {
+   "name": "Despina",
+   "aliases": [],
+   "wiki": "Despina (moon)",
+   "popularity": 1319
+  },
+  {
+   "name": "Galatea",
+   "aliases": [],
+   "wiki": "Galatea (moon)",
+   "popularity": 1582
+  },
+  {
+   "name": "Larissa",
+   "aliases": [],
+   "wiki": "Larissa (moon)",
+   "popularity": 1738
+  },
+  {
+   "name": "Hippocamp",
+   "aliases": [],
+   "wiki": "Hippocamp (moon)",
+   "popularity": 1674
+  },
+  {
+   "name": "Halimede",
+   "aliases": [],
+   "wiki": "Halimede (moon)",
+   "popularity": 1045
+  },
+  {
+   "name": "Sao",
+   "aliases": [],
+   "wiki": "Sao (moon)",
+   "popularity": 781
+  },
+  {
+   "name": "Laomedeia",
+   "aliases": [],
+   "wiki": "Laomedeia",
+   "popularity": 563
+  },
+  {
+   "name": "Psamathe",
+   "aliases": [],
+   "wiki": "Psamathe (moon)",
+   "popularity": 732
+  },
+  {
+   "name": "Neso",
+   "aliases": [],
+   "wiki": "Neso (moon)",
+   "popularity": 1623
+  },
+  {
+   "name": "Nix",
+   "aliases": [],
+   "wiki": "Nix (moon)",
+   "popularity": 8508
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "wiki": "Hydra (moon)",
+   "popularity": 6788
+  },
+  {
+   "name": "Kerberos",
+   "aliases": [],
+   "wiki": "Kerberos (moon)",
+   "popularity": 4893
+  },
+  {
+   "name": "Styx",
+   "aliases": [],
+   "wiki": "Styx (moon)",
+   "popularity": 5207
+  },
+  {
+   "name": "Dysnomia",
+   "aliases": [],
+   "wiki": "Dysnomia (moon)",
+   "popularity": 11467
+  },
+  {
+   "name": "Hiʻiaka",
+   "aliases": [],
+   "wiki": "Hiʻiaka (moon)",
+   "popularity": 2396
+  },
+  {
+   "name": "Namaka",
+   "aliases": [],
+   "wiki": "Namaka (moon)",
+   "popularity": 2710
+  },
+  {
+   "name": "Vanth",
+   "aliases": [],
+   "wiki": "Vanth (moon)",
+   "popularity": 3932
+  },
+  {
+   "name": "Weywot",
+   "aliases": [],
+   "wiki": "Weywot",
+   "popularity": 3290
+  },
+  {
+   "name": "Xiangliu",
+   "aliases": [],
+   "wiki": "Xiangliu (moon)",
+   "popularity": 3096
+  },
+  {
+   "name": "Ilmarë",
+   "aliases": [],
+   "wiki": "Ilmarë",
+   "popularity": 927
+  },
+  {
+   "name": "Actaea",
+   "aliases": [],
+   "wiki": "Actaea (moon)",
+   "popularity": 1454
+  },
+  {
+   "name": "Dimorphos",
+   "aliases": [],
+   "wiki": "Dimorphos",
+   "popularity": 18814
+  },
+  {
+   "name": "Dactyl",
+   "aliases": [],
+   "wiki": "Dactyl (moon)",
+   "popularity": 2515
+  },
+  {
+   "name": "Sedna",
+   "aliases": [],
+   "wiki": "Sedna (dwarf planet)",
+   "popularity": 37102
+  },
+  {
+   "name": "Quaoar",
+   "aliases": [],
+   "wiki": "Quaoar",
+   "popularity": 18496
+  },
+  {
+   "name": "Orcus",
+   "aliases": [],
+   "wiki": "Orcus (dwarf planet)",
+   "popularity": 13995
+  },
+  {
+   "name": "Gonggong",
+   "aliases": [],
+   "wiki": "Gonggong (dwarf planet)",
+   "popularity": 16569
   }
  ]
 }

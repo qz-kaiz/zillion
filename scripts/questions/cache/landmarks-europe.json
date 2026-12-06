@@ -1,6 +1,6 @@
 {
  "id": "landmarks-europe",
- "fetchedAt": "2026-12-06T10:10:45.738Z",
+ "fetchedAt": "2026-12-06T12:05:20.659Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -323,7 +323,7 @@
    "name": "Hagia Sophia",
    "aliases": [],
    "wiki": "Hagia Sophia",
-   "popularity": 157147
+   "popularity": 159164
   },
   {
    "name": "Blue Mosque",
@@ -375,6 +375,683 @@
    "aliases": [],
    "wiki": "Meteora",
    "popularity": 23193
+  },
+  {
+   "name": "Louvre Pyramid",
+   "aliases": [],
+   "wiki": "Louvre Pyramid",
+   "popularity": 15207
+  },
+  {
+   "name": "Musée d'Orsay",
+   "aliases": [],
+   "wiki": "Musée d'Orsay",
+   "popularity": 24784
+  },
+  {
+   "name": "Les Invalides",
+   "aliases": [],
+   "wiki": "Les Invalides",
+   "popularity": 39221
+  },
+  {
+   "name": "Panthéon",
+   "aliases": [],
+   "wiki": "Panthéon",
+   "popularity": 38467
+  },
+  {
+   "name": "Moulin Rouge",
+   "aliases": [],
+   "wiki": "Moulin Rouge",
+   "popularity": 45057
+  },
+  {
+   "name": "Château de Chambord",
+   "aliases": [],
+   "wiki": "Château de Chambord",
+   "popularity": 17394
+  },
+  {
+   "name": "Pont du Gard",
+   "aliases": [],
+   "wiki": "Pont du Gard",
+   "popularity": 16230
+  },
+  {
+   "name": "Palais des Papes",
+   "aliases": [],
+   "wiki": "Palais des Papes",
+   "popularity": 9594
+  },
+  {
+   "name": "Chartres Cathedral",
+   "aliases": [],
+   "wiki": "Chartres Cathedral",
+   "popularity": 20592
+  },
+  {
+   "name": "Strasbourg Cathedral",
+   "aliases": [],
+   "wiki": "Strasbourg Cathedral",
+   "popularity": 21198
+  },
+  {
+   "name": "Mont Blanc",
+   "aliases": [],
+   "wiki": "Mont Blanc",
+   "popularity": 60720
+  },
+  {
+   "name": "Florence Cathedral",
+   "aliases": [
+    "duomo"
+   ],
+   "wiki": "Florence Cathedral",
+   "popularity": 43049
+  },
+  {
+   "name": "Uffizi",
+   "aliases": [],
+   "wiki": "Uffizi",
+   "popularity": 19950
+  },
+  {
+   "name": "Ponte Vecchio",
+   "aliases": [],
+   "wiki": "Ponte Vecchio",
+   "popularity": 15844
+  },
+  {
+   "name": "Milan Cathedral",
+   "aliases": [],
+   "wiki": "Milan Cathedral",
+   "popularity": 42111
+  },
+  {
+   "name": "Roman Forum",
+   "aliases": [],
+   "wiki": "Roman Forum",
+   "popularity": 29564
+  },
+  {
+   "name": "Spanish Steps",
+   "aliases": [],
+   "wiki": "Spanish Steps",
+   "popularity": 25026
+  },
+  {
+   "name": "Vatican Museums",
+   "aliases": [],
+   "wiki": "Vatican Museums",
+   "popularity": 13998
+  },
+  {
+   "name": "Piazza San Marco",
+   "aliases": [
+    "st mark's square"
+   ],
+   "wiki": "Piazza San Marco",
+   "popularity": 10761
+  },
+  {
+   "name": "Bridge of Sighs",
+   "aliases": [],
+   "wiki": "Bridge of Sighs",
+   "popularity": 11200
+  },
+  {
+   "name": "Mount Etna",
+   "aliases": [],
+   "wiki": "Mount Etna",
+   "popularity": 52799
+  },
+  {
+   "name": "Valley of the Temples",
+   "aliases": [],
+   "wiki": "Valley of the Temples",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Park Güell",
+   "aliases": [],
+   "wiki": "Park Güell",
+   "popularity": 18453
+  },
+  {
+   "name": "Casa Batlló",
+   "aliases": [],
+   "wiki": "Casa Batlló",
+   "popularity": 25388
+  },
+  {
+   "name": "La Rambla",
+   "aliases": [],
+   "wiki": "La Rambla",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Prado Museum",
+   "aliases": [],
+   "wiki": "Museo del Prado",
+   "popularity": 24643
+  },
+  {
+   "name": "Royal Palace of Madrid",
+   "aliases": [],
+   "wiki": "Royal Palace of Madrid",
+   "popularity": 20776
+  },
+  {
+   "name": "Mezquita",
+   "aliases": [
+    "mosque-cathedral of córdoba"
+   ],
+   "wiki": "Mosque–Cathedral of Córdoba",
+   "popularity": 36819
+  },
+  {
+   "name": "Seville Cathedral",
+   "aliases": [],
+   "wiki": "Seville Cathedral",
+   "popularity": 21925
+  },
+  {
+   "name": "Guggenheim Museum Bilbao",
+   "aliases": [],
+   "wiki": "Guggenheim Museum Bilbao",
+   "popularity": 21802
+  },
+  {
+   "name": "Belém Tower",
+   "aliases": [],
+   "wiki": "Belém Tower",
+   "popularity": 19868
+  },
+  {
+   "name": "Jerónimos Monastery",
+   "aliases": [],
+   "wiki": "Jerónimos Monastery",
+   "popularity": 14586
+  },
+  {
+   "name": "Pena Palace",
+   "aliases": [],
+   "wiki": "Pena Palace",
+   "popularity": 12041
+  },
+  {
+   "name": "Windsor Castle",
+   "aliases": [],
+   "wiki": "Windsor Castle",
+   "popularity": 88155
+  },
+  {
+   "name": "Roman Baths",
+   "aliases": [],
+   "wiki": "Roman Baths (Bath)",
+   "popularity": 16921
+  },
+  {
+   "name": "Hadrian's Wall",
+   "aliases": [],
+   "wiki": "Hadrian's Wall",
+   "popularity": 94163
+  },
+  {
+   "name": "Ben Nevis",
+   "aliases": [],
+   "wiki": "Ben Nevis",
+   "popularity": 45035
+  },
+  {
+   "name": "White Cliffs of Dover",
+   "aliases": [],
+   "wiki": "White Cliffs of Dover",
+   "popularity": 23970
+  },
+  {
+   "name": "Tintagel Castle",
+   "aliases": [],
+   "wiki": "Tintagel Castle",
+   "popularity": 14349
+  },
+  {
+   "name": "Durham Cathedral",
+   "aliases": [],
+   "wiki": "Durham Cathedral",
+   "popularity": 15503
+  },
+  {
+   "name": "York Minster",
+   "aliases": [],
+   "wiki": "York Minster",
+   "popularity": 22398
+  },
+  {
+   "name": "Canterbury Cathedral",
+   "aliases": [],
+   "wiki": "Canterbury Cathedral",
+   "popularity": 28726
+  },
+  {
+   "name": "Trinity College Dublin",
+   "aliases": [],
+   "wiki": "Trinity College Dublin",
+   "popularity": 37838
+  },
+  {
+   "name": "Guinness Storehouse",
+   "aliases": [],
+   "wiki": "Guinness Storehouse",
+   "popularity": 3351
+  },
+  {
+   "name": "Rock of Cashel",
+   "aliases": [],
+   "wiki": "Rock of Cashel",
+   "popularity": 11144
+  },
+  {
+   "name": "Blarney Castle",
+   "aliases": [],
+   "wiki": "Blarney Castle",
+   "popularity": 6156
+  },
+  {
+   "name": "Reichstag",
+   "aliases": [],
+   "wiki": "Reichstag building",
+   "popularity": 41595
+  },
+  {
+   "name": "Checkpoint Charlie",
+   "aliases": [],
+   "wiki": "Checkpoint Charlie",
+   "popularity": 26856
+  },
+  {
+   "name": "East Side Gallery",
+   "aliases": [],
+   "wiki": "East Side Gallery",
+   "popularity": 4245
+  },
+  {
+   "name": "Museum Island",
+   "aliases": [],
+   "wiki": "Museum Island",
+   "popularity": 7602
+  },
+  {
+   "name": "Holocaust Memorial",
+   "aliases": [
+    "memorial to the murdered jews of europe"
+   ],
+   "wiki": "Memorial to the Murdered Jews of Europe",
+   "popularity": 16132
+  },
+  {
+   "name": "Zugspitze",
+   "aliases": [],
+   "wiki": "Zugspitze",
+   "popularity": 16715
+  },
+  {
+   "name": "Heidelberg Castle",
+   "aliases": [],
+   "wiki": "Heidelberg Castle",
+   "popularity": 10290
+  },
+  {
+   "name": "Marienplatz",
+   "aliases": [],
+   "wiki": "Marienplatz",
+   "popularity": 7168
+  },
+  {
+   "name": "Schönbrunn Palace",
+   "aliases": [],
+   "wiki": "Schönbrunn Palace",
+   "popularity": 40587
+  },
+  {
+   "name": "St. Stephen's Cathedral, Vienna",
+   "aliases": [],
+   "wiki": "St. Stephen's Cathedral, Vienna",
+   "popularity": 23044
+  },
+  {
+   "name": "Hofburg",
+   "aliases": [],
+   "wiki": "Hofburg",
+   "popularity": 23332
+  },
+  {
+   "name": "Prague Castle",
+   "aliases": [],
+   "wiki": "Prague Castle",
+   "popularity": 26118
+  },
+  {
+   "name": "Old Town Square",
+   "aliases": [],
+   "wiki": "Old Town Square",
+   "popularity": 4580
+  },
+  {
+   "name": "Prague astronomical clock",
+   "aliases": [],
+   "wiki": "Prague astronomical clock",
+   "popularity": 30071
+  },
+  {
+   "name": "Wawel Castle",
+   "aliases": [],
+   "wiki": "Wawel Castle",
+   "popularity": 12748
+  },
+  {
+   "name": "Auschwitz",
+   "aliases": [],
+   "wiki": "Auschwitz concentration camp",
+   "popularity": 147588
+  },
+  {
+   "name": "Wieliczka Salt Mine",
+   "aliases": [],
+   "wiki": "Wieliczka Salt Mine",
+   "popularity": 22627
+  },
+  {
+   "name": "Hungarian Parliament Building",
+   "aliases": [],
+   "wiki": "Hungarian Parliament Building",
+   "popularity": 19764
+  },
+  {
+   "name": "Fisherman's Bastion",
+   "aliases": [],
+   "wiki": "Fisherman's Bastion",
+   "popularity": 10057
+  },
+  {
+   "name": "Széchenyi thermal bath",
+   "aliases": [],
+   "wiki": "Széchenyi thermal bath",
+   "popularity": 4235
+  },
+  {
+   "name": "Bled Castle",
+   "aliases": [
+    "lake bled"
+   ],
+   "wiki": "Lake Bled",
+   "popularity": 12017
+  },
+  {
+   "name": "Diocletian's Palace",
+   "aliases": [],
+   "wiki": "Diocletian's Palace",
+   "popularity": 17435
+  },
+  {
+   "name": "Mostar Bridge",
+   "aliases": [
+    "stari most"
+   ],
+   "wiki": "Stari Most",
+   "popularity": 11822
+  },
+  {
+   "name": "Rila Monastery",
+   "aliases": [],
+   "wiki": "Rila Monastery",
+   "popularity": 4900
+  },
+  {
+   "name": "Bran Castle",
+   "aliases": [],
+   "wiki": "Bran Castle",
+   "popularity": 35195
+  },
+  {
+   "name": "Palace of the Parliament",
+   "aliases": [],
+   "wiki": "Palace of the Parliament",
+   "popularity": 27651
+  },
+  {
+   "name": "Peleș Castle",
+   "aliases": [],
+   "wiki": "Peleș Castle",
+   "popularity": 16293
+  },
+  {
+   "name": "Knossos",
+   "aliases": [],
+   "wiki": "Knossos",
+   "popularity": 34121
+  },
+  {
+   "name": "Topkapı Palace",
+   "aliases": [],
+   "wiki": "Topkapı Palace",
+   "popularity": 35470
+  },
+  {
+   "name": "Galata Tower",
+   "aliases": [],
+   "wiki": "Galata Tower",
+   "popularity": 15831
+  },
+  {
+   "name": "Grand Bazaar",
+   "aliases": [],
+   "wiki": "Grand Bazaar",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Ephesus",
+   "aliases": [],
+   "wiki": "Ephesus",
+   "popularity": 61088
+  },
+  {
+   "name": "Pamukkale",
+   "aliases": [],
+   "wiki": "Pamukkale",
+   "popularity": 16088
+  },
+  {
+   "name": "Winter Palace",
+   "aliases": [],
+   "wiki": "Winter Palace",
+   "popularity": 37636
+  },
+  {
+   "name": "Hermitage Museum",
+   "aliases": [],
+   "wiki": "Hermitage Museum",
+   "popularity": 21902
+  },
+  {
+   "name": "Peterhof Palace",
+   "aliases": [],
+   "wiki": "Peterhof Palace",
+   "popularity": 16970
+  },
+  {
+   "name": "Lenin's Mausoleum",
+   "aliases": [],
+   "wiki": "Lenin's Mausoleum",
+   "popularity": 56495
+  },
+  {
+   "name": "Bolshoi Theatre",
+   "aliases": [],
+   "wiki": "Bolshoi Theatre",
+   "popularity": 12317
+  },
+  {
+   "name": "Tallinn Old Town",
+   "aliases": [],
+   "wiki": "Tallinn Old Town",
+   "popularity": 4041
+  },
+  {
+   "name": "Trakai Island Castle",
+   "aliases": [],
+   "wiki": "Trakai Island Castle",
+   "popularity": 4516
+  },
+  {
+   "name": "Hill of Crosses",
+   "aliases": [],
+   "wiki": "Hill of Crosses",
+   "popularity": 9167
+  },
+  {
+   "name": "Tivoli Gardens",
+   "aliases": [],
+   "wiki": "Tivoli Gardens",
+   "popularity": 14846
+  },
+  {
+   "name": "Nyhavn",
+   "aliases": [],
+   "wiki": "Nyhavn",
+   "popularity": 5904
+  },
+  {
+   "name": "Vasa Museum",
+   "aliases": [],
+   "wiki": "Vasa Museum",
+   "popularity": 8664
+  },
+  {
+   "name": "Stockholm Palace",
+   "aliases": [],
+   "wiki": "Stockholm Palace",
+   "popularity": 7578
+  },
+  {
+   "name": "Gamla stan",
+   "aliases": [],
+   "wiki": "Gamla Stan",
+   "popularity": 3063
+  },
+  {
+   "name": "Geirangerfjord",
+   "aliases": [],
+   "wiki": "Geirangerfjord",
+   "popularity": 3828
+  },
+  {
+   "name": "Preikestolen",
+   "aliases": [
+    "pulpit rock"
+   ],
+   "wiki": "Preikestolen",
+   "popularity": 5316
+  },
+  {
+   "name": "Blue Lagoon",
+   "aliases": [],
+   "wiki": "Blue Lagoon (geothermal spa)",
+   "popularity": 6700
+  },
+  {
+   "name": "Gullfoss",
+   "aliases": [],
+   "wiki": "Gullfoss",
+   "popularity": 5389
+  },
+  {
+   "name": "Geysir",
+   "aliases": [],
+   "wiki": "Geysir",
+   "popularity": 4497
+  },
+  {
+   "name": "Hallgrímskirkja",
+   "aliases": [],
+   "wiki": "Hallgrímskirkja",
+   "popularity": 16819
+  },
+  {
+   "name": "Rijksmuseum",
+   "aliases": [],
+   "wiki": "Rijksmuseum",
+   "popularity": 16157
+  },
+  {
+   "name": "Van Gogh Museum",
+   "aliases": [],
+   "wiki": "Van Gogh Museum",
+   "popularity": 7731
+  },
+  {
+   "name": "Keukenhof",
+   "aliases": [],
+   "wiki": "Keukenhof",
+   "popularity": 4177
+  },
+  {
+   "name": "Kinderdijk",
+   "aliases": [],
+   "wiki": "Kinderdijk",
+   "popularity": 3390
+  },
+  {
+   "name": "Grand Place",
+   "aliases": [],
+   "wiki": "Grand-Place",
+   "popularity": 8379
+  },
+  {
+   "name": "Atomium",
+   "aliases": [],
+   "wiki": "Atomium",
+   "popularity": 17545
+  },
+  {
+   "name": "Jungfraujoch",
+   "aliases": [],
+   "wiki": "Jungfraujoch",
+   "popularity": 6622
+  },
+  {
+   "name": "Chapel Bridge",
+   "aliases": [],
+   "wiki": "Kapellbrücke",
+   "popularity": 4284
+  },
+  {
+   "name": "Jet d'Eau",
+   "aliases": [],
+   "wiki": "Jet d'Eau",
+   "popularity": 4061
+  },
+  {
+   "name": "Rhine Falls",
+   "aliases": [],
+   "wiki": "Rhine Falls",
+   "popularity": 8177
+  },
+  {
+   "name": "Monte Carlo Casino",
+   "aliases": [],
+   "wiki": "Monte Carlo Casino",
+   "popularity": 15542
+  },
+  {
+   "name": "Prince's Palace of Monaco",
+   "aliases": [],
+   "wiki": "Prince's Palace of Monaco",
+   "popularity": 9950
   }
  ]
 }

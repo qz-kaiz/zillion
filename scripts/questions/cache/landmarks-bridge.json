@@ -1,6 +1,6 @@
 {
  "id": "landmarks-bridge",
- "fetchedAt": "2026-12-06T10:11:00.195Z",
+ "fetchedAt": "2026-12-06T12:06:18.195Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -292,6 +292,981 @@
    ],
    "wiki": "Golden Bridge (Vietnam)",
    "popularity": 12151
+  },
+  {
+   "name": "Coronado Bridge",
+   "aliases": [
+    "san diego–coronado bridge"
+   ],
+   "wiki": "San Diego–Coronado Bridge",
+   "popularity": 4350
+  },
+  {
+   "name": "Bay Bridge",
+   "aliases": [],
+   "wiki": "Bay Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "San Francisco–Oakland Bay Bridge",
+   "aliases": [],
+   "wiki": "San Francisco–Oakland Bay Bridge",
+   "popularity": 22807
+  },
+  {
+   "name": "Brooklyn",
+   "aliases": [],
+   "wiki": "Brooklyn",
+   "popularity": 253261
+  },
+  {
+   "name": "Golden Gate",
+   "aliases": [],
+   "wiki": "Golden Gate",
+   "popularity": 13184
+  },
+  {
+   "name": "Queensboro Bridge",
+   "aliases": [],
+   "wiki": "Queensboro Bridge",
+   "popularity": 13384
+  },
+  {
+   "name": "Triborough Bridge",
+   "aliases": [
+    "rfk bridge"
+   ],
+   "wiki": "Robert F. Kennedy Bridge",
+   "popularity": 6720
+  },
+  {
+   "name": "Throgs Neck Bridge",
+   "aliases": [],
+   "wiki": "Throgs Neck Bridge",
+   "popularity": 4054
+  },
+  {
+   "name": "Bayonne Bridge",
+   "aliases": [],
+   "wiki": "Bayonne Bridge",
+   "popularity": 4508
+  },
+  {
+   "name": "Goethals Bridge",
+   "aliases": [],
+   "wiki": "Goethals Bridge",
+   "popularity": 3050
+  },
+  {
+   "name": "Tappan Zee Bridge",
+   "aliases": [
+    "mario cuomo bridge"
+   ],
+   "wiki": "Tappan Zee Bridge (2017–present)",
+   "popularity": 15020
+  },
+  {
+   "name": "Ben Franklin Bridge",
+   "aliases": [
+    "benjamin franklin bridge"
+   ],
+   "wiki": "Benjamin Franklin Bridge",
+   "popularity": 4956
+  },
+  {
+   "name": "Delaware Memorial Bridge",
+   "aliases": [],
+   "wiki": "Delaware Memorial Bridge",
+   "popularity": 3527
+  },
+  {
+   "name": "Roebling Bridge",
+   "aliases": [
+    "john a. roebling suspension bridge"
+   ],
+   "wiki": "John A. Roebling Suspension Bridge",
+   "popularity": 6880
+  },
+  {
+   "name": "Smithfield Street Bridge",
+   "aliases": [],
+   "wiki": "Smithfield Street Bridge",
+   "popularity": 1094
+  },
+  {
+   "name": "Roberto Clemente Bridge",
+   "aliases": [],
+   "wiki": "Roberto Clemente Bridge",
+   "popularity": 2023
+  },
+  {
+   "name": "Zakim Bridge",
+   "aliases": [
+    "leonard p. zakim bunker hill memorial bridge"
+   ],
+   "wiki": "Leonard P. Zakim Bunker Hill Memorial Bridge",
+   "popularity": 5893
+  },
+  {
+   "name": "Arthur Ravenel Jr. Bridge",
+   "aliases": [
+    "ravenel bridge"
+   ],
+   "wiki": "Arthur Ravenel Jr. Bridge",
+   "popularity": 5175
+  },
+  {
+   "name": "Tacoma Narrows Bridge",
+   "aliases": [],
+   "wiki": "Tacoma Narrows Bridge",
+   "popularity": 11947
+  },
+  {
+   "name": "Galloping Gertie",
+   "aliases": [],
+   "wiki": "Tacoma Narrows Bridge (1940)",
+   "popularity": 28124
+  },
+  {
+   "name": "Lions Gate Bridge",
+   "aliases": [],
+   "wiki": "Lions Gate Bridge",
+   "popularity": 7577
+  },
+  {
+   "name": "Confederation Bridge",
+   "aliases": [],
+   "wiki": "Confederation Bridge",
+   "popularity": 14423
+  },
+  {
+   "name": "Ambassador Bridge",
+   "aliases": [],
+   "wiki": "Ambassador Bridge",
+   "popularity": 11088
+  },
+  {
+   "name": "Rainbow Bridge (Niagara)",
+   "aliases": [
+    "rainbow bridge niagara"
+   ],
+   "wiki": "Rainbow Bridge (Niagara Falls)",
+   "popularity": 3450
+  },
+  {
+   "name": "Hoover Dam Bypass",
+   "aliases": [
+    "mike o'callaghan–pat tillman memorial bridge"
+   ],
+   "wiki": "Mike O'Callaghan–Pat Tillman Memorial Bridge",
+   "popularity": 7335
+  },
+  {
+   "name": "New River Gorge Bridge",
+   "aliases": [],
+   "wiki": "New River Gorge Bridge",
+   "popularity": 10358
+  },
+  {
+   "name": "Natchez Trace Parkway Bridge",
+   "aliases": [],
+   "wiki": "Natchez Trace Parkway Bridge",
+   "popularity": 897
+  },
+  {
+   "name": "Foresthill Bridge",
+   "aliases": [],
+   "wiki": "Foresthill Bridge",
+   "popularity": 2492
+  },
+  {
+   "name": "Navajo Bridge",
+   "aliases": [],
+   "wiki": "Navajo Bridge",
+   "popularity": 1733
+  },
+  {
+   "name": "Glen Canyon Dam Bridge",
+   "aliases": [],
+   "wiki": "Glen Canyon Dam Bridge",
+   "popularity": 810
+  },
+  {
+   "name": "Perrine Bridge",
+   "aliases": [],
+   "wiki": "Perrine Bridge",
+   "popularity": 2115
+  },
+  {
+   "name": "Deception Pass Bridge",
+   "aliases": [],
+   "wiki": "Deception Pass Bridge",
+   "popularity": 1589
+  },
+  {
+   "name": "Astoria–Megler Bridge",
+   "aliases": [],
+   "wiki": "Astoria–Megler Bridge",
+   "popularity": 7848
+  },
+  {
+   "name": "St. Johns Bridge",
+   "aliases": [],
+   "wiki": "St. Johns Bridge",
+   "popularity": 7876
+  },
+  {
+   "name": "Tilikum Crossing",
+   "aliases": [],
+   "wiki": "Tilikum Crossing",
+   "popularity": 1668
+  },
+  {
+   "name": "Hawthorne Bridge",
+   "aliases": [],
+   "wiki": "Hawthorne Bridge",
+   "popularity": 1322
+  },
+  {
+   "name": "Steel Bridge",
+   "aliases": [],
+   "wiki": "Steel Bridge",
+   "popularity": 1726
+  },
+  {
+   "name": "Gold Star Memorial Bridge",
+   "aliases": [],
+   "wiki": "Gold Star Memorial Bridge",
+   "popularity": 542
+  },
+  {
+   "name": "Kaneohe Bay Bridge",
+   "aliases": [],
+   "wiki": "Kaneohe Bay Bridge",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Ford Island Bridge",
+   "aliases": [],
+   "wiki": "Admiral Clarey Bridge",
+   "popularity": 859
+  },
+  {
+   "name": "Admiral Clarey Bridge",
+   "aliases": [],
+   "wiki": "Admiral Clarey Bridge",
+   "popularity": 859
+  },
+  {
+   "name": "Humber Bridge",
+   "aliases": [],
+   "wiki": "Humber Bridge",
+   "popularity": 14561
+  },
+  {
+   "name": "Severn Bridge",
+   "aliases": [],
+   "wiki": "Severn Bridge",
+   "popularity": 9943
+  },
+  {
+   "name": "Clifton Suspension Bridge",
+   "aliases": [],
+   "wiki": "Clifton Suspension Bridge",
+   "popularity": 17996
+  },
+  {
+   "name": "Menai Suspension Bridge",
+   "aliases": [],
+   "wiki": "Menai Suspension Bridge",
+   "popularity": 5918
+  },
+  {
+   "name": "Iron Bridge",
+   "aliases": [],
+   "wiki": "The Iron Bridge",
+   "popularity": 9259
+  },
+  {
+   "name": "Queensferry Crossing",
+   "aliases": [],
+   "wiki": "Queensferry Crossing",
+   "popularity": 4519
+  },
+  {
+   "name": "Westminster Bridge",
+   "aliases": [],
+   "wiki": "Westminster Bridge",
+   "popularity": 5121
+  },
+  {
+   "name": "Waterloo Bridge",
+   "aliases": [],
+   "wiki": "Waterloo Bridge",
+   "popularity": 5419
+  },
+  {
+   "name": "Millennium Bridge",
+   "aliases": [],
+   "wiki": "Millennium Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Albert Bridge",
+   "aliases": [],
+   "wiki": "Albert Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hammersmith Bridge",
+   "aliases": [],
+   "wiki": "Hammersmith Bridge",
+   "popularity": 5358
+  },
+  {
+   "name": "Blackfriars Bridge",
+   "aliases": [],
+   "wiki": "Blackfriars Bridge",
+   "popularity": 3943
+  },
+  {
+   "name": "Ha'penny Bridge",
+   "aliases": [],
+   "wiki": "Ha'penny Bridge",
+   "popularity": 4616
+  },
+  {
+   "name": "Samuel Beckett Bridge",
+   "aliases": [],
+   "wiki": "Samuel Beckett Bridge",
+   "popularity": 7273
+  },
+  {
+   "name": "Carrick-a-Rede Rope Bridge",
+   "aliases": [],
+   "wiki": "Carrick-a-Rede Rope Bridge",
+   "popularity": 1980
+  },
+  {
+   "name": "Pont des Arts",
+   "aliases": [],
+   "wiki": "Pont des Arts",
+   "popularity": 4089
+  },
+  {
+   "name": "Pont Mirabeau",
+   "aliases": [],
+   "wiki": "Pont Mirabeau",
+   "popularity": 536
+  },
+  {
+   "name": "Pont de Normandie",
+   "aliases": [],
+   "wiki": "Pont de Normandie",
+   "popularity": 2036
+  },
+  {
+   "name": "Pont d'Avignon",
+   "aliases": [
+    "pont saint-bénézet"
+   ],
+   "wiki": "Pont Saint-Bénézet",
+   "popularity": 3457
+  },
+  {
+   "name": "Pont du Gard",
+   "aliases": [],
+   "wiki": "Pont du Gard",
+   "popularity": 16230
+  },
+  {
+   "name": "Pont Valentré",
+   "aliases": [],
+   "wiki": "Pont Valentré",
+   "popularity": 609
+  },
+  {
+   "name": "Viaduc de Garabit",
+   "aliases": [
+    "garabit viaduct"
+   ],
+   "wiki": "Garabit viaduct",
+   "popularity": 2722
+  },
+  {
+   "name": "Glienicke Bridge",
+   "aliases": [],
+   "wiki": "Glienicke Bridge",
+   "popularity": 6477
+  },
+  {
+   "name": "Oberbaum Bridge",
+   "aliases": [],
+   "wiki": "Oberbaum Bridge",
+   "popularity": 2282
+  },
+  {
+   "name": "Köhlbrand Bridge",
+   "aliases": [],
+   "wiki": "Köhlbrand Bridge",
+   "popularity": 442
+  },
+  {
+   "name": "Hohenzollern Bridge",
+   "aliases": [],
+   "wiki": "Hohenzollern Bridge",
+   "popularity": 2310
+  },
+  {
+   "name": "Kapellbrücke",
+   "aliases": [
+    "chapel bridge"
+   ],
+   "wiki": "Kapellbrücke",
+   "popularity": 4284
+  },
+  {
+   "name": "Landwasser Viaduct",
+   "aliases": [],
+   "wiki": "Landwasser Viaduct",
+   "popularity": 1693
+  },
+  {
+   "name": "Ganter Bridge",
+   "aliases": [],
+   "wiki": "Ganter Bridge",
+   "popularity": 285
+  },
+  {
+   "name": "Ponte della Costituzione",
+   "aliases": [],
+   "wiki": "Ponte della Costituzione",
+   "popularity": 1096
+  },
+  {
+   "name": "Ponte degli Scalzi",
+   "aliases": [],
+   "wiki": "Ponte degli Scalzi",
+   "popularity": 494
+  },
+  {
+   "name": "Ponte dell'Accademia",
+   "aliases": [],
+   "wiki": "Ponte dell'Accademia",
+   "popularity": 1052
+  },
+  {
+   "name": "Ponte Sant'Angelo",
+   "aliases": [],
+   "wiki": "Ponte Sant'Angelo",
+   "popularity": 4972
+  },
+  {
+   "name": "Ponte Morandi",
+   "aliases": [],
+   "wiki": "Ponte Morandi",
+   "popularity": 4008
+  },
+  {
+   "name": "Ponte Milvio",
+   "aliases": [],
+   "wiki": "Ponte Milvio",
+   "popularity": 4147
+  },
+  {
+   "name": "Puente Nuevo",
+   "aliases": [],
+   "wiki": "Puente Nuevo",
+   "popularity": 7185
+  },
+  {
+   "name": "Puente de Triana",
+   "aliases": [],
+   "wiki": "Puente de Isabel II",
+   "popularity": 770
+  },
+  {
+   "name": "Puente Romano",
+   "aliases": [],
+   "wiki": "Puente Romano, Mérida",
+   "popularity": 1009
+  },
+  {
+   "name": "Alamillo Bridge",
+   "aliases": [],
+   "wiki": "Alamillo Bridge",
+   "popularity": 973
+  },
+  {
+   "name": "Zubizuri",
+   "aliases": [],
+   "wiki": "Zubizuri",
+   "popularity": 595
+  },
+  {
+   "name": "Bridge of Remembrance",
+   "aliases": [],
+   "wiki": "Bridge of Remembrance",
+   "popularity": 1025
+  },
+  {
+   "name": "Ponte Luís I",
+   "aliases": [
+    "dom luís i bridge"
+   ],
+   "wiki": "Dom Luís I Bridge",
+   "popularity": 9640
+  },
+  {
+   "name": "Széchenyi Chain Bridge",
+   "aliases": [],
+   "wiki": "Széchenyi Chain Bridge",
+   "popularity": 8758
+  },
+  {
+   "name": "Elisabeth Bridge",
+   "aliases": [],
+   "wiki": "Elisabeth Bridge (Budapest)",
+   "popularity": 1641
+  },
+  {
+   "name": "Liberty Bridge",
+   "aliases": [],
+   "wiki": "Liberty Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Margaret Bridge",
+   "aliases": [],
+   "wiki": "Margaret Bridge",
+   "popularity": 1137
+  },
+  {
+   "name": "Most SNP",
+   "aliases": [
+    "ufo bridge"
+   ],
+   "wiki": "Most SNP",
+   "popularity": 1964
+  },
+  {
+   "name": "Bosphorus Bridge",
+   "aliases": [
+    "15 july martyrs bridge"
+   ],
+   "wiki": "Bosphorus Bridge",
+   "popularity": 9790
+  },
+  {
+   "name": "Galata Bridge",
+   "aliases": [],
+   "wiki": "Galata Bridge",
+   "popularity": 2875
+  },
+  {
+   "name": "1915 Çanakkale Bridge",
+   "aliases": [],
+   "wiki": "1915 Çanakkale Bridge",
+   "popularity": 13716
+  },
+  {
+   "name": "Rio–Antirrio Bridge",
+   "aliases": [],
+   "wiki": "Rio–Antirrio Bridge",
+   "popularity": 3432
+  },
+  {
+   "name": "Corinth Canal bridge",
+   "aliases": [
+    "corinth canal"
+   ],
+   "wiki": "Corinth Canal",
+   "popularity": 23179
+  },
+  {
+   "name": "Crimean Bridge",
+   "aliases": [],
+   "wiki": "Crimean Bridge",
+   "popularity": 150995
+  },
+  {
+   "name": "Russky Bridge",
+   "aliases": [],
+   "wiki": "Russky Bridge",
+   "popularity": 2542
+  },
+  {
+   "name": "Bolshoy Obukhovsky Bridge",
+   "aliases": [],
+   "wiki": "Bolshoy Obukhovsky Bridge",
+   "popularity": 201
+  },
+  {
+   "name": "Palace Bridge",
+   "aliases": [],
+   "wiki": "Palace Bridge",
+   "popularity": 1131
+  },
+  {
+   "name": "Great Belt Bridge",
+   "aliases": [],
+   "wiki": "Great Belt Bridge",
+   "popularity": 7155
+  },
+  {
+   "name": "Storseisundet Bridge",
+   "aliases": [],
+   "wiki": "Storseisundet Bridge",
+   "popularity": 922
+  },
+  {
+   "name": "Atlantic Ocean Road",
+   "aliases": [],
+   "wiki": "Atlantic Ocean Road",
+   "popularity": 2447
+  },
+  {
+   "name": "Hardanger Bridge",
+   "aliases": [],
+   "wiki": "Hardanger Bridge",
+   "popularity": 1065
+  },
+  {
+   "name": "Gateshead Millennium Bridge",
+   "aliases": [],
+   "wiki": "Gateshead Millennium Bridge",
+   "popularity": 3427
+  },
+  {
+   "name": "Tyne Bridge",
+   "aliases": [],
+   "wiki": "Tyne Bridge",
+   "popularity": 5923
+  },
+  {
+   "name": "Story Bridge",
+   "aliases": [],
+   "wiki": "Story Bridge",
+   "popularity": 3428
+  },
+  {
+   "name": "Gateway Bridge",
+   "aliases": [],
+   "wiki": "Sir Leo Hielscher Bridges",
+   "popularity": 1656
+  },
+  {
+   "name": "Anzac Bridge",
+   "aliases": [],
+   "wiki": "Anzac Bridge",
+   "popularity": 1616
+  },
+  {
+   "name": "Westgate Bridge",
+   "aliases": [],
+   "wiki": "Westgate Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "West Gate Bridge",
+   "aliases": [],
+   "wiki": "West Gate Bridge",
+   "popularity": 5626
+  },
+  {
+   "name": "Auckland Harbour Bridge",
+   "aliases": [],
+   "wiki": "Auckland Harbour Bridge",
+   "popularity": 3245
+  },
+  {
+   "name": "Howrah Bridge",
+   "aliases": [],
+   "wiki": "Howrah Bridge",
+   "popularity": 16183
+  },
+  {
+   "name": "Bandra–Worli Sea Link",
+   "aliases": [],
+   "wiki": "Bandra–Worli Sea Link",
+   "popularity": 7226
+  },
+  {
+   "name": "Atal Setu",
+   "aliases": [],
+   "wiki": "Atal Setu",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Pamban Bridge",
+   "aliases": [],
+   "wiki": "Pamban Bridge",
+   "popularity": 10665
+  },
+  {
+   "name": "Chenab Bridge",
+   "aliases": [],
+   "wiki": "Chenab Rail Bridge",
+   "popularity": 13360
+  },
+  {
+   "name": "Lakshman Jhula",
+   "aliases": [],
+   "wiki": "Lakshman Jhula",
+   "popularity": 2230
+  },
+  {
+   "name": "Living root bridges",
+   "aliases": [
+    "root bridge"
+   ],
+   "wiki": "Living root bridge",
+   "popularity": 8940
+  },
+  {
+   "name": "Dragon Bridge",
+   "aliases": [],
+   "wiki": "Dragon Bridge (Da Nang)",
+   "popularity": 3109
+  },
+  {
+   "name": "Golden Bridge (Vietnam)",
+   "aliases": [],
+   "wiki": "Golden Bridge (Vietnam)",
+   "popularity": 12151
+  },
+  {
+   "name": "Bridge on the River Kwai",
+   "aliases": [
+    "river kwai bridge"
+   ],
+   "wiki": "Burma Railway",
+   "popularity": 23315
+  },
+  {
+   "name": "Penang Bridge",
+   "aliases": [],
+   "wiki": "Penang Bridge",
+   "popularity": 3290
+  },
+  {
+   "name": "Sultan Abdul Halim Muadzam Shah Bridge",
+   "aliases": [
+    "penang second bridge"
+   ],
+   "wiki": "Sultan Abdul Halim Muadzam Shah Bridge",
+   "popularity": 3804
+  },
+  {
+   "name": "Henderson Waves",
+   "aliases": [],
+   "wiki": "Henderson Waves",
+   "popularity": 1921
+  },
+  {
+   "name": "Jiaozhou Bay Bridge",
+   "aliases": [],
+   "wiki": "Qingdao Jiaozhou Bay Bridge",
+   "popularity": 3996
+  },
+  {
+   "name": "Hangzhou Bay Bridge",
+   "aliases": [],
+   "wiki": "Hangzhou Bay Bridge",
+   "popularity": 2941
+  },
+  {
+   "name": "Sutong Bridge",
+   "aliases": [],
+   "wiki": "Sutong Yangtze River Bridge",
+   "popularity": 706
+  },
+  {
+   "name": "Duge Bridge",
+   "aliases": [],
+   "wiki": "Duge Bridge",
+   "popularity": 2971
+  },
+  {
+   "name": "Beipanjiang Bridge",
+   "aliases": [],
+   "wiki": "Beipan River Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Zhangjiajie Glass Bridge",
+   "aliases": [],
+   "wiki": "Zhangjiajie Glass Bridge",
+   "popularity": 5006
+  },
+  {
+   "name": "Lugou Bridge",
+   "aliases": [
+    "marco polo bridge"
+   ],
+   "wiki": "Marco Polo Bridge",
+   "popularity": 4579
+  },
+  {
+   "name": "Anji Bridge",
+   "aliases": [],
+   "wiki": "Anji Bridge",
+   "popularity": 2020
+  },
+  {
+   "name": "Tsing Ma Bridge",
+   "aliases": [],
+   "wiki": "Tsing Ma Bridge",
+   "popularity": 2310
+  },
+  {
+   "name": "Stonecutters Bridge",
+   "aliases": [],
+   "wiki": "Stonecutters Bridge",
+   "popularity": 1040
+  },
+  {
+   "name": "Banpo Bridge",
+   "aliases": [],
+   "wiki": "Banpo Bridge",
+   "popularity": 1466
+  },
+  {
+   "name": "Seohae Bridge",
+   "aliases": [],
+   "wiki": "Seohae Bridge",
+   "popularity": 112
+  },
+  {
+   "name": "Gwangan Bridge",
+   "aliases": [],
+   "wiki": "Gwangan Bridge",
+   "popularity": 2717
+  },
+  {
+   "name": "Akashi Bridge",
+   "aliases": [],
+   "wiki": "Akashi Kaikyo Bridge",
+   "popularity": 8760
+  },
+  {
+   "name": "Shinkyo Bridge",
+   "aliases": [],
+   "wiki": "Futarasan shrine",
+   "popularity": 683
+  },
+  {
+   "name": "Seto Ohashi Bridge",
+   "aliases": [
+    "great seto bridge"
+   ],
+   "wiki": "Great Seto Bridge",
+   "popularity": 2744
+  },
+  {
+   "name": "Kintaikyo",
+   "aliases": [],
+   "wiki": "Kintai Bridge",
+   "popularity": 1261
+  },
+  {
+   "name": "Tsunoshima Bridge",
+   "aliases": [],
+   "wiki": "Tsunoshima Bridge",
+   "popularity": 222
+  },
+  {
+   "name": "Eshima Ohashi",
+   "aliases": [],
+   "wiki": "Eshima Ohashi Bridge",
+   "popularity": 2353
+  },
+  {
+   "name": "Sheikh Zayed Bridge",
+   "aliases": [],
+   "wiki": "Zaha Hadid",
+   "popularity": 62855
+  },
+  {
+   "name": "Al Maqta Bridge",
+   "aliases": [],
+   "wiki": "Al Maqta Bridge",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "King Fahd Causeway",
+   "aliases": [],
+   "wiki": "King Fahd Causeway",
+   "popularity": 7888
+  },
+  {
+   "name": "Chacao Channel bridge",
+   "aliases": [],
+   "wiki": "Chacao Channel bridge",
+   "popularity": 1110
+  },
+  {
+   "name": "Rio–Niterói Bridge",
+   "aliases": [],
+   "wiki": "Rio–Niterói Bridge",
+   "popularity": 1725
+  },
+  {
+   "name": "Octavio Frias de Oliveira Bridge",
+   "aliases": [],
+   "wiki": "Octávio Frias de Oliveira Bridge",
+   "popularity": 992
+  },
+  {
+   "name": "Puente de la Mujer",
+   "aliases": [],
+   "wiki": "Puente de la Mujer",
+   "popularity": 1597
+  },
+  {
+   "name": "Inca rope bridge",
+   "aliases": [
+    "q'eswachaka"
+   ],
+   "wiki": "Queshuachaca",
+   "popularity": 1375
+  },
+  {
+   "name": "Baluarte Bridge",
+   "aliases": [],
+   "wiki": "Baluarte Bridge",
+   "popularity": 1645
+  },
+  {
+   "name": "Victoria Falls Bridge",
+   "aliases": [],
+   "wiki": "Victoria Falls Bridge",
+   "popularity": 2225
+  },
+  {
+   "name": "Sky Bridge (Langkawi)",
+   "aliases": [
+    "langkawi sky bridge"
+   ],
+   "wiki": "Langkawi Sky Bridge",
+   "popularity": 2042
+  },
+  {
+   "name": "Rainbow Bridge (Tokyo)",
+   "aliases": [
+    "rainbow bridge"
+   ],
+   "wiki": "Rainbow Bridge (Tokyo)",
+   "popularity": 5848
   }
  ]
 }

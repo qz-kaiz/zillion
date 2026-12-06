@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-mexico",
- "fetchedAt": "2026-12-06T10:09:45.288Z",
+ "fetchedAt": "2026-12-06T12:02:52.344Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -89,7 +89,7 @@
    "name": "Chilaquiles",
    "aliases": [],
    "wiki": "Chilaquiles",
-   "popularity": 25681
+   "popularity": 26026
   },
   {
    "name": "Elote",
@@ -273,6 +273,1002 @@
    "aliases": [],
    "wiki": "Esquites",
    "popularity": 4037
+  },
+  {
+   "name": "Taquitos",
+   "aliases": [],
+   "wiki": "Taquito",
+   "popularity": 11822
+  },
+  {
+   "name": "Mole poblano",
+   "aliases": [],
+   "wiki": "Mole (sauce)",
+   "popularity": 37705
+  },
+  {
+   "name": "Mole negro",
+   "aliases": [],
+   "wiki": "Mole (sauce)",
+   "popularity": 37705
+  },
+  {
+   "name": "Pozole rojo",
+   "aliases": [],
+   "wiki": "Pozole rojo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pozole verde",
+   "aliases": [],
+   "wiki": "Pozole verde",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sopa de lima",
+   "aliases": [],
+   "wiki": "Sopa de lima",
+   "popularity": 426
+  },
+  {
+   "name": "Caldo de res",
+   "aliases": [],
+   "wiki": "Caldo de res",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Caldo de pollo",
+   "aliases": [],
+   "wiki": "Caldo de pollo",
+   "popularity": 2753
+  },
+  {
+   "name": "Albóndigas",
+   "aliases": [
+    "albondigas"
+   ],
+   "wiki": "Meatball",
+   "popularity": 13908
+  },
+  {
+   "name": "Sopa de fideo",
+   "aliases": [
+    "fideo"
+   ],
+   "wiki": "Fideo (noodle)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Frijoles charros",
+   "aliases": [
+    "charro beans"
+   ],
+   "wiki": "Frijoles charros",
+   "popularity": 7255
+  },
+  {
+   "name": "Refried beans",
+   "aliases": [
+    "frijoles refritos"
+   ],
+   "wiki": "Refried beans",
+   "popularity": 12683
+  },
+  {
+   "name": "Mexican rice",
+   "aliases": [
+    "arroz rojo",
+    "spanish rice"
+   ],
+   "wiki": "Mexican rice",
+   "popularity": 6802
+  },
+  {
+   "name": "Arroz a la mexicana",
+   "aliases": [],
+   "wiki": "Arroz a la mexicana",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tacos al carbón",
+   "aliases": [],
+   "wiki": "Tacos al carbón",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tacos de lengua",
+   "aliases": [
+    "lengua"
+   ],
+   "wiki": "Lengua",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tacos de cabeza",
+   "aliases": [],
+   "wiki": "Tacos de cabeza",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tripas",
+   "aliases": [],
+   "wiki": "Tripas",
+   "popularity": 1837
+  },
+  {
+   "name": "Suadero",
+   "aliases": [],
+   "wiki": "Suadero",
+   "popularity": 7003
+  },
+  {
+   "name": "Campechano",
+   "aliases": [],
+   "wiki": "Campeche",
+   "popularity": 10832
+  },
+  {
+   "name": "Tacos dorados",
+   "aliases": [],
+   "wiki": "Taquito",
+   "popularity": 11822
+  },
+  {
+   "name": "Tacos de canasta",
+   "aliases": [],
+   "wiki": "Tacos de canasta",
+   "popularity": 1296
+  },
+  {
+   "name": "Fish tacos",
+   "aliases": [
+    "fish taco"
+   ],
+   "wiki": "Taco",
+   "popularity": 39652
+  },
+  {
+   "name": "Baja fish taco",
+   "aliases": [],
+   "wiki": "Baja fish taco",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Shrimp tacos",
+   "aliases": [],
+   "wiki": "Shrimp tacos",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Quesabirria",
+   "aliases": [],
+   "wiki": "Quesabirria",
+   "popularity": 12178
+  },
+  {
+   "name": "Birria tacos",
+   "aliases": [],
+   "wiki": "Quesabirria",
+   "popularity": 12178
+  },
+  {
+   "name": "Gringas",
+   "aliases": [],
+   "wiki": "Gringas",
+   "popularity": 3559
+  },
+  {
+   "name": "Volcanes",
+   "aliases": [],
+   "wiki": "Volcanes",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mulitas",
+   "aliases": [],
+   "wiki": "Mulita, Aguas Buenas, Puerto Rico",
+   "popularity": 24
+  },
+  {
+   "name": "Burrito bowl",
+   "aliases": [],
+   "wiki": "Burrito",
+   "popularity": 32798
+  },
+  {
+   "name": "Wet burrito",
+   "aliases": [],
+   "wiki": "Burrito",
+   "popularity": 32798
+  },
+  {
+   "name": "Enchiladas suizas",
+   "aliases": [],
+   "wiki": "Enchilada",
+   "popularity": 35585
+  },
+  {
+   "name": "Enchiladas verdes",
+   "aliases": [],
+   "wiki": "Enchiladas verdes",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Enchiladas rojas",
+   "aliases": [],
+   "wiki": "Enchiladas rojas",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Enmoladas",
+   "aliases": [],
+   "wiki": "Enmoladas",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Entomatadas",
+   "aliases": [],
+   "wiki": "Entomatada",
+   "popularity": 908
+  },
+  {
+   "name": "Chalupas",
+   "aliases": [
+    "chalupa"
+   ],
+   "wiki": "Chalupa",
+   "popularity": 10876
+  },
+  {
+   "name": "Panuchos",
+   "aliases": [],
+   "wiki": "Panucho",
+   "popularity": 1674
+  },
+  {
+   "name": "Salbutes",
+   "aliases": [],
+   "wiki": "Salbute",
+   "popularity": 1011
+  },
+  {
+   "name": "Garnachas",
+   "aliases": [],
+   "wiki": "Garnachas",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Memelas",
+   "aliases": [],
+   "wiki": "Memelas",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Molotes",
+   "aliases": [],
+   "wiki": "Molotes",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tlacoyos",
+   "aliases": [],
+   "wiki": "Tlacoyo",
+   "popularity": 3718
+  },
+  {
+   "name": "Pambazo",
+   "aliases": [],
+   "wiki": "Pambazo",
+   "popularity": 3736
+  },
+  {
+   "name": "Cemita",
+   "aliases": [],
+   "wiki": "Cemita",
+   "popularity": 2616
+  },
+  {
+   "name": "Torta ahogada",
+   "aliases": [],
+   "wiki": "Torta ahogada",
+   "popularity": 2908
+  },
+  {
+   "name": "Tortas",
+   "aliases": [],
+   "wiki": "Torta",
+   "popularity": 13572
+  },
+  {
+   "name": "Chile en nogada",
+   "aliases": [],
+   "wiki": "Chiles en nogada",
+   "popularity": 8113
+  },
+  {
+   "name": "Chiles en nogada",
+   "aliases": [],
+   "wiki": "Chiles en nogada",
+   "popularity": 8113
+  },
+  {
+   "name": "Chile relleno",
+   "aliases": [],
+   "wiki": "Chile relleno",
+   "popularity": 14858
+  },
+  {
+   "name": "Rajas con crema",
+   "aliases": [
+    "rajas"
+   ],
+   "wiki": "Rajas con crema",
+   "popularity": 1834
+  },
+  {
+   "name": "Nopales",
+   "aliases": [],
+   "wiki": "Nopal",
+   "popularity": 12277
+  },
+  {
+   "name": "Huitlacoche",
+   "aliases": [],
+   "wiki": "Corn smut",
+   "popularity": 20688
+  },
+  {
+   "name": "Chapulines",
+   "aliases": [],
+   "wiki": "Chapulines",
+   "popularity": 8032
+  },
+  {
+   "name": "Escamoles",
+   "aliases": [],
+   "wiki": "Escamol",
+   "popularity": 3157
+  },
+  {
+   "name": "Cochinita pibil",
+   "aliases": [],
+   "wiki": "Cochinita pibil",
+   "popularity": 11301
+  },
+  {
+   "name": "Poc chuc",
+   "aliases": [],
+   "wiki": "Poc chuc",
+   "popularity": 773
+  },
+  {
+   "name": "Pescado a la talla",
+   "aliases": [],
+   "wiki": "Pescado a la talla",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Aguachile",
+   "aliases": [],
+   "wiki": "Aguachile",
+   "popularity": 5893
+  },
+  {
+   "name": "Coctel de camarón",
+   "aliases": [
+    "shrimp cocktail"
+   ],
+   "wiki": "Prawn cocktail",
+   "popularity": 8760
+  },
+  {
+   "name": "Camarones a la diabla",
+   "aliases": [],
+   "wiki": "Camarones a la diabla",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pescado zarandeado",
+   "aliases": [],
+   "wiki": "Pescado zarandeado",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Huachinango a la veracruzana",
+   "aliases": [
+    "veracruz fish"
+   ],
+   "wiki": "Huachinango a la Veracruzana",
+   "popularity": 635
+  },
+  {
+   "name": "Carne en su jugo",
+   "aliases": [],
+   "wiki": "Carne en su jugo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Machaca",
+   "aliases": [],
+   "wiki": "Machaca",
+   "popularity": 5536
+  },
+  {
+   "name": "Discada",
+   "aliases": [],
+   "wiki": "Discada",
+   "popularity": 1142
+  },
+  {
+   "name": "Arrachera",
+   "aliases": [],
+   "wiki": "Skirt steak",
+   "popularity": 18376
+  },
+  {
+   "name": "Alambre",
+   "aliases": [],
+   "wiki": "Alambre (dish)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Milanesa",
+   "aliases": [],
+   "wiki": "Milanesa",
+   "popularity": 13014
+  },
+  {
+   "name": "Pollo asado",
+   "aliases": [],
+   "wiki": "Pollo a la brasa",
+   "popularity": 2410
+  },
+  {
+   "name": "Pollo con mole",
+   "aliases": [],
+   "wiki": "Pollo con mole",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pipián",
+   "aliases": [],
+   "wiki": "Pumpkin seed",
+   "popularity": 23874
+  },
+  {
+   "name": "Picadillo",
+   "aliases": [],
+   "wiki": "Picadillo",
+   "popularity": 20188
+  },
+  {
+   "name": "Tinga",
+   "aliases": [
+    "chicken tinga"
+   ],
+   "wiki": "Tinga (dish)",
+   "popularity": 15510
+  },
+  {
+   "name": "Barbacoa",
+   "aliases": [],
+   "wiki": "Barbacoa",
+   "popularity": 26443
+  },
+  {
+   "name": "Lechón",
+   "aliases": [],
+   "wiki": "Suckling pig",
+   "popularity": 16151
+  },
+  {
+   "name": "Chicharrón",
+   "aliases": [
+    "chicharron"
+   ],
+   "wiki": "Chicharrón",
+   "popularity": 24184
+  },
+  {
+   "name": "Chorizo",
+   "aliases": [],
+   "wiki": "Chorizo",
+   "popularity": 30540
+  },
+  {
+   "name": "Queso fundido",
+   "aliases": [],
+   "wiki": "Queso flameado",
+   "popularity": 3027
+  },
+  {
+   "name": "Choriqueso",
+   "aliases": [],
+   "wiki": "Queso flameado",
+   "popularity": 3027
+  },
+  {
+   "name": "Molletes",
+   "aliases": [],
+   "wiki": "Mollete",
+   "popularity": 3383
+  },
+  {
+   "name": "Huevos divorciados",
+   "aliases": [],
+   "wiki": "Huevos rancheros",
+   "popularity": 23307
+  },
+  {
+   "name": "Huevos a la mexicana",
+   "aliases": [],
+   "wiki": "Huevos a la mexicana",
+   "popularity": 411
+  },
+  {
+   "name": "Migas",
+   "aliases": [],
+   "wiki": "Migas",
+   "popularity": 10610
+  },
+  {
+   "name": "Enfrijoladas",
+   "aliases": [],
+   "wiki": "Enfrijoladas",
+   "popularity": 2496
+  },
+  {
+   "name": "Chilaquiles verdes",
+   "aliases": [],
+   "wiki": "Chilaquiles verdes",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tamales oaxaqueños",
+   "aliases": [],
+   "wiki": "Tamales oaxaqueños",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tamal",
+   "aliases": [],
+   "wiki": "Tamale",
+   "popularity": 41473
+  },
+  {
+   "name": "Corundas",
+   "aliases": [],
+   "wiki": "Corunda",
+   "popularity": 1132
+  },
+  {
+   "name": "Uchepos",
+   "aliases": [],
+   "wiki": "Uchepo",
+   "popularity": 625
+  },
+  {
+   "name": "Zacahuil",
+   "aliases": [],
+   "wiki": "Tamale",
+   "popularity": 41473
+  },
+  {
+   "name": "Atole",
+   "aliases": [],
+   "wiki": "Atole",
+   "popularity": 13819
+  },
+  {
+   "name": "Champurrado",
+   "aliases": [],
+   "wiki": "Champurrado",
+   "popularity": 16800
+  },
+  {
+   "name": "Café de olla",
+   "aliases": [],
+   "wiki": "Café de olla",
+   "popularity": 11082
+  },
+  {
+   "name": "Agua fresca",
+   "aliases": [
+    "aguas frescas"
+   ],
+   "wiki": "Agua fresca",
+   "popularity": 12861
+  },
+  {
+   "name": "Jamaica",
+   "aliases": [
+    "agua de jamaica"
+   ],
+   "wiki": "Hibiscus tea",
+   "popularity": 22680
+  },
+  {
+   "name": "Tepache",
+   "aliases": [],
+   "wiki": "Tepache",
+   "popularity": 6793
+  },
+  {
+   "name": "Michelada",
+   "aliases": [],
+   "wiki": "Michelada",
+   "popularity": 17399
+  },
+  {
+   "name": "Margarita",
+   "aliases": [],
+   "wiki": "Margarita",
+   "popularity": 31072
+  },
+  {
+   "name": "Paloma",
+   "aliases": [],
+   "wiki": "Paloma (cocktail)",
+   "popularity": 28351
+  },
+  {
+   "name": "Tequila",
+   "aliases": [],
+   "wiki": "Tequila",
+   "popularity": 35551
+  },
+  {
+   "name": "Mezcal",
+   "aliases": [],
+   "wiki": "Mezcal",
+   "popularity": 42959
+  },
+  {
+   "name": "Pulque",
+   "aliases": [],
+   "wiki": "Pulque",
+   "popularity": 15352
+  },
+  {
+   "name": "Elote en vaso",
+   "aliases": [
+    "esquites"
+   ],
+   "wiki": "Esquites",
+   "popularity": 4037
+  },
+  {
+   "name": "Mangonada",
+   "aliases": [
+    "chamoyada"
+   ],
+   "wiki": "Chamoyada",
+   "popularity": 2209
+  },
+  {
+   "name": "Raspado",
+   "aliases": [],
+   "wiki": "Shaved ice",
+   "popularity": 5597
+  },
+  {
+   "name": "Paletas",
+   "aliases": [],
+   "wiki": "Paleta",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Nieve",
+   "aliases": [],
+   "wiki": "Nieve",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Pan de muerto",
+   "aliases": [],
+   "wiki": "Pan de muerto",
+   "popularity": 23282
+  },
+  {
+   "name": "Rosca de reyes",
+   "aliases": [],
+   "wiki": "King cake",
+   "popularity": 18531
+  },
+  {
+   "name": "Conchas",
+   "aliases": [],
+   "wiki": "Conchas",
+   "popularity": 115
+  },
+  {
+   "name": "Pan dulce",
+   "aliases": [],
+   "wiki": "Pan dulce",
+   "popularity": 7241
+  },
+  {
+   "name": "Bolillo",
+   "aliases": [],
+   "wiki": "Bolillo",
+   "popularity": 5685
+  },
+  {
+   "name": "Telera",
+   "aliases": [],
+   "wiki": "Telera",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Buñuelos",
+   "aliases": [],
+   "wiki": "Buñuelo",
+   "popularity": 9991
+  },
+  {
+   "name": "Sopapillas",
+   "aliases": [],
+   "wiki": "Sopaipilla",
+   "popularity": 11236
+  },
+  {
+   "name": "Arroz con leche",
+   "aliases": [],
+   "wiki": "Arroz con leche",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Capirotada",
+   "aliases": [],
+   "wiki": "Capirotada",
+   "popularity": 1968
+  },
+  {
+   "name": "Jericalla",
+   "aliases": [],
+   "wiki": "Jericalla",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cajeta",
+   "aliases": [],
+   "wiki": "Dulce de leche",
+   "popularity": 31945
+  },
+  {
+   "name": "Dulce de leche",
+   "aliases": [],
+   "wiki": "Dulce de leche",
+   "popularity": 31945
+  },
+  {
+   "name": "Alegría",
+   "aliases": [],
+   "wiki": "Alegria",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Cocadas",
+   "aliases": [],
+   "wiki": "Cocada",
+   "popularity": 1566
+  },
+  {
+   "name": "Marzipan",
+   "aliases": [
+    "mazapán"
+   ],
+   "wiki": "Marzipan",
+   "popularity": 46489
+  },
+  {
+   "name": "Tres leches",
+   "aliases": [],
+   "wiki": "Tres leches cake",
+   "popularity": 70475
+  },
+  {
+   "name": "Gelatina",
+   "aliases": [],
+   "wiki": "Gelatina",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pastel de elote",
+   "aliases": [],
+   "wiki": "Pastel de elote",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Empanadas",
+   "aliases": [],
+   "wiki": "Empanada",
+   "popularity": 37893
+  },
+  {
+   "name": "Gorditas de nata",
+   "aliases": [],
+   "wiki": "Gorditas de nata",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Chimichurri",
+   "aliases": [],
+   "wiki": "Chimichurri",
+   "popularity": 65669
+  },
+  {
+   "name": "Salsa verde",
+   "aliases": [],
+   "wiki": "Salsa verde",
+   "popularity": 5376
+  },
+  {
+   "name": "Salsa roja",
+   "aliases": [],
+   "wiki": "Salsa (food)",
+   "popularity": 9454
+  },
+  {
+   "name": "Salsa macha",
+   "aliases": [],
+   "wiki": "Salsa macha",
+   "popularity": 3050
+  },
+  {
+   "name": "Pico de gallo",
+   "aliases": [],
+   "wiki": "Pico de gallo",
+   "popularity": 37056
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [],
+   "wiki": "Guacamole",
+   "popularity": 29398
+  },
+  {
+   "name": "Chile de árbol",
+   "aliases": [],
+   "wiki": "Chile de árbol",
+   "popularity": 10386
+  },
+  {
+   "name": "Pickled jalapeños",
+   "aliases": [],
+   "wiki": "Pickled jalapeños",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tortillas",
+   "aliases": [
+    "tortilla"
+   ],
+   "wiki": "Tortilla",
+   "popularity": 17917
+  },
+  {
+   "name": "Tortilla chips",
+   "aliases": [
+    "totopos"
+   ],
+   "wiki": "Tortilla chips",
+   "popularity": 6071
+  },
+  {
+   "name": "Tostilocos",
+   "aliases": [],
+   "wiki": "Tostilocos",
+   "popularity": 2170
+  },
+  {
+   "name": "Dorilocos",
+   "aliases": [],
+   "wiki": "Tostilocos",
+   "popularity": 2170
+  },
+  {
+   "name": "Mexican street corn",
+   "aliases": [
+    "elote"
+   ],
+   "wiki": "Corn on the cob",
+   "popularity": 9790
+  },
+  {
+   "name": "Ceviche de camarón",
+   "aliases": [],
+   "wiki": "Ceviche de camarón",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Chicken mole",
+   "aliases": [],
+   "wiki": "Chicken mole",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Taco salad",
+   "aliases": [],
+   "wiki": "Taco salad",
+   "popularity": 2084
+  },
+  {
+   "name": "Fajita",
+   "aliases": [],
+   "wiki": "Fajita",
+   "popularity": 21991
+  },
+  {
+   "name": "Sopa azteca",
+   "aliases": [
+    "tortilla soup"
+   ],
+   "wiki": "Tortilla soup",
+   "popularity": 3637
+  },
+  {
+   "name": "Menudo rojo",
+   "aliases": [],
+   "wiki": "Menudo rojo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Birria de res",
+   "aliases": [],
+   "wiki": "Birria de res",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Carne asada fries",
+   "aliases": [],
+   "wiki": "Carne asada fries",
+   "popularity": 2926
+  },
+  {
+   "name": "California burrito",
+   "aliases": [],
+   "wiki": "Burrito",
+   "popularity": 32798
   }
  ]
 }

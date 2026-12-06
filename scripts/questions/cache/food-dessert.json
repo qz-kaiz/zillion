@@ -1,6 +1,6 @@
 {
  "id": "food-dessert",
- "fetchedAt": "2026-12-06T10:09:35.636Z",
+ "fetchedAt": "2026-12-06T12:02:11.544Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -373,6 +373,1154 @@
    "aliases": [],
    "wiki": "Funnel cake",
    "popularity": 10429
+  },
+  {
+   "name": "Chocolate cake",
+   "aliases": [],
+   "wiki": "Chocolate cake",
+   "popularity": 6384
+  },
+  {
+   "name": "Vanilla cake",
+   "aliases": [],
+   "wiki": "White cake",
+   "popularity": 1944
+  },
+  {
+   "name": "Birthday cake",
+   "aliases": [],
+   "wiki": "Birthday cake",
+   "popularity": 7533
+  },
+  {
+   "name": "Pound cake",
+   "aliases": [],
+   "wiki": "Pound cake",
+   "popularity": 13112
+  },
+  {
+   "name": "Angel food cake",
+   "aliases": [],
+   "wiki": "Angel food cake",
+   "popularity": 9178
+  },
+  {
+   "name": "Bundt cake",
+   "aliases": [],
+   "wiki": "Bundt cake",
+   "popularity": 14817
+  },
+  {
+   "name": "Coffee cake",
+   "aliases": [],
+   "wiki": "Coffee cake",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Black Forest cake",
+   "aliases": [
+    "black forest gateau"
+   ],
+   "wiki": "Black Forest gateau",
+   "popularity": 33130
+  },
+  {
+   "name": "German chocolate cake",
+   "aliases": [],
+   "wiki": "German chocolate cake",
+   "popularity": 20527
+  },
+  {
+   "name": "Boston cream pie",
+   "aliases": [],
+   "wiki": "Boston cream pie",
+   "popularity": 12256
+  },
+  {
+   "name": "Pineapple upside-down cake",
+   "aliases": [
+    "upside down cake"
+   ],
+   "wiki": "Upside-down cake",
+   "popularity": 3455
+  },
+  {
+   "name": "Lemon cake",
+   "aliases": [],
+   "wiki": "List of cakes",
+   "popularity": 20883
+  },
+  {
+   "name": "Coconut cake",
+   "aliases": [],
+   "wiki": "Coconut cake",
+   "popularity": 1573
+  },
+  {
+   "name": "Opera cake",
+   "aliases": [],
+   "wiki": "Opera cake",
+   "popularity": 13518
+  },
+  {
+   "name": "Fruitcake",
+   "aliases": [
+    "fruit cake"
+   ],
+   "wiki": "Fruitcake",
+   "popularity": 16368
+  },
+  {
+   "name": "Mille-feuille",
+   "aliases": [
+    "napoleon"
+   ],
+   "wiki": "Mille-feuille",
+   "popularity": 36405
+  },
+  {
+   "name": "Ice cream cake",
+   "aliases": [],
+   "wiki": "Ice cream cake",
+   "popularity": 3810
+  },
+  {
+   "name": "Cake pops",
+   "aliases": [
+    "cake pop"
+   ],
+   "wiki": "Cake pop",
+   "popularity": 4145
+  },
+  {
+   "name": "Whoopie pie",
+   "aliases": [],
+   "wiki": "Whoopie pie",
+   "popularity": 12519
+  },
+  {
+   "name": "Moon pie",
+   "aliases": [
+    "moonpie"
+   ],
+   "wiki": "Moon Pie",
+   "popularity": 11942
+  },
+  {
+   "name": "Cherry pie",
+   "aliases": [],
+   "wiki": "Cherry pie",
+   "popularity": 2989
+  },
+  {
+   "name": "Pecan pie",
+   "aliases": [],
+   "wiki": "Pecan pie",
+   "popularity": 15750
+  },
+  {
+   "name": "Blueberry pie",
+   "aliases": [],
+   "wiki": "Blueberry pie",
+   "popularity": 2905
+  },
+  {
+   "name": "Lemon meringue pie",
+   "aliases": [],
+   "wiki": "Lemon meringue pie",
+   "popularity": 6164
+  },
+  {
+   "name": "Chocolate cream pie",
+   "aliases": [
+    "cream pie"
+   ],
+   "wiki": "Cream pie",
+   "popularity": 14231
+  },
+  {
+   "name": "Banana cream pie",
+   "aliases": [],
+   "wiki": "Banana cream pie",
+   "popularity": 3154
+  },
+  {
+   "name": "Sweet potato pie",
+   "aliases": [],
+   "wiki": "Sweet potato pie",
+   "popularity": 7694
+  },
+  {
+   "name": "Mud pie",
+   "aliases": [
+    "mississippi mud pie"
+   ],
+   "wiki": "Mississippi mud pie",
+   "popularity": 4756
+  },
+  {
+   "name": "Chess pie",
+   "aliases": [],
+   "wiki": "Chess pie",
+   "popularity": 18078
+  },
+  {
+   "name": "Shoofly pie",
+   "aliases": [],
+   "wiki": "Shoofly pie",
+   "popularity": 13997
+  },
+  {
+   "name": "Tart",
+   "aliases": [],
+   "wiki": "Tart",
+   "popularity": 9377
+  },
+  {
+   "name": "Fruit tart",
+   "aliases": [],
+   "wiki": "Tart",
+   "popularity": 9377
+  },
+  {
+   "name": "Lemon tart",
+   "aliases": [],
+   "wiki": "Lemon tart",
+   "popularity": 2601
+  },
+  {
+   "name": "Egg tart",
+   "aliases": [
+    "dan tat"
+   ],
+   "wiki": "Egg tart",
+   "popularity": 12534
+  },
+  {
+   "name": "Pastéis de nata",
+   "aliases": [
+    "pastel de nata"
+   ],
+   "wiki": "Pastel de nata",
+   "popularity": 34391
+  },
+  {
+   "name": "Tarte Tatin",
+   "aliases": [],
+   "wiki": "Tarte Tatin",
+   "popularity": 21990
+  },
+  {
+   "name": "Galette",
+   "aliases": [],
+   "wiki": "Galette",
+   "popularity": 13597
+  },
+  {
+   "name": "Strudel",
+   "aliases": [
+    "apple strudel"
+   ],
+   "wiki": "Strudel",
+   "popularity": 12207
+  },
+  {
+   "name": "Danish",
+   "aliases": [],
+   "wiki": "Danish",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Cinnamon roll",
+   "aliases": [],
+   "wiki": "Cinnamon roll",
+   "popularity": 30445
+  },
+  {
+   "name": "Profiterole",
+   "aliases": [
+    "profiteroles",
+    "cream puff"
+   ],
+   "wiki": "Profiterole",
+   "popularity": 17197
+  },
+  {
+   "name": "Croquembouche",
+   "aliases": [],
+   "wiki": "Croquembouche",
+   "popularity": 12096
+  },
+  {
+   "name": "Choux pastry",
+   "aliases": [],
+   "wiki": "Choux pastry",
+   "popularity": 22645
+  },
+  {
+   "name": "Beignet",
+   "aliases": [
+    "beignets"
+   ],
+   "wiki": "Beignet",
+   "popularity": 26257
+  },
+  {
+   "name": "Zeppole",
+   "aliases": [],
+   "wiki": "Zeppole",
+   "popularity": 8931
+  },
+  {
+   "name": "Sopapilla",
+   "aliases": [
+    "sopapillas"
+   ],
+   "wiki": "Sopaipilla",
+   "popularity": 11236
+  },
+  {
+   "name": "Bunuelos",
+   "aliases": [
+    "buñuelos"
+   ],
+   "wiki": "Buñuelo",
+   "popularity": 9991
+  },
+  {
+   "name": "Arroz con leche",
+   "aliases": [
+    "rice pudding"
+   ],
+   "wiki": "Rice pudding",
+   "popularity": 22024
+  },
+  {
+   "name": "Tapioca pudding",
+   "aliases": [
+    "tapioca"
+   ],
+   "wiki": "Tapioca pudding",
+   "popularity": 7965
+  },
+  {
+   "name": "Banana pudding",
+   "aliases": [],
+   "wiki": "Banana pudding",
+   "popularity": 7106
+  },
+  {
+   "name": "Chocolate pudding",
+   "aliases": [],
+   "wiki": "Chocolate pudding",
+   "popularity": 2073
+  },
+  {
+   "name": "Sticky toffee pudding",
+   "aliases": [],
+   "wiki": "Sticky toffee pudding",
+   "popularity": 28065
+  },
+  {
+   "name": "Christmas pudding",
+   "aliases": [
+    "plum pudding"
+   ],
+   "wiki": "Christmas pudding",
+   "popularity": 22043
+  },
+  {
+   "name": "Spotted dick",
+   "aliases": [],
+   "wiki": "Spotted dick",
+   "popularity": 30458
+  },
+  {
+   "name": "Eton mess",
+   "aliases": [],
+   "wiki": "Eton mess",
+   "popularity": 18885
+  },
+  {
+   "name": "Crumble",
+   "aliases": [
+    "apple crumble"
+   ],
+   "wiki": "Crumble",
+   "popularity": 5269
+  },
+  {
+   "name": "Apple crisp",
+   "aliases": [
+    "crisp"
+   ],
+   "wiki": "Crisp (dessert)",
+   "popularity": 695
+  },
+  {
+   "name": "Brown Betty",
+   "aliases": [
+    "apple brown betty"
+   ],
+   "wiki": "Brown Betty (dessert)",
+   "popularity": 6537
+  },
+  {
+   "name": "Peach cobbler",
+   "aliases": [],
+   "wiki": "Cobbler (food)",
+   "popularity": 17177
+  },
+  {
+   "name": "Blondie",
+   "aliases": [
+    "blondies"
+   ],
+   "wiki": "Blondie (confection)",
+   "popularity": 7745
+  },
+  {
+   "name": "Rice Krispies Treats",
+   "aliases": [
+    "rice crispy treat"
+   ],
+   "wiki": "Rice Krispies Treats",
+   "popularity": 5956
+  },
+  {
+   "name": "Snickerdoodle",
+   "aliases": [],
+   "wiki": "Snickerdoodle",
+   "popularity": 15187
+  },
+  {
+   "name": "Chocolate chip cookie",
+   "aliases": [],
+   "wiki": "Chocolate chip cookie",
+   "popularity": 17869
+  },
+  {
+   "name": "Oatmeal raisin cookie",
+   "aliases": [],
+   "wiki": "Oatmeal raisin cookie",
+   "popularity": 2129
+  },
+  {
+   "name": "Sugar cookie",
+   "aliases": [],
+   "wiki": "Sugar cookie",
+   "popularity": 4053
+  },
+  {
+   "name": "Gingerbread",
+   "aliases": [],
+   "wiki": "Gingerbread",
+   "popularity": 21147
+  },
+  {
+   "name": "Shortbread",
+   "aliases": [],
+   "wiki": "Shortbread",
+   "popularity": 19506
+  },
+  {
+   "name": "Biscotti",
+   "aliases": [],
+   "wiki": "Biscotti",
+   "popularity": 14306
+  },
+  {
+   "name": "Madeleine",
+   "aliases": [
+    "madeleines"
+   ],
+   "wiki": "Madeleine (cake)",
+   "popularity": 21770
+  },
+  {
+   "name": "Macaroon",
+   "aliases": [
+    "coconut macaroon"
+   ],
+   "wiki": "Macaroon",
+   "popularity": 16066
+  },
+  {
+   "name": "Meringue",
+   "aliases": [],
+   "wiki": "Meringue",
+   "popularity": 28851
+  },
+  {
+   "name": "Fortune cookie",
+   "aliases": [],
+   "wiki": "Fortune cookie",
+   "popularity": 23711
+  },
+  {
+   "name": "Brownie sundae",
+   "aliases": [],
+   "wiki": "Brownie sundae",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Affogato",
+   "aliases": [],
+   "wiki": "Affogato",
+   "popularity": 29807
+  },
+  {
+   "name": "Sorbet",
+   "aliases": [],
+   "wiki": "Sorbet",
+   "popularity": 14020
+  },
+  {
+   "name": "Sherbet",
+   "aliases": [],
+   "wiki": "Sherbet",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Italian ice",
+   "aliases": [],
+   "wiki": "Italian ice",
+   "popularity": 7424
+  },
+  {
+   "name": "Granita",
+   "aliases": [],
+   "wiki": "Granita",
+   "popularity": 7418
+  },
+  {
+   "name": "Snow cone",
+   "aliases": [],
+   "wiki": "Snow cone",
+   "popularity": 3661
+  },
+  {
+   "name": "Bingsu",
+   "aliases": [
+    "patbingsu"
+   ],
+   "wiki": "Bingsu",
+   "popularity": 9879
+  },
+  {
+   "name": "Kakigōri",
+   "aliases": [
+    "kakigori"
+   ],
+   "wiki": "Kakigōri",
+   "popularity": 5482
+  },
+  {
+   "name": "Mochi ice cream",
+   "aliases": [],
+   "wiki": "Mochi ice cream",
+   "popularity": 5839
+  },
+  {
+   "name": "Dango",
+   "aliases": [],
+   "wiki": "Dango",
+   "popularity": 19438
+  },
+  {
+   "name": "Daifuku",
+   "aliases": [],
+   "wiki": "Daifuku",
+   "popularity": 11499
+  },
+  {
+   "name": "Taiyaki",
+   "aliases": [],
+   "wiki": "Taiyaki",
+   "popularity": 23722
+  },
+  {
+   "name": "Dorayaki",
+   "aliases": [],
+   "wiki": "Dorayaki",
+   "popularity": 9414
+  },
+  {
+   "name": "Castella",
+   "aliases": [],
+   "wiki": "Castella",
+   "popularity": 16294
+  },
+  {
+   "name": "Japanese cheesecake",
+   "aliases": [],
+   "wiki": "Japanese cheesecake",
+   "popularity": 4816
+  },
+  {
+   "name": "Mango sticky rice",
+   "aliases": [],
+   "wiki": "Mango sticky rice",
+   "popularity": 10267
+  },
+  {
+   "name": "Bubble tea",
+   "aliases": [
+    "boba"
+   ],
+   "wiki": "Bubble tea",
+   "popularity": 49834
+  },
+  {
+   "name": "Egg waffle",
+   "aliases": [
+    "bubble waffle"
+   ],
+   "wiki": "Egg waffle",
+   "popularity": 3608
+  },
+  {
+   "name": "Tang yuan",
+   "aliases": [
+    "tangyuan"
+   ],
+   "wiki": "Tangyuan",
+   "popularity": 9190
+  },
+  {
+   "name": "Mooncake",
+   "aliases": [
+    "mooncakes"
+   ],
+   "wiki": "Mooncake",
+   "popularity": 33277
+  },
+  {
+   "name": "Ube halaya",
+   "aliases": [
+    "ube"
+   ],
+   "wiki": "Ube halaya",
+   "popularity": 7666
+  },
+  {
+   "name": "Turon",
+   "aliases": [],
+   "wiki": "Turon",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Bibingka",
+   "aliases": [],
+   "wiki": "Bibingka",
+   "popularity": 7212
+  },
+  {
+   "name": "Puto",
+   "aliases": [],
+   "wiki": "Puto",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Buko pie",
+   "aliases": [],
+   "wiki": "Buko pie",
+   "popularity": 2023
+  },
+  {
+   "name": "Cassava cake",
+   "aliases": [],
+   "wiki": "Cassava cake",
+   "popularity": 3227
+  },
+  {
+   "name": "Kulfi",
+   "aliases": [],
+   "wiki": "Kulfi",
+   "popularity": 11488
+  },
+  {
+   "name": "Gulab jamun",
+   "aliases": [],
+   "wiki": "Gulab jamun",
+   "popularity": 40258
+  },
+  {
+   "name": "Jalebi",
+   "aliases": [],
+   "wiki": "Jalebi",
+   "popularity": 20208
+  },
+  {
+   "name": "Rasgulla",
+   "aliases": [],
+   "wiki": "Rasgulla",
+   "popularity": 10727
+  },
+  {
+   "name": "Kheer",
+   "aliases": [],
+   "wiki": "Kheer",
+   "popularity": 12914
+  },
+  {
+   "name": "Halwa",
+   "aliases": [],
+   "wiki": "Halva",
+   "popularity": 37576
+  },
+  {
+   "name": "Ladoo",
+   "aliases": [
+    "laddu"
+   ],
+   "wiki": "Laddu",
+   "popularity": 15828
+  },
+  {
+   "name": "Baklava",
+   "aliases": [],
+   "wiki": "Baklava",
+   "popularity": 75224
+  },
+  {
+   "name": "Kunafa",
+   "aliases": [
+    "knafeh"
+   ],
+   "wiki": "Knafeh",
+   "popularity": 49634
+  },
+  {
+   "name": "Basbousa",
+   "aliases": [],
+   "wiki": "Basbousa",
+   "popularity": 10318
+  },
+  {
+   "name": "Loukoumades",
+   "aliases": [],
+   "wiki": "Lokma",
+   "popularity": 6185
+  },
+  {
+   "name": "Churros con chocolate",
+   "aliases": [],
+   "wiki": "Churros con chocolate",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Arroz con leche",
+   "aliases": [],
+   "wiki": "Arroz con leche",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Alfajor",
+   "aliases": [
+    "alfajores"
+   ],
+   "wiki": "Alfajor",
+   "popularity": 14043
+  },
+  {
+   "name": "Brigadeiro",
+   "aliases": [],
+   "wiki": "Brigadeiro",
+   "popularity": 17383
+  },
+  {
+   "name": "Dulce de leche",
+   "aliases": [],
+   "wiki": "Dulce de leche",
+   "popularity": 31945
+  },
+  {
+   "name": "Cajeta",
+   "aliases": [],
+   "wiki": "Dulce de leche",
+   "popularity": 31945
+  },
+  {
+   "name": "Paletas",
+   "aliases": [
+    "paleta"
+   ],
+   "wiki": "Paleta",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Concha",
+   "aliases": [
+    "conchas"
+   ],
+   "wiki": "Concha",
+   "popularity": 11075
+  },
+  {
+   "name": "Pan dulce",
+   "aliases": [],
+   "wiki": "Pan dulce",
+   "popularity": 7241
+  },
+  {
+   "name": "Semifreddo",
+   "aliases": [],
+   "wiki": "Semifreddo",
+   "popularity": 8992
+  },
+  {
+   "name": "Zabaglione",
+   "aliases": [],
+   "wiki": "Zabaione",
+   "popularity": 12495
+  },
+  {
+   "name": "Zuppa inglese",
+   "aliases": [],
+   "wiki": "Zuppa inglese",
+   "popularity": 6481
+  },
+  {
+   "name": "Sfogliatella",
+   "aliases": [],
+   "wiki": "Sfogliatella",
+   "popularity": 18573
+  },
+  {
+   "name": "Zeppole",
+   "aliases": [],
+   "wiki": "Zeppole",
+   "popularity": 8931
+  },
+  {
+   "name": "Torrone",
+   "aliases": [],
+   "wiki": "Turrón",
+   "popularity": 13420
+  },
+  {
+   "name": "Cassata",
+   "aliases": [],
+   "wiki": "Cassata",
+   "popularity": 9306
+  },
+  {
+   "name": "Gelato",
+   "aliases": [],
+   "wiki": "Gelato",
+   "popularity": 27709
+  },
+  {
+   "name": "Crème caramel",
+   "aliases": [],
+   "wiki": "Crème caramel",
+   "popularity": 23213
+  },
+  {
+   "name": "Soufflé",
+   "aliases": [
+    "chocolate souffle"
+   ],
+   "wiki": "Soufflé",
+   "popularity": 20148
+  },
+  {
+   "name": "Clafoutis",
+   "aliases": [],
+   "wiki": "Clafoutis",
+   "popularity": 7428
+  },
+  {
+   "name": "Mousse au chocolat",
+   "aliases": [
+    "chocolate mousse"
+   ],
+   "wiki": "Mousse",
+   "popularity": 10385
+  },
+  {
+   "name": "Parfait",
+   "aliases": [],
+   "wiki": "Parfait",
+   "popularity": 15229
+  },
+  {
+   "name": "Ice cream sandwich",
+   "aliases": [],
+   "wiki": "Ice cream sandwich",
+   "popularity": 7553
+  },
+  {
+   "name": "Klondike bar",
+   "aliases": [
+    "klondike"
+   ],
+   "wiki": "Klondike bar",
+   "popularity": 6484
+  },
+  {
+   "name": "Drumstick",
+   "aliases": [],
+   "wiki": "Drumstick (frozen dessert)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Choco Taco",
+   "aliases": [],
+   "wiki": "Choco Taco",
+   "popularity": 7559
+  },
+  {
+   "name": "Push Pop",
+   "aliases": [],
+   "wiki": "Push Pop",
+   "popularity": 1869
+  },
+  {
+   "name": "Fudgsicle",
+   "aliases": [],
+   "wiki": "Popsicle (brand)",
+   "popularity": 6551
+  },
+  {
+   "name": "Creamsicle",
+   "aliases": [],
+   "wiki": "Popsicle (brand)",
+   "popularity": 6551
+  },
+  {
+   "name": "Root beer float",
+   "aliases": [
+    "ice cream float"
+   ],
+   "wiki": "Ice cream float",
+   "popularity": 11495
+  },
+  {
+   "name": "Cotton candy",
+   "aliases": [],
+   "wiki": "Cotton candy",
+   "popularity": 14397
+  },
+  {
+   "name": "Caramel apple",
+   "aliases": [
+    "candy apple"
+   ],
+   "wiki": "Candy apple",
+   "popularity": 10057
+  },
+  {
+   "name": "Kettle corn",
+   "aliases": [],
+   "wiki": "Kettle corn",
+   "popularity": 5692
+  },
+  {
+   "name": "Fried Oreos",
+   "aliases": [
+    "deep fried oreo"
+   ],
+   "wiki": "Deep-fried Oreo",
+   "popularity": 2012
+  },
+  {
+   "name": "Elephant ear",
+   "aliases": [],
+   "wiki": "Fried dough",
+   "popularity": 3873
+  },
+  {
+   "name": "Doughnut holes",
+   "aliases": [
+    "donut holes"
+   ],
+   "wiki": "Donut hole",
+   "popularity": 3188
+  },
+  {
+   "name": "Cronut",
+   "aliases": [],
+   "wiki": "Cronut",
+   "popularity": 7365
+  },
+  {
+   "name": "Cheesecake brownie",
+   "aliases": [],
+   "wiki": "Cheesecake brownie",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Chocolate fondue",
+   "aliases": [
+    "fondue"
+   ],
+   "wiki": "Fondue",
+   "popularity": 18710
+  },
+  {
+   "name": "Chocolate",
+   "aliases": [],
+   "wiki": "Chocolate",
+   "popularity": 102974
+  },
+  {
+   "name": "Jell-O",
+   "aliases": [
+    "jello",
+    "gelatin"
+   ],
+   "wiki": "Jell-O",
+   "popularity": 16922
+  },
+  {
+   "name": "Fruit salad",
+   "aliases": [],
+   "wiki": "Fruit salad",
+   "popularity": 5454
+  },
+  {
+   "name": "Ambrosia",
+   "aliases": [],
+   "wiki": "Ambrosia (fruit salad)",
+   "popularity": 32240
+  },
+  {
+   "name": "Watergate salad",
+   "aliases": [],
+   "wiki": "Watergate salad",
+   "popularity": 20188
+  },
+  {
+   "name": "Dirt cake",
+   "aliases": [
+    "dirt pudding"
+   ],
+   "wiki": "Dirt cake",
+   "popularity": 3059
+  },
+  {
+   "name": "Lemon bars",
+   "aliases": [],
+   "wiki": "Lemon bar",
+   "popularity": 2287
+  },
+  {
+   "name": "Magic bars",
+   "aliases": [
+    "seven layer bars"
+   ],
+   "wiki": "Dessert bar",
+   "popularity": 1769
+  },
+  {
+   "name": "Nanaimo bar",
+   "aliases": [],
+   "wiki": "Nanaimo bar",
+   "popularity": 21720
+  },
+  {
+   "name": "Butter tart",
+   "aliases": [],
+   "wiki": "Butter tart",
+   "popularity": 11632
+  },
+  {
+   "name": "Pudding pops",
+   "aliases": [],
+   "wiki": "Pudding pops",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Malasadas",
+   "aliases": [],
+   "wiki": "Malassada",
+   "popularity": 6287
+  },
+  {
+   "name": "Chantilly cake",
+   "aliases": [],
+   "wiki": "Chantilly cake",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Guava cake",
+   "aliases": [],
+   "wiki": "Guava cake",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Liliko'i chiffon pie",
+   "aliases": [
+    "chiffon pie"
+   ],
+   "wiki": "Chiffon pie",
+   "popularity": 1423
+  },
+  {
+   "name": "Chocolate haupia pie",
+   "aliases": [],
+   "wiki": "Chocolate haupia pie",
+   "popularity": 440
+  },
+  {
+   "name": "Coco puff",
+   "aliases": [],
+   "wiki": "Cocoa Puffs",
+   "popularity": 5934
+  },
+  {
+   "name": "Andagi",
+   "aliases": [],
+   "wiki": "Sata andagi",
+   "popularity": 4260
+  },
+  {
+   "name": "Kulolo",
+   "aliases": [],
+   "wiki": "Kūlolo",
+   "popularity": 809
+  },
+  {
+   "name": "Manju",
+   "aliases": [],
+   "wiki": "Manju",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Poi mochi",
+   "aliases": [],
+   "wiki": "Mochi donut",
+   "popularity": 5837
+  },
+  {
+   "name": "Shave ice with ice cream",
+   "aliases": [],
+   "wiki": "Shave ice with ice cream",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Spam musubi",
+   "aliases": [],
+   "wiki": "Spam musubi",
+   "popularity": 17057
   }
  ]
 }

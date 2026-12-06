@@ -1,6 +1,6 @@
 {
  "id": "landmarks-theme-park",
- "fetchedAt": "2026-12-06T10:11:09.874Z",
+ "fetchedAt": "2026-12-06T12:07:36.178Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -18,6 +18,7 @@
   {
    "name": "Walt Disney World",
    "aliases": [
+    "Disney World",
     "Disney World"
    ],
    "wiki": "Walt Disney World",
@@ -128,6 +129,7 @@
   {
    "name": "Six Flags Magic Mountain",
    "aliases": [
+    "Magic Mountain",
     "Magic Mountain"
    ],
    "wiki": "Six Flags Magic Mountain",
@@ -244,7 +246,8 @@
   {
    "name": "PortAventura World",
    "aliases": [
-    "PortAventura"
+    "PortAventura",
+    "Port Aventura"
    ],
    "wiki": "PortAventura World",
    "popularity": 5233
@@ -324,6 +327,904 @@
    "aliases": [],
    "wiki": "Great Wolf Resorts",
    "popularity": 13859
+  },
+  {
+   "name": "Disney's Typhoon Lagoon",
+   "aliases": [
+    "typhoon lagoon"
+   ],
+   "wiki": "Disney's Typhoon Lagoon",
+   "popularity": 3130
+  },
+  {
+   "name": "Disney's Blizzard Beach",
+   "aliases": [
+    "blizzard beach"
+   ],
+   "wiki": "Disney's Blizzard Beach",
+   "popularity": 3492
+  },
+  {
+   "name": "Universal Volcano Bay",
+   "aliases": [
+    "volcano bay"
+   ],
+   "wiki": "Universal Volcano Bay",
+   "popularity": 2857
+  },
+  {
+   "name": "Universal Orlando",
+   "aliases": [],
+   "wiki": "Universal Orlando",
+   "popularity": 15427
+  },
+  {
+   "name": "Universal Studios",
+   "aliases": [],
+   "wiki": "Universal Studios",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Universal Studios Beijing",
+   "aliases": [],
+   "wiki": "Universal Studios Beijing",
+   "popularity": 6160
+  },
+  {
+   "name": "SeaWorld Orlando",
+   "aliases": [],
+   "wiki": "SeaWorld Orlando",
+   "popularity": 11295
+  },
+  {
+   "name": "SeaWorld San Diego",
+   "aliases": [],
+   "wiki": "SeaWorld San Diego",
+   "popularity": 7462
+  },
+  {
+   "name": "SeaWorld San Antonio",
+   "aliases": [],
+   "wiki": "SeaWorld San Antonio",
+   "popularity": 3831
+  },
+  {
+   "name": "Aquatica",
+   "aliases": [],
+   "wiki": "Aquatica",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Discovery Cove",
+   "aliases": [],
+   "wiki": "Discovery Cove",
+   "popularity": 1906
+  },
+  {
+   "name": "Busch Gardens Williamsburg",
+   "aliases": [],
+   "wiki": "Busch Gardens Williamsburg",
+   "popularity": 9018
+  },
+  {
+   "name": "Water Country USA",
+   "aliases": [],
+   "wiki": "Water Country USA",
+   "popularity": 753
+  },
+  {
+   "name": "Six Flags Over Texas",
+   "aliases": [],
+   "wiki": "Six Flags Over Texas",
+   "popularity": 14995
+  },
+  {
+   "name": "Six Flags Over Georgia",
+   "aliases": [],
+   "wiki": "Six Flags Over Georgia",
+   "popularity": 32608
+  },
+  {
+   "name": "Six Flags Great America",
+   "aliases": [],
+   "wiki": "Six Flags Great America",
+   "popularity": 15894
+  },
+  {
+   "name": "Six Flags Fiesta Texas",
+   "aliases": [],
+   "wiki": "Six Flags Fiesta Texas",
+   "popularity": 4800
+  },
+  {
+   "name": "Six Flags New England",
+   "aliases": [],
+   "wiki": "Six Flags New England",
+   "popularity": 6089
+  },
+  {
+   "name": "Six Flags Discovery Kingdom",
+   "aliases": [],
+   "wiki": "Six Flags Discovery Kingdom",
+   "popularity": 6847
+  },
+  {
+   "name": "Six Flags St. Louis",
+   "aliases": [],
+   "wiki": "Mid America Adventure",
+   "popularity": 8767
+  },
+  {
+   "name": "Six Flags Mexico",
+   "aliases": [],
+   "wiki": "Six Flags México",
+   "popularity": 2536
+  },
+  {
+   "name": "Hurricane Harbor",
+   "aliases": [],
+   "wiki": "Six Flags Hurricane Harbor",
+   "popularity": 1616
+  },
+  {
+   "name": "Kings Dominion",
+   "aliases": [],
+   "wiki": "Kings Dominion",
+   "popularity": 10365
+  },
+  {
+   "name": "Canada's Wonderland",
+   "aliases": [],
+   "wiki": "Canada's Wonderland",
+   "popularity": 18427
+  },
+  {
+   "name": "California's Great America",
+   "aliases": [],
+   "wiki": "California's Great America",
+   "popularity": 24617
+  },
+  {
+   "name": "Carowinds",
+   "aliases": [],
+   "wiki": "Carowinds",
+   "popularity": 12066
+  },
+  {
+   "name": "Worlds of Fun",
+   "aliases": [],
+   "wiki": "Worlds of Fun",
+   "popularity": 6167
+  },
+  {
+   "name": "Valleyfair",
+   "aliases": [],
+   "wiki": "Valleyfair",
+   "popularity": 5551
+  },
+  {
+   "name": "Michigan's Adventure",
+   "aliases": [],
+   "wiki": "Michigan's Adventure",
+   "popularity": 4662
+  },
+  {
+   "name": "Dorney Park",
+   "aliases": [],
+   "wiki": "Dorney Park & Wildwater Kingdom",
+   "popularity": 5615
+  },
+  {
+   "name": "Knoebels",
+   "aliases": [],
+   "wiki": "Knoebels Amusement Resort",
+   "popularity": 3663
+  },
+  {
+   "name": "Kennywood",
+   "aliases": [],
+   "wiki": "Kennywood",
+   "popularity": 8286
+  },
+  {
+   "name": "Idlewild and Soak Zone",
+   "aliases": [],
+   "wiki": "Idlewild and Soak Zone",
+   "popularity": 1494
+  },
+  {
+   "name": "Holiday World & Splashin' Safari",
+   "aliases": [
+    "holiday world"
+   ],
+   "wiki": "Holiday World & Splashin' Safari",
+   "popularity": 4017
+  },
+  {
+   "name": "Kentucky Kingdom",
+   "aliases": [],
+   "wiki": "Kentucky Kingdom",
+   "popularity": 6201
+  },
+  {
+   "name": "Silverwood",
+   "aliases": [],
+   "wiki": "Silverwood Theme Park",
+   "popularity": 2864
+  },
+  {
+   "name": "Lagoon",
+   "aliases": [],
+   "wiki": "Lagoon (amusement park)",
+   "popularity": 3333
+  },
+  {
+   "name": "Elitch Gardens",
+   "aliases": [],
+   "wiki": "Elitch Gardens",
+   "popularity": 2097
+  },
+  {
+   "name": "Frontier City",
+   "aliases": [],
+   "wiki": "Frontier City",
+   "popularity": 2900
+  },
+  {
+   "name": "Wild Adventures",
+   "aliases": [],
+   "wiki": "Wild Adventures",
+   "popularity": 1749
+  },
+  {
+   "name": "Funtown Splashtown",
+   "aliases": [],
+   "wiki": "Funtown Splashtown",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Story Land",
+   "aliases": [],
+   "wiki": "Story Land",
+   "popularity": 1420
+  },
+  {
+   "name": "Canobie Lake Park",
+   "aliases": [],
+   "wiki": "Canobie Lake Park",
+   "popularity": 2133
+  },
+  {
+   "name": "Lake Compounce",
+   "aliases": [],
+   "wiki": "Lake Compounce",
+   "popularity": 5031
+  },
+  {
+   "name": "Quassy",
+   "aliases": [],
+   "wiki": "Quassy",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Six Flags Darien Lake",
+   "aliases": [],
+   "wiki": "Six Flags Darien Lake",
+   "popularity": 5132
+  },
+  {
+   "name": "Seabreeze Amusement Park",
+   "aliases": [],
+   "wiki": "Seabreeze Amusement Park",
+   "popularity": 808
+  },
+  {
+   "name": "Hersheypark",
+   "aliases": [],
+   "wiki": "Hersheypark",
+   "popularity": 14994
+  },
+  {
+   "name": "Sesame Place",
+   "aliases": [],
+   "wiki": "Sesame Place",
+   "popularity": 1678
+  },
+  {
+   "name": "Gilroy Gardens",
+   "aliases": [],
+   "wiki": "Gilroy Gardens",
+   "popularity": 1576
+  },
+  {
+   "name": "Legoland California",
+   "aliases": [],
+   "wiki": "Legoland California",
+   "popularity": 4849
+  },
+  {
+   "name": "Legoland Florida",
+   "aliases": [],
+   "wiki": "Legoland Florida",
+   "popularity": 4624
+  },
+  {
+   "name": "Legoland Billund",
+   "aliases": [],
+   "wiki": "Legoland Billund Resort",
+   "popularity": 4690
+  },
+  {
+   "name": "Legoland Windsor",
+   "aliases": [],
+   "wiki": "Legoland Windsor Resort",
+   "popularity": 5743
+  },
+  {
+   "name": "Legoland Deutschland",
+   "aliases": [],
+   "wiki": "Legoland Deutschland Resort",
+   "popularity": 1860
+  },
+  {
+   "name": "Legoland Japan",
+   "aliases": [],
+   "wiki": "Legoland Japan Resort",
+   "popularity": 6238
+  },
+  {
+   "name": "Legoland Malaysia",
+   "aliases": [],
+   "wiki": "Legoland Malaysia Resort",
+   "popularity": 2305
+  },
+  {
+   "name": "Legoland New York",
+   "aliases": [],
+   "wiki": "Legoland New York",
+   "popularity": 2637
+  },
+  {
+   "name": "Peppa Pig Theme Park",
+   "aliases": [],
+   "wiki": "Peppa Pig",
+   "popularity": 85088
+  },
+  {
+   "name": "Dollywood's Splash Country",
+   "aliases": [],
+   "wiki": "Dollywood's Splash Country",
+   "popularity": 977
+  },
+  {
+   "name": "Silver Dollar City",
+   "aliases": [],
+   "wiki": "Silver Dollar City",
+   "popularity": 10879
+  },
+  {
+   "name": "Schlitterbahn",
+   "aliases": [],
+   "wiki": "Schlitterbahn",
+   "popularity": 8595
+  },
+  {
+   "name": "Noah's Ark Water Park",
+   "aliases": [],
+   "wiki": "Noah's Ark Water Park",
+   "popularity": 1479
+  },
+  {
+   "name": "Great Wolf Lodge",
+   "aliases": [],
+   "wiki": "Great Wolf Resorts",
+   "popularity": 13859
+  },
+  {
+   "name": "Santa Monica Pier",
+   "aliases": [
+    "pacific park"
+   ],
+   "wiki": "Pacific Park",
+   "popularity": 2409
+  },
+  {
+   "name": "Belmont Park",
+   "aliases": [],
+   "wiki": "Belmont Park (San Diego)",
+   "popularity": 1309
+  },
+  {
+   "name": "Castle Park",
+   "aliases": [],
+   "wiki": "Castle Park",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Adventure City",
+   "aliases": [],
+   "wiki": "Adventure City",
+   "popularity": 712
+  },
+  {
+   "name": "Raging Waters",
+   "aliases": [],
+   "wiki": "Raging Waters",
+   "popularity": 1897
+  },
+  {
+   "name": "Wild Rivers",
+   "aliases": [],
+   "wiki": "Wild river",
+   "popularity": 392
+  },
+  {
+   "name": "Knott's Soak City",
+   "aliases": [],
+   "wiki": "Knott's Soak City",
+   "popularity": 730
+  },
+  {
+   "name": "Palace Playland",
+   "aliases": [],
+   "wiki": "Palace Playland",
+   "popularity": 408
+  },
+  {
+   "name": "Playland",
+   "aliases": [],
+   "wiki": "Playland (New York)",
+   "popularity": 3532
+  },
+  {
+   "name": "Luna Park",
+   "aliases": [],
+   "wiki": "Luna Park (Coney Island)",
+   "popularity": 24
+  },
+  {
+   "name": "Deno's Wonder Wheel Amusement Park",
+   "aliases": [],
+   "wiki": "Deno's Wonder Wheel Amusement Park",
+   "popularity": 1139
+  },
+  {
+   "name": "Keansburg Amusement Park",
+   "aliases": [],
+   "wiki": "Keansburg Amusement Park",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Morey's Piers",
+   "aliases": [],
+   "wiki": "Morey's Piers",
+   "popularity": 1338
+  },
+  {
+   "name": "Jenkinson's Boardwalk",
+   "aliases": [],
+   "wiki": "Jenkinson's Boardwalk",
+   "popularity": 546
+  },
+  {
+   "name": "Hawaiian Waters Adventure Park",
+   "aliases": [],
+   "wiki": "Wet'n'Wild Hawaii",
+   "popularity": 482
+  },
+  {
+   "name": "Universal Studios Hollywood",
+   "aliases": [],
+   "wiki": "Universal Studios Hollywood",
+   "popularity": 27055
+  },
+  {
+   "name": "Warner Bros. Movie World",
+   "aliases": [],
+   "wiki": "Warner Bros. Movie World",
+   "popularity": 9251
+  },
+  {
+   "name": "Dreamworld",
+   "aliases": [],
+   "wiki": "Dreamworld (Australia)",
+   "popularity": 5574
+  },
+  {
+   "name": "Sea World",
+   "aliases": [],
+   "wiki": "Sea World (Gold Coast)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Wet'n'Wild Gold Coast",
+   "aliases": [],
+   "wiki": "Wet'n'Wild Gold Coast",
+   "popularity": 1298
+  },
+  {
+   "name": "Luna Park Sydney",
+   "aliases": [],
+   "wiki": "Luna Park Sydney",
+   "popularity": 8311
+  },
+  {
+   "name": "Luna Park Melbourne",
+   "aliases": [],
+   "wiki": "Luna Park, Melbourne",
+   "popularity": 4358
+  },
+  {
+   "name": "Rainbow's End",
+   "aliases": [],
+   "wiki": "Rainbow's End (theme park)",
+   "popularity": 1501
+  },
+  {
+   "name": "Ocean Park Hong Kong",
+   "aliases": [],
+   "wiki": "Ocean Park Hong Kong",
+   "popularity": 27740
+  },
+  {
+   "name": "Chimelong Ocean Kingdom",
+   "aliases": [],
+   "wiki": "Chimelong Ocean Kingdom",
+   "popularity": 19545
+  },
+  {
+   "name": "Happy Valley",
+   "aliases": [],
+   "wiki": "Happy Valley (Beijing)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Shanghai Haichang Ocean Park",
+   "aliases": [],
+   "wiki": "Shanghai Haichang Ocean Park",
+   "popularity": 834
+  },
+  {
+   "name": "Fantawild",
+   "aliases": [],
+   "wiki": "Fantawild",
+   "popularity": 2218
+  },
+  {
+   "name": "Window of the World",
+   "aliases": [],
+   "wiki": "Window of the World",
+   "popularity": 15060
+  },
+  {
+   "name": "Lotte World Adventure",
+   "aliases": [],
+   "wiki": "Lotte World",
+   "popularity": 16466
+  },
+  {
+   "name": "Seoul Land",
+   "aliases": [],
+   "wiki": "Seoul Land",
+   "popularity": 1095
+  },
+  {
+   "name": "Gyeongju World",
+   "aliases": [],
+   "wiki": "Gyeongju World",
+   "popularity": 556
+  },
+  {
+   "name": "Nagashima Spa Land",
+   "aliases": [],
+   "wiki": "Nagashima Spa Land",
+   "popularity": 4758
+  },
+  {
+   "name": "Sanrio Puroland",
+   "aliases": [],
+   "wiki": "Sanrio Puroland",
+   "popularity": 3340
+  },
+  {
+   "name": "Huis Ten Bosch",
+   "aliases": [],
+   "wiki": "Huis ten Bosch",
+   "popularity": 5330
+  },
+  {
+   "name": "Enchanted Kingdom",
+   "aliases": [],
+   "wiki": "Enchanted Kingdom",
+   "popularity": 3280
+  },
+  {
+   "name": "Sky Ranch",
+   "aliases": [],
+   "wiki": "Sky Ranch",
+   "popularity": 602
+  },
+  {
+   "name": "Dream World",
+   "aliases": [],
+   "wiki": "Dream World (Thailand)",
+   "popularity": 687
+  },
+  {
+   "name": "Sunway Lagoon",
+   "aliases": [],
+   "wiki": "Sunway Lagoon",
+   "popularity": 7803
+  },
+  {
+   "name": "Genting SkyWorlds",
+   "aliases": [],
+   "wiki": "Genting SkyWorlds",
+   "popularity": 3036
+  },
+  {
+   "name": "Trans Studio Bandung",
+   "aliases": [],
+   "wiki": "Trans Studio Bandung",
+   "popularity": 305
+  },
+  {
+   "name": "Dufan",
+   "aliases": [],
+   "wiki": "Ancol Dreamland",
+   "popularity": 777
+  },
+  {
+   "name": "Imagicaa",
+   "aliases": [],
+   "wiki": "Imagicaa",
+   "popularity": 1758
+  },
+  {
+   "name": "Wonderla",
+   "aliases": [],
+   "wiki": "Wonderla",
+   "popularity": 4138
+  },
+  {
+   "name": "Essel World",
+   "aliases": [],
+   "wiki": "EsselWorld",
+   "popularity": 1949
+  },
+  {
+   "name": "Warner Bros. World Abu Dhabi",
+   "aliases": [],
+   "wiki": "Warner Bros. World Abu Dhabi",
+   "popularity": 4989
+  },
+  {
+   "name": "Yas Waterworld",
+   "aliases": [],
+   "wiki": "Yas Waterworld Abu Dhabi",
+   "popularity": 1214
+  },
+  {
+   "name": "IMG Worlds of Adventure",
+   "aliases": [],
+   "wiki": "IMG Worlds of Adventure",
+   "popularity": 7620
+  },
+  {
+   "name": "Motiongate Dubai",
+   "aliases": [],
+   "wiki": "Motiongate Dubai",
+   "popularity": 3376
+  },
+  {
+   "name": "Atlantis Aquaventure",
+   "aliases": [
+    "aquaventure"
+   ],
+   "wiki": "Aquaventure Waterpark",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Wild Wadi Water Park",
+   "aliases": [],
+   "wiki": "Wild Wadi Water Park",
+   "popularity": 2828
+  },
+  {
+   "name": "Gold Reef City",
+   "aliases": [],
+   "wiki": "Gold Reef City",
+   "popularity": 1900
+  },
+  {
+   "name": "Ratanga Junction",
+   "aliases": [],
+   "wiki": "Ratanga Junction",
+   "popularity": 1099
+  },
+  {
+   "name": "Parc Astérix",
+   "aliases": [],
+   "wiki": "Parc Astérix",
+   "popularity": 10965
+  },
+  {
+   "name": "Futuroscope",
+   "aliases": [],
+   "wiki": "Futuroscope",
+   "popularity": 2827
+  },
+  {
+   "name": "Puy du Fou",
+   "aliases": [],
+   "wiki": "Le Puy du Fou",
+   "popularity": 8020
+  },
+  {
+   "name": "Walt Disney Studios Park",
+   "aliases": [
+    "disney adventure world"
+   ],
+   "wiki": "Disney Adventure World",
+   "popularity": 9132
+  },
+  {
+   "name": "Phantasialand",
+   "aliases": [],
+   "wiki": "Phantasialand",
+   "popularity": 6849
+  },
+  {
+   "name": "Heide Park",
+   "aliases": [],
+   "wiki": "Heide Park",
+   "popularity": 1893
+  },
+  {
+   "name": "Movie Park Germany",
+   "aliases": [],
+   "wiki": "Movie Park Germany",
+   "popularity": 3175
+  },
+  {
+   "name": "Liseberg",
+   "aliases": [],
+   "wiki": "Liseberg",
+   "popularity": 2634
+  },
+  {
+   "name": "Gröna Lund",
+   "aliases": [],
+   "wiki": "Gröna Lund",
+   "popularity": 2540
+  },
+  {
+   "name": "Bakken",
+   "aliases": [],
+   "wiki": "Bakken",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Linnanmäki",
+   "aliases": [],
+   "wiki": "Linnanmäki",
+   "popularity": 1986
+  },
+  {
+   "name": "Särkänniemi",
+   "aliases": [],
+   "wiki": "Särkänniemi",
+   "popularity": 911
+  },
+  {
+   "name": "Energylandia",
+   "aliases": [],
+   "wiki": "Energylandia",
+   "popularity": 5494
+  },
+  {
+   "name": "Prater",
+   "aliases": [],
+   "wiki": "Wurstelprater",
+   "popularity": 2856
+  },
+  {
+   "name": "Mirabilandia",
+   "aliases": [],
+   "wiki": "Mirabilandia (Italy)",
+   "popularity": 3063
+  },
+  {
+   "name": "Rainbow MagicLand",
+   "aliases": [],
+   "wiki": "Rainbow MagicLand",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cinecittà World",
+   "aliases": [],
+   "wiki": "Cinecittà World",
+   "popularity": 2603
+  },
+  {
+   "name": "Ferrari Land",
+   "aliases": [],
+   "wiki": "PortAventura World",
+   "popularity": 5233
+  },
+  {
+   "name": "Parque Warner Madrid",
+   "aliases": [],
+   "wiki": "Parque Warner Madrid",
+   "popularity": 3267
+  },
+  {
+   "name": "Thorpe Park",
+   "aliases": [],
+   "wiki": "Thorpe Park",
+   "popularity": 12959
+  },
+  {
+   "name": "Chessington World of Adventures",
+   "aliases": [],
+   "wiki": "Chessington World of Adventures",
+   "popularity": 45984
+  },
+  {
+   "name": "Blackpool Pleasure Beach",
+   "aliases": [],
+   "wiki": "Blackpool Pleasure Beach",
+   "popularity": 8234
+  },
+  {
+   "name": "Drayton Manor",
+   "aliases": [],
+   "wiki": "Drayton Manor",
+   "popularity": 693
+  },
+  {
+   "name": "Paultons Park",
+   "aliases": [],
+   "wiki": "Paultons Park",
+   "popularity": 3310
+  },
+  {
+   "name": "Flamingo Land",
+   "aliases": [],
+   "wiki": "Flamingo Land Resort",
+   "popularity": 2576
+  },
+  {
+   "name": "Wizarding World of Harry Potter",
+   "aliases": [
+    "wizarding world"
+   ],
+   "wiki": "The Wizarding World of Harry Potter",
+   "popularity": 6339
+  },
+  {
+   "name": "Disneyland Park",
+   "aliases": [],
+   "wiki": "Disneyland (disambiguation)",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Six Flags Magic Mountain",
+   "aliases": [],
+   "wiki": "Six Flags Magic Mountain",
+   "popularity": 22499
   }
  ]
 }

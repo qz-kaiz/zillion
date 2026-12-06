@@ -1,13 +1,13 @@
 {
  "id": "entertainment-song-by-bruno-mars",
- "fetchedAt": "2026-12-06T10:09:57.270Z",
+ "fetchedAt": "2026-12-06T12:03:16.278Z",
  "popularity": "hand",
  "answers": [
   {
    "name": "Uptown Funk",
    "aliases": [],
    "wiki": null,
-   "popularity": 6
+   "popularity": 5
   },
   {
    "name": "Just the Way You Are",
@@ -19,25 +19,25 @@
    "name": "24K Magic",
    "aliases": [],
    "wiki": null,
-   "popularity": 5
+   "popularity": 4
   },
   {
    "name": "Grenade",
    "aliases": [],
    "wiki": null,
-   "popularity": 5
+   "popularity": 4
   },
   {
    "name": "Locked Out of Heaven",
    "aliases": [],
    "wiki": null,
-   "popularity": 5
+   "popularity": 4
   },
   {
    "name": "When I Was Your Man",
    "aliases": [],
    "wiki": null,
-   "popularity": 5
+   "popularity": 4
   },
   {
    "name": "Treasure",
@@ -57,11 +57,12 @@
    "name": "Marry You",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "The Lazy Song",
    "aliases": [
+    "Lazy Song",
     "Lazy Song"
    ],
    "wiki": null,
@@ -105,7 +106,7 @@
    "name": "Talking to the Moon",
    "aliases": [],
    "wiki": null,
-   "popularity": 4
+   "popularity": 3
   },
   {
    "name": "It Will Rain",
@@ -123,7 +124,7 @@
    "name": "Runaway Baby",
    "aliases": [],
    "wiki": null,
-   "popularity": 3
+   "popularity": 2
   },
   {
    "name": "Gorilla",
@@ -141,13 +142,13 @@
    "name": "Chunky",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Calling All My Lovelies",
    "aliases": [],
    "wiki": null,
-   "popularity": 2
+   "popularity": 1
   },
   {
    "name": "Smokin Out the Window",
@@ -191,7 +192,361 @@
    "name": "Too Good to Say Goodbye",
    "aliases": [],
    "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Just the Way You Are",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Grenade",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Treasure",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Versace on the Floor",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Finesse",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Calling All My Lovelies",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Perm",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Straight Up & Down",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Too Good to Say Goodbye",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Chunky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Natalie",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "If I Knew",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Money Make Her Smile",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Show Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Moonshine",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Our First Time",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "The Other Side",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Somewhere in Brooklyn",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Liquor Store Blues",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Runaway Baby",
+   "aliases": [],
+   "wiki": null,
    "popularity": 2
+  },
+  {
+   "name": "Count on Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Talking to the Moon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "It Will Rain",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Young Wild & Free",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Lighters",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Billionaire",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Nothin' on You",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Wavin' Flag",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Mirror",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Bubble Butt",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Leave the Door Open",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Skate",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Smokin Out the Window",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "Fly as Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "After Last Night",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Put On a Smile",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "777",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Blast Off",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Silk Sonic Intro",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "APT.",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Die with a Smile",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Please Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Wake Up in the Sky",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Fat Juicy & Wet",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Uptown Funk",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5
+  },
+  {
+   "name": "Thinking 'Bout You",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Locked Out of Heaven",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "When I Was Your Man",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "That's What I Like",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "24K Magic",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Marry You",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3
+  },
+  {
+   "name": "The Lazy Song",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 4
+  },
+  {
+   "name": "Young Girls",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2
+  },
+  {
+   "name": "Rest of My Life",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Dance with Me",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Wake Up",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "Turn Up the Love",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
+  },
+  {
+   "name": "I Just Might",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1
   }
  ]
 }

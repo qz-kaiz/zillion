@@ -1,6 +1,6 @@
 {
  "id": "wordplay-palindrome",
- "fetchedAt": "2026-12-06T10:10:44.407Z",
+ "fetchedAt": "2026-12-06T12:05:15.602Z",
  "popularity": "frequency",
  "answers": [
   {
@@ -304,6 +304,344 @@
    "aliases": [],
    "wiki": null,
    "popularity": 0.478692
+  },
+  {
+   "name": "Aibohphobia",
+   "aliases": [],
+   "wiki": null,
+   "popularity": null,
+   "flag": "no-frequency"
+  },
+  {
+   "name": "Deified",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.438045
+  },
+  {
+   "name": "Tattarrattat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": null,
+   "flag": "no-frequency"
+  },
+  {
+   "name": "Sexes",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 6.125769
+  },
+  {
+   "name": "Shahs",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.053089
+  },
+  {
+   "name": "Stats",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.563536
+  },
+  {
+   "name": "Tenets",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.164354
+  },
+  {
+   "name": "Refers",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 28.444027
+  },
+  {
+   "name": "Sememes",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.015059
+  },
+  {
+   "name": "Pullup",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.027153
+  },
+  {
+   "name": "Pep",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.914347
+  },
+  {
+   "name": "Tat",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.683169
+  },
+  {
+   "name": "Tit",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.781471
+  },
+  {
+   "name": "Dud",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.226461
+  },
+  {
+   "name": "Ewe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.705878
+  },
+  {
+   "name": "Ere",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.720985
+  },
+  {
+   "name": "Eve",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 10.618738
+  },
+  {
+   "name": "Ewe",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.705878
+  },
+  {
+   "name": "Tot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.519092
+  },
+  {
+   "name": "Wow",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.102064
+  },
+  {
+   "name": "Yay",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.064953
+  },
+  {
+   "name": "Gig",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.828357
+  },
+  {
+   "name": "Pap",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.13349
+  },
+  {
+   "name": "Pip",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.970786
+  },
+  {
+   "name": "Pop",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 9.29698
+  },
+  {
+   "name": "Eve",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 10.618738
+  },
+  {
+   "name": "Nan",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.38735
+  },
+  {
+   "name": "Reviver",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.025183
+  },
+  {
+   "name": "Rotator",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.661644
+  },
+  {
+   "name": "Repaper",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.002545
+  },
+  {
+   "name": "Malayalam",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.478692
+  },
+  {
+   "name": "Noon",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 8.389186
+  },
+  {
+   "name": "Peep",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.279146
+  },
+  {
+   "name": "Poop",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.447844
+  },
+  {
+   "name": "Deed",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 7.324747
+  },
+  {
+   "name": "Toot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.258161
+  },
+  {
+   "name": "Sees",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 24.455954
+  },
+  {
+   "name": "Boob",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.157706
+  },
+  {
+   "name": "Kook",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.203133
+  },
+  {
+   "name": "Otto",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 5.258549
+  },
+  {
+   "name": "Anna",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.230227
+  },
+  {
+   "name": "Bob",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 14.153191
+  },
+  {
+   "name": "Mom",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 12.936406
+  },
+  {
+   "name": "Dad",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 16.139872
+  },
+  {
+   "name": "Mum",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.57613
+  },
+  {
+   "name": "Pup",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.912024
+  },
+  {
+   "name": "Tut",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.603576
+  },
+  {
+   "name": "Did",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 178.524971
+  },
+  {
+   "name": "Nun",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 3.043314
+  },
+  {
+   "name": "Gag",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.410837
+  },
+  {
+   "name": "Sis",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.535008
+  },
+  {
+   "name": "Huh",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.882992
+  },
+  {
+   "name": "Aha",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.068997
+  },
+  {
+   "name": "Bib",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 0.553337
+  },
+  {
+   "name": "Pap",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 2.13349
+  },
+  {
+   "name": "Tot",
+   "aliases": [],
+   "wiki": null,
+   "popularity": 1.519092
   }
  ]
 }

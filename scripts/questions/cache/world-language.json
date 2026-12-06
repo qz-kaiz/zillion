@@ -1,6 +1,6 @@
 {
  "id": "world-language",
- "fetchedAt": "2026-12-06T10:10:17.335Z",
+ "fetchedAt": "2026-12-06T12:04:05.487Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -370,6 +370,1125 @@
    "aliases": [],
    "wiki": "Serbian language",
    "popularity": 34998
+  },
+  {
+   "name": "Mandarin",
+   "aliases": [
+    "mandarin chinese"
+   ],
+   "wiki": "Mandarin Chinese",
+   "popularity": 66862
+  },
+  {
+   "name": "Wu Chinese",
+   "aliases": [
+    "shanghainese"
+   ],
+   "wiki": "Wu Chinese",
+   "popularity": 17090
+  },
+  {
+   "name": "Hokkien",
+   "aliases": [],
+   "wiki": "Hokkien",
+   "popularity": 45645
+  },
+  {
+   "name": "Hakka",
+   "aliases": [],
+   "wiki": "Hakka Chinese",
+   "popularity": 20728
+  },
+  {
+   "name": "Taiwanese",
+   "aliases": [],
+   "wiki": "Taiwanese Hokkien",
+   "popularity": 62402
+  },
+  {
+   "name": "Marathi",
+   "aliases": [],
+   "wiki": "Marathi language",
+   "popularity": 41535
+  },
+  {
+   "name": "Gujarati",
+   "aliases": [],
+   "wiki": "Gujarati language",
+   "popularity": 35011
+  },
+  {
+   "name": "Kannada",
+   "aliases": [],
+   "wiki": "Kannada",
+   "popularity": 55515
+  },
+  {
+   "name": "Malayalam",
+   "aliases": [],
+   "wiki": "Malayalam",
+   "popularity": 75169
+  },
+  {
+   "name": "Odia",
+   "aliases": [],
+   "wiki": "Odia language",
+   "popularity": 26340
+  },
+  {
+   "name": "Assamese",
+   "aliases": [],
+   "wiki": "Assamese language",
+   "popularity": 19110
+  },
+  {
+   "name": "Nepali",
+   "aliases": [],
+   "wiki": "Nepali language",
+   "popularity": 33862
+  },
+  {
+   "name": "Sinhala",
+   "aliases": [],
+   "wiki": "Sinhala language",
+   "popularity": 39479
+  },
+  {
+   "name": "Burmese",
+   "aliases": [],
+   "wiki": "Burmese language",
+   "popularity": 39450
+  },
+  {
+   "name": "Khmer",
+   "aliases": [],
+   "wiki": "Khmer language",
+   "popularity": 40659
+  },
+  {
+   "name": "Lao",
+   "aliases": [],
+   "wiki": "Lao language",
+   "popularity": 17783
+  },
+  {
+   "name": "Hmong",
+   "aliases": [],
+   "wiki": "Hmong language",
+   "popularity": 18167
+  },
+  {
+   "name": "Javanese",
+   "aliases": [],
+   "wiki": "Javanese language",
+   "popularity": 25964
+  },
+  {
+   "name": "Sundanese",
+   "aliases": [],
+   "wiki": "Sundanese language",
+   "popularity": 9877
+  },
+  {
+   "name": "Cebuano",
+   "aliases": [],
+   "wiki": "Cebuano language",
+   "popularity": 21101
+  },
+  {
+   "name": "Hiligaynon",
+   "aliases": [],
+   "wiki": "Hiligaynon language",
+   "popularity": 10951
+  },
+  {
+   "name": "Waray",
+   "aliases": [],
+   "wiki": "Waray language",
+   "popularity": 5021
+  },
+  {
+   "name": "Kapampangan",
+   "aliases": [],
+   "wiki": "Kapampangan language",
+   "popularity": 6407
+  },
+  {
+   "name": "Bikol",
+   "aliases": [],
+   "wiki": "Bikol languages",
+   "popularity": 3300
+  },
+  {
+   "name": "Chamorro",
+   "aliases": [],
+   "wiki": "Chamorro language",
+   "popularity": 14043
+  },
+  {
+   "name": "Fijian",
+   "aliases": [],
+   "wiki": "Fijian language",
+   "popularity": 8549
+  },
+  {
+   "name": "Tahitian",
+   "aliases": [],
+   "wiki": "Tahitian language",
+   "popularity": 8913
+  },
+  {
+   "name": "Marshallese",
+   "aliases": [],
+   "wiki": "Marshallese language",
+   "popularity": 10803
+  },
+  {
+   "name": "Palauan",
+   "aliases": [],
+   "wiki": "Palauan language",
+   "popularity": 6840
+  },
+  {
+   "name": "Chuukese",
+   "aliases": [],
+   "wiki": "Chuukese language",
+   "popularity": 4956
+  },
+  {
+   "name": "Tok Pisin",
+   "aliases": [],
+   "wiki": "Tok Pisin",
+   "popularity": 21213
+  },
+  {
+   "name": "Bislama",
+   "aliases": [],
+   "wiki": "Bislama",
+   "popularity": 6111
+  },
+  {
+   "name": "Pidgin",
+   "aliases": [
+    "hawaiian pidgin"
+   ],
+   "wiki": "Hawaiian Pidgin",
+   "popularity": 9273
+  },
+  {
+   "name": "Kazakh",
+   "aliases": [],
+   "wiki": "Kazakh language",
+   "popularity": 31125
+  },
+  {
+   "name": "Uzbek",
+   "aliases": [],
+   "wiki": "Uzbek language",
+   "popularity": 29969
+  },
+  {
+   "name": "Kyrgyz",
+   "aliases": [],
+   "wiki": "Kyrgyz language",
+   "popularity": 15532
+  },
+  {
+   "name": "Turkmen",
+   "aliases": [],
+   "wiki": "Turkmen language",
+   "popularity": 16151
+  },
+  {
+   "name": "Tajik",
+   "aliases": [],
+   "wiki": "Tajik language",
+   "popularity": 20569
+  },
+  {
+   "name": "Azerbaijani",
+   "aliases": [],
+   "wiki": "Azerbaijani language",
+   "popularity": 34955
+  },
+  {
+   "name": "Mongolian",
+   "aliases": [],
+   "wiki": "Mongolian language",
+   "popularity": 45581
+  },
+  {
+   "name": "Tibetan",
+   "aliases": [],
+   "wiki": "Tibetan language",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Uyghur",
+   "aliases": [],
+   "wiki": "Uyghur language",
+   "popularity": 23352
+  },
+  {
+   "name": "Pashto",
+   "aliases": [],
+   "wiki": "Pashto",
+   "popularity": 49472
+  },
+  {
+   "name": "Dari",
+   "aliases": [],
+   "wiki": "Dari",
+   "popularity": 30143
+  },
+  {
+   "name": "Kurdish",
+   "aliases": [],
+   "wiki": "Kurdish language",
+   "popularity": 24407
+  },
+  {
+   "name": "Armenian",
+   "aliases": [],
+   "wiki": "Armenian language",
+   "popularity": 47020
+  },
+  {
+   "name": "Georgian",
+   "aliases": [],
+   "wiki": "Georgian language",
+   "popularity": 58205
+  },
+  {
+   "name": "Aramaic",
+   "aliases": [],
+   "wiki": "Aramaic",
+   "popularity": 87474
+  },
+  {
+   "name": "Coptic",
+   "aliases": [],
+   "wiki": "Coptic language",
+   "popularity": 42434
+  },
+  {
+   "name": "Ancient Greek",
+   "aliases": [],
+   "wiki": "Ancient Greek",
+   "popularity": 84370
+  },
+  {
+   "name": "Old English",
+   "aliases": [],
+   "wiki": "Old English",
+   "popularity": 82105
+  },
+  {
+   "name": "Middle English",
+   "aliases": [],
+   "wiki": "Middle English",
+   "popularity": 57316
+  },
+  {
+   "name": "Old Norse",
+   "aliases": [],
+   "wiki": "Old Norse",
+   "popularity": 41545
+  },
+  {
+   "name": "Gothic",
+   "aliases": [],
+   "wiki": "Gothic language",
+   "popularity": 31391
+  },
+  {
+   "name": "Akkadian",
+   "aliases": [],
+   "wiki": "Akkadian language",
+   "popularity": 54692
+  },
+  {
+   "name": "Sumerian",
+   "aliases": [],
+   "wiki": "Sumerian language",
+   "popularity": 53774
+  },
+  {
+   "name": "Egyptian",
+   "aliases": [],
+   "wiki": "Egyptian language",
+   "popularity": 48370
+  },
+  {
+   "name": "Hausa",
+   "aliases": [],
+   "wiki": "Hausa language",
+   "popularity": 32584
+  },
+  {
+   "name": "Yoruba",
+   "aliases": [],
+   "wiki": "Yoruba language",
+   "popularity": 28977
+  },
+  {
+   "name": "Igbo",
+   "aliases": [],
+   "wiki": "Igbo language",
+   "popularity": 16938
+  },
+  {
+   "name": "Somali",
+   "aliases": [],
+   "wiki": "Somali language",
+   "popularity": 33667
+  },
+  {
+   "name": "Oromo",
+   "aliases": [],
+   "wiki": "Oromo language",
+   "popularity": 20679
+  },
+  {
+   "name": "Tigrinya",
+   "aliases": [],
+   "wiki": "Tigrinya language",
+   "popularity": 30302
+  },
+  {
+   "name": "Xhosa",
+   "aliases": [],
+   "wiki": "Xhosa language",
+   "popularity": 37499
+  },
+  {
+   "name": "Sotho",
+   "aliases": [],
+   "wiki": "Sotho language",
+   "popularity": 9250
+  },
+  {
+   "name": "Tswana",
+   "aliases": [],
+   "wiki": "Tswana language",
+   "popularity": 10769
+  },
+  {
+   "name": "Shona",
+   "aliases": [],
+   "wiki": "Shona language",
+   "popularity": 28415
+  },
+  {
+   "name": "Kinyarwanda",
+   "aliases": [],
+   "wiki": "Kinyarwanda",
+   "popularity": 12868
+  },
+  {
+   "name": "Luganda",
+   "aliases": [],
+   "wiki": "Luganda",
+   "popularity": 9043
+  },
+  {
+   "name": "Wolof",
+   "aliases": [],
+   "wiki": "Wolof language",
+   "popularity": 22529
+  },
+  {
+   "name": "Fula",
+   "aliases": [],
+   "wiki": "Fula language",
+   "popularity": 17064
+  },
+  {
+   "name": "Lingala",
+   "aliases": [],
+   "wiki": "Lingala",
+   "popularity": 13221
+  },
+  {
+   "name": "Malagasy",
+   "aliases": [],
+   "wiki": "Malagasy language",
+   "popularity": 24401
+  },
+  {
+   "name": "Berber",
+   "aliases": [
+    "tamazight"
+   ],
+   "wiki": "Berber languages",
+   "popularity": 40628
+  },
+  {
+   "name": "Twi",
+   "aliases": [],
+   "wiki": "Twi-Fante language",
+   "popularity": 9733
+  },
+  {
+   "name": "Ewe",
+   "aliases": [],
+   "wiki": "Ewe language",
+   "popularity": 8686
+  },
+  {
+   "name": "Kikuyu",
+   "aliases": [],
+   "wiki": "Kikuyu language",
+   "popularity": 3314
+  },
+  {
+   "name": "Bulgarian",
+   "aliases": [],
+   "wiki": "Bulgarian language",
+   "popularity": 32485
+  },
+  {
+   "name": "Slovak",
+   "aliases": [],
+   "wiki": "Slovak language",
+   "popularity": 21646
+  },
+  {
+   "name": "Slovenian",
+   "aliases": [],
+   "wiki": "Slovene language",
+   "popularity": 25308
+  },
+  {
+   "name": "Bosnian",
+   "aliases": [],
+   "wiki": "Bosnian language",
+   "popularity": 17977
+  },
+  {
+   "name": "Montenegrin",
+   "aliases": [],
+   "wiki": "Montenegrin language",
+   "popularity": 16548
+  },
+  {
+   "name": "Macedonian",
+   "aliases": [],
+   "wiki": "Macedonian language",
+   "popularity": 28018
+  },
+  {
+   "name": "Albanian",
+   "aliases": [],
+   "wiki": "Albanian language",
+   "popularity": 61687
+  },
+  {
+   "name": "Lithuanian",
+   "aliases": [],
+   "wiki": "Lithuanian language",
+   "popularity": 34760
+  },
+  {
+   "name": "Latvian",
+   "aliases": [],
+   "wiki": "Latvian language",
+   "popularity": 24565
+  },
+  {
+   "name": "Estonian",
+   "aliases": [],
+   "wiki": "Estonian language",
+   "popularity": 27773
+  },
+  {
+   "name": "Belarusian",
+   "aliases": [],
+   "wiki": "Belarusian language",
+   "popularity": 29785
+  },
+  {
+   "name": "Maltese",
+   "aliases": [],
+   "wiki": "Maltese language",
+   "popularity": 58229
+  },
+  {
+   "name": "Basque",
+   "aliases": [],
+   "wiki": "Basque language",
+   "popularity": 90119
+  },
+  {
+   "name": "Catalan",
+   "aliases": [],
+   "wiki": "Catalan language",
+   "popularity": 72484
+  },
+  {
+   "name": "Galician",
+   "aliases": [],
+   "wiki": "Galician language",
+   "popularity": 31905
+  },
+  {
+   "name": "Occitan",
+   "aliases": [],
+   "wiki": "Occitan language",
+   "popularity": 60537
+  },
+  {
+   "name": "Breton",
+   "aliases": [],
+   "wiki": "Breton language",
+   "popularity": 41770
+  },
+  {
+   "name": "Cornish",
+   "aliases": [],
+   "wiki": "Cornish language",
+   "popularity": 41648
+  },
+  {
+   "name": "Manx",
+   "aliases": [],
+   "wiki": "Manx language",
+   "popularity": 38929
+  },
+  {
+   "name": "Scottish Gaelic",
+   "aliases": [
+    "gaelic"
+   ],
+   "wiki": "Scottish Gaelic",
+   "popularity": 57811
+  },
+  {
+   "name": "Scots",
+   "aliases": [],
+   "wiki": "Scots language",
+   "popularity": 68396
+  },
+  {
+   "name": "Frisian",
+   "aliases": [],
+   "wiki": "Frisian languages",
+   "popularity": 23219
+  },
+  {
+   "name": "Luxembourgish",
+   "aliases": [],
+   "wiki": "Luxembourgish",
+   "popularity": 27114
+  },
+  {
+   "name": "Faroese",
+   "aliases": [],
+   "wiki": "Faroese language",
+   "popularity": 20926
+  },
+  {
+   "name": "Sami",
+   "aliases": [],
+   "wiki": "Sámi languages",
+   "popularity": 28081
+  },
+  {
+   "name": "Romani",
+   "aliases": [],
+   "wiki": "Romani language",
+   "popularity": 34826
+  },
+  {
+   "name": "Ladino",
+   "aliases": [],
+   "wiki": "Judaeo-Spanish",
+   "popularity": 25823
+  },
+  {
+   "name": "Romansh",
+   "aliases": [],
+   "wiki": "Romansh language",
+   "popularity": 50103
+  },
+  {
+   "name": "Sardinian",
+   "aliases": [],
+   "wiki": "Sardinian language",
+   "popularity": 18422
+  },
+  {
+   "name": "Sicilian",
+   "aliases": [],
+   "wiki": "Sicilian language",
+   "popularity": 17109
+  },
+  {
+   "name": "Neapolitan",
+   "aliases": [],
+   "wiki": "Neapolitan language",
+   "popularity": 19456
+  },
+  {
+   "name": "Venetian",
+   "aliases": [],
+   "wiki": "Venetian language",
+   "popularity": 21598
+  },
+  {
+   "name": "Corsican",
+   "aliases": [],
+   "wiki": "Corsican language",
+   "popularity": 15677
+  },
+  {
+   "name": "Flemish",
+   "aliases": [],
+   "wiki": "Flemish dialects",
+   "popularity": 10130
+  },
+  {
+   "name": "Swiss German",
+   "aliases": [],
+   "wiki": "Swiss German",
+   "popularity": 13385
+  },
+  {
+   "name": "Low German",
+   "aliases": [],
+   "wiki": "Low German",
+   "popularity": 33072
+  },
+  {
+   "name": "Pennsylvania Dutch",
+   "aliases": [],
+   "wiki": "Pennsylvania Dutch language",
+   "popularity": 21354
+  },
+  {
+   "name": "Haitian Creole",
+   "aliases": [],
+   "wiki": "Haitian Creole",
+   "popularity": 31481
+  },
+  {
+   "name": "Jamaican Patois",
+   "aliases": [],
+   "wiki": "Jamaican Patois",
+   "popularity": 43014
+  },
+  {
+   "name": "Papiamento",
+   "aliases": [],
+   "wiki": "Papiamento",
+   "popularity": 31736
+  },
+  {
+   "name": "Quechua",
+   "aliases": [],
+   "wiki": "Quechuan languages",
+   "popularity": 36329
+  },
+  {
+   "name": "Aymara",
+   "aliases": [],
+   "wiki": "Aymara language",
+   "popularity": 12215
+  },
+  {
+   "name": "Guarani",
+   "aliases": [],
+   "wiki": "Guarani language",
+   "popularity": 28265
+  },
+  {
+   "name": "Nahuatl",
+   "aliases": [],
+   "wiki": "Nahuatl",
+   "popularity": 49631
+  },
+  {
+   "name": "Maya",
+   "aliases": [
+    "mayan"
+   ],
+   "wiki": "Mayan languages",
+   "popularity": 19623
+  },
+  {
+   "name": "Yucatec Maya",
+   "aliases": [],
+   "wiki": "Yucatec Maya language",
+   "popularity": 10779
+  },
+  {
+   "name": "Zapotec",
+   "aliases": [],
+   "wiki": "Zapotec languages",
+   "popularity": 4589
+  },
+  {
+   "name": "Mixtec",
+   "aliases": [],
+   "wiki": "Mixtec languages",
+   "popularity": 3044
+  },
+  {
+   "name": "Mapudungun",
+   "aliases": [],
+   "wiki": "Mapudungun",
+   "popularity": 6938
+  },
+  {
+   "name": "Inuktitut",
+   "aliases": [],
+   "wiki": "Inuktitut",
+   "popularity": 20911
+  },
+  {
+   "name": "Cree",
+   "aliases": [],
+   "wiki": "Cree language",
+   "popularity": 16097
+  },
+  {
+   "name": "Ojibwe",
+   "aliases": [],
+   "wiki": "Ojibwe language",
+   "popularity": 28902
+  },
+  {
+   "name": "Lakota",
+   "aliases": [],
+   "wiki": "Lakota language",
+   "popularity": 13380
+  },
+  {
+   "name": "Dakota",
+   "aliases": [],
+   "wiki": "Dakota language",
+   "popularity": 6687
+  },
+  {
+   "name": "Apache",
+   "aliases": [],
+   "wiki": "Southern Athabaskan languages",
+   "popularity": 5000
+  },
+  {
+   "name": "Hopi",
+   "aliases": [],
+   "wiki": "Hopi language",
+   "popularity": 7357
+  },
+  {
+   "name": "Cheyenne",
+   "aliases": [],
+   "wiki": "Cheyenne language",
+   "popularity": 4283
+  },
+  {
+   "name": "Mohawk",
+   "aliases": [],
+   "wiki": "Mohawk language",
+   "popularity": 8716
+  },
+  {
+   "name": "Choctaw",
+   "aliases": [],
+   "wiki": "Choctaw language",
+   "popularity": 8258
+  },
+  {
+   "name": "Chickasaw",
+   "aliases": [],
+   "wiki": "Chickasaw language",
+   "popularity": 2674
+  },
+  {
+   "name": "Yupik",
+   "aliases": [],
+   "wiki": "Yupik languages",
+   "popularity": 10070
+  },
+  {
+   "name": "Aleut",
+   "aliases": [],
+   "wiki": "Aleut language",
+   "popularity": 9046
+  },
+  {
+   "name": "Tlingit",
+   "aliases": [],
+   "wiki": "Tlingit language",
+   "popularity": 9897
+  },
+  {
+   "name": "Hawaiian Sign Language",
+   "aliases": [],
+   "wiki": "Hawaiian Sign Language language",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "British Sign Language",
+   "aliases": [],
+   "wiki": "British Sign Language",
+   "popularity": 10289
+  },
+  {
+   "name": "Sign language",
+   "aliases": [],
+   "wiki": "Sign language",
+   "popularity": 27288
+  },
+  {
+   "name": "Elvish",
+   "aliases": [
+    "quenya",
+    "sindarin"
+   ],
+   "wiki": "Elvish languages",
+   "popularity": 4957
+  },
+  {
+   "name": "Dothraki",
+   "aliases": [],
+   "wiki": "Dothraki language",
+   "popularity": 4590
+  },
+  {
+   "name": "High Valyrian",
+   "aliases": [
+    "valyrian"
+   ],
+   "wiki": "Valyrian languages",
+   "popularity": 9740
+  },
+  {
+   "name": "Na'vi",
+   "aliases": [],
+   "wiki": "Naʼvi language",
+   "popularity": 4789
+  },
+  {
+   "name": "Parseltongue",
+   "aliases": [],
+   "wiki": "Parseltongue language",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Simlish",
+   "aliases": [],
+   "wiki": "Simlish language",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Minionese",
+   "aliases": [],
+   "wiki": "Minionese language",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Toki Pona",
+   "aliases": [],
+   "wiki": "Toki Pona",
+   "popularity": 41725
+  },
+  {
+   "name": "Lojban",
+   "aliases": [],
+   "wiki": "Lojban",
+   "popularity": 10196
+  },
+  {
+   "name": "Volapük",
+   "aliases": [],
+   "wiki": "Volapük",
+   "popularity": 12440
+  },
+  {
+   "name": "Interlingua",
+   "aliases": [],
+   "wiki": "Interlingua",
+   "popularity": 9108
+  },
+  {
+   "name": "Spanglish",
+   "aliases": [],
+   "wiki": "Spanglish language",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Taglish",
+   "aliases": [],
+   "wiki": "Taglish",
+   "popularity": 3799
+  },
+  {
+   "name": "Japanese Sign Language",
+   "aliases": [],
+   "wiki": "Japanese Sign Language",
+   "popularity": 3225
+  },
+  {
+   "name": "Ilokano",
+   "aliases": [],
+   "wiki": "Ilocano language",
+   "popularity": 11138
+  },
+  {
+   "name": "Visayan",
+   "aliases": [
+    "bisaya"
+   ],
+   "wiki": "Bisayan languages",
+   "popularity": 6552
+  },
+  {
+   "name": "Okinawan",
+   "aliases": [],
+   "wiki": "Okinawan language",
+   "popularity": 12354
+  },
+  {
+   "name": "Ainu",
+   "aliases": [],
+   "wiki": "Ainu language",
+   "popularity": 34346
+  },
+  {
+   "name": "Manchu",
+   "aliases": [],
+   "wiki": "Manchu language",
+   "popularity": 28963
+  },
+  {
+   "name": "Zhuang",
+   "aliases": [],
+   "wiki": "Zhuang languages",
+   "popularity": 7723
+  },
+  {
+   "name": "Kurmanji",
+   "aliases": [],
+   "wiki": "Kurmanji",
+   "popularity": 8832
+  },
+  {
+   "name": "Sorani",
+   "aliases": [],
+   "wiki": "Central Kurdish",
+   "popularity": 5041
+  },
+  {
+   "name": "Balochi",
+   "aliases": [],
+   "wiki": "Balochi language",
+   "popularity": 12490
+  },
+  {
+   "name": "Sindhi",
+   "aliases": [],
+   "wiki": "Sindhi language",
+   "popularity": 20150
+  },
+  {
+   "name": "Kashmiri",
+   "aliases": [],
+   "wiki": "Kashmiri language",
+   "popularity": 16070
+  },
+  {
+   "name": "Konkani",
+   "aliases": [],
+   "wiki": "Konkani language",
+   "popularity": 24645
+  },
+  {
+   "name": "Tulu",
+   "aliases": [],
+   "wiki": "Tulu language",
+   "popularity": 16365
+  },
+  {
+   "name": "Bhojpuri",
+   "aliases": [],
+   "wiki": "Bhojpuri language",
+   "popularity": 23947
+  },
+  {
+   "name": "Maithili",
+   "aliases": [],
+   "wiki": "Maithili language",
+   "popularity": 11826
+  },
+  {
+   "name": "Dzongkha",
+   "aliases": [],
+   "wiki": "Dzongkha",
+   "popularity": 19651
+  },
+  {
+   "name": "Dhivehi",
+   "aliases": [],
+   "wiki": "Maldivian language",
+   "popularity": 17756
+  },
+  {
+   "name": "Tetum",
+   "aliases": [],
+   "wiki": "Tetun language",
+   "popularity": 10133
+  },
+  {
+   "name": "Malaysian",
+   "aliases": [
+    "bahasa"
+   ],
+   "wiki": "Malaysian Malay",
+   "popularity": 9740
+  },
+  {
+   "name": "Bahasa Indonesia",
+   "aliases": [],
+   "wiki": "Indonesian language",
+   "popularity": 57550
+  },
+  {
+   "name": "Rapa Nui",
+   "aliases": [],
+   "wiki": "Rapa Nui language",
+   "popularity": 12880
+  },
+  {
+   "name": "Niuean",
+   "aliases": [],
+   "wiki": "Niuean language",
+   "popularity": 3836
+  },
+  {
+   "name": "Cook Islands Maori",
+   "aliases": [],
+   "wiki": "Cook Islands Māori",
+   "popularity": 6531
+  },
+  {
+   "name": "Tuvaluan",
+   "aliases": [],
+   "wiki": "Tuvaluan language",
+   "popularity": 4057
+  },
+  {
+   "name": "Gilbertese",
+   "aliases": [],
+   "wiki": "Kiribati language",
+   "popularity": 2143
   }
  ]
 }

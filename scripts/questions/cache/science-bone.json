@@ -1,6 +1,6 @@
 {
  "id": "science-bone",
- "fetchedAt": "2026-12-06T10:11:28.848Z",
+ "fetchedAt": "2026-12-06T12:08:33.261Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -351,6 +351,409 @@
    "aliases": [],
    "wiki": "Pubis",
    "popularity": 7715
+  },
+  {
+   "name": "Thigh bone",
+   "aliases": [],
+   "wiki": "Femur",
+   "popularity": 24438
+  },
+  {
+   "name": "Shin bone",
+   "aliases": [
+    "shinbone"
+   ],
+   "wiki": "Tibia",
+   "popularity": 21580
+  },
+  {
+   "name": "Collarbone",
+   "aliases": [
+    "collar bone"
+   ],
+   "wiki": "Clavicle",
+   "popularity": 30559
+  },
+  {
+   "name": "Shoulder blade",
+   "aliases": [],
+   "wiki": "Scapula",
+   "popularity": 25636
+  },
+  {
+   "name": "Breastbone",
+   "aliases": [
+    "breast bone"
+   ],
+   "wiki": "Sternum",
+   "popularity": 29893
+  },
+  {
+   "name": "Kneecap",
+   "aliases": [
+    "knee cap"
+   ],
+   "wiki": "Patella",
+   "popularity": 14789
+  },
+  {
+   "name": "Tailbone",
+   "aliases": [
+    "tail bone"
+   ],
+   "wiki": "Coccyx",
+   "popularity": 21809
+  },
+  {
+   "name": "Jawbone",
+   "aliases": [
+    "jaw"
+   ],
+   "wiki": "Mandible",
+   "popularity": 15277
+  },
+  {
+   "name": "Backbone",
+   "aliases": [
+    "spine",
+    "spinal column"
+   ],
+   "wiki": "Spinal column",
+   "popularity": 17304
+  },
+  {
+   "name": "Hip bone",
+   "aliases": [
+    "hip"
+   ],
+   "wiki": "Hip bone",
+   "popularity": 8266
+  },
+  {
+   "name": "Cheekbone",
+   "aliases": [
+    "cheek bone"
+   ],
+   "wiki": "Zygomatic bone",
+   "popularity": 11612
+  },
+  {
+   "name": "Rib cage",
+   "aliases": [],
+   "wiki": "Rib cage",
+   "popularity": 14388
+  },
+  {
+   "name": "Wrist bones",
+   "aliases": [
+    "wrist"
+   ],
+   "wiki": "Carpal bones",
+   "popularity": 13426
+  },
+  {
+   "name": "Ankle bone",
+   "aliases": [
+    "ankle"
+   ],
+   "wiki": "Talus bone",
+   "popularity": 7697
+  },
+  {
+   "name": "Heel bone",
+   "aliases": [
+    "heel"
+   ],
+   "wiki": "Calcaneus",
+   "popularity": 5471
+  },
+  {
+   "name": "Finger bones",
+   "aliases": [
+    "fingers"
+   ],
+   "wiki": "Phalanx bone",
+   "popularity": 18889
+  },
+  {
+   "name": "Toe bones",
+   "aliases": [
+    "toes"
+   ],
+   "wiki": "Phalanx bone",
+   "popularity": 18889
+  },
+  {
+   "name": "Ear bones",
+   "aliases": [
+    "ossicles"
+   ],
+   "wiki": "Ossicles",
+   "popularity": 7715
+  },
+  {
+   "name": "Hammer",
+   "aliases": [],
+   "wiki": "Malleus",
+   "popularity": 3188
+  },
+  {
+   "name": "Anvil",
+   "aliases": [],
+   "wiki": "Incus",
+   "popularity": 3355
+  },
+  {
+   "name": "Stirrup",
+   "aliases": [],
+   "wiki": "Stapes",
+   "popularity": 9840
+  },
+  {
+   "name": "Lunate bone",
+   "aliases": [
+    "lunate"
+   ],
+   "wiki": "Lunate bone",
+   "popularity": 1426
+  },
+  {
+   "name": "Triquetral bone",
+   "aliases": [
+    "triquetrum"
+   ],
+   "wiki": "Triquetral bone",
+   "popularity": 1572
+  },
+  {
+   "name": "Pisiform bone",
+   "aliases": [
+    "pisiform"
+   ],
+   "wiki": "Pisiform bone",
+   "popularity": 2049
+  },
+  {
+   "name": "Trapezium",
+   "aliases": [],
+   "wiki": "Trapezium (bone)",
+   "popularity": 1888
+  },
+  {
+   "name": "Trapezoid bone",
+   "aliases": [
+    "trapezoid"
+   ],
+   "wiki": "Trapezoid bone",
+   "popularity": 825
+  },
+  {
+   "name": "Capitate bone",
+   "aliases": [
+    "capitate"
+   ],
+   "wiki": "Capitate bone",
+   "popularity": 934
+  },
+  {
+   "name": "Hamate bone",
+   "aliases": [
+    "hamate"
+   ],
+   "wiki": "Hamate bone",
+   "popularity": 4250
+  },
+  {
+   "name": "Cuboid bone",
+   "aliases": [
+    "cuboid"
+   ],
+   "wiki": "Cuboid bone",
+   "popularity": 1469
+  },
+  {
+   "name": "Navicular bone",
+   "aliases": [
+    "navicular"
+   ],
+   "wiki": "Navicular bone",
+   "popularity": 3088
+  },
+  {
+   "name": "Cuneiform bones",
+   "aliases": [
+    "cuneiform"
+   ],
+   "wiki": "Cuneiform bones",
+   "popularity": 1302
+  },
+  {
+   "name": "Medial cuneiform",
+   "aliases": [],
+   "wiki": "Cuneiform bones",
+   "popularity": 1302
+  },
+  {
+   "name": "Lateral cuneiform",
+   "aliases": [],
+   "wiki": "Cuneiform bones",
+   "popularity": 1302
+  },
+  {
+   "name": "Intermediate cuneiform",
+   "aliases": [],
+   "wiki": "Cuneiform bones",
+   "popularity": 1302
+  },
+  {
+   "name": "Sesamoid bone",
+   "aliases": [
+    "sesamoid"
+   ],
+   "wiki": "Sesamoid bone",
+   "popularity": 11518
+  },
+  {
+   "name": "Lacrimal bone",
+   "aliases": [
+    "lacrimal"
+   ],
+   "wiki": "Lacrimal bone",
+   "popularity": 2854
+  },
+  {
+   "name": "Palatine bone",
+   "aliases": [
+    "palatine"
+   ],
+   "wiki": "Palatine bone",
+   "popularity": 2798
+  },
+  {
+   "name": "Vomer",
+   "aliases": [],
+   "wiki": "Vomer",
+   "popularity": 4894
+  },
+  {
+   "name": "Inferior nasal concha",
+   "aliases": [],
+   "wiki": "Inferior nasal concha",
+   "popularity": 2083
+  },
+  {
+   "name": "Cervical vertebrae",
+   "aliases": [],
+   "wiki": "Cervical vertebrae",
+   "popularity": 13213
+  },
+  {
+   "name": "Thoracic vertebrae",
+   "aliases": [],
+   "wiki": "Thoracic vertebrae",
+   "popularity": 8392
+  },
+  {
+   "name": "Lumbar vertebrae",
+   "aliases": [],
+   "wiki": "Lumbar vertebrae",
+   "popularity": 9669
+  },
+  {
+   "name": "Sacral vertebrae",
+   "aliases": [],
+   "wiki": "Sacrum",
+   "popularity": 21831
+  },
+  {
+   "name": "Coccygeal vertebrae",
+   "aliases": [],
+   "wiki": "Coccyx",
+   "popularity": 21809
+  },
+  {
+   "name": "Floating rib",
+   "aliases": [
+    "floating ribs"
+   ],
+   "wiki": "Rib cage",
+   "popularity": 14388
+  },
+  {
+   "name": "True ribs",
+   "aliases": [],
+   "wiki": "Rib cage",
+   "popularity": 14388
+  },
+  {
+   "name": "False ribs",
+   "aliases": [],
+   "wiki": "Rib cage",
+   "popularity": 14388
+  },
+  {
+   "name": "Hallux",
+   "aliases": [
+    "big toe"
+   ],
+   "wiki": "Toe",
+   "popularity": 16134
+  },
+  {
+   "name": "Pollex",
+   "aliases": [
+    "thumb"
+   ],
+   "wiki": "Thumb",
+   "popularity": 11778
+  },
+  {
+   "name": "Metacarpus",
+   "aliases": [],
+   "wiki": "Metacarpal bones",
+   "popularity": 6110
+  },
+  {
+   "name": "Metatarsus",
+   "aliases": [],
+   "wiki": "Metatarsal bones",
+   "popularity": 9316
+  },
+  {
+   "name": "Os coxae",
+   "aliases": [],
+   "wiki": "Hip bone",
+   "popularity": 8266
+  },
+  {
+   "name": "Innominate bone",
+   "aliases": [],
+   "wiki": "Hip bone",
+   "popularity": 8266
+  },
+  {
+   "name": "Skullcap",
+   "aliases": [],
+   "wiki": "Calvaria (skull)",
+   "popularity": 4594
+  },
+  {
+   "name": "Calvaria",
+   "aliases": [],
+   "wiki": "Calvaria (skull)",
+   "popularity": 4594
+  },
+  {
+   "name": "Atlas bone",
+   "aliases": [],
+   "wiki": "Atlas (anatomy)",
+   "popularity": 6046
+  },
+  {
+   "name": "Axis bone",
+   "aliases": [],
+   "wiki": "Axis (anatomy)",
+   "popularity": 3479
   }
  ]
 }

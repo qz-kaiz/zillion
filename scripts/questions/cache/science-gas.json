@@ -1,6 +1,6 @@
 {
  "id": "science-gas",
- "fetchedAt": "2026-12-06T10:11:36.029Z",
+ "fetchedAt": "2026-12-06T12:09:11.692Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -205,6 +205,531 @@
    ],
    "wiki": "Chlorofluorocarbon",
    "popularity": 18594
+  },
+  {
+   "name": "O2",
+   "aliases": [
+    "O₂"
+   ],
+   "wiki": "Oxygen",
+   "popularity": 76368
+  },
+  {
+   "name": "CO2",
+   "aliases": [
+    "CO₂"
+   ],
+   "wiki": "Carbon dioxide",
+   "popularity": 53845
+  },
+  {
+   "name": "H2",
+   "aliases": [],
+   "wiki": "Hydrogen",
+   "popularity": 88992
+  },
+  {
+   "name": "N2",
+   "aliases": [],
+   "wiki": "Nitrogen",
+   "popularity": 58719
+  },
+  {
+   "name": "Steam",
+   "aliases": [],
+   "wiki": "Steam",
+   "popularity": 12179
+  },
+  {
+   "name": "Laughing gas",
+   "aliases": [],
+   "wiki": "Nitrous oxide",
+   "popularity": 55085
+  },
+  {
+   "name": "Nitric oxide",
+   "aliases": [],
+   "wiki": "Nitric oxide",
+   "popularity": 21208
+  },
+  {
+   "name": "Dinitrogen tetroxide",
+   "aliases": [],
+   "wiki": "Dinitrogen tetroxide",
+   "popularity": 8026
+  },
+  {
+   "name": "Sulfur trioxide",
+   "aliases": [],
+   "wiki": "Sulfur trioxide",
+   "popularity": 7516
+  },
+  {
+   "name": "Sulfur hexafluoride",
+   "aliases": [],
+   "wiki": "Sulfur hexafluoride",
+   "popularity": 12860
+  },
+  {
+   "name": "Hydrogen chloride",
+   "aliases": [],
+   "wiki": "Hydrogen chloride",
+   "popularity": 12720
+  },
+  {
+   "name": "Hydrogen fluoride",
+   "aliases": [],
+   "wiki": "Hydrogen fluoride",
+   "popularity": 16947
+  },
+  {
+   "name": "Hydrogen cyanide",
+   "aliases": [],
+   "wiki": "Hydrogen cyanide",
+   "popularity": 32841
+  },
+  {
+   "name": "Hydrogen bromide",
+   "aliases": [],
+   "wiki": "Hydrogen bromide",
+   "popularity": 3386
+  },
+  {
+   "name": "Phosgene",
+   "aliases": [],
+   "wiki": "Phosgene",
+   "popularity": 23958
+  },
+  {
+   "name": "Chlorine gas",
+   "aliases": [],
+   "wiki": "Chlorine",
+   "popularity": 49249
+  },
+  {
+   "name": "Chlorine dioxide",
+   "aliases": [],
+   "wiki": "Chlorine dioxide",
+   "popularity": 13834
+  },
+  {
+   "name": "Arsine",
+   "aliases": [],
+   "wiki": "Arsine",
+   "popularity": 3905
+  },
+  {
+   "name": "Phosphine",
+   "aliases": [],
+   "wiki": "Phosphine",
+   "popularity": 14083
+  },
+  {
+   "name": "Silane",
+   "aliases": [],
+   "wiki": "Silane",
+   "popularity": 6707
+  },
+  {
+   "name": "Diborane",
+   "aliases": [],
+   "wiki": "Diborane",
+   "popularity": 6947
+  },
+  {
+   "name": "Germane",
+   "aliases": [],
+   "wiki": "Germane",
+   "popularity": 1518
+  },
+  {
+   "name": "Stibine",
+   "aliases": [],
+   "wiki": "Stibine",
+   "popularity": 1132
+  },
+  {
+   "name": "Propylene",
+   "aliases": [],
+   "wiki": "Propylene",
+   "popularity": 7246
+  },
+  {
+   "name": "Butylene",
+   "aliases": [],
+   "wiki": "Butene",
+   "popularity": 1944
+  },
+  {
+   "name": "Isobutane",
+   "aliases": [],
+   "wiki": "Isobutane",
+   "popularity": 6171
+  },
+  {
+   "name": "Pentane",
+   "aliases": [],
+   "wiki": "Pentane",
+   "popularity": 6306
+  },
+  {
+   "name": "Cyclopropane",
+   "aliases": [],
+   "wiki": "Cyclopropane",
+   "popularity": 3483
+  },
+  {
+   "name": "Dimethyl ether",
+   "aliases": [],
+   "wiki": "Dimethyl ether",
+   "popularity": 6468
+  },
+  {
+   "name": "Formaldehyde",
+   "aliases": [],
+   "wiki": "Formaldehyde",
+   "popularity": 45907
+  },
+  {
+   "name": "Acetaldehyde",
+   "aliases": [],
+   "wiki": "Acetaldehyde",
+   "popularity": 18444
+  },
+  {
+   "name": "Ethylene oxide",
+   "aliases": [],
+   "wiki": "Ethylene oxide",
+   "popularity": 11607
+  },
+  {
+   "name": "Vinyl chloride",
+   "aliases": [],
+   "wiki": "Vinyl chloride",
+   "popularity": 7930
+  },
+  {
+   "name": "Chloromethane",
+   "aliases": [],
+   "wiki": "Chloromethane",
+   "popularity": 4191
+  },
+  {
+   "name": "Bromomethane",
+   "aliases": [],
+   "wiki": "Bromomethane",
+   "popularity": 2566
+  },
+  {
+   "name": "Freon",
+   "aliases": [],
+   "wiki": "Freon",
+   "popularity": 18705
+  },
+  {
+   "name": "Halon",
+   "aliases": [],
+   "wiki": "Halon",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Hydrofluorocarbon",
+   "aliases": [
+    "HFC"
+   ],
+   "wiki": "Hydrofluorocarbon",
+   "popularity": 3136
+  },
+  {
+   "name": "Tetrafluoromethane",
+   "aliases": [],
+   "wiki": "Carbon tetrafluoride",
+   "popularity": 2921
+  },
+  {
+   "name": "Nitrogen trifluoride",
+   "aliases": [],
+   "wiki": "Nitrogen trifluoride",
+   "popularity": 5047
+  },
+  {
+   "name": "Xenon difluoride",
+   "aliases": [],
+   "wiki": "Xenon difluoride",
+   "popularity": 4216
+  },
+  {
+   "name": "Oganesson",
+   "aliases": [],
+   "wiki": "Oganesson",
+   "popularity": 63368
+  },
+  {
+   "name": "Deuterium",
+   "aliases": [],
+   "wiki": "Deuterium",
+   "popularity": 31193
+  },
+  {
+   "name": "Tritium",
+   "aliases": [],
+   "wiki": "Tritium",
+   "popularity": 35175
+  },
+  {
+   "name": "Liquefied petroleum gas",
+   "aliases": [
+    "LPG"
+   ],
+   "wiki": "Liquefied petroleum gas",
+   "popularity": 22536
+  },
+  {
+   "name": "Compressed natural gas",
+   "aliases": [
+    "CNG"
+   ],
+   "wiki": "Compressed natural gas",
+   "popularity": 9680
+  },
+  {
+   "name": "Liquefied natural gas",
+   "aliases": [
+    "LNG"
+   ],
+   "wiki": "Liquefied natural gas",
+   "popularity": 16547
+  },
+  {
+   "name": "Biogas",
+   "aliases": [],
+   "wiki": "Biogas",
+   "popularity": 8386
+  },
+  {
+   "name": "Syngas",
+   "aliases": [],
+   "wiki": "Syngas",
+   "popularity": 7274
+  },
+  {
+   "name": "Coal gas",
+   "aliases": [],
+   "wiki": "Coal gas",
+   "popularity": 7980
+  },
+  {
+   "name": "Town gas",
+   "aliases": [],
+   "wiki": "Coal gas",
+   "popularity": 7980
+  },
+  {
+   "name": "Shale gas",
+   "aliases": [],
+   "wiki": "Shale gas",
+   "popularity": 3313
+  },
+  {
+   "name": "Swamp gas",
+   "aliases": [],
+   "wiki": "Marsh gas",
+   "popularity": 2176
+  },
+  {
+   "name": "Marsh gas",
+   "aliases": [],
+   "wiki": "Marsh gas",
+   "popularity": 2176
+  },
+  {
+   "name": "Landfill gas",
+   "aliases": [],
+   "wiki": "Landfill gas",
+   "popularity": 1632
+  },
+  {
+   "name": "Nerve gas",
+   "aliases": [
+    "nerve agent"
+   ],
+   "wiki": "Nerve agent",
+   "popularity": 23022
+  },
+  {
+   "name": "VX",
+   "aliases": [],
+   "wiki": "VX (nerve agent)",
+   "popularity": 67681
+  },
+  {
+   "name": "Tabun",
+   "aliases": [],
+   "wiki": "Tabun (nerve agent)",
+   "popularity": 8316
+  },
+  {
+   "name": "Soman",
+   "aliases": [],
+   "wiki": "Soman",
+   "popularity": 7834
+  },
+  {
+   "name": "Zyklon B",
+   "aliases": [],
+   "wiki": "Zyklon B",
+   "popularity": 52260
+  },
+  {
+   "name": "CS gas",
+   "aliases": [],
+   "wiki": "CS gas",
+   "popularity": 19896
+  },
+  {
+   "name": "Chloropicrin",
+   "aliases": [],
+   "wiki": "Chloropicrin",
+   "popularity": 4608
+  },
+  {
+   "name": "Helium-3",
+   "aliases": [],
+   "wiki": "Helium-3",
+   "popularity": 19174
+  },
+  {
+   "name": "Neon gas",
+   "aliases": [],
+   "wiki": "Neon",
+   "popularity": 37714
+  },
+  {
+   "name": "Fluorine gas",
+   "aliases": [],
+   "wiki": "Fluorine",
+   "popularity": 32200
+  },
+  {
+   "name": "Iodine vapor",
+   "aliases": [],
+   "wiki": "Iodine",
+   "popularity": 47186
+  },
+  {
+   "name": "Mercury vapor",
+   "aliases": [],
+   "wiki": "Mercury (element)",
+   "popularity": 90261
+  },
+  {
+   "name": "Bromine vapor",
+   "aliases": [],
+   "wiki": "Bromine",
+   "popularity": 38474
+  },
+  {
+   "name": "Nitrogen oxide",
+   "aliases": [],
+   "wiki": "Nitrogen oxide",
+   "popularity": 4803
+  },
+  {
+   "name": "NOx",
+   "aliases": [],
+   "wiki": "NOx",
+   "popularity": 9589
+  },
+  {
+   "name": "Sulfur oxide",
+   "aliases": [],
+   "wiki": "Sulfur oxide",
+   "popularity": 1052
+  },
+  {
+   "name": "Ether",
+   "aliases": [],
+   "wiki": "Diethyl ether",
+   "popularity": 38821
+  },
+  {
+   "name": "Sevoflurane",
+   "aliases": [],
+   "wiki": "Sevoflurane",
+   "popularity": 12557
+  },
+  {
+   "name": "Desflurane",
+   "aliases": [],
+   "wiki": "Desflurane",
+   "popularity": 2565
+  },
+  {
+   "name": "Isoflurane",
+   "aliases": [],
+   "wiki": "Isoflurane",
+   "popularity": 4859
+  },
+  {
+   "name": "Halothane",
+   "aliases": [],
+   "wiki": "Halothane",
+   "popularity": 6183
+  },
+  {
+   "name": "Xenon anesthesia",
+   "aliases": [],
+   "wiki": "Xenon",
+   "popularity": 37598
+  },
+  {
+   "name": "Carbonyl sulfide",
+   "aliases": [],
+   "wiki": "Carbonyl sulfide",
+   "popularity": 1814
+  },
+  {
+   "name": "Carbon disulfide",
+   "aliases": [],
+   "wiki": "Carbon disulfide",
+   "popularity": 8445
+  },
+  {
+   "name": "Cyanogen",
+   "aliases": [],
+   "wiki": "Cyanogen",
+   "popularity": 4860
+  },
+  {
+   "name": "Ketene",
+   "aliases": [],
+   "wiki": "Ketene",
+   "popularity": 2366
+  },
+  {
+   "name": "Nitrogen dioxide",
+   "aliases": [],
+   "wiki": "Nitrogen dioxide",
+   "popularity": 15843
+  },
+  {
+   "name": "Water gas",
+   "aliases": [],
+   "wiki": "Water gas",
+   "popularity": 2179
+  },
+  {
+   "name": "Producer gas",
+   "aliases": [],
+   "wiki": "Producer gas",
+   "popularity": 1340
+  },
+  {
+   "name": "Tear gas",
+   "aliases": [],
+   "wiki": "Tear gas",
+   "popularity": 26206
   }
  ]
 }

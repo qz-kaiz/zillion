@@ -1,6 +1,6 @@
 {
  "id": "entertainment-social-media-app",
- "fetchedAt": "2026-12-06T10:10:10.297Z",
+ "fetchedAt": "2026-12-06T12:03:53.497Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -295,6 +295,746 @@
    "wiki": "Locket Widget",
    "popularity": null,
    "flag": "missing-page"
+  },
+  {
+   "name": "Facebook Messenger",
+   "aliases": [
+    "messenger"
+   ],
+   "wiki": "Messenger",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Instagram Reels",
+   "aliases": [
+    "reels"
+   ],
+   "wiki": "Instagram",
+   "popularity": 1282572
+  },
+  {
+   "name": "YouTube Shorts",
+   "aliases": [],
+   "wiki": "YouTube Shorts",
+   "popularity": 35081
+  },
+  {
+   "name": "Twitter",
+   "aliases": [
+    "twitter.com"
+   ],
+   "wiki": "X (social network)",
+   "popularity": 623441
+  },
+  {
+   "name": "Snap",
+   "aliases": [
+    "snapchat"
+   ],
+   "wiki": "Snapchat",
+   "popularity": 275027
+  },
+  {
+   "name": "iMessage",
+   "aliases": [],
+   "wiki": "IMessage",
+   "popularity": 21705
+  },
+  {
+   "name": "GroupMe",
+   "aliases": [],
+   "wiki": "GroupMe",
+   "popularity": 7120
+  },
+  {
+   "name": "Viber",
+   "aliases": [],
+   "wiki": "Viber",
+   "popularity": 27453
+  },
+  {
+   "name": "KakaoTalk",
+   "aliases": [],
+   "wiki": "KakaoTalk",
+   "popularity": 8650
+  },
+  {
+   "name": "Zalo",
+   "aliases": [],
+   "wiki": "Zalo",
+   "popularity": 80390
+  },
+  {
+   "name": "QQ",
+   "aliases": [],
+   "wiki": "Tencent QQ",
+   "popularity": 20065
+  },
+  {
+   "name": "Bilibili",
+   "aliases": [],
+   "wiki": "Bilibili",
+   "popularity": 61798
+  },
+  {
+   "name": "Zhihu",
+   "aliases": [],
+   "wiki": "Zhihu",
+   "popularity": 2321
+  },
+  {
+   "name": "Baidu Tieba",
+   "aliases": [],
+   "wiki": "Baidu Tieba",
+   "popularity": 4188
+  },
+  {
+   "name": "VK",
+   "aliases": [],
+   "wiki": "VK (service)",
+   "popularity": 32913
+  },
+  {
+   "name": "Odnoklassniki",
+   "aliases": [],
+   "wiki": "Odnoklassniki",
+   "popularity": 11848
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "wiki": "Orkut",
+   "popularity": 22680
+  },
+  {
+   "name": "Friendster",
+   "aliases": [],
+   "wiki": "Friendster",
+   "popularity": 10512
+  },
+  {
+   "name": "Bebo",
+   "aliases": [],
+   "wiki": "Bebo",
+   "popularity": 7141
+  },
+  {
+   "name": "Hi5",
+   "aliases": [],
+   "wiki": "Hi5",
+   "popularity": 9003
+  },
+  {
+   "name": "Xanga",
+   "aliases": [],
+   "wiki": "Xanga",
+   "popularity": 3141
+  },
+  {
+   "name": "LiveJournal",
+   "aliases": [],
+   "wiki": "LiveJournal",
+   "popularity": 9757
+  },
+  {
+   "name": "DeviantArt",
+   "aliases": [],
+   "wiki": "DeviantArt",
+   "popularity": 98895
+  },
+  {
+   "name": "Flickr",
+   "aliases": [],
+   "wiki": "Flickr",
+   "popularity": 18521
+  },
+  {
+   "name": "Photobucket",
+   "aliases": [],
+   "wiki": "Photobucket",
+   "popularity": 2931
+  },
+  {
+   "name": "Imgur",
+   "aliases": [],
+   "wiki": "Imgur",
+   "popularity": 8617
+  },
+  {
+   "name": "9GAG",
+   "aliases": [],
+   "wiki": "9gag",
+   "popularity": 8488
+  },
+  {
+   "name": "Digg",
+   "aliases": [],
+   "wiki": "Digg",
+   "popularity": 10359
+  },
+  {
+   "name": "Fark",
+   "aliases": [],
+   "wiki": "Fark",
+   "popularity": 2883
+  },
+  {
+   "name": "Something Awful",
+   "aliases": [],
+   "wiki": "Something Awful",
+   "popularity": 24163
+  },
+  {
+   "name": "4chan",
+   "aliases": [],
+   "wiki": "4chan",
+   "popularity": 163393
+  },
+  {
+   "name": "Medium",
+   "aliases": [],
+   "wiki": "Medium (website)",
+   "popularity": 14931
+  },
+  {
+   "name": "Substack",
+   "aliases": [],
+   "wiki": "Substack",
+   "popularity": 64687
+  },
+  {
+   "name": "Patreon",
+   "aliases": [],
+   "wiki": "Patreon",
+   "popularity": 34490
+  },
+  {
+   "name": "OnlyFans",
+   "aliases": [],
+   "wiki": "OnlyFans",
+   "popularity": 452603
+  },
+  {
+   "name": "Cameo",
+   "aliases": [],
+   "wiki": "Cameo (website)",
+   "popularity": 13081
+  },
+  {
+   "name": "Rumble",
+   "aliases": [],
+   "wiki": "Rumble (company)",
+   "popularity": 36701
+  },
+  {
+   "name": "Dailymotion",
+   "aliases": [],
+   "wiki": "Dailymotion",
+   "popularity": 54633
+  },
+  {
+   "name": "Vimeo",
+   "aliases": [],
+   "wiki": "Vimeo",
+   "popularity": 25111
+  },
+  {
+   "name": "Periscope",
+   "aliases": [],
+   "wiki": "Periscope (service)",
+   "popularity": 7419
+  },
+  {
+   "name": "Meerkat",
+   "aliases": [],
+   "wiki": "Meerkat (app)",
+   "popularity": 583
+  },
+  {
+   "name": "Houseparty",
+   "aliases": [],
+   "wiki": "Houseparty (app)",
+   "popularity": 2979
+  },
+  {
+   "name": "Marco Polo",
+   "aliases": [],
+   "wiki": "Marco Polo (app)",
+   "popularity": 990
+  },
+  {
+   "name": "Poparazzi",
+   "aliases": [],
+   "wiki": "Poparazzi",
+   "popularity": 63
+  },
+  {
+   "name": "Dispo",
+   "aliases": [],
+   "wiki": "Dispo (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "NGL",
+   "aliases": [],
+   "wiki": "NGL (app)",
+   "popularity": 2718
+  },
+  {
+   "name": "Sendit",
+   "aliases": [],
+   "wiki": "THG plc",
+   "popularity": 5606
+  },
+  {
+   "name": "Tellonym",
+   "aliases": [],
+   "wiki": "Tellonym",
+   "popularity": 925
+  },
+  {
+   "name": "Ask.fm",
+   "aliases": [],
+   "wiki": "Ask.fm",
+   "popularity": 4945
+  },
+  {
+   "name": "Whisper",
+   "aliases": [],
+   "wiki": "Whisper (app)",
+   "popularity": 5439
+  },
+  {
+   "name": "Secret",
+   "aliases": [],
+   "wiki": "Secret (app)",
+   "popularity": 2354
+  },
+  {
+   "name": "Yubo",
+   "aliases": [],
+   "wiki": "Yubo",
+   "popularity": 5136
+  },
+  {
+   "name": "Hoop",
+   "aliases": [],
+   "wiki": "Hoop (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Wizz",
+   "aliases": [],
+   "wiki": "Wizz (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tinder",
+   "aliases": [],
+   "wiki": "Tinder",
+   "popularity": 3540
+  },
+  {
+   "name": "Bumble",
+   "aliases": [],
+   "wiki": "Bumble",
+   "popularity": 28197
+  },
+  {
+   "name": "Hinge",
+   "aliases": [],
+   "wiki": "Hinge (app)",
+   "popularity": 33836
+  },
+  {
+   "name": "Grindr",
+   "aliases": [],
+   "wiki": "Grindr",
+   "popularity": 25533
+  },
+  {
+   "name": "Zoosk",
+   "aliases": [],
+   "wiki": "Zoosk",
+   "popularity": 2267
+  },
+  {
+   "name": "Plenty of Fish",
+   "aliases": [],
+   "wiki": "Plenty of Fish",
+   "popularity": 7292
+  },
+  {
+   "name": "OkCupid",
+   "aliases": [],
+   "wiki": "OkCupid",
+   "popularity": 6797
+  },
+  {
+   "name": "Match.com",
+   "aliases": [
+    "match"
+   ],
+   "wiki": "Match Group",
+   "popularity": 20003
+  },
+  {
+   "name": "Raya",
+   "aliases": [],
+   "wiki": "Raya (app)",
+   "popularity": 40873
+  },
+  {
+   "name": "Coffee Meets Bagel",
+   "aliases": [],
+   "wiki": "Coffee Meets Bagel",
+   "popularity": 8070
+  },
+  {
+   "name": "Tango",
+   "aliases": [],
+   "wiki": "Tango (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Triller",
+   "aliases": [],
+   "wiki": "Triller (app)",
+   "popularity": 16326
+  },
+  {
+   "name": "Byte",
+   "aliases": [],
+   "wiki": "Huddles (app)",
+   "popularity": 2686
+  },
+  {
+   "name": "Dubsmash",
+   "aliases": [],
+   "wiki": "Dubsmash",
+   "popularity": 3929
+  },
+  {
+   "name": "Likee",
+   "aliases": [],
+   "wiki": "Likee",
+   "popularity": 3490
+  },
+  {
+   "name": "Zepeto",
+   "aliases": [],
+   "wiki": "Zepeto",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "IMVU",
+   "aliases": [],
+   "wiki": "IMVU",
+   "popularity": 5522
+  },
+  {
+   "name": "Club Penguin",
+   "aliases": [],
+   "wiki": "Club Penguin",
+   "popularity": 28158
+  },
+  {
+   "name": "Habbo",
+   "aliases": [],
+   "wiki": "Habbo",
+   "popularity": 9794
+  },
+  {
+   "name": "Second Life",
+   "aliases": [],
+   "wiki": "Second Life",
+   "popularity": 32343
+  },
+  {
+   "name": "Twitch",
+   "aliases": [],
+   "wiki": "Twitch",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "SoundCloud",
+   "aliases": [],
+   "wiki": "SoundCloud",
+   "popularity": 49508
+  },
+  {
+   "name": "Yelp",
+   "aliases": [],
+   "wiki": "Yelp",
+   "popularity": 13013
+  },
+  {
+   "name": "Venmo",
+   "aliases": [],
+   "wiki": "Venmo",
+   "popularity": 24993
+  },
+  {
+   "name": "Facebook Dating",
+   "aliases": [],
+   "wiki": "Facebook Dating",
+   "popularity": 3889
+  },
+  {
+   "name": "Pinterest",
+   "aliases": [],
+   "wiki": "Pinterest",
+   "popularity": 175877
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "wiki": "Tumblr",
+   "popularity": 60174
+  },
+  {
+   "name": "Quora",
+   "aliases": [],
+   "wiki": "Quora",
+   "popularity": 24764
+  },
+  {
+   "name": "Nextdoor",
+   "aliases": [],
+   "wiki": "Nextdoor",
+   "popularity": 10498
+  },
+  {
+   "name": "Strava",
+   "aliases": [],
+   "wiki": "Strava",
+   "popularity": 13848
+  },
+  {
+   "name": "Letterboxd",
+   "aliases": [],
+   "wiki": "Letterboxd",
+   "popularity": 32475
+  },
+  {
+   "name": "Goodreads",
+   "aliases": [],
+   "wiki": "Goodreads",
+   "popularity": 15514
+  },
+  {
+   "name": "StoryGraph",
+   "aliases": [],
+   "wiki": "The StoryGraph",
+   "popularity": 7870
+  },
+  {
+   "name": "Fable",
+   "aliases": [],
+   "wiki": "Fable (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Meetup",
+   "aliases": [],
+   "wiki": "Meetup",
+   "popularity": 4808
+  },
+  {
+   "name": "Lemon8",
+   "aliases": [],
+   "wiki": "Lemon8",
+   "popularity": 4616
+  },
+  {
+   "name": "Truth Social",
+   "aliases": [],
+   "wiki": "Truth Social",
+   "popularity": 49591
+  },
+  {
+   "name": "Gab",
+   "aliases": [],
+   "wiki": "Gab (social network)",
+   "popularity": 13246
+  },
+  {
+   "name": "Parler",
+   "aliases": [],
+   "wiki": "Parler",
+   "popularity": 9318
+  },
+  {
+   "name": "Gettr",
+   "aliases": [],
+   "wiki": "Gettr",
+   "popularity": 2883
+  },
+  {
+   "name": "Minds",
+   "aliases": [],
+   "wiki": "Minds (social network)",
+   "popularity": 1822
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [],
+   "wiki": "Mastodon",
+   "popularity": 46989
+  },
+  {
+   "name": "Bluesky",
+   "aliases": [],
+   "wiki": "Bluesky",
+   "popularity": 58713
+  },
+  {
+   "name": "Farcaster",
+   "aliases": [],
+   "wiki": "Hyperion Cantos",
+   "popularity": 34393
+  },
+  {
+   "name": "Post News",
+   "aliases": [],
+   "wiki": "Post News",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "wiki": "Hive Social",
+   "popularity": 388
+  },
+  {
+   "name": "Cohost",
+   "aliases": [],
+   "wiki": "Cohost",
+   "popularity": 2376
+  },
+  {
+   "name": "Pillowfort",
+   "aliases": [],
+   "wiki": "Pillowfort",
+   "popularity": 6247
+  },
+  {
+   "name": "Vero",
+   "aliases": [],
+   "wiki": "Vero (app)",
+   "popularity": 1745
+  },
+  {
+   "name": "Ello",
+   "aliases": [],
+   "wiki": "Ello (social network)",
+   "popularity": 1576
+  },
+  {
+   "name": "Path",
+   "aliases": [],
+   "wiki": "Path (social network)",
+   "popularity": 1829
+  },
+  {
+   "name": "Google Buzz",
+   "aliases": [],
+   "wiki": "Google Buzz",
+   "popularity": 2509
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [],
+   "wiki": "Google Wave",
+   "popularity": 4745
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "wiki": "Orkut",
+   "popularity": 22680
+  },
+  {
+   "name": "MSN Messenger",
+   "aliases": [
+    "msn"
+   ],
+   "wiki": "MSN Messenger",
+   "popularity": 17456
+  },
+  {
+   "name": "AIM",
+   "aliases": [
+    "aol instant messenger"
+   ],
+   "wiki": "AIM (software)",
+   "popularity": 13358
+  },
+  {
+   "name": "Yahoo! Messenger",
+   "aliases": [],
+   "wiki": "Yahoo Messenger",
+   "popularity": 7310
+  },
+  {
+   "name": "ICQ",
+   "aliases": [],
+   "wiki": "ICQ",
+   "popularity": 17914
+  },
+  {
+   "name": "Omegle",
+   "aliases": [],
+   "wiki": "Omegle",
+   "popularity": 229693
+  },
+  {
+   "name": "Chatroulette",
+   "aliases": [],
+   "wiki": "Chatroulette",
+   "popularity": 25216
+  },
+  {
+   "name": "Monkey",
+   "aliases": [],
+   "wiki": "Monkey (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Azar",
+   "aliases": [],
+   "wiki": "Azar (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Wink",
+   "aliases": [],
+   "wiki": "Wink (app)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Roblox",
+   "aliases": [],
+   "wiki": "Roblox",
+   "popularity": 499550
+  },
+  {
+   "name": "BeReal",
+   "aliases": [],
+   "wiki": "BeReal",
+   "popularity": 18371
   }
  ]
 }

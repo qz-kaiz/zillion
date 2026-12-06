@@ -1,6 +1,6 @@
 {
  "id": "landmarks-skyscraper",
- "fetchedAt": "2026-12-06T10:11:02.602Z",
+ "fetchedAt": "2026-12-06T12:06:39.814Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -297,6 +297,1171 @@
    "aliases": [],
    "wiki": "Burj Azizi",
    "popularity": 15257
+  },
+  {
+   "name": "Sears Tower",
+   "aliases": [],
+   "wiki": "Willis Tower",
+   "popularity": 80280
+  },
+  {
+   "name": "Twin Towers",
+   "aliases": [],
+   "wiki": "World Trade Center (1973–2001)",
+   "popularity": 156753
+  },
+  {
+   "name": "World Trade Center",
+   "aliases": [],
+   "wiki": "World Trade Center",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Freedom Tower",
+   "aliases": [],
+   "wiki": "One World Trade Center",
+   "popularity": 100676
+  },
+  {
+   "name": "Bank of America Tower",
+   "aliases": [],
+   "wiki": "Bank of America Tower (Manhattan)",
+   "popularity": 7277
+  },
+  {
+   "name": "432 Park Avenue",
+   "aliases": [],
+   "wiki": "432 Park Avenue",
+   "popularity": 26643
+  },
+  {
+   "name": "Steinway Tower",
+   "aliases": [
+    "111 west 57th street"
+   ],
+   "wiki": "111 West 57th Street",
+   "popularity": 31798
+  },
+  {
+   "name": "One Vanderbilt",
+   "aliases": [],
+   "wiki": "One Vanderbilt",
+   "popularity": 19978
+  },
+  {
+   "name": "30 Hudson Yards",
+   "aliases": [],
+   "wiki": "30 Hudson Yards",
+   "popularity": 16732
+  },
+  {
+   "name": "35 Hudson Yards",
+   "aliases": [],
+   "wiki": "35 Hudson Yards",
+   "popularity": 1505
+  },
+  {
+   "name": "3 World Trade Center",
+   "aliases": [],
+   "wiki": "3 World Trade Center",
+   "popularity": 10713
+  },
+  {
+   "name": "4 World Trade Center",
+   "aliases": [],
+   "wiki": "4 World Trade Center",
+   "popularity": 7771
+  },
+  {
+   "name": "Woolworth Building",
+   "aliases": [],
+   "wiki": "Woolworth Building",
+   "popularity": 30220
+  },
+  {
+   "name": "MetLife Building",
+   "aliases": [],
+   "wiki": "MetLife Building",
+   "popularity": 15134
+  },
+  {
+   "name": "Seagram Building",
+   "aliases": [],
+   "wiki": "Seagram Building",
+   "popularity": 15308
+  },
+  {
+   "name": "Citigroup Center",
+   "aliases": [],
+   "wiki": "Citigroup Center",
+   "popularity": 12224
+  },
+  {
+   "name": "30 Rockefeller Plaza",
+   "aliases": [
+    "30 rock"
+   ],
+   "wiki": "30 Rockefeller Plaza",
+   "popularity": 28489
+  },
+  {
+   "name": "Hearst Tower",
+   "aliases": [],
+   "wiki": "Hearst Tower (Manhattan)",
+   "popularity": 9368
+  },
+  {
+   "name": "New York Times Building",
+   "aliases": [],
+   "wiki": "The New York Times Building",
+   "popularity": 13404
+  },
+  {
+   "name": "8 Spruce Street",
+   "aliases": [
+    "beekman tower"
+   ],
+   "wiki": "8 Spruce",
+   "popularity": 1960
+  },
+  {
+   "name": "56 Leonard Street",
+   "aliases": [],
+   "wiki": "56 Leonard Street",
+   "popularity": 5623
+  },
+  {
+   "name": "Trump World Tower",
+   "aliases": [],
+   "wiki": "Trump World Tower",
+   "popularity": 4312
+  },
+  {
+   "name": "Aon Center",
+   "aliases": [],
+   "wiki": "Aon Center (Chicago)",
+   "popularity": 11903
+  },
+  {
+   "name": "St. Regis Chicago",
+   "aliases": [],
+   "wiki": "St. Regis Chicago",
+   "popularity": 8990
+  },
+  {
+   "name": "Trump International Hotel and Tower (Chicago)",
+   "aliases": [
+    "trump tower chicago"
+   ],
+   "wiki": "Trump International Hotel and Tower (Chicago)",
+   "popularity": 19534
+  },
+  {
+   "name": "875 North Michigan Avenue",
+   "aliases": [],
+   "wiki": "John Hancock Center",
+   "popularity": 18847
+  },
+  {
+   "name": "Tribune Tower",
+   "aliases": [],
+   "wiki": "Tribune Tower",
+   "popularity": 7428
+  },
+  {
+   "name": "Wrigley Building",
+   "aliases": [],
+   "wiki": "Wrigley Building",
+   "popularity": 4845
+  },
+  {
+   "name": "Marina City",
+   "aliases": [],
+   "wiki": "Marina City",
+   "popularity": 11021
+  },
+  {
+   "name": "Aqua",
+   "aliases": [],
+   "wiki": "Aqua",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Two Prudential Plaza",
+   "aliases": [],
+   "wiki": "Two Prudential Plaza",
+   "popularity": 2098
+  },
+  {
+   "name": "Comcast Technology Center",
+   "aliases": [],
+   "wiki": "Comcast Technology Center",
+   "popularity": 5582
+  },
+  {
+   "name": "Comcast Center",
+   "aliases": [],
+   "wiki": "Comcast Center",
+   "popularity": 4512
+  },
+  {
+   "name": "One Liberty Place",
+   "aliases": [],
+   "wiki": "Liberty Place",
+   "popularity": 4831
+  },
+  {
+   "name": "U.S. Steel Tower",
+   "aliases": [],
+   "wiki": "U.S. Steel Tower",
+   "popularity": 7174
+  },
+  {
+   "name": "PPG Place",
+   "aliases": [],
+   "wiki": "PPG Place",
+   "popularity": 4930
+  },
+  {
+   "name": "Key Tower",
+   "aliases": [],
+   "wiki": "Key Tower",
+   "popularity": 4400
+  },
+  {
+   "name": "Renaissance Center",
+   "aliases": [],
+   "wiki": "Renaissance Center",
+   "popularity": 16989
+  },
+  {
+   "name": "Bank of America Plaza",
+   "aliases": [],
+   "wiki": "Bank of America Plaza (Atlanta)",
+   "popularity": 6701
+  },
+  {
+   "name": "Westin Peachtree Plaza",
+   "aliases": [],
+   "wiki": "Westin Peachtree Plaza Hotel",
+   "popularity": 3712
+  },
+  {
+   "name": "Wells Fargo Center",
+   "aliases": [],
+   "wiki": "Wells Fargo Center",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Panorama Tower",
+   "aliases": [],
+   "wiki": "Panorama Tower",
+   "popularity": 3255
+  },
+  {
+   "name": "Brickell City Centre",
+   "aliases": [],
+   "wiki": "Brickell City Centre",
+   "popularity": 1280
+  },
+  {
+   "name": "JPMorgan Chase Tower",
+   "aliases": [],
+   "wiki": "JPMorgan Chase Tower (Houston)",
+   "popularity": 4322
+  },
+  {
+   "name": "Williams Tower",
+   "aliases": [],
+   "wiki": "Williams Tower",
+   "popularity": 4804
+  },
+  {
+   "name": "Reunion Tower",
+   "aliases": [],
+   "wiki": "Reunion Tower",
+   "popularity": 4694
+  },
+  {
+   "name": "Bank of America Tower",
+   "aliases": [],
+   "wiki": "Miami Tower",
+   "popularity": 1406
+  },
+  {
+   "name": "Columbia Center",
+   "aliases": [],
+   "wiki": "Columbia Center",
+   "popularity": 5240
+  },
+  {
+   "name": "Smith Tower",
+   "aliases": [],
+   "wiki": "Smith Tower",
+   "popularity": 3736
+  },
+  {
+   "name": "Space Needle",
+   "aliases": [],
+   "wiki": "Space Needle",
+   "popularity": 33885
+  },
+  {
+   "name": "Salesforce Tower",
+   "aliases": [],
+   "wiki": "Salesforce Tower",
+   "popularity": 17336
+  },
+  {
+   "name": "Transamerica",
+   "aliases": [],
+   "wiki": "Transamerica",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "U.S. Bank Tower",
+   "aliases": [],
+   "wiki": "U.S. Bank Tower (Los Angeles)",
+   "popularity": 11462
+  },
+  {
+   "name": "Wilshire Grand",
+   "aliases": [],
+   "wiki": "Wilshire Grand Center",
+   "popularity": 11887
+  },
+  {
+   "name": "The Strat",
+   "aliases": [
+    "stratosphere"
+   ],
+   "wiki": "Strat (Las Vegas)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Fontainebleau Las Vegas",
+   "aliases": [],
+   "wiki": "Fontainebleau Las Vegas",
+   "popularity": 12822
+  },
+  {
+   "name": "Wynn Las Vegas",
+   "aliases": [],
+   "wiki": "Wynn Las Vegas",
+   "popularity": 12474
+  },
+  {
+   "name": "First Hawaiian Center",
+   "aliases": [],
+   "wiki": "First Hawaiian Center",
+   "popularity": 1686
+  },
+  {
+   "name": "Ala Moana Hotel",
+   "aliases": [],
+   "wiki": "Ala Moana Hotel",
+   "popularity": 423
+  },
+  {
+   "name": "Waterfront Plaza",
+   "aliases": [],
+   "wiki": "Waterfront Plaza",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Hawaiki Tower",
+   "aliases": [],
+   "wiki": "Hawaiki Tower",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Ritz-Carlton Residences, Waikiki Beach",
+   "aliases": [],
+   "wiki": "Ritz-Carlton Residences, Waikiki Beach",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Aloha Tower",
+   "aliases": [],
+   "wiki": "Aloha Tower",
+   "popularity": 1944
+  },
+  {
+   "name": "First Canadian Place",
+   "aliases": [],
+   "wiki": "First Canadian Place",
+   "popularity": 5995
+  },
+  {
+   "name": "Scotia Plaza",
+   "aliases": [],
+   "wiki": "Scotia Plaza",
+   "popularity": 2493
+  },
+  {
+   "name": "Toronto-Dominion Centre",
+   "aliases": [],
+   "wiki": "Toronto-Dominion Centre",
+   "popularity": 6968
+  },
+  {
+   "name": "Royal Bank Plaza",
+   "aliases": [],
+   "wiki": "Royal Bank Plaza",
+   "popularity": 2710
+  },
+  {
+   "name": "Living Shangri-La",
+   "aliases": [],
+   "wiki": "Living Shangri-La",
+   "popularity": 2531
+  },
+  {
+   "name": "Torre Latinoamericana",
+   "aliases": [],
+   "wiki": "Torre Latinoamericana",
+   "popularity": 4237
+  },
+  {
+   "name": "Torre Reforma",
+   "aliases": [],
+   "wiki": "Torre Reforma",
+   "popularity": 1035
+  },
+  {
+   "name": "Torre KOI",
+   "aliases": [],
+   "wiki": "Torre KOI",
+   "popularity": 500
+  },
+  {
+   "name": "Gran Torre Santiago",
+   "aliases": [
+    "costanera center"
+   ],
+   "wiki": "Gran Torre Costanera",
+   "popularity": 5203
+  },
+  {
+   "name": "Torre Colpatria",
+   "aliases": [],
+   "wiki": "Torre Colpatria",
+   "popularity": 841
+  },
+  {
+   "name": "Edificio Italia",
+   "aliases": [],
+   "wiki": "Edifício Itália",
+   "popularity": 525
+  },
+  {
+   "name": "Mirante do Vale",
+   "aliases": [],
+   "wiki": "Mirante do Vale",
+   "popularity": 658
+  },
+  {
+   "name": "One Canada Square",
+   "aliases": [],
+   "wiki": "One Canada Square",
+   "popularity": 11278
+  },
+  {
+   "name": "22 Bishopsgate",
+   "aliases": [],
+   "wiki": "22 Bishopsgate",
+   "popularity": 13807
+  },
+  {
+   "name": "Heron Tower",
+   "aliases": [],
+   "wiki": "Heron Tower",
+   "popularity": 5009
+  },
+  {
+   "name": "Lloyd's building",
+   "aliases": [],
+   "wiki": "Lloyd's building",
+   "popularity": 16854
+  },
+  {
+   "name": "Walkie-Talkie",
+   "aliases": [],
+   "wiki": "20 Fenchurch Street",
+   "popularity": 20542
+  },
+  {
+   "name": "Cheesegrater",
+   "aliases": [],
+   "wiki": "122 Leadenhall Street",
+   "popularity": 7128
+  },
+  {
+   "name": "Tour Montparnasse",
+   "aliases": [],
+   "wiki": "Tour Montparnasse",
+   "popularity": 12559
+  },
+  {
+   "name": "Tour First",
+   "aliases": [],
+   "wiki": "Tour First",
+   "popularity": 2625
+  },
+  {
+   "name": "Commerzbank Tower",
+   "aliases": [],
+   "wiki": "Commerzbank Tower",
+   "popularity": 4653
+  },
+  {
+   "name": "Messeturm",
+   "aliases": [],
+   "wiki": "Messeturm",
+   "popularity": 3847
+  },
+  {
+   "name": "Main Tower",
+   "aliases": [],
+   "wiki": "Main Tower",
+   "popularity": 1348
+  },
+  {
+   "name": "Torre Glòries",
+   "aliases": [],
+   "wiki": "Torre Glòries",
+   "popularity": 6312
+  },
+  {
+   "name": "Torre Picasso",
+   "aliases": [],
+   "wiki": "Torre Picasso",
+   "popularity": 2575
+  },
+  {
+   "name": "Torre de Cristal",
+   "aliases": [],
+   "wiki": "Torre de Cristal",
+   "popularity": 1124
+  },
+  {
+   "name": "Torre Unicredit",
+   "aliases": [
+    "unicredit tower"
+   ],
+   "wiki": "UniCredit Tower",
+   "popularity": 1140
+  },
+  {
+   "name": "Bosco Verticale",
+   "aliases": [],
+   "wiki": "Bosco Verticale",
+   "popularity": 8691
+  },
+  {
+   "name": "Allianz Tower",
+   "aliases": [],
+   "wiki": "Allianz Tower (Milan)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Federation Tower",
+   "aliases": [],
+   "wiki": "Federation Tower",
+   "popularity": 6958
+  },
+  {
+   "name": "Mercury City Tower",
+   "aliases": [],
+   "wiki": "Mercury City Tower",
+   "popularity": 4485
+  },
+  {
+   "name": "OKO",
+   "aliases": [],
+   "wiki": "OKO (building)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sapphire of Istanbul",
+   "aliases": [],
+   "wiki": "Istanbul Sapphire",
+   "popularity": 1606
+  },
+  {
+   "name": "Varso",
+   "aliases": [],
+   "wiki": "Varso",
+   "popularity": 11092
+  },
+  {
+   "name": "Emirates Towers",
+   "aliases": [],
+   "wiki": "Emirates Towers",
+   "popularity": 2130
+  },
+  {
+   "name": "Almas Tower",
+   "aliases": [],
+   "wiki": "Almas Tower",
+   "popularity": 2335
+  },
+  {
+   "name": "Princess Tower",
+   "aliases": [],
+   "wiki": "Princess Tower",
+   "popularity": 2729
+  },
+  {
+   "name": "Marina 101",
+   "aliases": [],
+   "wiki": "Marina 101",
+   "popularity": 3435
+  },
+  {
+   "name": "23 Marina",
+   "aliases": [],
+   "wiki": "23 Marina",
+   "popularity": 2597
+  },
+  {
+   "name": "Cayan Tower",
+   "aliases": [],
+   "wiki": "Cayan Tower",
+   "popularity": 2647
+  },
+  {
+   "name": "Etihad Towers",
+   "aliases": [],
+   "wiki": "Etihad Towers",
+   "popularity": 2763
+  },
+  {
+   "name": "Kingdom Centre",
+   "aliases": [],
+   "wiki": "Kingdom Centre",
+   "popularity": 8523
+  },
+  {
+   "name": "Al Faisaliyah Center",
+   "aliases": [],
+   "wiki": "Al Faisaliah Tower",
+   "popularity": 3003
+  },
+  {
+   "name": "Burj Rafal",
+   "aliases": [],
+   "wiki": "Rafal Tower",
+   "popularity": 696
+  },
+  {
+   "name": "Al Hamra Tower",
+   "aliases": [],
+   "wiki": "Al Hamra Tower",
+   "popularity": 3842
+  },
+  {
+   "name": "Doha Tower",
+   "aliases": [],
+   "wiki": "Doha Tower",
+   "popularity": 1192
+  },
+  {
+   "name": "Aspire Tower",
+   "aliases": [],
+   "wiki": "Aspire Tower",
+   "popularity": 1745
+  },
+  {
+   "name": "Iconic Tower",
+   "aliases": [],
+   "wiki": "Legacy Tower (Purbachal, Dhaka)",
+   "popularity": 640
+  },
+  {
+   "name": "Lotus Tower",
+   "aliases": [],
+   "wiki": "Lotus Tower",
+   "popularity": 4682
+  },
+  {
+   "name": "World One",
+   "aliases": [],
+   "wiki": "World One (building)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Palais Royale",
+   "aliases": [],
+   "wiki": "Palais Royale",
+   "popularity": 492
+  },
+  {
+   "name": "Antilia",
+   "aliases": [],
+   "wiki": "Antilia (building)",
+   "popularity": 71232
+  },
+  {
+   "name": "Lakhta",
+   "aliases": [],
+   "wiki": "Lakhta",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Petronas Twin Towers",
+   "aliases": [],
+   "wiki": "Petronas Towers",
+   "popularity": 53928
+  },
+  {
+   "name": "Exchange 106",
+   "aliases": [],
+   "wiki": "The Exchange 106",
+   "popularity": 8957
+  },
+  {
+   "name": "Kuala Lumpur Tower",
+   "aliases": [
+    "kl tower"
+   ],
+   "wiki": "Kuala Lumpur Tower",
+   "popularity": 7143
+  },
+  {
+   "name": "Guoco Tower",
+   "aliases": [],
+   "wiki": "Guoco Tower",
+   "popularity": 4316
+  },
+  {
+   "name": "Raffles City",
+   "aliases": [],
+   "wiki": "Raffles City",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Baiyoke Tower II",
+   "aliases": [],
+   "wiki": "Baiyoke Tower II",
+   "popularity": 2721
+  },
+  {
+   "name": "MahaNakhon",
+   "aliases": [
+    "king power mahanakhon"
+   ],
+   "wiki": "King Power Mahanakhon",
+   "popularity": 4482
+  },
+  {
+   "name": "Magnolias Waterfront Residences",
+   "aliases": [],
+   "wiki": "Magnolias Waterfront Residences",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Landmark 81",
+   "aliases": [],
+   "wiki": "Landmark 81",
+   "popularity": 17796
+  },
+  {
+   "name": "Bitexco Financial Tower",
+   "aliases": [],
+   "wiki": "Bitexco Financial Tower",
+   "popularity": 4490
+  },
+  {
+   "name": "Keangnam Hanoi Landmark Tower",
+   "aliases": [],
+   "wiki": "Landmark 72",
+   "popularity": 1521
+  },
+  {
+   "name": "Gama Tower",
+   "aliases": [],
+   "wiki": "Gama Tower",
+   "popularity": 1165
+  },
+  {
+   "name": "Autograph Tower",
+   "aliases": [],
+   "wiki": "Thamrin Nine",
+   "popularity": 5288
+  },
+  {
+   "name": "Thamrin Nine",
+   "aliases": [],
+   "wiki": "Thamrin Nine",
+   "popularity": 5288
+  },
+  {
+   "name": "Lotte Tower",
+   "aliases": [],
+   "wiki": "Lotte World Tower",
+   "popularity": 24562
+  },
+  {
+   "name": "Northeast Asia Trade Tower",
+   "aliases": [],
+   "wiki": "Posco Tower-Songdo",
+   "popularity": 399
+  },
+  {
+   "name": "Haeundae LCT The Sharp",
+   "aliases": [],
+   "wiki": "Haeundae LCT The Sharp",
+   "popularity": 2338
+  },
+  {
+   "name": "Abeno Harukas",
+   "aliases": [],
+   "wiki": "Abeno Harukas",
+   "popularity": 2834
+  },
+  {
+   "name": "Yokohama Landmark Tower",
+   "aliases": [],
+   "wiki": "Yokohama Landmark Tower",
+   "popularity": 2951
+  },
+  {
+   "name": "Toranomon Hills",
+   "aliases": [],
+   "wiki": "Toranomon Hills",
+   "popularity": 2046
+  },
+  {
+   "name": "Azabudai Hills",
+   "aliases": [],
+   "wiki": "Azabudai Hills",
+   "popularity": 11055
+  },
+  {
+   "name": "Tokyo Midtown",
+   "aliases": [],
+   "wiki": "Tokyo Midtown",
+   "popularity": 1027
+  },
+  {
+   "name": "Roppongi Hills Mori Tower",
+   "aliases": [
+    "mori tower"
+   ],
+   "wiki": "Roppongi Hills",
+   "popularity": 4478
+  },
+  {
+   "name": "Shinjuku Park Tower",
+   "aliases": [],
+   "wiki": "Shinjuku Park Tower",
+   "popularity": 976
+  },
+  {
+   "name": "Tokyo Metropolitan Government Building",
+   "aliases": [],
+   "wiki": "Tokyo Metropolitan Government Building",
+   "popularity": 7105
+  },
+  {
+   "name": "Sunshine 60",
+   "aliases": [],
+   "wiki": "Sunshine 60",
+   "popularity": 2123
+  },
+  {
+   "name": "Umeda Sky Building",
+   "aliases": [],
+   "wiki": "Umeda Sky Building",
+   "popularity": 4744
+  },
+  {
+   "name": "Taipei Nan Shan Plaza",
+   "aliases": [],
+   "wiki": "Taipei Nan Shan Plaza",
+   "popularity": 566
+  },
+  {
+   "name": "Tuntex Sky Tower",
+   "aliases": [
+    "85 sky tower"
+   ],
+   "wiki": "85 Sky Tower",
+   "popularity": 2453
+  },
+  {
+   "name": "Two International Finance Centre",
+   "aliases": [
+    "ifc"
+   ],
+   "wiki": "International Finance Centre (Hong Kong)",
+   "popularity": 6294
+  },
+  {
+   "name": "Central Plaza",
+   "aliases": [],
+   "wiki": "Central Plaza (Hong Kong)",
+   "popularity": 2544
+  },
+  {
+   "name": "The Center",
+   "aliases": [],
+   "wiki": "The Center (Hong Kong)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Jardine House",
+   "aliases": [],
+   "wiki": "Jardine House",
+   "popularity": 3428
+  },
+  {
+   "name": "Goldin Finance 117",
+   "aliases": [],
+   "wiki": "Goldin Finance 117",
+   "popularity": 13307
+  },
+  {
+   "name": "CITIC Tower",
+   "aliases": [],
+   "wiki": "CITIC Tower",
+   "popularity": 647
+  },
+  {
+   "name": "China Zun",
+   "aliases": [],
+   "wiki": "China Zun",
+   "popularity": 9564
+  },
+  {
+   "name": "China World Trade Center Tower III",
+   "aliases": [],
+   "wiki": "China World Trade Center Tower III",
+   "popularity": 1912
+  },
+  {
+   "name": "CCTV Headquarters",
+   "aliases": [],
+   "wiki": "CCTV Headquarters",
+   "popularity": 9727
+  },
+  {
+   "name": "Guangzhou CTF Finance Centre",
+   "aliases": [],
+   "wiki": "Guangzhou CTF Finance Centre",
+   "popularity": 4866
+  },
+  {
+   "name": "Guangzhou International Finance Center",
+   "aliases": [],
+   "wiki": "Guangzhou International Finance Center",
+   "popularity": 1978
+  },
+  {
+   "name": "Tianjin CTF Finance Centre",
+   "aliases": [],
+   "wiki": "Tianjin CTF Finance Centre",
+   "popularity": 3382
+  },
+  {
+   "name": "Wuhan Center",
+   "aliases": [],
+   "wiki": "Wuhan Center",
+   "popularity": 754
+  },
+  {
+   "name": "Greenland Center",
+   "aliases": [],
+   "wiki": "Greenland Center",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Zifeng Tower",
+   "aliases": [],
+   "wiki": "Zifeng Tower",
+   "popularity": 3618
+  },
+  {
+   "name": "Suzhou IFS",
+   "aliases": [],
+   "wiki": "Suzhou IFS",
+   "popularity": 957
+  },
+  {
+   "name": "Chongqing World Financial Center",
+   "aliases": [],
+   "wiki": "Chongqing World Financial Center",
+   "popularity": 683
+  },
+  {
+   "name": "Raffles City Chongqing",
+   "aliases": [],
+   "wiki": "Raffles City Chongqing",
+   "popularity": 6638
+  },
+  {
+   "name": "Shum Yip Upperhills",
+   "aliases": [],
+   "wiki": "Shum Yip Upperhills",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Hon Kwok City Center",
+   "aliases": [],
+   "wiki": "Hon Kwok City Center",
+   "popularity": 178
+  },
+  {
+   "name": "Pearl River Tower",
+   "aliases": [],
+   "wiki": "Pearl River Tower",
+   "popularity": 1536
+  },
+  {
+   "name": "Q1",
+   "aliases": [],
+   "wiki": "Q1",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Australia 108",
+   "aliases": [],
+   "wiki": "Australia 108",
+   "popularity": 6592
+  },
+  {
+   "name": "Eureka Tower",
+   "aliases": [],
+   "wiki": "Eureka Tower",
+   "popularity": 4783
+  },
+  {
+   "name": "Rialto Towers",
+   "aliases": [],
+   "wiki": "Rialto Towers",
+   "popularity": 1428
+  },
+  {
+   "name": "Sydney Tower",
+   "aliases": [],
+   "wiki": "Sydney Tower",
+   "popularity": 6325
+  },
+  {
+   "name": "Crown Sydney",
+   "aliases": [],
+   "wiki": "Crown Sydney",
+   "popularity": 4916
+  },
+  {
+   "name": "Auckland Sky Tower",
+   "aliases": [
+    "sky tower"
+   ],
+   "wiki": "Sky Tower (Auckland)",
+   "popularity": 7907
+  },
+  {
+   "name": "Leonardo",
+   "aliases": [],
+   "wiki": "The Leonardo (building)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Carlton Centre",
+   "aliases": [],
+   "wiki": "Carlton Centre",
+   "popularity": 2243
+  },
+  {
+   "name": "Mohammed VI Tower",
+   "aliases": [],
+   "wiki": "Mohammed VI Tower",
+   "popularity": 3551
+  },
+  {
+   "name": "Pinnacle",
+   "aliases": [],
+   "wiki": "The Pinnacle (Nairobi)",
+   "popularity": 521
+  },
+  {
+   "name": "Britam Tower",
+   "aliases": [],
+   "wiki": "Britam Tower",
+   "popularity": 2573
+  },
+  {
+   "name": "Ostankino Tower",
+   "aliases": [],
+   "wiki": "Ostankino Tower",
+   "popularity": 20109
+  },
+  {
+   "name": "Berlin TV Tower",
+   "aliases": [
+    "fernsehturm"
+   ],
+   "wiki": "Fernsehturm Berlin",
+   "popularity": 14391
+  },
+  {
+   "name": "Milad Tower",
+   "aliases": [],
+   "wiki": "Milad Tower",
+   "popularity": 5334
+  },
+  {
+   "name": "Borj-e Milad",
+   "aliases": [],
+   "wiki": "Milad Tower",
+   "popularity": 5334
+  },
+  {
+   "name": "Macau Tower",
+   "aliases": [],
+   "wiki": "Macau Tower",
+   "popularity": 1857
+  },
+  {
+   "name": "Namsan Tower",
+   "aliases": [
+    "n seoul tower"
+   ],
+   "wiki": "Namsan Seoul Tower",
+   "popularity": 7877
+  },
+  {
+   "name": "Kiev TV Tower",
+   "aliases": [],
+   "wiki": "Kyiv TV Tower",
+   "popularity": 2771
+  },
+  {
+   "name": "Stuttgart TV Tower",
+   "aliases": [],
+   "wiki": "Fernsehturm Stuttgart",
+   "popularity": 1769
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "food-condiment-or-sauce",
- "fetchedAt": "2026-12-06T10:09:26.177Z",
+ "fetchedAt": "2026-12-06T12:01:40.308Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -334,6 +334,941 @@
    ],
    "wiki": "Big Mac",
    "popularity": 24166
+  },
+  {
+   "name": "Dijon mustard",
+   "aliases": [
+    "dijon"
+   ],
+   "wiki": "Dijon mustard",
+   "popularity": 15243
+  },
+  {
+   "name": "Yellow mustard",
+   "aliases": [
+    "american mustard"
+   ],
+   "wiki": "Mustard (condiment)",
+   "popularity": 48242
+  },
+  {
+   "name": "Spicy brown mustard",
+   "aliases": [
+    "brown mustard"
+   ],
+   "wiki": "Mustard (condiment)",
+   "popularity": 48242
+  },
+  {
+   "name": "Horseradish",
+   "aliases": [],
+   "wiki": "Horseradish",
+   "popularity": 35554
+  },
+  {
+   "name": "Malt vinegar",
+   "aliases": [],
+   "wiki": "Vinegar",
+   "popularity": 42897
+  },
+  {
+   "name": "Apple cider vinegar",
+   "aliases": [],
+   "wiki": "Apple cider vinegar",
+   "popularity": 6520
+  },
+  {
+   "name": "Red wine vinegar",
+   "aliases": [],
+   "wiki": "Vinegar",
+   "popularity": 42897
+  },
+  {
+   "name": "Rice vinegar",
+   "aliases": [],
+   "wiki": "Rice vinegar",
+   "popularity": 3508
+  },
+  {
+   "name": "Steak sauce",
+   "aliases": [
+    "A1",
+    "A.1. sauce"
+   ],
+   "wiki": "A.1. Sauce",
+   "popularity": 13571
+  },
+  {
+   "name": "HP Sauce",
+   "aliases": [
+    "brown sauce"
+   ],
+   "wiki": "HP Sauce",
+   "popularity": 27440
+  },
+  {
+   "name": "Fry sauce",
+   "aliases": [],
+   "wiki": "Fry sauce",
+   "popularity": 7391
+  },
+  {
+   "name": "Comeback sauce",
+   "aliases": [],
+   "wiki": "Comeback sauce",
+   "popularity": 2870
+  },
+  {
+   "name": "Remoulade",
+   "aliases": [
+    "rémoulade"
+   ],
+   "wiki": "Remoulade",
+   "popularity": 17103
+  },
+  {
+   "name": "Burger sauce",
+   "aliases": [
+    "special sauce"
+   ],
+   "wiki": "Big Mac",
+   "popularity": 24166
+  },
+  {
+   "name": "Yum yum sauce",
+   "aliases": [
+    "white sauce"
+   ],
+   "wiki": "Yum yum sauce",
+   "popularity": 5038
+  },
+  {
+   "name": "Eel sauce",
+   "aliases": [
+    "unagi sauce"
+   ],
+   "wiki": "Unagi sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Spicy mayo",
+   "aliases": [
+    "sriracha mayo"
+   ],
+   "wiki": "Spicy mayonnaise",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Japanese mayo",
+   "aliases": [],
+   "wiki": "Japanese mayo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tonkatsu sauce",
+   "aliases": [
+    "katsu sauce"
+   ],
+   "wiki": "Tonkatsu sauce",
+   "popularity": 8406
+  },
+  {
+   "name": "Okonomiyaki sauce",
+   "aliases": [],
+   "wiki": "Okonomiyaki sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mentsuyu",
+   "aliases": [],
+   "wiki": "List of Japanese condiments",
+   "popularity": 1783
+  },
+  {
+   "name": "Shoyu",
+   "aliases": [],
+   "wiki": "Soy sauce",
+   "popularity": 29300
+  },
+  {
+   "name": "Tamari",
+   "aliases": [],
+   "wiki": "Tamari",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Miso",
+   "aliases": [],
+   "wiki": "Miso",
+   "popularity": 44183
+  },
+  {
+   "name": "Sambal oelek",
+   "aliases": [
+    "sambal"
+   ],
+   "wiki": "Sambal",
+   "popularity": 20364
+  },
+  {
+   "name": "Chili crisp",
+   "aliases": [
+    "lao gan ma"
+   ],
+   "wiki": "Chili crisp",
+   "popularity": 7829
+  },
+  {
+   "name": "Chili garlic sauce",
+   "aliases": [],
+   "wiki": "Chili garlic sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "XO sauce",
+   "aliases": [],
+   "wiki": "XO sauce",
+   "popularity": 11768
+  },
+  {
+   "name": "Black bean sauce",
+   "aliases": [],
+   "wiki": "Douchi",
+   "popularity": 7421
+  },
+  {
+   "name": "Plum sauce",
+   "aliases": [],
+   "wiki": "Plum sauce",
+   "popularity": 2550
+  },
+  {
+   "name": "Duck sauce",
+   "aliases": [],
+   "wiki": "Duck sauce",
+   "popularity": 5539
+  },
+  {
+   "name": "Sweet and sour sauce",
+   "aliases": [
+    "sweet & sour"
+   ],
+   "wiki": "Sweet and sour",
+   "popularity": 6366
+  },
+  {
+   "name": "Orange sauce",
+   "aliases": [],
+   "wiki": "Duck sauce",
+   "popularity": 5539
+  },
+  {
+   "name": "General Tso sauce",
+   "aliases": [],
+   "wiki": "General Tso sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Peanut sauce",
+   "aliases": [
+    "satay sauce"
+   ],
+   "wiki": "Peanut sauce",
+   "popularity": 6366
+  },
+  {
+   "name": "Nuoc cham",
+   "aliases": [
+    "nước chấm"
+   ],
+   "wiki": "Fish sauce",
+   "popularity": 16847
+  },
+  {
+   "name": "Hot mustard",
+   "aliases": [],
+   "wiki": "Mustard (condiment)",
+   "popularity": 48242
+  },
+  {
+   "name": "Chinese mustard",
+   "aliases": [],
+   "wiki": "Brassica juncea",
+   "popularity": 12876
+  },
+  {
+   "name": "Ssamjang",
+   "aliases": [],
+   "wiki": "Ssamjang",
+   "popularity": 4477
+  },
+  {
+   "name": "Doenjang",
+   "aliases": [],
+   "wiki": "Doenjang",
+   "popularity": 6201
+  },
+  {
+   "name": "Bulgogi sauce",
+   "aliases": [],
+   "wiki": "Bulgogi sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Korean barbecue sauce",
+   "aliases": [],
+   "wiki": "Korean barbecue sauce",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kimchi",
+   "aliases": [],
+   "wiki": "Kimchi",
+   "popularity": 60270
+  },
+  {
+   "name": "Harissa",
+   "aliases": [],
+   "wiki": "Harissa",
+   "popularity": 25063
+  },
+  {
+   "name": "Zhug",
+   "aliases": [
+    "skhug"
+   ],
+   "wiki": "Zhug",
+   "popularity": 6387
+  },
+  {
+   "name": "Toum",
+   "aliases": [],
+   "wiki": "Toum",
+   "popularity": 7259
+  },
+  {
+   "name": "Tahini sauce",
+   "aliases": [],
+   "wiki": "Tahini",
+   "popularity": 36131
+  },
+  {
+   "name": "Baba ghanoush",
+   "aliases": [
+    "baba ganoush"
+   ],
+   "wiki": "Baba ghanoush",
+   "popularity": 35265
+  },
+  {
+   "name": "Raita",
+   "aliases": [],
+   "wiki": "Raita",
+   "popularity": 12681
+  },
+  {
+   "name": "Mint chutney",
+   "aliases": [],
+   "wiki": "Chutney",
+   "popularity": 26405
+  },
+  {
+   "name": "Mango chutney",
+   "aliases": [],
+   "wiki": "Green mango chutney",
+   "popularity": 3043
+  },
+  {
+   "name": "Tamarind chutney",
+   "aliases": [],
+   "wiki": "Sooth (chutney)",
+   "popularity": 560
+  },
+  {
+   "name": "Chutney",
+   "aliases": [],
+   "wiki": "Chutney",
+   "popularity": 26405
+  },
+  {
+   "name": "Piccalilli",
+   "aliases": [],
+   "wiki": "Piccalilli",
+   "popularity": 12472
+  },
+  {
+   "name": "Achar",
+   "aliases": [
+    "pickle"
+   ],
+   "wiki": "Achar",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Pico de gallo",
+   "aliases": [],
+   "wiki": "Pico de gallo",
+   "popularity": 37056
+  },
+  {
+   "name": "Salsa verde",
+   "aliases": [],
+   "wiki": "Salsa verde",
+   "popularity": 5376
+  },
+  {
+   "name": "Enchilada sauce",
+   "aliases": [],
+   "wiki": "Enchilada",
+   "popularity": 35585
+  },
+  {
+   "name": "Mole",
+   "aliases": [],
+   "wiki": "Mole",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Valentina",
+   "aliases": [
+    "valentina hot sauce"
+   ],
+   "wiki": "Valentina (hot sauce)",
+   "popularity": 5757
+  },
+  {
+   "name": "Cholula",
+   "aliases": [],
+   "wiki": "Cholula",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tapatío",
+   "aliases": [
+    "tapatio"
+   ],
+   "wiki": "Tapatío hot sauce",
+   "popularity": 6236
+  },
+  {
+   "name": "Frank's RedHot",
+   "aliases": [
+    "franks red hot"
+   ],
+   "wiki": "Frank's RedHot",
+   "popularity": 8904
+  },
+  {
+   "name": "Crystal hot sauce",
+   "aliases": [
+    "crystal"
+   ],
+   "wiki": "Crystal Hot Sauce",
+   "popularity": 2694
+  },
+  {
+   "name": "Texas Pete",
+   "aliases": [],
+   "wiki": "Texas Pete",
+   "popularity": 3585
+  },
+  {
+   "name": "Huy Fong",
+   "aliases": [],
+   "wiki": "Huy Fong Foods",
+   "popularity": 15020
+  },
+  {
+   "name": "Queso",
+   "aliases": [
+    "queso dip"
+   ],
+   "wiki": "Chile con queso",
+   "popularity": 7162
+  },
+  {
+   "name": "Nacho cheese",
+   "aliases": [],
+   "wiki": "Nachos",
+   "popularity": 27551
+  },
+  {
+   "name": "Cheese sauce",
+   "aliases": [],
+   "wiki": "Cheese sauce",
+   "popularity": 3498
+  },
+  {
+   "name": "Béchamel",
+   "aliases": [
+    "bechamel",
+    "white sauce"
+   ],
+   "wiki": "Béchamel sauce",
+   "popularity": 35629
+  },
+  {
+   "name": "Velouté",
+   "aliases": [
+    "veloute"
+   ],
+   "wiki": "Velouté sauce",
+   "popularity": 13667
+  },
+  {
+   "name": "Espagnole sauce",
+   "aliases": [
+    "espagnole"
+   ],
+   "wiki": "Espagnole sauce",
+   "popularity": 14432
+  },
+  {
+   "name": "Béarnaise",
+   "aliases": [
+    "bearnaise"
+   ],
+   "wiki": "Béarnaise sauce",
+   "popularity": 28701
+  },
+  {
+   "name": "Beurre blanc",
+   "aliases": [],
+   "wiki": "Beurre blanc",
+   "popularity": 8377
+  },
+  {
+   "name": "Demi-glace",
+   "aliases": [
+    "demi glace"
+   ],
+   "wiki": "Demi-glace",
+   "popularity": 18340
+  },
+  {
+   "name": "Au jus",
+   "aliases": [
+    "jus"
+   ],
+   "wiki": "Jus",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Bordelaise sauce",
+   "aliases": [],
+   "wiki": "Bordelaise sauce",
+   "popularity": 12452
+  },
+  {
+   "name": "Mornay sauce",
+   "aliases": [],
+   "wiki": "Mornay sauce",
+   "popularity": 15317
+  },
+  {
+   "name": "Vodka sauce",
+   "aliases": [],
+   "wiki": "Penne alla vodka",
+   "popularity": 14030
+  },
+  {
+   "name": "Bolognese",
+   "aliases": [],
+   "wiki": "Bolognese",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Puttanesca",
+   "aliases": [],
+   "wiki": "Spaghetti alla puttanesca",
+   "popularity": 21476
+  },
+  {
+   "name": "Arrabbiata",
+   "aliases": [],
+   "wiki": "Arrabbiata sauce",
+   "popularity": 17912
+  },
+  {
+   "name": "Tomato sauce",
+   "aliases": [
+    "red sauce"
+   ],
+   "wiki": "Tomato sauce",
+   "popularity": 12024
+  },
+  {
+   "name": "Pizza sauce",
+   "aliases": [],
+   "wiki": "Pizza",
+   "popularity": 91488
+  },
+  {
+   "name": "Romesco",
+   "aliases": [],
+   "wiki": "Romesco",
+   "popularity": 6548
+  },
+  {
+   "name": "Salsa roja",
+   "aliases": [],
+   "wiki": "Salsa (food)",
+   "popularity": 9454
+  },
+  {
+   "name": "Mint sauce",
+   "aliases": [],
+   "wiki": "Mint sauce",
+   "popularity": 2834
+  },
+  {
+   "name": "Mint jelly",
+   "aliases": [],
+   "wiki": "Mint sauce",
+   "popularity": 2834
+  },
+  {
+   "name": "Cranberry sauce",
+   "aliases": [],
+   "wiki": "Cranberry sauce",
+   "popularity": 10419
+  },
+  {
+   "name": "Applesauce",
+   "aliases": [
+    "apple sauce"
+   ],
+   "wiki": "Apple sauce",
+   "popularity": 6934
+  },
+  {
+   "name": "Bread sauce",
+   "aliases": [],
+   "wiki": "Bread sauce",
+   "popularity": 5134
+  },
+  {
+   "name": "Brown gravy",
+   "aliases": [
+    "gravy"
+   ],
+   "wiki": "Gravy",
+   "popularity": 23917
+  },
+  {
+   "name": "Sausage gravy",
+   "aliases": [],
+   "wiki": "Sausage gravy",
+   "popularity": 3367
+  },
+  {
+   "name": "Red-eye gravy",
+   "aliases": [],
+   "wiki": "Red-eye gravy",
+   "popularity": 4190
+  },
+  {
+   "name": "Chocolate syrup",
+   "aliases": [
+    "chocolate sauce"
+   ],
+   "wiki": "Chocolate syrup",
+   "popularity": 2153
+  },
+  {
+   "name": "Caramel sauce",
+   "aliases": [
+    "caramel"
+   ],
+   "wiki": "Caramel",
+   "popularity": 20278
+  },
+  {
+   "name": "Hot fudge",
+   "aliases": [
+    "fudge sauce"
+   ],
+   "wiki": "Fudge",
+   "popularity": 19545
+  },
+  {
+   "name": "Whipped cream",
+   "aliases": [],
+   "wiki": "Whipped cream",
+   "popularity": 15440
+  },
+  {
+   "name": "Honey",
+   "aliases": [],
+   "wiki": "Honey",
+   "popularity": 49512
+  },
+  {
+   "name": "Agave syrup",
+   "aliases": [
+    "agave"
+   ],
+   "wiki": "Agave syrup",
+   "popularity": 10096
+  },
+  {
+   "name": "Molasses",
+   "aliases": [],
+   "wiki": "Molasses",
+   "popularity": 67052
+  },
+  {
+   "name": "Jam",
+   "aliases": [],
+   "wiki": "Fruit preserves",
+   "popularity": 10351
+  },
+  {
+   "name": "Jelly",
+   "aliases": [],
+   "wiki": "Jelly",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Peanut butter",
+   "aliases": [],
+   "wiki": "Peanut butter",
+   "popularity": 32745
+  },
+  {
+   "name": "Nutella",
+   "aliases": [],
+   "wiki": "Nutella",
+   "popularity": 36565
+  },
+  {
+   "name": "Butter",
+   "aliases": [],
+   "wiki": "Butter",
+   "popularity": 33745
+  },
+  {
+   "name": "Ghee",
+   "aliases": [],
+   "wiki": "Ghee",
+   "popularity": 38258
+  },
+  {
+   "name": "Blue cheese dressing",
+   "aliases": [
+    "blue cheese"
+   ],
+   "wiki": "Blue cheese dressing",
+   "popularity": 3046
+  },
+  {
+   "name": "Caesar dressing",
+   "aliases": [
+    "caesar"
+   ],
+   "wiki": "Caesar salad",
+   "popularity": 57554
+  },
+  {
+   "name": "Italian dressing",
+   "aliases": [],
+   "wiki": "Italian dressing",
+   "popularity": 4238
+  },
+  {
+   "name": "French dressing",
+   "aliases": [],
+   "wiki": "French dressing",
+   "popularity": 5019
+  },
+  {
+   "name": "Russian dressing",
+   "aliases": [],
+   "wiki": "Russian dressing",
+   "popularity": 13274
+  },
+  {
+   "name": "Green goddess dressing",
+   "aliases": [
+    "green goddess"
+   ],
+   "wiki": "Green goddess dressing",
+   "popularity": 4517
+  },
+  {
+   "name": "Vinaigrette",
+   "aliases": [],
+   "wiki": "Vinaigrette",
+   "popularity": 7827
+  },
+  {
+   "name": "Sesame dressing",
+   "aliases": [],
+   "wiki": "Ginger dressing",
+   "popularity": 1110
+  },
+  {
+   "name": "Ginger dressing",
+   "aliases": [],
+   "wiki": "Ginger dressing",
+   "popularity": 1110
+  },
+  {
+   "name": "Honey mustard dressing",
+   "aliases": [],
+   "wiki": "Honey mustard dressing",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Poppy seed dressing",
+   "aliases": [],
+   "wiki": "Poppy seed dressing",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Salt",
+   "aliases": [],
+   "wiki": "Salt",
+   "popularity": 39741
+  },
+  {
+   "name": "Pepper",
+   "aliases": [
+    "black pepper"
+   ],
+   "wiki": "Black pepper",
+   "popularity": 57418
+  },
+  {
+   "name": "Everything bagel seasoning",
+   "aliases": [],
+   "wiki": "Everything bagel seasoning",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Old Bay",
+   "aliases": [],
+   "wiki": "Old Bay Seasoning",
+   "popularity": 20246
+  },
+  {
+   "name": "Tajín",
+   "aliases": [
+    "tajin"
+   ],
+   "wiki": "El Tajín",
+   "popularity": 4004
+  },
+  {
+   "name": "Li hing powder",
+   "aliases": [
+    "li hing"
+   ],
+   "wiki": "Li hing mui",
+   "popularity": 7237
+  },
+  {
+   "name": "Chili pepper water",
+   "aliases": [],
+   "wiki": "Chili pepper water",
+   "popularity": 643
+  },
+  {
+   "name": "Hawaiian chili pepper water",
+   "aliases": [],
+   "wiki": "Hawaiian chili pepper water",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Shoyu mayo",
+   "aliases": [],
+   "wiki": "Shoyu mayo",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pickled ginger",
+   "aliases": [
+    "gari"
+   ],
+   "wiki": "Gari (ginger)",
+   "popularity": 3460
+  },
+  {
+   "name": "Ketchup",
+   "aliases": [],
+   "wiki": "Ketchup",
+   "popularity": 43958
+  },
+  {
+   "name": "Mayo",
+   "aliases": [],
+   "wiki": "Mayo",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Marmite",
+   "aliases": [],
+   "wiki": "Marmite",
+   "popularity": 49402
+  },
+  {
+   "name": "Vegemite",
+   "aliases": [],
+   "wiki": "Vegemite",
+   "popularity": 69862
+  },
+  {
+   "name": "Pickles",
+   "aliases": [
+    "pickle"
+   ],
+   "wiki": "Pickled cucumber",
+   "popularity": 40687
+  },
+  {
+   "name": "Sauerkraut",
+   "aliases": [],
+   "wiki": "Sauerkraut",
+   "popularity": 45700
+  },
+  {
+   "name": "Onions",
+   "aliases": [],
+   "wiki": "Onion",
+   "popularity": 49477
+  },
+  {
+   "name": "Jalapeños",
+   "aliases": [],
+   "wiki": "Jalapeño",
+   "popularity": 33059
+  },
+  {
+   "name": "Ranch dressing",
+   "aliases": [],
+   "wiki": "Ranch dressing",
+   "popularity": 66988
   }
  ]
 }

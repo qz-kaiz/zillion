@@ -1,6 +1,6 @@
 {
  "id": "science-organ",
- "fetchedAt": "2026-12-06T10:11:30.174Z",
+ "fetchedAt": "2026-12-06T12:08:35.740Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -305,6 +305,290 @@
    ],
    "wiki": "Human tooth",
    "popularity": 18025
+  },
+  {
+   "name": "Lungs",
+   "aliases": [],
+   "wiki": "Lung",
+   "popularity": 29827
+  },
+  {
+   "name": "Kidneys",
+   "aliases": [],
+   "wiki": "Kidney",
+   "popularity": 43057
+  },
+  {
+   "name": "Intestines",
+   "aliases": [],
+   "wiki": "Gastrointestinal tract",
+   "popularity": 22424
+  },
+  {
+   "name": "Colon",
+   "aliases": [],
+   "wiki": "Large intestine",
+   "popularity": 21820
+  },
+  {
+   "name": "Duodenum",
+   "aliases": [],
+   "wiki": "Duodenum",
+   "popularity": 17741
+  },
+  {
+   "name": "Jejunum",
+   "aliases": [],
+   "wiki": "Jejunum",
+   "popularity": 7782
+  },
+  {
+   "name": "Ileum",
+   "aliases": [],
+   "wiki": "Ileum",
+   "popularity": 6552
+  },
+  {
+   "name": "Cecum",
+   "aliases": [],
+   "wiki": "Cecum",
+   "popularity": 13084
+  },
+  {
+   "name": "Urethra",
+   "aliases": [],
+   "wiki": "Urethra",
+   "popularity": 37577
+  },
+  {
+   "name": "Ureter",
+   "aliases": [],
+   "wiki": "Ureter",
+   "popularity": 6661
+  },
+  {
+   "name": "Gall bladder",
+   "aliases": [],
+   "wiki": "Gallbladder",
+   "popularity": 49640
+  },
+  {
+   "name": "Urinary bladder",
+   "aliases": [],
+   "wiki": "Bladder",
+   "popularity": 14663
+  },
+  {
+   "name": "Adrenal glands",
+   "aliases": [],
+   "wiki": "Adrenal gland",
+   "popularity": 17701
+  },
+  {
+   "name": "Thyroid gland",
+   "aliases": [],
+   "wiki": "Thyroid",
+   "popularity": 33888
+  },
+  {
+   "name": "Parathyroid gland",
+   "aliases": [],
+   "wiki": "Parathyroid gland",
+   "popularity": 13918
+  },
+  {
+   "name": "Pineal body",
+   "aliases": [],
+   "wiki": "Pineal gland",
+   "popularity": 29468
+  },
+  {
+   "name": "Hypophysis",
+   "aliases": [],
+   "wiki": "Pituitary gland",
+   "popularity": 34735
+  },
+  {
+   "name": "Lymph nodes",
+   "aliases": [
+    "lymph node"
+   ],
+   "wiki": "Lymph node",
+   "popularity": 25098
+  },
+  {
+   "name": "Aorta",
+   "aliases": [],
+   "wiki": "Aorta",
+   "popularity": 19184
+  },
+  {
+   "name": "Spinal cord",
+   "aliases": [],
+   "wiki": "Spinal cord",
+   "popularity": 23563
+  },
+  {
+   "name": "Cerebrum",
+   "aliases": [],
+   "wiki": "Cerebrum",
+   "popularity": 12221
+  },
+  {
+   "name": "Cerebellum",
+   "aliases": [],
+   "wiki": "Cerebellum",
+   "popularity": 21867
+  },
+  {
+   "name": "Epiglottis",
+   "aliases": [],
+   "wiki": "Epiglottis",
+   "popularity": 13533
+  },
+  {
+   "name": "Vocal cords",
+   "aliases": [],
+   "wiki": "Vocal cords",
+   "popularity": 11037
+  },
+  {
+   "name": "Voice box",
+   "aliases": [],
+   "wiki": "Larynx",
+   "popularity": 24230
+  },
+  {
+   "name": "Windpipe",
+   "aliases": [],
+   "wiki": "Trachea",
+   "popularity": 13438
+  },
+  {
+   "name": "Bronchi",
+   "aliases": [],
+   "wiki": "Bronchus",
+   "popularity": 5491
+  },
+  {
+   "name": "Salivary glands",
+   "aliases": [],
+   "wiki": "Salivary gland",
+   "popularity": 8004
+  },
+  {
+   "name": "Adenoids",
+   "aliases": [],
+   "wiki": "Adenoid",
+   "popularity": 10774
+  },
+  {
+   "name": "Breast",
+   "aliases": [],
+   "wiki": "Breast",
+   "popularity": 180962
+  },
+  {
+   "name": "Mammary gland",
+   "aliases": [],
+   "wiki": "Mammary gland",
+   "popularity": 16282
+  },
+  {
+   "name": "Fallopian tube",
+   "aliases": [],
+   "wiki": "Fallopian tube",
+   "popularity": 13275
+  },
+  {
+   "name": "Cervix",
+   "aliases": [],
+   "wiki": "Cervix",
+   "popularity": 32922
+  },
+  {
+   "name": "Vagina",
+   "aliases": [],
+   "wiki": "Vagina",
+   "popularity": 290100
+  },
+  {
+   "name": "Vulva",
+   "aliases": [],
+   "wiki": "Vulva",
+   "popularity": 318737
+  },
+  {
+   "name": "Clitoris",
+   "aliases": [],
+   "wiki": "Clitoris",
+   "popularity": 205408
+  },
+  {
+   "name": "Penis",
+   "aliases": [],
+   "wiki": "Penis",
+   "popularity": 135521
+  },
+  {
+   "name": "Scrotum",
+   "aliases": [],
+   "wiki": "Scrotum",
+   "popularity": 66350
+  },
+  {
+   "name": "Testes",
+   "aliases": [],
+   "wiki": "Testicle",
+   "popularity": 46963
+  },
+  {
+   "name": "Ovaries",
+   "aliases": [],
+   "wiki": "Ovary",
+   "popularity": 15058
+  },
+  {
+   "name": "Seminal vesicle",
+   "aliases": [],
+   "wiki": "Seminal vesicles",
+   "popularity": 8529
+  },
+  {
+   "name": "Vas deferens",
+   "aliases": [],
+   "wiki": "Vas deferens",
+   "popularity": 9785
+  },
+  {
+   "name": "Epididymis",
+   "aliases": [],
+   "wiki": "Epididymis",
+   "popularity": 13449
+  },
+  {
+   "name": "Womb",
+   "aliases": [],
+   "wiki": "Uterus",
+   "popularity": 36313
+  },
+  {
+   "name": "Gut",
+   "aliases": [],
+   "wiki": "Gastrointestinal tract",
+   "popularity": 22424
+  },
+  {
+   "name": "Tonsils",
+   "aliases": [],
+   "wiki": "Tonsil",
+   "popularity": 25199
+  },
+  {
+   "name": "Appendix vermiformis",
+   "aliases": [],
+   "wiki": "Appendix (anatomy)",
+   "popularity": 37832
   }
  ]
 }

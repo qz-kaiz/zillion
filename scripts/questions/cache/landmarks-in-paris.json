@@ -1,6 +1,6 @@
 {
  "id": "landmarks-in-paris",
- "fetchedAt": "2026-12-06T10:10:56.639Z",
+ "fetchedAt": "2026-12-06T12:05:57.831Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -218,6 +218,523 @@
    "aliases": [],
    "wiki": "Shakespeare and Company (bookstore)",
    "popularity": 5603
+  },
+  {
+   "name": "Louvre Pyramid",
+   "aliases": [],
+   "wiki": "Louvre Pyramid",
+   "popularity": 15207
+  },
+  {
+   "name": "Jardin des Plantes",
+   "aliases": [],
+   "wiki": "Jardin des Plantes",
+   "popularity": 2849
+  },
+  {
+   "name": "Musée Rodin",
+   "aliases": [],
+   "wiki": "Musée Rodin",
+   "popularity": 4196
+  },
+  {
+   "name": "Musée de l'Orangerie",
+   "aliases": [],
+   "wiki": "Musée de l'Orangerie",
+   "popularity": 6177
+  },
+  {
+   "name": "Petit Palais",
+   "aliases": [],
+   "wiki": "Petit Palais",
+   "popularity": 5089
+  },
+  {
+   "name": "Grand Palais",
+   "aliases": [],
+   "wiki": "Grand Palais",
+   "popularity": 10342
+  },
+  {
+   "name": "Palais Garnier",
+   "aliases": [],
+   "wiki": "Palais Garnier",
+   "popularity": 25490
+  },
+  {
+   "name": "Opéra Bastille",
+   "aliases": [],
+   "wiki": "Opéra Bastille",
+   "popularity": 3799
+  },
+  {
+   "name": "Place de la Bastille",
+   "aliases": [],
+   "wiki": "Place de la Bastille",
+   "popularity": 13585
+  },
+  {
+   "name": "Place des Vosges",
+   "aliases": [],
+   "wiki": "Place des Vosges",
+   "popularity": 6277
+  },
+  {
+   "name": "Place Vendôme",
+   "aliases": [],
+   "wiki": "Place Vendôme",
+   "popularity": 11744
+  },
+  {
+   "name": "Place du Tertre",
+   "aliases": [],
+   "wiki": "Place du Tertre",
+   "popularity": 1532
+  },
+  {
+   "name": "Marais",
+   "aliases": [
+    "le marais"
+   ],
+   "wiki": "The Marais",
+   "popularity": 7254
+  },
+  {
+   "name": "Saint-Germain-des-Prés",
+   "aliases": [],
+   "wiki": "Saint-Germain-des-Prés",
+   "popularity": 9202
+  },
+  {
+   "name": "Île de la Cité",
+   "aliases": [],
+   "wiki": "Île de la Cité",
+   "popularity": 11650
+  },
+  {
+   "name": "Île Saint-Louis",
+   "aliases": [],
+   "wiki": "Île Saint-Louis",
+   "popularity": 3377
+  },
+  {
+   "name": "Conciergerie",
+   "aliases": [],
+   "wiki": "Conciergerie",
+   "popularity": 10397
+  },
+  {
+   "name": "Hôtel de Ville",
+   "aliases": [],
+   "wiki": "Hôtel de Ville, Paris",
+   "popularity": 19957
+  },
+  {
+   "name": "Palais Royal",
+   "aliases": [],
+   "wiki": "Palais-Royal",
+   "popularity": 9428
+  },
+  {
+   "name": "Palais du Luxembourg",
+   "aliases": [
+    "luxembourg palace"
+   ],
+   "wiki": "Luxembourg Palace",
+   "popularity": 8852
+  },
+  {
+   "name": "Panthéon",
+   "aliases": [],
+   "wiki": "Panthéon",
+   "popularity": 38467
+  },
+  {
+   "name": "Sorbonne",
+   "aliases": [],
+   "wiki": "Sorbonne",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Arc de Triomphe du Carrousel",
+   "aliases": [],
+   "wiki": "Arc de Triomphe du Carrousel",
+   "popularity": 5422
+  },
+  {
+   "name": "Trocadéro",
+   "aliases": [],
+   "wiki": "Trocadero",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Palais de Chaillot",
+   "aliases": [],
+   "wiki": "Palais de Chaillot",
+   "popularity": 5724
+  },
+  {
+   "name": "Champ de Mars",
+   "aliases": [],
+   "wiki": "Champ de Mars",
+   "popularity": 7284
+  },
+  {
+   "name": "École Militaire",
+   "aliases": [],
+   "wiki": "École Militaire",
+   "popularity": 3454
+  },
+  {
+   "name": "Tomb of Napoleon",
+   "aliases": [
+    "napoleon's tomb"
+   ],
+   "wiki": "Les Invalides",
+   "popularity": 39221
+  },
+  {
+   "name": "Musée de l'Armée",
+   "aliases": [],
+   "wiki": "Army Museum (Paris)",
+   "popularity": 1713
+  },
+  {
+   "name": "Pont des Arts",
+   "aliases": [],
+   "wiki": "Pont des Arts",
+   "popularity": 4089
+  },
+  {
+   "name": "Pont de Bir-Hakeim",
+   "aliases": [],
+   "wiki": "Pont de Bir-Hakeim",
+   "popularity": 2435
+  },
+  {
+   "name": "Pont Mirabeau",
+   "aliases": [],
+   "wiki": "Pont Mirabeau",
+   "popularity": 536
+  },
+  {
+   "name": "Canal Saint-Martin",
+   "aliases": [],
+   "wiki": "Canal Saint-Martin",
+   "popularity": 3794
+  },
+  {
+   "name": "Bois de Boulogne",
+   "aliases": [],
+   "wiki": "Bois de Boulogne",
+   "popularity": 8850
+  },
+  {
+   "name": "Bois de Vincennes",
+   "aliases": [],
+   "wiki": "Bois de Vincennes",
+   "popularity": 2902
+  },
+  {
+   "name": "Château de Vincennes",
+   "aliases": [],
+   "wiki": "Château de Vincennes",
+   "popularity": 8670
+  },
+  {
+   "name": "Parc des Buttes-Chaumont",
+   "aliases": [],
+   "wiki": "Parc des Buttes Chaumont",
+   "popularity": 2807
+  },
+  {
+   "name": "Parc Monceau",
+   "aliases": [],
+   "wiki": "Parc Monceau",
+   "popularity": 2016
+  },
+  {
+   "name": "Parc de la Villette",
+   "aliases": [],
+   "wiki": "Parc de la Villette",
+   "popularity": 3189
+  },
+  {
+   "name": "Cité des Sciences et de l'Industrie",
+   "aliases": [],
+   "wiki": "Cité des Sciences et de l'Industrie",
+   "popularity": 1390
+  },
+  {
+   "name": "Philharmonie de Paris",
+   "aliases": [],
+   "wiki": "Philharmonie de Paris",
+   "popularity": 1996
+  },
+  {
+   "name": "Fondation Louis Vuitton",
+   "aliases": [],
+   "wiki": "Louis Vuitton Foundation",
+   "popularity": 5396
+  },
+  {
+   "name": "Musée Picasso",
+   "aliases": [],
+   "wiki": "Musée Picasso Paris",
+   "popularity": 1054
+  },
+  {
+   "name": "Musée Carnavalet",
+   "aliases": [],
+   "wiki": "Musée Carnavalet",
+   "popularity": 3701
+  },
+  {
+   "name": "Musée du quai Branly",
+   "aliases": [],
+   "wiki": "Musée du Quai Branly – Jacques Chirac",
+   "popularity": 2239
+  },
+  {
+   "name": "Musée Grévin",
+   "aliases": [],
+   "wiki": "Musée Grévin",
+   "popularity": 1399
+  },
+  {
+   "name": "Musée de Cluny",
+   "aliases": [
+    "cluny"
+   ],
+   "wiki": "Musée de Cluny",
+   "popularity": 4860
+  },
+  {
+   "name": "Saint-Sulpice",
+   "aliases": [],
+   "wiki": "Saint-Sulpice, Paris",
+   "popularity": 7211
+  },
+  {
+   "name": "La Madeleine",
+   "aliases": [],
+   "wiki": "La Madeleine, Paris",
+   "popularity": 8507
+  },
+  {
+   "name": "Saint-Eustache",
+   "aliases": [],
+   "wiki": "Saint-Eustache",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Basilica of Saint-Denis",
+   "aliases": [],
+   "wiki": "Basilica of Saint-Denis",
+   "popularity": 29109
+  },
+  {
+   "name": "Grande Mosquée de Paris",
+   "aliases": [],
+   "wiki": "Grand Mosque of Paris",
+   "popularity": 4525
+  },
+  {
+   "name": "Montparnasse Tower",
+   "aliases": [
+    "tour montparnasse"
+   ],
+   "wiki": "Tour Montparnasse",
+   "popularity": 12559
+  },
+  {
+   "name": "Montparnasse Cemetery",
+   "aliases": [],
+   "wiki": "Montparnasse Cemetery",
+   "popularity": 7795
+  },
+  {
+   "name": "Montmartre Cemetery",
+   "aliases": [],
+   "wiki": "Montmartre Cemetery",
+   "popularity": 4332
+  },
+  {
+   "name": "Wall of Love",
+   "aliases": [
+    "le mur des je t'aime"
+   ],
+   "wiki": "Wall of Love",
+   "popularity": 2034
+  },
+  {
+   "name": "Lapin Agile",
+   "aliases": [],
+   "wiki": "Lapin Agile",
+   "popularity": 1209
+  },
+  {
+   "name": "Café de Flore",
+   "aliases": [],
+   "wiki": "Café de Flore",
+   "popularity": 3824
+  },
+  {
+   "name": "Les Deux Magots",
+   "aliases": [],
+   "wiki": "Les Deux Magots",
+   "popularity": 5572
+  },
+  {
+   "name": "Ladurée",
+   "aliases": [],
+   "wiki": "Ladurée",
+   "popularity": 3286
+  },
+  {
+   "name": "Le Bon Marché",
+   "aliases": [],
+   "wiki": "Le Bon Marché",
+   "popularity": 6579
+  },
+  {
+   "name": "Printemps",
+   "aliases": [],
+   "wiki": "Printemps (department store)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Samaritaine",
+   "aliases": [],
+   "wiki": "La Samaritaine",
+   "popularity": 2547
+  },
+  {
+   "name": "Rue de Rivoli",
+   "aliases": [],
+   "wiki": "Rue de Rivoli",
+   "popularity": 3136
+  },
+  {
+   "name": "Avenue Montaigne",
+   "aliases": [],
+   "wiki": "Avenue Montaigne",
+   "popularity": 2659
+  },
+  {
+   "name": "Rue Saint-Honoré",
+   "aliases": [
+    "rue du faubourg saint-honoré"
+   ],
+   "wiki": "Rue du Faubourg Saint-Honoré",
+   "popularity": 2170
+  },
+  {
+   "name": "Élysée Palace",
+   "aliases": [],
+   "wiki": "Élysée Palace",
+   "popularity": 20062
+  },
+  {
+   "name": "Assemblée Nationale",
+   "aliases": [
+    "national assembly"
+   ],
+   "wiki": "Palais Bourbon",
+   "popularity": 7044
+  },
+  {
+   "name": "Bastille",
+   "aliases": [],
+   "wiki": "Bastille",
+   "popularity": 35159
+  },
+  {
+   "name": "Gare du Nord",
+   "aliases": [],
+   "wiki": "Gare du Nord",
+   "popularity": 11428
+  },
+  {
+   "name": "Gare de Lyon",
+   "aliases": [],
+   "wiki": "Gare de Lyon",
+   "popularity": 6848
+  },
+  {
+   "name": "Gare Saint-Lazare",
+   "aliases": [],
+   "wiki": "Gare Saint-Lazare",
+   "popularity": 4573
+  },
+  {
+   "name": "Orly Airport",
+   "aliases": [],
+   "wiki": "Paris Orly Airport",
+   "popularity": 3377
+  },
+  {
+   "name": "Charles de Gaulle Airport",
+   "aliases": [],
+   "wiki": "Paris Charles de Gaulle Airport",
+   "popularity": 29647
+  },
+  {
+   "name": "Stade de France",
+   "aliases": [],
+   "wiki": "Stade de France",
+   "popularity": 46969
+  },
+  {
+   "name": "Parc des Princes",
+   "aliases": [],
+   "wiki": "Parc des Princes",
+   "popularity": 31183
+  },
+  {
+   "name": "Roland Garros",
+   "aliases": [
+    "stade roland garros"
+   ],
+   "wiki": "Stade Roland Garros",
+   "popularity": 5024
+  },
+  {
+   "name": "Statue of Liberty (Paris)",
+   "aliases": [
+    "replica statue of liberty"
+   ],
+   "wiki": "Statue of Liberty",
+   "popularity": 247702
+  },
+  {
+   "name": "Pigalle",
+   "aliases": [],
+   "wiki": "Pigalle",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Belleville",
+   "aliases": [],
+   "wiki": "Belleville, Paris",
+   "popularity": 3539
+  },
+  {
+   "name": "Arc de Triomphe de l'Étoile",
+   "aliases": [],
+   "wiki": "Arc de Triomphe",
+   "popularity": 81779
+  },
+  {
+   "name": "Place Charles de Gaulle",
+   "aliases": [],
+   "wiki": "Place Charles de Gaulle",
+   "popularity": 4518
   }
  ]
 }

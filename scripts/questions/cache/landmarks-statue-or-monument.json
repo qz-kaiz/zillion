@@ -1,6 +1,6 @@
 {
  "id": "landmarks-statue-or-monument",
- "fetchedAt": "2026-12-06T10:11:03.934Z",
+ "fetchedAt": "2026-12-06T12:06:51.733Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -312,6 +312,758 @@
    "aliases": [],
    "wiki": "Space Needle",
    "popularity": 33885
+  },
+  {
+   "name": "Statue of Liberty (Paris)",
+   "aliases": [],
+   "wiki": "Statue of Liberty (Paris)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Lady Liberty",
+   "aliases": [],
+   "wiki": "Statue of Liberty",
+   "popularity": 247702
+  },
+  {
+   "name": "Christ the King",
+   "aliases": [],
+   "wiki": "Cristo Rei",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Christ of the Ozarks",
+   "aliases": [],
+   "wiki": "Christ of the Ozarks",
+   "popularity": 3458
+  },
+  {
+   "name": "Christ of Vũng Tàu",
+   "aliases": [],
+   "wiki": "Christ of Vũng Tàu",
+   "popularity": 1428
+  },
+  {
+   "name": "Big Buddha",
+   "aliases": [],
+   "wiki": "The Big Buddha (Hong Kong)",
+   "popularity": 10237
+  },
+  {
+   "name": "Tian Tan Buddha",
+   "aliases": [],
+   "wiki": "The Big Buddha (Hong Kong)",
+   "popularity": 10237
+  },
+  {
+   "name": "Ushiku Daibutsu",
+   "aliases": [],
+   "wiki": "Ushiku Daibutsu",
+   "popularity": 8862
+  },
+  {
+   "name": "Nara Daibutsu",
+   "aliases": [
+    "great buddha of nara"
+   ],
+   "wiki": "Tōdai-ji",
+   "popularity": 19184
+  },
+  {
+   "name": "Reclining Buddha",
+   "aliases": [],
+   "wiki": "Wat Pho",
+   "popularity": 14718
+  },
+  {
+   "name": "Gal Vihara",
+   "aliases": [],
+   "wiki": "Gal Vihara",
+   "popularity": 1814
+  },
+  {
+   "name": "Bamiyan Buddhas",
+   "aliases": [],
+   "wiki": "Buddhas of Bamiyan",
+   "popularity": 45808
+  },
+  {
+   "name": "Laykyun Sekkya",
+   "aliases": [],
+   "wiki": "Laykyun Sekkya",
+   "popularity": 4109
+  },
+  {
+   "name": "Murugan statue",
+   "aliases": [
+    "batu caves"
+   ],
+   "wiki": "Batu Caves",
+   "popularity": 19892
+  },
+  {
+   "name": "Garuda Wisnu Kencana Statue",
+   "aliases": [],
+   "wiki": "Garuda Wisnu Kencana Statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mother Armenia",
+   "aliases": [],
+   "wiki": "Mother Armenia",
+   "popularity": 2941
+  },
+  {
+   "name": "Motherland Monument",
+   "aliases": [],
+   "wiki": "Motherland Monument (Kyiv)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Worker and Kolkhoz Woman",
+   "aliases": [],
+   "wiki": "Worker and Kolkhoz Woman",
+   "popularity": 5095
+  },
+  {
+   "name": "Bronze Horseman",
+   "aliases": [],
+   "wiki": "Bronze Horseman",
+   "popularity": 8220
+  },
+  {
+   "name": "Peter the Great Statue",
+   "aliases": [],
+   "wiki": "Peter the Great Statue",
+   "popularity": 2105
+  },
+  {
+   "name": "Monument to the Conquerors of Space",
+   "aliases": [],
+   "wiki": "Monument to the Conquerors of Space",
+   "popularity": 3504
+  },
+  {
+   "name": "African Renaissance Monument",
+   "aliases": [],
+   "wiki": "African Renaissance Monument",
+   "popularity": 11449
+  },
+  {
+   "name": "Ataturk Monument",
+   "aliases": [],
+   "wiki": "Atatürk Monument",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Column of Trajan",
+   "aliases": [
+    "trajan's column"
+   ],
+   "wiki": "Trajan's Column",
+   "popularity": 19622
+  },
+  {
+   "name": "Pietà",
+   "aliases": [],
+   "wiki": "Pietà",
+   "popularity": 14369
+  },
+  {
+   "name": "Moses",
+   "aliases": [],
+   "wiki": "Moses (Michelangelo)",
+   "popularity": 18715
+  },
+  {
+   "name": "Perseus with the Head of Medusa",
+   "aliases": [],
+   "wiki": "Perseus with the Head of Medusa",
+   "popularity": 11938
+  },
+  {
+   "name": "Rape of the Sabine Women",
+   "aliases": [],
+   "wiki": "The Rape of the Sabine Women (Giambologna)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Discobolus",
+   "aliases": [],
+   "wiki": "Discobolus",
+   "popularity": 11278
+  },
+  {
+   "name": "Winged Victory of Samothrace",
+   "aliases": [],
+   "wiki": "Winged Victory of Samothrace",
+   "popularity": 44260
+  },
+  {
+   "name": "Laocoön and His Sons",
+   "aliases": [],
+   "wiki": "Laocoön and His Sons",
+   "popularity": 25132
+  },
+  {
+   "name": "Venus of Willendorf",
+   "aliases": [],
+   "wiki": "Venus of Willendorf",
+   "popularity": 44810
+  },
+  {
+   "name": "Bust of Nefertiti",
+   "aliases": [],
+   "wiki": "Nefertiti Bust",
+   "popularity": 17197
+  },
+  {
+   "name": "Augustus of Prima Porta",
+   "aliases": [],
+   "wiki": "Augustus of Prima Porta",
+   "popularity": 21653
+  },
+  {
+   "name": "Capitoline Wolf",
+   "aliases": [],
+   "wiki": "Capitoline Wolf",
+   "popularity": 15163
+  },
+  {
+   "name": "Mannekin Pis",
+   "aliases": [],
+   "wiki": "Manneken Pis",
+   "popularity": 32219
+  },
+  {
+   "name": "Jeanneke Pis",
+   "aliases": [],
+   "wiki": "Jeanneke Pis",
+   "popularity": 5151
+  },
+  {
+   "name": "Mermaid of Warsaw",
+   "aliases": [],
+   "wiki": "Mermaid of Warsaw",
+   "popularity": 3286
+  },
+  {
+   "name": "Bremen Town Musicians",
+   "aliases": [],
+   "wiki": "Town Musicians of Bremen",
+   "popularity": 18112
+  },
+  {
+   "name": "Roland statue",
+   "aliases": [
+    "bremen roland"
+   ],
+   "wiki": "Bremen Roland",
+   "popularity": 1387
+  },
+  {
+   "name": "Hermann Monument",
+   "aliases": [],
+   "wiki": "Hermann Heights Monument",
+   "popularity": 851
+  },
+  {
+   "name": "Bavaria statue",
+   "aliases": [],
+   "wiki": "Bavaria statue",
+   "popularity": 1590
+  },
+  {
+   "name": "Victory Column",
+   "aliases": [],
+   "wiki": "Berlin Victory Column",
+   "popularity": 9327
+  },
+  {
+   "name": "Monument to the Battle of the Nations",
+   "aliases": [],
+   "wiki": "Monument to the Battle of the Nations",
+   "popularity": 7882
+  },
+  {
+   "name": "Niederwald Monument",
+   "aliases": [],
+   "wiki": "Niederwald monument",
+   "popularity": 1749
+  },
+  {
+   "name": "Wellington Arch",
+   "aliases": [],
+   "wiki": "Wellington Arch",
+   "popularity": 4583
+  },
+  {
+   "name": "Marble Arch",
+   "aliases": [],
+   "wiki": "Marble Arch",
+   "popularity": 11129
+  },
+  {
+   "name": "Albert Memorial",
+   "aliases": [],
+   "wiki": "Albert Memorial",
+   "popularity": 6877
+  },
+  {
+   "name": "Cenotaph",
+   "aliases": [],
+   "wiki": "The Cenotaph",
+   "popularity": 19772
+  },
+  {
+   "name": "Peter Pan statue",
+   "aliases": [],
+   "wiki": "Peter Pan statue",
+   "popularity": 3113
+  },
+  {
+   "name": "Paddington Bear statue",
+   "aliases": [],
+   "wiki": "Statue of Paddington Bear",
+   "popularity": 1788
+  },
+  {
+   "name": "Sherlock Holmes statue",
+   "aliases": [],
+   "wiki": "Sherlock Holmes statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Eros",
+   "aliases": [],
+   "wiki": "Shaftesbury Memorial Fountain",
+   "popularity": 4385
+  },
+  {
+   "name": "Kelpies",
+   "aliases": [],
+   "wiki": "The Kelpies",
+   "popularity": 20965
+  },
+  {
+   "name": "Wallace Monument",
+   "aliases": [
+    "national wallace monument"
+   ],
+   "wiki": "Wallace Monument",
+   "popularity": 8146
+  },
+  {
+   "name": "Greyfriars Bobby",
+   "aliases": [],
+   "wiki": "Greyfriars Bobby",
+   "popularity": 29731
+  },
+  {
+   "name": "Spire of Dublin",
+   "aliases": [],
+   "wiki": "Spire of Dublin",
+   "popularity": 11923
+  },
+  {
+   "name": "Molly Malone statue",
+   "aliases": [
+    "molly malone"
+   ],
+   "wiki": "Molly Malone",
+   "popularity": 20481
+  },
+  {
+   "name": "Statue of Columbus",
+   "aliases": [
+    "columbus monument"
+   ],
+   "wiki": "Columbus Monument, Barcelona",
+   "popularity": 3742
+  },
+  {
+   "name": "Monument to the Discoveries",
+   "aliases": [
+    "padrão dos descobrimentos"
+   ],
+   "wiki": "Monument of the Discoveries",
+   "popularity": 9860
+  },
+  {
+   "name": "Christ of the Abyss",
+   "aliases": [],
+   "wiki": "Christ of the Abyss",
+   "popularity": 3854
+  },
+  {
+   "name": "Little Prince statue",
+   "aliases": [],
+   "wiki": "Little Prince statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Atlas statue",
+   "aliases": [],
+   "wiki": "Atlas (statue)",
+   "popularity": 4342
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [],
+   "wiki": "Prometheus (Manship)",
+   "popularity": 4777
+  },
+  {
+   "name": "Abraham Lincoln statue",
+   "aliases": [],
+   "wiki": "Lincoln Memorial",
+   "popularity": 28940
+  },
+  {
+   "name": "Korean War Veterans Memorial",
+   "aliases": [],
+   "wiki": "Korean War Veterans Memorial",
+   "popularity": 3599
+  },
+  {
+   "name": "World War II Memorial",
+   "aliases": [
+    "national world war ii memorial"
+   ],
+   "wiki": "World War II Memorial",
+   "popularity": 6451
+  },
+  {
+   "name": "Franklin Delano Roosevelt Memorial",
+   "aliases": [],
+   "wiki": "Franklin Delano Roosevelt Memorial",
+   "popularity": 4252
+  },
+  {
+   "name": "Marine Corps War Memorial",
+   "aliases": [],
+   "wiki": "Marine Corps War Memorial",
+   "popularity": 15305
+  },
+  {
+   "name": "Tomb of the Unknown Soldier",
+   "aliases": [],
+   "wiki": "Tomb of the Unknown Soldier (Arlington National Cemetery)",
+   "popularity": 329819
+  },
+  {
+   "name": "Bunker Hill Monument",
+   "aliases": [],
+   "wiki": "Bunker Hill Monument",
+   "popularity": 7646
+  },
+  {
+   "name": "Minute Man statue",
+   "aliases": [
+    "the minute man"
+   ],
+   "wiki": "The Minute Man",
+   "popularity": 2947
+  },
+  {
+   "name": "Statue of Freedom",
+   "aliases": [],
+   "wiki": "Statue of Freedom",
+   "popularity": 11207
+  },
+  {
+   "name": "Pioneer Monument",
+   "aliases": [],
+   "wiki": "Pioneer Monument",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Golden Driller",
+   "aliases": [],
+   "wiki": "Golden Driller",
+   "popularity": 2978
+  },
+  {
+   "name": "Paul Bunyan and Babe the Blue Ox",
+   "aliases": [
+    "paul bunyan"
+   ],
+   "wiki": "Paul Bunyan",
+   "popularity": 61629
+  },
+  {
+   "name": "Hand of the Desert",
+   "aliases": [
+    "mano del desierto"
+   ],
+   "wiki": "Mano del Desierto",
+   "popularity": 2045
+  },
+  {
+   "name": "Oklahoma City National Memorial",
+   "aliases": [],
+   "wiki": "Oklahoma City National Memorial",
+   "popularity": 6054
+  },
+  {
+   "name": "Flight 93 National Memorial",
+   "aliases": [],
+   "wiki": "Flight 93 National Memorial",
+   "popularity": 9727
+  },
+  {
+   "name": "Pentagon Memorial",
+   "aliases": [],
+   "wiki": "Pentagon Memorial",
+   "popularity": 4027
+  },
+  {
+   "name": "Children's Peace Statue",
+   "aliases": [],
+   "wiki": "Children's Peace Statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Gandhi statue",
+   "aliases": [],
+   "wiki": "Gandhi statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "India Gate",
+   "aliases": [],
+   "wiki": "India Gate",
+   "popularity": 26071
+  },
+  {
+   "name": "Victoria Memorial",
+   "aliases": [],
+   "wiki": "Victoria Memorial, Kolkata",
+   "popularity": 13875
+  },
+  {
+   "name": "Statue of Equality",
+   "aliases": [],
+   "wiki": "Statue of Equality",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Shivaji statue",
+   "aliases": [],
+   "wiki": "Shivaji statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Thiruvalluvar Statue",
+   "aliases": [],
+   "wiki": "Thiruvalluvar Statue",
+   "popularity": 8599
+  },
+  {
+   "name": "Merlion",
+   "aliases": [],
+   "wiki": "Merlion",
+   "popularity": 12775
+  },
+  {
+   "name": "Rizal Monument",
+   "aliases": [],
+   "wiki": "Rizal Monument",
+   "popularity": 3406
+  },
+  {
+   "name": "People Power Monument",
+   "aliases": [],
+   "wiki": "People Power Monument",
+   "popularity": 794
+  },
+  {
+   "name": "Lapu-Lapu shrine",
+   "aliases": [],
+   "wiki": "Lapulapu",
+   "popularity": 20801
+  },
+  {
+   "name": "Democracy Monument",
+   "aliases": [],
+   "wiki": "Democracy Monument",
+   "popularity": 1701
+  },
+  {
+   "name": "Mao Zedong statue",
+   "aliases": [],
+   "wiki": "Mao Zedong statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Monument to the People's Heroes",
+   "aliases": [],
+   "wiki": "Monument to the People's Heroes",
+   "popularity": 3528
+  },
+  {
+   "name": "Emperor Qin's Terracotta Warriors",
+   "aliases": [],
+   "wiki": "Terracotta Army",
+   "popularity": 143102
+  },
+  {
+   "name": "Statue of Admiral Yi Sun-sin",
+   "aliases": [],
+   "wiki": "Statue of Admiral Yi Sun-sin",
+   "popularity": 1019
+  },
+  {
+   "name": "King Sejong statue",
+   "aliases": [],
+   "wiki": "King Sejong statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Hachiko",
+   "aliases": [],
+   "wiki": "Hachikō",
+   "popularity": 85325
+  },
+  {
+   "name": "Shrine of Remembrance",
+   "aliases": [],
+   "wiki": "Shrine of Remembrance",
+   "popularity": 4501
+  },
+  {
+   "name": "ANZAC Memorial",
+   "aliases": [],
+   "wiki": "Anzac Memorial",
+   "popularity": 1163
+  },
+  {
+   "name": "Captain Cook statue",
+   "aliases": [],
+   "wiki": "Captain Cook statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kamehameha I statue",
+   "aliases": [],
+   "wiki": "Statues of Kamehameha I",
+   "popularity": 1137
+  },
+  {
+   "name": "Father Damien statue",
+   "aliases": [],
+   "wiki": "Father Damien statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Queen Liliuokalani statue",
+   "aliases": [],
+   "wiki": "Queen Liliuokalani statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Liberty Memorial",
+   "aliases": [],
+   "wiki": "National World War I Museum and Memorial",
+   "popularity": 3696
+  },
+  {
+   "name": "Obelisk",
+   "aliases": [
+    "cleopatra's needle"
+   ],
+   "wiki": "Cleopatra's Needles",
+   "popularity": 7683
+  },
+  {
+   "name": "Luxor Obelisk",
+   "aliases": [],
+   "wiki": "Luxor Obelisks",
+   "popularity": 8914
+  },
+  {
+   "name": "Washington Monument",
+   "aliases": [],
+   "wiki": "Washington Monument",
+   "popularity": 55588
+  },
+  {
+   "name": "Easter Island heads",
+   "aliases": [
+    "easter island"
+   ],
+   "wiki": "Moai",
+   "popularity": 80549
+  },
+  {
+   "name": "Cloud Gate (The Bean)",
+   "aliases": [
+    "the bean"
+   ],
+   "wiki": "Cloud Gate",
+   "popularity": 85590
+  },
+  {
+   "name": "Rocky",
+   "aliases": [],
+   "wiki": "Rocky",
+   "popularity": 526247
+  },
+  {
+   "name": "Fearless Girl statue",
+   "aliases": [],
+   "wiki": "Fearless Girl statue",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Wall Street Bull",
+   "aliases": [],
+   "wiki": "Charging Bull",
+   "popularity": 20686
+  },
+  {
+   "name": "Statue of David",
+   "aliases": [],
+   "wiki": "David (disambiguation)",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Michelangelo's David",
+   "aliases": [],
+   "wiki": "David (Michelangelo)",
+   "popularity": 119883
+  },
+  {
+   "name": "The Kiss",
+   "aliases": [],
+   "wiki": "The Kiss (Rodin sculpture)",
+   "popularity": 12052
+  },
+  {
+   "name": "Gates of Hell",
+   "aliases": [],
+   "wiki": "The Gates of Hell",
+   "popularity": 19732
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "world-australian-animal",
- "fetchedAt": "2026-12-06T10:10:19.894Z",
+ "fetchedAt": "2026-12-06T12:04:35.594Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -277,6 +277,1215 @@
    ],
    "wiki": "Rainbow lorikeet",
    "popularity": 18930
+  },
+  {
+   "name": "Red kangaroo",
+   "aliases": [],
+   "wiki": "Red kangaroo",
+   "popularity": 22421
+  },
+  {
+   "name": "Eastern grey kangaroo",
+   "aliases": [
+    "grey kangaroo"
+   ],
+   "wiki": "Eastern grey kangaroo",
+   "popularity": 12227
+  },
+  {
+   "name": "Wallaroo",
+   "aliases": [],
+   "wiki": "Wallaroo",
+   "popularity": 10768
+  },
+  {
+   "name": "Pademelon",
+   "aliases": [],
+   "wiki": "Pademelon",
+   "popularity": 12602
+  },
+  {
+   "name": "Potoroo",
+   "aliases": [],
+   "wiki": "Potoroo",
+   "popularity": 4849
+  },
+  {
+   "name": "Bettong",
+   "aliases": [],
+   "wiki": "Bettong",
+   "popularity": 3263
+  },
+  {
+   "name": "Quokka",
+   "aliases": [],
+   "wiki": "Quokka",
+   "popularity": 94676
+  },
+  {
+   "name": "Rock-wallaby",
+   "aliases": [],
+   "wiki": "Rock-wallaby",
+   "popularity": 1955
+  },
+  {
+   "name": "Kowari",
+   "aliases": [],
+   "wiki": "Kowari",
+   "popularity": 1387
+  },
+  {
+   "name": "Antechinus",
+   "aliases": [],
+   "wiki": "Antechinus",
+   "popularity": 8469
+  },
+  {
+   "name": "Dunnart",
+   "aliases": [],
+   "wiki": "Dunnart",
+   "popularity": 1946
+  },
+  {
+   "name": "Marsupial mole",
+   "aliases": [],
+   "wiki": "Marsupial mole",
+   "popularity": 5304
+  },
+  {
+   "name": "Ringtail possum",
+   "aliases": [],
+   "wiki": "Pseudocheiridae",
+   "popularity": 1338
+  },
+  {
+   "name": "Brushtail possum",
+   "aliases": [
+    "common brushtail possum"
+   ],
+   "wiki": "Common brushtail possum",
+   "popularity": 17851
+  },
+  {
+   "name": "Honey possum",
+   "aliases": [],
+   "wiki": "Honey possum",
+   "popularity": 4196
+  },
+  {
+   "name": "Pygmy possum",
+   "aliases": [],
+   "wiki": "Pygmy possum",
+   "popularity": 2508
+  },
+  {
+   "name": "Greater glider",
+   "aliases": [],
+   "wiki": "Greater glider",
+   "popularity": 4733
+  },
+  {
+   "name": "Feathertail glider",
+   "aliases": [],
+   "wiki": "Feathertail glider",
+   "popularity": 2395
+  },
+  {
+   "name": "Cuscus",
+   "aliases": [],
+   "wiki": "Cuscus",
+   "popularity": 4763
+  },
+  {
+   "name": "Spotted-tail quoll",
+   "aliases": [],
+   "wiki": "Tiger quoll",
+   "popularity": 6938
+  },
+  {
+   "name": "Bilby",
+   "aliases": [],
+   "wiki": "Macrotis",
+   "popularity": 6419
+  },
+  {
+   "name": "Hairy-nosed wombat",
+   "aliases": [],
+   "wiki": "Lasiorhinus",
+   "popularity": 927
+  },
+  {
+   "name": "Rabbit-eared bandicoot",
+   "aliases": [],
+   "wiki": "Rabbit-eared bandicoot",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Short-beaked echidna",
+   "aliases": [],
+   "wiki": "Short-beaked echidna",
+   "popularity": 15748
+  },
+  {
+   "name": "Dugong",
+   "aliases": [],
+   "wiki": "Dugong",
+   "popularity": 81921
+  },
+  {
+   "name": "Australian sea lion",
+   "aliases": [],
+   "wiki": "Australian sea lion",
+   "popularity": 4322
+  },
+  {
+   "name": "Australian fur seal",
+   "aliases": [],
+   "wiki": "Australian fur seal",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Humpback whale",
+   "aliases": [],
+   "wiki": "Humpback whale",
+   "popularity": 79675
+  },
+  {
+   "name": "Southern right whale",
+   "aliases": [],
+   "wiki": "Southern right whale",
+   "popularity": 14977
+  },
+  {
+   "name": "Bottlenose dolphin",
+   "aliases": [],
+   "wiki": "Bottlenose dolphin",
+   "popularity": 23459
+  },
+  {
+   "name": "Irrawaddy dolphin",
+   "aliases": [],
+   "wiki": "Irrawaddy dolphin",
+   "popularity": 9725
+  },
+  {
+   "name": "Australian snubfin dolphin",
+   "aliases": [],
+   "wiki": "Australian snubfin dolphin",
+   "popularity": 1483
+  },
+  {
+   "name": "Flatback turtle",
+   "aliases": [],
+   "wiki": "Flatback sea turtle",
+   "popularity": 3779
+  },
+  {
+   "name": "Green sea turtle",
+   "aliases": [],
+   "wiki": "Green sea turtle",
+   "popularity": 30335
+  },
+  {
+   "name": "Loggerhead sea turtle",
+   "aliases": [],
+   "wiki": "Loggerhead sea turtle",
+   "popularity": 17174
+  },
+  {
+   "name": "Leatherback sea turtle",
+   "aliases": [],
+   "wiki": "Leatherback sea turtle",
+   "popularity": 26232
+  },
+  {
+   "name": "Freshwater crocodile",
+   "aliases": [],
+   "wiki": "Freshwater crocodile",
+   "popularity": 9602
+  },
+  {
+   "name": "Estuarine crocodile",
+   "aliases": [],
+   "wiki": "Saltwater crocodile",
+   "popularity": 104922
+  },
+  {
+   "name": "Perentie",
+   "aliases": [],
+   "wiki": "Perentie",
+   "popularity": 9919
+  },
+  {
+   "name": "Lace monitor",
+   "aliases": [],
+   "wiki": "Lace monitor",
+   "popularity": 9656
+  },
+  {
+   "name": "Sand goanna",
+   "aliases": [],
+   "wiki": "Sand goanna",
+   "popularity": 3443
+  },
+  {
+   "name": "Blue-tongued skink",
+   "aliases": [],
+   "wiki": "Blue-tongued skink",
+   "popularity": 20050
+  },
+  {
+   "name": "Shingleback lizard",
+   "aliases": [],
+   "wiki": "Tiliqua rugosa",
+   "popularity": 10334
+  },
+  {
+   "name": "Thorny dragon",
+   "aliases": [],
+   "wiki": "Thorny devil",
+   "popularity": 14058
+  },
+  {
+   "name": "Eastern water dragon",
+   "aliases": [],
+   "wiki": "Australian water dragon",
+   "popularity": 9308
+  },
+  {
+   "name": "Jacky dragon",
+   "aliases": [],
+   "wiki": "Jacky dragon",
+   "popularity": 1657
+  },
+  {
+   "name": "Gecko",
+   "aliases": [],
+   "wiki": "Gecko",
+   "popularity": 37611
+  },
+  {
+   "name": "Knob-tailed gecko",
+   "aliases": [],
+   "wiki": "Knob-tailed gecko",
+   "popularity": 1063
+  },
+  {
+   "name": "Leaf-tailed gecko",
+   "aliases": [],
+   "wiki": "Leaf-tailed gecko",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Inland taipan",
+   "aliases": [],
+   "wiki": "Inland taipan",
+   "popularity": 55302
+  },
+  {
+   "name": "Coastal taipan",
+   "aliases": [],
+   "wiki": "Coastal taipan",
+   "popularity": 15443
+  },
+  {
+   "name": "Eastern brown snake",
+   "aliases": [
+    "brown snake"
+   ],
+   "wiki": "Eastern brown snake",
+   "popularity": 42848
+  },
+  {
+   "name": "Tiger snake",
+   "aliases": [],
+   "wiki": "Tiger snake",
+   "popularity": 24588
+  },
+  {
+   "name": "Death adder",
+   "aliases": [],
+   "wiki": "Death adder",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Red-bellied black snake",
+   "aliases": [],
+   "wiki": "Red-bellied black snake",
+   "popularity": 19664
+  },
+  {
+   "name": "Mulga snake",
+   "aliases": [
+    "king brown"
+   ],
+   "wiki": "King brown snake",
+   "popularity": 11987
+  },
+  {
+   "name": "Copperhead",
+   "aliases": [],
+   "wiki": "Austrelaps",
+   "popularity": 1290
+  },
+  {
+   "name": "Carpet python",
+   "aliases": [],
+   "wiki": "Morelia spilota",
+   "popularity": 9690
+  },
+  {
+   "name": "Diamond python",
+   "aliases": [],
+   "wiki": "Morelia spilota spilota",
+   "popularity": 1210
+  },
+  {
+   "name": "Olive python",
+   "aliases": [],
+   "wiki": "Olive python",
+   "popularity": 2202
+  },
+  {
+   "name": "Children's python",
+   "aliases": [],
+   "wiki": "Children's python",
+   "popularity": 3254
+  },
+  {
+   "name": "Woma python",
+   "aliases": [],
+   "wiki": "Woma python",
+   "popularity": 2748
+  },
+  {
+   "name": "Black-headed python",
+   "aliases": [],
+   "wiki": "Black-headed python",
+   "popularity": 3667
+  },
+  {
+   "name": "Amethystine python",
+   "aliases": [
+    "scrub python"
+   ],
+   "wiki": "Amethystine python",
+   "popularity": 3151
+  },
+  {
+   "name": "Sea snake",
+   "aliases": [],
+   "wiki": "Sea snake",
+   "popularity": 14872
+  },
+  {
+   "name": "Green tree frog",
+   "aliases": [
+    "white's tree frog"
+   ],
+   "wiki": "Australian green tree frog",
+   "popularity": 7844
+  },
+  {
+   "name": "Corroboree frog",
+   "aliases": [],
+   "wiki": "Corroboree frog",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Gastric-brooding frog",
+   "aliases": [],
+   "wiki": "Gastric-brooding frog",
+   "popularity": 2932
+  },
+  {
+   "name": "Turtle frog",
+   "aliases": [],
+   "wiki": "Myobatrachus",
+   "popularity": 1917
+  },
+  {
+   "name": "Desert rain frog",
+   "aliases": [],
+   "wiki": "Desert rain frog",
+   "popularity": 7010
+  },
+  {
+   "name": "Platypus frog",
+   "aliases": [],
+   "wiki": "Gastric-brooding frog",
+   "popularity": 2932
+  },
+  {
+   "name": "Lungfish",
+   "aliases": [
+    "australian lungfish"
+   ],
+   "wiki": "Australian lungfish",
+   "popularity": 5793
+  },
+  {
+   "name": "Barramundi",
+   "aliases": [],
+   "wiki": "Barramundi",
+   "popularity": 38842
+  },
+  {
+   "name": "Murray cod",
+   "aliases": [],
+   "wiki": "Murray cod",
+   "popularity": 6170
+  },
+  {
+   "name": "Saratoga",
+   "aliases": [],
+   "wiki": "Scleropages",
+   "popularity": 1169
+  },
+  {
+   "name": "Leafy seadragon",
+   "aliases": [],
+   "wiki": "Leafy seadragon",
+   "popularity": 13704
+  },
+  {
+   "name": "Weedy seadragon",
+   "aliases": [],
+   "wiki": "Common seadragon",
+   "popularity": 5859
+  },
+  {
+   "name": "Clownfish",
+   "aliases": [],
+   "wiki": "Clownfish",
+   "popularity": 35269
+  },
+  {
+   "name": "Stonefish",
+   "aliases": [],
+   "wiki": "Synanceia",
+   "popularity": 14937
+  },
+  {
+   "name": "Lionfish",
+   "aliases": [],
+   "wiki": "Lionfish",
+   "popularity": 62518
+  },
+  {
+   "name": "Wobbegong",
+   "aliases": [],
+   "wiki": "Wobbegong",
+   "popularity": 12212
+  },
+  {
+   "name": "Port Jackson shark",
+   "aliases": [],
+   "wiki": "Port Jackson shark",
+   "popularity": 5724
+  },
+  {
+   "name": "Grey nurse shark",
+   "aliases": [],
+   "wiki": "Sand tiger shark",
+   "popularity": 15365
+  },
+  {
+   "name": "Tiger shark",
+   "aliases": [],
+   "wiki": "Tiger shark",
+   "popularity": 45704
+  },
+  {
+   "name": "Bull shark",
+   "aliases": [],
+   "wiki": "Bull shark",
+   "popularity": 49129
+  },
+  {
+   "name": "Whale shark",
+   "aliases": [],
+   "wiki": "Whale shark",
+   "popularity": 94691
+  },
+  {
+   "name": "Manta ray",
+   "aliases": [],
+   "wiki": "Manta ray",
+   "popularity": 39627
+  },
+  {
+   "name": "Stingray",
+   "aliases": [],
+   "wiki": "Stingray",
+   "popularity": 40136
+  },
+  {
+   "name": "Irukandji jellyfish",
+   "aliases": [],
+   "wiki": "Irukandji jellyfish",
+   "popularity": 23439
+  },
+  {
+   "name": "Crown-of-thorns starfish",
+   "aliases": [],
+   "wiki": "Crown-of-thorns starfish",
+   "popularity": 18466
+  },
+  {
+   "name": "Giant clam",
+   "aliases": [],
+   "wiki": "Giant clam",
+   "popularity": 14903
+  },
+  {
+   "name": "Cone snail",
+   "aliases": [],
+   "wiki": "Cone snail",
+   "popularity": 42541
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "wiki": "Nautilus",
+   "popularity": 52196
+  },
+  {
+   "name": "Giant cuttlefish",
+   "aliases": [],
+   "wiki": "Giant cuttlefish",
+   "popularity": 3153
+  },
+  {
+   "name": "Sydney funnel-web spider",
+   "aliases": [],
+   "wiki": "Sydney funnel-web spider",
+   "popularity": 23105
+  },
+  {
+   "name": "Mouse spider",
+   "aliases": [],
+   "wiki": "Missulena",
+   "popularity": 4322
+  },
+  {
+   "name": "Golden orb-weaver",
+   "aliases": [],
+   "wiki": "Nephilinae",
+   "popularity": 726
+  },
+  {
+   "name": "Peacock spider",
+   "aliases": [],
+   "wiki": "Maratus",
+   "popularity": 3821
+  },
+  {
+   "name": "Trapdoor spider",
+   "aliases": [],
+   "wiki": "Trapdoor spider",
+   "popularity": 6211
+  },
+  {
+   "name": "White-tailed spider",
+   "aliases": [],
+   "wiki": "White-tailed spider",
+   "popularity": 15108
+  },
+  {
+   "name": "Wolf spider",
+   "aliases": [],
+   "wiki": "Wolf spider",
+   "popularity": 66695
+  },
+  {
+   "name": "Bull ant",
+   "aliases": [],
+   "wiki": "Myrmecia (ant)",
+   "popularity": 5576
+  },
+  {
+   "name": "Jack jumper ant",
+   "aliases": [],
+   "wiki": "Jack jumper ant",
+   "popularity": 7391
+  },
+  {
+   "name": "Green ant",
+   "aliases": [],
+   "wiki": "Weaver ant",
+   "popularity": 8234
+  },
+  {
+   "name": "Honeypot ant",
+   "aliases": [],
+   "wiki": "Honeypot ant",
+   "popularity": 12384
+  },
+  {
+   "name": "Christmas beetle",
+   "aliases": [],
+   "wiki": "Christmas beetle",
+   "popularity": 8460
+  },
+  {
+   "name": "Huntsman",
+   "aliases": [],
+   "wiki": "Huntsman",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Giant burrowing cockroach",
+   "aliases": [],
+   "wiki": "Giant burrowing cockroach",
+   "popularity": 3277
+  },
+  {
+   "name": "Lord Howe Island stick insect",
+   "aliases": [],
+   "wiki": "Dryococelus",
+   "popularity": 7351
+  },
+  {
+   "name": "Witchetty grub",
+   "aliases": [],
+   "wiki": "Witchetty grub",
+   "popularity": 8129
+  },
+  {
+   "name": "Bogong moth",
+   "aliases": [],
+   "wiki": "Bogong moth",
+   "popularity": 49052
+  },
+  {
+   "name": "Cicada",
+   "aliases": [],
+   "wiki": "Cicada",
+   "popularity": 55575
+  },
+  {
+   "name": "Ulysses butterfly",
+   "aliases": [],
+   "wiki": "Papilio ulysses",
+   "popularity": 2838
+  },
+  {
+   "name": "Cairns birdwing",
+   "aliases": [],
+   "wiki": "Ornithoptera euphorion",
+   "popularity": 750
+  },
+  {
+   "name": "Emu-wren",
+   "aliases": [],
+   "wiki": "Emu-wren",
+   "popularity": 454
+  },
+  {
+   "name": "Superb fairywren",
+   "aliases": [],
+   "wiki": "Superb fairywren",
+   "popularity": 10226
+  },
+  {
+   "name": "Splendid fairywren",
+   "aliases": [],
+   "wiki": "Splendid fairywren",
+   "popularity": 4348
+  },
+  {
+   "name": "Laughing kookaburra",
+   "aliases": [],
+   "wiki": "Laughing kookaburra",
+   "popularity": 14667
+  },
+  {
+   "name": "Blue-winged kookaburra",
+   "aliases": [],
+   "wiki": "Blue-winged kookaburra",
+   "popularity": 4780
+  },
+  {
+   "name": "Sulphur-crested cockatoo",
+   "aliases": [],
+   "wiki": "Sulphur-crested cockatoo",
+   "popularity": 14355
+  },
+  {
+   "name": "Pink cockatoo",
+   "aliases": [
+    "major mitchell"
+   ],
+   "wiki": "Pink cockatoo",
+   "popularity": 7829
+  },
+  {
+   "name": "Gang-gang cockatoo",
+   "aliases": [],
+   "wiki": "Gang-gang cockatoo",
+   "popularity": 5565
+  },
+  {
+   "name": "Red-tailed black cockatoo",
+   "aliases": [],
+   "wiki": "Red-tailed black cockatoo",
+   "popularity": 8561
+  },
+  {
+   "name": "Palm cockatoo",
+   "aliases": [],
+   "wiki": "Palm cockatoo",
+   "popularity": 6699
+  },
+  {
+   "name": "Corella",
+   "aliases": [],
+   "wiki": "Corella",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Cockatiel",
+   "aliases": [],
+   "wiki": "Cockatiel",
+   "popularity": 32617
+  },
+  {
+   "name": "Rosella",
+   "aliases": [],
+   "wiki": "Rosella",
+   "popularity": 5447
+  },
+  {
+   "name": "Crimson rosella",
+   "aliases": [],
+   "wiki": "Crimson rosella",
+   "popularity": 5761
+  },
+  {
+   "name": "Eastern rosella",
+   "aliases": [],
+   "wiki": "Eastern rosella",
+   "popularity": 6251
+  },
+  {
+   "name": "King parrot",
+   "aliases": [
+    "australian king parrot"
+   ],
+   "wiki": "Australian king parrot",
+   "popularity": 9471
+  },
+  {
+   "name": "Eclectus parrot",
+   "aliases": [],
+   "wiki": "Eclectus",
+   "popularity": 8386
+  },
+  {
+   "name": "Night parrot",
+   "aliases": [],
+   "wiki": "Night parrot",
+   "popularity": 3114
+  },
+  {
+   "name": "Ground parrot",
+   "aliases": [],
+   "wiki": "Ground parrot",
+   "popularity": 1092
+  },
+  {
+   "name": "Gouldian finch",
+   "aliases": [],
+   "wiki": "Gouldian finch",
+   "popularity": 7356
+  },
+  {
+   "name": "Zebra finch",
+   "aliases": [],
+   "wiki": "Zebra finch",
+   "popularity": 7817
+  },
+  {
+   "name": "Magpie",
+   "aliases": [
+    "australian magpie"
+   ],
+   "wiki": "Australian magpie",
+   "popularity": 26804
+  },
+  {
+   "name": "Magpie-lark",
+   "aliases": [],
+   "wiki": "Magpie-lark",
+   "popularity": 7380
+  },
+  {
+   "name": "Butcherbird",
+   "aliases": [],
+   "wiki": "Butcherbird",
+   "popularity": 21174
+  },
+  {
+   "name": "Currawong",
+   "aliases": [],
+   "wiki": "Currawong",
+   "popularity": 10725
+  },
+  {
+   "name": "Willie wagtail",
+   "aliases": [],
+   "wiki": "Willie wagtail",
+   "popularity": 8882
+  },
+  {
+   "name": "Noisy miner",
+   "aliases": [],
+   "wiki": "Noisy miner",
+   "popularity": 11514
+  },
+  {
+   "name": "Bell miner",
+   "aliases": [],
+   "wiki": "Bell miner",
+   "popularity": 1394
+  },
+  {
+   "name": "Wattlebird",
+   "aliases": [],
+   "wiki": "Anthochaera",
+   "popularity": 2005
+  },
+  {
+   "name": "Honeyeater",
+   "aliases": [],
+   "wiki": "Honeyeater",
+   "popularity": 4696
+  },
+  {
+   "name": "Satin bowerbird",
+   "aliases": [],
+   "wiki": "Satin bowerbird",
+   "popularity": 5399
+  },
+  {
+   "name": "Great bowerbird",
+   "aliases": [],
+   "wiki": "Great bowerbird",
+   "popularity": 949
+  },
+  {
+   "name": "Riflebird",
+   "aliases": [],
+   "wiki": "Ptiloris",
+   "popularity": 713
+  },
+  {
+   "name": "Superb lyrebird",
+   "aliases": [],
+   "wiki": "Superb lyrebird",
+   "popularity": 5187
+  },
+  {
+   "name": "Brolga",
+   "aliases": [],
+   "wiki": "Brolga",
+   "popularity": 5222
+  },
+  {
+   "name": "Jabiru",
+   "aliases": [],
+   "wiki": "Jabiru",
+   "popularity": 5887
+  },
+  {
+   "name": "Australian pelican",
+   "aliases": [],
+   "wiki": "Australian pelican",
+   "popularity": 6320
+  },
+  {
+   "name": "Little penguin",
+   "aliases": [
+    "fairy penguin"
+   ],
+   "wiki": "Little penguin",
+   "popularity": 25128
+  },
+  {
+   "name": "Malleefowl",
+   "aliases": [],
+   "wiki": "Malleefowl",
+   "popularity": 5209
+  },
+  {
+   "name": "Brush turkey",
+   "aliases": [
+    "australian brushturkey"
+   ],
+   "wiki": "Australian brushturkey",
+   "popularity": 15089
+  },
+  {
+   "name": "Bush stone-curlew",
+   "aliases": [],
+   "wiki": "Bush stone-curlew",
+   "popularity": 8011
+  },
+  {
+   "name": "Tawny frogmouth",
+   "aliases": [],
+   "wiki": "Tawny frogmouth",
+   "popularity": 24347
+  },
+  {
+   "name": "Powerful owl",
+   "aliases": [],
+   "wiki": "Powerful owl",
+   "popularity": 6226
+  },
+  {
+   "name": "Wedge-tailed eagle",
+   "aliases": [],
+   "wiki": "Wedge-tailed eagle",
+   "popularity": 27273
+  },
+  {
+   "name": "White-bellied sea eagle",
+   "aliases": [],
+   "wiki": "White-bellied sea eagle",
+   "popularity": 7673
+  },
+  {
+   "name": "Black kite",
+   "aliases": [],
+   "wiki": "Black kite",
+   "popularity": 18005
+  },
+  {
+   "name": "Whistling kite",
+   "aliases": [],
+   "wiki": "Whistling kite",
+   "popularity": 2595
+  },
+  {
+   "name": "Nankeen kestrel",
+   "aliases": [],
+   "wiki": "Nankeen kestrel",
+   "popularity": 2618
+  },
+  {
+   "name": "Ibis",
+   "aliases": [
+    "australian white ibis",
+    "bin chicken"
+   ],
+   "wiki": "Australian white ibis",
+   "popularity": 15369
+  },
+  {
+   "name": "Spoonbill",
+   "aliases": [],
+   "wiki": "Spoonbill",
+   "popularity": 10404
+  },
+  {
+   "name": "Swamphen",
+   "aliases": [],
+   "wiki": "Swamphen",
+   "popularity": 4214
+  },
+  {
+   "name": "Cape Barren goose",
+   "aliases": [],
+   "wiki": "Cape Barren goose",
+   "popularity": 4862
+  },
+  {
+   "name": "Pink-eared duck",
+   "aliases": [],
+   "wiki": "Pink-eared duck",
+   "popularity": 1078
+  },
+  {
+   "name": "Musk duck",
+   "aliases": [],
+   "wiki": "Musk duck",
+   "popularity": 4945
+  },
+  {
+   "name": "Plains-wanderer",
+   "aliases": [],
+   "wiki": "Plains-wanderer",
+   "popularity": 1147
+  },
+  {
+   "name": "Southern cassowary",
+   "aliases": [],
+   "wiki": "Southern cassowary",
+   "popularity": 28735
+  },
+  {
+   "name": "Dwarf cassowary",
+   "aliases": [],
+   "wiki": "Dwarf cassowary",
+   "popularity": 6204
+  },
+  {
+   "name": "Spectacled flying fox",
+   "aliases": [],
+   "wiki": "Spectacled flying fox",
+   "popularity": 2139
+  },
+  {
+   "name": "Ghost bat",
+   "aliases": [],
+   "wiki": "Ghost bat",
+   "popularity": 4742
+  },
+  {
+   "name": "Bent-wing bat",
+   "aliases": [],
+   "wiki": "Miniopterus",
+   "popularity": 405
+  },
+  {
+   "name": "Water rat",
+   "aliases": [
+    "rakali"
+   ],
+   "wiki": "Rakali",
+   "popularity": 10400
+  },
+  {
+   "name": "Hopping mouse",
+   "aliases": [],
+   "wiki": "Hopping mouse",
+   "popularity": 2702
+  },
+  {
+   "name": "Stick-nest rat",
+   "aliases": [],
+   "wiki": "Leporillus",
+   "popularity": 136
+  },
+  {
+   "name": "Bramble Cay melomys",
+   "aliases": [],
+   "wiki": "Bramble Cay melomys",
+   "popularity": 4991
+  },
+  {
+   "name": "Red fox",
+   "aliases": [],
+   "wiki": "Red fox",
+   "popularity": 82343
+  },
+  {
+   "name": "Feral cat",
+   "aliases": [],
+   "wiki": "Feral cat",
+   "popularity": 26464
+  },
+  {
+   "name": "Rabbit",
+   "aliases": [],
+   "wiki": "Rabbit",
+   "popularity": 111935
+  },
+  {
+   "name": "Camel",
+   "aliases": [],
+   "wiki": "Camel",
+   "popularity": 73352
+  },
+  {
+   "name": "Brumby",
+   "aliases": [],
+   "wiki": "Brumby",
+   "popularity": 9117
+  },
+  {
+   "name": "Water buffalo",
+   "aliases": [],
+   "wiki": "Water buffalo",
+   "popularity": 52908
+  },
+  {
+   "name": "Banteng",
+   "aliases": [],
+   "wiki": "Banteng",
+   "popularity": 13354
+  },
+  {
+   "name": "Dromedary",
+   "aliases": [],
+   "wiki": "Dromedary",
+   "popularity": 39355
+  },
+  {
+   "name": "Fruit bat",
+   "aliases": [],
+   "wiki": "Pteropodidae",
+   "popularity": 1223
+  },
+  {
+   "name": "Koala bear",
+   "aliases": [],
+   "wiki": "Koala",
+   "popularity": 83800
+  },
+  {
+   "name": "Joey",
+   "aliases": [],
+   "wiki": "Joey",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Roo",
+   "aliases": [],
+   "wiki": "Roo",
+   "popularity": 8223
+  },
+  {
+   "name": "Taz",
+   "aliases": [
+    "tassie devil"
+   ],
+   "wiki": "Tasmanian devil",
+   "popularity": 92434
+  },
+  {
+   "name": "Tasmanian tiger",
+   "aliases": [],
+   "wiki": "Thylacine",
+   "popularity": 109129
+  },
+  {
+   "name": "Marsupial lion",
+   "aliases": [],
+   "wiki": "Thylacoleo",
+   "popularity": 17867
+  },
+  {
+   "name": "Diprotodon",
+   "aliases": [],
+   "wiki": "Diprotodon",
+   "popularity": 15787
+  },
+  {
+   "name": "Megalania",
+   "aliases": [],
+   "wiki": "Megalania",
+   "popularity": 17772
   }
  ]
 }

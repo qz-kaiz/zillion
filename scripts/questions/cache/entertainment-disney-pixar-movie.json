@@ -1,6 +1,6 @@
 {
  "id": "entertainment-disney-pixar-movie",
- "fetchedAt": "2026-12-06T10:09:57.268Z",
+ "fetchedAt": "2026-12-06T12:03:16.277Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -489,6 +489,390 @@
    "aliases": [],
    "wiki": "Elemental (2023 film)",
    "popularity": 69401
+  },
+  {
+   "name": "Elio",
+   "aliases": [],
+   "wiki": "Elio (film)",
+   "popularity": 75227
+  },
+  {
+   "name": "Hoppers",
+   "aliases": [],
+   "wiki": "Hoppers (film)",
+   "popularity": 145979
+  },
+  {
+   "name": "The Three Caballeros",
+   "aliases": [],
+   "wiki": "The Three Caballeros",
+   "popularity": 25005
+  },
+  {
+   "name": "Saludos Amigos",
+   "aliases": [],
+   "wiki": "Saludos Amigos",
+   "popularity": 17093
+  },
+  {
+   "name": "Make Mine Music",
+   "aliases": [],
+   "wiki": "Make Mine Music",
+   "popularity": 13276
+  },
+  {
+   "name": "Fun and Fancy Free",
+   "aliases": [],
+   "wiki": "Fun and Fancy Free",
+   "popularity": 15103
+  },
+  {
+   "name": "Melody Time",
+   "aliases": [],
+   "wiki": "Melody Time",
+   "popularity": 11680
+  },
+  {
+   "name": "The Adventures of Ichabod and Mr. Toad",
+   "aliases": [],
+   "wiki": "The Adventures of Ichabod and Mr. Toad",
+   "popularity": 50105
+  },
+  {
+   "name": "The Sword in the Stone",
+   "aliases": [],
+   "wiki": "The Sword in the Stone (1963 film)",
+   "popularity": 35107
+  },
+  {
+   "name": "The Many Adventures of Winnie the Pooh",
+   "aliases": [],
+   "wiki": "The Many Adventures of Winnie the Pooh",
+   "popularity": 27065
+  },
+  {
+   "name": "The Rescuers",
+   "aliases": [],
+   "wiki": "The Rescuers",
+   "popularity": 43235
+  },
+  {
+   "name": "The Fox and the Hound",
+   "aliases": [],
+   "wiki": "The Fox and the Hound",
+   "popularity": 70141
+  },
+  {
+   "name": "The Black Cauldron",
+   "aliases": [],
+   "wiki": "The Black Cauldron (film)",
+   "popularity": 48340
+  },
+  {
+   "name": "The Great Mouse Detective",
+   "aliases": [],
+   "wiki": "The Great Mouse Detective",
+   "popularity": 39259
+  },
+  {
+   "name": "Oliver & Company",
+   "aliases": [],
+   "wiki": "Oliver & Company",
+   "popularity": 48877
+  },
+  {
+   "name": "The Rescuers Down Under",
+   "aliases": [],
+   "wiki": "The Rescuers Down Under",
+   "popularity": 44117
+  },
+  {
+   "name": "Fantasia 2000",
+   "aliases": [],
+   "wiki": "Fantasia 2000",
+   "popularity": 31191
+  },
+  {
+   "name": "Dinosaur",
+   "aliases": [],
+   "wiki": "Dinosaur (2000 film)",
+   "popularity": 46186
+  },
+  {
+   "name": "Home on the Range",
+   "aliases": [],
+   "wiki": "Home on the Range (2004 film)",
+   "popularity": 29270
+  },
+  {
+   "name": "Wish",
+   "aliases": [],
+   "wiki": "Wish (film)",
+   "popularity": 73650
+  },
+  {
+   "name": "Elemental",
+   "aliases": [],
+   "wiki": "Elemental (2023 film)",
+   "popularity": 69401
+  },
+  {
+   "name": "Soul",
+   "aliases": [],
+   "wiki": "Soul (2020 film)",
+   "popularity": 72441
+  },
+  {
+   "name": "Up",
+   "aliases": [],
+   "wiki": "Up (2009 film)",
+   "popularity": 98072
+  },
+  {
+   "name": "Bolt",
+   "aliases": [],
+   "wiki": "Bolt (2008 film)",
+   "popularity": 40836
+  },
+  {
+   "name": "Brave",
+   "aliases": [],
+   "wiki": "Brave (2012 film)",
+   "popularity": 74492
+  },
+  {
+   "name": "Onward",
+   "aliases": [],
+   "wiki": "Onward (film)",
+   "popularity": 53975
+  },
+  {
+   "name": "Luca",
+   "aliases": [],
+   "wiki": "Luca (2021 film)",
+   "popularity": 63916
+  },
+  {
+   "name": "Lightyear",
+   "aliases": [],
+   "wiki": "Lightyear (film)",
+   "popularity": 49832
+  },
+  {
+   "name": "Coco",
+   "aliases": [],
+   "wiki": "Coco (2017 film)",
+   "popularity": 198435
+  },
+  {
+   "name": "Cars",
+   "aliases": [],
+   "wiki": "Cars (film)",
+   "popularity": 143246
+  },
+  {
+   "name": "Tangled",
+   "aliases": [],
+   "wiki": "Tangled",
+   "popularity": 89493
+  },
+  {
+   "name": "Frozen",
+   "aliases": [],
+   "wiki": "Frozen (2013 film)",
+   "popularity": 130443
+  },
+  {
+   "name": "Moana",
+   "aliases": [],
+   "wiki": "Moana (2016 film)",
+   "popularity": 142862
+  },
+  {
+   "name": "Mulan",
+   "aliases": [],
+   "wiki": "Mulan (1998 film)",
+   "popularity": 91189
+  },
+  {
+   "name": "Hercules",
+   "aliases": [],
+   "wiki": "Hercules (1997 film)",
+   "popularity": 84930
+  },
+  {
+   "name": "Tarzan",
+   "aliases": [],
+   "wiki": "Tarzan (1999 film)",
+   "popularity": 80306
+  },
+  {
+   "name": "Aladdin",
+   "aliases": [],
+   "wiki": "Aladdin (1992 Disney film)",
+   "popularity": 101594
+  },
+  {
+   "name": "Pocahontas",
+   "aliases": [],
+   "wiki": "Pocahontas (1995 film)",
+   "popularity": 68207
+  },
+  {
+   "name": "Cinderella",
+   "aliases": [],
+   "wiki": "Cinderella (1950 film)",
+   "popularity": 47871
+  },
+  {
+   "name": "Dumbo",
+   "aliases": [],
+   "wiki": "Dumbo",
+   "popularity": 44177
+  },
+  {
+   "name": "Bambi",
+   "aliases": [],
+   "wiki": "Bambi",
+   "popularity": 72171
+  },
+  {
+   "name": "Pinocchio",
+   "aliases": [],
+   "wiki": "Pinocchio (1940 film)",
+   "popularity": 57532
+  },
+  {
+   "name": "Peter Pan",
+   "aliases": [],
+   "wiki": "Peter Pan (1953 film)",
+   "popularity": 45647
+  },
+  {
+   "name": "Alice in Wonderland",
+   "aliases": [],
+   "wiki": "Alice in Wonderland (1951 film)",
+   "popularity": 41084
+  },
+  {
+   "name": "The Jungle Book",
+   "aliases": [],
+   "wiki": "The Jungle Book (1967 film)",
+   "popularity": 75619
+  },
+  {
+   "name": "Robin Hood",
+   "aliases": [],
+   "wiki": "Robin Hood (1973 film)",
+   "popularity": 46847
+  },
+  {
+   "name": "The Little Mermaid",
+   "aliases": [],
+   "wiki": "The Little Mermaid (1989 film)",
+   "popularity": 91764
+  },
+  {
+   "name": "Beauty and the Beast",
+   "aliases": [],
+   "wiki": "Beauty and the Beast (1991 film)",
+   "popularity": 112033
+  },
+  {
+   "name": "The Lion King",
+   "aliases": [],
+   "wiki": "The Lion King",
+   "popularity": 161072
+  },
+  {
+   "name": "A Goofy Movie",
+   "aliases": [],
+   "wiki": "A Goofy Movie",
+   "popularity": 50486
+  },
+  {
+   "name": "Teacher's Pet",
+   "aliases": [],
+   "wiki": "Teacher's Pet (2004 film)",
+   "popularity": 7480
+  },
+  {
+   "name": "The Lion King II: Simba's Pride",
+   "aliases": [],
+   "wiki": "The Lion King II: Simba's Pride",
+   "popularity": 31610
+  },
+  {
+   "name": "Aladdin and the King of Thieves",
+   "aliases": [],
+   "wiki": "Aladdin and the King of Thieves",
+   "popularity": 19478
+  },
+  {
+   "name": "The Return of Jafar",
+   "aliases": [],
+   "wiki": "The Return of Jafar",
+   "popularity": 19570
+  },
+  {
+   "name": "Cinderella II: Dreams Come True",
+   "aliases": [],
+   "wiki": "Cinderella II: Dreams Come True",
+   "popularity": 10357
+  },
+  {
+   "name": "Mulan II",
+   "aliases": [],
+   "wiki": "Mulan II",
+   "popularity": 18704
+  },
+  {
+   "name": "Tinker Bell",
+   "aliases": [],
+   "wiki": "Tinker Bell (film)",
+   "popularity": 15115
+  },
+  {
+   "name": "Planes",
+   "aliases": [],
+   "wiki": "Planes (film)",
+   "popularity": 37631
+  },
+  {
+   "name": "Planes: Fire & Rescue",
+   "aliases": [],
+   "wiki": "Planes: Fire & Rescue",
+   "popularity": 21001
+  },
+  {
+   "name": "Frankenweenie",
+   "aliases": [],
+   "wiki": "Frankenweenie (2012 film)",
+   "popularity": 73265
+  },
+  {
+   "name": "Piglet's Big Movie",
+   "aliases": [],
+   "wiki": "Piglet's Big Movie",
+   "popularity": 9209
+  },
+  {
+   "name": "The Tigger Movie",
+   "aliases": [],
+   "wiki": "The Tigger Movie",
+   "popularity": 15500
+  },
+  {
+   "name": "Pooh's Heffalump Movie",
+   "aliases": [],
+   "wiki": "Pooh's Heffalump Movie",
+   "popularity": 10571
+  },
+  {
+   "name": "Ralph Breaks the Internet",
+   "aliases": [],
+   "wiki": "Ralph Breaks the Internet",
+   "popularity": 52139
   },
   {
    "name": "Elio",

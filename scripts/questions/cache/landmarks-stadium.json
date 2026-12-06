@@ -1,6 +1,6 @@
 {
  "id": "landmarks-stadium",
- "fetchedAt": "2026-12-06T10:11:11.092Z",
+ "fetchedAt": "2026-12-06T12:07:45.757Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -362,6 +362,1448 @@
    "aliases": [],
    "wiki": "Wimbledon Championships",
    "popularity": 36323
+  },
+  {
+   "name": "Lincoln Financial Field",
+   "aliases": [],
+   "wiki": "Lincoln Financial Field",
+   "popularity": 21047
+  },
+  {
+   "name": "M&T Bank Stadium",
+   "aliases": [],
+   "wiki": "M&T Bank Stadium",
+   "popularity": 14557
+  },
+  {
+   "name": "Acrisure Stadium",
+   "aliases": [],
+   "wiki": "Acrisure Stadium",
+   "popularity": 25395
+  },
+  {
+   "name": "Heinz Field",
+   "aliases": [],
+   "wiki": "Acrisure Stadium",
+   "popularity": 25395
+  },
+  {
+   "name": "Huntington Bank Field",
+   "aliases": [
+    "firstenergy stadium"
+   ],
+   "wiki": "Huntington Bank Field",
+   "popularity": 16980
+  },
+  {
+   "name": "Paycor Stadium",
+   "aliases": [],
+   "wiki": "Paycor Stadium",
+   "popularity": 14207
+  },
+  {
+   "name": "Lucas Oil Stadium",
+   "aliases": [],
+   "wiki": "Lucas Oil Stadium",
+   "popularity": 24264
+  },
+  {
+   "name": "Nissan Stadium",
+   "aliases": [],
+   "wiki": "Nissan Stadium",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "NRG Stadium",
+   "aliases": [],
+   "wiki": "Reliant Stadium",
+   "popularity": 24321
+  },
+  {
+   "name": "EverBank Stadium",
+   "aliases": [],
+   "wiki": "EverBank Stadium",
+   "popularity": 25884
+  },
+  {
+   "name": "Raymond James Stadium",
+   "aliases": [],
+   "wiki": "Raymond James Stadium",
+   "popularity": 25263
+  },
+  {
+   "name": "Bank of America Stadium",
+   "aliases": [],
+   "wiki": "Bank of America Stadium",
+   "popularity": 22130
+  },
+  {
+   "name": "Ford Field",
+   "aliases": [],
+   "wiki": "Ford Field",
+   "popularity": 25531
+  },
+  {
+   "name": "Soldier Field",
+   "aliases": [],
+   "wiki": "Soldier Field",
+   "popularity": 60436
+  },
+  {
+   "name": "U.S. Bank Stadium",
+   "aliases": [],
+   "wiki": "U.S. Bank Stadium",
+   "popularity": 31077
+  },
+  {
+   "name": "Empower Field at Mile High",
+   "aliases": [
+    "mile high"
+   ],
+   "wiki": "Empower Field at Mile High",
+   "popularity": 23124
+  },
+  {
+   "name": "Northwest Stadium",
+   "aliases": [],
+   "wiki": "Northwest Stadium",
+   "popularity": 40392
+  },
+  {
+   "name": "Highmark Stadium",
+   "aliases": [],
+   "wiki": "Highmark Stadium (Orchard Park)",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "State Farm Stadium",
+   "aliases": [],
+   "wiki": "State Farm Stadium",
+   "popularity": 32312
+  },
+  {
+   "name": "GEHA Field at Arrowhead Stadium",
+   "aliases": [],
+   "wiki": "Arrowhead Stadium",
+   "popularity": 24720
+  },
+  {
+   "name": "Kauffman Stadium",
+   "aliases": [],
+   "wiki": "Kauffman Stadium",
+   "popularity": 8310
+  },
+  {
+   "name": "Busch Stadium",
+   "aliases": [],
+   "wiki": "Busch Stadium",
+   "popularity": 9223
+  },
+  {
+   "name": "Citi Field",
+   "aliases": [],
+   "wiki": "Citi Field",
+   "popularity": 19419
+  },
+  {
+   "name": "Citizens Bank Park",
+   "aliases": [],
+   "wiki": "Citizens Bank Park",
+   "popularity": 7118
+  },
+  {
+   "name": "Nationals Park",
+   "aliases": [],
+   "wiki": "Nationals Park",
+   "popularity": 7187
+  },
+  {
+   "name": "Truist Park",
+   "aliases": [],
+   "wiki": "Truist Park",
+   "popularity": 11313
+  },
+  {
+   "name": "loanDepot park",
+   "aliases": [],
+   "wiki": "LoanDepot Park",
+   "popularity": 12288
+  },
+  {
+   "name": "Tropicana Field",
+   "aliases": [],
+   "wiki": "Tropicana Field",
+   "popularity": 105550
+  },
+  {
+   "name": "Great American Ball Park",
+   "aliases": [],
+   "wiki": "Great American Ball Park",
+   "popularity": 7322
+  },
+  {
+   "name": "PNC Park",
+   "aliases": [],
+   "wiki": "PNC Park",
+   "popularity": 7285
+  },
+  {
+   "name": "Progressive Field",
+   "aliases": [],
+   "wiki": "Progressive Field",
+   "popularity": 20719
+  },
+  {
+   "name": "Comerica Park",
+   "aliases": [],
+   "wiki": "Comerica Park",
+   "popularity": 12211
+  },
+  {
+   "name": "Guaranteed Rate Field",
+   "aliases": [
+    "rate field"
+   ],
+   "wiki": "Rate Field",
+   "popularity": 23107
+  },
+  {
+   "name": "American Family Field",
+   "aliases": [],
+   "wiki": "American Family Field",
+   "popularity": 87577
+  },
+  {
+   "name": "Target Field",
+   "aliases": [],
+   "wiki": "Target Field",
+   "popularity": 6583
+  },
+  {
+   "name": "Minute Maid Park",
+   "aliases": [
+    "daikin park"
+   ],
+   "wiki": "Daikin Park",
+   "popularity": 37778
+  },
+  {
+   "name": "Globe Life Field",
+   "aliases": [],
+   "wiki": "Globe Life Field",
+   "popularity": 15602
+  },
+  {
+   "name": "Coors Field",
+   "aliases": [],
+   "wiki": "Coors Field",
+   "popularity": 7991
+  },
+  {
+   "name": "Chase Field",
+   "aliases": [],
+   "wiki": "Chase Field",
+   "popularity": 10067
+  },
+  {
+   "name": "Oracle Park",
+   "aliases": [],
+   "wiki": "Oracle Park",
+   "popularity": 13480
+  },
+  {
+   "name": "Oakland Coliseum",
+   "aliases": [],
+   "wiki": "Oakland Coliseum",
+   "popularity": 27744
+  },
+  {
+   "name": "Petco Park",
+   "aliases": [],
+   "wiki": "Petco Park",
+   "popularity": 12638
+  },
+  {
+   "name": "Angel Stadium",
+   "aliases": [],
+   "wiki": "Angel Stadium",
+   "popularity": 12264
+  },
+  {
+   "name": "T-Mobile Park",
+   "aliases": [],
+   "wiki": "T-Mobile Park",
+   "popularity": 10834
+  },
+  {
+   "name": "Rogers Centre",
+   "aliases": [],
+   "wiki": "Rogers Centre",
+   "popularity": 23016
+  },
+  {
+   "name": "Camden Yards",
+   "aliases": [
+    "oriole park at camden yards"
+   ],
+   "wiki": "Oriole Park at Camden Yards",
+   "popularity": 10570
+  },
+  {
+   "name": "Sutter Health Park",
+   "aliases": [],
+   "wiki": "Sutter Health Park",
+   "popularity": 10282
+  },
+  {
+   "name": "Rickwood Field",
+   "aliases": [],
+   "wiki": "Rickwood Field",
+   "popularity": 3590
+  },
+  {
+   "name": "Polo Grounds",
+   "aliases": [],
+   "wiki": "Polo Grounds",
+   "popularity": 28451
+  },
+  {
+   "name": "Ebbets Field",
+   "aliases": [],
+   "wiki": "Ebbets Field",
+   "popularity": 22208
+  },
+  {
+   "name": "Shea Stadium",
+   "aliases": [],
+   "wiki": "Shea Stadium",
+   "popularity": 25218
+  },
+  {
+   "name": "Candlestick Park",
+   "aliases": [],
+   "wiki": "Candlestick Park",
+   "popularity": 33907
+  },
+  {
+   "name": "Astrodome",
+   "aliases": [],
+   "wiki": "Astrodome",
+   "popularity": 28676
+  },
+  {
+   "name": "Kingdome",
+   "aliases": [],
+   "wiki": "Kingdome",
+   "popularity": 17968
+  },
+  {
+   "name": "Metrodome",
+   "aliases": [],
+   "wiki": "Hubert H. Humphrey Metrodome",
+   "popularity": 21579
+  },
+  {
+   "name": "Silverdome",
+   "aliases": [],
+   "wiki": "Pontiac Silverdome",
+   "popularity": 19225
+  },
+  {
+   "name": "Georgia Dome",
+   "aliases": [],
+   "wiki": "Georgia Dome",
+   "popularity": 17824
+  },
+  {
+   "name": "RFK Stadium",
+   "aliases": [],
+   "wiki": "Robert F. Kennedy Memorial Stadium",
+   "popularity": 20092
+  },
+  {
+   "name": "Veterans Stadium",
+   "aliases": [],
+   "wiki": "Veterans Stadium",
+   "popularity": 12797
+  },
+  {
+   "name": "Three Rivers Stadium",
+   "aliases": [],
+   "wiki": "Three Rivers Stadium",
+   "popularity": 14138
+  },
+  {
+   "name": "Tiger Stadium",
+   "aliases": [],
+   "wiki": "Tiger Stadium (Detroit)",
+   "popularity": 11516
+  },
+  {
+   "name": "Old Yankee Stadium",
+   "aliases": [],
+   "wiki": "Yankee Stadium (1923)",
+   "popularity": 22297
+  },
+  {
+   "name": "Boston Garden",
+   "aliases": [],
+   "wiki": "Boston Garden",
+   "popularity": 14033
+  },
+  {
+   "name": "Chicago Stadium",
+   "aliases": [],
+   "wiki": "Chicago Stadium",
+   "popularity": 13539
+  },
+  {
+   "name": "The Forum",
+   "aliases": [],
+   "wiki": "Kia Forum",
+   "popularity": 24039
+  },
+  {
+   "name": "Kia Forum",
+   "aliases": [],
+   "wiki": "Kia Forum",
+   "popularity": 24039
+  },
+  {
+   "name": "Intuit Dome",
+   "aliases": [],
+   "wiki": "Intuit Dome",
+   "popularity": 46417
+  },
+  {
+   "name": "Ball Arena",
+   "aliases": [],
+   "wiki": "Ball Arena",
+   "popularity": 14774
+  },
+  {
+   "name": "American Airlines Center",
+   "aliases": [],
+   "wiki": "American Airlines Center",
+   "popularity": 17298
+  },
+  {
+   "name": "Toyota Center",
+   "aliases": [],
+   "wiki": "Toyota Center",
+   "popularity": 10025
+  },
+  {
+   "name": "Frost Bank Center",
+   "aliases": [],
+   "wiki": "Frost Bank Center",
+   "popularity": 10833
+  },
+  {
+   "name": "Footprint Center",
+   "aliases": [],
+   "wiki": "Mortgage Matchup Center",
+   "popularity": 18889
+  },
+  {
+   "name": "Delta Center",
+   "aliases": [],
+   "wiki": "Delta Center",
+   "popularity": 18539
+  },
+  {
+   "name": "Moda Center",
+   "aliases": [],
+   "wiki": "Moda Center",
+   "popularity": 12533
+  },
+  {
+   "name": "Golden 1 Center",
+   "aliases": [],
+   "wiki": "Golden 1 Center",
+   "popularity": 9177
+  },
+  {
+   "name": "Climate Pledge Arena",
+   "aliases": [],
+   "wiki": "Climate Pledge Arena",
+   "popularity": 31434
+  },
+  {
+   "name": "T-Mobile Arena",
+   "aliases": [],
+   "wiki": "T-Mobile Arena",
+   "popularity": 18148
+  },
+  {
+   "name": "Rogers Arena",
+   "aliases": [],
+   "wiki": "Rogers Arena",
+   "popularity": 12548
+  },
+  {
+   "name": "Scotiabank Arena",
+   "aliases": [],
+   "wiki": "Scotiabank Arena",
+   "popularity": 20125
+  },
+  {
+   "name": "Bell Centre",
+   "aliases": [],
+   "wiki": "Bell Centre",
+   "popularity": 16791
+  },
+  {
+   "name": "Rogers Place",
+   "aliases": [],
+   "wiki": "Rogers Place",
+   "popularity": 10775
+  },
+  {
+   "name": "Scotiabank Saddledome",
+   "aliases": [],
+   "wiki": "Scotiabank Saddledome",
+   "popularity": 23593
+  },
+  {
+   "name": "Canada Life Centre",
+   "aliases": [],
+   "wiki": "Canada Life Centre",
+   "popularity": 9451
+  },
+  {
+   "name": "Little Caesars Arena",
+   "aliases": [],
+   "wiki": "Little Caesars Arena",
+   "popularity": 25197
+  },
+  {
+   "name": "Rocket Arena",
+   "aliases": [
+    "rocket mortgage fieldhouse"
+   ],
+   "wiki": "Rocket Arena",
+   "popularity": 9944
+  },
+  {
+   "name": "Gainbridge Fieldhouse",
+   "aliases": [],
+   "wiki": "Gainbridge Fieldhouse",
+   "popularity": 12731
+  },
+  {
+   "name": "Fiserv Forum",
+   "aliases": [],
+   "wiki": "Fiserv Forum",
+   "popularity": 10205
+  },
+  {
+   "name": "Target Center",
+   "aliases": [],
+   "wiki": "Target Center",
+   "popularity": 13094
+  },
+  {
+   "name": "Xcel Energy Center",
+   "aliases": [],
+   "wiki": "Grand Casino Arena",
+   "popularity": 9939
+  },
+  {
+   "name": "Enterprise Center",
+   "aliases": [],
+   "wiki": "Enterprise Center",
+   "popularity": 7901
+  },
+  {
+   "name": "Bridgestone Arena",
+   "aliases": [],
+   "wiki": "Bridgestone Arena",
+   "popularity": 11854
+  },
+  {
+   "name": "FedExForum",
+   "aliases": [],
+   "wiki": "FedExForum",
+   "popularity": 6594
+  },
+  {
+   "name": "Smoothie King Center",
+   "aliases": [],
+   "wiki": "Smoothie King Center",
+   "popularity": 12838
+  },
+  {
+   "name": "Kaseya Center",
+   "aliases": [],
+   "wiki": "Kaseya Center",
+   "popularity": 25214
+  },
+  {
+   "name": "Amalie Arena",
+   "aliases": [],
+   "wiki": "Benchmark International Arena",
+   "popularity": 12930
+  },
+  {
+   "name": "Spectrum Center",
+   "aliases": [],
+   "wiki": "Spectrum Center",
+   "popularity": 9450
+  },
+  {
+   "name": "State Farm Arena",
+   "aliases": [],
+   "wiki": "State Farm Arena",
+   "popularity": 30344
+  },
+  {
+   "name": "Capital One Arena",
+   "aliases": [],
+   "wiki": "Capital One Arena",
+   "popularity": 18210
+  },
+  {
+   "name": "Wells Fargo Center",
+   "aliases": [],
+   "wiki": "Wells Fargo Center",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "PPG Paints Arena",
+   "aliases": [],
+   "wiki": "PPG Paints Arena",
+   "popularity": 8647
+  },
+  {
+   "name": "Prudential Center",
+   "aliases": [],
+   "wiki": "Prudential Center",
+   "popularity": 18988
+  },
+  {
+   "name": "UBS Arena",
+   "aliases": [],
+   "wiki": "UBS Arena",
+   "popularity": 22706
+  },
+  {
+   "name": "Nassau Coliseum",
+   "aliases": [],
+   "wiki": "Nassau Coliseum",
+   "popularity": 12230
+  },
+  {
+   "name": "KeyBank Center",
+   "aliases": [],
+   "wiki": "KeyBank Center",
+   "popularity": 7808
+  },
+  {
+   "name": "Kia Center",
+   "aliases": [],
+   "wiki": "Kia Center",
+   "popularity": 11278
+  },
+  {
+   "name": "Paycom Center",
+   "aliases": [],
+   "wiki": "Paycom Center",
+   "popularity": 8583
+  },
+  {
+   "name": "Honda Center",
+   "aliases": [],
+   "wiki": "Honda Center",
+   "popularity": 12880
+  },
+  {
+   "name": "SAP Center",
+   "aliases": [],
+   "wiki": "SAP Center",
+   "popularity": 11153
+  },
+  {
+   "name": "Pauley Pavilion",
+   "aliases": [],
+   "wiki": "Pauley Pavilion",
+   "popularity": 3927
+  },
+  {
+   "name": "Cameron Indoor Stadium",
+   "aliases": [],
+   "wiki": "Cameron Indoor Stadium",
+   "popularity": 7568
+  },
+  {
+   "name": "Allen Fieldhouse",
+   "aliases": [],
+   "wiki": "Allen Fieldhouse",
+   "popularity": 4356
+  },
+  {
+   "name": "Rupp Arena",
+   "aliases": [],
+   "wiki": "Rupp Arena",
+   "popularity": 7245
+  },
+  {
+   "name": "Dean Smith Center",
+   "aliases": [],
+   "wiki": "Dean Smith Center",
+   "popularity": 3645
+  },
+  {
+   "name": "Hinkle Fieldhouse",
+   "aliases": [],
+   "wiki": "Hinkle Fieldhouse",
+   "popularity": 16049
+  },
+  {
+   "name": "Palestra",
+   "aliases": [],
+   "wiki": "Palestra",
+   "popularity": 6813
+  },
+  {
+   "name": "Beaver Stadium",
+   "aliases": [],
+   "wiki": "Beaver Stadium",
+   "popularity": 24760
+  },
+  {
+   "name": "Kyle Field",
+   "aliases": [],
+   "wiki": "Kyle Field",
+   "popularity": 19093
+  },
+  {
+   "name": "Neyland Stadium",
+   "aliases": [],
+   "wiki": "Neyland Stadium",
+   "popularity": 25542
+  },
+  {
+   "name": "Tiger Stadium",
+   "aliases": [],
+   "wiki": "Tiger Stadium (Louisiana)",
+   "popularity": 14493
+  },
+  {
+   "name": "Bryant–Denny Stadium",
+   "aliases": [],
+   "wiki": "Bryant–Denny Stadium",
+   "popularity": 29791
+  },
+  {
+   "name": "Darrell K Royal–Texas Memorial Stadium",
+   "aliases": [
+    "dkr"
+   ],
+   "wiki": "Darrell K Royal–Texas Memorial Stadium",
+   "popularity": 22311
+  },
+  {
+   "name": "Sanford Stadium",
+   "aliases": [],
+   "wiki": "Sanford Stadium",
+   "popularity": 14071
+  },
+  {
+   "name": "Ben Hill Griffin Stadium",
+   "aliases": [
+    "the swamp"
+   ],
+   "wiki": "Ben Hill Griffin Stadium",
+   "popularity": 11794
+  },
+  {
+   "name": "Notre Dame Stadium",
+   "aliases": [],
+   "wiki": "Notre Dame Stadium",
+   "popularity": 22697
+  },
+  {
+   "name": "Autzen Stadium",
+   "aliases": [],
+   "wiki": "Autzen Stadium",
+   "popularity": 11417
+  },
+  {
+   "name": "Husky Stadium",
+   "aliases": [],
+   "wiki": "Husky Stadium",
+   "popularity": 13071
+  },
+  {
+   "name": "Memorial Stadium (Clemson)",
+   "aliases": [
+    "death valley"
+   ],
+   "wiki": "Memorial Stadium (Clemson)",
+   "popularity": 7778
+  },
+  {
+   "name": "Jordan–Hare Stadium",
+   "aliases": [],
+   "wiki": "Jordan–Hare Stadium",
+   "popularity": 7732
+  },
+  {
+   "name": "Doak Campbell Stadium",
+   "aliases": [],
+   "wiki": "Doak Campbell Stadium",
+   "popularity": 8260
+  },
+  {
+   "name": "Cotton Bowl",
+   "aliases": [],
+   "wiki": "Cotton Bowl (stadium)",
+   "popularity": 66935
+  },
+  {
+   "name": "Orange Bowl",
+   "aliases": [],
+   "wiki": "Miami Orange Bowl",
+   "popularity": 16369
+  },
+  {
+   "name": "Yale Bowl",
+   "aliases": [],
+   "wiki": "Yale Bowl",
+   "popularity": 11185
+  },
+  {
+   "name": "Harvard Stadium",
+   "aliases": [],
+   "wiki": "Harvard Stadium",
+   "popularity": 8865
+  },
+  {
+   "name": "Franklin Field",
+   "aliases": [],
+   "wiki": "Franklin Field",
+   "popularity": 10095
+  },
+  {
+   "name": "Hard Rock Stadium",
+   "aliases": [],
+   "wiki": "Hard Rock Stadium",
+   "popularity": 43842
+  },
+  {
+   "name": "Stade de France",
+   "aliases": [],
+   "wiki": "Stade de France",
+   "popularity": 46969
+  },
+  {
+   "name": "Parc des Princes",
+   "aliases": [],
+   "wiki": "Parc des Princes",
+   "popularity": 31183
+  },
+  {
+   "name": "Stade Vélodrome",
+   "aliases": [],
+   "wiki": "Stade Vélodrome",
+   "popularity": 10919
+  },
+  {
+   "name": "Allianz Riviera",
+   "aliases": [],
+   "wiki": "Allianz Riviera",
+   "popularity": 4301
+  },
+  {
+   "name": "Groupama Stadium",
+   "aliases": [],
+   "wiki": "Parc Olympique Lyonnais",
+   "popularity": 9927
+  },
+  {
+   "name": "Wanda Metropolitano",
+   "aliases": [
+    "metropolitano"
+   ],
+   "wiki": "Metropolitano Stadium",
+   "popularity": 72116
+  },
+  {
+   "name": "Mestalla Stadium",
+   "aliases": [],
+   "wiki": "Mestalla Stadium",
+   "popularity": 13947
+  },
+  {
+   "name": "Ramón Sánchez Pizjuán Stadium",
+   "aliases": [],
+   "wiki": "Ramón Sánchez-Pizjuán Stadium",
+   "popularity": 6564
+  },
+  {
+   "name": "Estadio da Luz",
+   "aliases": [
+    "estádio da luz"
+   ],
+   "wiki": "Estádio da Luz",
+   "popularity": 16374
+  },
+  {
+   "name": "Estádio do Dragão",
+   "aliases": [],
+   "wiki": "Estádio do Dragão",
+   "popularity": 9351
+  },
+  {
+   "name": "Johan Cruyff Arena",
+   "aliases": [],
+   "wiki": "Johan Cruyff Arena",
+   "popularity": 16521
+  },
+  {
+   "name": "Philips Stadion",
+   "aliases": [],
+   "wiki": "Philips Stadion",
+   "popularity": 6774
+  },
+  {
+   "name": "De Kuip",
+   "aliases": [],
+   "wiki": "De Kuip",
+   "popularity": 10535
+  },
+  {
+   "name": "Celtic Park",
+   "aliases": [],
+   "wiki": "Celtic Park",
+   "popularity": 13533
+  },
+  {
+   "name": "Ibrox Stadium",
+   "aliases": [],
+   "wiki": "Ibrox Stadium",
+   "popularity": 12355
+  },
+  {
+   "name": "Hampden Park",
+   "aliases": [],
+   "wiki": "Hampden Park",
+   "popularity": 21757
+  },
+  {
+   "name": "Murrayfield Stadium",
+   "aliases": [],
+   "wiki": "Murrayfield Stadium",
+   "popularity": 15501
+  },
+  {
+   "name": "Principality Stadium",
+   "aliases": [],
+   "wiki": "Millennium Stadium",
+   "popularity": 28545
+  },
+  {
+   "name": "Croke Park",
+   "aliases": [],
+   "wiki": "Croke Park",
+   "popularity": 16078
+  },
+  {
+   "name": "Aviva Stadium",
+   "aliases": [],
+   "wiki": "Aviva Stadium",
+   "popularity": 19505
+  },
+  {
+   "name": "Etihad Stadium",
+   "aliases": [],
+   "wiki": "Etihad Stadium",
+   "popularity": 27464
+  },
+  {
+   "name": "Emirates Stadium",
+   "aliases": [],
+   "wiki": "Emirates Stadium",
+   "popularity": 39332
+  },
+  {
+   "name": "Stamford Bridge",
+   "aliases": [],
+   "wiki": "Stamford Bridge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Tottenham Hotspur Stadium",
+   "aliases": [],
+   "wiki": "Tottenham Hotspur Stadium",
+   "popularity": 54612
+  },
+  {
+   "name": "Goodison Park",
+   "aliases": [],
+   "wiki": "Goodison Park",
+   "popularity": 22561
+  },
+  {
+   "name": "Villa Park",
+   "aliases": [],
+   "wiki": "Villa Park",
+   "popularity": 32249
+  },
+  {
+   "name": "St James' Park",
+   "aliases": [],
+   "wiki": "St James' Park",
+   "popularity": 18817
+  },
+  {
+   "name": "Elland Road",
+   "aliases": [],
+   "wiki": "Elland Road",
+   "popularity": 17164
+  },
+  {
+   "name": "Olympiastadion",
+   "aliases": [],
+   "wiki": "Olympiastadion (Berlin)",
+   "popularity": 25114
+  },
+  {
+   "name": "Veltins-Arena",
+   "aliases": [],
+   "wiki": "Arena AufSchalke",
+   "popularity": 9011
+  },
+  {
+   "name": "Volksparkstadion",
+   "aliases": [],
+   "wiki": "Volksparkstadion",
+   "popularity": 7433
+  },
+  {
+   "name": "Red Bull Arena",
+   "aliases": [],
+   "wiki": "Red Bull Arena (Leipzig)",
+   "popularity": 9086
+  },
+  {
+   "name": "Juventus Stadium",
+   "aliases": [
+    "allianz stadium"
+   ],
+   "wiki": "Juventus Stadium",
+   "popularity": 19657
+  },
+  {
+   "name": "Stadio Olimpico",
+   "aliases": [],
+   "wiki": "Stadio Olimpico",
+   "popularity": 28706
+  },
+  {
+   "name": "Stadio Diego Armando Maradona",
+   "aliases": [],
+   "wiki": "Stadio Diego Armando Maradona",
+   "popularity": 11152
+  },
+  {
+   "name": "Ernst Happel Stadion",
+   "aliases": [],
+   "wiki": "Ernst-Happel-Stadion",
+   "popularity": 7689
+  },
+  {
+   "name": "Puskás Aréna",
+   "aliases": [],
+   "wiki": "Puskás Aréna",
+   "popularity": 11186
+  },
+  {
+   "name": "Luzhniki Stadium",
+   "aliases": [],
+   "wiki": "Luzhniki Stadium",
+   "popularity": 11289
+  },
+  {
+   "name": "Türk Telekom Stadium",
+   "aliases": [],
+   "wiki": "Rams Park",
+   "popularity": 25270
+  },
+  {
+   "name": "Atatürk Olympic Stadium",
+   "aliases": [],
+   "wiki": "Atatürk Olympic Stadium",
+   "popularity": 11760
+  },
+  {
+   "name": "Lusail Stadium",
+   "aliases": [],
+   "wiki": "Lusail Stadium",
+   "popularity": 8617
+  },
+  {
+   "name": "Khalifa International Stadium",
+   "aliases": [],
+   "wiki": "Khalifa International Stadium",
+   "popularity": 4580
+  },
+  {
+   "name": "King Fahd International Stadium",
+   "aliases": [],
+   "wiki": "King Fahd Sports City Stadium",
+   "popularity": 7540
+  },
+  {
+   "name": "FNB Stadium",
+   "aliases": [
+    "soccer city"
+   ],
+   "wiki": "FNB Stadium",
+   "popularity": 13151
+  },
+  {
+   "name": "Cairo International Stadium",
+   "aliases": [],
+   "wiki": "Cairo International Stadium",
+   "popularity": 5013
+  },
+  {
+   "name": "Stade Mohammed V",
+   "aliases": [],
+   "wiki": "Stade Mohammed V",
+   "popularity": 3451
+  },
+  {
+   "name": "La Bombonera",
+   "aliases": [],
+   "wiki": "La Bombonera",
+   "popularity": 22242
+  },
+  {
+   "name": "Estadio Monumental",
+   "aliases": [],
+   "wiki": "Estadio Monumental (Buenos Aires)",
+   "popularity": 26476
+  },
+  {
+   "name": "Estadio Centenario",
+   "aliases": [],
+   "wiki": "Estadio Centenario",
+   "popularity": 17320
+  },
+  {
+   "name": "Morumbi Stadium",
+   "aliases": [],
+   "wiki": "Estádio do Morumbi",
+   "popularity": 8885
+  },
+  {
+   "name": "Arena Corinthians",
+   "aliases": [],
+   "wiki": "Arena Corinthians",
+   "popularity": 5304
+  },
+  {
+   "name": "Estadio Nacional",
+   "aliases": [],
+   "wiki": "Julio Martínez Prádanos National Stadium",
+   "popularity": 4807
+  },
+  {
+   "name": "Estadio Akron",
+   "aliases": [],
+   "wiki": "Estadio Akron",
+   "popularity": 6656
+  },
+  {
+   "name": "Estadio BBVA",
+   "aliases": [],
+   "wiki": "Estadio BBVA",
+   "popularity": 7535
+  },
+  {
+   "name": "Estadio Olímpico Universitario",
+   "aliases": [],
+   "wiki": "Estadio Olímpico Universitario",
+   "popularity": 4954
+  },
+  {
+   "name": "BC Place",
+   "aliases": [],
+   "wiki": "BC Place",
+   "popularity": 18587
+  },
+  {
+   "name": "Commonwealth Stadium",
+   "aliases": [],
+   "wiki": "Commonwealth Stadium",
+   "popularity": 10329
+  },
+  {
+   "name": "Olympic Stadium (Montreal)",
+   "aliases": [
+    "big o"
+   ],
+   "wiki": "Olympic Stadium (Montreal)",
+   "popularity": 20402
+  },
+  {
+   "name": "Rose Bowl Stadium",
+   "aliases": [],
+   "wiki": "Rose Bowl (stadium)",
+   "popularity": 50653
+  },
+  {
+   "name": "Sydney Cricket Ground",
+   "aliases": [],
+   "wiki": "Sydney Cricket Ground",
+   "popularity": 6900
+  },
+  {
+   "name": "Stadium Australia",
+   "aliases": [
+    "accor stadium"
+   ],
+   "wiki": "Stadium Australia",
+   "popularity": 19983
+  },
+  {
+   "name": "Optus Stadium",
+   "aliases": [],
+   "wiki": "Perth Stadium",
+   "popularity": 11734
+  },
+  {
+   "name": "Adelaide Oval",
+   "aliases": [],
+   "wiki": "Adelaide Oval",
+   "popularity": 7411
+  },
+  {
+   "name": "Marvel Stadium",
+   "aliases": [],
+   "wiki": "Docklands Stadium",
+   "popularity": 14703
+  },
+  {
+   "name": "Eden Park",
+   "aliases": [],
+   "wiki": "Eden Park",
+   "popularity": 22651
+  },
+  {
+   "name": "Eden Gardens",
+   "aliases": [],
+   "wiki": "Eden Gardens",
+   "popularity": 9534
+  },
+  {
+   "name": "Narendra Modi Stadium",
+   "aliases": [],
+   "wiki": "Narendra Modi Stadium",
+   "popularity": 37709
+  },
+  {
+   "name": "Wankhede Stadium",
+   "aliases": [],
+   "wiki": "Wankhede Stadium",
+   "popularity": 6602
+  },
+  {
+   "name": "Lord's Cricket Ground",
+   "aliases": [],
+   "wiki": "Lord's",
+   "popularity": 10827
+  },
+  {
+   "name": "Seoul World Cup Stadium",
+   "aliases": [],
+   "wiki": "Seoul World Cup Stadium",
+   "popularity": 5487
+  },
+  {
+   "name": "Jamsil Baseball Stadium",
+   "aliases": [],
+   "wiki": "Jamsil Baseball Stadium",
+   "popularity": 2419
+  },
+  {
+   "name": "Koshien Stadium",
+   "aliases": [],
+   "wiki": "Koshien Stadium",
+   "popularity": 5733
+  },
+  {
+   "name": "Japan National Stadium",
+   "aliases": [],
+   "wiki": "Japan National Stadium",
+   "popularity": 9147
+  },
+  {
+   "name": "Saitama Stadium 2002",
+   "aliases": [],
+   "wiki": "Saitama Stadium 2002",
+   "popularity": 3579
+  },
+  {
+   "name": "Workers' Stadium",
+   "aliases": [],
+   "wiki": "Workers' Stadium",
+   "popularity": 3806
+  },
+  {
+   "name": "Bird's Nest",
+   "aliases": [],
+   "wiki": "Beijing National Stadium",
+   "popularity": 11475
+  },
+  {
+   "name": "Rungrado 1st of May Stadium",
+   "aliases": [
+    "rungrado"
+   ],
+   "wiki": "Rungrado 1st of May Stadium",
+   "popularity": 25003
+  },
+  {
+   "name": "Gelora Bung Karno Stadium",
+   "aliases": [],
+   "wiki": "Gelora Bung Karno Stadium",
+   "popularity": 10745
+  },
+  {
+   "name": "Philippine Arena",
+   "aliases": [],
+   "wiki": "Philippine Arena",
+   "popularity": 12357
+  },
+  {
+   "name": "Rizal Memorial Stadium",
+   "aliases": [],
+   "wiki": "Rizal Memorial Stadium",
+   "popularity": 3169
+  },
+  {
+   "name": "National Stadium, Singapore",
+   "aliases": [],
+   "wiki": "National Stadium, Singapore",
+   "popularity": 10987
+  },
+  {
+   "name": "Bukit Jalil National Stadium",
+   "aliases": [],
+   "wiki": "Bukit Jalil National Stadium",
+   "popularity": 8671
+  },
+  {
+   "name": "Spotify Camp Nou",
+   "aliases": [],
+   "wiki": "Camp Nou",
+   "popularity": 68501
+  },
+  {
+   "name": "Wembley Arena",
+   "aliases": [
+    "ovo arena wembley"
+   ],
+   "wiki": "Wembley Arena",
+   "popularity": 17134
+  },
+  {
+   "name": "Las Vegas Sphere",
+   "aliases": [],
+   "wiki": "Sphere (venue)",
+   "popularity": 76287
+  },
+  {
+   "name": "MSG",
+   "aliases": [],
+   "wiki": "Madison Square Garden",
+   "popularity": 86167
+  },
+  {
+   "name": "The Garden",
+   "aliases": [],
+   "wiki": "Madison Square Garden",
+   "popularity": 86167
+  },
+  {
+   "name": "Wrigley Field (Los Angeles)",
+   "aliases": [],
+   "wiki": "Wrigley Field (Los Angeles)",
+   "popularity": 6862
+  },
+  {
+   "name": "Dodgers Stadium",
+   "aliases": [],
+   "wiki": "Dodger Stadium",
+   "popularity": 32573
+  },
+  {
+   "name": "Les Murakami Stadium",
+   "aliases": [],
+   "wiki": "Les Murakami Stadium",
+   "popularity": 1184
+  },
+  {
+   "name": "Hans L'Orange Park",
+   "aliases": [],
+   "wiki": "Hans L'Orange Field",
+   "popularity": 156
+  },
+  {
+   "name": "Waipio Peninsula Soccer Stadium",
+   "aliases": [],
+   "wiki": "Waipiʻo Peninsula Soccer Stadium",
+   "popularity": 239
+  },
+  {
+   "name": "Ching Complex",
+   "aliases": [],
+   "wiki": "Clarence T. C. Ching Athletics Complex",
+   "popularity": 7795
+  },
+  {
+   "name": "Blaisdell Arena",
+   "aliases": [],
+   "wiki": "Neal S. Blaisdell Center",
+   "popularity": 2657
+  },
+  {
+   "name": "Stan Sheriff",
+   "aliases": [],
+   "wiki": "Stan Sheriff",
+   "popularity": 297
+  },
+  {
+   "name": "Turner Field",
+   "aliases": [],
+   "wiki": "Turner Field",
+   "popularity": 9504
+  },
+  {
+   "name": "Fulton County Stadium",
+   "aliases": [],
+   "wiki": "Atlanta–Fulton County Stadium",
+   "popularity": 8538
+  },
+  {
+   "name": "Joe Louis Arena",
+   "aliases": [],
+   "wiki": "Joe Louis Arena",
+   "popularity": 11043
+  },
+  {
+   "name": "Great Western Forum",
+   "aliases": [],
+   "wiki": "Kia Forum",
+   "popularity": 24039
   }
  ]
 }

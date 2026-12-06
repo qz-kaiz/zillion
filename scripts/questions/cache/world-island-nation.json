@@ -1,6 +1,6 @@
 {
  "id": "world-island-nation",
- "fetchedAt": "2026-12-06T10:10:22.234Z",
+ "fetchedAt": "2026-12-06T12:04:40.412Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -320,6 +320,84 @@
    "aliases": [],
    "wiki": "Australia",
    "popularity": 563527
+  },
+  {
+   "name": "Great Britain",
+   "aliases": [],
+   "wiki": "United Kingdom",
+   "popularity": 897148
+  },
+  {
+   "name": "Britain",
+   "aliases": [],
+   "wiki": "United Kingdom",
+   "popularity": 897148
+  },
+  {
+   "name": "England",
+   "aliases": [],
+   "wiki": "United Kingdom",
+   "popularity": 897148
+  },
+  {
+   "name": "Republic of Ireland",
+   "aliases": [],
+   "wiki": "Republic of Ireland",
+   "popularity": 214827
+  },
+  {
+   "name": "East Timor",
+   "aliases": [],
+   "wiki": "Timor-Leste",
+   "popularity": 178935
+  },
+  {
+   "name": "Cape Verde",
+   "aliases": [],
+   "wiki": "Cape Verde",
+   "popularity": 215380
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "aliases": [],
+   "wiki": "São Tomé and Príncipe",
+   "popularity": 90248
+  },
+  {
+   "name": "Micronesia",
+   "aliases": [],
+   "wiki": "Federated States of Micronesia",
+   "popularity": 74962
+  },
+  {
+   "name": "Formosa",
+   "aliases": [],
+   "wiki": "Taiwan",
+   "popularity": 492402
+  },
+  {
+   "name": "Ceylon",
+   "aliases": [],
+   "wiki": "Sri Lanka",
+   "popularity": 336116
+  },
+  {
+   "name": "Republic of China",
+   "aliases": [],
+   "wiki": "Taiwan",
+   "popularity": 492402
+  },
+  {
+   "name": "St. Lucia",
+   "aliases": [],
+   "wiki": "Saint Lucia",
+   "popularity": 122722
+  },
+  {
+   "name": "St. Kitts",
+   "aliases": [],
+   "wiki": "Saint Kitts and Nevis",
+   "popularity": 105144
   }
  ]
 }

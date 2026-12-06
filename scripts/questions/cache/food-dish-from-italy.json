@@ -1,6 +1,6 @@
 {
  "id": "food-dish-from-italy",
- "fetchedAt": "2026-12-06T10:09:46.622Z",
+ "fetchedAt": "2026-12-06T12:03:04.278Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -255,6 +255,943 @@
    "aliases": [],
    "wiki": "Espresso",
    "popularity": 42473
+  },
+  {
+   "name": "Spaghetti and meatballs",
+   "aliases": [],
+   "wiki": "Spaghetti and meatballs",
+   "popularity": 5248
+  },
+  {
+   "name": "Spaghetti alla carbonara",
+   "aliases": [],
+   "wiki": "Carbonara",
+   "popularity": 54131
+  },
+  {
+   "name": "Spaghetti aglio e olio",
+   "aliases": [
+    "aglio e olio"
+   ],
+   "wiki": "Spaghetti aglio e olio",
+   "popularity": 16269
+  },
+  {
+   "name": "Spaghetti alle vongole",
+   "aliases": [
+    "vongole"
+   ],
+   "wiki": "Spaghetti alle vongole",
+   "popularity": 6018
+  },
+  {
+   "name": "Spaghetti puttanesca",
+   "aliases": [
+    "puttanesca"
+   ],
+   "wiki": "Spaghetti alla puttanesca",
+   "popularity": 21476
+  },
+  {
+   "name": "Pasta all'amatriciana",
+   "aliases": [
+    "amatriciana"
+   ],
+   "wiki": "Amatriciana",
+   "popularity": 14206
+  },
+  {
+   "name": "Pasta alla gricia",
+   "aliases": [
+    "gricia"
+   ],
+   "wiki": "Pasta alla gricia",
+   "popularity": 5398
+  },
+  {
+   "name": "Pasta alla Norma",
+   "aliases": [],
+   "wiki": "Pasta alla Norma",
+   "popularity": 8437
+  },
+  {
+   "name": "Penne all'arrabbiata",
+   "aliases": [
+    "arrabbiata"
+   ],
+   "wiki": "Arrabbiata sauce",
+   "popularity": 17912
+  },
+  {
+   "name": "Pasta e fagioli",
+   "aliases": [],
+   "wiki": "Pasta e fagioli",
+   "popularity": 10248
+  },
+  {
+   "name": "Pasta primavera",
+   "aliases": [],
+   "wiki": "Pasta primavera",
+   "popularity": 5045
+  },
+  {
+   "name": "Pesto genovese",
+   "aliases": [
+    "pesto alla genovese"
+   ],
+   "wiki": "Pesto",
+   "popularity": 25404
+  },
+  {
+   "name": "Trofie al pesto",
+   "aliases": [],
+   "wiki": "Trofie",
+   "popularity": 2809
+  },
+  {
+   "name": "Lasagne alla bolognese",
+   "aliases": [],
+   "wiki": "Lasagne alla bolognese",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Tagliatelle al ragù",
+   "aliases": [
+    "ragù"
+   ],
+   "wiki": "Ragù",
+   "popularity": 19058
+  },
+  {
+   "name": "Ragù alla bolognese",
+   "aliases": [],
+   "wiki": "Bolognese sauce",
+   "popularity": 52145
+  },
+  {
+   "name": "Pappardelle",
+   "aliases": [],
+   "wiki": "Pappardelle",
+   "popularity": 9543
+  },
+  {
+   "name": "Orecchiette con cime di rapa",
+   "aliases": [],
+   "wiki": "Orecchiette con cime di rapa",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Gnocchi alla sorrentina",
+   "aliases": [],
+   "wiki": "Gnocchi",
+   "popularity": 44425
+  },
+  {
+   "name": "Tortellini in brodo",
+   "aliases": [],
+   "wiki": "Tortellini",
+   "popularity": 12625
+  },
+  {
+   "name": "Ravioli di zucca",
+   "aliases": [],
+   "wiki": "Ravioli di zucca",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Agnolotti del plin",
+   "aliases": [],
+   "wiki": "Agnolotti del plin",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Cannelloni",
+   "aliases": [],
+   "wiki": "Cannelloni",
+   "popularity": 8137
+  },
+  {
+   "name": "Manicotti",
+   "aliases": [],
+   "wiki": "Manicotti",
+   "popularity": 15842
+  },
+  {
+   "name": "Baked ziti",
+   "aliases": [],
+   "wiki": "Ziti",
+   "popularity": 10715
+  },
+  {
+   "name": "Pasta al forno",
+   "aliases": [],
+   "wiki": "Pasta al forno",
+   "popularity": 2995
+  },
+  {
+   "name": "Timballo",
+   "aliases": [],
+   "wiki": "Timballo",
+   "popularity": 5301
+  },
+  {
+   "name": "Vincisgrassi",
+   "aliases": [],
+   "wiki": "Vincisgrassi",
+   "popularity": 911
+  },
+  {
+   "name": "Risotto alla milanese",
+   "aliases": [],
+   "wiki": "Risotto",
+   "popularity": 36193
+  },
+  {
+   "name": "Risotto ai funghi",
+   "aliases": [
+    "mushroom risotto"
+   ],
+   "wiki": "Risotto",
+   "popularity": 36193
+  },
+  {
+   "name": "Arancini",
+   "aliases": [],
+   "wiki": "Arancini",
+   "popularity": 23892
+  },
+  {
+   "name": "Suppli",
+   "aliases": [
+    "supplì"
+   ],
+   "wiki": "Supplì",
+   "popularity": 4115
+  },
+  {
+   "name": "Polenta",
+   "aliases": [],
+   "wiki": "Polenta",
+   "popularity": 62029
+  },
+  {
+   "name": "Panzanella",
+   "aliases": [],
+   "wiki": "Panzanella",
+   "popularity": 8821
+  },
+  {
+   "name": "Ribollita",
+   "aliases": [],
+   "wiki": "Ribollita",
+   "popularity": 9745
+  },
+  {
+   "name": "Minestrone",
+   "aliases": [],
+   "wiki": "Minestrone",
+   "popularity": 37740
+  },
+  {
+   "name": "Stracciatella soup",
+   "aliases": [
+    "stracciatella"
+   ],
+   "wiki": "Stracciatella (soup)",
+   "popularity": 3624
+  },
+  {
+   "name": "Italian wedding soup",
+   "aliases": [
+    "wedding soup"
+   ],
+   "wiki": "Italian wedding soup",
+   "popularity": 13333
+  },
+  {
+   "name": "Zuppa toscana",
+   "aliases": [],
+   "wiki": "Zuppa toscana",
+   "popularity": 14578
+  },
+  {
+   "name": "Cioppino",
+   "aliases": [],
+   "wiki": "Cioppino",
+   "popularity": 12106
+  },
+  {
+   "name": "Cacciucco",
+   "aliases": [],
+   "wiki": "Cacciucco",
+   "popularity": 1823
+  },
+  {
+   "name": "Brodetto",
+   "aliases": [],
+   "wiki": "Brudet",
+   "popularity": 2949
+  },
+  {
+   "name": "Bistecca alla fiorentina",
+   "aliases": [
+    "florentine steak"
+   ],
+   "wiki": "Bistecca alla fiorentina",
+   "popularity": 11677
+  },
+  {
+   "name": "Vitello tonnato",
+   "aliases": [],
+   "wiki": "Vitello tonnato",
+   "popularity": 11036
+  },
+  {
+   "name": "Veal parmesan",
+   "aliases": [
+    "veal parmigiana"
+   ],
+   "wiki": "Cotoletta",
+   "popularity": 3496
+  },
+  {
+   "name": "Eggplant parmesan",
+   "aliases": [
+    "eggplant parmigiana",
+    "melanzane alla parmigiana"
+   ],
+   "wiki": "Parmigiana",
+   "popularity": 12319
+  },
+  {
+   "name": "Chicken piccata",
+   "aliases": [
+    "piccata"
+   ],
+   "wiki": "Piccata",
+   "popularity": 7355
+  },
+  {
+   "name": "Chicken marsala",
+   "aliases": [
+    "marsala"
+   ],
+   "wiki": "Chicken marsala",
+   "popularity": 17866
+  },
+  {
+   "name": "Chicken cacciatore",
+   "aliases": [],
+   "wiki": "Cacciatore",
+   "popularity": 19160
+  },
+  {
+   "name": "Veal scallopini",
+   "aliases": [
+    "scaloppine"
+   ],
+   "wiki": "Scaloppine",
+   "popularity": 4261
+  },
+  {
+   "name": "Cotoletta alla milanese",
+   "aliases": [
+    "cotoletta"
+   ],
+   "wiki": "Cotoletta",
+   "popularity": 3496
+  },
+  {
+   "name": "Porchetta",
+   "aliases": [],
+   "wiki": "Porchetta",
+   "popularity": 10402
+  },
+  {
+   "name": "Abbacchio",
+   "aliases": [],
+   "wiki": "Abbacchio",
+   "popularity": 2565
+  },
+  {
+   "name": "Braciole",
+   "aliases": [],
+   "wiki": "Braciola",
+   "popularity": 5614
+  },
+  {
+   "name": "Involtini",
+   "aliases": [],
+   "wiki": "Rollatini",
+   "popularity": 1184
+  },
+  {
+   "name": "Bollito misto",
+   "aliases": [],
+   "wiki": "Bollito misto",
+   "popularity": 1886
+  },
+  {
+   "name": "Coda alla vaccinara",
+   "aliases": [],
+   "wiki": "Coda alla vaccinara",
+   "popularity": 2280
+  },
+  {
+   "name": "Trippa",
+   "aliases": [
+    "tripe"
+   ],
+   "wiki": "Trippa alla romana",
+   "popularity": 1977
+  },
+  {
+   "name": "Saltimbocca",
+   "aliases": [],
+   "wiki": "Saltimbocca",
+   "popularity": 7960
+  },
+  {
+   "name": "Polpette",
+   "aliases": [
+    "meatballs"
+   ],
+   "wiki": "Meatball",
+   "popularity": 13908
+  },
+  {
+   "name": "Sausage and peppers",
+   "aliases": [],
+   "wiki": "Sausage and peppers",
+   "popularity": 2787
+  },
+  {
+   "name": "Italian sausage",
+   "aliases": [],
+   "wiki": "Italian sausage",
+   "popularity": 5408
+  },
+  {
+   "name": "Salsiccia",
+   "aliases": [],
+   "wiki": "Sausages in Italian cuisine",
+   "popularity": 4485
+  },
+  {
+   "name": "Prosciutto e melone",
+   "aliases": [
+    "prosciutto and melon"
+   ],
+   "wiki": "Prosciutto",
+   "popularity": 37518
+  },
+  {
+   "name": "Bresaola",
+   "aliases": [],
+   "wiki": "Bresaola",
+   "popularity": 11634
+  },
+  {
+   "name": "Mortadella",
+   "aliases": [],
+   "wiki": "Mortadella",
+   "popularity": 34717
+  },
+  {
+   "name": "Salami",
+   "aliases": [],
+   "wiki": "Salami",
+   "popularity": 25446
+  },
+  {
+   "name": "Capocollo",
+   "aliases": [],
+   "wiki": "Capocollo",
+   "popularity": 37762
+  },
+  {
+   "name": "Pancetta",
+   "aliases": [],
+   "wiki": "Pancetta",
+   "popularity": 15914
+  },
+  {
+   "name": "Guanciale",
+   "aliases": [],
+   "wiki": "Guanciale",
+   "popularity": 24796
+  },
+  {
+   "name": "Coppa",
+   "aliases": [],
+   "wiki": "Coppa",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Burrata",
+   "aliases": [],
+   "wiki": "Burrata",
+   "popularity": 30082
+  },
+  {
+   "name": "Mozzarella",
+   "aliases": [],
+   "wiki": "Mozzarella",
+   "popularity": 23294
+  },
+  {
+   "name": "Parmigiano-Reggiano",
+   "aliases": [
+    "parmesan"
+   ],
+   "wiki": "Parmesan",
+   "popularity": 38318
+  },
+  {
+   "name": "Pecorino Romano",
+   "aliases": [],
+   "wiki": "Pecorino romano",
+   "popularity": 14878
+  },
+  {
+   "name": "Gorgonzola",
+   "aliases": [],
+   "wiki": "Gorgonzola",
+   "popularity": 16959
+  },
+  {
+   "name": "Ricotta",
+   "aliases": [],
+   "wiki": "Ricotta",
+   "popularity": 19286
+  },
+  {
+   "name": "Mascarpone",
+   "aliases": [],
+   "wiki": "Mascarpone",
+   "popularity": 33487
+  },
+  {
+   "name": "Provolone",
+   "aliases": [],
+   "wiki": "Provolone",
+   "popularity": 15023
+  },
+  {
+   "name": "Fontina",
+   "aliases": [],
+   "wiki": "Fontina",
+   "popularity": 6863
+  },
+  {
+   "name": "Taleggio",
+   "aliases": [],
+   "wiki": "Taleggio",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Caprese",
+   "aliases": [],
+   "wiki": "Caprese",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Insalata caprese",
+   "aliases": [],
+   "wiki": "Caprese salad",
+   "popularity": 13263
+  },
+  {
+   "name": "Fritto misto",
+   "aliases": [],
+   "wiki": "Fritto misto",
+   "popularity": 2632
+  },
+  {
+   "name": "Calamari fritti",
+   "aliases": [
+    "fried calamari"
+   ],
+   "wiki": "Squid as food",
+   "popularity": 17397
+  },
+  {
+   "name": "Baccalà",
+   "aliases": [],
+   "wiki": "Dried and salted cod",
+   "popularity": 8457
+  },
+  {
+   "name": "Sarde in saor",
+   "aliases": [],
+   "wiki": "Sarde in saor",
+   "popularity": 902
+  },
+  {
+   "name": "Pasta con le sarde",
+   "aliases": [],
+   "wiki": "Pasta con le sarde",
+   "popularity": 1591
+  },
+  {
+   "name": "Caponata",
+   "aliases": [],
+   "wiki": "Caponata",
+   "popularity": 15664
+  },
+  {
+   "name": "Panelle",
+   "aliases": [],
+   "wiki": "Panella",
+   "popularity": 2377
+  },
+  {
+   "name": "Sfincione",
+   "aliases": [],
+   "wiki": "Sicilian pizza",
+   "popularity": 11137
+  },
+  {
+   "name": "Pane cunzato",
+   "aliases": [],
+   "wiki": "Pane cunzato",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Piadina",
+   "aliases": [],
+   "wiki": "Piadina romagnola",
+   "popularity": 4057
+  },
+  {
+   "name": "Panini",
+   "aliases": [
+    "panino"
+   ],
+   "wiki": "Panini (sandwich)",
+   "popularity": 16649
+  },
+  {
+   "name": "Focaccia barese",
+   "aliases": [],
+   "wiki": "Focaccia barese",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Grissini",
+   "aliases": [],
+   "wiki": "Breadstick",
+   "popularity": 3860
+  },
+  {
+   "name": "Taralli",
+   "aliases": [],
+   "wiki": "Taralli",
+   "popularity": 6474
+  },
+  {
+   "name": "Pizza margherita",
+   "aliases": [],
+   "wiki": "Pizza Margherita",
+   "popularity": 38430
+  },
+  {
+   "name": "Pizza marinara",
+   "aliases": [],
+   "wiki": "Pizza marinara",
+   "popularity": 7881
+  },
+  {
+   "name": "Neapolitan pizza",
+   "aliases": [],
+   "wiki": "Neapolitan pizza",
+   "popularity": 25375
+  },
+  {
+   "name": "Pizza al taglio",
+   "aliases": [],
+   "wiki": "Pizza al taglio",
+   "popularity": 3998
+  },
+  {
+   "name": "Pinsa",
+   "aliases": [],
+   "wiki": "Pinsa",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Panzerotti",
+   "aliases": [],
+   "wiki": "Panzerotti",
+   "popularity": 10733
+  },
+  {
+   "name": "Sfogliatella",
+   "aliases": [],
+   "wiki": "Sfogliatella",
+   "popularity": 18573
+  },
+  {
+   "name": "Zeppole",
+   "aliases": [],
+   "wiki": "Zeppole",
+   "popularity": 8931
+  },
+  {
+   "name": "Bomboloni",
+   "aliases": [],
+   "wiki": "Bomboloni",
+   "popularity": 84
+  },
+  {
+   "name": "Maritozzo",
+   "aliases": [],
+   "wiki": "Maritozzo",
+   "popularity": 7957
+  },
+  {
+   "name": "Cornetto",
+   "aliases": [],
+   "wiki": "Cornetto",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Zabaglione",
+   "aliases": [],
+   "wiki": "Zabaione",
+   "popularity": 12495
+  },
+  {
+   "name": "Semifreddo",
+   "aliases": [],
+   "wiki": "Semifreddo",
+   "popularity": 8992
+  },
+  {
+   "name": "Torta caprese",
+   "aliases": [],
+   "wiki": "Torta caprese",
+   "popularity": 4072
+  },
+  {
+   "name": "Cassata",
+   "aliases": [],
+   "wiki": "Cassata",
+   "popularity": 9306
+  },
+  {
+   "name": "Zuppa inglese",
+   "aliases": [],
+   "wiki": "Zuppa inglese",
+   "popularity": 6481
+  },
+  {
+   "name": "Panforte",
+   "aliases": [],
+   "wiki": "Panforte",
+   "popularity": 3487
+  },
+  {
+   "name": "Pandoro",
+   "aliases": [],
+   "wiki": "Pandoro",
+   "popularity": 12746
+  },
+  {
+   "name": "Colomba pasquale",
+   "aliases": [
+    "colomba"
+   ],
+   "wiki": "Colomba pasquale",
+   "popularity": 1444
+  },
+  {
+   "name": "Amaretti",
+   "aliases": [],
+   "wiki": "Amaretto (disambiguation)",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Cantucci",
+   "aliases": [],
+   "wiki": "Biscotti",
+   "popularity": 14306
+  },
+  {
+   "name": "Pizzelle",
+   "aliases": [],
+   "wiki": "Pizzelle",
+   "popularity": 6479
+  },
+  {
+   "name": "Struffoli",
+   "aliases": [],
+   "wiki": "Struffoli",
+   "popularity": 4110
+  },
+  {
+   "name": "Torrone",
+   "aliases": [],
+   "wiki": "Turrón",
+   "popularity": 13420
+  },
+  {
+   "name": "Granita",
+   "aliases": [],
+   "wiki": "Granita",
+   "popularity": 7418
+  },
+  {
+   "name": "Sorbetto",
+   "aliases": [],
+   "wiki": "Sorbet",
+   "popularity": 14020
+  },
+  {
+   "name": "Cappuccino",
+   "aliases": [],
+   "wiki": "Cappuccino",
+   "popularity": 34622
+  },
+  {
+   "name": "Latte",
+   "aliases": [],
+   "wiki": "Latte",
+   "popularity": 26249
+  },
+  {
+   "name": "Macchiato",
+   "aliases": [
+    "caffè macchiato"
+   ],
+   "wiki": "Caffè macchiato",
+   "popularity": 15991
+  },
+  {
+   "name": "Negroni",
+   "aliases": [],
+   "wiki": "Negroni",
+   "popularity": 59532
+  },
+  {
+   "name": "Aperol spritz",
+   "aliases": [
+    "spritz"
+   ],
+   "wiki": "Spritz (cocktail)",
+   "popularity": 26379
+  },
+  {
+   "name": "Bellini",
+   "aliases": [],
+   "wiki": "Bellini",
+   "popularity": 802
+  },
+  {
+   "name": "Prosecco",
+   "aliases": [],
+   "wiki": "Prosecco",
+   "popularity": 30010
+  },
+  {
+   "name": "Chianti",
+   "aliases": [],
+   "wiki": "Chianti",
+   "popularity": 15525
+  },
+  {
+   "name": "Grappa",
+   "aliases": [],
+   "wiki": "Grappa",
+   "popularity": 26714
+  },
+  {
+   "name": "Sambuca",
+   "aliases": [],
+   "wiki": "Sambuca",
+   "popularity": 25430
+  },
+  {
+   "name": "Amaretto",
+   "aliases": [],
+   "wiki": "Amaretto",
+   "popularity": 34544
+  },
+  {
+   "name": "Olive oil",
+   "aliases": [],
+   "wiki": "Olive oil",
+   "popularity": 31542
+  },
+  {
+   "name": "Balsamic vinegar",
+   "aliases": [],
+   "wiki": "Balsamic vinegar",
+   "popularity": 18356
+  },
+  {
+   "name": "Gelato al pistacchio",
+   "aliases": [],
+   "wiki": "Gelato al pistacchio",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Pistachio cream",
+   "aliases": [],
+   "wiki": "Pistachio cream",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Antipasti",
+   "aliases": [],
+   "wiki": "Antipasto",
+   "popularity": 12792
+  },
+  {
+   "name": "Bruschetta al pomodoro",
+   "aliases": [],
+   "wiki": "Bruschetta al pomodoro",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Crostini",
+   "aliases": [],
+   "wiki": "Crostini",
+   "popularity": 3652
+  },
+  {
+   "name": "Fettunta",
+   "aliases": [],
+   "wiki": "Bruschetta",
+   "popularity": 24306
+  },
+  {
+   "name": "Gnudi",
+   "aliases": [],
+   "wiki": "Gnudi",
+   "popularity": 6514
+  },
+  {
+   "name": "Pici cacio e pepe",
+   "aliases": [],
+   "wiki": "Pici cacio e pepe",
+   "popularity": null,
+   "flag": "missing-page"
   }
  ]
 }

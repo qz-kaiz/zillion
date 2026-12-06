@@ -1,6 +1,6 @@
 {
  "id": "food-soda",
- "fetchedAt": "2026-12-06T10:09:36.939Z",
+ "fetchedAt": "2026-12-06T12:02:23.525Z",
  "popularity": "pageviews",
  "answers": [
   {
@@ -298,6 +298,978 @@
    "aliases": [],
    "wiki": "Orangina",
    "popularity": 11403
+  },
+  {
+   "name": "Cherry Coke",
+   "aliases": [],
+   "wiki": "Coca-Cola Cherry",
+   "popularity": 7322
+  },
+  {
+   "name": "Vanilla Coke",
+   "aliases": [],
+   "wiki": "Coca-Cola Vanilla",
+   "popularity": 5114
+  },
+  {
+   "name": "Coca-Cola Cherry Zero",
+   "aliases": [
+    "cherry coke zero"
+   ],
+   "wiki": "Coca-Cola Cherry",
+   "popularity": 7322
+  },
+  {
+   "name": "Diet Pepsi",
+   "aliases": [],
+   "wiki": "Diet Pepsi",
+   "popularity": 5596
+  },
+  {
+   "name": "Pepsi Zero Sugar",
+   "aliases": [],
+   "wiki": "Pepsi Zero Sugar",
+   "popularity": 10182
+  },
+  {
+   "name": "Crystal Pepsi",
+   "aliases": [],
+   "wiki": "Crystal Pepsi",
+   "popularity": 15061
+  },
+  {
+   "name": "Pepsi Wild Cherry",
+   "aliases": [
+    "wild cherry pepsi"
+   ],
+   "wiki": "Pepsi Wild Cherry",
+   "popularity": 1969
+  },
+  {
+   "name": "Mountain Dew Code Red",
+   "aliases": [
+    "code red"
+   ],
+   "wiki": "Mountain Dew Code Red",
+   "popularity": 3396
+  },
+  {
+   "name": "Mountain Dew Baja Blast",
+   "aliases": [
+    "baja blast"
+   ],
+   "wiki": "Baja Blast",
+   "popularity": 12964
+  },
+  {
+   "name": "Mountain Dew Voltage",
+   "aliases": [
+    "voltage"
+   ],
+   "wiki": "Mountain Dew Voltage",
+   "popularity": 1301
+  },
+  {
+   "name": "Diet Mountain Dew",
+   "aliases": [],
+   "wiki": "Diet Mountain Dew",
+   "popularity": 1334
+  },
+  {
+   "name": "Diet Dr Pepper",
+   "aliases": [],
+   "wiki": "Dr Pepper",
+   "popularity": 88622
+  },
+  {
+   "name": "Dr Pepper Zero",
+   "aliases": [
+    "dr pepper zero sugar"
+   ],
+   "wiki": "Dr Pepper",
+   "popularity": 88622
+  },
+  {
+   "name": "Dr Pepper Cherry",
+   "aliases": [],
+   "wiki": "Dr Pepper",
+   "popularity": 88622
+  },
+  {
+   "name": "Mr. Pibb",
+   "aliases": [
+    "pibb xtra"
+   ],
+   "wiki": "Mr. Pibb",
+   "popularity": 20403
+  },
+  {
+   "name": "Dr. Thunder",
+   "aliases": [],
+   "wiki": "List of Walmart brands",
+   "popularity": 9076
+  },
+  {
+   "name": "Mr. Fizz",
+   "aliases": [],
+   "wiki": "Mr. Fizz",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Starry",
+   "aliases": [],
+   "wiki": "Starry (drink)",
+   "popularity": 15350
+  },
+  {
+   "name": "Sprite Zero",
+   "aliases": [],
+   "wiki": "Sprite Zero Sugar",
+   "popularity": 3028
+  },
+  {
+   "name": "Sprite Cranberry",
+   "aliases": [],
+   "wiki": "Sprite (drink)",
+   "popularity": 22833
+  },
+  {
+   "name": "7UP Zero",
+   "aliases": [],
+   "wiki": "7UP Zero",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Diet 7UP",
+   "aliases": [],
+   "wiki": "Diet 7UP",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sierra Mist",
+   "aliases": [],
+   "wiki": "Sierra Mist",
+   "popularity": 12497
+  },
+  {
+   "name": "Fanta Orange",
+   "aliases": [],
+   "wiki": "Fanta Orange",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Fanta Grape",
+   "aliases": [],
+   "wiki": "Fanta Grape",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Fanta Strawberry",
+   "aliases": [],
+   "wiki": "Fanta Strawberry",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Fanta Pineapple",
+   "aliases": [],
+   "wiki": "Fanta Pineapple",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Orange Crush",
+   "aliases": [],
+   "wiki": "Crush (drink)",
+   "popularity": 8109
+  },
+  {
+   "name": "Grape Crush",
+   "aliases": [],
+   "wiki": "Grape Crush",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sunkist Orange",
+   "aliases": [],
+   "wiki": "Sunkist Orange",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Stewart's Fountain Classics",
+   "aliases": [
+    "stewart's"
+   ],
+   "wiki": "Stewart's Fountain Classics",
+   "popularity": 1634
+  },
+  {
+   "name": "IBC Root Beer",
+   "aliases": [
+    "IBC"
+   ],
+   "wiki": "IBC Root Beer",
+   "popularity": 2582
+  },
+  {
+   "name": "Dad's Root Beer",
+   "aliases": [],
+   "wiki": "Dad's Root Beer",
+   "popularity": 2652
+  },
+  {
+   "name": "Sprecher",
+   "aliases": [],
+   "wiki": "Sprecher",
+   "popularity": 45
+  },
+  {
+   "name": "Hires Root Beer",
+   "aliases": [],
+   "wiki": "Hires Root Beer",
+   "popularity": 6529
+  },
+  {
+   "name": "Frostie Root Beer",
+   "aliases": [],
+   "wiki": "Frostie Root Beer",
+   "popularity": 1629
+  },
+  {
+   "name": "Cream soda",
+   "aliases": [],
+   "wiki": "Cream soda",
+   "popularity": 14702
+  },
+  {
+   "name": "A&W Cream Soda",
+   "aliases": [],
+   "wiki": "A&W Cream Soda",
+   "popularity": 1282
+  },
+  {
+   "name": "Birch beer",
+   "aliases": [],
+   "wiki": "Birch beer",
+   "popularity": 7004
+  },
+  {
+   "name": "Sarsaparilla",
+   "aliases": [],
+   "wiki": "Sarsaparilla",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Ginger beer",
+   "aliases": [],
+   "wiki": "Ginger beer",
+   "popularity": 17105
+  },
+  {
+   "name": "Reed's",
+   "aliases": [],
+   "wiki": "Reed's",
+   "popularity": 555
+  },
+  {
+   "name": "Bundaberg",
+   "aliases": [],
+   "wiki": "Bundaberg",
+   "popularity": 7719
+  },
+  {
+   "name": "Fever-Tree",
+   "aliases": [],
+   "wiki": "Fever-Tree",
+   "popularity": 3635
+  },
+  {
+   "name": "Tonic water",
+   "aliases": [
+    "tonic"
+   ],
+   "wiki": "Tonic water",
+   "popularity": 28880
+  },
+  {
+   "name": "Club soda",
+   "aliases": [],
+   "wiki": "Club soda",
+   "popularity": 11096
+  },
+  {
+   "name": "Seltzer",
+   "aliases": [
+    "sparkling water"
+   ],
+   "wiki": "Carbonated water",
+   "popularity": 23946
+  },
+  {
+   "name": "Perrier",
+   "aliases": [],
+   "wiki": "Perrier",
+   "popularity": 9480
+  },
+  {
+   "name": "San Pellegrino",
+   "aliases": [
+    "S.Pellegrino"
+   ],
+   "wiki": "S.Pellegrino",
+   "popularity": 12565
+  },
+  {
+   "name": "Topo Chico",
+   "aliases": [],
+   "wiki": "Topo Chico",
+   "popularity": 8750
+  },
+  {
+   "name": "Bubly",
+   "aliases": [],
+   "wiki": "Bubly Sparkling Water",
+   "popularity": 2620
+  },
+  {
+   "name": "Spindrift",
+   "aliases": [],
+   "wiki": "Spindrift",
+   "popularity": 2782
+  },
+  {
+   "name": "Polar",
+   "aliases": [],
+   "wiki": "Polar Beverages",
+   "popularity": 4426
+  },
+  {
+   "name": "Waterloo",
+   "aliases": [],
+   "wiki": "Waterloo",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Zevia",
+   "aliases": [],
+   "wiki": "Zevia",
+   "popularity": 2212
+  },
+  {
+   "name": "Hansen's",
+   "aliases": [],
+   "wiki": "Monster Beverage",
+   "popularity": 18159
+  },
+  {
+   "name": "Blue Sky",
+   "aliases": [],
+   "wiki": "Blue Sky",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Jones Soda",
+   "aliases": [],
+   "wiki": "Jones Soda",
+   "popularity": 4909
+  },
+  {
+   "name": "Boylan Bottling",
+   "aliases": [
+    "boylan"
+   ],
+   "wiki": "Boylan Bottling",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Moxie",
+   "aliases": [],
+   "wiki": "Moxie",
+   "popularity": 25503
+  },
+  {
+   "name": "Ale-8-One",
+   "aliases": [],
+   "wiki": "Ale-8-One",
+   "popularity": 4118
+  },
+  {
+   "name": "Sun Drop",
+   "aliases": [],
+   "wiki": "Sun Drop",
+   "popularity": 6371
+  },
+  {
+   "name": "Citrus Cooler",
+   "aliases": [],
+   "wiki": "Citrus Cooler",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mello Yello",
+   "aliases": [],
+   "wiki": "Mello Yello",
+   "popularity": 12712
+  },
+  {
+   "name": "Surge",
+   "aliases": [],
+   "wiki": "Surge",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Bawls",
+   "aliases": [],
+   "wiki": "Bawls",
+   "popularity": 3888
+  },
+  {
+   "name": "Josta",
+   "aliases": [],
+   "wiki": "Josta",
+   "popularity": 2207
+  },
+  {
+   "name": "Slice",
+   "aliases": [],
+   "wiki": "Slice (drink)",
+   "popularity": 5485
+  },
+  {
+   "name": "Grapette",
+   "aliases": [],
+   "wiki": "Grapette",
+   "popularity": 1343
+  },
+  {
+   "name": "Nehi",
+   "aliases": [],
+   "wiki": "Nehi",
+   "popularity": 8549
+  },
+  {
+   "name": "NuGrape",
+   "aliases": [],
+   "wiki": "NuGrape",
+   "popularity": 1368
+  },
+  {
+   "name": "Squirt",
+   "aliases": [],
+   "wiki": "Squirt",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Fresca",
+   "aliases": [],
+   "wiki": "Fresca",
+   "popularity": 12602
+  },
+  {
+   "name": "Kist",
+   "aliases": [],
+   "wiki": "Kist",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Barq's Red Creme Soda",
+   "aliases": [],
+   "wiki": "Barq's Red Creme Soda",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Big Red",
+   "aliases": [],
+   "wiki": "Big Red",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Big Blue",
+   "aliases": [],
+   "wiki": "IBM",
+   "popularity": 125304
+  },
+  {
+   "name": "Peach Nehi",
+   "aliases": [],
+   "wiki": "Peach Nehi",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Jarritos Mandarin",
+   "aliases": [],
+   "wiki": "Jarritos Mandarin",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mexican Coke",
+   "aliases": [
+    "mexican coca-cola"
+   ],
+   "wiki": "Coca-Cola",
+   "popularity": 146116
+  },
+  {
+   "name": "Sidral Mundet",
+   "aliases": [],
+   "wiki": "Sidral Mundet",
+   "popularity": 1277
+  },
+  {
+   "name": "Sangría Señorial",
+   "aliases": [],
+   "wiki": "Sangría Señorial",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Manzanita Sol",
+   "aliases": [],
+   "wiki": "Manzanita Sol",
+   "popularity": 1551
+  },
+  {
+   "name": "Squirt",
+   "aliases": [],
+   "wiki": "Squirt",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Topo Chico Twist",
+   "aliases": [],
+   "wiki": "Topo Chico Twist",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Kola Champagne",
+   "aliases": [],
+   "wiki": "Ángel Rivero Méndez",
+   "popularity": 522
+  },
+  {
+   "name": "Kola Real",
+   "aliases": [],
+   "wiki": "Kola Real",
+   "popularity": 1248
+  },
+  {
+   "name": "Guaraná Antarctica",
+   "aliases": [
+    "guarana"
+   ],
+   "wiki": "Guaraná Antarctica",
+   "popularity": 8130
+  },
+  {
+   "name": "Inca Kola",
+   "aliases": [],
+   "wiki": "Inca Kola",
+   "popularity": 10530
+  },
+  {
+   "name": "Pony Malta",
+   "aliases": [],
+   "wiki": "Pony Malta",
+   "popularity": 904
+  },
+  {
+   "name": "Malta",
+   "aliases": [],
+   "wiki": "Malta",
+   "popularity": 295033
+  },
+  {
+   "name": "Irn-Bru",
+   "aliases": [],
+   "wiki": "Irn-Bru",
+   "popularity": 43518
+  },
+  {
+   "name": "Tizer",
+   "aliases": [],
+   "wiki": "Tizer",
+   "popularity": 4258
+  },
+  {
+   "name": "Vimto",
+   "aliases": [],
+   "wiki": "Vimto",
+   "popularity": 13243
+  },
+  {
+   "name": "Lilt",
+   "aliases": [],
+   "wiki": "Lilt",
+   "popularity": 5972
+  },
+  {
+   "name": "Tango",
+   "aliases": [],
+   "wiki": "Tango (drink)",
+   "popularity": 4452
+  },
+  {
+   "name": "Lucozade",
+   "aliases": [],
+   "wiki": "Lucozade",
+   "popularity": 20437
+  },
+  {
+   "name": "Ribena",
+   "aliases": [],
+   "wiki": "Ribena",
+   "popularity": 12660
+  },
+  {
+   "name": "Almdudler",
+   "aliases": [],
+   "wiki": "Almdudler",
+   "popularity": 5775
+  },
+  {
+   "name": "Fritz-Kola",
+   "aliases": [],
+   "wiki": "Fritz-kola",
+   "popularity": 6181
+  },
+  {
+   "name": "Club-Mate",
+   "aliases": [],
+   "wiki": "Club-Mate",
+   "popularity": 6643
+  },
+  {
+   "name": "Afri-Cola",
+   "aliases": [],
+   "wiki": "Afri Cola",
+   "popularity": 3063
+  },
+  {
+   "name": "Bionade",
+   "aliases": [],
+   "wiki": "Bionade",
+   "popularity": 533
+  },
+  {
+   "name": "Chinotto",
+   "aliases": [],
+   "wiki": "Citrus myrtifolia",
+   "popularity": 4718
+  },
+  {
+   "name": "Aranciata",
+   "aliases": [],
+   "wiki": "Orange soft drink",
+   "popularity": 2238
+  },
+  {
+   "name": "Sanpellegrino Limonata",
+   "aliases": [
+    "limonata"
+   ],
+   "wiki": "Sanpellegrino Limonata",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Mirinda",
+   "aliases": [],
+   "wiki": "Mirinda",
+   "popularity": 10623
+  },
+  {
+   "name": "Thums Up",
+   "aliases": [],
+   "wiki": "Thums Up",
+   "popularity": 17729
+  },
+  {
+   "name": "Limca",
+   "aliases": [],
+   "wiki": "Limca",
+   "popularity": 4951
+  },
+  {
+   "name": "Maaza",
+   "aliases": [],
+   "wiki": "Maaza",
+   "popularity": 3849
+  },
+  {
+   "name": "Frooti",
+   "aliases": [],
+   "wiki": "Frooti",
+   "popularity": 2006
+  },
+  {
+   "name": "Calpis Soda",
+   "aliases": [],
+   "wiki": "Calpis",
+   "popularity": 14407
+  },
+  {
+   "name": "Melon Cream Soda",
+   "aliases": [
+    "melon soda"
+   ],
+   "wiki": "Cream soda",
+   "popularity": 14702
+  },
+  {
+   "name": "Mitsuya Cider",
+   "aliases": [],
+   "wiki": "Mitsuya Cider",
+   "popularity": 3089
+  },
+  {
+   "name": "Pocari Sweat",
+   "aliases": [],
+   "wiki": "Pocari Sweat",
+   "popularity": 17650
+  },
+  {
+   "name": "Chilsung Cider",
+   "aliases": [],
+   "wiki": "Lotte Chilsung",
+   "popularity": 1790
+  },
+  {
+   "name": "Milkis",
+   "aliases": [],
+   "wiki": "Milkis",
+   "popularity": 5465
+  },
+  {
+   "name": "Sarsi",
+   "aliases": [],
+   "wiki": "Sarsi",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Royal Tru-Orange",
+   "aliases": [
+    "royal"
+   ],
+   "wiki": "Royal Tru",
+   "popularity": 2601
+  },
+  {
+   "name": "Pop Cola",
+   "aliases": [],
+   "wiki": "Pop Cola",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Sprite Lemon+",
+   "aliases": [],
+   "wiki": "Sprite Lemon+",
+   "popularity": 728
+  },
+  {
+   "name": "Kickapoo Joy Juice",
+   "aliases": [],
+   "wiki": "Kickapoo Joy Juice",
+   "popularity": 2937
+  },
+  {
+   "name": "Diet Rite",
+   "aliases": [],
+   "wiki": "Diet Rite",
+   "popularity": 3897
+  },
+  {
+   "name": "Faygo Rock & Rye",
+   "aliases": [
+    "rock and rye"
+   ],
+   "wiki": "Faygo",
+   "popularity": 17716
+  },
+  {
+   "name": "Red Pop",
+   "aliases": [],
+   "wiki": "Red Pop",
+   "popularity": 1332
+  },
+  {
+   "name": "Cactus Cooler",
+   "aliases": [],
+   "wiki": "Cactus Cooler",
+   "popularity": 4205
+  },
+  {
+   "name": "Hawaiian Punch",
+   "aliases": [],
+   "wiki": "Hawaiian Punch",
+   "popularity": 5074
+  },
+  {
+   "name": "POG",
+   "aliases": [],
+   "wiki": "POG",
+   "popularity": null,
+   "flag": "disambiguation"
+  },
+  {
+   "name": "Aloha Maid",
+   "aliases": [],
+   "wiki": "Aloha Maid",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Shasta Cola",
+   "aliases": [],
+   "wiki": "Shasta Beverages",
+   "popularity": 6002
+  },
+  {
+   "name": "Pepsi Blue",
+   "aliases": [],
+   "wiki": "Pepsi Blue",
+   "popularity": 4944
+  },
+  {
+   "name": "Mountain Dew Livewire",
+   "aliases": [],
+   "wiki": "Mountain Dew Livewire",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Monster Energy",
+   "aliases": [],
+   "wiki": "Monster Energy",
+   "popularity": 66830
+  },
+  {
+   "name": "Rockstar",
+   "aliases": [],
+   "wiki": "Rockstar Energy",
+   "popularity": 10264
+  },
+  {
+   "name": "Celsius",
+   "aliases": [],
+   "wiki": "Celsius Holdings",
+   "popularity": 17727
+  },
+  {
+   "name": "Bang",
+   "aliases": [],
+   "wiki": "Bang Energy",
+   "popularity": 8841
+  },
+  {
+   "name": "Prime",
+   "aliases": [],
+   "wiki": "Prime (drink)",
+   "popularity": 27069
+  },
+  {
+   "name": "Ghost Energy",
+   "aliases": [],
+   "wiki": "Ghost Energy",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Gatorade",
+   "aliases": [],
+   "wiki": "Gatorade",
+   "popularity": 32437
+  },
+  {
+   "name": "Powerade",
+   "aliases": [],
+   "wiki": "Powerade",
+   "popularity": 8067
+  },
+  {
+   "name": "Vitaminwater",
+   "aliases": [],
+   "wiki": "Energy Brands",
+   "popularity": 5867
+  },
+  {
+   "name": "Snapple",
+   "aliases": [],
+   "wiki": "Snapple",
+   "popularity": 13027
+  },
+  {
+   "name": "Arizona Iced Tea",
+   "aliases": [
+    "arizona"
+   ],
+   "wiki": "AriZona Beverages",
+   "popularity": null,
+   "flag": "missing-page"
+  },
+  {
+   "name": "Lipton",
+   "aliases": [],
+   "wiki": "Lipton",
+   "popularity": 18411
+  },
+  {
+   "name": "Brisk",
+   "aliases": [],
+   "wiki": "Brisk (drink)",
+   "popularity": 2913
+  },
+  {
+   "name": "Sweet tea",
+   "aliases": [],
+   "wiki": "Sweet tea",
+   "popularity": 5963
+  },
+  {
+   "name": "Lemonade",
+   "aliases": [],
+   "wiki": "Lemonade",
+   "popularity": 14493
+  },
+  {
+   "name": "Kombucha",
+   "aliases": [],
+   "wiki": "Kombucha",
+   "popularity": 70829
+  },
+  {
+   "name": "Olipop",
+   "aliases": [],
+   "wiki": "Olipop",
+   "popularity": 9080
+  },
+  {
+   "name": "Poppi",
+   "aliases": [],
+   "wiki": "Poppi",
+   "popularity": 698
   }
  ]
 }

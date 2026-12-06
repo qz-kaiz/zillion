@@ -35,6 +35,11 @@ export interface GameSession {
   start(): void;
   /** Judge and record the player's answer. Late submissions count as blank. */
   submit(raw: string): Promise<Answer>;
+  /**
+   * Try an answer. An invalid one leaves the question open so the player can
+   * type again; a valid one (or a late one, as blank) closes it.
+   */
+  attempt(raw: string): Promise<AttemptResult>;
   /** Close the current question with a blank answer (timer ran out). */
   timeout(): Promise<Answer>;
   next(): void;
@@ -42,6 +47,10 @@ export interface GameSession {
   /** Most common valid answers for a question, for the reveal and end screens. */
   topAnswers(questionId: QuestionId, n?: number): Promise<RankedAnswer[]>;
 }
+
+export type AttemptResult =
+  | { kind: 'retry'; reason: 'invalid' | 'empty' }
+  | { kind: 'done'; answer: Answer };
 
 export interface RankedAnswer {
   answerId: string;
@@ -122,6 +131,19 @@ export function createGameSession(
       round = startRound(round, clock());
     },
     submit: (raw) => close(raw),
+    async attempt(raw) {
+      const q = question();
+      if (!q || round.status !== 'in-question') throw new Error('No question is open');
+      if (isExpired(round, q.timeLimitSec, clock())) return { kind: 'done', answer: await close('') };
+      if (!raw.trim()) return { kind: 'retry', reason: 'empty' };
+      if (!matchers.get(q.id)!.match(raw).answerId) {
+        void deps.rarity
+          .recordAnswer?.({ playerId: player.id, questionId: q.id, answerId: null, raw, mode: deps.mode ?? 'solo' })
+          ?.catch(() => {});
+        return { kind: 'retry', reason: 'invalid' };
+      }
+      return { kind: 'done', answer: await close(raw) };
+    },
     timeout: () => close(''),
     next() {
       round = nextQuestion(round, clock());

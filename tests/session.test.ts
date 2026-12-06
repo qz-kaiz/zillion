@@ -118,6 +118,34 @@ describe('game session', () => {
     ]);
   });
 
+  it('lets the player retry after an invalid answer, logging the miss', async () => {
+    const recorded: { answerId: string | null; raw: string }[] = [];
+    let now = 0;
+    const s = createGameSession({ id: 'p', displayName: 'P' }, ['q1', 'q2'], {
+      questions,
+      clock: () => now,
+      rarity: { getStats: async (id) => stats[id]!, recordAnswer: async (x) => void recorded.push(x) },
+    });
+    s.start();
+    expect(await s.attempt('Green')).toEqual({ kind: 'retry', reason: 'invalid' });
+    expect(await s.attempt('   ')).toEqual({ kind: 'retry', reason: 'empty' });
+    expect(s.round.status).toBe('in-question');
+    now = 3000;
+    const r = await s.attempt('Yellow');
+    expect(r.kind).toBe('done');
+    expect(r.kind === 'done' && r.answer).toMatchObject({ matchedAnswerId: 'yellow', points: 70, elapsedMs: 3000 });
+    expect(recorded.map((x) => x.answerId)).toEqual([null, 'yellow']);
+  });
+
+  it('closes the question as blank when an attempt arrives too late', async () => {
+    let now = 0;
+    const s = createGameSession({ id: 'p', displayName: 'P' }, ['q1', 'q2'], { questions, rarity, clock: () => now });
+    s.start();
+    now = 30_000;
+    const r = await s.attempt('Red');
+    expect(r.kind === 'done' && r.answer).toMatchObject({ raw: '', points: 0 });
+  });
+
   it('rejects unknown question ids up front', () => {
     expect(() =>
       createGameSession({ id: 'p', displayName: 'P' }, ['nope'], { questions, rarity }),

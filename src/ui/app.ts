@@ -86,17 +86,48 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
     const secs = h('span', { class: 'timer-secs' }, String(q.timeLimitSec));
     const bar = h('div', { class: 'timer-fill' });
 
+    const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
+    let noticeTimer: number | undefined;
+    const showNotice = (text: string) => {
+      notice.textContent = text;
+      notice.classList.remove('show');
+      void notice.offsetWidth;
+      notice.classList.add('show');
+      input.classList.remove('shake');
+      void input.offsetWidth;
+      input.classList.add('shake');
+      window.clearTimeout(noticeTimer);
+      noticeTimer = window.setTimeout(() => notice.classList.remove('show'), 1600);
+    };
+
     let done = false;
-    const finish = async (raw: string | null) => {
-      if (done) return;
+    let busy = false;
+    const land = async (answer: Answer) => {
       done = true;
       stopTimer();
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
-      const answer = raw === null ? await session.timeout() : await session.submit(raw);
       await launchSequence(answer);
       revealScreen(q, answer);
+    };
+    const finish = async (raw: string | null) => {
+      if (done || busy) return;
+      if (raw === null) {
+        done = true;
+        await land(await session.timeout());
+        return;
+      }
+      busy = true;
+      const result = await session.attempt(raw);
+      busy = false;
+      if (done) return;
+      if (result.kind === 'done') {
+        await land(result.answer);
+        return;
+      }
+      showNotice(result.reason === 'invalid' ? 'Not a valid answer. Try again!' : 'Type an answer first');
+      input.select();
     };
 
     const form = h(
@@ -105,11 +136,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory): void {
         class: 'answer-bar',
         onsubmit: (e: Event) => {
           e.preventDefault();
-          if (input.value.trim()) void finish(input.value);
-          else input.focus();
+          void finish(input.value);
         },
       },
       h('div', { class: 'timer' }, secs, h('div', { class: 'timer-track' }, bar)),
+      notice,
       h('div', { class: 'answer-row' }, input, submitBtn),
     );
 

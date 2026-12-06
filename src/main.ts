@@ -4,7 +4,7 @@ import { questionBank } from './content';
 import { pickQuestions } from './core/round';
 import { createGameSession } from './core/session';
 import { createBlendedRarityProvider } from './services/blendedRarity';
-import { createFakeRarityProvider } from './services/fakeRarity';
+import { createPopularityRarityProvider } from './services/popularityRarity';
 import { localPlayer } from './services/player';
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { mountApp } from './ui/app';
@@ -15,8 +15,8 @@ import { createSupabaseTransport } from './services/supabaseRoom';
 import './ui/styles.css';
 
 const questions = questionBank.questions;
-// Until a question has a few hundred real answers, the seeded estimate fills in.
-const prior = createFakeRarityProvider(questions);
+// Until a question has a few hundred real answers, the popularity estimate fills in.
+const prior = createPopularityRarityProvider(questions);
 const real = createSupabaseRarityProvider({ url: SUPABASE_URL, key: SUPABASE_KEY });
 const rarity = createBlendedRarityProvider(real, prior, {
   onError: (err) => console.warn('[zillion] rarity backend unavailable, using estimates', err),

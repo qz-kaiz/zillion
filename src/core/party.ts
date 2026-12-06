@@ -94,6 +94,11 @@ export interface PartyState {
   promptNumber: number;
   usedPrompts: QuestionId[];
   said: SaidAnswer[];
+  /**
+   * Someone ran out of time on this prompt. It carries on until another
+   * player misses too, or every other player has had one more turn.
+   */
+  strike: { by: PlayerId; turnsLeft: number } | null;
   turnsTaken: number;
   winnerId: PlayerId | null;
   /** Increases with every event, so clients can tell new events from old. */
@@ -194,6 +199,7 @@ export function createParty(
     promptNumber: 0,
     usedPrompts: [],
     said: [],
+    strike: null,
     turnsTaken: 0,
     winnerId: null,
     seq: 0,
@@ -294,6 +300,7 @@ function newPrompt(state: PartyState, now: number, prompts: PromptSource, startT
     promptNumber: number,
     usedPrompts: [...state.usedPrompts, id],
     said: [],
+    strike: null,
     lap: 0,
     turn: startTurn,
     turnStartedAt: now,
@@ -379,14 +386,35 @@ export function submitPartyAnswer(
   if (s.said.length >= s.promptAnswerCount) {
     return { state: newPrompt(s, now, prompts, index), outcome: { kind: 'ok' } };
   }
-  const lap = wrapped ? s.lap + 1 : s.lap;
-  return {
-    state: { ...s, turn: index, lap, turnStartedAt: now, turnMs: turnMsFor(s.settings, lap) },
-    outcome: { kind: 'ok' },
-  };
+  return { state: passTurn(s, now, prompts, index, wrapped), outcome: { kind: 'ok' } };
 }
 
-/** The active player's timer ran out: they lose a heart and a new prompt starts. */
+/**
+ * Hand the turn to the next player on the same prompt, unless a strike's
+ * circle has come back around, which brings a fresh prompt.
+ */
+function passTurn(
+  s: PartyState,
+  now: number,
+  prompts: PromptSource,
+  index: number,
+  wrapped: boolean,
+  countdown = true,
+): PartyState {
+  if (s.strike && countdown) {
+    const others = activePlayers(s).filter((p) => p.id !== s.strike!.by).length;
+    const turnsLeft = Math.min(s.strike.turnsLeft, others) - 1;
+    if (turnsLeft <= 0) return newPrompt(s, now, prompts, index);
+    s = { ...s, strike: { ...s.strike, turnsLeft } };
+  }
+  const lap = wrapped ? s.lap + 1 : s.lap;
+  return { ...s, turn: index, lap, turnStartedAt: now, turnMs: turnMsFor(s.settings, lap) };
+}
+
+/**
+ * The active player's timer ran out: they lose a heart. The prompt carries on
+ * with the next player until someone else misses or the circle comes back.
+ */
 export function timeoutTurn(state: PartyState, now: number, prompts: PromptSource): PartyState {
   const id = currentPlayerId(state);
   if (!id) return state;
@@ -407,7 +435,12 @@ function loseHeart(state: PartyState, id: PlayerId, now: number, prompts: Prompt
   if (hearts <= 0) s = emit(s, { type: 'eliminated', playerId: id });
   s = { ...s, turnsTaken: s.turnsTaken + 1 };
   if (checkFinished(s)) return finish(s);
-  return newPrompt(s, now, prompts, nextActiveIndex(s, s.turn).index);
+  const { index, wrapped } = nextActiveIndex(s, s.turn);
+  // A second miss on the same prompt: fresh prompt with the next player.
+  if (s.strike && s.strike.by !== id) return newPrompt(s, now, prompts, index);
+  const others = activePlayers(s).filter((p) => p.id !== id).length;
+  s = { ...s, strike: { by: id, turnsLeft: others } };
+  return passTurn(s, now, prompts, index, wrapped, false);
 }
 
 function checkFinished(s: PartyState): boolean {

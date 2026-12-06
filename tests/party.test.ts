@@ -136,16 +136,43 @@ describe('turns', () => {
 });
 
 describe('hearts', () => {
-  it('a timeout costs a heart and starts a new prompt with the next player', () => {
+  it('a timeout costs a heart and the prompt carries on with the next player', () => {
     const { s, src } = started(3);
     const loser = currentPlayerId(s)!;
     expect(timeoutTurn(s, 14_999, src)).toBe(s);
     const t = timeoutTurn(s, 15_000, src);
     expect(playerById(t, loser)!.hearts).toBe(2);
-    expect(t.promptId).toBe('p2');
+    expect(t.promptId).toBe('p1');
+    expect(t.strike).toEqual({ by: loser, turnsLeft: 2 });
     expect(currentPlayerId(t)).toBe(s.order[1]);
     expect(t.turnMs).toBe(15_000);
-    expect(t.events.at(-2)).toMatchObject({ type: 'heart-lost', playerId: loser, hearts: 2 });
+    expect(t.events.at(-1)).toMatchObject({ type: 'heart-lost', playerId: loser, hearts: 2 });
+  });
+
+  it('after a miss, a new prompt starts once the circle comes back to the player who missed', () => {
+    let { s, src } = started(3);
+    const [a, b, c] = s.order as [string, string, string];
+    s = timeoutTurn(s, 15_000, src); // a misses
+    s = submitPartyAnswer(s, b, ok('x'), 15_100, src).state;
+    expect(s.promptId).toBe('p1');
+    expect(currentPlayerId(s)).toBe(c);
+    s = submitPartyAnswer(s, c, ok('y'), 15_200, src).state;
+    expect(s.promptId).toBe('p2');
+    expect(s.strike).toBeNull();
+    expect(currentPlayerId(s)).toBe(a);
+  });
+
+  it('a second player missing on the same prompt brings a new prompt', () => {
+    let { s, src } = started(4);
+    const [a, b, c] = s.order as [string, string, string];
+    s = timeoutTurn(s, 15_000, src); // a misses
+    expect(currentPlayerId(s)).toBe(b);
+    s = timeoutTurn(s, 30_000, src); // b misses too
+    expect(playerById(s, a)!.hearts).toBe(2);
+    expect(playerById(s, b)!.hearts).toBe(2);
+    expect(s.promptId).toBe('p2');
+    expect(s.strike).toBeNull();
+    expect(currentPlayerId(s)).toBe(c);
   });
 
   it('earns a heart each time the score crosses the threshold, up to the max', () => {

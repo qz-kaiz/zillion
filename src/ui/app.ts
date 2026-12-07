@@ -11,6 +11,7 @@ import { h } from './dom';
 import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
+import { sfx } from './sound/sfx';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -73,7 +74,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
           : null,
       ),
-      h('p', { class: 'start-foot' }, '✦ one in a zillion ✦'),
+      h('p', { class: 'start-foot' }, '★ one in a zillion ★'),
     );
   }
 
@@ -103,6 +104,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
     let noticeTimer: number | undefined;
     const showNotice = (text: string) => {
+      sfx.invalid();
       notice.textContent = text;
       notice.classList.remove('show');
       void notice.offsetWidth;
@@ -175,9 +177,16 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       ),
     );
 
+    let lastSec = -1;
     const tick = () => {
       const left = session.timeRemainingMs();
-      secs.textContent = String(Math.ceil(left / 1000));
+      const sec = Math.ceil(left / 1000);
+      if (sec !== lastSec && !done) {
+        if (sec <= 5 && sec > 0 && lastSec !== -1) sfx.tick(sec === 1);
+        if (sec <= 0 && lastSec > 0) sfx.timeout();
+        lastSec = sec;
+      }
+      secs.textContent = String(sec);
       bar.style.transform = `scaleX(${left / limitMs})`;
       form.classList.toggle('urgent', left <= 5000);
       if (left <= 0) void finish(null);
@@ -199,18 +208,28 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         h('div', { class: 'ticker' }, label, sub),
       ),
     );
-    await scene.launch({
+    const flight = scene.launch({
       destination: dest,
       onPass: (id) => {
         const d = DESTINATIONS.find((x) => x.id === id)!;
+        sfx.flyby(DESTINATIONS.indexOf(d));
         label.textContent = `Passing ${d.name}`;
         label.style.color = BODY_COLOR[id];
         label.classList.remove('pop');
         void label.offsetWidth;
         label.classList.add('pop');
-        if (id === 'pluto') oneInAZillion();
+        if (id === 'pluto') {
+          oneInAZillion();
+          sfx.zillion();
+        }
       },
     });
+    let stopRumble = () => {};
+    if (dest < 0) sfx.sputter();
+    else stopRumble = sfx.rumble(scene.flightMs() / 1000);
+    await flight;
+    stopRumble();
+    if (dest >= 0) sfx.arrive(dest);
   }
 
   // ---------- Reveal ----------
@@ -295,6 +314,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     const total = session.totalScore();
     const answers = session.round.answers;
     const farthest = answers.reduce((m, a) => Math.max(m, destinationIndex(a.share)), -1);
+    sfx.fanfare(farthest >= 5);
 
     const rows = answers.map((a, i) => {
       const q = session.questionById(a.questionId);

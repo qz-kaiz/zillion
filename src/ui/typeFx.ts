@@ -3,6 +3,7 @@
 // keyboard behaviour; a mirror layer on top draws the animated letters.
 
 import { h } from './dom';
+import { sfx } from './sound/sfx';
 
 export interface FancyInput {
   wrap: HTMLElement;
@@ -20,9 +21,15 @@ export function fancyInput(input: HTMLInputElement): FancyInput {
   const scroll = () => {
     text.style.transform = `translateX(${-input.scrollLeft}px)`;
   };
+  let fromUser = false;
   const sync = () => {
     const v = input.value;
     if (v !== shown) {
+      // Typing pops: only for keystrokes, not when code clears the box.
+      if (fromUser) {
+        if (v.length > shown.length) sfx.key(v.length);
+        else if (v.length < shown.length) sfx.erase();
+      }
       if (v.startsWith(shown)) {
         for (const ch of v.slice(shown.length)) text.append(h('span', { class: 'tch new' }, ch));
       } else {
@@ -32,7 +39,11 @@ export function fancyInput(input: HTMLInputElement): FancyInput {
     }
     requestAnimationFrame(scroll);
   };
-  input.addEventListener('input', sync);
+  input.addEventListener('input', () => {
+    fromUser = true;
+    sync();
+    fromUser = false;
+  });
   for (const ev of ['keyup', 'click', 'select', 'scroll', 'focus']) input.addEventListener(ev, () => requestAnimationFrame(scroll));
   sync();
   return { wrap, sync };

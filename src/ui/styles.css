@@ -1153,7 +1153,7 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 .ac-from { color: var(--ink-dim); text-decoration-thickness: 2px; }
 .ac-arrow { color: var(--ink); }
 .ac-to { color: var(--gold); text-shadow: 0 0 10px var(--gold); letter-spacing: 0.08em; }
-.ac-pop.ac-live { position: absolute; left: 50%; bottom: 100%; translate: -50% 0; z-index: 6; white-space: nowrap; }
+.ac-pop.ac-live { position: absolute; left: 50%; bottom: 96px; translate: -50% 0; z-index: 6; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   .ac-pop.out { transform: none; }
 }

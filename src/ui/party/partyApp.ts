@@ -707,6 +707,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         scene.boost(e.playerId);
         const d = destinationFor(pointsToShare(e.points));
         // The answer shows on the player's live box, so no toast here.
+        if (e.typed && !quietEvents) live.autocorrect(e.playerId, e.typed, e.canonical);
         live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a', d ? bodyDataUrl(d.id, 14) : undefined);
         if (e.playerId === view?.me) clearInput();
         // The hand-off: plays for everyone, just after the answerer's own "sent" blip.

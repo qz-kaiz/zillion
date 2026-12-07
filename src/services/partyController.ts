@@ -20,6 +20,7 @@ import {
   type PartyState,
   type PromptSource,
 } from '../core/party';
+import { typedLabel } from '../ui/autocorrectPop';
 import { pointsFor, shareOf } from '../core/scoring';
 import type { RarityProvider } from './rarity';
 import type { RoomMessage, RoomTransport } from './room';
@@ -423,7 +424,7 @@ export class PartyController {
       m = createMatcher(q);
       this.matchers.set(q.id, m);
     }
-    const { answerId } = m.match(raw);
+    const { answerId, kind } = m.match(raw, { exclude: new Set(s.said.map((a) => a.answerId)) });
     let points = 0;
     let canonical = '';
     if (answerId) {
@@ -442,7 +443,7 @@ export class PartyController {
     const { state, outcome } = submitPartyAnswer(
       this.state,
       from,
-      { raw, answerId, canonical, points },
+      { raw, answerId, canonical, points, ...(kind === 'autocorrect' ? { typed: typedLabel(raw) } : {}) },
       this.now(),
       this.prompts,
     );

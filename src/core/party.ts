@@ -131,7 +131,7 @@ export type PartyEvent =
   | { seq: number; type: 'left'; playerId: PlayerId }
   | { seq: number; type: 'started' }
   | { seq: number; type: 'prompt'; promptId: QuestionId; number: number }
-  | { seq: number; type: 'answer'; playerId: PlayerId; canonical: string; points: number }
+  | { seq: number; type: 'answer'; playerId: PlayerId; canonical: string; points: number; typed?: string }
   | { seq: number; type: 'heart-lost'; playerId: PlayerId; hearts: number }
   /** Points mode: the timer ran out, no points this round. */
   | { seq: number; type: 'missed'; playerId: PlayerId }
@@ -361,6 +361,8 @@ export interface PartyJudgement {
   answerId: string | null;
   canonical: string;
   points: number;
+  /** What the player typed, set only when it was autocorrected to `canonical`. */
+  typed?: string;
 }
 
 export type AnswerOutcome =
@@ -402,7 +404,13 @@ export function submitPartyAnswer(
         ? { raw: judged.raw, canonical: judged.canonical, points: judged.points }
         : p.rarest,
   }));
-  s = emit(s, { type: 'answer', playerId, canonical: judged.canonical, points: judged.points });
+  s = emit(s, {
+    type: 'answer',
+    playerId,
+    canonical: judged.canonical,
+    points: judged.points,
+    ...(judged.typed ? { typed: judged.typed } : {}),
+  });
 
   // Bonus hearts from score (hearts mode only).
   const p = playerById(s, playerId)!;

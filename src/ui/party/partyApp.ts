@@ -25,7 +25,7 @@ import { rocketColor, rocketDataUrl } from '../space/rockets';
 import { LiveBoxes } from './liveBox';
 import { ufoDeliver } from './ufo';
 import { fancyInput } from '../typeFx';
-import { playSound } from '../sound';
+import { playSound, setScreen } from '../sound';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -73,6 +73,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   // text shown above their rocket and can launch it.
   let myTurnNow = false;
   let lastHandoffSound = 0;
+  let quietEvents = false;
   let finaleRunning = false;
   const clearInput = () => {
     if (!gameEls) return;
@@ -170,6 +171,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   function menu(error?: string) {
     shownPhase = 'menu';
+    setScreen('party-menu');
     scene.setGround();
     scene.setRockets([]);
     scene.setBaseline(window.innerHeight * 0.78);
@@ -281,7 +283,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       render();
     });
     ctl.onTyping((pid, text, seq) => live.type(pid, text, seq));
-    ctl.onVerdict((v) => live.verdict(v.player, v.kind, v.by));
+    ctl.onVerdict((v) => {
+      live.verdict(v.player, v.kind, v.by);
+      playSound(v.kind === 'invalid' ? 'wrong' : 'repeat');
+    });
     ctl.onNotice((text) => {
       if (gameEls) {
         const n = gameEls.notice;
@@ -379,6 +384,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   function lobby(s: PartyState) {
     scene.setGround();
+    setScreen('party-lobby');
     gameEls = null;
     live.clear();
     const isHost = view?.isHost ?? false;
@@ -470,6 +476,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   // ---------- Game ----------
 
   function game(s: PartyState) {
+    setScreen('party-game');
     const prompt = h('h2', { class: 'party-prompt' }, '');
     const promptNo = h('p', { class: 'eyebrow' }, '');
     const chips = h('div', { class: 'said' });
@@ -671,10 +678,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       count.classList.remove('pop');
       void count.offsetWidth;
       count.classList.add('pop');
+      playSound('countdown');
       await wait(800);
     }
     count.textContent = 'LIFTOFF!';
     count.classList.add('go');
+    playSound('liftoff');
     void scene.liftoff();
     await wait(1100);
     count.remove();
@@ -684,6 +693,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   function playEvents(s: PartyState) {
     const fresh = s.events.filter((e) => e.seq > lastSeq);
+    // A burst of old events (joining or rejoining mid-game) replays silently.
+    quietEvents = fresh.length > 4;
     lastSeq = Math.max(lastSeq, s.seq);
     if (shownPhase === 'lobby') return;
     for (const e of fresh) play(e, s);
@@ -712,17 +723,20 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         break;
       }
       case 'heart-lost':
+        if (!quietEvents) playSound('heart', { rate: 0.8 });
         scene.hit(e.playerId);
         live.timeout(e.playerId);
         if (e.hearts > 0) toast(`${name(e.playerId)} ran out of time! −♥`, '#ff4f7b');
         navigator.vibrate?.(e.playerId === view?.me ? [80, 40, 80] : 0);
         break;
       case 'eliminated':
+        if (!quietEvents) playSound('explode');
         scene.explode(e.playerId);
         toast(`${name(e.playerId)}’s rocket exploded!`, '#ff8a2a', true);
         if (e.playerId === view?.me) navigator.vibrate?.([200, 60, 300]);
         break;
       case 'heart-gained':
+        if (!quietEvents) playSound('heart', { rate: 1.2 });
         toast(`${name(e.playerId)} earned a heart! +♥`, '#ff5fc8');
         break;
       case 'prompt':
@@ -732,9 +746,13 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         } else if (e.number > 1) toast('New prompt!', '#3ee7ff');
         break;
       case 'missed':
+        if (!quietEvents) playSound('fail', { gain: 0.6 });
         scene.hit(e.playerId);
         live.timeout(e.playerId);
         toast(`${name(e.playerId)} ran out of time · 0 pts`, '#ff4f7b');
+        break;
+      case 'finished':
+        if (!quietEvents) playSound('win');
         break;
       default:
         break;
@@ -745,6 +763,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   async function finale(s: PartyState) {
     if (finaleRunning) return;
+    setScreen('party-results');
     finaleRunning = true;
     live.clear();
     tags.classList.add('hidden');
@@ -784,6 +803,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   function results() {
     const s = view?.state;
     if (!s) return;
+    setScreen('party-results');
     gameEls = null;
     cancelAnimationFrame(raf);
     const ranked = standings(s);

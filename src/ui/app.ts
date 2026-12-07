@@ -11,7 +11,7 @@ import { h } from './dom';
 import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
-import { playSound } from './sound';
+import { playSound, setScreen } from './sound';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -48,6 +48,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Start ----------
   function startScreen(): HTMLElement {
     scene.setDrift();
+    setScreen('solo-start');
     const go = async () => {
       if (pending) {
         session = await pending;
@@ -81,6 +82,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Question ----------
   function questionScreen(): void {
     scene.setPad();
+    setScreen('solo-question');
     const q = session.currentQuestion()!;
     const index = session.round.currentIndex;
     const limitMs = q.timeLimitSec * 1000;
@@ -143,6 +145,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         await land(result.answer);
         return;
       }
+      if (result.reason === 'invalid') playSound('wrong');
       showNotice(result.reason === 'invalid' ? 'Not a valid answer. Try again!' : 'Type an answer first');
       input.select();
     };
@@ -191,6 +194,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
   // ---------- Launch ----------
   async function launchSequence(answer: Answer): Promise<void> {
+    setScreen('solo-launch');
     const dest = destinationIndex(answer.share);
     const label = h('p', { class: 'ticker-main' }, dest < 0 ? 'Ignition…' : 'Liftoff!');
     const sub = h('p', { class: 'ticker-sub' }, 'Tap to skip');
@@ -219,6 +223,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Reveal ----------
   function revealScreen(q: Question, answer: Answer): void {
     const dest = destinationFor(answer.share);
+    setScreen('solo-reveal');
+    playSound(dest ? 'land' : 'fail');
     const odds = oddsText(answer.share);
     const matched = q.validAnswers.find((a) => a.id === answer.matchedAnswerId);
     const isLast = session.round.status === 'finished';
@@ -295,6 +301,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Results ----------
   function endScreen(): void {
     scene.setDrift();
+    setScreen('solo-end');
+    playSound('win');
     const total = session.totalScore();
     const answers = session.round.answers;
     const farthest = answers.reduce((m, a) => Math.max(m, destinationIndex(a.share)), -1);

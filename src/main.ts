@@ -15,6 +15,7 @@ import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
 import { mountSettings } from './ui/settingsPanel';
 import { unlockAudioOnGesture } from './ui/sound';
+import { installGlobalSounds } from './ui/audio/globalSounds';
 import './ui/styles.css';
 
 // The question bank is most of the code by size, so it loads in its own file
@@ -69,5 +70,6 @@ async function party() {
 }
 
 unlockAudioOnGesture();
+installGlobalSounds();
 mountSettings();
 solo();

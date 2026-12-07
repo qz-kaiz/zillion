@@ -1131,3 +1131,4 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 /* Launch while it's someone else's turn: looks disabled, but Enter still explains why. */
 .btn.off-turn { filter: grayscale(0.7) brightness(0.7); cursor: default; }
 .btn.off-turn:hover, .btn.off-turn:active { transform: none; filter: grayscale(0.7) brightness(0.7); }
+.settings-credit { margin: 0; font-size: 0.72rem; color: var(--ink-dim); text-align: center; }

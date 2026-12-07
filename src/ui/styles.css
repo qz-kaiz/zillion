@@ -1132,3 +1132,28 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 .btn.off-turn { filter: grayscale(0.7) brightness(0.7); cursor: default; }
 .btn.off-turn:hover, .btn.off-turn:active { transform: none; filter: grayscale(0.7) brightness(0.7); }
 .settings-credit { margin: 0; font-size: 0.72rem; color: var(--ink-dim); text-align: center; }
+
+/* ---------- Autocorrect ---------- */
+.ac-pop {
+  --n: var(--px);
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 10px 16px;
+  background: var(--panel);
+  border: 3px solid var(--panel-edge);
+  text-align: center;
+  pointer-events: none;
+  animation: pop 320ms cubic-bezier(0.2, 1.4, 0.4, 1);
+  transition: transform 300ms ease-out, opacity 300ms ease-out;
+}
+.ac-pop.out { transform: translateY(-16px); opacity: 0; }
+.ac-label { font-family: var(--font-pixel); font-size: 0.75rem; letter-spacing: 0.12em; color: var(--cyan); }
+.ac-row { display: flex; align-items: center; gap: 10px; font-family: var(--font-num); font-size: 1.1rem; }
+.ac-from { color: var(--ink-dim); text-decoration-thickness: 2px; }
+.ac-arrow { color: var(--ink); }
+.ac-to { color: var(--gold); text-shadow: 0 0 10px var(--gold); letter-spacing: 0.08em; }
+.ac-pop.ac-live { position: absolute; left: 50%; bottom: 100%; translate: -50% 0; z-index: 6; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  .ac-pop.out { transform: none; }
+}

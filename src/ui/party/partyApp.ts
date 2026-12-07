@@ -25,6 +25,7 @@ import { rocketColor, rocketDataUrl } from '../space/rockets';
 import { LiveBoxes } from './liveBox';
 import { ufoDeliver } from './ufo';
 import { fancyInput } from '../typeFx';
+import { playSound } from '../sound';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -68,6 +69,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   let shownPrompt = '';
   let between = false;
   let inputTurn = -1;
+  // Anyone can type at any time; only the player whose turn it is has their
+  // text shown above their rocket and can launch it.
+  let myTurnNow = false;
+  let lastHandoffSound = 0;
   let finaleRunning = false;
   const clearInput = () => {
     if (!gameEls) return;
@@ -131,6 +136,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     bar: HTMLElement;
     answer: HTMLElement;
     input: HTMLInputElement;
+    launch: HTMLButtonElement;
     notice: HTMLElement;
     status: HTMLElement;
     cardWrap: HTMLElement;
@@ -483,6 +489,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const fancy = fancyInput(input);
     const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
     const status = h('p', { class: 'party-status' }, '');
+    const launch = h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch');
+    let hintTimer: number | undefined;
     const answer = h(
       'form',
       {
@@ -490,13 +498,27 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         onsubmit: (e: Event) => {
           e.preventDefault();
           if (!input.value.trim()) return;
+          if (!myTurnNow) {
+            // Typed ahead: keep the answer ready for when the turn comes round.
+            notice.textContent = 'Not your turn yet. Your answer is saved!';
+            notice.classList.remove('show');
+            void notice.offsetWidth;
+            notice.classList.add('show');
+            window.clearTimeout(hintTimer);
+            hintTimer = window.setTimeout(() => notice.classList.remove('show'), 1600);
+            return;
+          }
+          playSound('submit');
           ctl?.submit(input.value);
         },
       },
       notice,
-      h('div', { class: 'answer-row' }, fancy.wrap, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch')),
+      h('div', { class: 'answer-row' }, fancy.wrap, launch),
     );
-    input.addEventListener('input', () => ctl?.typing(input.value));
+    // Only share live typing on your own turn; before that it stays private.
+    input.addEventListener('input', () => {
+      if (myTurnNow) ctl?.typing(input.value);
+    });
     const strike = h('p', { class: 'strike-note' }, '');
     const cardWrap = h(
       'div',
@@ -510,7 +532,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       ),
     );
     shownPrompt = '';
-    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status, cardWrap, strike, syncInput: fancy.sync };
+    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, launch, notice, status, cardWrap, strike, syncInput: fancy.sync };
     show(
       h(
         'main',
@@ -522,6 +544,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       ),
     );
     updateGame(s);
+    // On a laptop, put the cursor in the box straight away so you can type ahead.
+    if (!input.disabled && window.matchMedia('(pointer: fine)').matches) input.focus({ preventScroll: true });
     cancelAnimationFrame(raf);
     const loop = () => {
       tick();
@@ -542,8 +566,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const promptText = launching ? '' : (q?.prompt ?? '');
     if (promptText !== shownPrompt) {
       shownPrompt = promptText;
-      if (promptText) ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
-      else gameEls.prompt.textContent = '';
+      if (promptText) {
+        // A new prompt makes any typed-ahead answer stale.
+        clearInput();
+        ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
+        playSound('ufo');
+      } else gameEls.prompt.textContent = '';
     }
     // During the breather between turns, leave the last box to finish its animation.
     if (s.phase === 'playing' && !launching && !between && cur && curP) live.turn(cur, s.turnStartedAt, rocketColor(curP.color).main);
@@ -582,12 +610,23 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       }
       gameEls.banner.style.color = rocketColor(curP.color).main;
     }
-    gameEls.answer.hidden = !myTurn;
-    gameEls.answer.querySelectorAll('input,button').forEach((el) => ((el as HTMLInputElement).disabled = !myTurn));
-    // A fresh turn for me (even back-to-back across rounds): start with an empty box.
+    // Every player still in the game can type at any time (launch countdown,
+    // other players' turns, the breather between turns). Only launching waits
+    // for your turn.
+    const canType = s.phase === 'playing' && !!me && !me.spectator && !me.eliminated;
+    myTurnNow = myTurn;
+    gameEls.answer.hidden = !canType;
+    gameEls.input.disabled = !canType;
+    // Looks disabled off-turn but stays clickable, so Enter still reaches the
+    // form and can say "not your turn yet" (a truly disabled button blocks Enter).
+    gameEls.launch.classList.toggle('off-turn', !myTurn);
+    gameEls.launch.setAttribute('aria-disabled', String(!myTurn));
+    gameEls.input.placeholder = myTurn ? 'Your answer…' : 'Type ahead for your turn…';
+    // A fresh turn for me (even back-to-back across rounds): whatever I typed
+    // ahead now appears above my rocket.
     if (myTurn && inputTurn !== s.turnStartedAt) {
       inputTurn = s.turnStartedAt;
-      clearInput();
+      ctl?.typing(gameEls.input.value);
       gameEls.input.focus({ preventScroll: true });
       navigator.vibrate?.(60);
     }
@@ -659,6 +698,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         // The answer shows on the player's live box, so no toast here.
         live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a', d ? bodyDataUrl(d.id, 14) : undefined);
         if (e.playerId === view?.me) clearInput();
+        // The hand-off: plays for everyone, just after the answerer's own "sent" blip.
+        // Once per burst, so replayed events after a rejoin don't stack up.
+        if (Date.now() - lastHandoffSound > 1000) {
+          lastHandoffSound = Date.now();
+          window.setTimeout(() => playSound('transition'), 220);
+        }
         if (d?.id === 'pluto') oneInAZillion();
         if (d && s.settings.mode === 'points') {
           scene.flyby(e.playerId, d.id, DESTINATIONS.findIndex((x) => x.id === d.id));

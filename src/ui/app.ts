@@ -11,6 +11,7 @@ import { h } from './dom';
 import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
+import { playSound } from './sound';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -122,6 +123,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
+      window.setTimeout(() => playSound('transition'), 180);
       await launchSequence(answer);
       revealScreen(q, answer);
     };
@@ -132,6 +134,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         await land(await session.timeout());
         return;
       }
+      if (raw.trim()) playSound('submit');
       busy = true;
       const result = await session.attempt(raw);
       busy = false;

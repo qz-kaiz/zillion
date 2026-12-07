@@ -123,7 +123,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
-      window.setTimeout(() => playSound('transition'), 180);
+      window.setTimeout(() => playSound('handoff'), 180);
       await launchSequence(answer);
       revealScreen(q, answer);
     };

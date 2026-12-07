@@ -1,251 +1,249 @@
-// Retro sound effects, synthesized live with the Web Audio API: no audio
-// files to download, nothing to license, and it plays the same in Safari and
-// Chrome. Each effect runs through its own volume, then a master volume, a
-// gentle low-pass (so the square waves sound warm, not harsh) and a
-// compressor that keeps overlapping effects from clipping.
+// Game audio engine (Web Audio). Every sound is an ElevenLabs-generated file,
+// decoded once into a buffer so it plays instantly. Two volume buses, sound
+// effects and music, feed a master gain and a compressor that keeps overlapping
+// sounds from clipping. Music crossfades between three mood loops and is only
+// downloaded when the Music slider is above zero.
 
-export type SoundId = 'submit' | 'transition' | 'ufo';
+import { AUDIO_KEY, OLD_SOUND_KEY, parseAudioSettings, type AudioSettings } from './audio/audioSettings';
+import { MUSIC_URLS, SFX, type Mood, type SfxId } from './audio/catalog';
+import { moodFor, type Screen } from './audio/triggers';
 
-export interface SoundSettings {
-  master: number; // 0..1
-  muted: boolean;
-  submit: number;
-  transition: number;
-  ufo: number;
-}
+// ---------- settings ----------
 
-const KEY = 'zillion:sound:v1';
-const DEFAULTS: SoundSettings = { master: 0.7, muted: false, submit: 0.8, transition: 0.7, ufo: 0.8 };
-
-const clamp01 = (n: unknown, d: number) => (typeof n === 'number' && Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : d);
-
-function loadSettings(): SoundSettings {
+const read = (key: string) => {
   try {
-    const raw = JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<SoundSettings>;
-    return {
-      master: clamp01(raw.master, DEFAULTS.master),
-      muted: raw.muted === true,
-      submit: clamp01(raw.submit, DEFAULTS.submit),
-      transition: clamp01(raw.transition, DEFAULTS.transition),
-      ufo: clamp01(raw.ufo, DEFAULTS.ufo),
-    };
+    return localStorage.getItem(key);
   } catch {
-    return { ...DEFAULTS };
+    return null;
   }
-}
+};
 
-let settings = loadSettings();
-const listeners: ((s: SoundSettings) => void)[] = [];
+let settings: AudioSettings = parseAudioSettings(read(AUDIO_KEY), read(OLD_SOUND_KEY));
+const listeners: ((s: AudioSettings) => void)[] = [];
 
-export function getSoundSettings(): SoundSettings {
+export function getAudioSettings(): AudioSettings {
   return { ...settings };
 }
 
-export function setSoundSettings(changes: Partial<SoundSettings>) {
+export function setAudioSettings(changes: Partial<AudioSettings>) {
   settings = { ...settings, ...changes };
   try {
-    localStorage.setItem(KEY, JSON.stringify(settings));
+    localStorage.setItem(AUDIO_KEY, JSON.stringify(settings));
   } catch {
     /* private mode: settings just won't persist */
   }
-  applyMaster();
-  listeners.forEach((cb) => cb(getSoundSettings()));
+  applyVolumes();
+  listeners.forEach((cb) => cb(getAudioSettings()));
 }
 
-export function onSoundSettings(cb: (s: SoundSettings) => void) {
+export function onAudioSettings(cb: (s: AudioSettings) => void) {
   listeners.push(cb);
 }
 
-// ---------- engine ----------
+// ---------- audio graph ----------
 
-type Ctx = AudioContext;
-let ctx: Ctx | null = null;
+let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
-let noiseBuf: AudioBuffer | null = null;
+let sfxBus: GainNode | null = null;
+let musicBus: GainNode | null = null;
+const buffers = new Map<SfxId, AudioBuffer>();
+let preloading = false;
 
-function audio(): Ctx | null {
+/** Perceived loudness is roughly logarithmic, so square the slider value. */
+const curve = (v: number) => v * v;
+
+function audio(): AudioContext | null {
   if (ctx) return ctx;
   const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
   if (!AC) return null;
   ctx = new AC();
   master = ctx.createGain();
-  const tone = ctx.createBiquadFilter();
-  tone.type = 'lowpass';
-  tone.frequency.value = 5200;
-  tone.Q.value = 0.4;
+  sfxBus = ctx.createGain();
+  musicBus = ctx.createGain();
   const comp = ctx.createDynamicsCompressor();
-  comp.threshold.value = -14;
+  comp.threshold.value = -12;
   comp.ratio.value = 4;
-  master.connect(tone).connect(comp).connect(ctx.destination);
-  applyMaster();
+  sfxBus.connect(master);
+  musicBus.connect(master);
+  master.connect(comp).connect(ctx.destination);
+  ctx.addEventListener('statechange', syncMusic);
+  applyVolumes();
   return ctx;
 }
 
-function applyMaster() {
-  if (!ctx || !master) return;
-  // Perceived loudness is roughly logarithmic, so square the slider value.
-  const v = settings.muted ? 0 : settings.master * settings.master;
-  master.gain.setTargetAtTime(v, ctx.currentTime, 0.02);
+function applyVolumes() {
+  if (ctx && master && sfxBus && musicBus) {
+    const t = ctx.currentTime;
+    master.gain.setTargetAtTime(settings.muted ? 0 : 1, t, 0.02);
+    sfxBus.gain.setTargetAtTime(curve(settings.sfx), t, 0.02);
+    musicBus.gain.setTargetAtTime(curve(settings.music), t, 0.05);
+  }
+  syncMusic();
+}
+
+async function decode(c: AudioContext, url: string): Promise<AudioBuffer> {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${res.status} ${url}`);
+  return c.decodeAudioData(await res.arrayBuffer());
+}
+
+/** Load every sound effect in the background; any that fail just stay silent. */
+function preloadSfx(c: AudioContext) {
+  if (preloading) return;
+  preloading = true;
+  for (const id of Object.keys(SFX) as SfxId[]) {
+    decode(c, SFX[id].url)
+      .then((buf) => buffers.set(id, buf))
+      .catch(() => {});
+  }
 }
 
 /**
- * Browsers only allow audio after the player interacts with the page. Call
- * once at startup: the first click, tap or key press wakes the audio up.
+ * Browsers only allow audio after the player interacts with the page. Call once
+ * at startup: the first click, tap or key press wakes audio and loads the sounds.
  */
 export function unlockAudioOnGesture() {
+  const events = ['pointerdown', 'keydown', 'touchend'];
   const wake = () => {
     const c = audio();
-    if (c && c.state !== 'running') void c.resume();
-    if (c?.state === 'running') {
-      for (const ev of ['pointerdown', 'keydown', 'touchend']) window.removeEventListener(ev, wake, true);
+    if (!c) return;
+    preloadSfx(c);
+    if (c.state === 'running') {
+      events.forEach((ev) => window.removeEventListener(ev, wake, true));
+      syncMusic();
+    } else {
+      void c.resume().then(syncMusic).catch(() => {});
     }
   };
-  for (const ev of ['pointerdown', 'keydown', 'touchend']) window.addEventListener(ev, wake, true);
+  events.forEach((ev) => window.addEventListener(ev, wake, true));
 }
 
-function noise(c: Ctx): AudioBuffer {
-  if (noiseBuf) return noiseBuf;
-  const len = Math.floor(c.sampleRate * 1.5);
-  noiseBuf = c.createBuffer(1, len, c.sampleRate);
-  const d = noiseBuf.getChannelData(0);
-  for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
-  return noiseBuf;
-}
+// ---------- sound effects ----------
 
-/** A per-effect output bus at that effect's volume; disconnects itself when done. */
-function bus(c: Ctx, id: SoundId, lifeSec: number): GainNode {
-  const g = c.createGain();
-  g.gain.value = settings[id];
-  g.connect(master!);
-  window.setTimeout(() => g.disconnect(), (lifeSec + 0.3) * 1000);
-  return g;
-}
+let lastKeyAt = -1;
 
-/** One enveloped oscillator note: quick attack, smooth exponential decay. */
-function note(
-  c: Ctx,
-  out: AudioNode,
-  type: OscillatorType,
-  freq: number,
-  start: number,
-  dur: number,
-  peak: number,
-  glideTo?: number,
-) {
-  const o = c.createOscillator();
-  const g = c.createGain();
-  o.type = type;
-  o.frequency.setValueAtTime(freq, start);
-  if (glideTo) o.frequency.exponentialRampToValueAtTime(glideTo, start + dur);
-  g.gain.setValueAtTime(0.0001, start);
-  g.gain.exponentialRampToValueAtTime(peak, start + 0.008);
-  g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
-  o.connect(g).connect(out);
-  o.start(start);
-  o.stop(start + dur + 0.02);
-}
-
-// ---------- effects ----------
-
-/** Answer sent: a bright two-note 8-bit "bleep-bloop" going up. */
-function submit(c: Ctx) {
-  const t = c.currentTime + 0.01;
-  const out = bus(c, 'submit', 0.3);
-  note(c, out, 'square', 587.33, t, 0.075, 0.16, 640); // D5
-  note(c, out, 'square', 880, t + 0.07, 0.16, 0.15, 900); // A5
-  note(c, out, 'triangle', 1760, t + 0.07, 0.12, 0.05); // sparkle an octave up
-}
-
-/**
- * After an answer: a rising arpeggio over a soft rocket whoosh, the
- * hand-off while the rocket flies and the next turn lines up.
- */
-function transition(c: Ctx) {
-  const t = c.currentTime + 0.01;
-  const len = 1.3;
-  const out = bus(c, 'transition', len);
-
-  // Whoosh: noise through a band-pass sweeping upward, swelling then fading.
-  const src = c.createBufferSource();
-  src.buffer = noise(c);
-  const bp = c.createBiquadFilter();
-  bp.type = 'bandpass';
-  bp.Q.value = 1.4;
-  bp.frequency.setValueAtTime(320, t);
-  bp.frequency.exponentialRampToValueAtTime(2600, t + len * 0.85);
-  const ng = c.createGain();
-  ng.gain.setValueAtTime(0.0001, t);
-  ng.gain.exponentialRampToValueAtTime(0.11, t + 0.35);
-  ng.gain.exponentialRampToValueAtTime(0.0001, t + len);
-  src.connect(bp).connect(ng).connect(out);
-  src.start(t);
-  src.stop(t + len);
-
-  // Arpeggio: C major climbing two octaves, square softened by quick decay.
-  const steps = [261.63, 329.63, 392, 523.25, 659.25, 783.99, 1046.5];
-  steps.forEach((f, i) => note(c, out, 'square', f, t + i * 0.075, 0.12, 0.07 - i * 0.005));
-  // A soft landing chord.
-  note(c, out, 'triangle', 523.25, t + 0.6, 0.6, 0.06);
-  note(c, out, 'triangle', 783.99, t + 0.6, 0.6, 0.045);
-}
-
-/**
- * UFO arrival: the classic flying-saucer warble. A sine swoops down as the
- * saucer flies in, then hovers with a wobbling vibrato while the beam prints
- * the prompt; a detuned triangle underneath thickens it.
- */
-function ufo(c: Ctx) {
-  const t = c.currentTime + 0.01;
-  const len = 1.9;
-  const out = bus(c, 'ufo', len);
-
-  const voice = (type: OscillatorType, detune: number, peak: number) => {
-    const o = c.createOscillator();
-    o.type = type;
-    o.detune.value = detune;
-    // Swoop in (matches the saucer's 0.7 s arrival), then a slow hover drift.
-    o.frequency.setValueAtTime(1400, t);
-    o.frequency.exponentialRampToValueAtTime(620, t + 0.7);
-    o.frequency.linearRampToValueAtTime(700, t + 1.2);
-    o.frequency.linearRampToValueAtTime(640, t + len);
-
-    // Vibrato: an LFO wobbling the pitch, speeding up slightly on hover.
-    const lfo = c.createOscillator();
-    lfo.frequency.setValueAtTime(5, t);
-    lfo.frequency.linearRampToValueAtTime(8, t + len);
-    const depth = c.createGain();
-    depth.gain.setValueAtTime(18, t);
-    depth.gain.linearRampToValueAtTime(55, t + 0.8);
-    lfo.connect(depth).connect(o.frequency);
-
-    const g = c.createGain();
-    g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(peak, t + 0.15);
-    g.gain.setValueAtTime(peak, t + len - 0.5);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + len);
-    o.connect(g).connect(out);
-    o.start(t);
-    lfo.start(t);
-    o.stop(t + len + 0.05);
-    lfo.stop(t + len + 0.05);
-  };
-  voice('sine', 0, 0.14);
-  voice('triangle', -1200 + 7, 0.07); // an octave down, slightly detuned
-
-  // Tractor-beam shimmer: quiet high blips while the prompt prints.
-  for (let i = 0; i < 6; i++) note(c, out, 'square', 1975.5 + (i % 2) * 220, t + 0.75 + i * 0.12, 0.05, 0.025);
-}
-
-const EFFECTS: Record<SoundId, (c: Ctx) => void> = { submit, transition, ufo };
-
-export function playSound(id: SoundId) {
-  if (settings.muted || settings.master === 0 || settings[id] === 0) return;
-  const c = audio();
-  if (!c) return;
-  if (c.state !== 'running') {
-    // Usually suspended only until the first gesture; try, and play if it wakes.
-    void c.resume().then(() => c.state === 'running' && EFFECTS[id](c)).catch(() => {});
-    return;
+export function playSound(id: SfxId, opts: { rate?: number; gain?: number } = {}) {
+  if (settings.muted || settings.sfx === 0) return;
+  const c = ctx;
+  const buf = buffers.get(id);
+  if (!c || c.state !== 'running' || !buf || !sfxBus) return;
+  const t = c.currentTime;
+  // Key auto-repeat can fire every few ms; don't let ticks pile up.
+  if (id === 'key') {
+    if (t - lastKeyAt < 0.03) return;
+    lastKeyAt = t;
   }
-  EFFECTS[id](c);
+  const info = SFX[id];
+  const rate = opts.rate ?? 1;
+  const src = c.createBufferSource();
+  src.buffer = buf;
+  src.playbackRate.value = rate;
+  const g = c.createGain();
+  const level = info.gain * (opts.gain ?? 1);
+  const dur = buf.duration / rate;
+  const fade = Math.min(info.fadeOut, dur / 2);
+  g.gain.setValueAtTime(level, t);
+  g.gain.setValueAtTime(level, t + dur - fade);
+  g.gain.linearRampToValueAtTime(0, t + dur);
+  src.connect(g).connect(sfxBus);
+  src.start(t);
+  src.onended = () => g.disconnect();
+}
+
+// ---------- music ----------
+
+const FADE = 1.2; // seconds, between moods and on/off
+const LOOP_XF = 2; // seconds of overlap where a loop restarts
+
+interface Track {
+  mood: Mood;
+  out: GainNode;
+  sources: Set<AudioBufferSourceNode>;
+  timer: number | undefined;
+  stopped: boolean;
+}
+
+let screenMood: Mood | null = null;
+let track: Track | null = null;
+const musicCache = new Map<Mood, Promise<AudioBuffer>>();
+
+function loadMusic(c: AudioContext, mood: Mood): Promise<AudioBuffer> {
+  let p = musicCache.get(mood);
+  if (!p) {
+    p = decode(c, MUSIC_URLS[mood]);
+    p.catch(() => musicCache.delete(mood)); // allow a retry later
+    musicCache.set(mood, p);
+  }
+  return p;
+}
+
+/** Tell the engine which screen is showing; music follows its mood. */
+export function setScreen(screen: Screen | null) {
+  screenMood = screen ? moodFor(screen) : null;
+  syncMusic();
+}
+
+function syncMusic() {
+  const c = ctx;
+  const want = c && c.state === 'running' && !settings.muted && settings.music > 0 ? screenMood : null;
+  if ((track?.mood ?? null) === want) return;
+  if (track) stopTrack(track);
+  track = want && c ? startTrack(c, want) : null;
+}
+
+function startTrack(c: AudioContext, mood: Mood): Track {
+  const out = c.createGain();
+  out.gain.value = 0;
+  out.connect(musicBus!);
+  const t: Track = { mood, out, sources: new Set(), timer: undefined, stopped: false };
+  loadMusic(c, mood)
+    .then((buf) => {
+      if (t.stopped) return;
+      out.gain.setValueAtTime(0, c.currentTime);
+      out.gain.linearRampToValueAtTime(1, c.currentTime + FADE);
+      playSegment(c, t, buf, c.currentTime + 0.05, false);
+    })
+    .catch(() => {});
+  return t;
+}
+
+/** One pass through the loop; schedules the next pass to overlap its end. */
+function playSegment(c: AudioContext, t: Track, buf: AudioBuffer, at: number, fadeIn: boolean) {
+  if (t.stopped) return;
+  const src = c.createBufferSource();
+  src.buffer = buf;
+  const g = c.createGain();
+  const end = at + buf.duration;
+  g.gain.setValueAtTime(fadeIn ? 0 : 1, at);
+  if (fadeIn) g.gain.linearRampToValueAtTime(1, at + LOOP_XF);
+  g.gain.setValueAtTime(1, end - LOOP_XF);
+  g.gain.linearRampToValueAtTime(0, end);
+  src.connect(g).connect(t.out);
+  src.start(at);
+  t.sources.add(src);
+  src.onended = () => {
+    t.sources.delete(src);
+    g.disconnect();
+  };
+  const next = end - LOOP_XF;
+  // Schedule the next pass a second early so timer jitter never leaves a gap.
+  t.timer = window.setTimeout(() => playSegment(c, t, buf, next, true), Math.max(0, (next - c.currentTime - 1) * 1000));
+}
+
+function stopTrack(t: Track) {
+  t.stopped = true;
+  window.clearTimeout(t.timer);
+  if (!ctx) return;
+  const now = ctx.currentTime;
+  t.out.gain.cancelScheduledValues(now);
+  t.out.gain.setValueAtTime(t.out.gain.value, now);
+  t.out.gain.linearRampToValueAtTime(0, now + FADE);
+  t.sources.forEach((s) => {
+    try {
+      s.stop(now + FADE + 0.05);
+    } catch {
+      /* already stopped */
+    }
+  });
+  window.setTimeout(() => t.out.disconnect(), (FADE + 0.2) * 1000);
 }

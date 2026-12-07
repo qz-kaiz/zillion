@@ -702,7 +702,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         // Once per burst, so replayed events after a rejoin don't stack up.
         if (Date.now() - lastHandoffSound > 1000) {
           lastHandoffSound = Date.now();
-          window.setTimeout(() => playSound('transition'), 220);
+          window.setTimeout(() => playSound('handoff'), 220);
         }
         if (d?.id === 'pluto') oneInAZillion();
         if (d && s.settings.mode === 'points') {

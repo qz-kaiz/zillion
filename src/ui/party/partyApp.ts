@@ -25,6 +25,7 @@ import { rocketColor, rocketDataUrl } from '../space/rockets';
 import { LiveBoxes } from './liveBox';
 import { ufoDeliver } from './ufo';
 import { fancyInput } from '../typeFx';
+import { sfx } from '../sound/sfx';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -50,6 +51,9 @@ const SETTING_LABELS: { key: NumericSetting; label: string; unit?: string; mode?
   { key: 'shrinkPerLap', label: 'Timer shrink per lap', unit: 's', mode: 'hearts' },
   { key: 'minSeconds', label: 'Shortest turn', unit: 's', mode: 'hearts' },
 ];
+
+/** Above this many rockets, name tags shrink to one line each. */
+const COMPACT_TAGS = 6;
 
 const MODES: { id: PartyMode; title: string; blurb: (rounds: number) => string }[] = [
   { id: 'hearts', title: '♥ Hearts', blurb: () => 'Last rocket flying. Rare answers earn hearts back.' },
@@ -91,7 +95,9 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     );
     // Wait for the last answer's box to finish, then hold until the new prompt lands.
     window.setTimeout(() => {
+      if (finaleRunning) return;
       layer.append(el);
+      sfx.roundCard(last);
       window.setTimeout(() => el.remove(), 2400);
     }, 1200);
   };
@@ -144,6 +150,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   };
 
   const toast = (text: string, color = '#ffd23f', big = false) => {
+    if (finaleRunning) return;
     const el = h('div', { class: `toast${big ? ' big' : ''}`, style: `--c:${color}` }, text);
     toasts.append(el);
     window.setTimeout(() => el.remove(), big ? 2600 : 1900);
@@ -274,8 +281,20 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       view = v;
       render();
     });
-    ctl.onTyping((pid, text, seq) => live.type(pid, text, seq));
-    ctl.onVerdict((v) => live.verdict(v.player, v.kind, v.by));
+    let remoteLen = 0;
+    ctl.onTyping((pid, text, seq) => {
+      live.type(pid, text, seq);
+      // Your own letters already pop from the answer box; other players' pop softer.
+      if (pid !== view?.me) {
+        if (text.length > remoteLen) sfx.key(text.length, true);
+        remoteLen = text.length;
+      }
+    });
+    ctl.onVerdict((v) => {
+      live.verdict(v.player, v.kind, v.by);
+      if (v.kind === 'invalid') sfx.invalid();
+      else sfx.repeat();
+    });
     ctl.onNotice((text) => {
       if (gameEls) {
         const n = gameEls.notice;
@@ -327,24 +346,31 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     scene.setRockets(
       seatedPlayers(s).map((p) => ({ id: p.id, color: p.color, active: p.id === cur && !launching, out: p.eliminated })),
     );
-    // Name tags under each rocket.
-    const nodes = seatedPlayers(s).map((p) => {
+    // Name tags under each rocket. Big rooms get compact one-line tags
+    // (name and a single number), staggered on two lines like the rockets.
+    const seated = seatedPlayers(s);
+    const compact = seated.length > COMPACT_TAGS;
+    const nodes = seated.map((p) => {
       const pointsMode = s.settings.mode === 'points';
-      const hearts = s.phase === 'lobby' || pointsMode ? '' : '♥'.repeat(p.hearts);
+      const showHearts = s.phase !== 'lobby' && !pointsMode;
+      const hearts = compact ? (p.hearts > 0 ? `♥${p.hearts}` : '') : '♥'.repeat(p.hearts);
       const rank = pointsMode ? standings(s).findIndex((q) => q.id === p.id) + 1 : 0;
+      const score = compact ? String(p.score) : rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score);
       return h(
         'div',
         {
-          class: `tag${p.id === cur ? ' active' : ''}${p.eliminated ? ' out' : ''}${p.id === view?.me ? ' me' : ''}`,
+          class: `tag${compact ? ' compact' : ''}${p.id === cur ? ' active' : ''}${p.eliminated ? ' out' : ''}${p.id === view?.me ? ' me' : ''}`,
           'data-id': p.id,
           style: `--c:${rocketColor(p.color).main}`,
+          title: p.name,
         },
         h('span', { class: 'tag-name' }, p.name + (p.id === s.hostId ? ' ★' : '')),
-        s.phase === 'lobby' || pointsMode ? null : h('span', { class: 'tag-hearts' }, hearts || '✕'),
-        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, lastPlanet(p), rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score)),
+        showHearts ? h('span', { class: 'tag-hearts' }, hearts || '×') : null,
+        s.phase === 'lobby' || (compact && showHearts) ? null : h('span', { class: 'tag-score' }, compact ? null : lastPlanet(p), score),
       );
     });
     tags.replaceChildren(...nodes);
+    tags.classList.toggle('two-rows', compact);
   }
 
   const placeTags = () => {
@@ -352,31 +378,43 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const baseline = baselineCss();
     scene.setBaseline(baseline);
     const n = cols.length;
+    const twoRows = cols.some((c) => c.back);
     tags.style.top = `${baseline + 6}px`;
+    // With two rows, each line of tags only holds every other rocket, so each tag gets twice the room.
+    const room = window.innerWidth / Math.max(1, n) * (twoRows ? 2 : 1) - 4;
     tags.querySelectorAll<HTMLElement>('.tag').forEach((el) => {
       const c = cols.find((x) => x.id === el.dataset.id);
       if (!c) return;
-      el.style.left = `${c.x}px`;
-      el.style.maxWidth = `${Math.max(48, window.innerWidth / Math.max(1, n) - 4)}px`;
+      el.style.left = `${Math.min(window.innerWidth - room / 2 - 2, Math.max(room / 2 + 2, c.x))}px`;
+      el.style.maxWidth = `${Math.max(44, room)}px`;
+      el.classList.toggle('back', c.back);
     });
   };
   window.addEventListener('resize', placeTags);
 
   function baselineCss() {
     const H = window.innerHeight;
-    if (shownPhase === 'lobby') return Math.round(H * 0.62);
+    if (shownPhase === 'lobby') {
+      // Stand the rockets just above the mode picker, leaving room for the name tags.
+      const panel = layer.querySelector('.lobby-bottom')?.getBoundingClientRect();
+      const tagRoom = tags.classList.contains('two-rows') ? 62 : 50;
+      return Math.round(panel ? Math.min(H * 0.62, panel.top - tagRoom) : H * 0.62);
+    }
     if (shownPhase === 'playing' || shownPhase === 'finished') return Math.round(H - 190);
     return Math.round(H * 0.78);
   }
 
   // ---------- Lobby ----------
 
+  let lobbyCount = 0;
   function lobby(s: PartyState) {
     scene.setGround();
     gameEls = null;
     live.clear();
     const isHost = view?.isHost ?? false;
     const seated = seatedPlayers(s);
+    if (seated.length > lobbyCount && lobbyCount > 0) sfx.join();
+    lobbyCount = seated.length;
     const watching = s.players.filter((p) => p.spectator);
     const me = playerById(s, view!.me);
 
@@ -542,7 +580,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const promptText = launching ? '' : (q?.prompt ?? '');
     if (promptText !== shownPrompt) {
       shownPrompt = promptText;
-      if (promptText) ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
+      if (promptText) {
+        ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
+        sfx.ufo();
+      }
       else gameEls.prompt.textContent = '';
     }
     // During the breather between turns, leave the last box to finish its animation.
@@ -575,6 +616,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
           ? 'Your turn!'
           : `${curP.name}’s turn`;
       if (gameEls.banner.textContent !== text) {
+        if (between) sfx.nextUp(curP.id === view!.me);
+        else if (myTurn) sfx.yourTurn();
         gameEls.banner.textContent = text;
         gameEls.banner.classList.remove('sweep');
         void gameEls.banner.offsetWidth;
@@ -601,6 +644,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     gameEls.status.hidden = !status;
   }
 
+  let lastTickSec = -1;
   function tick() {
     live.place();
     const s = view?.state;
@@ -609,7 +653,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const left = Math.min(s.turnMs, turnRemainingMs(s, now));
     const waiting = s.phase === 'playing' && !launching && now < s.turnStartedAt;
     if (waiting !== between) updateGame(s);
-    gameEls.secs.textContent = launching || waiting ? '' : String(Math.ceil(left / 1000));
+    const sec = Math.ceil(left / 1000);
+    if (!launching && !waiting && s.phase === 'playing' && sec !== lastTickSec) {
+      if (sec <= 3 && sec > 0 && lastTickSec !== -1) sfx.tick(sec === 1);
+      lastTickSec = sec;
+    }
+    gameEls.secs.textContent = launching || waiting ? '' : String(sec);
     gameEls.bar.style.transform = `scaleX(${launching || waiting ? 1 : left / s.turnMs})`;
     gameEls.banner.parentElement!.classList.toggle('urgent', !launching && !waiting && left <= 3000);
     gameEls.banner.parentElement!.classList.toggle('between', waiting);
@@ -628,6 +677,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const count = h('div', { class: 'countdown' }, '3');
     layer.append(count);
     for (const n of ['3', '2', '1']) {
+      sfx.countdown(Number(n));
       count.textContent = n;
       count.classList.remove('pop');
       void count.offsetWidth;
@@ -636,6 +686,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     }
     count.textContent = 'LIFTOFF!';
     count.classList.add('go');
+    sfx.countdown(0);
+    sfx.rumble(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 3.6);
     void scene.liftoff();
     await wait(1100);
     count.remove();
@@ -659,35 +711,53 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         // The answer shows on the player's live box, so no toast here.
         live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a', d ? bodyDataUrl(d.id, 14) : undefined);
         if (e.playerId === view?.me) clearInput();
-        if (d?.id === 'pluto') oneInAZillion();
+        const tier = d ? DESTINATIONS.findIndex((x) => x.id === d.id) : 0;
+        sfx.correct(tier);
+        if (d?.id === 'pluto') {
+          if (!finaleRunning && s.phase !== 'finished') oneInAZillion();
+          sfx.zillion();
+        }
         if (d && s.settings.mode === 'points') {
-          scene.flyby(e.playerId, d.id, DESTINATIONS.findIndex((x) => x.id === d.id));
-          planetBurst(d.id, e.points);
+          scene.flyby(e.playerId, d.id, tier);
+          sfx.flyby(tier);
+          // The last answer of the game goes straight into the finale: no pop-up text there.
+          if (s.phase !== 'finished') planetBurst(d.id, e.points);
         }
         break;
       }
       case 'heart-lost':
         scene.hit(e.playerId);
+        sfx.hit();
         live.timeout(e.playerId);
         if (e.hearts > 0) toast(`${name(e.playerId)} ran out of time! −♥`, '#ff4f7b');
         navigator.vibrate?.(e.playerId === view?.me ? [80, 40, 80] : 0);
         break;
       case 'eliminated':
         scene.explode(e.playerId);
+        sfx.explode();
         toast(`${name(e.playerId)}’s rocket exploded!`, '#ff8a2a', true);
         if (e.playerId === view?.me) navigator.vibrate?.([200, 60, 300]);
         break;
       case 'heart-gained':
+        sfx.heart();
         toast(`${name(e.playerId)} earned a heart! +♥`, '#ff5fc8');
         break;
       case 'prompt':
         if (s.settings.mode === 'points') {
-          if (s.round !== toastedRound && s.round > 1) roundCard(s.round, s.settings.rounds); else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
+          if (s.round !== toastedRound && s.round > 1) roundCard(s.round, s.settings.rounds);
+          else if (s.round === toastedRound) {
+            toast('All answers taken: new prompt!', '#3ee7ff');
+            sfx.newPrompt();
+          }
           toastedRound = s.round;
-        } else if (e.number > 1) toast('New prompt!', '#3ee7ff');
+        } else if (e.number > 1) {
+          toast('New prompt!', '#3ee7ff');
+          sfx.newPrompt();
+        }
         break;
       case 'missed':
         scene.hit(e.playerId);
+        sfx.timeout();
         live.timeout(e.playerId);
         toast(`${name(e.playerId)} ran out of time · 0 pts`, '#ff4f7b');
         break;
@@ -702,25 +772,36 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     if (finaleRunning) return;
     finaleRunning = true;
     live.clear();
+    toasts.replaceChildren();
+    layer.querySelectorAll('.planet-burst, .round-card, .zillion-fx').forEach((el) => el.remove());
     tags.classList.add('hidden');
     layer.classList.add('finale');
+    // No captions: just the winner, with their name riding under the rocket,
+    // while everyone else falls into the black hole.
     const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
-    const caption = h('div', { class: 'finale-caption' }, 'The race is over…');
-    layer.append(caption);
-    const say = (text: string, color = '#fff') => {
-      caption.textContent = text;
-      caption.style.color = color;
-      caption.classList.remove('show');
-      void caption.offsetWidth;
-      caption.classList.add('show');
+    const label = winner
+      ? h('div', { class: 'finale-name', style: `--c:${rocketColor(winner.color).main}`, 'aria-live': 'polite' }, winner.name)
+      : null;
+    if (label) layer.append(label);
+    const stopHole = sfx.blackHole();
+    const done = scene.finale(s.winnerId, {
+      onFall: (_id, i) => sfx.fall(i),
+      onEscape: () => sfx.escape(),
+    });
+    let follow = 0;
+    const track = () => {
+      const box = winner && label ? scene.rocketBoxCss(winner.id) : null;
+      if (box && label) {
+        label.style.transform = `translate(${box.x}px, ${box.bottom + 10}px) translateX(-50%)`;
+        label.classList.toggle('show', box.bottom > 0);
+      }
+      follow = requestAnimationFrame(track);
     };
-    const done = scene.finale(s.winnerId);
-    say('The race is over…');
-    window.setTimeout(() => say('A black hole tears open!', '#c9a2ff'), 1300);
-    window.setTimeout(() => say(winner ? `Only ${winner.name} has the fuel to escape…` : 'Nobody escapes…', winner ? rocketColor(winner.color).main : '#fff'), 3000);
-    window.setTimeout(() => say(winner ? `${winner.name} escapes!` : '', winner ? rocketColor(winner.color).main : '#fff'), 4700);
+    track();
     await done;
-    caption.remove();
+    cancelAnimationFrame(follow);
+    stopHole(0.3);
+    label?.remove();
     layer.classList.remove('finale');
     tags.classList.remove('hidden');
     finaleRunning = false;
@@ -744,6 +825,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const ranked = standings(s);
     const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
     const isHost = view?.isHost ?? false;
+    sfx.fanfare(s.winnerId === view?.me);
     tags.replaceChildren();
     live.clear();
     show(
@@ -760,7 +842,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         ),
         h(
           'ol',
-          { class: 'results' },
+          { class: `results${ranked.length > COMPACT_TAGS ? ' compact' : ''}` },
           ...ranked.map((p, i) =>
             h(
               'li',

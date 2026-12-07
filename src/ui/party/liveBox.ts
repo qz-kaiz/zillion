@@ -159,8 +159,8 @@ export class LiveBoxes {
   verdict(playerId: string, kind: 'invalid' | 'repeat', by?: string) {
     const b = this.current;
     if (!b || b.playerId !== playerId) return;
-    if (kind === 'invalid') b.flash('wrong', '✕ Not a valid answer');
-    else b.flash('repeat', by ? `↺ Already said by ${by}` : '↺ Already said');
+    if (kind === 'invalid') b.flash('wrong', '× Not a valid answer');
+    else b.flash('repeat', by ? `Already said by ${by}` : 'Already said');
   }
 
   success(playerId: string, canonical: string, label: string, accent: string, icon?: string) {
@@ -168,7 +168,7 @@ export class LiveBoxes {
   }
 
   timeout(playerId: string) {
-    this.find(playerId)?.finish('timeout', '⏱ Out of time');
+    this.find(playerId)?.finish('timeout', 'Time up!');
   }
 
   /** No turn showing (launching, between games). */

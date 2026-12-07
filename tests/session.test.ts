@@ -151,4 +151,41 @@ describe('game session', () => {
       createGameSession({ id: 'p', displayName: 'P' }, ['nope'], { questions, rarity }),
     ).toThrow(/Unknown question/);
   });
+
+  describe('autocorrect', () => {
+    const flower: Question = {
+      id: 'q3',
+      prompt: 'Name a flower',
+      tags: [],
+      timeLimitSec: 25,
+      validAnswers: [
+        { id: 'jasmine', canonical: 'Jasmine', aliases: [] },
+        { id: 'rose', canonical: 'Rose', aliases: [] },
+      ],
+    };
+    const flowerRarity: RarityProvider = {
+      getStats: async () => ({ questionId: 'q3', counts: { jasmine: 5, rose: 5 }, total: 10 }),
+    };
+    const open = () => {
+      const s = createGameSession({ id: 'p', displayName: 'P' }, ['q3'], {
+        questions: [flower],
+        rarity: flowerRarity,
+        clock: () => 0,
+      });
+      s.start();
+      return s;
+    };
+
+    it('flags an autocorrected answer', async () => {
+      expect(await open().attempt('james')).toEqual({
+        kind: 'done',
+        answer: expect.objectContaining({ matchedAnswerId: 'jasmine', autocorrected: true }),
+      });
+    });
+
+    it('leaves the flag off an exact answer', async () => {
+      const r = await open().attempt('Jasmine');
+      expect(r.kind === 'done' && r.answer).not.toHaveProperty('autocorrected');
+    });
+  });
 });

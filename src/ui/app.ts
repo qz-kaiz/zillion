@@ -12,6 +12,7 @@ import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
 import { playSound, setScreen } from './sound';
+import { showAutocorrect, typedLabel } from './autocorrectPop';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -125,6 +126,10 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
+      if (answer.autocorrected) {
+        const corrected = q.validAnswers.find((v) => v.id === answer.matchedAnswerId)?.canonical;
+        if (corrected) await showAutocorrect(promptCard, typedLabel(answer.raw), corrected);
+      }
       window.setTimeout(() => playSound('handoff'), 180);
       await launchSequence(answer);
       revealScreen(q, answer);
@@ -164,18 +169,20 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       h('div', { class: 'answer-row' }, fancyInput(input).wrap, submitBtn),
     );
 
+    const promptCard = h(
+      'section',
+      { class: 'panel prompt-card', 'aria-live': 'polite' },
+      h('p', { class: 'eyebrow' }, `Question ${index + 1} of ${session.round.questionIds.length}`),
+      h('h2', { class: 'prompt' }, q.prompt),
+      h('p', { class: 'hint' }, 'Rarer answers fly farther'),
+    );
+
     show(
       h(
         'main',
         { class: 'screen question' },
         hud(index),
-        h(
-          'section',
-          { class: 'panel prompt-card', 'aria-live': 'polite' },
-          h('p', { class: 'eyebrow' }, `Question ${index + 1} of ${session.round.questionIds.length}`),
-          h('h2', { class: 'prompt' }, q.prompt),
-          h('p', { class: 'hint' }, 'Rarer answers fly farther'),
-        ),
+        promptCard,
         h('div', { class: 'spacer' }),
         form,
       ),

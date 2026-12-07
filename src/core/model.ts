@@ -52,6 +52,8 @@ export interface Answer {
   /** Fraction of players who gave the same answer (0..1), or null when invalid. */
   share: number | null;
   points: number;
+  /** Set only when the answer was matched by autocorrect. */
+  autocorrected?: true;
 }
 
 /** How often each valid answer to a question has been given. */

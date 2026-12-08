@@ -1,0 +1,67 @@
+# Extra answers appended after the main list for the same prompt (read after the other popularity-*.txt files).
+wordplay-rhymes-with-day :: Sunday | Anyway | Array | Essay | Railway | Highway | Gay | Saturday
+wordplay-rhymes-with-light :: Midnight | Daylight | Sunlight | Highlight | Overnight | Upright | Insight | Wright | Copyright
+wordplay-rhymes-with-cake :: Uptake | Blake | Jake | Outbreak | Daybreak | Opaque
+wordplay-rhymes-with-bear :: Their | Heir | Bare | Hare | Somewhere | Nowhere | Ware
+wordplay-starts-with-qu :: Quantum | Query | Qualified | Quotation | Questionnaire | Quebec | Quasi
+wordplay-ends-with-ock :: Spock | Sherlock | Hitchcock | Unlock | Woodstock | Brock | Pollock
+wordplay-contains-zz :: Buzzing | Dazzled | Buzzed | Sizzling | Dizzying | Quizzes | Palazzo
+wordplay-ends-with-ful :: Thoughtful | Graceful | Fruitful | Sinful | Forceful | Merciful | Shameful | Purposeful | Unsuccessful
+wordplay-before-ball :: Bowling | Medicine | Bouncy | Foul | Rice | Dragon | Exercise | Yoga | Pool | Poke
+wordplay-compound-sun :: Sunshade | Sunday school | Sunburnt | Sun visor | Sun-kissed | Sunlit
+wordplay-compound-fire :: Firebomb | Fire department | Fire exit | Fire chief | Firefight | Firebreak
+wordplay-three-letter-animal :: Koi | Ass | Kit | Gar | Roo
+wordplay-synonym-happy :: Optimistic | Fortunate | Enthusiastic | Amused | Swell | Thankful | Contented | Grinning | Tickled
+wordplay-synonym-big :: Oversized | Monstrous | Astronomical | Momentous | Outsized | Supersized | Chunky | Burly
+wordplay-palindrome :: Huh | Yay | Pep | Pap | Kook | Poop | Boob | Sexes | Tit | Tat | Bib
+wordplay-food-starting-with-p :: Potato chips | Parsley | Pork chop | Pringles | Peanut butter and jelly | Penne | Passion fruit | Pop-Tart | Pizza roll | Pig in a blanket | Philly cheesesteak | Peppermint
+food-dish-from-italy :: Panna cotta | Cappuccino | Mortadella | Burrata | Limoncello | Mascarpone | Prosecco
+food-dish-from-mexico :: Margarita | Chorizo | Flan | Pan de muerto | Chicharrón | Paloma | Jamaica | Picadillo
+food-dish-from-japan :: California roll | Bento | Oden | Tonkotsu ramen | Furikake | Castella | Fugu | Yakimeshi | Nikuman | Hambagu
+food-soda :: Tonic water | Seltzer | Ramune | Moxie | Prime | Celsius | Lipton | Pocari Sweat | Mr. Pibb
+food-dessert :: Meringue | S'mores | Beignet | Black Forest cake | Mille-feuille | Mooncake | Affogato | Sticky toffee pudding | Pastéis de nata | Dulce de leche
+food-breakfast-cereal :: Shredded Wheat | Cookie Crisp | Cocoa Krispies | Golden Crisp | Puffed rice | Alpha-Bits | Shreddies | Nesquik cereal | Quisp
+food-candy :: Mars bar | Peppermint Patty | Lindt | See's Candies | Maltesers | Red Hots | Butterscotch | Ferrero Rocher | Chocolate covered macadamia nuts | Caramel | Chupa Chups
+food-condiment-or-sauce :: Butter | Tahini | Horseradish | Gochujang | Sauerkraut | Miso | Pico de gallo | Béchamel | Enchilada sauce | Nutella | Ghee
+food-pasta :: Cacio e pepe | Udon | Soba | Lo mein | Egg noodles | Wonton | Pancit | Glass noodles
+food-pizza-topping :: Hot honey | Sriracha | Truffle | Broccoli | Eggplant | Mango | Capers | Crab | Pastrami
+food-fast-food-chain :: Baskin-Robbins | Jersey Mike's | White Castle | A&W | Boston Market | Chuck E. Cheese | Dave's Hot Chicken | Nando's | Dutch Bros | Church's Texas Chicken
+food-breakfast-food :: Eggs Benedict | Blueberries | Deviled eggs | Breakfast tacos | Cottage cheese | Grapefruit | Full English breakfast | Nutella | Butter | Congee | Overnight oats | Dim sum
+food-ice-cream-flavor :: White chocolate | Blueberry | Rose | Horchata | Honey | Espresso | Pineapple | Guava | Rainbow | Milk
+entertainment-d1-football-college :: Indiana | UCF | SMU | Northwestern | Cincinnati | Georgia Tech | Vanderbilt | Tulane | Marshall | South Florida
+entertainment-disney-pixar-movie :: Inside Out 2 | Moana 2 | Toy Story 4 | The Princess and the Frog | Incredibles 2 | Fantasia | The Hunchback of Notre Dame | The Fox and the Hound | Meet the Robinsons | Treasure Planet | Elio | Frankenweenie
+entertainment-marvel-hero :: Kate Bishop | Iceman | Kitty Pryde | Emma Frost | Hank Pym | X-23 | Jubilee | Havok | Magik | America Chavez | Wonder Man | Yelena Belova
+entertainment-halftime-performer :: Bono | Lenny Kravitz | Queen Latifah | Kelly Clarkson | Chris Martin | 50 Cent | Rolling Stones | Steven Tyler | Tom Jones | Pink | Nelly | Adam Levine
+entertainment-board-or-card-game :: Baccarat | Hangman | Gin rummy | Canasta | Whist | Shogi | Ludo | Xiangqi | Chess960 | Big Two | Hanafuda | Omaha hold 'em
+entertainment-social-media-app :: 4chan | SoundCloud | Patreon | Substack | YouTube Shorts | Google+ | DeviantArt | Rumble | Raya | Zalo | Bilibili | Dailymotion
+landmarks-europe :: Santorini | Mount Vesuvius | Mont Blanc | Hadrian's Wall | Giant's Causeway | Mount Etna | Ben Nevis | Moulin Rouge | Florence Cathedral | Milan Cathedral | Ephesus | Lenin's Mausoleum
+landmarks-oahu :: Chinatown | Shangri La | Kawaiahao Church | Washington Place | Manoa Valley | International Market Place | Ala Wai Canal | Kaimana Beach | Laie Hawaii Temple | Pacific Aviation Museum | Rabbit Island
+landmarks-in-new-york-city :: Harlem | Greenwich Village | SoHo | Trump Tower | The Dakota | Barclays Center | Tribeca | Verrazzano-Narrows Bridge
+landmarks-in-paris :: Montparnasse Tower | La Défense | Bastille | Conciergerie | Île de la Cité | Parc des Princes | Hôtel de Ville | Élysée Palace | Gare du Nord | Charles de Gaulle Airport
+landmarks-in-london :: Battersea Power Station | Madame Tussauds | The Gherkin | Soho | Canary Wharf | Emirates Stadium | Twickenham Stadium | HMS Belfast | Old Bailey | St James's Palace | Clarence House | Hampton Court
+landmarks-bridge :: Clifton Suspension Bridge | Howrah Bridge | Tappan Zee Bridge | Seven Mile Bridge | Queensboro Bridge | Vasco da Gama Bridge | Confederation Bridge | Hong Kong–Zhuhai–Macau Bridge | Bridge on the River Kwai
+landmarks-skyscraper :: Marina Bay Sands | Burj Al Arab | The Gherkin | Central Park Tower | 30 Rockefeller Plaza | Canton Tower | Ostankino Tower | One Vanderbilt | Steinway Tower | 432 Park Avenue | Walkie-Talkie | Abraj Al-Bait
+landmarks-statue-or-monument :: Brandenburg Gate | Space Needle | Crazy Horse Memorial | Statue of Unity | Winged Victory of Samothrace | Venus of Willendorf | Statue of Zeus at Olympia | Greyfriars Bobby | The Motherland Calls | Paul Bunyan and Babe the Blue Ox | Bamiyan Buddhas
+landmarks-mountain-or-volcano :: Ben Nevis | El Capitan | Stone Mountain | Teide | Yellowstone Caldera | Mount Kailash | Nanga Parbat | Mount Erebus | Mount Kosciuszko | Broad Peak
+landmarks-museum :: Hermitage | Victoria and Albert Museum | Natural History Museum, London | Baseball Hall of Fame | Anne Frank House | 9/11 Museum | Centre Pompidou | National Gallery of Art | Yad Vashem | Guggenheim Museum Bilbao | Grand Egyptian Museum | Belvedere
+landmarks-theme-park :: Universal Studios Florida | Universal Orlando | Hong Kong Disneyland | Tokyo DisneySea | Six Flags Great Adventure | Six Flags Over Texas | Canada's Wonderland | California's Great America | Six Flags Great America | Universal Epic Universe | Window of the World | Chimelong Ocean Kingdom
+landmarks-stadium :: Los Angeles Memorial Coliseum | Hard Rock Stadium | Lumen Field | Minute Maid Park | Chase Center | Barclays Center | Emirates Stadium | Intuit Dome | Stade de France | Tottenham Hotspur Stadium | Northwest Stadium | Narendra Modi Stadium
+landmarks-castle-or-palace :: Highclere Castle | Chatsworth House | Sandringham House | Red Fort | Gyeongbokgung | Palais Garnier | Castel Sant'Angelo | Knossos | El Escorial | Bamburgh Castle | Malbork Castle | Hohenzollern Castle
+science-chemical-element :: Selenium | Iridium | Palladium | Bismuth | Antimony | Osmium | Polonium | Gallium | Molybdenum | Radon
+science-famous-scientist :: Brian Cox | Steve Wozniak | Richard Dawkins | René Descartes | Alfred Nobel | John von Neumann | Linus Torvalds | Srinivasa Ramanujan | Wernher von Braun | Leonhard Euler | Geoffrey Hinton | Demis Hassabis
+science-bone :: Cervical vertebrae | Lumbar vertebrae | Thoracic vertebrae | Temporal bone | Parietal bone | Occipital bone | Hallux | Sphenoid bone | Ear bones | Os coxae | Sesamoid bone | Pollex
+science-organ :: Spinal cord | Teeth | Aorta | Cerebellum | Placenta | Lymph nodes | Cervix | Urethra | Pineal gland | Hypothalamus | Mammary gland | Parathyroid gland
+science-dinosaur :: Pteranodon | Plesiosaur | Mosasaur | Ceratosaurus | Carcharodontosaurus | Patagotitan | Nigersaurus | Yutyrannus | Nanotyrannus | Ornithocheirus | Deinosuchus | Hatzegopteryx
+science-unit-of-measurement :: Astronomical unit | Nautical mile | Micrometre | Gigabyte | Lumen | Coulomb | Bar | Electronvolt | G-force | Fortnight | Ton of TNT | Atomic mass unit
+science-branch-of-science :: Social science | Physical science | Electromagnetism | General relativity | Plasma physics | Oncology | Ophthalmology | Biotechnology | Epigenetics | Cybernetics | Quantum field theory | Nephology
+science-gas :: Ethylene | Formaldehyde | Ether | Hydrogen cyanide | Nerve gas | CS gas | Deuterium | Tritium | Helium-3 | Liquefied petroleum gas | Bromine vapor | Acetaldehyde
+science-rock-or-mineral :: Amber | Coral | Clay | Beryl | Corundum | Igneous rock | Borax | Peat | Electrum | Chalcedony | Moissanite
+science-constellation :: Auriga | Eridanus | Carina | Hyades | Serpens | Triangulum | Monoceros | Camelopardalis | Canes Venatici | Corona Borealis | Vulpecula | Coma Berenices
+science-weather :: Flash flood | Heat | Humidity | Windstorm | Trade winds | Santa Ana winds | Polar vortex | Lava flow | Pyroclastic flow | Seiche | Cumulonimbus cloud | Icy
+world-language :: Catalan | Telugu | Basque | Ancient Greek | Old English | Malayalam | Scots | Albanian | Aramaic | Maltese | Taiwanese | Occitan
+world-currency :: UAE dirham | Reichsmark | Deutsche Mark | Peseta | French franc | Spanish dollar | Denarius | Taiwan dollar | Iranian rial | West African CFA franc | Polish złoty
+world-australian-animal :: Huntsman spider | Wolf spider | Lionfish | Cicada | Bull shark | Tiger shark | Nautilus | Bogong moth
+world-ocean-or-sea :: Hudson Bay | Persian Gulf | Bay of Bengal | Sea of Galilee | Chesapeake Bay | Bay of Biscay | Gulf of California | Sea of Azov | Bay of Fundy | Tyrrhenian Sea | Gulf of Carpentaria | Tethys Ocean
+world-olympic-sport :: Squash | Polo | Futsal | Croquet | 100 metres | Hurling | Gaelic football | Bandy | Air rifle | Greco-Roman wrestling | Flag football | Australian rules football
+world-country-in-africa :: Seychelles | Liberia | Cabo Verde | Benin | Sierra Leone | Mauritania | Gambia | Lesotho | South Sudan | Djibouti | Equatorial Guinea | Central African Republic
+world-country-in-asia :: Oman | Yemen | Georgia | Armenia | Azerbaijan | Uzbekistan | Palestine | Cyprus | Kyrgyzstan | Turkmenistan | Brunei | Bahrain

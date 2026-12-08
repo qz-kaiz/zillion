@@ -12,7 +12,7 @@ import { clearSessionName, sessionName, setSessionName } from './services/identi
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { mountApp } from './ui/app';
 import { mountParty } from './ui/party/partyApp';
-import { PartyController } from './services/partyController';
+import { PartyController, promptsAvailable } from './services/partyController';
 import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
 import { mountSettings } from './ui/settingsPanel';
@@ -92,6 +92,7 @@ async function party() {
       return c;
     },
     name: () => sessionName(),
+    promptsFor: (genres) => promptsAvailable(questions, genres),
     onChangeName: () => clearSessionName(),
     onExit: () => {
       events.leftParty();

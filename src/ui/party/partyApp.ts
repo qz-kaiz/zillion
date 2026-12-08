@@ -7,12 +7,9 @@ import {
   currentPlayerId,
   playerById,
   seatedPlayers,
-  SETTING_LIMITS,
   standings,
   turnRemainingMs,
-  type NumericSetting,
   type PartyEvent,
-  type PartyMode,
   type PartyState,
 } from '../../core/party';
 import { destinationFor, DESTINATIONS } from '../../core/scoring';
@@ -26,6 +23,8 @@ import { LiveBoxes } from './liveBox';
 import { ufoDeliver } from './ufo';
 import { fancyInput } from '../typeFx';
 import { playSound, setScreen } from '../sound';
+import type { GenreId } from '../../core/genre';
+import { genreSummary, missionControl, retro3d, type MissionTab } from './missionControl';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -34,6 +33,8 @@ export interface PartyAppDeps {
   name: () => string | null;
   /** Go back to the entrance screen to pick another name. */
   onChangeName?: () => void;
+  /** Distinct prompts a game with these genres can draw. */
+  promptsFor: (genres: readonly GenreId[]) => number;
 }
 
 /** The room this tab was last in, so a reload can get back in with one tap. */
@@ -44,24 +45,10 @@ const lastRoom = (): string => {
 };
 const rememberRoom = (code: string | null) =>
   code ? sessionStorage.setItem(ROOM_KEY, `${code}|${Date.now()}`) : sessionStorage.removeItem(ROOM_KEY);
-const SETTING_LABELS: { key: NumericSetting; label: string; unit?: string; mode?: PartyMode }[] = [
-  { key: 'maxPlayers', label: 'Max players' },
-  { key: 'rounds', label: 'Rounds', mode: 'points' },
-  { key: 'startingHearts', label: 'Starting hearts', mode: 'hearts' },
-  { key: 'pointsPerHeart', label: 'Points per bonus heart', unit: 'pts', mode: 'hearts' },
-  { key: 'maxHearts', label: 'Max hearts', mode: 'hearts' },
-  { key: 'turnSeconds', label: 'Turn timer', unit: 's' },
-  { key: 'shrinkPerLap', label: 'Timer shrink per lap', unit: 's', mode: 'hearts' },
-  { key: 'minSeconds', label: 'Shortest turn', unit: 's', mode: 'hearts' },
-];
 
 /** Above this many rockets, name tags shrink to one line each. */
 const COMPACT_TAGS = 6;
 
-const MODES: { id: PartyMode; title: string; blurb: (rounds: number) => string }[] = [
-  { id: 'hearts', title: '♥ Hearts', blurb: () => 'Last rocket flying. Rare answers earn hearts back.' },
-  { id: 'points', title: '★ Points', blurb: (n) => `${n} rounds, no hearts. Highest score wins.` },
-];
 
 export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
@@ -175,6 +162,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     deps.onExit();
   };
 
+  // Mission Control (create game / settings) overlay in the lobby.
+  let missionOpen = false;
+  let missionTab: MissionTab = 'mode';
+
   // ---------- Menu ----------
 
   function menu(error?: string) {
@@ -213,6 +204,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       err.textContent = 'Opening a room…';
       try {
         start();
+        missionOpen = true;
+        missionTab = 'mode';
         rememberRoom(await ctl!.host(n));
       } catch (e) {
         busy(false);
@@ -422,30 +415,6 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const watching = s.players.filter((p) => p.spectator);
     const me = playerById(s, view!.me);
 
-    const settings = h(
-      'div',
-      { class: 'settings' },
-      ...SETTING_LABELS.filter((x) => !x.mode || x.mode === s.settings.mode).map(({ key, label, unit }) => {
-        const v = s.settings[key];
-        const lim = SETTING_LIMITS[key];
-        const change = (d: number) => ctl?.setSettings({ [key]: v + d * lim.step });
-        return h(
-          'div',
-          { class: 'setting' },
-          h('span', { class: 'setting-label' }, label),
-          isHost
-            ? h(
-                'div',
-                { class: 'stepper' },
-                h('button', { class: 'step', onclick: () => change(-1), disabled: v <= lim.min, 'aria-label': `Less ${label}` }, '−'),
-                h('span', { class: 'step-val' }, `${v}${unit ? ` ${unit}` : ''}`),
-                h('button', { class: 'step', onclick: () => change(1), disabled: v >= lim.max, 'aria-label': `More ${label}` }, '+'),
-              )
-            : h('span', { class: 'step-val' }, `${v}${unit ? ` ${unit}` : ''}`),
-        );
-      }),
-    );
-
     const action = isHost
       ? h(
           'button',
@@ -454,7 +423,27 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         )
       : h('p', { class: 'waiting' }, `Waiting for ${playerById(s, s.hostId)?.name ?? 'the leader'} to launch…`);
 
-    const prevOpen = layer.querySelector<HTMLDetailsElement>('details.settings-box')?.open ?? false;
+    const prevScroll = layer.querySelector('.mc-body')?.scrollTop ?? 0;
+    const st = s.settings;
+    const mission = missionOpen
+      ? missionControl({
+          settings: st,
+          isHost,
+          hostName: playerById(s, s.hostId)?.name ?? 'the leader',
+          seated: seated.length,
+          tab: missionTab,
+          onTab: (t) => {
+            missionTab = t;
+            render();
+          },
+          set: (changes) => ctl?.setSettings(changes),
+          promptsFor: deps.promptsFor,
+          onClose: () => {
+            missionOpen = false;
+            render();
+          },
+        })
+      : null;
     show(
       h(
         'main',
@@ -474,33 +463,32 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
           'div',
           { class: 'lobby-bottom' },
           h(
-            'div',
-            { class: 'mode-pick', role: 'radiogroup', 'aria-label': 'Game mode' },
-            ...MODES.map((m) =>
-              h(
-                'button',
-                {
-                  class: `mode-opt${s.settings.mode === m.id ? ' on' : ''}`,
-                  role: 'radio',
-                  'aria-checked': s.settings.mode === m.id ? 'true' : 'false',
-                  disabled: !isHost && s.settings.mode !== m.id,
-                  onclick: () => isHost && ctl?.setSettings({ mode: m.id }),
-                },
-                h('span', { class: 'mode-title' }, m.title),
-                h('span', { class: 'mode-blurb' }, m.blurb(s.settings.rounds)),
-              ),
+            'button',
+            {
+              type: 'button',
+              class: 'panel mission-card',
+              onclick: () => {
+                missionOpen = true;
+                render();
+              },
+            },
+            h('span', { class: 'mission-card-title' }, retro3d('MISSION', 'tiny')),
+            h(
+              'span',
+              { class: 'mission-card-chips' },
+              h('span', { class: 'chip' }, st.mode === 'points' ? `★ ${st.rounds} rounds` : `♥ ${st.startingHearts} hearts`),
+              h('span', { class: 'chip' }, `${st.turnSeconds}s turns`),
+              h('span', { class: 'chip' }, genreSummary(st)),
             ),
-          ),
-          h(
-            'details',
-            { class: 'panel settings-box', open: prevOpen || undefined },
-            h('summary', {}, isHost ? 'Mission settings' : 'Mission settings (set by leader)'),
-            settings,
+            h('span', { class: 'mission-card-go' }, isHost ? 'Edit ›' : 'View ›'),
           ),
           action,
         ),
+        mission,
       ),
     );
+    const body = layer.querySelector('.mc-body');
+    if (body) body.scrollTop = prevScroll;
   }
 
   // ---------- Game ----------

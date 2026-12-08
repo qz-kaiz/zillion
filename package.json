@@ -10,6 +10,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
+    "favicon": "tsx scripts/favicon.ts",
     "rarity-report": "tsx scripts/rarity-report.ts",
     "build:hand": "tsx scripts/questions/build-hand-rated.ts",
     "questions:fetch": "tsx scripts/questions/fetch.ts",

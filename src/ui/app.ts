@@ -12,7 +12,8 @@ import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
 import { playSound, setScreen } from './sound';
-import { showAutocorrect, typedLabel } from './autocorrectPop';
+import { typedLabel } from './autocorrectPop';
+import { correctionFor } from '../core/match';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -104,6 +105,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     const secs = h('span', { class: 'timer-secs' }, String(q.timeLimitSec));
     const bar = h('div', { class: 'timer-fill' });
 
+    const fancy = fancyInput(input);
     const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
     let noticeTimer: number | undefined;
     const showNotice = (text: string) => {
@@ -118,6 +120,25 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       noticeTimer = window.setTimeout(() => notice.classList.remove('show'), 1600);
     };
 
+    // Enter on a misspelling: rewrite the box to the real answer and show
+    // "typo -> fix" just above it, then launch.
+    const correction = h('p', { class: 'correction', role: 'status', 'aria-live': 'polite' });
+    const showCorrection = (typed: string, fixed: string) => {
+      correction.replaceChildren(
+        h('s', { class: 'cx-from' }, typedLabel(typed)),
+        h('span', { class: 'cx-arrow' }, '->'),
+        h('span', { class: 'cx-to' }, fixed),
+      );
+      correction.classList.add('show');
+      input.value = fixed;
+      fancy.sync();
+      input.classList.remove('corrected');
+      void input.offsetWidth;
+      input.classList.add('corrected');
+      playSound('repeat', { rate: 1.5 });
+      return new Promise<void>((r) => window.setTimeout(r, 1200));
+    };
+
     let done = false;
     let busy = false;
     const land = async (answer: Answer) => {
@@ -126,17 +147,13 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
-      let cargo = answer.raw.trim();
-      if (answer.autocorrected) {
-        const corrected = q.validAnswers.find((v) => v.id === answer.matchedAnswerId)?.canonical;
-        if (corrected) {
-          await showAutocorrect(promptCard, typedLabel(answer.raw), corrected);
-          cargo = corrected;
-        }
-      }
+      const canonical = q.validAnswers.find((v) => v.id === answer.matchedAnswerId)?.canonical;
+      const fixed = canonical ? correctionFor(answer.raw, canonical) : null;
+      const shown = fixed ?? answer.raw.trim();
+      if (fixed) await showCorrection(answer.raw, fixed);
       window.setTimeout(() => playSound('handoff'), 180);
-      await launchSequence(answer, cargo);
-      revealScreen(q, answer);
+      await launchSequence(answer, shown);
+      revealScreen(q, answer, shown);
     };
     const finish = async (raw: string | null) => {
       if (done || busy) return;
@@ -170,7 +187,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       },
       h('div', { class: 'timer' }, secs, h('div', { class: 'timer-track' }, bar)),
       notice,
-      h('div', { class: 'answer-row' }, fancyInput(input).wrap, submitBtn),
+      correction,
+      h('div', { class: 'answer-row' }, fancy.wrap, submitBtn),
     );
 
     const promptCard = h(
@@ -233,12 +251,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   }
 
   // ---------- Reveal ----------
-  function revealScreen(q: Question, answer: Answer): void {
+  function revealScreen(q: Question, answer: Answer, shown: string): void {
     const dest = destinationFor(answer.share);
     setScreen('solo-reveal');
     playSound(dest ? 'land' : 'fail');
     const odds = oddsText(answer.share);
-    const matched = q.validAnswers.find((a) => a.id === answer.matchedAnswerId);
     const isLast = session.round.status === 'finished';
     const blank = answer.raw.trim() === '';
 
@@ -273,10 +290,6 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     let detail: string;
     if (dest) detail = odds === 'Nobody else' ? 'Nobody else said this' : `${odds} players said this`;
     else detail = blank ? 'No answer given' : 'Not a valid answer';
-    const counted =
-      matched && matched.canonical.toLowerCase() !== answer.raw.trim().toLowerCase()
-        ? `Counted as ${matched.canonical} · `
-        : '';
 
     show(
       h(
@@ -291,10 +304,10 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
           h(
             'div',
             { class: 'answer-line' },
-            h('p', { class: 'your-answer' }, blank ? '—' : `“${answer.raw.trim()}”`),
+            h('p', { class: 'your-answer' }, blank ? '—' : `“${shown}”`),
             h('p', { class: 'points' }, `+${answer.points}`),
           ),
-          h('p', { class: 'detail' }, counted + detail),
+          h('p', { class: 'detail' }, detail),
           h('div', { class: 'popular-wrap' }, h('p', { class: 'eyebrow' }, 'Most said'), popular),
         ),
         h(

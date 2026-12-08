@@ -1179,3 +1179,43 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
   .ac-pop.out { transform: none; }
 }
+
+/* ---------- Solo: autocorrect on Enter ---------- */
+
+.correction {
+  margin: 0 0 -10px;
+  height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-num);
+  font-size: 0.62rem;
+  line-height: 1.6;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 180ms ease, transform 240ms cubic-bezier(0.34, 1.56, 0.64, 1), height 180ms ease, margin 180ms ease;
+}
+.correction.show { height: 1.6em; margin: 0; opacity: 1; transform: none; }
+.cx-from { color: #ffb3c7; text-decoration-thickness: 2px; text-decoration-color: var(--danger); }
+.cx-arrow { color: var(--ink-soft); }
+.cx-to { color: var(--cyan); text-shadow: 0 0 8px rgb(62 231 255 / 0.6); }
+.answer-input.corrected { animation: corrected 520ms ease-out; }
+@keyframes corrected {
+  0% { box-shadow: inset 0 0 0 var(--px) var(--cyan), 0 0 0 rgb(62 231 255 / 0); }
+  35% { box-shadow: inset 0 0 0 var(--px) var(--cyan), 0 0 18px rgb(62 231 255 / 0.7); }
+  100% { box-shadow: inset 0 0 0 var(--px) var(--cyan), 0 0 0 rgb(62 231 255 / 0); }
+}
+
+/* ---------- Reveal: 8-bit arcade type ---------- */
+
+.reveal .ticket,
+.reveal .ticket .eyebrow { font-family: var(--font-num); font-weight: 400; }
+.reveal .landed { font-size: 0.62rem; letter-spacing: 0.1em; }
+.reveal .landed b { font-family: var(--font-num); font-size: 1.7rem; letter-spacing: 0.02em; margin-top: 8px; }
+.reveal .landed.failed { font-family: var(--font-num); font-size: 1.1rem; letter-spacing: 0.02em; line-height: 1.4; }
+.reveal .your-answer { font-size: 0.9rem; font-weight: 400; line-height: 1.5; }
+.reveal .detail { font-size: 0.62rem; line-height: 1.8; }
+.reveal .ticket .eyebrow { font-size: 0.6rem; letter-spacing: 0.1em; }
+.reveal .popular li { font-size: 0.6rem; line-height: 1.6; padding: 6px 8px; }
+.reveal .popular { min-height: 6.6em; }

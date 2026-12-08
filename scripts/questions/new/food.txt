@@ -1,0 +1,1983 @@
+#! Food: 35 new prompts (Dec 8 overnight batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a fruit.
+source: Wikipedia "List of culinary fruits"
+=6
+Apple
+Banana
+=5
+Orange
+Strawberry
+Grape
+Mango
+Pineapple
+Watermelon
+=4
+Peach
+Pear
+Cherry
+Blueberry
+Lemon
+Lime
+Kiwi
+Papaya
+Coconut
+Raspberry
+Lychee | Litchi
+Avocado
+=3
+Plum
+Cantaloupe
+Honeydew
+Grapefruit
+Pomegranate
+Apricot
+Blackberry
+Cranberry
+Tangerine
+Dragon fruit | Pitaya
+Passion fruit | Lilikoi, Liliko'i
+Guava
+Fig
+Tomato
+Nectarine
+Clementine
+Mandarin
+Starfruit | Carambola
+=2
+Durian
+Jackfruit
+Rambutan
+Persimmon
+Date
+Mangosteen
+Soursop
+Acai | Açaí
+Kumquat
+Gooseberry
+Elderberry
+Mulberry
+Boysenberry
+Quince
+Yuzu
+Plantain
+Breadfruit | Ulu, ʻUlu
+Longan
+Poha berry | Poha
+Jabuticaba
+=1
+Cherimoya
+Feijoa
+Loquat
+Salak | Snake fruit
+Tamarillo
+Ackee
+!Mamey sapote | Mamey
+
+## Name a vegetable.
+source: Wikipedia "List of vegetables"
+=6
+Carrot
+Broccoli
+=5
+Lettuce
+Potato
+Corn
+Spinach
+Onion
+Cucumber
+Tomato
+=4
+Celery
+Cabbage
+Bell pepper | Pepper
+Peas
+Green beans
+Cauliflower
+Kale
+Zucchini
+Asparagus
+Eggplant
+Mushroom
+Sweet potato
+=3
+Brussels sprouts
+Garlic
+Beet | Beetroot
+Radish
+Squash
+Pumpkin
+Artichoke
+Okra
+Bok choy
+Leek
+Taro | Kalo
+Edamame
+Bean sprouts
+=2
+Turnip
+Parsnip
+Arugula
+Chard | Swiss chard
+Collard greens
+Watercress
+Jalapeño | Jalapeno
+Daikon
+Bitter melon
+Fennel
+Rutabaga
+Shallot
+Yam
+Lotus root
+Bamboo shoots
+Ong choy | Water spinach
+Jicama
+Kohlrabi
+Endive
+=1
+Romanesco
+Celeriac
+Salsify
+Fiddlehead | Hō'i'o, Hoio
+Burdock | Gobo
+!Sunchoke | Jerusalem artichoke
+
+## Name a type of cheese.
+source: Wikipedia "List of cheeses"
+=6
+Cheddar
+Mozzarella
+=5
+Swiss
+Parmesan
+American
+Pepper Jack
+Brie
+Feta
+=4
+Provolone
+Gouda
+Monterey Jack
+Colby Jack
+Blue cheese
+Cream cheese
+Ricotta
+Goat cheese
+Cottage cheese
+Gruyère | Gruyere
+=3
+Colby
+Muenster
+Havarti
+Camembert
+Asiago
+Romano
+Mascarpone
+Burrata
+Halloumi
+Manchego
+Gorgonzola
+String cheese
+Queso fresco
+Velveeta
+=2
+Emmental
+Edam
+Roquefort
+Stilton
+Fontina
+Pecorino
+Paneer
+Oaxaca
+Cotija
+Jarlsberg
+Limburger
+Raclette
+Comté | Comte
+Boursin
+Taleggio
+=1
+Wensleydale
+Port Salut
+Red Leicester
+Gjetost | Brunost
+Époisses | Epoisses
+!Casu marzu
+
+## Name a type of bread.
+source: Wikipedia "List of breads"
+=6
+White bread
+Sourdough
+=5
+Wheat bread | Whole wheat
+Bagel
+Croissant
+Baguette
+Pita
+Garlic bread
+=4
+Rye
+Brioche
+Naan
+Tortilla
+Ciabatta
+Focaccia
+Sweet bread | Hawaiian sweet bread, Portuguese sweet bread
+Cornbread
+Banana bread
+Biscuit
+English muffin
+Pretzel
+=3
+Pumpernickel
+Multigrain
+Challah
+Flatbread
+Hot dog bun
+Hamburger bun
+Dinner roll
+Monkey bread
+Zucchini bread
+Texas toast
+Pandesal | Pan de sal
+Milk bread | Shokupan
+=2
+Soda bread
+Matzo
+Lavash
+Roti
+Chapati
+Injera
+Arepa
+Bao | Steamed bun
+Pan dulce
+Babka
+Rosemary bread
+Potato bread
+Ezekiel bread
+Malasada
+=1
+Fougasse
+Lefse
+Pane carasau
+Pão de queijo | Pao de queijo
+!Kulich
+
+## Name a sandwich.
+source: Wikipedia "List of sandwiches"
+=6
+Grilled cheese
+PB&J | Peanut butter and jelly
+=5
+BLT
+Ham and cheese
+Turkey
+Club
+Sub | Submarine, Hoagie, Hero
+=4
+Reuben
+Cheesesteak | Philly cheesesteak
+Tuna
+Panini
+Cuban
+Egg salad
+Chicken salad
+Meatball sub
+Sloppy Joe
+French dip
+Hamburger | Burger
+=3
+Po' boy | Po boy
+Banh mi | Bánh mì
+Monte Cristo
+Croque monsieur
+Gyro
+Patty melt
+Muffuletta
+Breakfast sandwich
+Katsu sandwich | Katsu sando
+Pulled pork
+Italian sub
+Chicken sandwich
+Lobster roll
+Fried bologna
+=2
+Cubano
+Tea sandwich
+Torta
+Falafel
+Shawarma
+Fluffernutter
+Dagwood
+Elvis
+Hot Brown
+Pastrami on rye | Pastrami
+Spam sandwich
+Wrap
+=1
+Bauru
+Chip butty
+Francesinha
+Smørrebrød | Smorrebrod
+!Primanti
+
+## Name a soup.
+source: Wikipedia "List of soups"
+=6
+Chicken noodle
+Tomato
+=5
+Ramen
+Pho | Phở
+Miso
+Clam chowder | Chowder
+Saimin
+=4
+Minestrone
+French onion
+Broccoli cheddar
+Chili
+Beef stew
+Lentil
+Split pea
+Egg drop
+Wonton
+Corn chowder
+Potato soup
+=3
+Gumbo
+Gazpacho
+Borscht
+Tom yum
+Hot and sour
+Matzo ball
+Bisque | Lobster bisque
+Mulligatawny
+Pozole
+Menudo
+Oxtail soup
+Tortilla soup
+Sinigang
+Tinola
+Udon
+=2
+Bouillabaisse
+Avgolemono
+Vichyssoise
+Wedding soup | Italian wedding
+Laksa
+Tom kha
+Goulash
+Ribollita
+Pasta e fagioli
+Cock-a-leekie
+Caldo verde
+Callaloo
+Jjigae | Kimchi jjigae
+Seolleongtang
+Portuguese bean soup
+=1
+Solyanka
+Okroshka
+Cullen skink
+Tarator
+!Bird's nest soup
+
+## Name a type of cookie.
+source: Wikipedia "List of cookies"
+=6
+Chocolate chip
+Oreo
+=5
+Sugar cookie
+Oatmeal raisin
+Peanut butter
+Snickerdoodle
+Shortbread
+=4
+Macaron
+Fortune cookie
+Gingerbread
+Double chocolate
+Chocolate chip macadamia | White chocolate macadamia, Macadamia nut
+Thin Mints
+Biscotti
+Animal crackers
+=3
+Gingersnap
+Snowball | Russian tea cake, Mexican wedding cookie
+Pinwheel
+Thumbprint
+Lady finger | Ladyfinger
+Molasses
+Fig Newton
+Chips Ahoy
+Nutter Butter
+Samoas
+Black and white
+Butter cookie
+Linzer
+Madeleine
+Biscoff
+=2
+Pizzelle
+Stroopwafel
+Amaretti
+Speculoos
+Florentine
+Rugelach
+Hamantaschen
+Alfajor
+Polvorón | Polvoron
+Anzac biscuit
+Digestive
+Tagalongs
+Coconut macaroon
+Snickerdoodle bar
+=1
+Lebkuchen
+Pfeffernüsse | Pfeffernusse
+Kourabiedes
+Krumkake
+!Springerle
+
+## Name a type of cake.
+source: Wikipedia "List of cakes"
+=6
+Chocolate
+Cheesecake
+=5
+Vanilla
+Red velvet
+Carrot
+Birthday cake
+Funfetti
+=4
+Pound cake
+Angel food
+Coffee cake
+Ice cream cake
+Tres leches
+Lava cake
+Strawberry shortcake
+Pineapple upside-down
+Chantilly
+Cupcake
+=3
+German chocolate
+Black forest
+Bundt
+Sponge cake
+Lemon cake
+Chiffon
+Banana cake
+Fruitcake
+Tiramisu
+Devil's food
+Haupia cake
+Mochi cake | Butter mochi
+Crepe cake | Mille crêpe
+=2
+Opera cake
+Sachertorte
+Baked Alaska
+Battenberg
+Boston cream pie
+Hummingbird cake
+Lamington
+Victoria sponge
+Rum cake
+Dobash | Dobash cake
+Ube cake
+Castella
+Pavlova
+Coconut cake
+Swiss roll | Roll cake
+=1
+Basbousa
+Kransekake
+Dacquoise
+Princess cake | Prinsesstårta
+!Smith Island cake
+
+## Name a type of nut.
+source: Wikipedia "List of culinary nuts"
+=6
+Peanut
+Almond
+=5
+Cashew
+Macadamia
+Walnut
+Pistachio
+Pecan
+=4
+Hazelnut
+Coconut
+Brazil nut
+Chestnut
+Pine nut
+Acorn
+=3
+Kukui nut | Kukui
+Peanut butter
+Hickory nut
+Butternut
+Candlenut
+Beechnut
+Water chestnut
+Tiger nut
+=2
+Kola nut
+Betel nut
+Ginkgo nut
+Pili nut
+Marcona almond
+Shea nut
+Sacha inchi
+=1
+Bunya nut
+!Mongongo
+
+## Name a spice or herb.
+source: Wikipedia "List of culinary herbs and spices"
+=6
+Salt
+Pepper | Black pepper
+=5
+Cinnamon
+Garlic
+Oregano
+Basil
+Paprika
+=4
+Cumin
+Parsley
+Rosemary
+Thyme
+Ginger
+Turmeric
+Chili powder
+Cilantro | Coriander
+Mint
+Nutmeg
+Dill
+=3
+Cayenne
+Bay leaf
+Sage
+Curry powder
+Cloves
+Vanilla
+Saffron
+Cardamom
+Allspice
+Garlic powder
+Onion powder
+Red pepper flakes
+Chives
+Furikake
+Five spice
+Lemongrass
+Hawaiian salt | Alaea salt, ʻAlaea salt
+=2
+Star anise
+Fennel seed
+Mustard seed
+Tarragon
+Marjoram
+Sumac
+Za'atar
+Garam masala
+Fenugreek
+Shichimi
+Sesame seeds
+Celery salt
+Lavender
+Old Bay
+Li hing powder | Li hing mui powder
+=1
+Asafoetida
+Mace
+Grains of paradise
+Epazote
+Lovage
+!Annatto
+
+## Name a dish from China.
+source: Wikipedia "List of Chinese dishes"
+=6
+Fried rice
+Orange chicken
+=5
+Chow mein
+Dumplings
+Dim sum
+Kung pao chicken
+Spring rolls | Egg rolls
+Lo mein
+=4
+Sweet and sour pork | Sweet and sour chicken
+Peking duck
+Wonton soup | Wontons
+Mapo tofu
+Char siu | Char siu pork
+Bao | Baozi, Manapua
+Hot pot
+General Tso's chicken | General Tso
+Beef and broccoli
+Chow fun
+=3
+Xiaolongbao | Soup dumplings
+Har gow
+Siu mai | Shumai
+Congee | Jook
+Crispy noodles
+Dan dan noodles
+Egg foo young
+Hot and sour soup
+Mongolian beef
+Chop suey
+Scallion pancakes
+Cake noodles
+Gau gee
+Mooncake
+Egg tart
+=2
+Char siu bao
+Lion's head meatballs
+Twice-cooked pork
+Zongzi | Joong
+Cheung fun
+Lo bak go | Turnip cake
+Biang biang noodles
+Hainan chicken rice
+Beggar's chicken
+Steamed fish
+Salt and pepper shrimp
+Tea eggs
+Stinky tofu
+Jianbing
+=1
+Buddha jumps over the wall
+Dongpo pork
+Lanzhou beef noodles
+Ants climbing a tree
+!Rou jia mo
+
+## Name a dish from India.
+source: Wikipedia "List of Indian dishes"
+=6
+Butter chicken
+Chicken tikka masala | Tikka masala
+=5
+Naan
+Curry
+Samosa
+Biryani
+Tandoori chicken
+=4
+Dal | Daal, Dhal
+Palak paneer | Saag paneer
+Chana masala
+Korma
+Vindaloo
+Masala dosa | Dosa
+Paneer tikka
+Roti
+Basmati rice
+Aloo gobi
+=3
+Rogan josh
+Idli
+Pakora
+Chutney
+Raita
+Lassi
+Gulab jamun
+Paratha
+Pani puri | Golgappa
+Bhaji | Onion bhaji
+Kheer
+Chai
+Malai kofta
+Tandoori naan
+=2
+Uttapam
+Vada
+Sambar
+Rasam
+Pav bhaji
+Chole bhature
+Dhokla
+Jalebi
+Rasgulla
+Kulfi
+Bhel puri
+Khichdi
+Keema
+Vada pav
+=1
+Litti chokha
+Undhiyu
+Thukpa
+Appam
+!Pongal
+
+## Name a dish from Korea.
+source: Wikipedia "List of Korean dishes"
+=6
+Kimchi
+Korean BBQ | KBBQ
+=5
+Bibimbap
+Bulgogi
+Korean fried chicken
+Kalbi | Galbi
+=4
+Tteokbokki | Ddeokbokki
+Japchae
+Kimbap | Gimbap
+Kimchi fried rice
+Ramyeon | Ramyun
+Mandu
+Kimchi jjigae | Kimchi stew
+Meat jun
+Bingsu | Patbingsu
+=3
+Samgyeopsal
+Sundubu jjigae | Soondubu
+Haemul pajeon | Pajeon
+Jajangmyeon
+Naengmyeon
+Samgyetang
+Doenjang jjigae
+Budae jjigae | Army stew
+Hotteok
+Kimchi pancake
+Dakgalbi
+Banchan
+=2
+Gamjatang
+Galbitang
+Seolleongtang
+Sundae
+Jokbal
+Bossam
+Yukgaejang
+Kongguksu
+Dalgona
+Hoeddeok
+Gyeran-jjim
+Eomuk | Fish cake
+=1
+Sannakji
+Hongeo-hoe
+Dotorimuk
+!Gopchang
+
+## Name a dish from France.
+source: Wikipedia "List of French dishes"
+=6
+Croissant
+Crêpe | Crepe
+=5
+French toast
+Baguette
+Macaron
+Escargot
+French onion soup
+Crème brûlée | Creme brulee
+=4
+Quiche
+Ratatouille
+Coq au vin
+Beef bourguignon | Boeuf bourguignon
+Soufflé | Souffle
+Éclair | Eclair
+Pain au chocolat
+Croque monsieur
+Foie gras
+Bouillabaisse
+=3
+Cassoulet
+Duck confit | Confit de canard
+Steak frites
+Niçoise salad | Salade niçoise
+Mousse au chocolat | Chocolate mousse
+Profiteroles
+Tarte Tatin
+Madeleine
+Croque madame
+Crème caramel
+Gratin dauphinois | Potatoes au gratin
+Mille-feuille
+Brioche
+=2
+Blanquette de veau
+Pot-au-feu
+Tartiflette
+Choucroute
+Galette
+Pissaladière
+Gougères
+Clafoutis
+Vichyssoise
+Steak tartare
+Moules frites | Mussels
+Canelé
+Paris-Brest
+Raclette
+=1
+Aligot
+Quenelle
+Kouign-amann
+Socca
+!Hachis Parmentier
+
+## Name a dish from Thailand.
+source: Wikipedia "List of Thai dishes"
+=6
+Pad thai
+Green curry
+=5
+Tom yum
+Red curry
+Pad see ew
+Thai iced tea
+Mango sticky rice
+=4
+Panang curry
+Yellow curry
+Massaman curry
+Tom kha gai | Tom kha
+Drunken noodles | Pad kee mao
+Spring rolls
+Thai fried rice
+Papaya salad | Som tam
+Satay
+Basil chicken | Pad krapow
+=3
+Larb
+Pad prik king
+Khao soi
+Boat noodles
+Garlic chicken
+Pad woon sen
+Fish cakes | Tod mun pla
+Chicken satay
+Coconut soup
+Thai tea
+Mango salad
+Rad na
+=2
+Khao man gai
+Moo ping
+Gaeng som
+Pla rad prik
+Yum woon sen
+Khanom krok
+Pad pak bung
+Kuay teow
+Gai yang
+Nam tok
+Sai ua
+=1
+Miang kham
+Khao niao
+Jok
+!Hor mok
+
+## Name a dish from the Philippines.
+source: Wikipedia "List of Philippine dishes"
+=6
+Adobo | Chicken adobo
+Lumpia
+=5
+Pancit
+Sinigang
+Lechon
+Halo-halo | Halo halo
+Ube
+=4
+Sisig
+Kare-kare
+Longanisa
+Pinakbet
+Lechon kawali
+Bibingka
+Turon
+Tocino
+Leche flan
+Chicken tinola | Tinola
+=3
+Arroz caldo
+Dinuguan
+Bistek
+Kaldereta | Caldereta
+Menudo
+Afritada
+Puto
+Pandesal | Pan de sal
+Champorado
+Taho
+Balut
+Siopao
+Silog | Tapsilog
+Empanada
+=2
+Bulalo
+Laing
+Bicol express
+Pinapaitan
+Inasal | Chicken inasal
+Ginataan
+Biko
+Polvoron
+Suman
+Kinilaw
+Bagoong
+Embutido
+Palabok
+Batchoy
+=1
+Dinengdeng
+Kakanin
+Pastillas
+Tamales
+!Pipian
+
+## Name a dish from Vietnam.
+source: Wikipedia "List of Vietnamese dishes"
+=6
+Pho | Phở
+Banh mi | Bánh mì
+=5
+Spring rolls | Summer rolls
+Vietnamese coffee | Cà phê sữa đá
+Bun | Bún
+Egg rolls | Chả giò
+=4
+Bun bo Hue | Bún bò Huế
+Com tam | Cơm tấm, Broken rice
+Bun cha | Bún chả
+Goi cuon | Gỏi cuốn
+Banh xeo | Bánh xèo
+Pho ga | Chicken pho
+Lemongrass chicken
+=3
+Cao lau | Cao lầu
+Hu tieu | Hủ tiếu
+Banh cuon | Bánh cuốn
+Bun thit nuong | Bún thịt nướng
+Che | Chè
+Banh bao
+Mi Quang | Mì Quảng
+Ca kho to | Clay pot fish
+Thit kho | Braised pork
+Bo luc lac | Shaking beef
+Canh chua
+=2
+Banh khot
+Bun rieu | Bún riêu
+Xoi | Xôi
+Banh chung | Bánh chưng
+Cha ca | Chả cá
+Goi | Gỏi
+Banh beo
+Nem nuong
+Bo kho
+Banh flan
+=1
+Bun mam
+Banh it
+Chao | Cháo
+!Bot chien
+
+## Name a brand of chips or crunchy snacks.
+source: Claude estimate (major US snack brands plus Hawaii brands)
+=6
+Doritos
+Lay's | Lays
+Cheetos
+=5
+Pringles
+Takis
+Ruffles
+Fritos
+Tostitos
+=4
+Funyuns
+Sun Chips | SunChips
+Goldfish
+Cheez-It | Cheez-Its
+Hot Cheetos
+Kettle Brand
+Maui Style
+Kitchen Cooked
+Popchips
+=3
+Ritz
+Wheat Thins
+Triscuit
+Smartfood
+Chex Mix
+Gardetto's
+Pirate's Booty
+Harvest Snaps
+Hippeas
+Calbee
+Shrimp chips
+Utz
+Cape Cod
+Kettle chips
+Zapp's
+=2
+Lay's Stax
+Munchies
+Bugles
+Combos
+Snyder's
+Rold Gold
+Andy Capp's
+Terra
+Late July
+Hawaiian Chips
+Ruffles Ridges
+Baked Lay's
+Jack 'n Jill
+Kurl-on
+Hapa chips
+=1
+Herr's
+Wise
+Golden Flake
+Jays
+!Mikesell's
+
+## Name a coffee drink.
+source: Wikipedia "List of coffee drinks"
+=6
+Latte
+Cappuccino
+=5
+Espresso
+Americano
+Mocha
+Iced coffee
+Frappuccino
+=4
+Macchiato
+Cold brew
+Caramel macchiato
+Flat white
+Black coffee
+Pumpkin spice latte
+Drip coffee
+Vietnamese coffee
+=3
+Cortado
+Affogato
+Irish coffee
+Café au lait
+Red eye
+Nitro cold brew
+Dirty chai
+Kona coffee
+Iced latte
+Breve
+Ristretto
+Dalgona
+=2
+Lungo
+Doppio
+Turkish coffee
+Café de olla
+Cafe con leche
+Cubano | Cafecito
+Frappé | Frappe
+Long black
+Piccolo
+Bulletproof coffee
+Shakerato
+Black eye
+=1
+Galão
+Bicerin
+Mazagran
+!Café bombón | Cafe bombon
+
+## Name a type of tea.
+source: Wikipedia "List of teas"
+=6
+Green tea
+Black tea
+=5
+Milk tea
+Boba | Bubble tea
+Iced tea
+Matcha
+Chai
+=4
+Earl Grey
+Jasmine
+Chamomile
+Oolong
+Peppermint
+Thai tea
+Herbal tea
+Sweet tea
+=3
+English Breakfast
+White tea
+Hibiscus
+Lemon tea
+Ginger tea
+Rooibos
+Genmaicha
+Hojicha
+Barley tea
+Mamaki | Māmaki
+Arnold Palmer
+Kombucha
+Sencha
+=2
+Darjeeling
+Assam
+Pu-erh
+Lapsang souchong
+Yerba mate
+Lavender tea
+Rose tea
+Butter tea
+Sweet potato tea
+Chrysanthemum tea
+Gyokuro
+Ceylon
+=1
+Tieguanyin
+Longjing
+Kukicha
+Bancha
+!Honeybush
+
+## Name a boba (bubble tea) flavor.
+source: Claude estimate (common boba shop menus)
+=6
+Milk tea | Classic milk tea
+Taro
+=5
+Thai tea
+Brown sugar
+Matcha
+Strawberry
+Mango
+=4
+Honeydew
+Lychee
+Passion fruit
+Jasmine
+Wintermelon
+Coconut
+Peach
+Oolong
+=3
+Hokkaido
+Okinawa
+Ube
+Coffee
+Chocolate
+Almond
+Rose
+Lavender
+Strawberry matcha
+Watermelon
+Pineapple
+Grapefruit
+Green apple
+=2
+Red bean
+Sesame
+Avocado
+Guava
+Kiwi
+Banana
+Cookies and cream
+Cheese foam
+Durian
+Yakult
+Lemon
+Plum
+=1
+Barley
+Pumpkin
+Black sugar
+!Sakura
+
+## Name a type of sushi or sushi roll.
+source: Claude estimate (common sushi menus)
+=6
+California roll
+Spicy tuna roll | Spicy tuna
+=5
+Salmon nigiri | Salmon
+Tuna | Maguro
+Dragon roll
+Rainbow roll
+Philadelphia roll | Philly roll
+=4
+Eel | Unagi
+Shrimp tempura roll
+Spider roll
+Yellowtail | Hamachi
+Cucumber roll | Kappa maki
+Spam musubi
+Inari
+Volcano roll
+Caterpillar roll
+=3
+Salmon roll
+Tamago
+Avocado roll
+Ahi
+Poke roll
+Futomaki
+Temaki | Hand roll
+Uni
+Ikura
+Octopus | Tako
+Shrimp | Ebi
+Sashimi
+Chirashi
+Crunchy roll
+Tekka maki
+=2
+Scallop | Hotate
+Mackerel | Saba
+Squid | Ika
+Toro
+Negitoro
+Natto roll
+Ume shiso
+Alaska roll
+Boston roll
+Tempura roll
+Snow crab roll
+Oshizushi
+Sea bream | Tai
+=1
+Kohada
+Kanpachi
+Engawa
+Shirako
+!Kazunoko
+
+## Name a kind of seafood.
+source: Claude estimate (common seafood)
+=6
+Shrimp
+Salmon
+=5
+Crab
+Lobster
+Tuna | Ahi
+Fish
+Octopus | Tako
+=4
+Clams
+Oysters
+Scallops
+Mussels
+Squid | Calamari
+Poke
+Mahi-mahi | Mahi mahi
+Cod
+Tilapia
+=3
+Swordfish
+Halibut
+Sea bass
+Catfish
+Shellfish
+Eel | Unagi
+Opah
+Ono | Wahoo
+Opakapaka
+Crawfish | Crayfish
+Sea urchin | Uni
+Abalone
+Fish roe | Roe
+Sardines
+Anchovies
+=2
+Mackerel
+Snapper
+Trout
+Flounder
+Herring
+Monkfish
+Barramundi
+Limpet | Opihi, ʻOpihi
+Sea cucumber
+Caviar
+Conch
+Cuttlefish
+Langoustine
+Haddock
+=1
+Geoduck
+Turbot
+Barracuda
+Skate
+!Hapuupuu | Hāpuʻupuʻu
+
+## Name a cut of steak or beef.
+source: USDA beef cuts chart
+=6
+Ribeye
+Filet mignon
+=5
+Sirloin
+New York strip | NY strip, Strip steak
+T-bone
+Brisket
+Ground beef
+=4
+Porterhouse
+Flank steak
+Skirt steak
+Tri-tip
+Prime rib
+Short ribs
+Tenderloin
+Chuck
+=3
+Flat iron
+Hanger steak
+Top round
+London broil
+Rump roast
+Oxtail
+Shank
+Wagyu
+Kalbi
+Cube steak
+Stew meat
+=2
+Picanha
+Denver steak
+Chateaubriand
+Tomahawk
+Bavette
+Eye of round
+Sirloin tip
+Chuck eye
+Cowboy steak
+Petite tender
+=1
+Coulotte
+Teres major
+!Spinalis
+
+## Name a salad dressing.
+source: Claude estimate (common dressings)
+=6
+Ranch
+Caesar
+=5
+Italian
+Balsamic vinaigrette | Balsamic
+Thousand Island
+Blue cheese
+Honey mustard
+=4
+French
+Vinaigrette
+Sesame ginger | Asian sesame
+Oil and vinegar
+Raspberry vinaigrette
+Green goddess
+Greek
+Catalina
+Russian
+=3
+Poppy seed
+Maui onion
+Papaya seed
+Goma | Goma dressing
+Ginger dressing
+Lemon vinaigrette
+Chipotle ranch
+Cilantro lime
+Tahini
+Miso
+=2
+Red wine vinaigrette
+Ponzu
+Champagne vinaigrette
+Peanut dressing
+Yogurt dressing
+Buttermilk
+Creamy Italian
+Wafu
+=1
+Comeback sauce
+!Louie
+
+## Name a type of doughnut.
+source: Claude estimate (common doughnut shop menus)
+=6
+Glazed
+Chocolate
+=5
+Malasada
+Jelly | Jelly-filled
+Boston cream
+Sprinkle
+Maple bar
+=4
+Old fashioned
+Powdered
+Cinnamon sugar
+Cruller
+Bear claw
+Long john
+Apple fritter
+Donut holes
+Cronut
+=3
+Strawberry frosted
+Sour cream
+Cake doughnut
+Coconut
+Custard
+Cinnamon roll
+Twist
+Mochi donut | Poi mochi
+Bavarian cream
+Honey dip
+Blueberry
+=2
+Beignet
+Churro
+Zeppole
+Paczki
+Sufganiyah
+Bombolone
+Youtiao
+Pon de ring
+Andagi
+Kolache
+Crumb
+=1
+Berliner
+Loukoumades
+!Vada
+
+## Name a type of pie.
+source: Claude estimate (common pies)
+=6
+Apple
+Pumpkin
+=5
+Cherry
+Pecan
+Key lime
+Blueberry
+Chocolate haupia | Haupia
+=4
+Lemon meringue
+Banana cream
+Coconut cream
+Sweet potato
+Peach
+Chocolate cream
+Strawberry rhubarb
+Pot pie | Chicken pot pie
+Mud pie
+=3
+Shepherd's pie
+Blackberry
+Boysenberry
+Mince pie
+Custard
+Banoffee
+French silk
+Lilikoi chiffon
+Cottage pie
+Meat pie
+Pizza
+Chess pie
+Shoofly pie
+=2
+Rhubarb
+Mango
+Grasshopper pie
+Buttermilk pie
+Sugar cream pie
+Mississippi mud
+Tamale pie
+Quiche
+Whoopie pie
+Moon pie
+Steak and kidney pie
+Pork pie
+=1
+Bakewell tart
+Tourtière | Tourtiere
+!Stargazy pie
+
+## Name a sit-down restaurant chain.
+source: Claude estimate (US and Hawaii casual dining chains)
+=6
+Olive Garden
+Applebee's
+=5
+The Cheesecake Factory | Cheesecake Factory
+Red Lobster
+Outback Steakhouse | Outback
+IHOP
+Denny's
+=4
+Chili's
+Buffalo Wild Wings | BWW, B-Dubs
+TGI Fridays
+Texas Roadhouse
+P.F. Chang's | PF Changs
+Red Robin
+Cracker Barrel
+Zippy's
+=3
+Ruby Tuesday
+Longhorn Steakhouse
+Benihana
+Hooters
+Dave & Buster's
+California Pizza Kitchen | CPK
+BJ's
+Yard House
+Ruth's Chris
+Tony Roma's
+Elephant & Castle
+Kona Grill
+Bubba Gump
+Marie Callender's
+Big City Diner
+Anna Miller's
+=2
+Bob Evans
+Perkins
+Waffle House
+Golden Corral
+Maggiano's
+Carrabba's
+Bonefish Grill
+Hard Rock Cafe
+Rainforest Cafe
+Morton's
+Capital Grille
+Shake Shack
+Eggs 'n Things | Eggs n Things
+Cafe Kaila
+=1
+Village Inn
+Friendly's
+Bahama Breeze
+Old Spaghetti Factory
+!Black Bear Diner
+
+## Name a pastry.
+source: Wikipedia "List of pastries"
+=6
+Croissant
+Danish
+=5
+Cinnamon roll
+Éclair | Eclair
+Turnover
+Pain au chocolat
+Cream puff
+=4
+Baklava
+Strudel
+Churro
+Puff pastry
+Scone
+Empanada
+Napoleon | Mille-feuille
+Profiterole
+Bear claw
+=3
+Cannoli
+Palmier
+Kouign-amann
+Tart
+Galette
+Manju
+Egg tart
+Pie
+Ensaymada
+Pastel de nata
+Cronut
+=2
+Sfogliatella
+Rugelach
+Kolache
+Beignet
+Hamantash
+Kringle
+Pithivier
+Vol-au-vent
+Gâteau Basque
+Linzer torte
+Bougatsa
+Malasada
+=1
+Mooncake
+Chouquette
+Bichon
+!Kanelbulle
+
+## Name something you put on a burger.
+source: Claude estimate
+=6
+Cheese
+Lettuce
+=5
+Tomato
+Onion
+Pickles
+Ketchup
+Bacon
+=4
+Mustard
+Mayonnaise | Mayo
+Avocado
+Jalapeños | Jalapenos
+Mushrooms
+Egg | Fried egg
+Pineapple
+BBQ sauce
+=3
+Grilled onions
+Onion rings
+Special sauce | Burger sauce
+Guacamole
+Sriracha
+Hot sauce
+Relish
+Teriyaki sauce
+Spam
+Chili
+Coleslaw
+Arugula
+=2
+Blue cheese
+Swiss cheese
+Pepper jack
+Aioli
+Kimchi
+Fries
+Peanut butter
+Hash brown
+Sautéed spinach
+Truffle oil
+Pastrami
+Banana peppers
+Ghost pepper
+=1
+Foie gras
+Fig jam
+Pimento cheese
+!Lomi salmon
+
+## Name a way to cook food.
+source: Claude estimate (cooking methods)
+=6
+Bake
+Fry
+Grill
+=5
+Boil
+Roast
+Steam
+Microwave
+Barbecue | BBQ
+=4
+Sauté | Saute
+Deep fry
+Stir fry
+Air fry
+Toast
+Broil
+Smoke
+Simmer
+=3
+Poach
+Braise
+Pan fry
+Stew
+Sear
+Imu | Kalua
+Slow cook | Crockpot
+Pressure cook | Instant Pot
+Blanch
+Caramelize
+Flambé | Flambe
+=2
+Sous vide
+Confit
+Cure
+Pickle
+Ferment
+Torch
+Scramble
+Dehydrate
+Char
+Coddle
+Parboil
+=1
+Baste
+Reduce
+En papillote
+!Brine
+
+## Name a food that is red.
+source: Claude estimate
+family: Food by color
+=6
+Strawberry
+Apple
+=5
+Tomato
+Cherry
+Watermelon
+Raspberry
+Red pepper | Red bell pepper
+=4
+Ketchup
+Beet | Beets
+Pomegranate
+Chili
+Radish
+Red velvet cake
+Hot Cheetos
+Cranberry
+Lobster
+=3
+Salsa
+Red onion
+Pepperoni
+Red grapes
+Raspberry jam
+Hot sauce
+Chorizo
+Red licorice
+Red curry
+Lychee
+Salmon
+Ahi
+Tomato soup
+=2
+Kimchi
+Li hing mui
+Dragon fruit
+Goji berries
+Red cabbage
+Rhubarb
+Red snapper
+Sriracha
+Marinara
+Ume | Umeboshi
+Paprika
+Rambutan
+Char siu
+=1
+Red currant
+Gochujang
+Tobiko
+Red bean
+!Cranberry beans
+
+## Name a food that is green.
+source: Claude estimate
+family: Food by color
+=6
+Broccoli
+Lettuce
+=5
+Spinach
+Cucumber
+Avocado
+Green apple
+Peas
+Kiwi
+=4
+Lime
+Green beans
+Celery
+Kale
+Zucchini
+Asparagus
+Grapes
+Guacamole
+Matcha
+Pickles
+Brussels sprouts
+=3
+Edamame
+Honeydew
+Green pepper
+Jalapeño | Jalapeno
+Pesto
+Okra
+Pistachio
+Bok choy
+Cabbage
+Green onion | Scallion
+Mint chocolate chip
+Wasabi
+Basil
+Seaweed | Limu
+Green tea
+=2
+Artichoke
+Arugula
+Leek
+Tomatillo
+Green curry
+Pandan
+Watercress
+Collard greens
+Pear
+Lima beans
+Gai lan
+Mochi
+Ong choy
+Lau lau
+=1
+Fiddleheads
+Sorrel
+Feijoa
+!Romanesco
+
+## Name a food that is yellow.
+source: Claude estimate
+family: Food by color
+=6
+Banana
+Lemon
+=5
+Corn
+Pineapple
+Cheese
+Mustard
+Egg yolk | Eggs
+Mango
+=4
+Butter
+Yellow squash
+Popcorn
+Lemonade
+Yellow pepper
+Pancakes
+Mac and cheese
+Custard
+Starfruit
+Potato
+Cheddar
+=3
+Saffron rice
+Turmeric
+Yellow curry
+Lemon bar
+Corn bread | Cornbread
+Twinkie
+Pound cake
+Peeps
+Polenta
+Grapefruit
+Lilikoi
+Butter mochi
+Tamago
+French fries | Fries
+Hummus
+=2
+Lemon meringue
+Durian
+Jackfruit
+Yellow watermelon
+Quince
+Ginger
+Yuzu
+Chickpeas
+Takuan
+Spaghetti squash
+Golden kiwi
+Plantain
+Honey
+=1
+Ackee
+Yellow dragon fruit
+Mustard greens
+!Kabocha
+
+## Name a food that is orange.
+source: Claude estimate
+family: Food by color
+=6
+Orange
+Carrot
+=5
+Cheetos
+Pumpkin
+Sweet potato
+Mango
+Cantaloupe
+Mac and cheese
+=4
+Papaya
+Peach
+Apricot
+Tangerine
+Orange chicken
+Cheddar
+Salmon
+Butternut squash
+Goldfish
+Doritos
+Nectarine
+Clementine
+=3
+Thai tea
+Orange juice
+Cheese puffs
+Kumquat
+Persimmon
+Sea urchin | Uni
+Orange bell pepper
+Candy corn
+Reese's
+Pumpkin pie
+Buffalo wings
+Orange soda
+Sriracha mayo
+=2
+Yam
+Squash
+Ikura | Salmon roe
+Tobiko
+Turmeric
+Butter chicken
+Tikka masala
+Cara cara
+Lox
+Paprika
+Marmalade
+Peach cobbler
+=1
+Sea buckthorn
+Cloudberry
+Mamey
+!Physalis

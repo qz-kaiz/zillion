@@ -6,6 +6,7 @@
 // they can be pasted back into the Google Sheet.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { GENRES } from '../../src/core/genre';
+import { dailyKey, shiftKey } from '../../src/core/daily';
 import type { Question } from '../../src/core/model';
 import { fromSheet, refreshComputed } from './sheet';
 import { GOOGLE_JSON, fetchGoogleSheet, readSheetFiles, writeSheetFiles } from './sheet-io';
@@ -28,9 +29,16 @@ async function main() {
     console.error(`${errors.length} errors: nothing written`);
     return;
   }
+  // New prompts join Daily Zillion from tomorrow, so today's set can't change.
+  const tomorrow = shiftKey(dailyKey(Date.now()), 1);
+  const before = existingDailyFrom();
   const built: Question[] = [];
   for (const { id } of GENRES) {
-    const questions = genres.get(id) ?? [];
+    const questions = (genres.get(id) ?? []).map((q) => {
+      if (!before.has(q.id)) return { ...q, dailyFrom: tomorrow };
+      const from = before.get(q.id);
+      return from ? { ...q, dailyFrom: from } : q;
+    });
     built.push(...questions);
     console.log(`${id}: ${questions.length} questions, ${questions.reduce((n, q) => n + q.validAnswers.length, 0)} answers`);
     if (questions.length === 0) console.warn(`warning: ${id} has no live questions; rounds will skip it`);
@@ -40,6 +48,18 @@ async function main() {
   refreshComputed(sheet.questions, sheet.answers, built);
   writeSheetFiles(sheet.questions, sheet.answers);
   console.log(`${built.length} live questions written to src/content/genres/`);
+}
+
+/** Question id -> its dailyFrom ('' when it has none) for every question built before. */
+function existingDailyFrom(): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const { id } of GENRES) {
+    const file = `src/content/genres/${id}.json`;
+    if (!existsSync(file)) continue;
+    const { questions } = JSON.parse(readFileSync(file, 'utf8')) as { questions: Question[] };
+    for (const q of questions) out.set(q.id, q.dailyFrom ?? '');
+  }
+  return out;
 }
 
 main().catch((err) => {

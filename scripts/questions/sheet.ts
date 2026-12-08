@@ -35,6 +35,10 @@ export const QUESTION_COLUMNS = [
   'Flags',
   'Similar prompts',
   'Notes',
+  // Template prompts that share a family (e.g. "wordplay-prefix") count as one
+  // prompt when rounds are drawn. Blank for normal prompts. Kept last so the
+  // computed columns I:M don't move.
+  'Family',
 ] as const;
 
 export const ANSWER_COLUMNS = [
@@ -163,6 +167,7 @@ export function toSheet(questions: Question[]): { questions: QuestionRow[]; answ
       Flags: st.flags.join('; '),
       'Similar prompts': (similar.get(q.id) ?? []).join(', '),
       Notes: '',
+      Family: q.family ?? '',
     });
     for (const a of q.validAnswers) {
       aRows.push({
@@ -231,8 +236,9 @@ export function fromSheet(qRows: Partial<QuestionRow>[], aRows: Partial<AnswerRo
     }
     const time = Number(r['Time (sec)']);
     const source = (r.Source ?? '').trim() || 'sheet';
-    const q = buildQuestion(id, genre, prompt, Number.isFinite(time) && time > 0 ? time : DEFAULT_TIME_SEC, source, rows, warnings);
-    genres.get(genre)!.push(q);
+    const built = buildQuestion(id, genre, prompt, Number.isFinite(time) && time > 0 ? time : DEFAULT_TIME_SEC, source, rows, warnings);
+    const family = slug((r.Family ?? '').trim());
+    genres.get(genre)!.push(family ? { ...built, family } : built);
   });
   for (const id of answersFor.keys()) {
     if (!known.has(id)) warnings.push(`Answers for unknown question ID "${id}" were skipped`);

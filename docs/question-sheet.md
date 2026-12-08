@@ -4,7 +4,7 @@ The question bank lives in a Google Sheet, [Zillion question bank](https://docs.
 
 ## Tabs
 
-- **Questions**: ID, Genre, Prompt, Status (Live/Off), Time (sec), Source, then columns filled in for you: answer counts, the top answer's estimated share, the Pluto answer, how many answers land on Neptune, Flags and Similar prompts.
+- **Questions**: ID, Genre, Prompt, Status (Live/Off), Time (sec), Source, then columns filled in for you: answer counts, the top answer's estimated share, the Pluto answer, how many answers land on Neptune, Flags and Similar prompts. Last comes **Family** (column O): give template prompts the same family name (e.g. `Wordplay prefix` for POLY-, MICRO-, TRANS-...). A whole family counts as one prompt when rounds are drawn, so it shows up no more often than any single prompt, and a round or party game uses at most one variant. Leave it blank for normal prompts.
 - **Answers**: one row per valid answer. Question ID, Answer, Aliases (comma separated), Rarity (a planet you pick), Popularity (data), Est. planet, Status (Off removes it), Notes, Answer ID (keeps player counts attached; leave blank on new rows).
 - **Planets**: the share band and points for each planet.
 
@@ -32,3 +32,7 @@ The older pipeline (`questions:build` from specs and cache, `build:hand` from ha
 - **Pile-up**: over half the answers land on one planet (usually Neptune, now that only one answer can reach Pluto).
 - **Narrow spread**: answers use five or fewer of the nine planets.
 - The tier rules from `TIER_RULES` (too few answers, top answer too flat or too big, no common answers, too few deep cuts).
+
+## 18+ prompts (Rocket Party only)
+
+Rows with Genre `18+` (or `nsfw`) build into `src/content/genres/nsfw.json`. They never appear in Solo or Daily, and in Rocket Party only after the host taps "Unlock 18+ prompts" twice in Mission Control. Answers to them are never sent to the server. Note that the site is public and prompts ship in the page code, so anyone who digs through it could read them.

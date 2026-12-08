@@ -1,0 +1,2039 @@
+#! Entertainment: 30 new prompts (Dec 8 overnight batch). Popularity is Claude's judgment for teen/young-adult players in Hawaii.
+#! Lists that change every season (current rosters, live-service game maps) are avoided.
+
+## Name a video game console.
+source: Wikipedia "List of home video game consoles" and handhelds
+=6
+PlayStation | PS
+Xbox
+Nintendo Switch | Switch
+=5
+PS5 | PlayStation 5
+PS4 | PlayStation 4
+Wii
+Game Boy | Gameboy
+Nintendo DS | DS
+=4
+Xbox 360
+Xbox One
+Xbox Series X
+PS2 | PlayStation 2
+PS3 | PlayStation 3
+Nintendo 64 | N64
+GameCube
+Nintendo 3DS | 3DS
+Wii U
+Steam Deck
+NES | Nintendo Entertainment System
+=3
+SNES | Super Nintendo
+PSP
+PS Vita | PlayStation Vita
+Game Boy Advance | GBA
+Game Boy Color
+Sega Genesis | Genesis
+Atari
+Atari 2600
+Switch 2 | Nintendo Switch 2
+Meta Quest | Oculus Quest, Quest
+Switch Lite
+=2
+Sega Dreamcast | Dreamcast
+Sega Saturn | Saturn
+Game Gear
+Virtual Boy
+Neo Geo
+TurboGrafx-16
+Ouya
+Atari Jaguar
+Intellivision
+Colecovision
+Analogue Pocket
+=1
+Magnavox Odyssey
+3DO
+N-Gage
+!Pippin
+
+## Name a mob in Minecraft.
+source: Minecraft Wiki mob list
+=6
+Creeper
+Zombie
+=5
+Skeleton
+Enderman
+Spider
+Ender Dragon
+Pig
+Cow
+=4
+Villager
+Wither
+Chicken
+Sheep
+Wolf
+Iron Golem
+Slime
+Ghast
+Blaze
+Warden
+Witch
+Axolotl
+=3
+Piglin
+Phantom
+Drowned
+Husk
+Stray
+Pillager
+Ravager
+Guardian
+Elder Guardian
+Shulker
+Cat
+Horse
+Fox
+Bee
+Allay
+Snow Golem
+Zombie Villager
+Silverfish
+Cave Spider
+Magma Cube
+Parrot
+Panda
+Llama
+Squid
+Glow Squid
+Dolphin
+Turtle
+Frog
+Wandering Trader
+=2
+Evoker
+Vindicator
+Vex
+Endermite
+Hoglin
+Zoglin
+Strider
+Wither Skeleton
+Piglin Brute
+Zombified Piglin
+Polar Bear
+Ocelot
+Mooshroom
+Rabbit
+Bat
+Cod
+Salmon
+Pufferfish
+Tropical Fish
+Donkey
+Mule
+Goat
+Camel
+Sniffer
+Tadpole
+Armadillo
+Breeze
+Bogged
+=1
+Creaking
+Illusioner
+Giant
+Zombie Horse
+!Skeleton Horse
+
+## Name a Star Wars character.
+source: Wikipedia "List of Star Wars characters"
+=6
+Darth Vader | Vader, Anakin Skywalker, Anakin
+Luke Skywalker | Luke
+Yoda
+=5
+Han Solo | Han
+Princess Leia | Leia
+Chewbacca | Chewie
+R2-D2 | R2D2
+C-3PO | C3PO
+Obi-Wan Kenobi | Obi-Wan, Ben Kenobi
+Grogu | Baby Yoda
+=4
+Kylo Ren | Ben Solo
+Rey
+Darth Maul | Maul
+Emperor Palpatine | Palpatine, Darth Sidious
+Boba Fett
+The Mandalorian | Din Djarin, Mando
+Jabba the Hutt | Jabba
+Padmé Amidala | Padme
+BB-8 | BB8
+Stormtrooper
+Lando Calrissian | Lando
+Mace Windu
+Count Dooku | Dooku
+Finn
+Poe Dameron | Poe
+=3
+Ahsoka Tano | Ahsoka
+Qui-Gon Jinn | Qui-Gon
+Jango Fett
+General Grievous | Grievous
+Jar Jar Binks | Jar Jar
+Admiral Ackbar | Ackbar
+Captain Rex | Rex
+Cassian Andor | Andor
+Jyn Erso
+Grand Moff Tarkin | Tarkin
+Ewok
+Wicket
+Snoke
+Captain Phasma | Phasma
+Greedo
+K-2SO
+Cad Bane
+=2
+Wedge Antilles
+Bossk
+Dengar
+IG-88
+Bib Fortuna
+Watto
+Sebulba
+Nien Nunb
+Grand Admiral Thrawn | Thrawn
+Kanan Jarrus
+Hera Syndulla
+Ezra Bridger
+Sabine Wren
+Moff Gideon
+Cara Dune
+Bo-Katan Kryze | Bo-Katan
+Asajj Ventress | Ventress
+Savage Opress
+Plo Koon
+Kit Fisto
+=1
+Salacious B. Crumb
+Max Rebo
+Ki-Adi-Mundi
+Shmi Skywalker
+Porkins
+!Dexter Jettster
+
+## Name a character from The Simpsons.
+source: Wikipedia "List of The Simpsons characters"
+=6
+Homer Simpson | Homer
+Bart Simpson | Bart
+=5
+Marge Simpson | Marge
+Lisa Simpson | Lisa
+Maggie Simpson | Maggie
+Mr. Burns | Montgomery Burns
+Ned Flanders | Flanders
+=4
+Milhouse
+Krusty the Clown | Krusty
+Apu
+Moe
+Barney Gumble | Barney
+Smithers | Waylon Smithers
+Chief Wiggum | Clancy Wiggum
+Ralph Wiggum | Ralph
+Sideshow Bob
+Principal Skinner | Seymour Skinner, Skinner
+Nelson Muntz | Nelson
+Grampa Simpson | Abe Simpson, Grandpa
+Itchy and Scratchy | Itchy, Scratchy
+=3
+Patty and Selma | Patty, Selma
+Comic Book Guy
+Otto
+Edna Krabappel | Mrs. Krabappel
+Groundskeeper Willie | Willie
+Lenny
+Carl
+Martin Prince | Martin
+Dr. Hibbert
+Dr. Nick
+Kent Brockman
+Troy McClure
+Lionel Hutz
+Hans Moleman
+Santa's Little Helper
+Snowball II | Snowball
+Fat Tony
+Mayor Quimby | Quimby
+Professor Frink | Frink
+Bumblebee Man
+=2
+Reverend Lovejoy | Lovejoy
+Helen Lovejoy
+Rod and Todd | Rod Flanders, Todd Flanders
+Kang and Kodos | Kang, Kodos
+Jimbo Jones | Jimbo
+Kearney
+Dolph
+Sherri and Terri
+Cletus
+Gil
+Disco Stu
+Duffman
+Squeaky Voiced Teen
+Cookie Kwan
+Superintendent Chalmers | Chalmers
+Mona Simpson
+Herb Powell
+Rainier Wolfcastle
+=1
+Lunchlady Doris
+Jasper
+Old Jewish Man
+Sea Captain
+!Blinky
+
+## Name a Disney princess.
+source: Disney Princess official line-up plus other Disney heroines
+=6
+Cinderella
+Ariel
+=5
+Belle
+Elsa
+Moana
+Rapunzel
+Jasmine
+Snow White
+=4
+Mulan
+Aurora | Sleeping Beauty
+Tiana
+Pocahontas
+Merida
+Anna
+Raya
+=3
+Asha
+Vanellope | Vanellope von Schweetz
+Esmeralda
+Megara | Meg
+Kida
+Giselle
+Mirabel
+=2
+Jane
+Nala
+Eilonwy
+Tinker Bell
+=1
+Melody
+!Odette
+
+## Name a DC superhero or villain.
+source: Wikipedia "List of DC Comics characters" (well-known)
+=6
+Batman
+Superman
+=5
+Wonder Woman
+The Joker | Joker
+The Flash | Flash
+Aquaman
+Harley Quinn
+=4
+Robin
+Catwoman
+Green Lantern
+Lex Luthor
+Cyborg
+Supergirl
+Batgirl
+Shazam
+Bane
+Riddler
+Penguin
+Poison Ivy
+Two-Face
+Darkseid
+=3
+Green Arrow
+Martian Manhunter
+Nightwing
+Black Canary
+Raven
+Starfire
+Beast Boy
+Scarecrow
+Mr. Freeze
+Deathstroke
+Brainiac
+Sinestro
+General Zod
+Doomsday
+Black Adam
+Peacemaker
+Blue Beetle
+Hawkman
+=2
+Constantine
+Zatanna
+Red Hood
+Ra's al Ghul
+Killer Croc
+Reverse-Flash
+Captain Cold
+Gorilla Grodd
+Bizarro
+Atom
+Firestorm
+Booster Gold
+Plastic Man
+Swamp Thing
+Hawkgirl
+Lobo
+Metallo
+Deadshot
+Black Manta
+Cheetah
+=1
+Etrigan
+Ambush Bug
+Mister Mxyzptlk
+Kilowog
+!Calendar Man
+
+## Name a Marvel villain.
+source: Wikipedia "List of Marvel Comics supervillains" (well-known)
+=6
+Thanos
+Loki
+=5
+Venom
+Green Goblin
+Doctor Octopus | Doc Ock
+Ultron
+Magneto
+Red Skull
+=4
+Killmonger | Erik Killmonger
+Hela
+Kang | Kang the Conqueror
+Doctor Doom
+Galactus
+Mysterio
+Vulture
+Sandman
+Electro
+Carnage
+Kingpin
+Hydra
+Winter Soldier
+=3
+Rhino
+Lizard
+Abomination
+Mandarin
+Red Hulk
+Ronan
+Dormammu
+Apocalypse
+Mystique
+Sabretooth
+Juggernaut
+Bullseye
+Taskmaster
+Ego
+Kraven
+Scorpion
+Mephisto
+=2
+Modok | M.O.D.O.K.
+Baron Zemo | Zemo
+Crossbones
+Ghost
+Whiplash
+Yellowjacket
+Malekith
+Knull
+Gorr | Gorr the God Butcher
+Arcade
+Shocker
+Morbius
+Purple Man
+Annihilus
+Absorbing Man
+=1
+Grim Reaper
+Living Laser
+Stilt-Man
+Batroc
+!Kurse
+
+## Name a spell from Harry Potter.
+source: Harry Potter Wiki list of spells
+=6
+Expelliarmus
+Avada Kedavra
+=5
+Wingardium Leviosa
+Expecto Patronum
+Lumos
+Accio
+Alohomora
+=4
+Crucio
+Imperio
+Stupefy
+Obliviate
+Nox
+Petrificus Totalus
+Riddikulus
+Sectumsempra
+Avis
+=3
+Reparo
+Incendio
+Aguamenti
+Confundo
+Levicorpus
+Rictusempra
+Protego
+Morsmordre
+Episkey
+Engorgio
+Reducto
+Silencio
+Diffindo
+Finite Incantatem
+Obscuro
+Sonorus
+Muffliato
+Tarantallegra
+=2
+Serpensortia
+Colloportus
+Impedimenta
+Descendo
+Portus
+Legilimens
+Piertotum Locomotor
+Expulso
+Bombarda
+Fidelius Charm
+Geminio
+Homenum Revelio
+Langlock
+Oppugno
+Quietus
+Scourgify
+Tergeo
+=1
+Anapneo
+Deprimo
+Glisseo
+Meteolojinx Recanto
+!Specialis Revelio
+
+## Name a character from Toy Story.
+source: Pixar Wiki, Toy Story characters
+=6
+Woody
+Buzz Lightyear | Buzz
+=5
+Jessie
+Rex
+Hamm
+Mr. Potato Head
+Slinky Dog | Slinky
+=4
+Bo Peep
+Andy
+Sid
+Lotso
+Bullseye
+Forky
+Aliens | Little Green Men
+Stinky Pete | Prospector
+Zurg | Emperor Zurg
+Mrs. Potato Head
+=3
+Ken
+Barbie
+Duke Caboom
+Bonnie
+Gabby Gabby
+Ducky
+Bunny
+Molly
+Sarge
+Wheezy
+Big Baby
+Chuckles
+Mr. Pricklepants
+Trixie
+Buttercup
+Al | Al McWhiggin
+=2
+Dolly
+Bookworm
+Twitch
+Stretch
+Chunk
+Sparks
+Babyface
+Hannah
+Scud
+Lenny
+RC
+Mike
+Etch | Etch A Sketch
+Robot
+=1
+Combat Carl
+Tour Guide Barbie
+Chatter Telephone
+Giggle McDimples
+!Benson
+
+## Name a character from Shrek.
+source: Shrek film series characters
+=6
+Shrek
+Donkey
+=5
+Fiona | Princess Fiona
+Puss in Boots | Puss
+Lord Farquaad | Farquaad
+Gingy | Gingerbread Man
+Dragon
+=4
+Fairy Godmother
+Prince Charming
+Pinocchio
+Three Little Pigs
+Big Bad Wolf
+Magic Mirror
+Muffin Man
+Dronkeys
+King Harold
+Queen Lillian
+=3
+Rumpelstiltskin
+Mongo
+Doris
+Artie | Arthur
+Merlin
+Three Blind Mice
+Robin Hood
+Monsieur Hood
+Humpty Dumpty
+Kitty Softpaws
+Jack and Jill
+Cinderella
+Snow White
+=2
+Captain Hook
+Cyclops
+Mabel
+Brogan
+Cookie
+Gretched
+Thelonious
+Dama Fortuna
+Sleeping Beauty
+Rapunzel
+=1
+Farkle
+Fergus
+Felicia
+!Cedric
+
+## Name a character from Avatar: The Last Airbender.
+source: Avatar Wiki, Avatar: The Last Airbender characters
+=6
+Aang
+Zuko
+=5
+Katara
+Sokka
+Toph
+Appa
+Momo
+=4
+Iroh | Uncle Iroh
+Azula
+Ozai | Fire Lord Ozai
+Suki
+Mai
+Ty Lee
+Roku | Avatar Roku
+Korra
+=3
+Zhao | Admiral Zhao
+Yue | Princess Yue
+Jet
+Bumi | King Bumi
+Kyoshi | Avatar Kyoshi
+Hakoda
+Gyatso | Monk Gyatso
+Combustion Man
+Cabbage Merchant
+Long Feng
+Zuko's mom | Ursa
+Azulon
+Haru
+Teo
+Pakku
+=2
+Hama
+Smellerbee
+Longshot
+June
+Jeong Jeong
+Piandao
+Koh
+Wan Shi Tong
+Huu
+Kuruk
+Yangchen
+Earth King Kuei | Kuei
+Bosco
+Lo and Li
+Song
+=1
+Foamy Mouth Guy
+Tyro
+Pathik
+!Hei Bai
+
+## Name a character from Naruto.
+source: Naruto Wiki characters
+=6
+Naruto | Naruto Uzumaki
+Sasuke | Sasuke Uchiha
+=5
+Kakashi | Kakashi Hatake
+Sakura | Sakura Haruno
+Itachi | Itachi Uchiha
+Hinata | Hinata Hyuga
+Gaara
+=4
+Jiraiya
+Madara | Madara Uchiha
+Orochimaru
+Rock Lee
+Neji | Neji Hyuga
+Shikamaru | Shikamaru Nara
+Minato | Minato Namikaze
+Tsunade
+Pain | Nagato
+Obito | Obito Uchiha
+Kurama | Nine-Tails
+Boruto
+=3
+Might Guy | Guy Sensei
+Iruka
+Kiba
+Shino
+Choji
+Ino
+Tenten
+Temari
+Kankuro
+Hashirama
+Tobirama
+Kisame
+Deidara
+Sasori
+Hidan
+Kakuzu
+Konan
+Zetsu
+Killer Bee
+Hiruzen | Third Hokage
+Kaguya
+Kabuto
+Haku
+Zabuza
+=2
+Sai
+Yamato
+Asuma
+Kurenai
+Kushina
+Shisui
+Danzo
+A | Raikage
+Onoki
+Mei Terumi
+Karin
+Suigetsu
+Jugo
+Konohamaru
+Hanabi
+Akamaru
+=1
+Tobi
+Kimimaro
+Ebisu
+!Fu
+
+## Name a character from Dragon Ball.
+source: Dragon Ball Wiki characters
+=6
+Goku
+Vegeta
+=5
+Gohan
+Piccolo
+Frieza
+Krillin
+Trunks
+=4
+Cell
+Majin Buu | Buu
+Bulma
+Goten
+Beerus
+Broly
+Master Roshi | Roshi
+Shenron
+Chi-Chi
+Android 18
+Yamcha
+Tien
+=3
+Android 17
+Android 16
+Whis
+Jiren
+Zamasu
+Goku Black
+Hit
+Gotenks
+Vegito
+Gogeta
+Bardock
+Raditz
+Nappa
+King Kai
+Mr. Satan | Hercule
+Videl
+Pan
+Chiaotzu
+Dende
+Cooler
+=2
+Kid Buu
+Super Buu
+Dr. Gero
+Android 21
+Ginyu
+Recoome
+Zarbon
+Dodoria
+Champa
+Vados
+Zeno
+Supreme Kai
+Kibito
+Oolong
+Puar
+Yajirobe
+Korin
+Launch
+=1
+Bojack
+Janemba
+Turles
+Pikkon
+!Upa
+
+## Name a character from One Piece.
+source: One Piece Wiki characters
+=6
+Luffy | Monkey D. Luffy
+Zoro | Roronoa Zoro
+=5
+Nami
+Sanji
+Usopp
+Chopper | Tony Tony Chopper
+Robin | Nico Robin
+=4
+Franky
+Brook
+Jinbe
+Ace | Portgas D. Ace
+Shanks
+Whitebeard
+Law | Trafalgar Law
+Boa Hancock
+Blackbeard
+Buggy
+Kaido
+Big Mom
+Doflamingo
+Sabo
+=3
+Garp
+Mihawk
+Crocodile
+Enel
+Rob Lucci
+Kizaru
+Akainu
+Aokiji
+Smoker
+Yamato
+Kid | Eustass Kid
+Vivi
+Gol D. Roger | Roger
+Rayleigh
+Dragon
+Bartolomeo
+Magellan
+Ivankov
+Coby
+Arlong
+=2
+Katakuri
+King
+Queen
+Kuma
+Moria
+Hody Jones
+Caesar Clown
+Kuro
+Krieg
+Wapol
+Bon Clay | Mr. 2
+Cavendish
+Marco
+Perona
+Carrot
+Pedro
+=1
+Laboon
+Duval
+Wyper
+!Gan Fall
+
+## Name a song by Michael Jackson.
+source: Michael Jackson discography (singles and well-known tracks)
+=6
+Thriller
+Billie Jean
+=5
+Beat It
+Smooth Criminal
+Man in the Mirror
+Bad
+=4
+Black or White
+Don't Stop 'Til You Get Enough
+Rock with You
+The Way You Make Me Feel
+Remember the Time
+Human Nature
+P.Y.T. | PYT
+Wanna Be Startin' Somethin'
+Dirty Diana
+Heal the World
+ABC
+Earth Song
+=3
+They Don't Care About Us
+Scream
+Off the Wall
+You Rock My World
+Ben
+I Want You Back
+Rockin' Robin
+Leave Me Alone
+Jam
+In the Closet
+Will You Be There
+Who Is It
+Speed Demon
+You Are Not Alone
+Ghosts
+=2
+Liberian Girl
+Another Part of Me
+Blood on the Dance Floor
+Stranger in Moscow
+Childhood
+Heartbreaker
+Butterflies
+Give In to Me
+Gone Too Soon
+Dangerous
+Morphine
+=1
+Hollywood Tonight
+Unbreakable
+Xscape
+Love Never Felt So Good
+!Little Susie
+
+## Name a song by The Beatles.
+source: The Beatles discography
+=6
+Hey Jude
+Let It Be
+Yesterday
+=5
+Here Comes the Sun
+Yellow Submarine
+Come Together
+Twist and Shout
+I Want to Hold Your Hand
+=4
+Help!
+All You Need Is Love
+Penny Lane
+Strawberry Fields Forever
+Eleanor Rigby
+A Hard Day's Night
+Blackbird
+Something
+Love Me Do
+Can't Buy Me Love
+Ob-La-Di, Ob-La-Da
+=3
+Lucy in the Sky with Diamonds
+In My Life
+Hello, Goodbye
+She Loves You
+Michelle
+Ticket to Ride
+Get Back
+Revolution
+Day Tripper
+Paperback Writer
+With a Little Help from My Friends
+Sgt. Pepper's Lonely Hearts Club Band
+The Long and Winding Road
+While My Guitar Gently Weeps
+Norwegian Wood
+Drive My Car
+Across the Universe
+I Saw Her Standing There
+=2
+Back in the U.S.S.R.
+Helter Skelter
+Octopus's Garden
+A Day in the Life
+Golden Slumbers
+Here, There and Everywhere
+Nowhere Man
+Taxman
+I Am the Walrus
+Dear Prudence
+Something in the Way
+Got to Get You into My Life
+Rain
+Lady Madonna
+All My Loving
+=1
+Maxwell's Silver Hammer
+Rocky Raccoon
+Glass Onion
+Mean Mr. Mustard
+!Dig a Pony
+
+## Name a song by Ariana Grande.
+source: Ariana Grande discography
+=6
+7 Rings
+Thank U, Next | Thank You Next
+=5
+Positions
+Dangerous Woman
+Side to Side
+No Tears Left to Cry
+Problem
+=4
+Into You
+Break Free
+Bang Bang
+God Is a Woman
+Yes, And?
+We Can't Be Friends
+34+35
+Break Up with Your Girlfriend, I'm Bored
+Love Me Harder
+One Last Time
+The Way
+=3
+Santa Tell Me
+Focus
+Stuck with U
+Rain on Me
+Boyfriend
+Breathin
+POV
+Just Like Magic
+Imagine
+Needy
+Bloodline
+Supernatural
+Twilight Zone
+Greedy
+Almost Is Never Enough
+=2
+Baby I
+Right There
+Moonlight
+Be Alright
+Everyday
+Successful
+Sweetener
+R.E.M.
+Get Well Soon
+Fake Smile
+Ghostin
+In My Head
+Nasa
+Pete Davidson
+Six Thirty
+Motive
+=1
+Honeymoon Avenue
+Daydreamin'
+Tattooed Heart
+Knew Better
+!Shut Up
+
+## Name a musical instrument.
+source: Wikipedia "List of musical instruments"
+=6
+Piano
+Guitar
+=5
+Drums
+Violin
+Ukulele
+Flute
+Trumpet
+=4
+Saxophone
+Bass
+Cello
+Clarinet
+Harp
+Trombone
+Keyboard
+Xylophone
+Tuba
+Harmonica
+Electric guitar
+=3
+Viola
+Oboe
+Bassoon
+French horn
+Banjo
+Accordion
+Tambourine
+Triangle
+Recorder
+Bagpipes
+Organ
+Cymbals
+Marimba
+Bongo
+Steel guitar
+Ipu
+Synthesizer
+=2
+Mandolin
+Sitar
+Didgeridoo
+Glockenspiel
+Piccolo
+Harpsichord
+Timpani
+Kalimba
+Pan flute
+Steel drum
+Theremin
+Koto
+Shamisen
+Erhu
+Dulcimer
+Lute
+Castanets
+Uli uli
+Ohe hano ihu | Nose flute
+Pahu
+Taiko
+Cajón | Cajon
+=1
+Hurdy-gurdy
+Ocarina
+Zither
+Balalaika
+Tabla
+!Puili
+
+## Name a music genre.
+source: Claude estimate
+=6
+Pop
+Rap
+=5
+Rock
+Hip-hop | Hip hop
+Country
+Jazz
+R&B | RnB
+=4
+EDM
+Classical
+Reggae
+K-pop
+Metal
+Blues
+Punk
+Indie
+Alternative
+Folk
+Latin
+=3
+Soul
+Funk
+Disco
+Gospel
+Techno
+House
+Dubstep
+Trap
+Grunge
+Emo
+Ska
+Island reggae | Jawaiian
+Hawaiian
+Lo-fi
+Opera
+Reggaeton
+Afrobeats
+Salsa
+=2
+Bluegrass
+Synthwave
+Drill
+Grime
+Trance
+Ambient
+Shoegaze
+J-pop
+Bossa nova
+Swing
+Motown
+Zydeco
+Flamenco
+Dancehall
+Hyperpop
+Phonk
+Slack key
+Mariachi
+=1
+Vaporwave
+Polka
+Krautrock
+Math rock
+!Mele oli | Oli
+
+## Name a famous rapper.
+source: Claude estimate
+=6
+Drake
+Kendrick Lamar
+=5
+Eminem
+Kanye West | Kanye, Ye
+Travis Scott
+Jay-Z
+Nicki Minaj
+=4
+Lil Wayne
+Snoop Dogg
+J. Cole
+Tupac | 2Pac
+Notorious B.I.G. | Biggie, Biggie Smalls
+Cardi B
+Post Malone
+Future
+21 Savage
+Lil Baby
+Megan Thee Stallion
+Tyler, the Creator | Tyler the Creator
+Doja Cat
+=3
+Ice Cube
+Dr. Dre
+50 Cent
+Nas
+Kid Cudi
+Pitbull
+Lil Uzi Vert
+Playboi Carti
+A$AP Rocky | ASAP Rocky
+Mac Miller
+Juice WRLD
+XXXTentacion
+Lil Nas X
+Childish Gambino
+Chance the Rapper
+Metro Boomin
+Ludacris
+Missy Elliott
+Logic
+=2
+Rakim
+LL Cool J
+Busta Rhymes
+Andre 3000
+Lauryn Hill
+Queen Latifah
+Wiz Khalifa
+Gunna
+Young Thug
+Polo G
+Lil Durk
+Ice Spice
+GloRilla
+Denzel Curry
+JID
+Vince Staples
+Common
+Mos Def
+=1
+MF DOOM
+Big Pun
+Ghostface Killah
+Del the Funky Homosapien
+!Kool Keith
+
+## Name a K-pop group.
+source: Claude estimate
+=6
+BTS
+Blackpink
+=5
+Twice
+Stray Kids
+NewJeans
+Seventeen
+=4
+EXO
+Red Velvet
+TXT | Tomorrow X Together
+Aespa
+Itzy
+Le Sserafim
+NCT
+Enhypen
+Ive
+(G)I-DLE | GIDLE
+BigBang
+Girls' Generation | SNSD
+=3
+Mamamoo
+Monsta X
+ATEEZ
+Super Junior
+Shinee
+2NE1
+Wonder Girls
+GOT7
+TWS
+Kiss of Life
+Babymonster
+Illit
+Riize
+Zerobaseone | ZB1
+Treasure
+Oh My Girl
+=2
+Apink
+Infinite
+Highlight
+Winner
+iKON
+Astro
+Everglow
+Loona
+Dreamcatcher
+fromis_9
+STAYC
+Kep1er
+Nmixx
+The Boyz
+Cravity
+=1
+Sechs Kies
+H.O.T.
+Fin.K.L
+S.E.S.
+!Shinhwa
+
+## Name a Broadway musical.
+source: Claude estimate (well-known Broadway shows)
+=6
+Hamilton
+Wicked
+=5
+The Lion King | Lion King
+Phantom of the Opera
+Les Misérables | Les Mis, Les Miserables
+Mamma Mia!
+Grease
+=4
+Chicago
+Cats
+Hairspray
+Rent
+Dear Evan Hansen
+Frozen
+Aladdin
+Beauty and the Beast
+Mean Girls
+Annie
+The Sound of Music
+West Side Story
+Matilda
+=3
+Book of Mormon
+Moulin Rouge!
+Six
+Hadestown
+Come From Away
+Into the Woods
+Little Shop of Horrors
+Jersey Boys
+Kinky Boots
+Fiddler on the Roof
+Oklahoma!
+Cabaret
+Rocky Horror
+Mary Poppins
+School of Rock
+Beetlejuice
+Heathers
+Waitress
+=2
+Sweeney Todd
+Miss Saigon
+Spring Awakening
+In the Heights
+A Chorus Line
+Evita
+Jesus Christ Superstar
+Avenue Q
+Legally Blonde
+Newsies
+The Music Man
+My Fair Lady
+Hello, Dolly!
+Guys and Dolls
+Company
+Pippin
+Dreamgirls
+Anything Goes
+=1
+Sunday in the Park with George
+Brigadoon
+Starlight Express
+Bat Boy
+!Urinetown
+
+## Name a TV sitcom.
+source: Claude estimate
+=6
+Friends
+The Office
+=5
+Brooklyn Nine-Nine | Brooklyn 99
+Seinfeld
+Modern Family
+The Big Bang Theory | Big Bang Theory
+How I Met Your Mother | HIMYM
+=4
+Parks and Recreation | Parks and Rec
+Community
+New Girl
+Arrested Development
+Abbott Elementary
+Two and a Half Men
+Full House
+That '70s Show
+Fresh Off the Boat
+Ted Lasso
+Young Sheldon
+iCarly
+=3
+Schitt's Creek
+It's Always Sunny in Philadelphia | Always Sunny
+The Fresh Prince of Bel-Air | Fresh Prince
+Everybody Loves Raymond
+Frasier
+Cheers
+Scrubs
+30 Rock
+The Good Place
+Superstore
+Malcolm in the Middle
+Married... with Children
+Black-ish
+The Middle
+Fuller House
+Victorious
+Zoey 101
+Hannah Montana
+Wizards of Waverly Place
+=2
+I Love Lucy
+Happy Days
+The Golden Girls
+Family Matters
+Home Improvement
+Silicon Valley
+Veep
+Curb Your Enthusiasm
+What We Do in the Shadows
+Ghosts
+Mom
+2 Broke Girls
+Last Man Standing
+The King of Queens
+Boy Meets World
+Saved by the Bell
+Good Luck Charlie
+Drake & Josh
+=1
+Taxi
+Mork & Mindy
+The Honeymooners
+M*A*S*H | MASH
+!Reno 911!
+
+## Name an animated TV show.
+source: Claude estimate
+=6
+SpongeBob SquarePants | SpongeBob
+The Simpsons | Simpsons
+=5
+Family Guy
+Avatar: The Last Airbender | Avatar
+Phineas and Ferb
+Rick and Morty
+South Park
+Bluey
+=4
+Adventure Time
+Gravity Falls
+Scooby-Doo
+Teen Titans Go!
+Tom and Jerry
+Looney Tunes
+Pokémon
+Bob's Burgers
+Futurama
+Regular Show
+The Amazing World of Gumball | Gumball
+Dora the Explorer
+Paw Patrol
+=3
+Steven Universe
+Fairly OddParents
+Jimmy Neutron
+Kim Possible
+Rugrats
+Hey Arnold!
+Dexter's Laboratory
+The Powerpuff Girls | Powerpuff Girls
+Courage the Cowardly Dog
+Ed, Edd n Eddy
+Johnny Bravo
+American Dad
+King of the Hill
+Arcane
+Invincible
+Big Mouth
+BoJack Horseman
+Peppa Pig
+The Loud House
+Miraculous
+=2
+Samurai Jack
+Danny Phantom
+Codename: Kids Next Door
+Batman: The Animated Series
+X-Men '97
+Animaniacs
+Pinky and the Brain
+Ducktales
+Recess
+Doug
+Daria
+Beavis and Butt-Head
+Archer
+The Owl House
+Amphibia
+Over the Garden Wall
+Star vs. the Forces of Evil
+Infinity Train
+=1
+Ren and Stimpy
+Rocko's Modern Life
+Aqua Teen Hunger Force
+Sealab 2021
+!The Mighty B!
+
+## Name a famous basketball player.
+source: Claude estimate (NBA and WNBA, all eras)
+=6
+LeBron James | LeBron
+Michael Jordan | Jordan, MJ
+Stephen Curry | Steph Curry, Curry
+=5
+Kobe Bryant | Kobe
+Shaquille O'Neal | Shaq
+Kevin Durant | KD
+Giannis Antetokounmpo | Giannis
+Luka Dončić | Luka Doncic, Luka
+Victor Wembanyama | Wemby
+=4
+Magic Johnson
+Larry Bird
+Tim Duncan
+Kareem Abdul-Jabbar | Kareem
+Wilt Chamberlain
+Bill Russell
+Dwyane Wade
+Kawhi Leonard
+Nikola Jokić | Jokic
+Joel Embiid
+Jayson Tatum
+Anthony Edwards | Ant
+Ja Morant
+Caitlin Clark
+Shai Gilgeous-Alexander | SGA
+Kyrie Irving
+James Harden
+Russell Westbrook
+=3
+Dirk Nowitzki
+Allen Iverson
+Hakeem Olajuwon
+Charles Barkley
+Scottie Pippen
+Dennis Rodman
+Yao Ming
+Chris Paul
+Damian Lillard
+Paul George
+Anthony Davis
+Jimmy Butler
+Devin Booker
+Klay Thompson
+Draymond Green
+Kevin Garnett
+Vince Carter
+Derrick Rose
+Jeremy Lin
+A'ja Wilson
+Sabrina Ionescu
+Angel Reese
+=2
+Isiah Thomas
+John Stockton
+Karl Malone
+Patrick Ewing
+David Robinson
+Steve Nash
+Jason Kidd
+Ray Allen
+Reggie Miller
+Paul Pierce
+Tony Parker
+Manu Ginóbili | Manu Ginobili
+Pau Gasol
+Carmelo Anthony
+Tracy McGrady
+Lisa Leslie
+Diana Taurasi
+Sue Bird
+Candace Parker
+Breanna Stewart
+=1
+George Mikan
+Bob Cousy
+Elgin Baylor
+Pete Maravich
+Oscar Robertson
+!Bob Pettit
+
+## Name a famous soccer club.
+source: Claude estimate (top clubs worldwide and MLS)
+=6
+Real Madrid
+Barcelona | FC Barcelona, Barca
+=5
+Manchester United | Man United, Man U
+Manchester City | Man City
+Liverpool
+Chelsea
+Inter Miami
+=4
+Arsenal
+Bayern Munich | Bayern
+Juventus
+PSG | Paris Saint-Germain
+AC Milan
+Inter Milan | Inter
+Tottenham | Spurs, Tottenham Hotspur
+Atlético Madrid | Atletico Madrid
+Borussia Dortmund | Dortmund
+LA Galaxy
+LAFC
+=3
+Ajax
+Benfica
+Porto
+Napoli
+Roma
+Lazio
+Newcastle | Newcastle United
+Aston Villa
+Everton
+West Ham
+Seattle Sounders | Sounders
+Portland Timbers | Timbers
+Al Nassr
+Celtic
+Rangers
+Boca Juniors
+River Plate
+Flamengo
+Santos
+=2
+Sevilla
+Valencia
+Villarreal
+Real Sociedad
+Athletic Bilbao
+Bayer Leverkusen | Leverkusen
+RB Leipzig
+Marseille
+Lyon
+Monaco
+PSV Eindhoven | PSV
+Feyenoord
+Galatasaray
+Fenerbahçe | Fenerbahce
+Al Hilal
+Club América | America
+Chivas | Guadalajara
+NYCFC
+Atlanta United
+=1
+Hajduk Split
+Red Star Belgrade
+Olympiacos
+Corinthians
+!Sheffield FC
+
+## Name a movie franchise.
+source: Claude estimate
+=6
+Star Wars
+Harry Potter
+Marvel | MCU
+=5
+Fast & Furious | Fast and Furious
+Toy Story
+Jurassic Park | Jurassic World
+Spider-Man
+Avengers
+James Bond | 007
+=4
+Lord of the Rings
+The Hunger Games | Hunger Games
+Transformers
+Pirates of the Caribbean
+Mission: Impossible | Mission Impossible
+Shrek
+Despicable Me | Minions
+Batman
+Twilight
+Indiana Jones
+Star Trek
+Frozen
+Cars
+John Wick
+=3
+Ice Age
+Madagascar
+Kung Fu Panda
+How to Train Your Dragon
+Rocky
+Terminator
+Alien
+Predator
+Planet of the Apes
+X-Men
+The Matrix | Matrix
+Back to the Future
+Godzilla
+Men in Black
+Scream
+Halloween
+Saw
+The Conjuring
+Ghostbusters
+Top Gun
+Paddington
+Dune
+=2
+Die Hard
+Rambo
+Lethal Weapon
+Home Alone
+Night at the Museum
+Hotel Transylvania
+The Karate Kid | Karate Kid
+Friday the 13th
+A Nightmare on Elm Street
+Final Destination
+Insidious
+Paranormal Activity
+The Purge
+Jaws
+Pitch Perfect
+Divergent
+Maze Runner
+Bourne
+=1
+Police Academy
+Gamera
+Zatoichi
+!Ernest
+
+## Name a famous movie villain.
+source: Claude estimate
+=6
+Darth Vader
+The Joker | Joker
+=5
+Thanos
+Voldemort
+Scar
+Ursula
+Hannibal Lecter
+=4
+Loki
+Jafar
+Maleficent
+Cruella de Vil | Cruella
+Hades
+Captain Hook
+Gaston
+Lord Farquaad
+Emperor Palpatine | Palpatine
+Bane
+Freddy Krueger
+Michael Myers
+Jason Voorhees
+Chucky
+Pennywise
+=3
+Mother Gothel
+The Grinch | Grinch
+Syndrome
+Lotso
+Agent Smith
+Terminator | T-800
+Norman Bates
+Jack Torrance
+Ghostface
+Anton Chigurh
+Hans Gruber
+Biff Tannen
+Dolores Umbridge | Umbridge
+Sauron
+Saruman
+Gollum
+Shere Khan
+Ratcliffe
+Shan Yu
+Dr. Facilier
+=2
+Annie Wilkes
+Nurse Ratched
+Hal 9000 | HAL
+The Wicked Witch of the West | Wicked Witch
+Captain Barbossa | Barbossa
+Davy Jones
+Hopper
+Randall
+Stinky Pete
+Prince Hans | Hans
+Tamatoa
+Te Kā | Te Ka
+Lord Shen
+Tai Lung
+Megatron
+Khan
+=1
+Frank Booth
+Amon Goeth
+Max Cady
+!Judge Doom
+
+## Name a Netflix original series.
+source: Claude estimate (Netflix originals)
+=6
+Stranger Things
+Squid Game
+=5
+Wednesday
+The Crown
+Bridgerton
+Money Heist
+Outer Banks
+=4
+Ozark
+The Witcher
+Cobra Kai
+One Piece
+Never Have I Ever
+13 Reasons Why
+Orange Is the New Black
+House of Cards
+Emily in Paris
+Ginny & Georgia
+Narcos
+Arcane
+=3
+You
+Sex Education
+Lupin
+Dark
+The Umbrella Academy | Umbrella Academy
+Black Mirror
+Avatar: The Last Airbender
+Love Is Blind
+Beef
+Heartstopper
+The Queen's Gambit | Queen's Gambit
+Mindhunter
+BoJack Horseman
+Big Mouth
+Lucifer
+The Haunting of Hill House
+XO, Kitty
+Elite
+=2
+Glow
+Russian Doll
+Maniac
+The OA
+Sense8
+Atypical
+Dead to Me
+The Sandman
+Shadow and Bone
+3 Body Problem
+Locke & Key
+Alice in Borderland
+All of Us Are Dead
+Kingdom
+Sweet Tooth
+Love, Death & Robots
+=1
+Hemlock Grove
+Marco Polo
+Girlboss
+!The Get Down
+
+## Name a famous band.
+source: Claude estimate
+=6
+The Beatles | Beatles
+Queen
+=5
+Coldplay
+Maroon 5
+Imagine Dragons
+One Direction
+The Rolling Stones | Rolling Stones
+Nirvana
+=4
+AC/DC
+Metallica
+Guns N' Roses
+Led Zeppelin
+Pink Floyd
+Linkin Park
+Green Day
+Fall Out Boy
+Paramore
+Arctic Monkeys
+Red Hot Chili Peppers
+The Killers
+Twenty One Pilots
+Fleetwood Mac
+=3
+Foo Fighters
+Panic! at the Disco
+My Chemical Romance
+Radiohead
+U2
+The Eagles | Eagles
+Aerosmith
+Bon Jovi
+Journey
+Kiss
+Backstreet Boys
+NSYNC | *NSYNC
+Jonas Brothers
+OneRepublic
+The 1975
+Tame Impala
+Gorillaz
+The Beach Boys
+ABBA
+Destiny's Child
+=2
+The Doors
+The Who
+Black Sabbath
+Van Halen
+The Clash
+Ramones
+Sex Pistols
+The Cure
+Depeche Mode
+Blink-182
+Weezer
+The Strokes
+Vampire Weekend
+Fleet Foxes
+Kolohe Kai
+Three Plus
+Ka'au Crater Boys
+Rebel Souljahz
+Maoli
+=1
+Can
+Television
+Big Star
+Slint
+!Hüsker Dü | Husker Du

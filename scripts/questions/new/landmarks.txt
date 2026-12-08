@@ -1,0 +1,1707 @@
+#! Landmarks: 30 new prompts (Dec 8 overnight batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a landmark in Rome.
+source: Wikipedia "List of tourist attractions in Rome"
+=6
+Colosseum | Coliseum
+Trevi Fountain
+=5
+Vatican | Vatican City
+Pantheon
+Sistine Chapel
+Roman Forum | Forum
+St. Peter's Basilica | Saint Peter's Basilica
+=4
+Spanish Steps
+St. Peter's Square
+Circus Maximus
+Piazza Navona
+Palatine Hill
+Castel Sant'Angelo
+Vatican Museums
+Arch of Constantine
+Mouth of Truth | Bocca della Verità
+=3
+Trastevere
+Capitoline Hill
+Villa Borghese
+Altare della Patria | Vittoriano
+Catacombs
+Piazza del Popolo
+Baths of Caracalla
+Campo de' Fiori
+Appian Way | Via Appia
+Galleria Borghese
+Tiber River
+Trajan's Column
+=2
+Theatre of Marcellus
+Ara Pacis
+Aventine Keyhole
+Pyramid of Cestius
+Basilica di Santa Maria Maggiore
+Lateran Basilica | San Giovanni in Laterano
+Capuchin Crypt
+Trajan's Market
+Janiculum Hill
+Domus Aurea
+=1
+Quirinal Palace
+Ostia Antica
+Mausoleum of Augustus
+!Santa Maria in Cosmedin
+
+## Name a landmark in Tokyo.
+source: Wikipedia "List of tourist attractions in Tokyo"
+=6
+Tokyo Tower
+Shibuya Crossing | Shibuya Scramble
+=5
+Tokyo Skytree | Skytree
+Senso-ji | Sensoji, Asakusa Temple
+Tokyo Disneyland | Disneyland
+Imperial Palace
+Meiji Shrine | Meiji Jingu
+=4
+Shinjuku
+Akihabara
+Harajuku
+Ginza
+Shibuya
+Tsukiji Market | Tsukiji
+Ueno Park
+Hachiko statue | Hachiko
+Odaiba
+Tokyo DisneySea | DisneySea
+Rainbow Bridge
+Roppongi Hills
+=3
+Takeshita Street
+Asakusa
+Toyosu Market
+Tokyo Station
+Shinjuku Gyoen
+Ghibli Museum
+teamLab Planets | teamLab
+Tokyo Dome
+Kabukicho
+Yasukuni Shrine
+Gundam statue
+Nakamise Street
+Golden Gai
+Ikebukuro
+Sunshine City
+=2
+Zojo-ji
+Kabuki-za
+Tokyo Big Sight
+Yoyogi Park
+Kappabashi
+Omoide Yokocho
+Nezu Shrine
+Gotokuji
+Hamarikyu Gardens
+Koishikawa Korakuen
+Mori Art Museum
+Shibuya Sky
+=1
+Kiyosumi Gardens
+Yanaka
+Nakano Broadway
+!Kanda Myojin
+
+## Name a landmark in Washington, D.C.
+source: National Park Service, National Mall and Memorial Parks
+=6
+White House
+Washington Monument
+=5
+Lincoln Memorial
+Capitol | US Capitol, Capitol Building
+Smithsonian
+Pentagon
+=4
+Jefferson Memorial
+National Mall
+Supreme Court
+Library of Congress
+Arlington National Cemetery | Arlington Cemetery
+Air and Space Museum
+Vietnam Veterans Memorial
+World War II Memorial
+Reflecting Pool
+=3
+Martin Luther King Jr. Memorial | MLK Memorial
+Natural History Museum
+National Archives
+Holocaust Museum
+Korean War Veterans Memorial
+FDR Memorial
+Ford's Theatre
+Kennedy Center
+Union Station
+Georgetown
+National Zoo
+Tidal Basin
+Watergate
+=2
+National Cathedral
+Lafayette Square
+Spy Museum
+National Gallery of Art
+African American History Museum
+Eisenhower Memorial
+Iwo Jima Memorial | Marine Corps War Memorial
+Dupont Circle
+Embassy Row
+Blair House
+=1
+Old Post Office
+Theodore Roosevelt Island
+Octagon House
+!Exorcist Steps
+
+## Name a landmark in Las Vegas.
+source: Wikipedia "Las Vegas Strip"
+=6
+Las Vegas Strip | The Strip
+Bellagio
+=5
+Caesars Palace
+Fremont Street
+Sphere
+Stratosphere | STRAT
+Welcome to Las Vegas sign
+=4
+MGM Grand
+Venetian
+Luxor
+Paris Las Vegas | Eiffel Tower
+High Roller
+Mirage
+Wynn
+Excalibur
+New York-New York
+California Hotel | The Cal
+Bellagio Fountains
+=3
+Mandalay Bay
+Cosmopolitan
+Aria
+Treasure Island
+Circus Circus
+Flamingo
+Hoover Dam
+Red Rock Canyon
+Allegiant Stadium
+T-Mobile Arena
+Planet Hollywood
+Main Street Station
+Fremont Street Experience
+=2
+Neon Museum
+Golden Nugget
+Resorts World
+Fontainebleau
+Palazzo
+Encore
+Harrah's
+Linq
+Mob Museum
+Seven Magic Mountains
+Tropicana
+Sahara
+=1
+Pinball Hall of Fame
+Little White Wedding Chapel
+Valley of Fire
+!Atomic Testing Museum
+
+## Name a landmark in San Francisco.
+source: Wikipedia "List of San Francisco landmarks"
+=6
+Golden Gate Bridge
+Alcatraz
+=5
+Lombard Street
+Fisherman's Wharf
+Pier 39
+Chinatown
+Cable cars
+=4
+Painted Ladies
+Golden Gate Park
+Coit Tower
+Bay Bridge
+Union Square
+Ghirardelli Square
+Transamerica Pyramid
+Oracle Park
+Salesforce Tower
+=3
+Haight-Ashbury | Haight Ashbury
+Palace of Fine Arts
+Ferry Building
+Twin Peaks
+Presidio
+Castro
+Mission District
+Lands End
+Exploratorium
+California Academy of Sciences
+Japanese Tea Garden
+Chase Center
+Fort Point
+=2
+Sutro Baths
+City Hall
+Grace Cathedral
+Mission Dolores
+Baker Beach
+Crissy Field
+de Young Museum
+SFMOMA
+Dragon Gate
+Lyon Street Steps
+Ocean Beach
+Embarcadero
+=1
+Wave Organ
+Sutro Tower
+Musée Mécanique
+!Seward Street Slides
+
+## Name a landmark in Los Angeles.
+source: Wikipedia "List of Los Angeles landmarks"
+=6
+Hollywood Sign
+Hollywood Walk of Fame | Walk of Fame
+=5
+Santa Monica Pier
+Griffith Observatory
+Venice Beach
+Universal Studios
+Rodeo Drive
+=4
+Getty Center | Getty
+Chinese Theatre | TCL Chinese Theatre, Grauman's
+Dodger Stadium
+Crypto.com Arena | Staples Center
+Beverly Hills
+Disneyland
+LACMA
+Hollywood Boulevard
+Sunset Boulevard
+Malibu
+Dolby Theatre
+=3
+Walt Disney Concert Hall
+The Grove
+Melrose Avenue
+Runyon Canyon
+SoFi Stadium
+Rose Bowl
+Los Angeles Memorial Coliseum | LA Coliseum
+Union Station
+Venice Canals
+Little Tokyo
+Olvera Street
+Capitol Records Building
+Echo Park
+=2
+The Broad
+La Brea Tar Pits
+Petersen Automotive Museum
+Bradbury Building
+Watts Towers
+Griffith Park
+Hollywood Bowl
+Chateau Marmont
+Angels Flight
+Urban Light
+=1
+Randy's Donuts
+Stahl House
+Bronson Caves
+!Vista Hermosa Park
+
+## Name a landmark on Maui.
+source: Hawaii Tourism Authority and NPS (Haleakalā)
+=6
+Haleakalā | Haleakala
+Road to Hana | Hana Highway
+=5
+Lahaina
+Kaanapali | Kāʻanapali
+Iao Valley | ʻĪao Valley, Iao Needle
+Molokini | Molokini Crater
+Wailea
+=4
+Hana
+Makena Beach | Big Beach
+Twin Falls
+Black Rock
+Paia | Pāʻia
+Front Street
+Banyan Tree | Lahaina Banyan Court
+Seven Sacred Pools | Ohe'o Gulch, ʻOheʻo
+Kapalua
+Kihei
+=3
+Waianapanapa | Waiʻānapanapa, Black sand beach
+Nakalele Blowhole | Nakalele
+Maui Ocean Center
+Upcountry
+Kula
+Makawao
+Ho'okipa | Hoʻokipa
+Napili Bay | Napili
+Honolua Bay
+Wailuku
+Kahului
+Hamoa Beach
+Olowalu
+=2
+Pipiwai Trail
+Waimoku Falls
+Kaahumanu Church
+Baldwin Beach
+Ulupalakua
+Maui Tropical Plantation
+Kahakuloa
+Dragon's Teeth
+Red Sand Beach | Kaihalulu
+Keanae Peninsula | Keʻanae
+Kealia Pond
+Wailua Falls
+=1
+La Perouse Bay
+Hosmer Grove
+Pi'ilanihale Heiau | Piʻilanihale
+!Lahaina Jodo Mission
+
+## Name a landmark on the Big Island.
+source: Hawaii Tourism Authority and NPS (Hawaii Volcanoes)
+=6
+Kilauea | Kīlauea
+Mauna Kea | Maunakea
+=5
+Volcanoes National Park | Hawaii Volcanoes National Park
+Mauna Loa
+Kona
+Hilo
+Rainbow Falls
+=4
+Akaka Falls | ʻAkaka Falls
+Waipio Valley | Waipiʻo Valley
+Punaluu Black Sand Beach | Punaluʻu
+Green Sand Beach | Papakolea
+Hapuna Beach | Hāpuna
+Halemaumau Crater | Halemaʻumaʻu
+Kealakekua Bay
+Pu'uhonua o Honaunau | Place of Refuge
+South Point | Ka Lae
+Thurston Lava Tube
+Mauna Kea Observatories
+=3
+Waikoloa
+Kohala
+Pololu Valley | Pololū
+Kailua-Kona
+Captain Cook Monument
+Ali'i Drive | Aliʻi Drive
+Liliuokalani Gardens
+Hulihee Palace | Huliheʻe Palace
+Coconut Island | Mokuola
+Imiloa Astronomy Center
+Waimea
+Honokaa
+=2
+Kaumana Caves
+Chain of Craters Road
+Kehena Beach
+Mauna Lani
+Puukohola Puukohola Heiau | Puʻukoholā Heiau
+Mokuaikaua Church
+Kiholo Bay
+Champagne Pond
+Ahalanui
+Laupahoehoe Point
+=1
+Kalopa
+Mookini Heiau | Moʻokini Heiau
+Kapaau Kamehameha Statue
+!Lapakahi
+
+## Name a landmark on Kauai.
+source: Hawaii Tourism Authority and Hawaii State Parks
+=6
+Waimea Canyon
+Na Pali Coast | Nā Pali Coast
+=5
+Hanalei Bay | Hanalei
+Poipu | Poʻipū
+Wailua Falls
+Spouting Horn
+Kalalau Trail | Kalalau Valley
+=4
+Fern Grotto
+Kokee State Park | Kōkeʻe
+Hanalei Pier
+Princeville
+Tunnels Beach
+Kilauea Lighthouse
+Opaekaa Falls | ʻŌpaekaʻa Falls
+Wailua River
+Lihue | Līhuʻe
+Kapaa | Kapaʻa
+Queen's Bath
+=3
+Polihale Beach
+Hanakapiai Falls | Hanakapiʻai
+Ke'e Beach | Kēʻē
+Shipwreck Beach
+Mount Waialeale | Waiʻaleʻale
+Kalalau Lookout
+Allerton Garden
+Maha'ulepu | Māhāʻulepu
+Hanapepe | Hanapēpē
+Sleeping Giant | Nounou
+Anini Beach
+=2
+Menehune Fishpond
+Russian Fort Elizabeth
+Old Koloa Town | Koloa
+Limahuli Garden
+Kauai Coffee
+Lumahai Beach
+Hanalei Valley Lookout
+Kukuiolono Park
+Smith's Tropical Paradise
+Kalihiwai
+=1
+Wet Caves | Waikanaloa
+Hanapepe Swinging Bridge
+Grove Farm
+!Makauwahi Cave
+
+## Name a famous landmark in Africa.
+source: Wikipedia "List of World Heritage Sites in Africa" plus famous landmarks
+=6
+Pyramids of Giza | Pyramids, Great Pyramid
+Sphinx | Great Sphinx
+=5
+Mount Kilimanjaro | Kilimanjaro
+Victoria Falls
+Table Mountain
+Sahara Desert | Sahara
+Nile River | Nile
+=4
+Serengeti
+Valley of the Kings
+Robben Island
+Cape of Good Hope
+Abu Simbel
+Karnak Temple | Karnak
+Luxor Temple
+Ngorongoro Crater
+Suez Canal
+Maasai Mara
+Kruger National Park
+=3
+Okavango Delta
+Lalibela
+Great Mosque of Djenné
+Hassan II Mosque
+Marrakesh medina | Jemaa el-Fnaa
+Carthage
+Leptis Magna
+Mount Kenya
+Lake Victoria
+Zanzibar
+Great Zimbabwe
+Chefchaouen
+Avenue of the Baobabs
+=2
+Timbuktu
+Blyde River Canyon
+Fish River Canyon
+Namib dunes | Sossusvlei
+Atlas Mountains
+Aswan Dam
+Gorée Island
+Skeleton Coast
+Bwindi Forest
+Lake Malawi
+=1
+Tsingy de Bemaraha
+Ait Benhaddou
+Meroë pyramids
+!Danakil Depression
+
+## Name a famous landmark in Asia.
+source: Wikipedia "List of World Heritage Sites in Asia" plus famous landmarks
+=6
+Great Wall of China | Great Wall
+Taj Mahal
+=5
+Mount Fuji | Fuji
+Mount Everest | Everest
+Angkor Wat
+Forbidden City
+Burj Khalifa
+=4
+Petronas Towers
+Marina Bay Sands
+Tokyo Tower
+Tokyo Skytree
+Terracotta Army
+Ha Long Bay | Halong Bay
+Petra
+Tiananmen Square
+Victoria Harbour
+Taipei 101
+Gardens by the Bay
+=3
+Merlion
+Fushimi Inari | Fushimi Inari Shrine
+Golden Pavilion | Kinkaku-ji
+Itsukushima Shrine
+Hiroshima Peace Memorial | Atomic Bomb Dome
+Bagan
+Borobudur
+Grand Palace
+Wat Arun
+Shwedagon Pagoda
+Gyeongbokgung
+N Seoul Tower | Namsan Tower
+Chocolate Hills
+Banaue Rice Terraces
+Potala Palace
+=2
+Western Wall
+Dome of the Rock
+Hagia Sophia
+Blue Mosque
+Sheikh Zayed Mosque
+Palm Jumeirah
+Red Fort
+Gateway of India
+Golden Temple
+Leshan Giant Buddha
+Zhangjiajie
+Li River
+Mount Kinabalu
+Sigiriya
+=1
+Persepolis
+Registan
+Prambanan
+Kaaba
+!Ellora Caves
+
+## Name a famous landmark in Latin America.
+source: Wikipedia "List of World Heritage Sites in the Americas" plus famous landmarks
+=6
+Machu Picchu
+Christ the Redeemer
+=5
+Chichen Itza | Chichén Itzá
+Panama Canal
+Amazon Rainforest | Amazon
+Galápagos Islands | Galapagos
+Iguazu Falls
+=4
+Angel Falls
+Easter Island | Moai, Rapa Nui
+Copacabana
+Sugarloaf Mountain
+Tulum
+Teotihuacan
+Patagonia
+Lake Titicaca
+Atacama Desert
+Torres del Paine
+Cancun
+=3
+Salar de Uyuni
+Nazca Lines
+Tikal
+Andes
+Perito Moreno Glacier
+Cartagena
+Havana Malecón | Malecon
+El Morro
+Palenque
+Rainbow Mountain
+Sacred Valley
+Ipanema
+=2
+Aconcagua
+Monteverde Cloud Forest
+Arenal Volcano
+Caño Cristales
+Cotopaxi
+Chapultepec Castle
+Zócalo
+Copan
+Antigua Guatemala
+Lençóis Maranhenses
+=1
+Kaieteur Falls
+Huacachina
+Valle de la Luna
+!Ciudad Perdida | Lost City
+
+## Name a famous church, temple, mosque or shrine.
+source: Wikipedia lists of famous religious buildings
+=6
+Notre-Dame | Notre Dame
+St. Peter's Basilica | Saint Peter's Basilica
+=5
+Sistine Chapel
+Sagrada Família | Sagrada Familia
+Westminster Abbey
+Angkor Wat
+Hagia Sophia
+=4
+Taj Mahal
+Western Wall
+Dome of the Rock
+Blue Mosque
+St. Paul's Cathedral
+Byodo-In Temple | Byodo-In
+Kawaiahao Church | Kawaiahaʻo
+Golden Temple
+Temple of Heaven
+Kinkaku-ji | Golden Pavilion
+Fushimi Inari
+=3
+Milan Cathedral | Duomo di Milano
+Florence Cathedral | Duomo
+St. Patrick's Cathedral
+Cologne Cathedral
+St. Basil's Cathedral
+Washington National Cathedral
+Grace Cathedral
+Mecca | Kaaba, Masjid al-Haram
+Sheikh Zayed Mosque
+Senso-ji
+Borobudur
+Shwedagon Pagoda
+Wat Arun
+Meiji Shrine
+Laie Hawaii Temple | Laie Temple
+=2
+Chartres Cathedral
+Canterbury Cathedral
+Sainte-Chapelle
+Mont-Saint-Michel
+Salt Lake Temple
+Lotus Temple
+Hassan II Mosque
+Todai-ji
+Lingyin Temple
+Potala Palace
+Cathedral of Our Lady of Peace
+=1
+Rila Monastery
+Church of the Holy Sepulchre
+Meenakshi Temple
+!Rock-Hewn Churches of Lalibela | Lalibela
+
+## Name a famous waterfall.
+source: Wikipedia "List of waterfalls"
+=6
+Niagara Falls
+Victoria Falls
+=5
+Angel Falls
+Iguazu Falls
+Rainbow Falls
+Manoa Falls
+Akaka Falls
+=4
+Yosemite Falls
+Waimea Falls
+Wailua Falls
+Multnomah Falls
+Gullfoss
+Skógafoss | Skogafoss
+Havasu Falls
+Bridalveil Fall
+Twin Falls
+=3
+Seljalandsfoss
+Kaieteur Falls
+Plitvice
+Dettifoss
+Horseshoe Falls
+Sacred Falls
+Hiilawe | Hiʻilawe
+Waimoku Falls
+Lulumahu Falls
+Burney Falls
+Shoshone Falls
+Snoqualmie Falls
+Kegon Falls
+=2
+Tugela Falls
+Sutherland Falls
+Ramnefossen
+Detian Falls
+Huangguoshu
+Jog Falls
+Gocta
+Kjosfoss
+Rhine Falls
+Reichenbach Falls
+Palouse Falls
+Lower Falls
+=1
+Olo'upena Falls | Oloʻupena
+Hanakapiai Falls
+Tad Fane
+!Baatara Gorge Waterfall
+
+## Name a famous beach.
+source: Claude estimate (famous beaches worldwide)
+=6
+Waikiki
+Lanikai
+=5
+Sunset Beach
+Waimea Bay
+Hanauma Bay
+Malibu
+Copacabana
+=4
+Bondi Beach | Bondi
+Ala Moana Beach | Ala Moana
+Kailua Beach
+Ipanema
+Miami Beach
+South Beach
+Venice Beach
+Santa Monica
+Pipeline | Banzai Pipeline
+Makapuu | Makapuʻu
+Waimanalo | Waimānalo
+=3
+Huntington Beach
+Myrtle Beach
+Daytona Beach
+Clearwater Beach
+Laguna Beach
+Pismo Beach
+Cannon Beach
+Ko Olina
+Sandy Beach | Sandys
+Kaanapali Beach
+Hapuna Beach
+Whitehaven Beach
+Maya Bay
+Navagio Beach | Shipwreck Beach
+Grace Bay
+=2
+Seven Mile Beach
+Pink Sands Beach
+Anse Source d'Argent
+Boracay | White Beach
+Railay Beach
+Nusa Dua
+Cable Beach
+Playa del Carmen
+Tulum Beach
+Omaha Beach
+Normandy Beach
+Brighton Beach
+Coney Island
+Point Panic
+Yokohama Bay
+=1
+Reynisfjara
+Praia da Marinha
+Glass Beach
+!Polihale
+
+## Name a famous island.
+source: Claude estimate (famous islands worldwide)
+=6
+Oahu | Oʻahu
+Maui
+Hawaii | Big Island
+=5
+Kauai | Kauaʻi
+Japan
+Greenland
+Bali
+Madagascar
+=4
+Lanai | Lānaʻi
+Molokai | Molokaʻi
+Australia
+Iceland
+Ireland
+Manhattan
+Cuba
+Puerto Rico
+Jamaica
+Guam
+Tahiti
+Fiji
+Bora Bora
+=3
+Great Britain
+Sicily
+Sardinia
+Corsica
+Crete
+Santorini
+Mykonos
+Galápagos | Galapagos
+Easter Island | Rapa Nui
+Alcatraz
+Long Island
+Martha's Vineyard
+Nantucket
+Key West
+Phuket
+Okinawa
+Jeju
+Borneo
+Sumatra
+Java
+=2
+Niihau | Niʻihau
+Kahoolawe | Kahoʻolawe
+Tasmania
+New Guinea
+Samoa
+Tonga
+Saipan
+Capri
+Ibiza
+Mallorca
+Malta
+Cyprus
+Sri Lanka
+Taiwan
+Hokkaido
+Honshu
+Zanzibar
+Mauritius
+Bermuda
+Aruba
+=1
+Midway
+Svalbard
+Socotra
+Tristan da Cunha
+!Pitcairn
+
+## Name a famous street or road.
+source: Claude estimate (famous streets worldwide)
+=6
+Kalakaua Avenue | Kalākaua
+Hollywood Boulevard
+=5
+Broadway
+Times Square
+Wall Street
+Route 66
+Las Vegas Strip | The Strip
+Lombard Street
+=4
+Fifth Avenue
+Rodeo Drive
+Champs-Élysées | Champs Elysees
+Abbey Road
+Bourbon Street
+Sunset Boulevard
+Pennsylvania Avenue
+Ala Moana Boulevard
+H-1 | H1
+Pali Highway
+=3
+Michigan Avenue | Magnificent Mile
+Beale Street
+Haight Street
+Fremont Street
+Bay Street
+Madison Avenue
+Park Avenue
+Downing Street
+Oxford Street
+Baker Street
+Diagon Alley
+Sesame Street
+Road to Hana
+Pacific Coast Highway | PCH
+=2
+Via Appia | Appian Way
+La Rambla
+Nanjing Road
+Takeshita Street
+Orchard Road
+Ginza
+Nathan Road
+Unter den Linden
+Nevsky Prospect
+Kamehameha Highway | Kam Highway
+Ocean Drive
+Melrose Avenue
+Lincoln Road
+Wilshire Boulevard
+=1
+Shibuya Center-gai
+Carnaby Street
+Royal Mile
+!Elfreth's Alley
+
+## Name a famous tower.
+source: Claude estimate
+=6
+Eiffel Tower
+Leaning Tower of Pisa
+=5
+Tokyo Tower
+CN Tower
+Space Needle
+Big Ben | Elizabeth Tower
+Tower of London
+=4
+Tokyo Skytree
+Burj Khalifa
+Aloha Tower
+Willis Tower | Sears Tower
+Tower Bridge
+Stratosphere
+Coit Tower
+Seoul Tower | N Seoul Tower
+Oriental Pearl Tower
+Petronas Towers
+Tower of Babel
+=3
+Shanghai Tower
+Canton Tower
+Macau Tower
+Sky Tower
+Berlin TV Tower | Fernsehturm
+Ostankino Tower
+Belém Tower
+Galata Tower
+Reunion Tower
+Tower of Hercules
+Hiroshima Peace Memorial
+Kuala Lumpur Tower
+Milad Tower
+=2
+Rapunzel's tower
+Barad-dûr | Sauron's Tower, Eye of Sauron
+Taipei 101
+Trump Tower
+Torre del Oro
+Giralda
+Campanile
+Two Towers
+Blackpool Tower
+=1
+Abraj Al Bait
+Leaning Tower of Suurhusen
+!Martello Tower
+
+## Name a famous public square or plaza.
+source: Wikipedia "List of city squares"
+=6
+Times Square
+Tiananmen Square
+=5
+Red Square
+Trafalgar Square
+St. Peter's Square
+Piazza San Marco | St. Mark's Square
+Union Square
+=4
+Plaza Mayor
+Zócalo | Zocalo
+Piccadilly Circus
+Place de la Concorde
+Grand Place
+Shibuya Crossing
+Washington Square Park
+Dam Square
+Puerta del Sol
+=3
+Piazza Navona
+Leicester Square
+Federal Plaza
+Rockefeller Plaza
+Pioneer Square
+Jackson Square
+Plaza de España
+Alexanderplatz
+Marienplatz
+Old Town Square | Prague Old Town Square
+Tahrir Square
+Merdeka Square
+=2
+Wenceslas Square
+Senate Square
+Palace Square
+Rynek Główny | Main Market Square
+Praça do Comércio
+Plaza de Armas
+Plaza de Mayo
+Jemaa el-Fnaa
+Naqsh-e Jahan Square
+Dataran Merdeka
+=1
+Registan
+Grote Markt
+Kungsträdgården
+!Piazza del Campo
+
+## Name a natural wonder.
+source: Claude estimate (famous natural landmarks)
+=6
+Grand Canyon
+Mount Everest | Everest
+=5
+Niagara Falls
+Great Barrier Reef
+Northern Lights | Aurora Borealis
+Haleakalā | Haleakala
+Victoria Falls
+=4
+Amazon Rainforest | Amazon
+Yellowstone
+Old Faithful
+Kilauea
+Mount Fuji
+Sahara Desert
+Grand Prismatic Spring
+Ha Long Bay
+Iguazu Falls
+Diamond Head
+Antelope Canyon
+=3
+Paricutin
+Galápagos | Galapagos
+Uluru | Ayers Rock
+Dead Sea
+Mariana Trench
+Giant's Causeway
+Matterhorn
+Kilimanjaro
+Mammoth Cave
+Sequoia trees | Redwoods
+Monument Valley
+Horseshoe Bend
+Bryce Canyon
+Zion
+Salar de Uyuni
+=2
+Pamukkale
+Plitvice Lakes
+Zhangjiajie
+Cliffs of Moher
+Mount Roraima
+Blue Hole
+Vatnajökull
+Cappadocia
+Puerto Princesa Underground River
+Fingal's Cave
+Rainbow Mountain
+=1
+Socotra
+Lake Hillier
+Danxia landform
+!Tsingy
+
+## Name a famous mall or shopping street.
+source: Claude estimate
+=6
+Ala Moana Center | Ala Moana
+Mall of America
+=5
+Kahala Mall
+Rodeo Drive
+Fifth Avenue
+Times Square
+Pearlridge
+=4
+International Market Place
+Royal Hawaiian Center
+Ka Makana Alii | Ka Makana Aliʻi
+Windward Mall
+Waikele Premium Outlets | Waikele
+Kalakaua Avenue
+Dubai Mall
+West Edmonton Mall
+The Grove
+Champs-Élysées
+=3
+Ward Village | Ward
+Kapolei Commons
+Mililani Town Center
+Pearl City
+Magnificent Mile
+Oxford Street
+Ginza
+Shibuya 109
+Grand Bazaar
+Galleries Lafayette | Galeries Lafayette
+Harrods
+Westfield
+Fashion Show Mall
+Forum Shops
+=2
+Queen Kaahumanu Center
+Whalers Village
+Kukui Grove
+Prince Kuhio Plaza
+King's Village
+Iconsiam
+SM Mall of Asia
+Siam Paragon
+Myeongdong
+Orchard Road
+Takeshita Street
+Galleria Vittorio Emanuele
+=1
+Mililani Shopping Center
+Kailua Town
+Waialae Center
+!Moanalua Center
+
+## Name a major airport.
+source: Wikipedia "List of busiest airports by passenger traffic"
+=6
+LAX | Los Angeles International
+Honolulu Airport | HNL, Daniel K. Inouye International
+=5
+JFK | John F. Kennedy International
+O'Hare | ORD, Chicago O'Hare
+Atlanta Airport | ATL, Hartsfield-Jackson
+Heathrow | LHR
+Narita | NRT
+=4
+SFO | San Francisco International
+Haneda | HND
+Kahului Airport | OGG
+Kona Airport | KOA
+Lihue Airport | LIH
+Dallas/Fort Worth | DFW
+Denver International | DEN
+Seattle-Tacoma | SEA, Sea-Tac
+Las Vegas Airport | LAS, Harry Reid
+Dubai International | DXB
+Changi | Singapore Changi
+=3
+Hilo Airport | ITO
+Newark | EWR
+LaGuardia | LGA
+Charles de Gaulle | CDG
+Incheon | ICN
+Phoenix Sky Harbor | PHX
+Orlando International | MCO
+Miami International | MIA
+Boston Logan | BOS
+San Diego International | SAN
+Portland International | PDX
+Sacramento International | SMF
+Oakland International | OAK
+San Jose International | SJC
+=2
+Frankfurt | FRA
+Amsterdam Schiphol | AMS
+Hong Kong International | HKG
+Beijing Capital | PEK
+Sydney Airport | SYD
+Kansai | KIX
+Toronto Pearson | YYZ
+Vancouver International | YVR
+Istanbul Airport | IST
+Doha Hamad | DOH
+Washington Dulles | IAD
+Reagan National | DCA
+Minneapolis–Saint Paul | MSP
+Detroit Metro | DTW
+=1
+Molokai Airport | MKK
+Lanai Airport | LNY
+Kapalua Airport | JHM
+!Waimea-Kohala Airport | MUE
+
+## Name a famous zoo or aquarium.
+source: Claude estimate
+=6
+Honolulu Zoo
+San Diego Zoo
+=5
+Waikiki Aquarium
+Monterey Bay Aquarium
+Georgia Aquarium
+Sea Life Park
+SeaWorld
+=4
+Bronx Zoo
+Maui Ocean Center
+Shedd Aquarium
+National Zoo | Smithsonian Zoo
+Aquarium of the Pacific
+Churaumi Aquarium | Okinawa Churaumi
+Singapore Zoo
+Dubai Aquarium
+Animal Kingdom
+San Diego Safari Park
+=3
+Oregon Zoo
+Columbus Zoo
+Henry Doorly Zoo | Omaha Zoo
+St. Louis Zoo
+Cincinnati Zoo
+Houston Zoo
+Phoenix Zoo
+Los Angeles Zoo
+Toronto Zoo
+Australia Zoo
+Taronga Zoo
+National Aquarium
+Ripley's Aquarium
+New England Aquarium
+=2
+Berlin Zoo
+London Zoo
+Ueno Zoo
+Beijing Zoo
+Chester Zoo
+Vienna Zoo | Schönbrunn Zoo
+Kaiyukan
+Oceanogràfic
+Two Oceans Aquarium
+Panaewa Zoo | Pana'ewa
+Moody Gardens
+=1
+Wellington Zoo
+Prague Zoo
+Pairi Daiza
+!Loro Parque
+
+## Name a famous university.
+source: Claude estimate (well-known universities)
+=6
+Harvard
+UH | University of Hawaii, UH Manoa
+=5
+Stanford
+Yale
+MIT | Massachusetts Institute of Technology
+Princeton
+UCLA
+=4
+Oxford
+Cambridge
+Columbia
+USC
+UC Berkeley | Berkeley, Cal
+NYU
+Duke
+University of Michigan | Michigan
+BYU | Brigham Young
+Chaminade
+Hawaii Pacific University | HPU
+=3
+Cornell
+Brown
+Dartmouth
+UPenn | University of Pennsylvania, Penn
+Georgetown
+Northwestern
+University of Chicago | UChicago
+Caltech
+Johns Hopkins
+Notre Dame
+Boston University | BU
+University of Washington | UW
+Oregon State
+University of Oregon
+Arizona State | ASU
+Santa Clara University
+Loyola Marymount | LMU
+=2
+BYU Hawaii | BYU–Hawaii
+UH Hilo
+Tokyo University | University of Tokyo
+Seoul National University
+Tsinghua
+Peking University
+ETH Zurich
+Sorbonne
+McGill
+University of Toronto
+Pepperdine
+Gonzaga
+University of Utah
+Creighton
+Vanderbilt
+Rice
+=1
+Whitman College
+University of Puget Sound
+Linfield
+Pacific University
+!Willamette
+
+## Name a famous ancient ruin or archaeological site.
+source: Wikipedia lists of archaeological sites
+=6
+Pyramids of Giza | Pyramids
+Machu Picchu
+=5
+Colosseum
+Stonehenge
+Parthenon | Acropolis
+Pompeii
+Chichen Itza
+=4
+Petra
+Angkor Wat
+Great Wall of China
+Roman Forum
+Terracotta Army
+Easter Island | Moai
+Teotihuacan
+Tikal
+Valley of the Kings
+Troy
+=3
+Knossos
+Ephesus
+Delphi
+Olympia
+Persepolis
+Babylon
+Carthage
+Mohenjo-daro
+Tulum
+Palenque
+Mesa Verde
+Chaco Canyon
+Cahokia
+Heiau | Puʻukoholā Heiau
+Puuhonua o Honaunau
+=2
+Göbekli Tepe | Gobekli Tepe
+Çatalhöyük
+Herculaneum
+Leptis Magna
+Baalbek
+Palmyra
+Hattusa
+Great Zimbabwe
+Nan Madol
+Skara Brae
+Newgrange
+Sacsayhuamán
+Bagan
+Hampi
+=1
+Ani
+Derinkuyu
+Caral
+!Sigiriya
+
+## Name a famous city park or garden.
+source: Claude estimate
+=6
+Central Park
+Kapiolani Park | Kapiʻolani
+=5
+Golden Gate Park
+Ala Moana Beach Park
+Hyde Park
+Foster Botanical Garden
+Magic Island
+=4
+Balboa Park
+Griffith Park
+Millennium Park
+Stanley Park
+Butchart Gardens
+Gardens by the Bay
+Kew Gardens
+Luxembourg Gardens | Jardin du Luxembourg
+Tuileries
+Ueno Park
+Lyon Arboretum
+Koko Crater Botanical Garden
+=3
+Prospect Park
+Forest Park
+Lincoln Park
+Fairmount Park
+Boston Common
+Grant Park
+High Line
+Bryant Park
+Washington Square Park
+Shinjuku Gyoen
+Yoyogi Park
+Keukenhof
+Versailles Gardens
+Park Güell
+Tiergarten
+Waimea Valley
+Hoomaluhia | Hoʻomaluhia
+=2
+Regent's Park
+St. James's Park
+Phoenix Park
+Retiro Park
+Villa Borghese
+Englischer Garten | English Garden
+Royal Botanic Garden
+Kenrokuen
+Ritsurin Garden
+Nong Nooch
+Wahiawa Botanical Garden
+Moanalua Gardens
+Thomas Square
+Queen Kapiolani Garden
+=1
+Allerton Garden
+Ryoan-ji
+Powell Gardens
+!Kukaniloko
+
+## Name a famous hotel.
+source: Claude estimate
+=6
+Royal Hawaiian | Pink Palace
+Hilton Hawaiian Village
+=5
+Bellagio
+Ritz-Carlton | Ritz
+Waldorf Astoria
+Burj Al Arab
+Moana Surfrider
+=4
+Marina Bay Sands
+Caesars Palace
+The Plaza | Plaza Hotel
+Halekulani
+Kahala Hotel | Kahala Resort
+Aulani
+Four Seasons
+Venetian
+Atlantis
+MGM Grand
+Hotel California
+The Savoy
+=3
+Beverly Hills Hotel
+Chateau Marmont
+Hotel del Coronado
+Grand Budapest Hotel
+Overlook Hotel
+Raffles Hotel
+The Peninsula
+Mandarin Oriental
+Ritz Paris
+Wynn
+Cosmopolitan
+Turtle Bay Resort
+Disney's Grand Floridian
+=2
+Fairmont Banff Springs
+Chateau Frontenac
+Stanley Hotel
+Biltmore
+Hotel Chelsea
+Brown Palace
+Mauna Kea Beach Hotel
+Grand Wailea
+Hotel Hana-Maui
+Imperial Hotel
+=1
+Ice Hotel
+Taj Mahal Palace
+Belmond Cipriani
+!Pikake Inn
+
+## Name a ride or attraction at a Disney park.
+source: Disney parks attraction lists
+=6
+Space Mountain
+Pirates of the Caribbean
+=5
+Haunted Mansion
+Splash Mountain
+It's a Small World
+Big Thunder Mountain
+Matterhorn | Matterhorn Bobsleds
+Tower of Terror
+=4
+Indiana Jones Adventure
+Star Wars: Rise of the Resistance | Rise of the Resistance
+Millennium Falcon: Smugglers Run | Smugglers Run
+Guardians of the Galaxy
+Mad Tea Party | Teacups
+Dumbo
+Peter Pan's Flight
+Jungle Cruise
+Soarin' | Soarin
+Expedition Everest
+Radiator Springs Racers
+Incredicoaster
+=3
+Star Tours
+Toy Story Midway Mania
+Tiana's Bayou Adventure
+Seven Dwarfs Mine Train
+Test Track
+Mission: Space
+Avatar Flight of Passage
+Slinky Dog Dash
+Kilimanjaro Safaris
+Grizzly River Run
+Autopia
+Enchanted Tiki Room
+Haunted Mansion Holiday
+Mr. Toad's Wild Ride
+=2
+Alice in Wonderland
+Snow White's Enchanted Wish
+Pinocchio's Daring Journey
+Roger Rabbit's Car Toon Spin
+Monsters Inc. Mike & Sulley to the Rescue
+Spaceship Earth
+Carousel of Progress
+Hall of Presidents
+Country Bear Jamboree
+Mickey & Minnie's Runaway Railway
+Remy's Ratatouille Adventure
+Journey to the Center of the Earth
+=1
+Tom Sawyer Island
+Mark Twain Riverboat
+Casey Jr. Circus Train
+!Storybook Land Canal Boats
+
+## Name a famous landmark in Australia.
+source: Claude estimate
+=6
+Sydney Opera House
+Great Barrier Reef
+=5
+Sydney Harbour Bridge | Harbour Bridge
+Uluru | Ayers Rock
+Bondi Beach
+Outback
+=4
+Twelve Apostles
+Great Ocean Road
+Daintree Rainforest
+Kakadu
+Whitsunday Islands | Whitsundays
+Blue Mountains
+Melbourne Cricket Ground | MCG
+Gold Coast
+Fraser Island | K'gari
+=3
+Kata Tjuta | The Olgas
+Federation Square
+Darling Harbour
+Port Arthur
+Wave Rock
+Pinnacles
+Rottnest Island
+Australia Zoo
+Taronga Zoo
+Royal Botanic Garden Sydney
+Luna Park
+Crown Casino
+=2
+Shark Bay
+Purnululu | Bungle Bungles
+Lake Hillier
+Ningaloo Reef
+Kangaroo Island
+Wilsons Promontory
+Cradle Mountain
+Phillip Island
+Sydney Tower
+Parliament House
+Eureka Tower
+Q1
+=1
+Karijini
+Hutt Lagoon
+Devils Marbles | Karlu Karlu
+!Lord Howe Island
+
+## Name a famous landmark in the United States.
+source: Claude estimate
+=6
+Statue of Liberty
+Grand Canyon
+=5
+Mount Rushmore
+Golden Gate Bridge
+White House
+Pearl Harbor | USS Arizona Memorial
+Hollywood Sign
+=4
+Empire State Building
+Times Square
+Space Needle
+Yellowstone
+Niagara Falls
+Las Vegas Strip
+Lincoln Memorial
+Washington Monument
+Gateway Arch
+Diamond Head
+Disneyland
+Walt Disney World
+Alcatraz
+Liberty Bell
+=3
+Hoover Dam
+Brooklyn Bridge
+Central Park
+Lombard Street
+Iolani Palace | ʻIolani Palace
+Graceland
+Alamo
+French Quarter
+Willis Tower
+Cloud Gate | The Bean
+Independence Hall
+Monument Valley
+Mount St. Helens
+Kennedy Space Center
+Hollywood Walk of Fame
+=2
+Mount Vernon
+Monticello
+Biltmore Estate
+Fenway Park
+Wrigley Field
+Gettysburg
+Plymouth Rock
+Devils Tower
+Crazy Horse Memorial
+Arches
+Old Faithful
+Route 66
+Bourbon Street
+Pike Place Market
+Hearst Castle
+=1
+Cadillac Ranch
+Carhenge
+Wall Drug
+!Mystery Spot

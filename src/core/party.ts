@@ -4,6 +4,7 @@
 // network or timers.
 
 import type { PlayerId, QuestionId } from './model';
+import { cleanGenreList, DEFAULT_PARTY_GENRES, isAdultGenre, type GenreId } from './genre';
 import { seededRandom, shuffled } from './random';
 
 /**
@@ -14,6 +15,10 @@ export type PartyMode = 'hearts' | 'points';
 
 export interface PartySettings {
   mode: PartyMode;
+  /** Genres prompts are drawn from (Rocket Party only). Never empty. */
+  genres: GenreId[];
+  /** The host opted in to 18+ prompts. Off by default; adult genres need it. */
+  adult: boolean;
   /** Points mode: how many rounds (everyone answers once per round). */
   rounds: number;
   maxPlayers: number;
@@ -27,6 +32,8 @@ export interface PartySettings {
 
 export const DEFAULT_SETTINGS: PartySettings = {
   mode: 'hearts',
+  genres: DEFAULT_PARTY_GENRES,
+  adult: false,
   rounds: 10,
   maxPlayers: 8,
   startingHearts: 3,
@@ -37,7 +44,7 @@ export const DEFAULT_SETTINGS: PartySettings = {
   minSeconds: 6,
 };
 
-export type NumericSetting = Exclude<keyof PartySettings, 'mode'>;
+export type NumericSetting = Exclude<keyof PartySettings, 'mode' | 'genres' | 'adult'>;
 
 export const SETTING_LIMITS: Record<NumericSetting, { min: number; max: number; step: number }> = {
   rounds: { min: 5, max: 20, step: 1 },
@@ -53,6 +60,16 @@ export const SETTING_LIMITS: Record<NumericSetting, { min: number; max: number; 
 export function clampSettings(s: Partial<PartySettings>, base = DEFAULT_SETTINGS): PartySettings {
   const out = { ...base };
   if (s.mode === 'hearts' || s.mode === 'points') out.mode = s.mode;
+  if (typeof s.adult === 'boolean') out.adult = s.adult;
+  if (Array.isArray(s.genres)) {
+    const genres = cleanGenreList(s.genres);
+    if (genres.length) out.genres = genres;
+  }
+  // Adult genres only with the opt-in; never leave the list empty.
+  if (!out.adult) {
+    const safe = out.genres.filter((g) => !isAdultGenre(g));
+    out.genres = safe.length ? safe : DEFAULT_PARTY_GENRES;
+  }
   for (const key of Object.keys(SETTING_LIMITS) as NumericSetting[]) {
     const v = s[key];
     if (typeof v !== 'number' || Number.isNaN(v)) continue;
@@ -142,8 +159,8 @@ export type PartyEvent =
 type EventBody = PartyEvent extends infer E ? (E extends PartyEvent ? Omit<E, 'seq'> : never) : never;
 
 export interface PromptSource {
-  /** Pick the next prompt, avoiding ones already used. */
-  next(used: readonly QuestionId[]): { id: QuestionId; answerCount: number };
+  /** Pick the next prompt from the room's genres, avoiding ones already used. */
+  next(used: readonly QuestionId[], genres?: readonly GenreId[]): { id: QuestionId; answerCount: number };
 }
 
 export class PartyError extends Error {}
@@ -321,7 +338,7 @@ function turnMsFor(settings: PartySettings, lap: number): number {
 }
 
 function newPrompt(state: PartyState, now: number, prompts: PromptSource, startTurn: number): PartyState {
-  const { id, answerCount } = prompts.next(state.usedPrompts);
+  const { id, answerCount } = prompts.next(state.usedPrompts, state.settings.genres);
   const number = state.promptNumber + 1;
   const s: PartyState = {
     ...state,

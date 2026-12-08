@@ -40,6 +40,18 @@ export interface Question {
    * popularity is used (see designatedPluto in core/scoring.ts).
    */
   plutoAnswerId?: AnswerId;
+  /**
+   * Template prompts share a family (e.g. 'wordplay-prefix' for "starts with
+   * POLY-", "MICRO-", ...). A family counts as one prompt when drawing, so it
+   * appears no more often than any single prompt (see core/draw.ts).
+   */
+  family?: string;
+  /**
+   * First Daily Zillion day ('YYYY-MM-DD', Hawaii time) this prompt may appear
+   * on. Set by the sheet import for new prompts so that adding prompts never
+   * changes a day that has already started. Unset = always eligible.
+   */
+  dailyFrom?: string;
 }
 
 export interface QuestionBank {

@@ -8,10 +8,13 @@ import { createBlendedRarityProvider } from './services/blendedRarity';
 import { createOnePlutoRarityProvider } from './services/onePlutoRarity';
 import { createPopularityRarityProvider } from './services/popularityRarity';
 import { localPlayer } from './services/player';
+import { clearSessionName, sessionName, setSessionName } from './services/identity';
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { mountApp } from './ui/app';
+import { dailyKey, dailyQuestions, msUntilNextDaily } from './core/daily';
+import { createSupabaseLeaderboard, saveDaily, savedDaily } from './services/leaderboard';
 import { mountParty } from './ui/party/partyApp';
-import { PartyController } from './services/partyController';
+import { PartyController, promptsAvailable } from './services/partyController';
 import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
 import { mountSettings } from './ui/settingsPanel';
@@ -51,6 +54,7 @@ const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider 
   return { questions, rarity };
 });
 const player = localPlayer();
+const board = createSupabaseLeaderboard({ url: SUPABASE_URL, key: SUPABASE_KEY });
 
 const root = document.querySelector<HTMLElement>('#app')!;
 // Add ?local to the address to test Rocket Party across tabs on one device.
@@ -68,7 +72,33 @@ function solo() {
         'solo',
       );
     },
-    { onParty: () => void party() },
+    {
+      onParty: () => void party(),
+      name: { get: () => sessionName(), set: (raw) => setSessionName(raw) },
+      daily: {
+        key: () => dailyKey(Date.now()),
+        msUntilNext: () => msUntilNextDaily(Date.now()),
+        newSession: async (key) => {
+          const { questions, rarity } = await content;
+          return events.watchSession(
+            createGameSession(player, dailyQuestions(questions, key), { questions, rarity, mode: 'daily' }, `daily-${key}`),
+            'daily',
+          );
+        },
+        saved: (key) => savedDaily(key),
+        finish: async (result) => {
+          saveDaily(result);
+          try {
+            return await board.submit(player.id, result);
+          } catch (err) {
+            tracker.track('backend_error', { op: 'daily', msg: cleanMessage(err) });
+            return null;
+          }
+        },
+        board,
+        playerId: player.id,
+      },
+    },
   );
 }
 
@@ -90,6 +120,9 @@ async function party() {
       events.watchParty((cb) => c.onChange(cb));
       return c;
     },
+    name: () => sessionName(),
+    promptsFor: (genres) => promptsAvailable(questions, genres),
+    onChangeName: () => clearSessionName(),
     onExit: () => {
       events.leftParty();
       solo();

@@ -1,0 +1,2073 @@
+#! World: 40 new prompts (Dec 8 overnight batch). Popularity is Claude's judgment for players in Hawaii.
+#! Closed lists come from the UN member list plus widely recognised states, official US/Mexico/Canada lists, and Wikipedia list articles named in each source line.
+
+## Name a country that starts with the letter B.
+source: UN member states (list)
+family: World country letter
+=6
+Brazil
+Belgium
+=5
+Bahamas | The Bahamas
+Bangladesh
+Bolivia
+=4
+Bulgaria
+Barbados
+Belize
+Bhutan
+Botswana
+=3
+Belarus
+Bahrain
+Bosnia and Herzegovina | Bosnia
+Brunei
+=2
+Burkina Faso
+Burundi
+=1
+!Benin
+
+## Name a country that starts with the letter C.
+source: UN member states (list)
+family: World country letter
+=6
+Canada
+China
+=5
+Chile
+Colombia
+Cuba
+Costa Rica
+=4
+Croatia
+Cambodia
+Cameroon
+Czechia | Czech Republic
+Cyprus
+=3
+Chad
+Congo | Republic of the Congo, Congo-Brazzaville
+Central African Republic | CAR
+Côte d'Ivoire | Cote d'Ivoire, Ivory Coast
+=2
+Cabo Verde | Cape Verde
+=1
+!Comoros
+
+## Name a country that starts with the letter M.
+source: UN member states (list)
+family: World country letter
+=6
+Mexico
+=5
+Madagascar
+Morocco
+Malaysia
+Monaco
+Mongolia
+=4
+Maldives
+Malta
+Myanmar | Burma
+Mozambique
+Marshall Islands
+=2
+Mali
+Montenegro
+=1
+Mauritius
+Moldova
+Micronesia | Federated States of Micronesia
+Malawi
+!Mauritania
+
+## Name a country that starts with the letter S.
+source: UN member states (list)
+family: World country letter
+=6
+Spain
+South Korea | Korea
+=5
+Sweden
+Switzerland
+Singapore
+South Africa
+Saudi Arabia
+Samoa
+=4
+Sri Lanka
+Scotland
+Serbia
+Syria
+Somalia
+Sudan
+Senegal
+=3
+Slovakia
+Slovenia
+Solomon Islands
+San Marino
+Seychelles
+South Sudan
+Sierra Leone
+=2
+Suriname
+Saint Lucia | St. Lucia, St Lucia
+Saint Kitts and Nevis | St. Kitts and Nevis, St Kitts
+=1
+Saint Vincent and the Grenadines | St. Vincent, Saint Vincent
+!São Tomé and Príncipe | Sao Tome and Principe, Sao Tome
+
+## Name a capital city in Europe.
+source: Wikipedia "List of national capitals"
+=6
+Paris
+London
+=5
+Rome
+Berlin
+Madrid
+=4
+Amsterdam
+Athens
+Dublin
+Vienna
+Lisbon
+Moscow
+Prague
+Brussels
+=3
+Copenhagen
+Stockholm
+Oslo
+Helsinki
+Warsaw
+Budapest
+Bern
+Edinburgh
+Kyiv | Kiev
+Reykjavik | Reykjavík
+=2
+Bucharest
+Belgrade
+Sofia
+Zagreb
+Tallinn
+Riga
+Vilnius
+Bratislava
+Ljubljana
+Monaco
+Luxembourg | Luxembourg City
+Valletta
+Vatican City
+Minsk
+Cardiff
+=1
+Andorra la Vella
+Chișinău | Chisinau
+Podgorica
+Sarajevo
+Skopje
+Tirana
+San Marino
+Belfast
+!Vaduz
+
+## Name a capital city in Asia.
+source: Wikipedia "List of national capitals"
+=6
+Tokyo
+Beijing
+=5
+Seoul
+Bangkok
+Manila
+New Delhi | Delhi
+=4
+Singapore
+Hanoi
+Taipei
+Jakarta
+Kuala Lumpur
+Kabul
+Baghdad
+Tehran
+=3
+Islamabad
+Dhaka
+Kathmandu
+Pyongyang
+Riyadh
+Doha
+Abu Dhabi
+Jerusalem
+Phnom Penh
+Ulaanbaatar | Ulan Bator
+Colombo
+Damascus
+Beirut
+Kuwait City
+=2
+Vientiane
+Naypyidaw | Naypyitaw
+Muscat
+Amman
+Manama
+Sana'a | Sanaa
+Malé | Male
+Thimphu
+Ankara
+Tashkent
+Astana
+Bishkek
+Dushanbe
+Baku
+Yerevan
+Tbilisi
+=1
+Ashgabat
+Bandar Seri Begawan
+Sri Jayawardenepura Kotte | Kotte
+Nicosia
+!Dili
+
+## Name a capital city in Africa.
+source: Wikipedia "List of national capitals"
+=6
+Cairo
+Nairobi
+=5
+Cape Town
+Pretoria
+Lagos
+=4
+Addis Ababa
+Abuja
+Accra
+Marrakesh
+Rabat
+Dakar
+Kinshasa
+Johannesburg
+Tunis
+Algiers
+Tripoli
+Khartoum
+=3
+Kampala
+Kigali
+Mogadishu
+Luanda
+Harare
+Lusaka
+Dodoma
+Dar es Salaam
+Antananarivo
+Maputo
+Windhoek
+Gaborone
+Casablanca
+=2
+Bamako
+Niamey
+Ouagadougou
+Abidjan
+Yamoussoukro
+Freetown
+Monrovia
+Conakry
+Bissau
+Banjul
+Nouakchott
+Lomé | Lome
+Porto-Novo
+Yaoundé | Yaounde
+Libreville
+Malabo
+Brazzaville
+Bangui
+N'Djamena | Ndjamena
+Asmara
+Djibouti
+Juba
+Lilongwe
+Maseru
+Mbabane
+Port Louis
+Victoria
+Moroni
+Praia
+São Tomé | Sao Tome
+=1
+Gitega
+Bujumbura
+Lobamba
+!Laayoune
+
+## Name a capital city in North or South America.
+source: Wikipedia "List of national capitals"
+=6
+Washington, D.C. | Washington DC, Washington, DC
+Mexico City
+=5
+Ottawa
+Buenos Aires
+Havana
+Lima
+Brasília | Brasilia
+=4
+Bogotá | Bogota
+Santiago
+Caracas
+Quito
+Kingston
+San José | San Jose
+Panama City
+Montevideo
+=3
+La Paz
+Asunción | Asuncion
+Nassau
+San Juan
+Santo Domingo
+Guatemala City
+Tegucigalpa
+Managua
+San Salvador
+Port-au-Prince
+Sucre
+=2
+Georgetown
+Paramaribo
+Bridgetown
+Port of Spain
+Belmopan
+Castries
+Roseau
+Saint George's | St. George's
+Saint John's | St. John's
+Basseterre
+=1
+Kingstown
+!Cayenne
+
+## Name a country in North or South America.
+source: UN member states (list), Americas
+=6
+United States | USA, US, America, United States of America
+Canada
+Mexico
+=5
+Brazil
+Argentina
+Peru
+Colombia
+Chile
+Cuba
+Jamaica
+=4
+Venezuela
+Ecuador
+Bolivia
+Uruguay
+Paraguay
+Panama
+Costa Rica
+Puerto Rico
+Bahamas | The Bahamas
+Dominican Republic
+Haiti
+=3
+Guatemala
+Honduras
+Nicaragua
+El Salvador
+Belize
+Barbados
+Trinidad and Tobago | Trinidad
+Guyana
+=2
+Suriname
+Grenada
+Saint Lucia | St. Lucia
+Dominica
+Antigua and Barbuda | Antigua
+=1
+Saint Kitts and Nevis | St. Kitts
+Saint Vincent and the Grenadines | St. Vincent
+!Greenland
+
+## Name a US state capital.
+source: official list of US state capitals
+=6
+Honolulu
+Sacramento
+=5
+Austin
+Boston
+Denver
+Atlanta
+Phoenix
+Nashville
+=4
+Salt Lake City
+Juneau
+Albany
+Tallahassee
+Springfield
+Columbus
+Indianapolis
+Richmond
+Raleigh
+Olympia
+Boise
+Las Vegas
+Carson City
+Santa Fe
+Oklahoma City
+Little Rock
+=3
+Providence
+Hartford
+Trenton
+Annapolis
+Dover
+Harrisburg
+Baton Rouge
+Jackson
+Montgomery
+Columbia
+Lansing
+Madison
+Saint Paul | St. Paul
+Des Moines
+Lincoln
+Topeka
+Jefferson City
+Cheyenne
+Helena
+Bismarck
+Salem
+Frankfort
+Charleston
+Concord
+Augusta
+=2
+Montpelier
+!Pierre
+
+## Name a country in the Middle East.
+source: Wikipedia "Middle East" (common definition)
+=6
+Israel
+Saudi Arabia
+=5
+Iran
+Iraq
+Egypt
+Turkey | Türkiye
+United Arab Emirates | UAE
+=4
+Qatar
+Syria
+Jordan
+Lebanon
+Kuwait
+Palestine
+=3
+Oman
+Yemen
+Bahrain
+Afghanistan
+Pakistan
+=2
+Cyprus
+!Libya
+
+## Name one of the 50 biggest cities in the United States.
+source: US Census Bureau city population estimates (top 50)
+=6
+New York City | New York, NYC
+Los Angeles | LA
+=5
+Chicago
+Houston
+San Francisco
+Las Vegas
+Seattle
+=4
+Phoenix
+Philadelphia
+San Diego
+Dallas
+Miami
+Boston
+Denver
+Austin
+Atlanta
+Portland
+=3
+San Antonio
+San Jose
+Jacksonville
+Fort Worth
+Columbus
+Charlotte
+Indianapolis
+Washington, D.C. | Washington DC
+Nashville
+Detroit
+Memphis
+Baltimore
+Milwaukee
+Oklahoma City
+Louisville
+Albuquerque
+Tucson
+Sacramento
+Kansas City
+Minneapolis
+Tampa
+New Orleans
+Honolulu
+=2
+El Paso
+Fresno
+Mesa
+Long Beach
+Oakland
+Raleigh
+Omaha
+Colorado Springs
+Virginia Beach
+Tulsa
+Arlington
+Wichita
+Bakersfield
+=1
+Aurora
+!Henderson
+
+## Name a state in Mexico.
+source: official list of Mexican states
+=6
+Baja California
+Jalisco
+=5
+Chihuahua
+Oaxaca
+Yucatán | Yucatan
+Quintana Roo
+Sonora
+=4
+Mexico City | CDMX, Ciudad de México
+Baja California Sur
+Nuevo León | Nuevo Leon
+Veracruz
+Guerrero
+Chiapas
+=3
+Tabasco
+Sinaloa
+Durango
+Coahuila
+Tamaulipas
+Puebla
+Michoacán | Michoacan
+Guanajuato
+Zacatecas
+State of Mexico | Estado de México, Mexico State
+=2
+Querétaro | Queretaro
+San Luis Potosí | San Luis Potosi
+Hidalgo
+Morelos
+Aguascalientes
+Nayarit
+Colima
+Campeche
+=1
+!Tlaxcala
+
+## Name a river.
+source: Wikipedia "List of rivers by length" plus well-known rivers
+=6
+Nile
+Amazon
+Mississippi
+=5
+Thames
+Colorado
+Hudson
+Seine
+Danube
+Rhine
+Ganges
+Yangtze
+=4
+Missouri
+Rio Grande
+Ohio
+Columbia
+Potomac
+Jordan
+Euphrates
+Tigris
+Volga
+Mekong
+Yellow River | Huang He
+Tiber
+Congo
+Niger
+Zambezi
+Snake
+=3
+Indus
+Delaware
+Arkansas
+Tennessee
+St. Lawrence | Saint Lawrence
+Yukon
+Mackenzie
+Orinoco
+Paraná | Parana
+Murray
+Loire
+Rhône | Rhone
+Elbe
+Po
+Ebro
+Douro
+Shannon
+Brahmaputra
+Wailuku
+Han
+=2
+Ob
+Yenisei
+Lena
+Amur
+Irrawaddy
+Limpopo
+Orange
+Darling
+Fraser
+Sacramento
+Susquehanna
+Charles
+Chao Phraya
+Dnieper
+Oder
+Vistula
+=1
+Kolyma
+Salween
+Madeira
+Purus
+!Okavango
+
+## Name a desert.
+source: Wikipedia "List of deserts by area"
+=6
+Sahara
+Mojave
+=5
+Gobi
+Death Valley
+Arabian
+Antarctic | Antarctica
+=4
+Kalahari
+Sonoran
+Atacama
+Great Basin
+Chihuahuan
+Namib
+Arctic
+=3
+Great Victoria
+Simpson
+Thar
+Great Sandy
+Painted Desert
+Taklamakan
+Syrian
+Negev
+Patagonian
+Ka'u Desert | Kau Desert, Kaʻū Desert
+=2
+Karakum
+Kyzylkum
+Dasht-e Kavir
+Dasht-e Lut | Lut
+Rub' al Khali | Empty Quarter
+Gibson
+Tanami
+Danakil
+Colorado Desert
+Black Rock Desert
+=1
+Owyhee
+!Ustyurt
+
+## Name a lake.
+source: Wikipedia "List of lakes by area" plus well-known lakes
+=6
+Lake Tahoe | Tahoe
+Lake Michigan | Michigan
+=5
+Lake Superior | Superior
+Lake Erie | Erie
+Lake Huron | Huron
+Lake Ontario | Ontario
+Great Salt Lake
+Loch Ness
+=4
+Lake Victoria | Victoria
+Caspian Sea | Caspian
+Lake Titicaca | Titicaca
+Crater Lake
+Lake Baikal | Baikal
+Lake Placid
+Lake Geneva | Geneva
+Lake Como | Como
+Dead Sea
+Lake Mead | Mead
+=3
+Lake Tanganyika | Tanganyika
+Lake Malawi | Malawi
+Lake Powell | Powell
+Lake Okeechobee | Okeechobee
+Lake Champlain | Champlain
+Lake Louise
+Lake Winnipeg | Winnipeg
+Great Bear Lake
+Great Slave Lake
+Lake Chad
+Lake Wilson | Wilson Lake
+Salton Sea
+Lake Waiau | Waiau
+=2
+Lake Ladoga | Ladoga
+Lake Balaton | Balaton
+Lake Garda | Garda
+Lake Lucerne | Lucerne
+Lake Bled | Bled
+Lake Taupō | Lake Taupo, Taupo
+Aral Sea
+Lake Maracaibo | Maracaibo
+Lake Nicaragua
+Lake Toba
+Lake Kivu
+=1
+Lake Turkana | Turkana
+Lake Vostok | Vostok
+Lake Tonle Sap | Tonle Sap
+!Lake Inle | Inle Lake
+
+## Name a language spoken in India.
+source: Eighth Schedule of the Constitution of India (22 languages) plus English
+=6
+Hindi
+English
+=5
+Bengali | Bangla
+Tamil
+Punjabi
+Urdu
+=4
+Telugu
+Marathi
+Gujarati
+Malayalam
+Kannada
+Sanskrit
+=3
+Odia | Oriya
+Assamese
+Kashmiri
+Nepali
+Konkani
+Sindhi
+=2
+Manipuri | Meitei
+Maithili
+Santali
+Dogri
+=1
+!Bodo
+
+## Name a city in Japan.
+source: Wikipedia "List of cities in Japan" (major cities)
+=6
+Tokyo
+Osaka
+Kyoto
+=5
+Hiroshima
+Nagasaki
+Sapporo
+Yokohama
+Nagoya
+=4
+Kobe
+Fukuoka
+Nara
+Okinawa | Naha
+Sendai
+Hakone
+=3
+Kawasaki
+Saitama
+Chiba
+Kamakura
+Nikko
+Kanazawa
+Shizuoka
+Hamamatsu
+Niigata
+Kumamoto
+Kagoshima
+Okayama
+Kitakyushu
+Shibuya
+Shinjuku
+=2
+Matsuyama
+Hakodate
+Takayama
+Himeji
+Sakai
+Utsunomiya
+Gifu
+Wakayama
+Kochi
+Toyama
+Nagano
+Aomori
+Akita
+Morioka
+Fukushima
+Miyazaki
+Oita
+Kurashiki
+=1
+Takamatsu
+Tottori
+Matsue
+Tokushima
+Yamaguchi
+!Beppu
+
+## Name a city in China.
+source: Wikipedia "List of cities in China by population"
+=6
+Beijing
+Shanghai
+=5
+Hong Kong
+Wuhan
+Shenzhen
+Guangzhou | Canton
+=4
+Macau | Macao
+Chengdu
+Chongqing
+Xi'an | Xian
+Nanjing
+Hangzhou
+Tianjin
+=3
+Harbin
+Shenyang
+Qingdao
+Suzhou
+Dalian
+Xiamen
+Kunming
+Lhasa
+Guilin
+Sanya
+Changsha
+Zhengzhou
+=2
+Hefei
+Jinan
+Fuzhou
+Ningbo
+Dongguan
+Foshan
+Changchun
+Shijiazhuang
+Taiyuan
+Nanning
+Urumqi
+Lanzhou
+Guiyang
+Nanchang
+Wuxi
+=1
+Hohhot
+Xining
+Yinchuan
+Haikou
+Zhuhai
+Luoyang
+Kaifeng
+!Datong
+
+## Name a city in Italy.
+source: Wikipedia "List of cities in Italy"
+=6
+Rome
+Venice
+=5
+Florence
+Milan
+Naples
+Pisa
+=4
+Turin
+Bologna
+Verona
+Genoa
+Palermo
+Sicily
+Siena
+Amalfi
+=3
+Positano
+Sorrento
+Pompeii
+Bari
+Catania
+Trieste
+Parma
+Modena
+Lucca
+Assisi
+Capri
+Cinque Terre
+Como
+=2
+Padua | Padova
+Bergamo
+Brescia
+Perugia
+Ravenna
+Rimini
+Messina
+Cagliari
+Taranto
+Reggio Calabria
+Livorno
+Salerno
+Trento
+Bolzano
+Ferrara
+Matera
+=1
+Lecce
+Mantua | Mantova
+Urbino
+Syracuse | Siracusa
+Orvieto
+!San Gimignano
+
+## Name a city in California.
+source: Wikipedia "List of municipalities in California"
+=6
+Los Angeles | LA
+San Francisco | SF
+=5
+San Diego
+Sacramento
+San Jose
+Oakland
+=4
+Fresno
+Long Beach
+Anaheim
+Santa Monica
+Malibu
+Hollywood
+Beverly Hills
+Irvine
+Berkeley
+Palo Alto
+=3
+Santa Barbara
+Pasadena
+Bakersfield
+Riverside
+Santa Cruz
+Burbank
+Napa
+Palm Springs
+Huntington Beach
+Newport Beach
+Santa Clara
+Cupertino
+Mountain View
+Stockton
+Modesto
+San Bernardino
+Monterey
+Carmel | Carmel-by-the-Sea
+Torrance
+=2
+Chula Vista
+Oceanside
+Santa Ana
+Glendale
+Ontario
+Fremont
+Hayward
+Sunnyvale
+Redding
+Eureka
+Chico
+Davis
+Salinas
+Ventura
+Oxnard
+Thousand Oaks
+Temecula
+Carlsbad
+Laguna Beach
+Lake Tahoe | South Lake Tahoe
+Compton
+Inglewood
+West Hollywood
+=1
+Escondido
+Visalia
+San Luis Obispo
+Petaluma
+Sausalito
+Yreka
+!Needles
+
+## Name a city in Canada.
+source: Wikipedia "List of the largest municipalities in Canada by population"
+=6
+Toronto
+Vancouver
+Montreal | Montréal
+=5
+Ottawa
+Calgary
+Quebec City | Québec City
+=4
+Edmonton
+Winnipeg
+Halifax
+Victoria
+Banff
+Niagara Falls
+=3
+Mississauga
+Hamilton
+Regina
+Saskatoon
+Whistler
+London
+Kingston
+Waterloo
+St. John's
+Yellowknife
+Whitehorse
+=2
+Kitchener
+Windsor
+Surrey
+Burnaby
+Brampton
+Markham
+Laval
+Gatineau
+Charlottetown
+Fredericton
+Moncton
+Kelowna
+Thunder Bay
+Sudbury
+Iqaluit
+Saint John
+=1
+Kamloops
+Nanaimo
+Red Deer
+Lethbridge
+Moose Jaw
+!Churchill
+
+## Name a city in Texas.
+source: Wikipedia "List of municipalities in Texas"
+=6
+Houston
+Dallas
+Austin
+=5
+San Antonio
+El Paso
+Fort Worth
+=4
+Corpus Christi
+Arlington
+Plano
+Lubbock
+Galveston
+Waco
+Amarillo
+=3
+Frisco
+Irving
+Laredo
+Garland
+McAllen
+Brownsville
+Killeen
+College Station
+Round Rock
+Odessa
+Midland
+Abilene
+Beaumont
+Denton
+Sugar Land
+=2
+Pasadena
+Mesquite
+McKinney
+Grand Prairie
+Tyler
+Wichita Falls
+San Marcos
+Temple
+Allen
+Pearland
+Katy
+The Woodlands
+Conroe
+League City
+Kerrville
+=1
+Marfa
+Nacogdoches
+Texarkana
+!Terlingua
+
+## Name a city in Florida.
+source: Wikipedia "List of municipalities in Florida"
+=6
+Miami
+Orlando
+=5
+Tampa
+Jacksonville
+Key West
+Tallahassee
+=4
+Fort Lauderdale
+St. Petersburg | Saint Petersburg
+Miami Beach
+Daytona Beach
+Gainesville
+Naples
+Boca Raton
+West Palm Beach
+Palm Beach
+=3
+Sarasota
+Clearwater
+Pensacola
+Fort Myers
+Destin
+Panama City | Panama City Beach
+St. Augustine | Saint Augustine
+Hialeah
+Kissimmee
+Cape Canaveral
+Cocoa Beach
+Ocala
+Lakeland
+Hollywood
+=2
+Coral Gables
+Port St. Lucie
+Cape Coral
+Pompano Beach
+Delray Beach
+Melbourne
+Palm Bay
+Sanibel
+Winter Park
+Celebration
+Homestead
+Key Largo
+Jupiter
+Vero Beach
+=1
+Apalachicola
+Dunedin
+Sebring
+!Cedar Key
+
+## Name a US president.
+source: official list of presidents of the United States
+=6
+George Washington | Washington
+Abraham Lincoln | Lincoln
+=5
+Barack Obama | Obama
+Donald Trump | Trump
+Joe Biden | Biden
+John F. Kennedy | JFK, Kennedy, John Kennedy
+Thomas Jefferson | Jefferson
+=4
+Franklin D. Roosevelt | FDR, Franklin Roosevelt
+Theodore Roosevelt | Teddy Roosevelt, Roosevelt
+Ronald Reagan | Reagan
+George W. Bush | George Bush, Bush, W
+Bill Clinton | Clinton
+Richard Nixon | Nixon
+John Adams
+=3
+George H. W. Bush | George HW Bush
+Jimmy Carter | Carter
+Andrew Jackson | Jackson
+Dwight D. Eisenhower | Eisenhower, Ike
+Harry S. Truman | Truman
+Ulysses S. Grant | Grant
+James Madison | Madison
+Woodrow Wilson | Wilson
+Gerald Ford | Ford
+Lyndon B. Johnson | LBJ, Lyndon Johnson
+James Monroe | Monroe
+=2
+John Quincy Adams
+Herbert Hoover | Hoover
+William McKinley | McKinley
+William Howard Taft | Taft
+Calvin Coolidge | Coolidge
+Grover Cleveland | Cleveland
+Andrew Johnson
+James K. Polk | Polk
+William Henry Harrison
+Warren G. Harding | Harding
+Benjamin Harrison
+=1
+Martin Van Buren | Van Buren
+John Tyler | Tyler
+Zachary Taylor | Taylor
+Millard Fillmore | Fillmore
+Franklin Pierce | Pierce
+James Buchanan | Buchanan
+Rutherford B. Hayes | Hayes
+James A. Garfield | Garfield
+!Chester A. Arthur | Chester Arthur
+
+## Name a famous explorer.
+source: Wikipedia "List of explorers"
+=6
+Christopher Columbus | Columbus
+=5
+Lewis and Clark | Meriwether Lewis, William Clark, Lewis, Clark
+Marco Polo
+Ferdinand Magellan | Magellan
+James Cook | Captain Cook, Cook
+Neil Armstrong | Armstrong
+=4
+Vasco da Gama | Da Gama
+Amerigo Vespucci | Vespucci
+Leif Erikson | Leif Ericson
+Hernán Cortés | Hernan Cortes, Cortez, Cortes
+Francisco Pizarro | Pizarro
+Ponce de León | Ponce de Leon
+Sacagawea
+Roald Amundsen | Amundsen
+Ernest Shackleton | Shackleton
+Edmund Hillary | Hillary
+=3
+Hernando de Soto | De Soto
+Francis Drake | Sir Francis Drake
+Henry Hudson | Hudson
+Jacques Cartier | Cartier
+Samuel de Champlain | Champlain
+John Cabot | Cabot
+Zheng He
+Ibn Battuta
+Robert Falcon Scott | Robert Scott
+Tenzing Norgay
+Hawaiiloa
+Mau Piailug
+David Livingstone | Livingstone
+Daniel Boone
+Bartolomeu Dias | Bartholomew Dias
+=2
+Robert Peary | Peary
+Matthew Henson
+Abel Tasman | Tasman
+Francisco Vásquez de Coronado | Coronado
+Walter Raleigh | Sir Walter Raleigh
+Erik the Red
+Vitus Bering | Bering
+John Smith
+Jacques Cousteau | Cousteau
+Henry the Navigator
+Kupe
+Nainoa Thompson
+=1
+Hernando Alarcón
+Juan Rodríguez Cabrillo | Cabrillo
+Pedro Álvares Cabral | Cabral
+!Álvar Núñez Cabeza de Vaca | Cabeza de Vaca
+
+## Name an ancient civilization.
+source: Wikipedia "Civilization" and "List of ancient civilizations"
+=6
+Ancient Egypt | Egyptians, Egypt
+Ancient Rome | Romans, Rome, Roman Empire
+Ancient Greece | Greeks, Greece
+=5
+Maya | Mayans, Mayan
+Aztec | Aztecs
+Inca | Incas
+Mesopotamia | Mesopotamians
+=4
+Ancient China | China
+Sumer | Sumerians
+Persia | Persians, Persian Empire
+Babylon | Babylonians
+Vikings | Norse
+Indus Valley | Harappan, Indus Valley Civilization
+Phoenicia | Phoenicians
+Carthage | Carthaginians
+=3
+Olmec | Olmecs
+Assyria | Assyrians
+Hittites | Hittite
+Minoans | Minoan
+Mycenaeans | Mycenaean
+Celts | Celtic
+Etruscans | Etruscan
+Byzantine Empire | Byzantium, Byzantines
+Polynesians | Polynesia, Ancient Hawaii
+Kush | Kushites, Nubia
+Aksum | Axum, Aksumite
+=2
+Akkad | Akkadians
+Toltec | Toltecs
+Zapotec | Zapotecs
+Teotihuacan
+Moche
+Nazca | Nazca culture
+Khmer Empire | Khmer, Angkor
+Mali Empire
+Great Zimbabwe
+Ancient Israel | Israelites
+Hebrews
+Scythians
+Parthians | Parthia
+=1
+Elam | Elamites
+Urartu
+Chavín | Chavin
+Norte Chico | Caral
+!Nabataeans | Nabataea
+
+## Name an empire from history.
+source: Wikipedia "List of empires"
+=6
+Roman Empire | Rome, Romans
+=5
+Ottoman Empire | Ottomans
+British Empire
+Mongol Empire | Mongols
+Persian Empire | Persia
+Aztec Empire | Aztecs
+=4
+Byzantine Empire | Byzantium
+Inca Empire | Incas
+Holy Roman Empire
+Spanish Empire
+Egyptian Empire | Ancient Egypt
+Russian Empire
+Japanese Empire | Empire of Japan
+Galactic Empire
+Han dynasty | Han Empire
+Qing dynasty | Qing Empire
+=3
+Achaemenid Empire | Achaemenid
+Macedonian Empire | Alexander's Empire
+Mughal Empire | Mughals
+French Empire | Napoleonic Empire
+German Empire
+Austro-Hungarian Empire | Austria-Hungary
+Portuguese Empire
+Mali Empire
+Maurya Empire | Mauryan Empire
+Carolingian Empire
+Babylonian Empire
+Assyrian Empire
+Kingdom of Hawaii | Hawaiian Kingdom
+=2
+Ming dynasty
+Tang dynasty
+Song dynasty
+Gupta Empire
+Khmer Empire
+Songhai Empire
+Ghana Empire
+Sasanian Empire | Sassanid Empire
+Seleucid Empire
+Abbasid Caliphate
+Umayyad Caliphate
+Dutch Empire
+Timurid Empire
+Ethiopian Empire
+Benin Empire
+=1
+Parthian Empire
+Khwarazmian Empire
+Aksumite Empire
+Vijayanagara Empire
+!Srivijaya
+
+## Name a holiday celebrated somewhere in the world.
+source: Wikipedia "List of holidays by country" (widely celebrated holidays)
+=6
+Christmas
+Halloween
+=5
+Thanksgiving
+Easter
+New Year's Day | New Year, New Year's
+Valentine's Day | Valentines Day
+Hanukkah | Chanukah
+=4
+Fourth of July | Independence Day, July 4th
+Lunar New Year | Chinese New Year
+Diwali
+Ramadan
+Eid | Eid al-Fitr, Eid al-Adha
+St. Patrick's Day | Saint Patrick's Day
+Kwanzaa
+Memorial Day
+Labor Day
+Mother's Day
+Father's Day
+Day of the Dead | Día de los Muertos, Dia de los Muertos
+=3
+Cinco de Mayo
+Mardi Gras
+Passover
+Kamehameha Day
+Lei Day
+Martin Luther King Jr. Day | MLK Day
+Presidents' Day | Presidents Day
+Veterans Day
+Groundhog Day
+April Fools' Day | April Fools Day
+Earth Day
+Boxing Day
+Holi
+Juneteenth
+Yom Kippur
+Rosh Hashanah
+Oktoberfest
+=2
+Prince Kuhio Day | Kuhio Day
+Bastille Day
+Canada Day
+Guy Fawkes Night | Bonfire Night
+Carnival
+Songkran
+Obon
+Hinamatsuri
+Children's Day
+Mid-Autumn Festival | Moon Festival
+Good Friday
+Ash Wednesday
+Columbus Day
+Indigenous Peoples' Day
+Australia Day
+Anzac Day
+Nowruz
+Vesak
+Lantern Festival
+=1
+Statehood Day
+Purim
+Sukkot
+Epiphany
+Hogmanay
+Walpurgis Night
+Tết | Tet
+Dragon Boat Festival
+!Makahiki
+
+## Name a Greek god or goddess.
+source: Wikipedia "List of Greek mythological figures"
+=6
+Zeus
+Poseidon
+=5
+Hades
+Athena
+Aphrodite
+Apollo
+Hermes
+=4
+Ares
+Artemis
+Hera
+Dionysus
+Hephaestus
+Demeter
+Kronos | Cronus
+Eros
+Nike
+Persephone
+=3
+Hestia
+Gaia
+Uranus
+Helios
+Selene
+Eos
+Pan
+Hypnos
+Thanatos
+Nyx
+Rhea
+Atlas
+Prometheus
+Hercules | Heracles
+=2
+Hecate
+Nemesis
+Tyche
+Iris
+Morpheus
+Hebe
+Asclepius
+Chaos
+Erebus
+Oceanus
+Tethys
+Hyperion
+Themis
+Mnemosyne
+Triton
+Aeolus
+Boreas
+Zephyrus
+=1
+Eris
+Phobos
+Deimos
+Harmonia
+Metis
+Leto
+Pontus
+!Ananke
+
+## Name a Norse god or goddess.
+source: Wikipedia "List of Germanic deities" (Norse)
+=6
+Thor
+Odin
+=5
+Loki
+Freya | Freyja
+Frigg | Frigga
+=4
+Baldur | Balder, Baldr
+Tyr | Týr
+Heimdall | Heimdallr
+Hel | Hela
+Freyr | Frey
+=3
+Njord | Njörðr
+Idun | Iðunn, Idunn
+Bragi
+Vidar | Víðarr
+Vali
+Skadi | Skaði
+Sif
+Ullr | Ull
+=2
+Forseti
+Hodr | Höðr, Hod
+Hoenir | Hœnir
+Mimir | Mímir
+Kvasir
+Aegir | Ægir
+Ran | Rán
+Sol | Sól
+Mani | Máni
+Nott | Nótt
+Dagr
+Jord | Jörð
+=1
+Eir
+Saga
+Gefjon
+Sigyn
+Magni
+Modi | Móði
+!Snotra
+
+## Name an ancient Egyptian god or goddess.
+source: Wikipedia "List of Egyptian deities"
+=6
+Ra | Re
+Anubis
+=5
+Osiris
+Isis
+Horus
+Set | Seth
+=4
+Thoth
+Bastet | Bast
+Sekhmet
+Amun | Amon, Amun-Ra
+Hathor
+Ptah
+Sobek
+=3
+Nut
+Geb
+Shu
+Tefnut
+Nephthys
+Maat | Ma'at
+Bes
+Khnum
+Aten
+Apep | Apophis
+Atum
+Khonsu
+=2
+Taweret
+Neith
+Montu
+Min
+Hapi
+Serket | Selket
+Wadjet
+Nekhbet
+Khepri
+Mut
+Heka
+=1
+Anuket
+Satet
+Seshat
+Meretseger
+!Wepwawet
+
+## Name a famous king or queen.
+source: Wikipedia lists of monarchs (widely known rulers)
+=6
+Queen Elizabeth II | Elizabeth II, Queen Elizabeth
+King Charles III | Charles III, King Charles
+King Kamehameha | Kamehameha, Kamehameha I, Kamehameha the Great
+=5
+Henry VIII | King Henry VIII
+Queen Victoria | Victoria
+Cleopatra
+King Tut | Tutankhamun
+Queen Liliuokalani | Liliʻuokalani, Liliuokalani
+Marie Antoinette
+=4
+Louis XIV | Sun King
+Elizabeth I | Queen Elizabeth I
+King Arthur
+Alexander the Great
+King George III | George III
+Richard the Lionheart | Richard I
+Charlemagne
+King Kalakaua | Kalākaua, Kalakaua
+Queen Kaahumanu | Kaʻahumanu, Kaahumanu
+Ramesses II | Ramses II, Ramses
+=3
+King Solomon | Solomon
+King David
+Mary, Queen of Scots | Mary Queen of Scots
+Catherine the Great
+Peter the Great
+William the Conqueror
+Louis XVI
+Nebuchadnezzar
+Hammurabi
+Queen Isabella | Isabella I
+Ferdinand
+Nefertiti
+Hatshepsut
+Edward VIII
+George VI
+King John
+=2
+Philip II
+Frederick the Great
+Kamehameha III
+Queen Emma
+Queen Kapiolani | Kapiʻolani, Kapiolani
+Alfred the Great
+Canute | Cnut
+Montezuma | Moctezuma
+Akbar
+Shah Jahan
+Emperor Meiji | Meiji
+Louis-Philippe
+Victor Emmanuel
+=1
+Lunalilo
+Kamehameha V
+Bhumibol Adulyadej | King Bhumibol
+Haile Selassie
+Mansa Musa
+!Kaumualii | Kaumualiʻi
+
+## Name a war.
+source: Wikipedia "List of wars"
+=6
+World War II | WW2, WWII, Second World War
+World War I | WW1, WWI, First World War, Great War
+=5
+Civil War | American Civil War
+Vietnam War
+Revolutionary War | American Revolution, American Revolutionary War, War of Independence
+Korean War
+Cold War
+=4
+War of 1812
+Gulf War
+Iraq War
+War in Afghanistan | Afghanistan War
+Hundred Years' War | Hundred Years War
+Napoleonic Wars
+Trojan War
+Crusades
+Mexican-American War
+Spanish-American War
+=3
+French Revolution
+Russian Revolution
+Seven Years' War | Seven Years War
+Thirty Years' War | Thirty Years War
+Peloponnesian War
+Punic Wars
+Wars of the Roses
+Falklands War
+Six-Day War
+Russo-Ukrainian War | Ukraine War
+Opium Wars | Opium War
+Boer War
+Battle of Nuuanu | Nuuanu
+=2
+Crimean War
+Franco-Prussian War
+Russo-Japanese War
+Spanish Civil War
+Yom Kippur War
+Bosnian War
+Iran-Iraq War
+Chinese Civil War
+French and Indian War
+Persian Wars | Greco-Persian Wars
+War of the Spanish Succession
+Anglo-Zulu War
+=1
+Pastry War
+War of Jenkins' Ear
+Football War
+Anglo-Zanzibar War
+!Emu War
+
+## Name a way to get from place to place.
+source: Claude estimate (open list of transportation modes)
+=6
+Car
+Plane | Airplane
+Walking | Walk
+=5
+Bus
+Train
+Bike | Bicycle
+Boat
+=4
+Uber
+Taxi | Cab
+Subway | Metro
+Motorcycle
+Scooter
+Skateboard
+Helicopter
+Ship
+Truck
+Ferry
+=3
+Running | Run
+Skates | Roller skates, Rollerblades
+Canoe
+Kayak
+Surfboard
+Hot air balloon
+Tram
+Trolley
+Rickshaw
+Horse
+Cruise ship
+Moped
+Golf cart
+Van
+Jet ski
+=2
+Sailboat
+Yacht
+Segway
+Unicycle
+Monorail
+Cable car
+Gondola
+Hovercraft
+Zip line
+Rocket
+Wagon
+Carriage
+Camel
+Sled
+Snowmobile
+Limousine | Limo
+Outrigger canoe | Wa'a, Waa
+Paddleboard | Stand-up paddleboard, SUP
+Tuk-tuk
+Hoverboard
+=1
+Pogo stick
+Blimp
+Funicular
+Dog sled
+Glider
+Space shuttle
+Submarine
+!Velomobile
+
+## Name a country that has a king, queen or emperor today.
+source: Wikipedia "List of current monarchies"
+=6
+United Kingdom | UK, England, Britain, Great Britain
+=5
+Japan
+Saudi Arabia
+Spain
+Thailand
+=4
+Netherlands | Holland
+Sweden
+Norway
+Denmark
+Belgium
+Monaco
+Morocco
+Jordan
+=3
+Canada
+Australia
+New Zealand
+Tonga
+Bhutan
+Brunei
+Cambodia
+Kuwait
+Qatar
+Bahrain
+Oman
+Malaysia
+Liechtenstein
+Luxembourg
+United Arab Emirates | UAE
+=2
+Lesotho
+Eswatini | Swaziland
+Jamaica
+Bahamas
+Andorra
+Vatican City
+Papua New Guinea
+Solomon Islands
+Tuvalu
+Belize
+=1
+Antigua and Barbuda
+Grenada
+Saint Lucia
+Saint Kitts and Nevis
+!Saint Vincent and the Grenadines
+
+## Name a religion.
+source: Wikipedia "List of religions and spiritual traditions"
+=6
+Christianity | Christian
+Islam | Muslim
+=5
+Judaism | Jewish
+Buddhism | Buddhist
+Hinduism | Hindu
+Catholicism | Catholic, Roman Catholic
+=4
+Mormonism | Mormon, LDS, The Church of Jesus Christ of Latter-day Saints
+Sikhism | Sikh
+Protestantism | Protestant
+Atheism | Atheist
+Shinto
+Taoism | Daoism
+Scientology
+=3
+Jehovah's Witnesses
+Orthodox Christianity | Eastern Orthodox, Orthodox
+Baptist
+Methodist
+Lutheran
+Presbyterian
+Episcopal | Anglican
+Confucianism
+Jainism
+Wicca
+Paganism | Pagan
+Rastafari | Rastafarianism
+Agnosticism | Agnostic
+=2
+Zoroastrianism
+Baháʼí Faith | Bahai, Baha'i
+Pentecostal
+Quaker
+Amish
+Mennonite
+Unitarian Universalism | Unitarian
+Seventh-day Adventist | Adventist
+Animism
+Druidry | Druidism
+Shamanism
+Satanism
+Voodoo | Vodou
+Santería | Santeria
+Pastafarianism
+Hawaiian religion | Native Hawaiian religion
+=1
+Tenrikyo
+Cao Dai
+Yazidism
+Druze
+!Ásatrú | Asatru
+
+## Name a country in Central America or the Caribbean.
+source: UN member states (Central America and Caribbean)
+=6
+Mexico
+Cuba
+Jamaica
+=5
+Costa Rica
+Panama
+Puerto Rico
+Bahamas | The Bahamas
+Dominican Republic
+=4
+Haiti
+Guatemala
+Honduras
+El Salvador
+Nicaragua
+Belize
+Barbados
+Trinidad and Tobago | Trinidad
+=3
+Aruba
+Grenada
+Saint Lucia | St. Lucia
+Dominica
+Antigua and Barbuda | Antigua
+Cayman Islands
+US Virgin Islands | Virgin Islands
+=2
+Saint Kitts and Nevis | St. Kitts
+Curaçao | Curacao
+Turks and Caicos
+=1
+Montserrat
+!Saint Vincent and the Grenadines | St. Vincent
+
+## Name a country where Spanish is an official language.
+source: Wikipedia "List of countries where Spanish is an official language"
+=6
+Spain
+Mexico
+=5
+Argentina
+Colombia
+Peru
+Chile
+Cuba
+=4
+Venezuela
+Puerto Rico
+Ecuador
+Bolivia
+Costa Rica
+Dominican Republic
+Guatemala
+Panama
+=3
+Uruguay
+Paraguay
+Honduras
+El Salvador
+Nicaragua
+=1
+!Equatorial Guinea
+
+## Name a country where French is an official language.
+source: Wikipedia "List of countries and territories where French is an official language"
+=6
+France
+Canada
+=5
+Belgium
+Switzerland
+Haiti
+Monaco
+=4
+Luxembourg
+Madagascar
+Senegal
+Cameroon
+Côte d'Ivoire | Cote d'Ivoire, Ivory Coast
+Democratic Republic of the Congo | DR Congo, DRC, Congo-Kinshasa
+=3
+Congo | Republic of the Congo
+Mali
+Niger
+Chad
+Burkina Faso
+Guinea
+Rwanda
+Burundi
+Benin
+Togo
+Gabon
+Vanuatu
+Seychelles
+=2
+Central African Republic
+Djibouti
+Equatorial Guinea
+=1
+!Comoros

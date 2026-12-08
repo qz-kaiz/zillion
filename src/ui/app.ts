@@ -11,7 +11,8 @@ import { h } from './dom';
 import { oddsText, percentText } from './format';
 import { BODY_COLOR, bodyDataUrl, type BodyId } from './space/pixels';
 import { SpaceScene } from './space/scene';
-import { sfx } from './sound/sfx';
+import { playSound, setScreen } from './sound';
+import { showAutocorrect, typedLabel } from './autocorrectPop';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -48,6 +49,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Start ----------
   function startScreen(): HTMLElement {
     scene.setDrift();
+    setScreen('solo-start');
     const go = async () => {
       if (pending) {
         session = await pending;
@@ -81,6 +83,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Question ----------
   function questionScreen(): void {
     scene.setPad();
+    setScreen('solo-question');
     const q = session.currentQuestion()!;
     const index = session.round.currentIndex;
     const limitMs = q.timeLimitSec * 1000;
@@ -104,7 +107,6 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
     let noticeTimer: number | undefined;
     const showNotice = (text: string) => {
-      sfx.invalid();
       notice.textContent = text;
       notice.classList.remove('show');
       void notice.offsetWidth;
@@ -124,6 +126,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
+      if (answer.autocorrected) {
+        const corrected = q.validAnswers.find((v) => v.id === answer.matchedAnswerId)?.canonical;
+        if (corrected) await showAutocorrect(promptCard, typedLabel(answer.raw), corrected);
+      }
+      window.setTimeout(() => playSound('handoff'), 180);
       await launchSequence(answer);
       revealScreen(q, answer);
     };
@@ -134,6 +141,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         await land(await session.timeout());
         return;
       }
+      if (raw.trim()) playSound('submit');
       busy = true;
       const result = await session.attempt(raw);
       busy = false;
@@ -142,6 +150,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         await land(result.answer);
         return;
       }
+      if (result.reason === 'invalid') playSound('wrong');
       showNotice(result.reason === 'invalid' ? 'Not a valid answer. Try again!' : 'Type an answer first');
       input.select();
     };
@@ -160,33 +169,28 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       h('div', { class: 'answer-row' }, fancyInput(input).wrap, submitBtn),
     );
 
+    const promptCard = h(
+      'section',
+      { class: 'panel prompt-card', 'aria-live': 'polite' },
+      h('p', { class: 'eyebrow' }, `Question ${index + 1} of ${session.round.questionIds.length}`),
+      h('h2', { class: 'prompt' }, q.prompt),
+      h('p', { class: 'hint' }, 'Rarer answers fly farther'),
+    );
+
     show(
       h(
         'main',
         { class: 'screen question' },
         hud(index),
-        h(
-          'section',
-          { class: 'panel prompt-card', 'aria-live': 'polite' },
-          h('p', { class: 'eyebrow' }, `Question ${index + 1} of ${session.round.questionIds.length}`),
-          h('h2', { class: 'prompt' }, q.prompt),
-          h('p', { class: 'hint' }, 'Rarer answers fly farther'),
-        ),
+        promptCard,
         h('div', { class: 'spacer' }),
         form,
       ),
     );
 
-    let lastSec = -1;
     const tick = () => {
       const left = session.timeRemainingMs();
-      const sec = Math.ceil(left / 1000);
-      if (sec !== lastSec && !done) {
-        if (sec <= 5 && sec > 0 && lastSec !== -1) sfx.tick(sec === 1);
-        if (sec <= 0 && lastSec > 0) sfx.timeout();
-        lastSec = sec;
-      }
-      secs.textContent = String(sec);
+      secs.textContent = String(Math.ceil(left / 1000));
       bar.style.transform = `scaleX(${left / limitMs})`;
       form.classList.toggle('urgent', left <= 5000);
       if (left <= 0) void finish(null);
@@ -197,6 +201,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
   // ---------- Launch ----------
   async function launchSequence(answer: Answer): Promise<void> {
+    setScreen('solo-launch');
     const dest = destinationIndex(answer.share);
     const label = h('p', { class: 'ticker-main' }, dest < 0 ? 'Ignition…' : 'Liftoff!');
     const sub = h('p', { class: 'ticker-sub' }, 'Tap to skip');
@@ -208,33 +213,25 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         h('div', { class: 'ticker' }, label, sub),
       ),
     );
-    const flight = scene.launch({
+    await scene.launch({
       destination: dest,
       onPass: (id) => {
         const d = DESTINATIONS.find((x) => x.id === id)!;
-        sfx.flyby(DESTINATIONS.indexOf(d));
         label.textContent = `Passing ${d.name}`;
         label.style.color = BODY_COLOR[id];
         label.classList.remove('pop');
         void label.offsetWidth;
         label.classList.add('pop');
-        if (id === 'pluto') {
-          oneInAZillion();
-          sfx.zillion();
-        }
+        if (id === 'pluto') oneInAZillion();
       },
     });
-    let stopRumble = () => {};
-    if (dest < 0) sfx.sputter();
-    else stopRumble = sfx.rumble(scene.flightMs() / 1000);
-    await flight;
-    stopRumble();
-    if (dest >= 0) sfx.arrive(dest);
   }
 
   // ---------- Reveal ----------
   function revealScreen(q: Question, answer: Answer): void {
     const dest = destinationFor(answer.share);
+    setScreen('solo-reveal');
+    playSound(dest ? 'land' : 'fail');
     const odds = oddsText(answer.share);
     const matched = q.validAnswers.find((a) => a.id === answer.matchedAnswerId);
     const isLast = session.round.status === 'finished';
@@ -311,10 +308,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Results ----------
   function endScreen(): void {
     scene.setDrift();
+    setScreen('solo-end');
+    playSound('win');
     const total = session.totalScore();
     const answers = session.round.answers;
     const farthest = answers.reduce((m, a) => Math.max(m, destinationIndex(a.share)), -1);
-    sfx.fanfare(farthest >= 5);
 
     const rows = answers.map((a, i) => {
       const q = session.questionById(a.questionId);

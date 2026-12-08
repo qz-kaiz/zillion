@@ -25,7 +25,7 @@ import { rocketColor, rocketDataUrl } from '../space/rockets';
 import { LiveBoxes } from './liveBox';
 import { ufoDeliver } from './ufo';
 import { fancyInput } from '../typeFx';
-import { sfx } from '../sound/sfx';
+import { playSound, setScreen } from '../sound';
 
 export interface PartyAppDeps {
   controller: () => PartyController;
@@ -72,6 +72,11 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   let shownPrompt = '';
   let between = false;
   let inputTurn = -1;
+  // Anyone can type at any time; only the player whose turn it is has their
+  // text shown above their rocket and can launch it.
+  let myTurnNow = false;
+  let lastHandoffSound = 0;
+  let quietEvents = false;
   let finaleRunning = false;
   const clearInput = () => {
     if (!gameEls) return;
@@ -97,7 +102,6 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     window.setTimeout(() => {
       if (finaleRunning) return;
       layer.append(el);
-      sfx.roundCard(last);
       window.setTimeout(() => el.remove(), 2400);
     }, 1200);
   };
@@ -137,6 +141,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     bar: HTMLElement;
     answer: HTMLElement;
     input: HTMLInputElement;
+    launch: HTMLButtonElement;
     notice: HTMLElement;
     status: HTMLElement;
     cardWrap: HTMLElement;
@@ -171,6 +176,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   function menu(error?: string) {
     shownPhase = 'menu';
+    setScreen('party-menu');
     scene.setGround();
     scene.setRockets([]);
     scene.setBaseline(window.innerHeight * 0.78);
@@ -281,19 +287,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       view = v;
       render();
     });
-    let remoteLen = 0;
-    ctl.onTyping((pid, text, seq) => {
-      live.type(pid, text, seq);
-      // Your own letters already pop from the answer box; other players' pop softer.
-      if (pid !== view?.me) {
-        if (text.length > remoteLen) sfx.key(text.length, true);
-        remoteLen = text.length;
-      }
-    });
+    ctl.onTyping((pid, text, seq) => live.type(pid, text, seq));
     ctl.onVerdict((v) => {
       live.verdict(v.player, v.kind, v.by);
-      if (v.kind === 'invalid') sfx.invalid();
-      else sfx.repeat();
+      playSound(v.kind === 'invalid' ? 'wrong' : 'repeat');
     });
     ctl.onNotice((text) => {
       if (gameEls) {
@@ -397,7 +394,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     if (shownPhase === 'lobby') {
       // Stand the rockets just above the mode picker, leaving room for the name tags.
       const panel = layer.querySelector('.lobby-bottom')?.getBoundingClientRect();
-      const tagRoom = tags.classList.contains('two-rows') ? 62 : 50;
+      const tagRoom = tags.classList.contains('two-rows') ? 72 : 54;
       return Math.round(panel ? Math.min(H * 0.62, panel.top - tagRoom) : H * 0.62);
     }
     if (shownPhase === 'playing' || shownPhase === 'finished') return Math.round(H - 190);
@@ -406,15 +403,13 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   // ---------- Lobby ----------
 
-  let lobbyCount = 0;
   function lobby(s: PartyState) {
     scene.setGround();
+    setScreen('party-lobby');
     gameEls = null;
     live.clear();
     const isHost = view?.isHost ?? false;
     const seated = seatedPlayers(s);
-    if (seated.length > lobbyCount && lobbyCount > 0) sfx.join();
-    lobbyCount = seated.length;
     const watching = s.players.filter((p) => p.spectator);
     const me = playerById(s, view!.me);
 
@@ -502,6 +497,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   // ---------- Game ----------
 
   function game(s: PartyState) {
+    setScreen('party-game');
     const prompt = h('h2', { class: 'party-prompt' }, '');
     const promptNo = h('p', { class: 'eyebrow' }, '');
     const chips = h('div', { class: 'said' });
@@ -521,6 +517,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const fancy = fancyInput(input);
     const notice = h('p', { class: 'notice', role: 'status', 'aria-live': 'assertive' });
     const status = h('p', { class: 'party-status' }, '');
+    const launch = h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch');
+    let hintTimer: number | undefined;
     const answer = h(
       'form',
       {
@@ -528,13 +526,27 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         onsubmit: (e: Event) => {
           e.preventDefault();
           if (!input.value.trim()) return;
+          if (!myTurnNow) {
+            // Typed ahead: keep the answer ready for when the turn comes round.
+            notice.textContent = 'Not your turn yet. Your answer is saved!';
+            notice.classList.remove('show');
+            void notice.offsetWidth;
+            notice.classList.add('show');
+            window.clearTimeout(hintTimer);
+            hintTimer = window.setTimeout(() => notice.classList.remove('show'), 1600);
+            return;
+          }
+          playSound('submit');
           ctl?.submit(input.value);
         },
       },
       notice,
-      h('div', { class: 'answer-row' }, fancy.wrap, h('button', { class: 'btn btn-primary', type: 'submit' }, 'Launch')),
+      h('div', { class: 'answer-row' }, fancy.wrap, launch),
     );
-    input.addEventListener('input', () => ctl?.typing(input.value));
+    // Only share live typing on your own turn; before that it stays private.
+    input.addEventListener('input', () => {
+      if (myTurnNow) ctl?.typing(input.value);
+    });
     const strike = h('p', { class: 'strike-note' }, '');
     const cardWrap = h(
       'div',
@@ -548,7 +560,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       ),
     );
     shownPrompt = '';
-    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, notice, status, cardWrap, strike, syncInput: fancy.sync };
+    gameEls = { prompt, promptNo, chips, banner, secs, bar, answer, input, launch, notice, status, cardWrap, strike, syncInput: fancy.sync };
     show(
       h(
         'main',
@@ -560,6 +572,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       ),
     );
     updateGame(s);
+    // On a laptop, put the cursor in the box straight away so you can type ahead.
+    if (!input.disabled && window.matchMedia('(pointer: fine)').matches) input.focus({ preventScroll: true });
     cancelAnimationFrame(raf);
     const loop = () => {
       tick();
@@ -581,10 +595,11 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     if (promptText !== shownPrompt) {
       shownPrompt = promptText;
       if (promptText) {
+        // A new prompt makes any typed-ahead answer stale.
+        clearInput();
         ufoDeliver(gameEls.cardWrap, gameEls.prompt, promptText);
-        sfx.ufo();
-      }
-      else gameEls.prompt.textContent = '';
+        playSound('ufo');
+      } else gameEls.prompt.textContent = '';
     }
     // During the breather between turns, leave the last box to finish its animation.
     if (s.phase === 'playing' && !launching && !between && cur && curP) live.turn(cur, s.turnStartedAt, rocketColor(curP.color).main);
@@ -616,8 +631,6 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
           ? 'Your turn!'
           : `${curP.name}’s turn`;
       if (gameEls.banner.textContent !== text) {
-        if (between) sfx.nextUp(curP.id === view!.me);
-        else if (myTurn) sfx.yourTurn();
         gameEls.banner.textContent = text;
         gameEls.banner.classList.remove('sweep');
         void gameEls.banner.offsetWidth;
@@ -625,12 +638,23 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       }
       gameEls.banner.style.color = rocketColor(curP.color).main;
     }
-    gameEls.answer.hidden = !myTurn;
-    gameEls.answer.querySelectorAll('input,button').forEach((el) => ((el as HTMLInputElement).disabled = !myTurn));
-    // A fresh turn for me (even back-to-back across rounds): start with an empty box.
+    // Every player still in the game can type at any time (launch countdown,
+    // other players' turns, the breather between turns). Only launching waits
+    // for your turn.
+    const canType = s.phase === 'playing' && !!me && !me.spectator && !me.eliminated;
+    myTurnNow = myTurn;
+    gameEls.answer.hidden = !canType;
+    gameEls.input.disabled = !canType;
+    // Looks disabled off-turn but stays clickable, so Enter still reaches the
+    // form and can say "not your turn yet" (a truly disabled button blocks Enter).
+    gameEls.launch.classList.toggle('off-turn', !myTurn);
+    gameEls.launch.setAttribute('aria-disabled', String(!myTurn));
+    gameEls.input.placeholder = myTurn ? 'Your answer…' : 'Type ahead for your turn…';
+    // A fresh turn for me (even back-to-back across rounds): whatever I typed
+    // ahead now appears above my rocket.
     if (myTurn && inputTurn !== s.turnStartedAt) {
       inputTurn = s.turnStartedAt;
-      clearInput();
+      ctl?.typing(gameEls.input.value);
       gameEls.input.focus({ preventScroll: true });
       navigator.vibrate?.(60);
     }
@@ -644,7 +668,6 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     gameEls.status.hidden = !status;
   }
 
-  let lastTickSec = -1;
   function tick() {
     live.place();
     const s = view?.state;
@@ -653,12 +676,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const left = Math.min(s.turnMs, turnRemainingMs(s, now));
     const waiting = s.phase === 'playing' && !launching && now < s.turnStartedAt;
     if (waiting !== between) updateGame(s);
-    const sec = Math.ceil(left / 1000);
-    if (!launching && !waiting && s.phase === 'playing' && sec !== lastTickSec) {
-      if (sec <= 3 && sec > 0 && lastTickSec !== -1) sfx.tick(sec === 1);
-      lastTickSec = sec;
-    }
-    gameEls.secs.textContent = launching || waiting ? '' : String(sec);
+    gameEls.secs.textContent = launching || waiting ? '' : String(Math.ceil(left / 1000));
     gameEls.bar.style.transform = `scaleX(${launching || waiting ? 1 : left / s.turnMs})`;
     gameEls.banner.parentElement!.classList.toggle('urgent', !launching && !waiting && left <= 3000);
     gameEls.banner.parentElement!.classList.toggle('between', waiting);
@@ -677,17 +695,16 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const count = h('div', { class: 'countdown' }, '3');
     layer.append(count);
     for (const n of ['3', '2', '1']) {
-      sfx.countdown(Number(n));
       count.textContent = n;
       count.classList.remove('pop');
       void count.offsetWidth;
       count.classList.add('pop');
+      playSound('countdown');
       await wait(800);
     }
     count.textContent = 'LIFTOFF!';
     count.classList.add('go');
-    sfx.countdown(0);
-    sfx.rumble(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 3.6);
+    playSound('liftoff');
     void scene.liftoff();
     await wait(1100);
     count.remove();
@@ -697,6 +714,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   function playEvents(s: PartyState) {
     const fresh = s.events.filter((e) => e.seq > lastSeq);
+    // A burst of old events (joining or rejoining mid-game) replays silently.
+    quietEvents = fresh.length > 4;
     lastSeq = Math.max(lastSeq, s.seq);
     if (shownPhase === 'lobby') return;
     for (const e of fresh) play(e, s);
@@ -709,57 +728,55 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         scene.boost(e.playerId);
         const d = destinationFor(pointsToShare(e.points));
         // The answer shows on the player's live box, so no toast here.
+        if (e.typed && !quietEvents) live.autocorrect(e.playerId, e.typed, e.canonical);
         live.success(e.playerId, e.canonical, `+${e.points}${d ? ` · ${d.name}` : ''}`, d ? BODY_COLOR[d.id] : '#8ef05a', d ? bodyDataUrl(d.id, 14) : undefined);
         if (e.playerId === view?.me) clearInput();
-        const tier = d ? DESTINATIONS.findIndex((x) => x.id === d.id) : 0;
-        sfx.correct(tier);
-        if (d?.id === 'pluto') {
-          if (!finaleRunning && s.phase !== 'finished') oneInAZillion();
-          sfx.zillion();
+        // The hand-off: plays for everyone, just after the answerer's own "sent" blip.
+        // Once per burst, so replayed events after a rejoin don't stack up.
+        if (Date.now() - lastHandoffSound > 1000) {
+          lastHandoffSound = Date.now();
+          window.setTimeout(() => playSound('handoff'), 220);
         }
+        // The last answer of the game goes straight into the finale: no pop-up text there.
+        if (d?.id === 'pluto' && s.phase !== 'finished') oneInAZillion();
         if (d && s.settings.mode === 'points') {
-          scene.flyby(e.playerId, d.id, tier);
-          sfx.flyby(tier);
-          // The last answer of the game goes straight into the finale: no pop-up text there.
+          scene.flyby(e.playerId, d.id, DESTINATIONS.findIndex((x) => x.id === d.id));
           if (s.phase !== 'finished') planetBurst(d.id, e.points);
         }
         break;
       }
       case 'heart-lost':
+        if (!quietEvents) playSound('heart', { rate: 0.8 });
         scene.hit(e.playerId);
-        sfx.hit();
         live.timeout(e.playerId);
         if (e.hearts > 0) toast(`${name(e.playerId)} ran out of time! −♥`, '#ff4f7b');
         navigator.vibrate?.(e.playerId === view?.me ? [80, 40, 80] : 0);
         break;
       case 'eliminated':
+        if (!quietEvents) playSound('explode');
         scene.explode(e.playerId);
-        sfx.explode();
         toast(`${name(e.playerId)}’s rocket exploded!`, '#ff8a2a', true);
         if (e.playerId === view?.me) navigator.vibrate?.([200, 60, 300]);
         break;
       case 'heart-gained':
-        sfx.heart();
+        if (!quietEvents) playSound('heart', { rate: 1.2 });
         toast(`${name(e.playerId)} earned a heart! +♥`, '#ff5fc8');
         break;
       case 'prompt':
         if (s.settings.mode === 'points') {
           if (s.round !== toastedRound && s.round > 1) roundCard(s.round, s.settings.rounds);
-          else if (s.round === toastedRound) {
-            toast('All answers taken: new prompt!', '#3ee7ff');
-            sfx.newPrompt();
-          }
+          else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
           toastedRound = s.round;
-        } else if (e.number > 1) {
-          toast('New prompt!', '#3ee7ff');
-          sfx.newPrompt();
-        }
+        } else if (e.number > 1) toast('New prompt!', '#3ee7ff');
         break;
       case 'missed':
+        if (!quietEvents) playSound('fail', { gain: 0.6 });
         scene.hit(e.playerId);
-        sfx.timeout();
         live.timeout(e.playerId);
         toast(`${name(e.playerId)} ran out of time · 0 pts`, '#ff4f7b');
+        break;
+      case 'finished':
+        if (!quietEvents) playSound('win');
         break;
       default:
         break;
@@ -770,6 +787,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
 
   async function finale(s: PartyState) {
     if (finaleRunning) return;
+    setScreen('party-results');
     finaleRunning = true;
     live.clear();
     toasts.replaceChildren();
@@ -783,11 +801,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       ? h('div', { class: 'finale-name', style: `--c:${rocketColor(winner.color).main}`, 'aria-live': 'polite' }, winner.name)
       : null;
     if (label) layer.append(label);
-    const stopHole = sfx.blackHole();
-    const done = scene.finale(s.winnerId, {
-      onFall: (_id, i) => sfx.fall(i),
-      onEscape: () => sfx.escape(),
-    });
+    const done = scene.finale(s.winnerId);
     let follow = 0;
     const track = () => {
       const box = winner && label ? scene.rocketBoxCss(winner.id) : null;
@@ -800,7 +814,6 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     track();
     await done;
     cancelAnimationFrame(follow);
-    stopHole(0.3);
     label?.remove();
     layer.classList.remove('finale');
     tags.classList.remove('hidden');
@@ -820,12 +833,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   function results() {
     const s = view?.state;
     if (!s) return;
+    setScreen('party-results');
     gameEls = null;
     cancelAnimationFrame(raf);
     const ranked = standings(s);
     const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
     const isHost = view?.isHost ?? false;
-    sfx.fanfare(s.winnerId === view?.me);
     tags.replaceChildren();
     live.clear();
     show(

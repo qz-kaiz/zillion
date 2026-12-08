@@ -77,6 +77,8 @@ export interface Judgement {
   matchedAnswerId: AnswerId | null;
   share: number | null;
   points: number;
+  /** Set only when the answer was matched by autocorrect. */
+  autocorrected?: true;
 }
 
 /** Records the answer for the current question and closes it. */

@@ -13,8 +13,9 @@ import { mountParty } from './ui/party/partyApp';
 import { PartyController } from './services/partyController';
 import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
-import { installSound } from './ui/sound/sfx';
-import { mountSoundToggle } from './ui/sound/toggle';
+import { mountSettings } from './ui/settingsPanel';
+import { unlockAudioOnGesture } from './ui/sound';
+import { installGlobalSounds } from './ui/audio/globalSounds';
 import './ui/styles.css';
 
 // The question bank is most of the code by size, so it loads in its own file
@@ -30,8 +31,6 @@ const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider 
   return { questions, rarity };
 });
 const player = localPlayer();
-installSound();
-mountSoundToggle();
 
 const root = document.querySelector<HTMLElement>('#app')!;
 // Add ?local to the address to test Rocket Party across tabs on one device.
@@ -70,4 +69,7 @@ async function party() {
   });
 }
 
+unlockAudioOnGesture();
+installGlobalSounds();
+mountSettings();
 solo();

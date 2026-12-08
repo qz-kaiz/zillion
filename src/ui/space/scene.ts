@@ -186,11 +186,6 @@ export class SpaceScene {
     });
   }
 
-  /** How long the current launch lasts, in ms. */
-  flightMs(): number {
-    return this.launchDur;
-  }
-
   /** Jump to the end of the current launch (tap to skip). */
   skip() {
     if (this.mode === 'launch' || this.mode === 'abort') this.modeStart = this.t - this.launchDur;

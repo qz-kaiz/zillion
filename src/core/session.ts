@@ -84,7 +84,7 @@ export function createGameSession(
 
   async function judge(raw: string): Promise<Judgement> {
     const q = question()!;
-    const { answerId } = matchers.get(q.id)!.match(raw);
+    const { answerId, kind } = matchers.get(q.id)!.match(raw);
     // Read counts first, then store the answer without waiting on it, so a
     // player is compared against everyone else and not themselves.
     const share = answerId ? shareOf(await deps.rarity.getStats(q.id), answerId) : null;
@@ -94,7 +94,13 @@ export function createGameSession(
         ?.catch(() => {});
     }
     if (!answerId) return { raw, matchedAnswerId: null, share: null, points: 0 };
-    return { raw, matchedAnswerId: answerId, share, points: pointsFor(share) };
+    return {
+      raw,
+      matchedAnswerId: answerId,
+      share,
+      points: pointsFor(share),
+      ...(kind === 'autocorrect' ? { autocorrected: true as const } : {}),
+    };
   }
 
   function close(raw: string): Promise<Answer> {

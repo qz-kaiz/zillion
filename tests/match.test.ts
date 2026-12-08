@@ -64,9 +64,9 @@ describe('createMatcher', () => {
     expect(africa.match('Sudan').answerId).toBe('sudan');
   });
 
-  it('does not forgive typos on short words', () => {
-    expect(body.match('arn').answerId).toBeNull();
-    expect(africa.match('Chda').answerId).toBeNull();
+  it('leaves short words to the autocorrect tier, not the typo tier', () => {
+    expect(body.match('arn').kind).toBe('autocorrect');
+    expect(africa.match('Chda').answerId).toBe('chad');
   });
 
   it('rejects invalid and blank answers', () => {
@@ -75,7 +75,7 @@ describe('createMatcher', () => {
     expect(africa.match('   !!! ')).toEqual({ answerId: null, kind: 'none' });
   });
 
-  it('rejects a typo that is equally close to two different answers', () => {
+  it('breaks a tie between equally close answers by list order', () => {
     const m = createMatcher({
       id: 't',
       prompt: 't',
@@ -87,6 +87,52 @@ describe('createMatcher', () => {
       ],
     });
     expect(m.match('Austalia').answerId).toBe('australia');
-    expect(m.match('Austrlia').answerId).toBeNull();
+    expect(m.match('Austrlia').answerId).toBe('austria');
+  });
+});
+
+describe('autocorrect', () => {
+  const mk = (words: [string, number?][]) =>
+    createMatcher({
+      id: 't',
+      prompt: 't',
+      tags: [],
+      timeLimitSec: 25,
+      validAnswers: words.map(([w, popularity]) => ({
+        id: w,
+        canonical: w,
+        aliases: [],
+        ...(popularity === undefined ? {} : { popularity }),
+      })),
+    });
+  const flowers = mk([['rose'], ['jasmine', 3], ['daisy'], ['dahlia'], ['tulip']]);
+  const fruit = mk([['apple'], ['banana'], ['cherry'], ['kiwi'], ['blueberry'], ['strawberry']]);
+  const tieQ = mk([['mint', 1], ['mild', 9]]);
+  const tieNoPop = mk([['mint'], ['mild']]);
+
+  it('corrects a guess that resembles an answer', () => {
+    expect(flowers.match('james')).toEqual({ answerId: 'jasmine', kind: 'autocorrect' });
+    expect(fruit.match('blubry')).toEqual({ answerId: 'blueberry', kind: 'autocorrect' });
+  });
+
+  it('rejects gibberish and very short input', () => {
+    expect(fruit.match('xqzt')).toEqual({ answerId: null, kind: 'none' });
+    expect(fruit.match('qwerty')).toEqual({ answerId: null, kind: 'none' });
+    expect(fruit.match('ab').answerId).toBeNull();
+  });
+
+  it('keeps exact and fuzzy tiers ahead of autocorrect', () => {
+    expect(fruit.match('Banana').kind).toBe('exact');
+    expect(fruit.match('bananna').kind).toBe('fuzzy');
+  });
+
+  it('skips excluded answers, but exact matches ignore the exclusion', () => {
+    expect(flowers.match('james', { exclude: new Set(['jasmine']) }).answerId).not.toBe('jasmine');
+    expect(flowers.match('jasmine', { exclude: new Set(['jasmine']) }).answerId).toBe('jasmine');
+  });
+
+  it('breaks ties by popularity, then list order', () => {
+    expect(tieQ.match('mixx').answerId).toBe('mild');
+    expect(tieNoPop.match('mixx').answerId).toBe('mint');
   });
 });

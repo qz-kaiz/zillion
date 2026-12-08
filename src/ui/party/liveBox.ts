@@ -4,6 +4,7 @@
 // already said, a green burst for a good one, and a fizzle on time-out.
 
 import { h } from '../dom';
+import { showAutocorrect } from '../autocorrectPop';
 
 type Anchor = (playerId: string) => { x: number; y: number } | null;
 
@@ -16,6 +17,7 @@ class Box {
   private text = '';
   private flashTimer: number | undefined;
   finished = false;
+  private popping = false;
   private retireTimer: number | undefined;
 
   constructor(
@@ -99,7 +101,18 @@ class Box {
       }
     }
     const life = kind === 'success' ? 1500 : kind === 'timeout' ? 1100 : 350;
-    window.setTimeout(() => this.wrap.remove(), life);
+    window.setTimeout(() => {
+      if (!this.popping) this.wrap.remove();
+    }, life);
+  }
+
+  /** The pop-up floats above the card; the box stays until it is done. */
+  autocorrect(typed: string, canonical: string) {
+    this.popping = true;
+    void showAutocorrect(this.wrap, typed, canonical, { className: 'ac-live' }).then(() => {
+      this.popping = false;
+      if (this.finished) this.wrap.remove();
+    });
   }
 
   /** The turn moved on; fade out unless a result arrives shortly. */
@@ -165,6 +178,11 @@ export class LiveBoxes {
 
   success(playerId: string, canonical: string, label: string, accent: string, icon?: string) {
     this.find(playerId)?.finish('success', label, canonical, accent, icon);
+  }
+
+  /** Call before `success`, while the box is still open. */
+  autocorrect(playerId: string, typed: string, canonical: string) {
+    this.find(playerId)?.autocorrect(typed, canonical);
   }
 
   timeout(playerId: string) {

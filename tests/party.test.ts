@@ -84,6 +84,17 @@ describe('turns', () => {
     expect(turnRemainingMs(s, 0)).toBe(15_000);
   });
 
+  it('carries what was typed on the answer event only when autocorrected', () => {
+    const { s, src } = started(3);
+    const me = currentPlayerId(s)!;
+    const fixed = submitPartyAnswer(s, me, { ...ok('james'), raw: 'james', typed: 'jmaes' }, 1000, src);
+    const ev = fixed.state.events.find((e) => e.type === 'answer');
+    expect(ev).toMatchObject({ type: 'answer', typed: 'jmaes' });
+    const plain = submitPartyAnswer(s, me, ok('kenya'), 1000, src);
+    const pe = plain.state.events.find((e) => e.type === 'answer')!;
+    expect('typed' in pe).toBe(false);
+  });
+
   it('a valid new answer scores and passes the turn', () => {
     const { s, src } = started(3);
     const me = currentPlayerId(s)!;

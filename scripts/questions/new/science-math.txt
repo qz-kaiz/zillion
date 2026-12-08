@@ -1,0 +1,1836 @@
+#! Science & Math: 30 new prompts (Dec 8 overnight batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a dog breed.
+source: American Kennel Club breed list
+=6
+Golden Retriever
+Labrador Retriever | Labrador, Lab
+=5
+German Shepherd
+Poodle
+Chihuahua
+Bulldog
+Husky | Siberian Husky
+Pug
+=4
+Beagle
+Corgi | Pembroke Welsh Corgi
+Dachshund | Wiener dog
+Shih Tzu
+Pomeranian
+French Bulldog | Frenchie
+Rottweiler
+Pit Bull | Pitbull, American Pit Bull Terrier
+Boxer
+Yorkshire Terrier | Yorkie
+Border Collie
+Doberman | Doberman Pinscher
+Great Dane
+=3
+Maltese
+Shiba Inu
+Australian Shepherd | Aussie
+Bernese Mountain Dog
+Saint Bernard | St. Bernard
+Cocker Spaniel
+Goldendoodle
+Labradoodle
+Samoyed
+Akita
+Dalmatian
+Greyhound
+Chow Chow
+Bichon Frise
+Cavalier King Charles Spaniel
+Boston Terrier
+Jack Russell Terrier
+Havanese
+Shetland Sheepdog | Sheltie
+Great Pyrenees
+Newfoundland
+=2
+Basset Hound
+Bloodhound
+Weimaraner
+Vizsla
+Whippet
+Papillon
+Pekingese
+Schnauzer
+Mastiff
+Cane Corso
+Bull Terrier
+Westie | West Highland White Terrier
+Scottish Terrier | Scottie
+Irish Setter
+Afghan Hound
+Rhodesian Ridgeback
+Alaskan Malamute
+Belgian Malinois
+Collie
+Lhasa Apso
+=1
+Basenji
+Borzoi
+Puli
+Komondor
+Xoloitzcuintli
+Saluki
+Leonberger
+!Lagotto Romagnolo
+
+## Name a cat breed.
+source: The Cat Fanciers' Association breed list
+=6
+Persian
+Siamese
+=5
+Maine Coon
+Ragdoll
+Sphynx | Hairless
+Bengal
+=4
+British Shorthair
+Scottish Fold
+Russian Blue
+Calico
+Tabby
+Munchkin
+American Shorthair
+Abyssinian
+=3
+Birman
+Himalayan
+Exotic Shorthair
+Devon Rex
+Cornish Rex
+Norwegian Forest Cat
+Savannah
+Burmese
+Tuxedo
+Siberian
+Manx
+Bombay
+Tonkinese
+=2
+Oriental Shorthair
+Turkish Angora
+Turkish Van
+Egyptian Mau
+Ocicat
+Somali
+Balinese
+Chartreux
+Japanese Bobtail
+Selkirk Rex
+LaPerm
+American Curl
+Ragamuffin
+Toyger
+=1
+Korat
+Havana Brown
+Singapura
+Nebelung
+Lykoi
+!Peterbald
+
+## Name a bird.
+source: Claude estimate (well-known birds)
+=6
+Eagle
+Parrot
+=5
+Owl
+Penguin
+Flamingo
+Pigeon
+Chicken
+Hawk
+=4
+Seagull | Gull
+Crow
+Robin
+Blue jay
+Cardinal
+Hummingbird
+Duck
+Swan
+Peacock
+Ostrich
+Woodpecker
+Pelican
+Nene | Nēnē, Hawaiian goose
+Mynah | Myna
+=3
+Toucan
+Falcon
+Sparrow
+Dove
+Goose
+Turkey
+Vulture
+Raven
+Stork
+Crane
+Heron
+Albatross
+Parakeet
+Cockatoo
+Macaw
+Kiwi
+Emu
+Roadrunner
+Canary
+Finch
+Mejiro | Japanese white-eye
+Red-crested cardinal
+Frigatebird | Iwa
+=2
+Kingfisher
+Puffin
+Condor
+Osprey
+Magpie
+Starling
+Swallow
+Cuckoo
+Egret
+Ibis
+Quail
+Pheasant
+Lovebird
+Cassowary
+Kookaburra
+Mockingbird
+Oriole
+Barn owl
+Kolea | Kōlea, Pacific golden plover
+Apapane | ʻApapane
+Iiwi | ʻIʻiwi
+Booby
+Bulbul
+=1
+Shoebill
+Hoatzin
+Kakapo
+Lyrebird
+Bird of paradise
+Oo | ʻŌʻō
+!Palila
+
+## Name a fish.
+source: Claude estimate (well-known fish)
+=6
+Salmon
+Tuna
+=5
+Goldfish
+Shark
+Clownfish
+Catfish
+Ahi
+=4
+Trout
+Cod
+Bass
+Tilapia
+Swordfish
+Mahi-mahi | Mahi mahi, Dorado
+Halibut
+Pufferfish | Blowfish, Fugu
+Angelfish
+Betta
+Koi
+Humuhumunukunukuapuaa | Humuhumu, Reef triggerfish
+Stingray
+Barracuda
+=3
+Marlin
+Sardine
+Anchovy
+Herring
+Mackerel
+Snapper
+Grouper
+Flounder
+Piranha
+Eel
+Guppy
+Ono | Wahoo
+Opakapaka
+Butterflyfish
+Parrotfish | Uhu
+Tang | Yellow tang
+Seahorse
+Carp
+Pike
+Sturgeon
+Sailfish
+=2
+Moray eel
+Lionfish
+Anglerfish
+Sunfish | Mola mola
+Oarfish
+Haddock
+Perch
+Walleye
+Barramundi
+Bluegill
+Neon tetra
+Discus
+Oscar
+Triggerfish
+Wrasse
+Damselfish
+Moorish idol
+Bonefish | Oio
+Milkfish
+Opah
+=1
+Coelacanth
+Hagfish
+Lamprey
+Arapaima
+Blobfish
+!Weke
+
+## Name an insect or bug.
+source: Claude estimate (common insects and other bugs)
+=6
+Ant
+Butterfly
+=5
+Bee
+Spider
+Fly
+Mosquito
+Cockroach
+=4
+Ladybug
+Grasshopper
+Beetle
+Dragonfly
+Wasp
+Moth
+Caterpillar
+Cricket
+Termite
+Centipede
+Firefly
+Flea
+Praying mantis
+=3
+Hornet
+Stick insect
+Tick
+Gnat
+Lice | Louse
+Cicada
+Bed bug
+Scorpion
+Millipede
+Earwig
+Silverfish
+Aphid
+Stink bug
+Fruit fly
+Yellowjacket
+Bumblebee
+=2
+Weevil
+Locust
+Katydid
+Water strider
+Mealworm
+Dung beetle
+Scarab
+Firebrat
+Lacewing
+Mayfly
+Horsefly
+Leafhopper
+Thrips
+Junebug
+Hercules beetle
+Atlas moth
+=1
+Assassin bug
+Antlion
+Damselfly
+Caddisfly
+!Happy-face spider
+
+## Name a mammal.
+source: Claude estimate (well-known mammals)
+=6
+Dog
+Cat
+=5
+Human
+Elephant
+Lion
+Whale
+Monkey
+Dolphin
+Horse
+=4
+Bear
+Tiger
+Cow
+Pig
+Giraffe
+Kangaroo
+Bat
+Mouse
+Rabbit
+Gorilla
+Zebra
+Deer
+Wolf
+Panda
+Monk seal | Hawaiian monk seal
+=3
+Fox
+Squirrel
+Rat
+Sheep
+Goat
+Hippo | Hippopotamus
+Rhino | Rhinoceros
+Cheetah
+Leopard
+Koala
+Otter
+Seal
+Sea lion
+Raccoon
+Chimpanzee
+Camel
+Llama
+Moose
+Hamster
+Mongoose
+=2
+Platypus
+Echidna
+Sloth
+Armadillo
+Anteater
+Hedgehog
+Porcupine
+Beaver
+Skunk
+Walrus
+Manatee
+Orangutan
+Lemur
+Meerkat
+Hyena
+Jaguar
+Bison
+Yak
+Alpaca
+Wombat
+Opossum
+Ferret
+Chinchilla
+Narwhal
+=1
+Okapi
+Pangolin
+Aye-aye
+Tapir
+Capybara
+Quokka
+Dugong
+!Hoary bat | ʻŌpeʻapeʻa
+
+## Name a reptile or amphibian.
+source: Claude estimate (well-known reptiles and amphibians)
+=6
+Snake
+Turtle
+=5
+Lizard
+Frog
+Crocodile
+Alligator
+Gecko
+=4
+Iguana
+Chameleon
+Toad
+Komodo dragon
+Sea turtle | Honu
+Tortoise
+Salamander
+Python
+Cobra
+Rattlesnake
+Bearded dragon
+Anole
+=3
+Newt
+Axolotl
+Boa constrictor | Boa
+Anaconda
+Gila monster
+Monitor lizard
+Skink
+Dart frog | Poison dart frog
+Tree frog
+Bullfrog
+Cane toad
+Black mamba
+Viper
+Garter snake
+Galapagos tortoise
+Leatherback
+=2
+Gharial
+Caiman
+Tuatara
+Frilled lizard
+Horned toad | Horned lizard
+Mud puppy
+Hellbender
+Caecilian
+King cobra
+Copperhead
+Coral snake
+Sea snake
+Box turtle
+Snapping turtle
+Glass frog
+Goliath frog
+=1
+Thorny devil
+Basilisk lizard
+Olm
+Blind snake | Brahminy blind snake
+!Coqui | Coquí frog
+
+## Name a sea creature.
+source: Claude estimate (ocean animals)
+=6
+Shark
+Dolphin
+=5
+Whale
+Octopus
+Jellyfish
+Sea turtle | Honu
+Starfish | Sea star
+Crab
+=4
+Seahorse
+Stingray
+Squid
+Lobster
+Shrimp
+Clownfish
+Orca | Killer whale
+Humpback whale
+Manta ray
+Sea urchin | Wana
+Monk seal
+Eel
+Coral
+=3
+Sea cucumber
+Sea lion
+Seal
+Walrus
+Manatee
+Narwhal
+Blue whale
+Pufferfish
+Anglerfish
+Barracuda
+Clam
+Oyster
+Hermit crab
+Sea anemone
+Moray eel
+Swordfish
+Sea slug | Nudibranch
+=2
+Beluga
+Dugong
+Cuttlefish
+Nautilus
+Krill
+Plankton
+Barnacle
+Sponge
+Sand dollar
+Portuguese man o' war
+Box jellyfish
+Leafy sea dragon
+Giant squid
+Sperm whale
+Mantis shrimp
+Lionfish
+Opihi | ʻOpihi
+=1
+Vampire squid
+Goblin shark
+Frilled shark
+Sea pig
+Dumbo octopus
+Siphonophore
+!Yeti crab
+
+## Name a type of shark.
+source: Wikipedia "List of sharks" (well-known species)
+=6
+Great white | Great white shark
+Hammerhead
+=5
+Tiger shark
+Whale shark
+Bull shark
+Megalodon
+=4
+Mako
+Blacktip reef shark | Blacktip
+Whitetip reef shark | Whitetip
+Nurse shark
+Basking shark
+Lemon shark
+Thresher shark
+Blue shark
+=3
+Goblin shark
+Greenland shark
+Oceanic whitetip
+Sandbar shark
+Galapagos shark
+Leopard shark
+Cookiecutter shark
+Angel shark
+Wobbegong
+Megamouth shark
+Sand tiger shark
+Dogfish
+=2
+Frilled shark
+Porbeagle
+Bonnethead
+Zebra shark
+Epaulette shark
+Port Jackson shark
+Sixgill shark
+Silky shark
+Spinner shark
+Bamboo shark
+Horn shark
+Salmon shark
+=1
+Lantern shark
+Sawshark
+Cat shark
+!Pocket shark
+
+## Name a tree.
+source: Claude estimate (well-known trees)
+=6
+Oak
+Palm tree | Palm
+Pine
+=5
+Maple
+Coconut tree | Coconut palm
+Apple tree
+Banyan
+Redwood
+Christmas tree
+=4
+Birch
+Willow
+Cherry blossom | Cherry tree
+Cedar
+Spruce
+Fir
+Bamboo
+Sequoia
+Monkeypod
+Koa
+Ohia | ʻŌhiʻa, Ohia lehua
+Mango tree
+Plumeria
+Elm
+=3
+Ash
+Aspen
+Cypress
+Eucalyptus
+Magnolia
+Dogwood
+Sycamore
+Poplar
+Hickory
+Walnut
+Baobab
+Joshua tree
+Bonsai
+Kukui
+Rainbow eucalyptus
+Ironwood
+Avocado tree
+Lemon tree
+Orange tree
+Breadfruit tree | Ulu
+Jacaranda
+Shower tree
+=2
+Beech
+Chestnut
+Mahogany
+Teak
+Juniper
+Hemlock
+Larch
+Yew
+Ginkgo
+Olive tree
+Fig tree
+Cottonwood
+Sassafras
+Kiawe
+Milo
+Hau
+Sandalwood | Iliahi, ʻIliahi
+Tamarind
+Mangrove
+=1
+Dragon blood tree
+Hinoki
+Kauri
+Wollemi pine
+!Loulu
+
+## Name a flower.
+source: Claude estimate (well-known flowers)
+=6
+Rose
+Sunflower
+=5
+Tulip
+Daisy
+Hibiscus
+Lily
+Plumeria
+Orchid
+=4
+Lavender
+Dandelion
+Carnation
+Lotus
+Marigold
+Poppy
+Daffodil
+Cherry blossom
+Lilac
+Peony
+Bird of paradise
+Pikake
+Hydrangea
+Gardenia
+=3
+Iris
+Violet
+Jasmine
+Chrysanthemum
+Magnolia
+Morning glory
+Azalea
+Begonia
+Buttercup
+Zinnia
+Gerbera daisy
+Bougainvillea
+Anthurium
+Ginger
+Heliconia
+Protea
+Lehua | Ohia lehua
+Tuberose
+Pansy
+=2
+Snapdragon
+Petunia
+Geranium
+Foxglove
+Forget-me-not
+Bluebell
+Camellia
+Dahlia
+Aster
+Gladiolus
+Hyacinth
+Freesia
+Ranunculus
+Water lily
+Edelweiss
+Crown flower
+Ilima | ʻIlima
+Naupaka
+Passion flower
+=1
+Corpse flower
+Bleeding heart
+Wolfsbane
+Ohai alii | ʻŌhai aliʻi
+!Ma'o hau hele | Maʻo hau hele
+
+## Name a muscle in the human body.
+source: Wikipedia "List of skeletal muscles of the human body"
+=6
+Bicep | Biceps
+Heart
+=5
+Tricep | Triceps
+Abs | Abdominals
+Quadriceps | Quads
+Hamstring | Hamstrings
+Glutes | Gluteus maximus
+Pecs | Pectorals
+=4
+Calf | Calves
+Deltoid | Delts
+Trapezius | Traps
+Lats | Latissimus dorsi
+Diaphragm
+Obliques
+Tongue
+Forearm
+Rotator cuff
+Hip flexors
+=3
+Gastrocnemius
+Soleus
+Rectus abdominis
+Sartorius
+Masseter
+Rhomboids
+Gluteus medius
+Pectoralis major
+Biceps femoris
+Adductors
+Groin
+Core
+=2
+Brachioradialis
+Serratus anterior
+Erector spinae
+Iliopsoas
+Tibialis anterior
+Sternocleidomastoid
+Infraspinatus
+Supraspinatus
+Teres major
+Vastus lateralis
+Rectus femoris
+Piriformis
+Orbicularis oculi
+Temporalis
+Platysma
+Buccinator
+=1
+Stapedius
+Plantaris
+Popliteus
+Pronator teres
+!Levator labii superioris alaeque nasi
+
+## Name a part of the human body.
+source: Claude estimate
+=6
+Hand
+Head
+Arm
+=5
+Leg
+Foot
+Eye
+Nose
+Mouth
+=4
+Ear
+Finger
+Toe
+Knee
+Elbow
+Shoulder
+Neck
+Heart
+Brain
+Hair
+Teeth
+Stomach
+Back
+=3
+Lips
+Tongue
+Chin
+Cheek
+Forehead
+Eyebrow
+Eyelash
+Wrist
+Ankle
+Hip
+Chest
+Belly button
+Thumb
+Heel
+Skin
+Lungs
+Liver
+Spine
+Skull
+=2
+Kidney
+Pancreas
+Appendix
+Spleen
+Thigh
+Shin
+Calf
+Armpit
+Nostril
+Knuckle
+Fingernail
+Earlobe
+Jaw
+Collarbone
+Ribs
+Pinky
+Palm
+Sole
+=1
+Philtrum
+Uvula
+Septum
+Cuticle
+!Tragus
+
+## Name a shape.
+source: Claude estimate (2D and 3D shapes)
+=6
+Circle
+Square
+Triangle
+=5
+Rectangle
+Star
+Heart
+Oval
+Diamond
+=4
+Pentagon
+Hexagon
+Octagon
+Cube
+Sphere
+Pyramid
+Cylinder
+Cone
+Trapezoid
+Rhombus
+=3
+Parallelogram
+Heptagon
+Decagon
+Crescent
+Semicircle
+Rectangular prism
+Ellipse
+Kite
+Arrow
+Cross
+Prism
+Torus
+Nonagon
+Quadrilateral
+Polygon
+=2
+Dodecagon
+Dodecahedron
+Icosahedron
+Octahedron
+Tetrahedron
+Hexagonal prism
+Triangular prism
+Cuboid
+Spiral
+Scalene triangle
+Isosceles triangle
+Equilateral triangle
+Right triangle
+Hemisphere
+=1
+Deltoid
+Reuleaux triangle
+Annulus
+Lune
+!Rhombicuboctahedron
+
+## Name a math subject or topic.
+source: Claude estimate (school and university math)
+=6
+Algebra
+Geometry
+=5
+Calculus
+Trigonometry
+Statistics
+Addition
+Multiplication
+=4
+Subtraction
+Division
+Fractions
+Pre-calculus | Precalc
+Probability
+Algebra 2
+Linear algebra
+Arithmetic
+Decimals
+Percentages
+Equations
+=3
+Exponents
+Logarithms
+Integrals
+Derivatives
+Functions
+Graphing
+Number theory
+Discrete math
+Matrices
+Vectors
+Polynomials
+Quadratics
+Inequalities
+Ratios
+Pythagorean theorem
+Limits
+=2
+Differential equations
+Topology
+Set theory
+Combinatorics
+Game theory
+Graph theory
+Logic
+Complex numbers
+Abstract algebra
+Real analysis
+Multivariable calculus
+Sequences and series
+Conic sections
+Proofs
+=1
+Category theory
+Knot theory
+Fourier analysis
+Group theory
+!Measure theory
+
+## Name a famous math constant or special number.
+source: Wikipedia "Mathematical constant"
+=6
+Pi
+Zero | 0
+=5
+Infinity
+e | Euler's number
+Golden ratio | Phi
+i | Imaginary unit
+One | 1
+=4
+Square root of 2
+Googol
+Avogadro's number
+Speed of light | c
+Tau
+Negative one
+=3
+Googolplex
+Fibonacci numbers
+Gravitational constant | G
+Planck's constant
+Absolute zero
+Euler's identity
+Graham's number
+Square root of 3
+Prime numbers
+Perfect numbers
+=2
+Euler–Mascheroni constant | Gamma
+Feigenbaum constant
+Apéry's constant
+Catalan's constant
+Ramanujan number | 1729
+Silver ratio
+Plastic number
+Boltzmann constant
+=1
+Khinchin's constant
+Conway's constant
+Champernowne constant
+!Omega constant
+
+## Name a multiple of 3 under 100.
+source: closed list (3 to 99)
+family: Math number pick
+=6
+3
+9
+=5
+6
+12
+21
+33
+99
+=4
+15
+18
+24
+27
+30
+36
+45
+60
+66
+90
+=3
+39
+42
+48
+51
+54
+57
+63
+69
+72
+75
+81
+84
+93
+96
+=2
+78
+87
+!0
+
+## Name an odd number between 50 and 100.
+source: closed list (51 to 99)
+family: Math number pick
+=6
+51
+99
+=5
+77
+55
+69
+75
+=4
+53
+57
+59
+63
+65
+67
+71
+73
+79
+81
+85
+87
+91
+95
+97
+=3
+61
+89
+93
+!83
+
+## Name a two-digit number that has a 7 in it.
+source: closed list (17, 27 ... 97 and 70 to 79)
+family: Math number pick
+=6
+77
+17
+=5
+27
+70
+47
+=4
+37
+57
+67
+71
+72
+75
+76
+=3
+73
+!74
+78
+79
+87
+97
+
+## Name a famous invention.
+source: Claude estimate
+=6
+Light bulb
+Telephone | Phone
+Wheel
+=5
+Internet
+Computer
+Airplane
+Car
+Printing press
+=4
+Television | TV
+Radio
+Electricity
+Smartphone | iPhone
+Camera
+Steam engine
+Penicillin
+Vaccine
+Fire
+Microwave
+Refrigerator
+Gunpowder
+=3
+Compass
+Paper
+Clock
+Telescope
+Microscope
+Battery
+Calculator
+Piano
+Bicycle
+Train
+Rocket
+Satellite
+GPS
+Air conditioning
+Washing machine
+Typewriter
+X-ray
+Surfboard
+=2
+Telegraph
+Phonograph
+Cotton gin
+Transistor
+Laser
+Velcro
+Post-it note
+Zipper
+Eyeglasses
+Toilet
+Dynamite
+Barcode
+Microchip
+Ukulele
+Hang glider
+=1
+Abacus
+Astrolabe
+Sextant
+Aqualung
+!Theremin
+
+## Name a programming language.
+source: Wikipedia "List of programming languages" (widely used)
+=6
+Python
+Java
+=5
+JavaScript | JS
+C++ | C, C#
+HTML
+Scratch
+=4
+CSS
+SQL
+Swift
+Ruby
+PHP
+TypeScript
+Go | Golang
+Rust
+=3
+Kotlin
+R
+MATLAB
+Lua
+Perl
+Assembly
+Bash
+Dart
+Scala
+Visual Basic | VB
+Objective-C
+Julia
+Haskell
+=2
+Fortran
+COBOL
+Pascal
+Lisp
+Prolog
+Erlang
+Elixir
+Clojure
+F#
+OCaml
+Zig
+Solidity
+Groovy
+Delphi
+=1
+Forth
+Ada
+Smalltalk
+APL
+!Malbolge
+
+## Name a tech company.
+source: Claude estimate
+=6
+Apple
+Google
+=5
+Microsoft
+Amazon
+Meta | Facebook
+Samsung
+Tesla
+=4
+Nvidia
+Intel
+IBM
+Netflix
+Sony
+Nintendo
+OpenAI
+Anthropic
+Dell
+HP | Hewlett-Packard
+Uber
+=3
+Oracle
+Adobe
+Cisco
+AMD
+Spotify
+Snapchat | Snap
+TikTok | ByteDance
+Twitter | X
+Airbnb
+Salesforce
+Lenovo
+Huawei
+Xiaomi
+LG
+Qualcomm
+SpaceX
+Discord
+Roblox
+=2
+Dropbox
+Zoom
+Slack
+Pinterest
+Reddit
+PayPal
+Stripe
+Shopify
+Lyft
+DoorDash
+Palantir
+Asus
+Acer
+Logitech
+Canon
+Panasonic
+Toshiba
+Alibaba
+Tencent
+Baidu
+=1
+Atlassian
+Twilio
+Cloudflare
+Garmin
+!Hawaiian Telcom
+
+## Name a car brand.
+source: Claude estimate (car manufacturers)
+=6
+Toyota
+Honda
+=5
+Tesla
+Ford
+BMW
+Mercedes | Mercedes-Benz
+Chevrolet | Chevy
+=4
+Nissan
+Lexus
+Jeep
+Audi
+Subaru
+Mazda
+Hyundai
+Kia
+Volkswagen | VW
+Porsche
+Ferrari
+Lamborghini
+=3
+Dodge
+GMC
+Cadillac
+Acura
+Infiniti
+Volvo
+Mitsubishi
+Ram
+Lincoln
+Buick
+Chrysler
+Jaguar
+Land Rover
+Range Rover
+Rolls-Royce
+Bentley
+Maserati
+Mini
+Rivian
+Bugatti
+McLaren
+=2
+Genesis
+Aston Martin
+Alfa Romeo
+Fiat
+Lotus
+Polestar
+Lucid
+Pagani
+Koenigsegg
+Peugeot
+Renault
+Citroën | Citroen
+Saab
+Pontiac
+Hummer
+Scion
+Suzuki
+Isuzu
+Smart
+BYD
+=1
+Oldsmobile
+Plymouth
+Datsun
+DeLorean
+!Studebaker
+
+## Name a tool you might find in a toolbox.
+source: Claude estimate
+=6
+Hammer
+Screwdriver
+=5
+Wrench
+Pliers
+Tape measure | Measuring tape
+Drill
+Saw
+=4
+Nails
+Screws
+Level
+Allen wrench | Hex key
+Utility knife | Box cutter
+Duct tape
+Flashlight
+Socket wrench
+=3
+Vise grip
+Chisel
+File
+Sandpaper
+Clamp
+Crowbar
+Pry bar
+Stud finder
+Wire cutters
+Hacksaw
+Staple gun
+Mallet
+Wrench set
+Monkey wrench
+Pipe wrench
+=2
+Square
+Awl
+Plane
+Caulk gun
+Rasp
+Torx driver
+Multimeter
+Soldering iron
+Zip ties
+WD-40
+Putty knife
+Hand drill
+=1
+Spokeshave
+Nail set
+Chalk line
+Feeler gauge
+!Bradawl
+
+## Name a piece of science lab equipment.
+source: Claude estimate
+=6
+Beaker
+Microscope
+=5
+Test tube
+Bunsen burner
+Goggles | Safety goggles
+Flask
+Graduated cylinder
+=4
+Pipette
+Petri dish
+Thermometer
+Scale | Balance
+Funnel
+Erlenmeyer flask
+Lab coat
+Gloves
+Test tube rack
+=3
+Burette
+Tongs
+Hot plate
+Centrifuge
+Dropper
+Ring stand
+Stirring rod
+Spatula
+Mortar and pestle
+Watch glass
+Crucible
+Magnifying glass
+Fume hood
+Triple beam balance
+Slide
+=2
+Volumetric flask
+Desiccator
+Spectrometer
+Autoclave
+Pipettor
+Wash bottle
+Clamp
+Wire gauze
+Evaporating dish
+Bell jar
+Condenser
+Glovebox
+Incubator
+=1
+Kipp's apparatus
+Soxhlet extractor
+Buchner funnel
+Thiele tube
+!Dean-Stark apparatus
+
+## Name a vitamin or mineral (nutrient).
+source: NIH Office of Dietary Supplements
+=6
+Vitamin C
+Iron
+=5
+Vitamin D
+Calcium
+Vitamin A
+Protein
+Potassium
+=4
+Vitamin B12 | B12
+Zinc
+Vitamin E
+Magnesium
+Vitamin K
+Sodium
+Vitamin B
+Omega-3
+=3
+Folic acid | Folate, B9
+Vitamin B6 | B6
+Biotin | B7
+Niacin | B3
+Riboflavin | B2
+Thiamine | B1
+Iodine
+Phosphorus
+Fiber
+Electrolytes
+Selenium
+Copper
+=2
+Pantothenic acid | B5
+Manganese
+Chromium
+Molybdenum
+Fluoride
+Chloride
+Choline
+Sulfur
+Carbohydrates
+Collagen
+=1
+Cobalt
+!Boron
+
+## Name a color.
+source: Claude estimate
+=6
+Red
+Blue
+=5
+Green
+Yellow
+Purple
+Orange
+Pink
+Black
+=4
+White
+Brown
+Gray | Grey
+Teal
+Turquoise
+Navy | Navy blue
+Gold
+Silver
+Magenta
+Maroon
+Cyan
+=3
+Lavender
+Beige
+Violet
+Indigo
+Coral
+Lime
+Mint
+Peach
+Burgundy
+Crimson
+Aqua
+Tan
+Cream
+Olive
+Mauve
+Salmon
+Scarlet
+Lilac
+Hot pink
+Neon green
+=2
+Periwinkle
+Chartreuse
+Fuchsia
+Ivory
+Khaki
+Ochre
+Sienna
+Taupe
+Amber
+Cerulean
+Azure
+Sky blue
+Emerald
+Jade
+Plum
+Mustard
+Rust
+Charcoal
+Champagne
+Sapphire
+=1
+Puce
+Vermilion
+Cobalt
+Celadon
+Eggplant
+Cerise
+!Gamboge
+
+## Name a metric (SI) prefix.
+source: International System of Units prefixes
+=6
+Kilo
+Milli
+=5
+Centi
+Mega
+Giga
+=4
+Micro
+Nano
+Tera
+Deci
+=3
+Pico
+Peta
+Hecto
+Deca | Deka
+=2
+Exa
+Femto
+Atto
+Zetta
+Yotta
+=1
+Zepto
+Yocto
+Ronna
+Quetta
+Ronto
+!Quecto
+
+## Name a famous spacecraft or space mission.
+source: Claude estimate (NASA and international missions)
+=6
+Apollo 11
+Space Shuttle
+=5
+Apollo 13
+International Space Station | ISS
+Hubble | Hubble Space Telescope
+Voyager | Voyager 1
+James Webb | James Webb Space Telescope, JWST
+=4
+Sputnik
+Challenger
+Columbia
+Discovery
+Curiosity
+Perseverance
+Artemis
+SpaceX Dragon | Crew Dragon
+Falcon 9
+Starship
+Apollo
+Mercury | Project Mercury
+=3
+Gemini | Project Gemini
+Voyager 2
+New Horizons
+Opportunity
+Spirit
+Cassini
+Juno
+Ingenuity
+Atlantis
+Endeavour
+Skylab
+Mir
+Vostok 1
+Pathfinder
+Kepler
+Saturn V
+=2
+Rosetta
+Galileo
+Pioneer 10
+Viking
+Chandrayaan
+Chang'e
+Tiangong
+Hayabusa
+Parker Solar Probe
+OSIRIS-REx
+Dawn
+Messenger
+Magellan
+Soyuz
+=1
+Luna 9
+Venera
+Giotto
+Ulysses
+!Mariner 4
+
+## Name a source of energy.
+source: Claude estimate
+=6
+Solar
+Wind
+=5
+Coal
+Oil | Petroleum
+Natural gas
+Nuclear
+Hydroelectric | Hydro, Water
+=4
+Geothermal
+Gas | Gasoline
+Electricity
+Battery
+Biomass
+Hydrogen
+Fire
+Wood
+=3
+Tidal
+Wave energy | Waves
+Biofuel
+Ethanol
+Diesel
+Propane
+Uranium
+Fusion
+Fission
+Food
+Sun
+=2
+Kerosene
+Methane
+Landfill gas
+Ocean thermal | OTEC
+Biodiesel
+Peat
+Steam
+Thorium
+Muscle
+Static electricity
+=1
+Antimatter
+Dark energy
+Kinetic energy
+!Osmotic power

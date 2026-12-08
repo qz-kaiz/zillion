@@ -152,7 +152,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     const daily = opts.daily;
     const dailyDone = daily ? !!daily.saved(daily.key()) : true;
     const status = h('p', { class: 'form-error', role: 'status' });
-    const blast = h('button', { class: 'btn btn-primary btn-blast', autofocus: true }, 'Blast off');
+    const blast = h('button', { class: `btn btn-primary btn-blast${dailyDone ? '' : ' btn-daily'}`, autofocus: true }, 'Blast off');
     let starting = false;
     // Everyone's first flight of the day is today's Daily Zillion; after
     // that, Blast off goes to Unlimited (endless Solo flights).
@@ -198,26 +198,14 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     );
     return h(
       'main',
-      { class: 'screen start' },
+      { class: daily ? 'screen start has-board' : 'screen start' },
       h(
         'div',
         { class: 'start-hero' },
         h('h1', { class: 'logo' }, 'ZILLION'),
         orbit,
         blast,
-        h(
-          'p',
-          { class: 'blast-next' },
-          ...(daily
-            ? dailyDone
-              ? ['Today’s Zillion ✓ · Next up: ', h('b', {}, 'Unlimited')]
-              : ['First up: ', h('b', {}, 'Today’s Zillion'), ' · same 7 for all']
-            : ['Unlimited flights']),
-        ),
         status,
-        daily
-          ? h('button', { class: 'link-btn inline', type: 'button', onclick: () => show(dailyBoard(daily.key())) }, 'Daily leaderboard')
-          : null,
         opts.onParty
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
           : null,
@@ -232,6 +220,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
             )
           : null,
       ),
+      daily ? homeBoard(daily) : null,
       h('p', { class: 'start-foot' }, '★ one in a zillion ★'),
     );
   }
@@ -582,38 +571,74 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   }
 
   // ---------- Daily Zillion ----------
+  /** Leaderboard rows into an <ol>. */
+  function fillBoard(list: HTMLElement, rows: BoardRow[], empty = 'No scores yet. Be the first!'): void {
+    if (!rows.length) {
+      list.replaceChildren(h('li', { class: 'board-empty' }, empty));
+      return;
+    }
+    let prev = 0;
+    list.replaceChildren(
+      ...rows.map((r) => {
+        const gap = prev && r.rank > prev + 1 && r.me;
+        prev = r.rank;
+        return h(
+          'li',
+          { class: `board-row${r.me ? ' me' : ''}${r.rank <= 3 ? ` top${r.rank}` : ''}${gap ? ' gap' : ''}` },
+          h('span', { class: 'board-rank' }, `#${r.rank}`),
+          h('span', { class: 'board-name' }, r.name, r.me ? h('small', {}, ' (you)') : null),
+          h(
+            'span',
+            { class: 'board-plutos', title: 'Plutos' },
+            r.plutos ? h('img', { src: bodyDataUrl('pluto', 5), alt: 'Pluto', class: 'planet-dot' }) : null,
+            r.plutos ? `×${r.plutos}` : '',
+          ),
+          h('span', { class: 'board-score' }, String(r.score), r.days !== undefined ? h('small', {}, ` · ${r.days}d`) : null),
+        );
+      }),
+    );
+  }
+
+  /** Home screen leaderboard: always visible, Today / All time. */
+  function homeBoard(daily: DailyHooks): HTMLElement {
+    const key = daily.key();
+    const list = h('ol', { class: 'board' }, h('li', { class: 'board-empty' }, 'Loading…'));
+    const tabs = h('nav', { class: 'mc-tabs board-tabs', role: 'tablist' });
+    const load = (tab: 'today' | 'all') => {
+      tabs.replaceChildren(
+        ...(['today', 'all'] as const).map((id) =>
+          h(
+            'button',
+            { class: `mc-tab${tab === id ? ' on' : ''}`, role: 'tab', type: 'button', 'aria-selected': tab === id ? 'true' : 'false', onclick: () => load(id) },
+            id === 'today' ? 'Today' : 'All time',
+          ),
+        ),
+      );
+      list.replaceChildren(h('li', { class: 'board-empty' }, 'Loading…'));
+      const rows = tab === 'today' ? daily.board.today(key, daily.playerId) : daily.board.allTime(daily.playerId);
+      void rows
+        .then((r) => fillBoard(list, r.slice(0, 10).concat(r.slice(10).filter((x) => x.me)), tab === 'today' ? 'No scores yet today. Be the first!' : 'No scores yet.'))
+        .catch(() => list.replaceChildren(h('li', { class: 'board-empty' }, 'Leaderboard offline right now.')));
+    };
+    load('today');
+    return h(
+      'aside',
+      { class: 'home-board', 'aria-label': 'Daily leaderboard' },
+      h('h2', { class: 'home-board-title' }, retro3d('LEADER', 'small'), retro3d('BOARD', 'small alt')),
+      h('p', { class: 'home-board-day' }, dayLabel(key)),
+      tabs,
+      list,
+      h('p', { class: 'board-next' }, `Next Daily in ${countdownText(daily.msUntilNext())}`),
+    );
+  }
+
   function dailyBoard(key: string, tab: 'today' | 'all' = 'today'): HTMLElement {
     const daily = opts.daily!;
     scene.setDrift();
     setScreen('solo-end');
     const mine = daily.saved(key);
     const list = h('ol', { class: 'board' }, h('li', { class: 'board-empty' }, 'Loading…'));
-    const fill = (rows: BoardRow[]) => {
-      if (!rows.length) {
-        list.replaceChildren(h('li', { class: 'board-empty' }, 'No scores yet. Be the first!'));
-        return;
-      }
-      let prev = 0;
-      list.replaceChildren(
-        ...rows.map((r) => {
-          const gap = prev && r.rank > prev + 1 && r.me;
-          prev = r.rank;
-          return h(
-            'li',
-            { class: `board-row${r.me ? ' me' : ''}${r.rank <= 3 ? ` top${r.rank}` : ''}${gap ? ' gap' : ''}` },
-            h('span', { class: 'board-rank' }, `#${r.rank}`),
-            h('span', { class: 'board-name' }, r.name, r.me ? h('small', {}, ' (you)') : null),
-            h(
-              'span',
-              { class: 'board-plutos', title: 'Plutos' },
-              r.plutos ? h('img', { src: bodyDataUrl('pluto', 5), alt: 'Pluto', class: 'planet-dot' }) : null,
-              r.plutos ? `×${r.plutos}` : '',
-            ),
-            h('span', { class: 'board-score' }, String(r.score), r.days !== undefined ? h('small', {}, ` · ${r.days}d`) : null),
-          );
-        }),
-      );
-    };
+    const fill = (rows: BoardRow[]) => fillBoard(list, rows);
     const load = tab === 'today' ? daily.board.today(key, daily.playerId) : daily.board.allTime(daily.playerId);
     void load.then(fill).catch(() => {
       list.replaceChildren(h('li', { class: 'board-empty' }, 'Leaderboard offline right now. Your score is saved and will count once it’s back.'));

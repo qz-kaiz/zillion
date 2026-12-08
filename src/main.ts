@@ -12,10 +12,10 @@ import { clearSessionName, sessionName, setSessionName } from './services/identi
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { fetchAnswerAdditions } from './services/answerAdditions';
 import { applyAdditions } from './core/additions';
-import { mountApp } from './ui/app';
+import { mountApp, type SoloApp } from './ui/app';
 import { dailyKey, dailyQuestions, msUntilNextDaily } from './core/daily';
 import { createSupabaseLeaderboard, saveDaily, savedDaily } from './services/leaderboard';
-import { mountParty } from './ui/party/partyApp';
+import { mountParty, type PartyApp } from './ui/party/partyApp';
 import { PartyController, promptsAvailable } from './services/partyController';
 import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
@@ -69,10 +69,30 @@ const root = document.querySelector<HTMLElement>('#app')!;
 // Add ?local to the address to test Rocket Party across tabs on one device.
 const localRooms = new URLSearchParams(location.search).has('local');
 
-let stopSolo: (() => void) | null = null;
+let soloApp: SoloApp | null = null;
+let partyApp: PartyApp | null = null;
+
+// Settings' Home button and the ZILLION logo both come here. Solo restarts
+// fresh on its home screen; Rocket Party leaves the room, which lands on Solo's home.
+const settings = mountSettings({
+  go: () => {
+    if (partyApp) {
+      partyApp.exit();
+      return;
+    }
+    events.quitOpenRound();
+    soloApp?.stop();
+    solo();
+  },
+  atHome: () => !partyApp && soloApp?.place() === 'home',
+  leaveWarning: () => {
+    if (partyApp) return partyApp.leaveWarning();
+    return soloApp?.place() === 'flight' ? 'This flight ends here and its answers won’t count.' : null;
+  },
+});
 
 function solo() {
-  stopSolo = mountApp(
+  soloApp = mountApp(
     root,
     async () => {
       const { questions, rarity } = await content;
@@ -83,6 +103,7 @@ function solo() {
     },
     {
       onParty: () => void party(),
+      onHome: () => settings.goHome(),
       name: { get: () => sessionName(), set: (raw) => setSessionName(raw) },
       daily: {
         key: () => dailyKey(Date.now()),
@@ -113,10 +134,10 @@ function solo() {
 
 async function party() {
   const { questions, rarity } = await content;
-  stopSolo?.();
-  stopSolo = null;
+  soloApp?.stop();
+  soloApp = null;
   events.quitOpenRound();
-  mountParty(root, {
+  partyApp = mountParty(root, {
     controller: () => {
       const c = new PartyController({
         questions,
@@ -133,6 +154,7 @@ async function party() {
     promptsFor: (genres) => promptsAvailable(questions, genres),
     onChangeName: () => clearSessionName(),
     onExit: () => {
+      partyApp = null;
       events.leftParty();
       solo();
     },
@@ -141,5 +163,4 @@ async function party() {
 
 unlockAudioOnGesture();
 installGlobalSounds();
-mountSettings();
 solo();

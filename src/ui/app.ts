@@ -49,18 +49,31 @@ export interface DailyHooks {
 
 export interface AppOptions {
   onParty?: () => void;
+  /** The ZILLION logo in the corner was clicked: head back to the home screen. */
+  onHome?: () => void;
   daily?: DailyHooks;
   /** The player's name for this visit. With it, the first screen asks for a name. */
   name?: NameStore;
 }
 
-export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: AppOptions = {}): () => void {
+/** Where the player is: the home screen, mid-flight (leaving loses the round), or a results page. */
+export type SoloPlace = 'home' | 'flight' | 'results';
+
+export interface SoloApp {
+  stop(): void;
+  place(): SoloPlace;
+}
+
+export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: AppOptions = {}): SoloApp {
   const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
   const layer = h('div', { class: 'layer' });
   root.replaceChildren(canvas, layer);
   const scene = new SpaceScene(canvas);
 
   let session!: GameSession;
+  let place: SoloPlace = 'home';
+  // False once unmounted: late timers and animations must not touch the screen or music.
+  let alive = true;
   let pending: Promise<GameSession> | null = Promise.resolve(newSession());
   let timer: number | undefined;
 
@@ -84,6 +97,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   // ---------- Entrance ----------
   // Pick a name once per visit. Solo, Daily and Rocket Party all use it.
   function entranceScreen(): HTMLElement {
+    place = 'home';
     scene.setDrift();
     setScreen('solo-start');
     const names = opts.name!;
@@ -140,6 +154,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     } else if (run.kind === 'daily') {
       session = await newSession();
     }
+    if (!alive) return;
     run = { kind: 'solo' };
     session.start();
     questionScreen();
@@ -147,6 +162,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
   function startScreen(): HTMLElement {
     if (opts.name && !opts.name.get()) return entranceScreen();
+    place = 'home';
     scene.setDrift();
     setScreen('solo-start');
     const daily = opts.daily;
@@ -171,6 +187,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
           await startSolo();
           return;
         }
+        if (!alive) return;
         run = { kind: 'daily', key };
         session.start();
         questionScreen();
@@ -227,6 +244,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
   // ---------- Question ----------
   function questionScreen(): void {
+    place = 'flight';
     scene.setPad();
     setScreen('solo-question');
     const q = session.currentQuestion()!;
@@ -295,22 +313,25 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       const fixed = canonical ? correctionFor(answer.raw, canonical) : null;
       const shown = fixed ?? answer.raw.trim();
       if (fixed) await showCorrection(answer.raw, fixed);
-      window.setTimeout(() => playSound('handoff'), 180);
+      if (!alive) return;
+      window.setTimeout(() => alive && playSound('handoff'), 180);
       await launchSequence(answer, shown);
+      if (!alive) return;
       revealScreen(q, answer, shown);
     };
     const finish = async (raw: string | null) => {
       if (done || busy) return;
       if (raw === null) {
         done = true;
-        await land(await session.timeout());
+        const answer = await session.timeout();
+        if (alive) await land(answer);
         return;
       }
       if (raw.trim()) playSound('submit');
       busy = true;
       const result = await session.attempt(raw);
       busy = false;
-      if (done) return;
+      if (done || !alive) return;
       if (result.kind === 'done') {
         await land(result.answer);
         return;
@@ -469,6 +490,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
   // ---------- Results ----------
   function endScreen(): void {
+    place = 'results';
     scene.setDrift();
     setScreen('solo-end');
     playSound('win');
@@ -634,6 +656,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
   function dailyBoard(key: string, tab: 'today' | 'all' = 'today'): HTMLElement {
     const daily = opts.daily!;
+    place = 'results';
     scene.setDrift();
     setScreen('solo-end');
     const mine = daily.saved(key);
@@ -684,15 +707,25 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     return h(
       'header',
       { class: 'hud' },
-      h('span', { class: 'hud-logo' }, 'ZILLION'),
+      opts.onHome
+        ? h('button', { class: 'hud-logo', type: 'button', title: 'Home', 'aria-label': 'Zillion: go to the home screen', onclick: (e: Event) => {
+              // Don't also count as a tap-to-skip on the launch screen.
+              e.stopPropagation();
+              opts.onHome?.();
+            } }, 'ZILLION')
+        : h('span', { class: 'hud-logo' }, 'ZILLION'),
       h('div', { class: 'pips', 'aria-label': `Question ${index + 1} of ${total}` }, ...pips),
       h('span', { class: 'hud-score' }, String(session.totalScore()), h('small', {}, ' PTS')),
     );
   }
 
   show(startScreen());
-  return () => {
-    stopTimer();
-    scene.destroy();
+  return {
+    stop: () => {
+      alive = false;
+      stopTimer();
+      scene.destroy();
+    },
+    place: () => place,
   };
 }

@@ -50,7 +50,14 @@ const rememberRoom = (code: string | null) =>
 const COMPACT_TAGS = 6;
 
 
-export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
+export interface PartyApp {
+  /** Leave the room and go back to Solo. */
+  exit(): void;
+  /** What leaving now would cost, or null in the menu where nothing is lost. */
+  leaveWarning(): string | null;
+}
+
+export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
   const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
   const layer = h('div', { class: 'layer party' });
   const tags = h('div', { class: 'rocket-tags', 'aria-hidden': 'true' });
@@ -151,7 +158,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     window.setTimeout(() => el.remove(), big ? 2600 : 1900);
   };
 
+  let gone = false;
   const exit = () => {
+    if (gone) return;
+    gone = true;
     rememberRoom(null);
     cancelAnimationFrame(raf);
     window.clearTimeout(resultsTimer);
@@ -699,6 +709,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       count.classList.add('pop');
       playSound('countdown');
       await wait(800);
+      if (gone) return;
     }
     count.textContent = 'LIFTOFF!';
     count.classList.add('go');
@@ -896,7 +907,16 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   }
 
   menu();
-  return exit;
+  return {
+    exit,
+    leaveWarning: () => {
+      if (shownPhase === 'menu' || !view?.state) return null;
+      const code = view.state.roomCode;
+      return shownPhase === 'lobby'
+        ? `You'll leave room ${code}.`
+        : `You'll leave room ${code} and drop out of the game in progress.`;
+    },
+  };
 }
 
 function wait(ms: number) {

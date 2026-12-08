@@ -203,6 +203,19 @@ body {
   text-shadow: 0 2px 0 #000;
 }
 .hud-logo { color: var(--magenta); }
+button.hud-logo {
+  font: inherit;
+  letter-spacing: inherit;
+  text-shadow: inherit;
+  padding: 2px 4px;
+  margin: -2px -4px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: color 140ms ease, filter 140ms ease;
+}
+button.hud-logo:hover { color: #ff86bd; filter: drop-shadow(0 0 8px rgb(255 79 154 / 0.6)); }
+button.hud-logo:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
 .hud-score { color: var(--gold); font-variant-numeric: tabular-nums; }
 .hud small { font-size: 0.8em; color: var(--ink-soft); }
 
@@ -1095,6 +1108,10 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 .settings-form h2 { margin: 0; font-family: var(--font-pixel); font-size: 1.6rem; letter-spacing: 0.06em; }
 .settings-form .eyebrow { margin: 4px 0 -4px; }
 .settings-form .btn { margin-top: 6px; }
+.settings-form .settings-home { margin-top: 10px; }
+.settings-form .settings-home + .btn { margin-top: 0; }
+.leave-warning { margin: 0; color: var(--ink-soft); line-height: 1.45; }
+.leave-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 
 .vol-row { display: grid; grid-template-columns: 1fr 130px 44px 30px; align-items: center; gap: 10px; }
 .vol-row.master { padding-bottom: 10px; border-bottom: 2px dashed rgb(143 123 255 / 0.35); }

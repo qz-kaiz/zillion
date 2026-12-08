@@ -1,11 +1,22 @@
 // Settings: a gear button pinned to the corner of every screen that opens a
-// panel for sound. It lives on <body>, outside the screens, so it survives
-// screen changes in both Solo and Rocket Party.
+// panel for sound and a way back to the home screen. It lives on <body>,
+// outside the screens, so it survives screen changes in both Solo and Rocket Party.
 
 import { h } from './dom';
 import { getAudioSettings, playSound, setAudioSettings } from './sound';
 
-export function mountSettings() {
+/** How to get back to the home screen from wherever the player is. */
+export interface HomeNav {
+  /** Go to the home screen now. */
+  go(): void;
+  /** True when the home screen is already showing. */
+  atHome(): boolean;
+  /** Why leaving now would lose something (a round in flight, a party room), or null when it's safe. */
+  leaveWarning(): string | null;
+}
+
+/** Mounts the gear and its panel. Returns goHome, which asks first when leaving would lose progress. */
+export function mountSettings(nav?: HomeNav): { goHome: () => void } {
   const gear = h('button', { class: 'settings-gear', type: 'button', 'aria-label': 'Settings', title: 'Settings' }, '⚙\uFE0E');
   const dialog = h('dialog', { class: 'panel settings-dialog', 'aria-labelledby': 'settings-title' });
   document.body.append(gear, dialog);
@@ -57,9 +68,55 @@ export function mountSettings() {
         h('div', { class: 'vol-row' }, h('span', { class: 'vol-label' }, 'Music'), music.range, music.out, h('span')),
         h('label', { class: 'mute-row', for: 'set-mute' }, mute, h('span', {}, 'Mute all sounds')),
         h('p', { class: 'settings-credit' }, 'Sounds & music generated with ElevenLabs'),
+        nav && !nav.atHome()
+          ? h('button', { class: 'btn settings-home', type: 'button', onclick: () => goHome() }, '⌂\uFE0E Home screen')
+          : null,
         h('button', { class: 'btn btn-primary', type: 'submit' }, 'Done'),
       ),
     );
+  };
+
+  /** "Leave this game?" with Stay / Leave, in the same panel. */
+  const confirmLeave = (warning: string) => {
+    dialog.classList.remove('muted');
+    dialog.replaceChildren(
+      h(
+        'form',
+        { method: 'dialog', class: 'settings-form leave-form' },
+        h('h2', { id: 'settings-title' }, 'Go home?'),
+        h('p', { class: 'leave-warning' }, warning),
+        h(
+          'div',
+          { class: 'leave-actions' },
+          h('button', { class: 'btn', type: 'submit', autofocus: true }, 'Stay'),
+          h(
+            'button',
+            {
+              class: 'btn btn-primary',
+              type: 'button',
+              onclick: () => {
+                dialog.close();
+                nav?.go();
+              },
+            },
+            'Leave',
+          ),
+        ),
+      ),
+    );
+    if (!dialog.open) dialog.showModal();
+    dialog.querySelector<HTMLElement>('[autofocus]')?.focus();
+  };
+
+  const goHome = () => {
+    if (!nav) return;
+    const warning = nav.atHome() ? null : nav.leaveWarning();
+    if (warning) {
+      confirmLeave(warning);
+      return;
+    }
+    if (dialog.open) dialog.close();
+    if (!nav.atHome()) nav.go();
   };
 
   gear.addEventListener('click', () => {
@@ -72,4 +129,6 @@ export function mountSettings() {
   });
   // Don't let keys typed in settings leak into the game behind it.
   dialog.addEventListener('keydown', (e) => e.stopPropagation());
+
+  return { goHome };
 }

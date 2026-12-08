@@ -518,8 +518,7 @@
           "id": "advanced-pre-calculus",
           "canonical": "Advanced Pre-Calculus",
           "aliases": [
-            "Adv Pre-Calc",
-            "Adv Precalc"
+            "Adv Pre-Calc"
           ],
           "popularity": 30
         },
@@ -555,7 +554,6 @@
           "canonical": "Pre-Calculus",
           "aliases": [
             "Precalc",
-            "Pre-calc",
             "Pre-Calculus (BCP)"
           ],
           "popularity": 30
@@ -754,8 +752,7 @@
           "id": "ap-physics-1-and-2",
           "canonical": "AP Physics 1 & 2",
           "aliases": [
-            "AP Physics I & II",
-            "AP Physics I and II"
+            "AP Physics I & II"
           ],
           "popularity": 30
         },
@@ -1100,9 +1097,7 @@
         {
           "id": "u-s-history",
           "canonical": "U.S. History",
-          "aliases": [
-            "US History"
-          ],
+          "aliases": [],
           "popularity": 100
         },
         {
@@ -1464,7 +1459,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "queer-ya-historical-fiction"
     }
   ]
 }

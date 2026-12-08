@@ -4,7 +4,7 @@ import { createBlendedRarityProvider } from '../src/services/blendedRarity';
 import type { RarityProvider } from '../src/services/rarity';
 import { createSupabaseRarityProvider } from '../src/services/supabaseRarity';
 import { localPlayer } from '../src/services/player';
-import { destinationFor, shareOf } from '../src/core/scoring';
+import { shareOf } from '../src/core/scoring';
 
 const stats = (counts: Record<string, number>): RarityStats => ({
   questionId: 'q',
@@ -17,34 +17,21 @@ describe('createBlendedRarityProvider', () => {
   const prior = fixed(stats({ a: 90, b: 10 })); // a 90%, b 10%
 
   it('uses the prior alone when there are no real answers', async () => {
-    const p = createBlendedRarityProvider(fixed(stats({})), prior, { priorWeight: 200, selfWeight: 0 });
+    const p = createBlendedRarityProvider(fixed(stats({})), prior, { priorWeight: 200 });
     const s = await p.getStats('q');
     expect(shareOf(s, 'a')).toBeCloseTo(0.9);
     expect(shareOf(s, 'b')).toBeCloseTo(0.1);
   });
 
   it('lets real counts take over as they grow', async () => {
-    const p = createBlendedRarityProvider(fixed(stats({ b: 1800, a: 200 })), prior, { priorWeight: 200, selfWeight: 0 });
+    const p = createBlendedRarityProvider(fixed(stats({ b: 1800, a: 200 })), prior, { priorWeight: 200 });
     const s = await p.getStats('q');
     // (1800 + 20) / 2200 ≈ 0.83
     expect(shareOf(s, 'b')).toBeCloseTo(1820 / 2200);
   });
 
-  it('counts the asking player in, so a never-given answer is not rarer than the evidence allows', async () => {
-    const deepCut = fixed(stats({ a: 999_700, b: 300 })); // b: 0.03%, Pluto on its own
-    const share = async (real: Record<string, number>) =>
-      shareOf(await createBlendedRarityProvider(fixed(stats(real)), deepCut).getStats('q'), 'b');
-    // No real answers yet: (0.5 + 50 × 0.0003) / 50.5 ≈ 1% (Saturn), not Pluto.
-    expect(destinationFor(await share({}))!.id).toBe('saturn');
-    // 30 real answers, none of them b: Uranus; 100: Neptune.
-    expect(destinationFor(await share({ a: 30 }))!.id).toBe('uranus');
-    expect(destinationFor(await share({ a: 100 }))!.id).toBe('neptune');
-    // 1,000 real answers, none of them b: now it is one in a zillion.
-    expect(destinationFor(await share({ a: 1000 }))!.id).toBe('pluto');
-  });
-
   it('lets real counts outweigh the prior after about 50 answers', async () => {
-    const p = createBlendedRarityProvider(fixed(stats({ b: 50 })), prior, { selfWeight: 0 });
+    const p = createBlendedRarityProvider(fixed(stats({ b: 50 })), prior, {});
     // (50 + 5) / 100: real data (b 100%) already pulls b from 10% past 50%.
     expect(shareOf(await p.getStats('q'), 'b')).toBeCloseTo(0.55);
   });

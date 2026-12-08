@@ -24,7 +24,7 @@ import {
   planetTargetShare,
   tierSpread,
 } from '../../src/core/popularity';
-import { DESTINATIONS, destinationFor } from '../../src/core/scoring';
+import { DESTINATIONS, designatedPluto, destinationFor, playedShare } from '../../src/core/scoring';
 import { questionId, slug } from './build-hand-rated';
 
 export const QUESTION_COLUMNS = [
@@ -37,8 +37,8 @@ export const QUESTION_COLUMNS = [
   'Answers',
   'Rarities picked',
   'Top answer % (est)',
-  'Pluto chance (est)',
-  'Pluto answers (est)',
+  'Pluto answer',
+  'Neptune answers (est)',
   'Flags',
   'Similar prompts',
   'Notes',
@@ -62,13 +62,8 @@ export type AnswerRow = Record<(typeof ANSWER_COLUMNS)[number], string>;
 
 export const DEFAULT_TIME_SEC = 25;
 
-// Thresholds for the Flags column. Players aim for rare answers, so a long
-// list of Pluto answers is easy to hit even when few players would stumble on one.
-/** Pluto answers at or above which a question is flagged. */
-export const EASY_PLUTO_ANSWERS = 20;
-/** Share of players expected to land on Pluto above which a question is flagged. */
-export const EASY_PLUTO_CHANCE = 0.05;
-/** Fraction of answers on one planet (other than Pluto) above which a question is flagged. */
+// Thresholds for the Flags column.
+/** Fraction of answers on one planet above which a question is flagged. */
 export const PILE_UP = 0.5;
 /** Planets used at or below which a question is flagged. */
 export const NARROW_TIERS = 5;
@@ -122,43 +117,49 @@ export function similarPrompts(questions: Question[]): Map<string, string[]> {
 
 export interface QuestionStats {
   topShare: number;
-  plutoChance: number;
-  plutoAnswers: number;
+  /** Canonical name of the one Pluto answer. */
+  pluto: string;
+  neptuneAnswers: number;
   planets: Record<string, string>;
   flags: string[];
 }
 
-/** How the game's rarity model currently spreads a question's answers, and what looks weak. */
-export function questionStats(q: Question): QuestionStats {
+/** True when other answers are exactly as rare as the Pluto answer, so the automatic choice was arbitrary. */
+function plutoIsATie(q: Question, plutoId: string | null): boolean {
+  const p = q.validAnswers.find((a) => a.id === plutoId)?.popularity;
+  return p !== undefined && q.validAnswers.filter((a) => a.popularity === p).length > 1;
+}
+
+/**
+ * How the game's rarity model currently spreads a question's answers, and what
+ * looks weak. autoPluto: the Pluto answer was chosen automatically, not picked.
+ */
+export function questionStats(q: Question, autoPluto = !q.plutoAnswerId): QuestionStats {
   const flags: string[] = [];
+  const plutoId = designatedPluto(q);
+  const pluto = q.validAnswers.find((a) => a.id === plutoId)?.canonical ?? '';
   if (!hasPopularity(q)) {
-    return { topShare: 0, plutoChance: 0, plutoAnswers: 0, planets: {}, flags: ['No rarity data yet'] };
+    return { topShare: 0, pluto, neptuneAnswers: 0, planets: {}, flags: ['No rarity data yet'] };
   }
   const alpha = fitAlpha(q);
   const shares = estimatedShares(q, alpha);
   const planets: Record<string, string> = {};
-  let plutoChance = 0;
-  let plutoAnswers = 0;
+  let neptuneAnswers = 0;
   for (const [id, s] of Object.entries(shares)) {
-    const d = destinationFor(s)!;
+    const d = destinationFor(playedShare(s, id === plutoId))!;
     planets[id] = d.name;
-    if (d.id === 'pluto') {
-      plutoChance += s;
-      plutoAnswers++;
-    }
+    if (d.id === 'neptune') neptuneAnswers++;
   }
   const topShare = Math.max(...Object.values(shares));
   const n = q.validAnswers.length;
-  if (plutoAnswers >= EASY_PLUTO_ANSWERS)
-    flags.push(`Easy Pluto: ${plutoAnswers} answers (${pct(plutoAnswers / n)}) land on Pluto, so any deep cut scores 100`);
-  if (plutoChance > EASY_PLUTO_CHANCE) flags.push(`Easy Pluto: ~${pct(plutoChance)} of players would land there`);
+  if (autoPluto && plutoIsATie(q, plutoId)) flags.push(`Pluto picked automatically among equally rare answers: pick one in Rarity`);
   const perTier = new Map<string, number>();
   for (const p of Object.values(planets)) perTier.set(p, (perTier.get(p) ?? 0) + 1);
   const [bigTier, bigCount] = [...perTier].sort((a, b) => b[1] - a[1])[0]!;
-  if (bigCount / n > PILE_UP && bigTier !== 'Pluto') flags.push(`Pile-up: ${pct(bigCount / n)} of answers land on ${bigTier}`);
+  if (bigCount / n > PILE_UP) flags.push(`Pile-up: ${pct(bigCount / n)} of answers land on ${bigTier}`);
   if (perTier.size <= NARROW_TIERS) flags.push(`Narrow spread: answers use only ${perTier.size} of ${DESTINATIONS.length} planets`);
   flags.push(...tierSpread(q, alpha).problems.map((p) => p[0]!.toUpperCase() + p.slice(1)));
-  return { topShare, plutoChance, plutoAnswers, planets, flags };
+  return { topShare, pluto, neptuneAnswers, planets, flags };
 }
 
 /**
@@ -183,8 +184,8 @@ export function toSheet(questions: Question[]): { questions: QuestionRow[]; answ
       Answers: String(q.validAnswers.length),
       'Rarities picked': '',
       'Top answer % (est)': hasPopularity(q) ? pct(st.topShare) : '',
-      'Pluto chance (est)': hasPopularity(q) ? pct(st.plutoChance) : '',
-      'Pluto answers (est)': String(st.plutoAnswers),
+      'Pluto answer': st.pluto,
+      'Neptune answers (est)': String(st.neptuneAnswers),
       Flags: st.flags.join('; '),
       'Similar prompts': (similar.get(q.id) ?? []).join(', '),
       Notes: '',
@@ -276,6 +277,7 @@ function buildQuestion(
 ): Question {
   const validAnswers: ValidAnswer[] = [];
   const picks = new Map<string, number>();
+  let plutoPick: string | null = null;
   const owner = new Map<string, string>();
   const key = (s: string) => normalize(s).replace(/\s+/g, '');
   for (const r of rows) {
@@ -302,16 +304,24 @@ function buildQuestion(
     if (rarity) {
       const share = planetTargetShare(rarity);
       if (share === null) warnings.push(`${id}: "${canonical}" has unknown rarity "${rarity}"; ignored`);
-      else picks.set(aid, share);
+      else if (/^pluto$/i.test(rarity) && plutoPick) {
+        warnings.push(`${id}: "${canonical}" is a second Pluto pick (only one allowed); treated as Neptune`);
+        picks.set(aid, planetTargetShare('Neptune')!);
+      } else {
+        if (/^pluto$/i.test(rarity)) plutoPick = aid;
+        picks.set(aid, share);
+      }
     }
     const raw = Number((r['Popularity (data)'] ?? '').replace(/,/g, ''));
     const popularity = (r['Popularity (data)'] ?? '').trim() && Number.isFinite(raw) && raw > 0 ? raw : undefined;
     validAnswers.push({ id: aid, canonical, aliases, ...(popularity === undefined ? {} : { popularity }) });
   }
   const tags = [`genre:${genre}`, `source:${source}`];
-  const question: Question = { id, prompt, tags, timeLimitSec, validAnswers };
-  if (picks.size === 0) return question;
-  return withPickedRarities(question, picks, warnings);
+  let question: Question = { id, prompt, tags, timeLimitSec, validAnswers };
+  if (picks.size > 0) question = withPickedRarities(question, picks, warnings);
+  // Written out even when chosen automatically, so the JSON says which answer it is.
+  const pluto = plutoPick ?? designatedPluto(question);
+  return pluto ? { ...question, plutoAnswerId: pluto } : question;
 }
 
 /**
@@ -352,10 +362,11 @@ export function refreshComputed(
     const q = (r.ID && byId.get(r.ID.trim())) || (genre && byPrompt.get(`genre:${genre}|${(r.Prompt ?? '').trim()}`));
     if (!q) continue;
     r.ID = q.id;
-    const st = questionStats(q);
+    const picked = aRows.some((a) => (a['Question ID'] ?? '').trim() === q.id && /^pluto$/i.test((a.Rarity ?? '').trim()) && !isOff(a.Status));
+    const st = questionStats(q, !picked);
     r['Top answer % (est)'] = hasPopularity(q) ? pct(st.topShare) : '';
-    r['Pluto chance (est)'] = hasPopularity(q) ? pct(st.plutoChance) : '';
-    r['Pluto answers (est)'] = String(st.plutoAnswers);
+    r['Pluto answer'] = st.pluto;
+    r['Neptune answers (est)'] = String(st.neptuneAnswers);
     r.Flags = st.flags.join('; ');
     r['Similar prompts'] = (similar.get(q.id) ?? []).join(', ');
     const planets = st.planets;

@@ -274,7 +274,8 @@
           ],
           "popularity": 215055
         }
-      ]
+      ],
+      "plutoAnswerId": "new-orleans-saints"
     },
     {
       "id": "entertainment-nba-team",
@@ -534,7 +535,8 @@
           ],
           "popularity": 81243
         }
-      ]
+      ],
+      "plutoAnswerId": "phoenix-suns"
     },
     {
       "id": "entertainment-mlb-team",
@@ -788,7 +790,8 @@
           ],
           "popularity": 38250
         }
-      ]
+      ],
+      "plutoAnswerId": "arizona-diamondbacks"
     },
     {
       "id": "entertainment-nhl-team",
@@ -1059,7 +1062,8 @@
           "aliases": [],
           "popularity": 72056
         }
-      ]
+      ],
+      "plutoAnswerId": "buffalo-sabres"
     },
     {
       "id": "entertainment-d1-football-college",
@@ -2282,7 +2286,8 @@
           ],
           "popularity": 8326
         }
-      ]
+      ],
+      "plutoAnswerId": "missouri-state"
     },
     {
       "id": "entertainment-disney-pixar-movie",
@@ -2949,7 +2954,8 @@
           "aliases": [],
           "popularity": 10571
         }
-      ]
+      ],
+      "plutoAnswerId": "teacher-s-pet"
     },
     {
       "id": "entertainment-song-by-taylor-swift",
@@ -4142,7 +4148,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "innocent"
     },
     {
       "id": "entertainment-song-by-bruno-mars",
@@ -4507,7 +4514,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "liquor-store-blues"
     },
     {
       "id": "entertainment-song-by-drake",
@@ -5410,7 +5418,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "hotline"
     },
     {
       "id": "entertainment-marvel-hero",
@@ -5489,7 +5498,6 @@
           "canonical": "Doctor Strange",
           "aliases": [
             "Dr Strange",
-            "Dr. Strange",
             "Stephen Strange"
           ],
           "popularity": 52746
@@ -6429,7 +6437,8 @@
           "canonical": "Kurt Wagner",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "kingo"
     },
     {
       "id": "entertainment-marvel-movie",
@@ -6496,8 +6505,7 @@
           "id": "captain-america-the-winter-soldier",
           "canonical": "Captain America: The Winter Soldier",
           "aliases": [
-            "The Winter Soldier",
-            "Winter Soldier"
+            "The Winter Soldier"
           ],
           "popularity": 104863
         },
@@ -6711,7 +6719,8 @@
           ],
           "popularity": 1890539
         }
-      ]
+      ],
+      "plutoAnswerId": "ant-man-and-the-wasp"
     },
     {
       "id": "entertainment-pokemon",
@@ -8123,7 +8132,8 @@
           "aliases": [],
           "popularity": 3
         }
-      ]
+      ],
+      "plutoAnswerId": "ivysaur"
     },
     {
       "id": "entertainment-nintendo-character",
@@ -8150,7 +8160,6 @@
           "id": "princess-peach",
           "canonical": "Princess Peach",
           "aliases": [
-            "Peach",
             "Peach"
           ],
           "popularity": 100
@@ -8177,7 +8186,6 @@
           "id": "princess-zelda",
           "canonical": "Princess Zelda",
           "aliases": [
-            "Zelda",
             "Zelda"
           ],
           "popularity": 100
@@ -8240,7 +8248,6 @@
           "id": "fox-mccloud",
           "canonical": "Fox McCloud",
           "aliases": [
-            "Fox",
             "Fox"
           ],
           "popularity": 10
@@ -8255,7 +8262,6 @@
           "id": "princess-daisy",
           "canonical": "Princess Daisy",
           "aliases": [
-            "Daisy",
             "Daisy"
           ],
           "popularity": 10
@@ -10104,7 +10110,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "lakitu"
     },
     {
       "id": "entertainment-halftime-performer",
@@ -10169,8 +10176,7 @@
           "id": "jennifer-lopez",
           "canonical": "Jennifer Lopez",
           "aliases": [
-            "J.Lo",
-            "JLo"
+            "J.Lo"
           ],
           "popularity": 619397
         },
@@ -10775,7 +10781,8 @@
           "aliases": [],
           "popularity": 11642
         }
-      ]
+      ],
+      "plutoAnswerId": "michigan-marching-band"
     },
     {
       "id": "entertainment-best-picture",
@@ -11074,7 +11081,8 @@
           "aliases": [],
           "popularity": 14175
         }
-      ]
+      ],
+      "plutoAnswerId": "the-life-of-emile-zola"
     },
     {
       "id": "entertainment-board-or-card-game",
@@ -12185,7 +12193,8 @@
           "aliases": [],
           "popularity": 66667
         }
-      ]
+      ],
+      "plutoAnswerId": "throw-throw-burrito"
     },
     {
       "id": "entertainment-social-media-app",
@@ -12422,8 +12431,7 @@
           "id": "xiaohongshu",
           "canonical": "Xiaohongshu",
           "aliases": [
-            "RedNote",
-            "Red Note"
+            "RedNote"
           ],
           "popularity": 4310
         },
@@ -13076,7 +13084,8 @@
           "canonical": "Wink",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "poparazzi"
     },
     {
       "id": "entertainment-character-from-the-office",
@@ -13091,7 +13100,6 @@
           "id": "michael-scott",
           "canonical": "Michael Scott",
           "aliases": [
-            "Michael",
             "Michael"
           ],
           "popularity": 2000
@@ -13100,7 +13108,6 @@
           "id": "dwight-schrute",
           "canonical": "Dwight Schrute",
           "aliases": [
-            "Dwight",
             "Dwight"
           ],
           "popularity": 2000
@@ -13109,7 +13116,6 @@
           "id": "jim-halpert",
           "canonical": "Jim Halpert",
           "aliases": [
-            "Jim",
             "Jim"
           ],
           "popularity": 100
@@ -13119,8 +13125,7 @@
           "canonical": "Pam Beesly",
           "aliases": [
             "Pam",
-            "Pam Halpert",
-            "Pam"
+            "Pam Halpert"
           ],
           "popularity": 100
         },
@@ -13128,7 +13133,6 @@
           "id": "andy-bernard",
           "canonical": "Andy Bernard",
           "aliases": [
-            "Andy",
             "Andy"
           ],
           "popularity": 30
@@ -13137,7 +13141,6 @@
           "id": "kevin-malone",
           "canonical": "Kevin Malone",
           "aliases": [
-            "Kevin",
             "Kevin"
           ],
           "popularity": 30
@@ -13146,7 +13149,6 @@
           "id": "angela-martin",
           "canonical": "Angela Martin",
           "aliases": [
-            "Angela",
             "Angela"
           ],
           "popularity": 30
@@ -13155,7 +13157,6 @@
           "id": "oscar-martinez",
           "canonical": "Oscar Martinez",
           "aliases": [
-            "Oscar",
             "Oscar"
           ],
           "popularity": 30
@@ -13164,7 +13165,6 @@
           "id": "stanley-hudson",
           "canonical": "Stanley Hudson",
           "aliases": [
-            "Stanley",
             "Stanley"
           ],
           "popularity": 30
@@ -13173,7 +13173,6 @@
           "id": "ryan-howard",
           "canonical": "Ryan Howard",
           "aliases": [
-            "Ryan",
             "Ryan"
           ],
           "popularity": 10
@@ -13182,7 +13181,6 @@
           "id": "kelly-kapoor",
           "canonical": "Kelly Kapoor",
           "aliases": [
-            "Kelly",
             "Kelly"
           ],
           "popularity": 10
@@ -13191,7 +13189,6 @@
           "id": "creed-bratton",
           "canonical": "Creed Bratton",
           "aliases": [
-            "Creed",
             "Creed"
           ],
           "popularity": 10
@@ -13200,7 +13197,6 @@
           "id": "meredith-palmer",
           "canonical": "Meredith Palmer",
           "aliases": [
-            "Meredith",
             "Meredith"
           ],
           "popularity": 10
@@ -13209,7 +13205,6 @@
           "id": "phyllis-vance",
           "canonical": "Phyllis Vance",
           "aliases": [
-            "Phyllis",
             "Phyllis"
           ],
           "popularity": 10
@@ -13218,7 +13213,6 @@
           "id": "toby-flenderson",
           "canonical": "Toby Flenderson",
           "aliases": [
-            "Toby",
             "Toby"
           ],
           "popularity": 10
@@ -13227,7 +13221,6 @@
           "id": "erin-hannon",
           "canonical": "Erin Hannon",
           "aliases": [
-            "Erin",
             "Erin"
           ],
           "popularity": 10
@@ -13236,7 +13229,6 @@
           "id": "darryl-philbin",
           "canonical": "Darryl Philbin",
           "aliases": [
-            "Darryl",
             "Darryl"
           ],
           "popularity": 10
@@ -13245,7 +13237,6 @@
           "id": "jan-levinson",
           "canonical": "Jan Levinson",
           "aliases": [
-            "Jan",
             "Jan"
           ],
           "popularity": 10
@@ -13254,7 +13245,6 @@
           "id": "holly-flax",
           "canonical": "Holly Flax",
           "aliases": [
-            "Holly",
             "Holly"
           ],
           "popularity": 10
@@ -13263,7 +13253,6 @@
           "id": "gabe-lewis",
           "canonical": "Gabe Lewis",
           "aliases": [
-            "Gabe",
             "Gabe"
           ],
           "popularity": 3
@@ -13278,7 +13267,6 @@
           "id": "nellie-bertram",
           "canonical": "Nellie Bertram",
           "aliases": [
-            "Nellie",
             "Nellie"
           ],
           "popularity": 3
@@ -13287,7 +13275,6 @@
           "id": "karen-filippelli",
           "canonical": "Karen Filippelli",
           "aliases": [
-            "Karen",
             "Karen"
           ],
           "popularity": 3
@@ -13296,7 +13283,6 @@
           "id": "roy-anderson",
           "canonical": "Roy Anderson",
           "aliases": [
-            "Roy",
             "Roy"
           ],
           "popularity": 3
@@ -13319,7 +13305,6 @@
           "id": "mose-schrute",
           "canonical": "Mose Schrute",
           "aliases": [
-            "Mose",
             "Mose"
           ],
           "popularity": 3
@@ -13611,7 +13596,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "clark-green"
     },
     {
       "id": "entertainment-character-from-friends",
@@ -13626,7 +13612,6 @@
           "id": "rachel-green",
           "canonical": "Rachel Green",
           "aliases": [
-            "Rachel",
             "Rachel"
           ],
           "popularity": 2000
@@ -13635,7 +13620,6 @@
           "id": "ross-geller",
           "canonical": "Ross Geller",
           "aliases": [
-            "Ross",
             "Ross"
           ],
           "popularity": 2000
@@ -13644,7 +13628,6 @@
           "id": "monica-geller",
           "canonical": "Monica Geller",
           "aliases": [
-            "Monica",
             "Monica"
           ],
           "popularity": 100
@@ -13653,7 +13636,6 @@
           "id": "chandler-bing",
           "canonical": "Chandler Bing",
           "aliases": [
-            "Chandler",
             "Chandler"
           ],
           "popularity": 100
@@ -13662,7 +13644,6 @@
           "id": "joey-tribbiani",
           "canonical": "Joey Tribbiani",
           "aliases": [
-            "Joey",
             "Joey"
           ],
           "popularity": 100
@@ -13671,7 +13652,6 @@
           "id": "phoebe-buffay",
           "canonical": "Phoebe Buffay",
           "aliases": [
-            "Phoebe",
             "Phoebe"
           ],
           "popularity": 100
@@ -13692,7 +13672,6 @@
           "id": "mike-hannigan",
           "canonical": "Mike Hannigan",
           "aliases": [
-            "Mike",
             "Mike"
           ],
           "popularity": 10
@@ -13701,7 +13680,6 @@
           "id": "richard-burke",
           "canonical": "Richard Burke",
           "aliases": [
-            "Richard",
             "Richard"
           ],
           "popularity": 10
@@ -13710,7 +13688,6 @@
           "id": "emily-waltham",
           "canonical": "Emily Waltham",
           "aliases": [
-            "Emily",
             "Emily"
           ],
           "popularity": 3
@@ -13719,7 +13696,6 @@
           "id": "carol-willick",
           "canonical": "Carol Willick",
           "aliases": [
-            "Carol",
             "Carol"
           ],
           "popularity": 10
@@ -13728,7 +13704,6 @@
           "id": "susan-bunch",
           "canonical": "Susan Bunch",
           "aliases": [
-            "Susan",
             "Susan"
           ],
           "popularity": 3
@@ -13737,7 +13712,6 @@
           "id": "ben-geller",
           "canonical": "Ben Geller",
           "aliases": [
-            "Ben",
             "Ben"
           ],
           "popularity": 10
@@ -13746,7 +13720,6 @@
           "id": "emma-geller-green",
           "canonical": "Emma Geller-Green",
           "aliases": [
-            "Emma",
             "Emma"
           ],
           "popularity": 3
@@ -13755,7 +13728,6 @@
           "id": "ursula-buffay",
           "canonical": "Ursula Buffay",
           "aliases": [
-            "Ursula",
             "Ursula"
           ],
           "popularity": 10
@@ -13764,7 +13736,6 @@
           "id": "jack-geller",
           "canonical": "Jack Geller",
           "aliases": [
-            "Jack",
             "Jack"
           ],
           "popularity": 3
@@ -13773,7 +13744,6 @@
           "id": "judy-geller",
           "canonical": "Judy Geller",
           "aliases": [
-            "Judy",
             "Judy"
           ],
           "popularity": 3
@@ -13790,7 +13760,6 @@
           "id": "tag-jones",
           "canonical": "Tag Jones",
           "aliases": [
-            "Tag",
             "Tag"
           ],
           "popularity": 3
@@ -13799,7 +13768,6 @@
           "id": "paul-stevens",
           "canonical": "Paul Stevens",
           "aliases": [
-            "Paul",
             "Paul"
           ],
           "popularity": 3
@@ -13808,7 +13776,6 @@
           "id": "charlie-wheeler",
           "canonical": "Charlie Wheeler",
           "aliases": [
-            "Charlie",
             "Charlie"
           ],
           "popularity": 3
@@ -13829,7 +13796,6 @@
           "id": "mr-heckles",
           "canonical": "Mr. Heckles",
           "aliases": [
-            "Heckles",
             "Heckles"
           ],
           "popularity": 3
@@ -13838,8 +13804,6 @@
           "id": "joshua-burgin",
           "canonical": "Joshua Burgin",
           "aliases": [
-            "Joshua",
-            "Joshua",
             "Joshua"
           ],
           "popularity": 1
@@ -13848,7 +13812,6 @@
           "id": "barry-farber",
           "canonical": "Barry Farber",
           "aliases": [
-            "Barry",
             "Barry"
           ],
           "popularity": 3
@@ -13863,7 +13826,6 @@
           "id": "eddie-menuek",
           "canonical": "Eddie Menuek",
           "aliases": [
-            "Eddie",
             "Eddie"
           ],
           "popularity": 1
@@ -13872,7 +13834,6 @@
           "id": "estelle-leonard",
           "canonical": "Estelle Leonard",
           "aliases": [
-            "Estelle",
             "Estelle"
           ],
           "popularity": 3
@@ -13881,7 +13842,6 @@
           "id": "amy-green",
           "canonical": "Amy Green",
           "aliases": [
-            "Amy",
             "Amy"
           ],
           "popularity": 3
@@ -13890,7 +13850,6 @@
           "id": "jill-green",
           "canonical": "Jill Green",
           "aliases": [
-            "Jill",
             "Jill"
           ],
           "popularity": 1
@@ -13899,7 +13858,6 @@
           "id": "gavin-mitchell",
           "canonical": "Gavin Mitchell",
           "aliases": [
-            "Gavin",
             "Gavin"
           ],
           "popularity": 1
@@ -13908,7 +13866,6 @@
           "id": "pete-becker",
           "canonical": "Pete Becker",
           "aliases": [
-            "Pete",
             "Pete"
           ],
           "popularity": 1
@@ -14247,7 +14204,8 @@
           "aliases": [],
           "popularity": 3
         }
-      ]
+      ],
+      "plutoAnswerId": "joshua-burgin"
     },
     {
       "id": "entertainment-character-from-harry-potter",
@@ -14262,7 +14220,6 @@
           "id": "harry-potter",
           "canonical": "Harry Potter",
           "aliases": [
-            "Harry",
             "Harry"
           ],
           "popularity": 2000
@@ -14271,7 +14228,6 @@
           "id": "hermione-granger",
           "canonical": "Hermione Granger",
           "aliases": [
-            "Hermione",
             "Hermione"
           ],
           "popularity": 2000
@@ -14280,7 +14236,6 @@
           "id": "ron-weasley",
           "canonical": "Ron Weasley",
           "aliases": [
-            "Ron",
             "Ron"
           ],
           "popularity": 2000
@@ -14289,7 +14244,6 @@
           "id": "albus-dumbledore",
           "canonical": "Albus Dumbledore",
           "aliases": [
-            "Dumbledore",
             "Dumbledore"
           ],
           "popularity": 100
@@ -14299,8 +14253,7 @@
           "canonical": "Lord Voldemort",
           "aliases": [
             "Voldemort",
-            "Tom Riddle",
-            "Voldemort"
+            "Tom Riddle"
           ],
           "popularity": 100
         },
@@ -14308,7 +14261,6 @@
           "id": "severus-snape",
           "canonical": "Severus Snape",
           "aliases": [
-            "Snape",
             "Snape"
           ],
           "popularity": 100
@@ -14318,8 +14270,7 @@
           "canonical": "Draco Malfoy",
           "aliases": [
             "Draco",
-            "Malfoy",
-            "Draco"
+            "Malfoy"
           ],
           "popularity": 100
         },
@@ -14327,7 +14278,6 @@
           "id": "rubeus-hagrid",
           "canonical": "Rubeus Hagrid",
           "aliases": [
-            "Hagrid",
             "Hagrid"
           ],
           "popularity": 100
@@ -14336,7 +14286,6 @@
           "id": "sirius-black",
           "canonical": "Sirius Black",
           "aliases": [
-            "Sirius",
             "Sirius"
           ],
           "popularity": 30
@@ -14351,7 +14300,6 @@
           "id": "neville-longbottom",
           "canonical": "Neville Longbottom",
           "aliases": [
-            "Neville",
             "Neville"
           ],
           "popularity": 30
@@ -14360,7 +14308,6 @@
           "id": "luna-lovegood",
           "canonical": "Luna Lovegood",
           "aliases": [
-            "Luna",
             "Luna"
           ],
           "popularity": 30
@@ -14369,7 +14316,6 @@
           "id": "ginny-weasley",
           "canonical": "Ginny Weasley",
           "aliases": [
-            "Ginny",
             "Ginny"
           ],
           "popularity": 30
@@ -14378,7 +14324,6 @@
           "id": "fred-weasley",
           "canonical": "Fred Weasley",
           "aliases": [
-            "Fred",
             "Fred"
           ],
           "popularity": 10
@@ -14387,7 +14332,6 @@
           "id": "george-weasley",
           "canonical": "George Weasley",
           "aliases": [
-            "George",
             "George"
           ],
           "popularity": 10
@@ -14396,7 +14340,6 @@
           "id": "minerva-mcgonagall",
           "canonical": "Minerva McGonagall",
           "aliases": [
-            "McGonagall",
             "McGonagall"
           ],
           "popularity": 30
@@ -14405,7 +14348,6 @@
           "id": "bellatrix-lestrange",
           "canonical": "Bellatrix Lestrange",
           "aliases": [
-            "Bellatrix",
             "Bellatrix"
           ],
           "popularity": 30
@@ -14414,7 +14356,6 @@
           "id": "remus-lupin",
           "canonical": "Remus Lupin",
           "aliases": [
-            "Lupin",
             "Lupin"
           ],
           "popularity": 10
@@ -14423,7 +14364,6 @@
           "id": "cedric-diggory",
           "canonical": "Cedric Diggory",
           "aliases": [
-            "Cedric",
             "Cedric"
           ],
           "popularity": 10
@@ -14432,7 +14372,6 @@
           "id": "dolores-umbridge",
           "canonical": "Dolores Umbridge",
           "aliases": [
-            "Umbridge",
             "Umbridge"
           ],
           "popularity": 10
@@ -14441,7 +14380,6 @@
           "id": "lucius-malfoy",
           "canonical": "Lucius Malfoy",
           "aliases": [
-            "Lucius",
             "Lucius"
           ],
           "popularity": 10
@@ -14488,7 +14426,6 @@
           "id": "percy-weasley",
           "canonical": "Percy Weasley",
           "aliases": [
-            "Percy",
             "Percy"
           ],
           "popularity": 3
@@ -14533,7 +14470,6 @@
           "id": "nymphadora-tonks",
           "canonical": "Nymphadora Tonks",
           "aliases": [
-            "Tonks",
             "Tonks"
           ],
           "popularity": 3
@@ -14551,7 +14487,6 @@
           "id": "gilderoy-lockhart",
           "canonical": "Gilderoy Lockhart",
           "aliases": [
-            "Lockhart",
             "Lockhart"
           ],
           "popularity": 3
@@ -14620,7 +14555,6 @@
           "id": "moaning-myrtle",
           "canonical": "Moaning Myrtle",
           "aliases": [
-            "Myrtle",
             "Myrtle"
           ],
           "popularity": 3
@@ -14641,7 +14575,6 @@
           "id": "quirinus-quirrell",
           "canonical": "Quirinus Quirrell",
           "aliases": [
-            "Quirrell",
             "Quirrell"
           ],
           "popularity": 3
@@ -14650,7 +14583,6 @@
           "id": "horace-slughorn",
           "canonical": "Horace Slughorn",
           "aliases": [
-            "Slughorn",
             "Slughorn"
           ],
           "popularity": 1
@@ -14659,7 +14591,6 @@
           "id": "gellert-grindelwald",
           "canonical": "Gellert Grindelwald",
           "aliases": [
-            "Grindelwald",
             "Grindelwald",
             "Gellert"
           ],
@@ -15531,7 +15462,8 @@
           "aliases": [],
           "popularity": 3
         }
-      ]
+      ],
+      "plutoAnswerId": "crookshanks"
     },
     {
       "id": "entertainment-character-from-spongebob-squarepants",
@@ -15546,10 +15478,7 @@
           "id": "spongebob-squarepants",
           "canonical": "SpongeBob SquarePants",
           "aliases": [
-            "SpongeBob",
-            "Spongebob",
-            "SpongeBob",
-            "Spongebob"
+            "SpongeBob"
           ],
           "popularity": 2000
         },
@@ -15557,7 +15486,6 @@
           "id": "patrick-star",
           "canonical": "Patrick Star",
           "aliases": [
-            "Patrick",
             "Patrick"
           ],
           "popularity": 2000
@@ -15566,7 +15494,6 @@
           "id": "squidward-tentacles",
           "canonical": "Squidward Tentacles",
           "aliases": [
-            "Squidward",
             "Squidward"
           ],
           "popularity": 100
@@ -15577,7 +15504,6 @@
           "aliases": [
             "Eugene Krabs",
             "Krabs",
-            "Eugene Krabs",
             "Mister Krabs"
           ],
           "popularity": 100
@@ -15586,7 +15512,6 @@
           "id": "sandy-cheeks",
           "canonical": "Sandy Cheeks",
           "aliases": [
-            "Sandy",
             "Sandy"
           ],
           "popularity": 100
@@ -15595,7 +15520,6 @@
           "id": "plankton",
           "canonical": "Plankton",
           "aliases": [
-            "Sheldon Plankton",
             "Sheldon Plankton"
           ],
           "popularity": 100
@@ -15604,7 +15528,6 @@
           "id": "gary",
           "canonical": "Gary",
           "aliases": [
-            "Gary the Snail",
             "Gary the Snail"
           ],
           "popularity": 30
@@ -15619,7 +15542,6 @@
           "id": "pearl-krabs",
           "canonical": "Pearl Krabs",
           "aliases": [
-            "Pearl",
             "Pearl"
           ],
           "popularity": 10
@@ -15636,7 +15558,6 @@
           "id": "larry-the-lobster",
           "canonical": "Larry the Lobster",
           "aliases": [
-            "Larry",
             "Larry"
           ],
           "popularity": 3
@@ -15657,7 +15578,6 @@
           "id": "patchy-the-pirate",
           "canonical": "Patchy the Pirate",
           "aliases": [
-            "Patchy",
             "Patchy"
           ],
           "popularity": 3
@@ -15672,7 +15592,6 @@
           "id": "king-neptune",
           "canonical": "King Neptune",
           "aliases": [
-            "Neptune",
             "Neptune"
           ],
           "popularity": 3
@@ -15681,7 +15600,6 @@
           "id": "squilliam-fancyson",
           "canonical": "Squilliam Fancyson",
           "aliases": [
-            "Squilliam",
             "Squilliam"
           ],
           "popularity": 3
@@ -15980,7 +15898,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "man-ray"
     },
     {
       "id": "entertainment-apex-legend",
@@ -16155,7 +16074,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "sparrow"
     },
     {
       "id": "entertainment-call-of-duty-game",
@@ -16379,7 +16299,8 @@
           ],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "call-of-duty-2"
     }
   ]
 }

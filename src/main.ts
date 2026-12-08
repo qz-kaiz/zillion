@@ -5,6 +5,7 @@ import type { RarityProvider } from './services/rarity';
 import { pickQuestions } from './core/round';
 import { createGameSession } from './core/session';
 import { createBlendedRarityProvider } from './services/blendedRarity';
+import { createOnePlutoRarityProvider } from './services/onePlutoRarity';
 import { createPopularityRarityProvider } from './services/popularityRarity';
 import { localPlayer } from './services/player';
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
@@ -39,12 +40,14 @@ const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider 
   const questions = questionBank.questions;
   // Until a question has about 50 real answers, the popularity estimate fills in.
   const prior = createPopularityRarityProvider(questions);
-  const rarity = createBlendedRarityProvider(real, prior, {
+  const blended = createBlendedRarityProvider(real, prior, {
     onError: (err) => {
       console.warn('[zillion] rarity backend unavailable, using estimates', err);
       tracker.track('backend_error', { op: 'rarity', msg: cleanMessage(err) });
     },
   });
+  // Each prompt has one designated Pluto answer; everything else stops at Neptune.
+  const rarity = createOnePlutoRarityProvider(blended, questions);
   return { questions, rarity };
 });
 const player = localPlayer();

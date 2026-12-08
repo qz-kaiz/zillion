@@ -1,6 +1,8 @@
 // Made-up numbers for previewing the dashboard layout (admin.html?demo).
 // The page shows a "Sample data" banner whenever these are used.
 
+import type { Question } from '../core/model';
+import type { Decision, ReviewBackend, Unmatched } from './review';
 import type { Dashboard } from './summary';
 
 export function sampleDashboard(days = 30, seed = 7): Dashboard {
@@ -60,5 +62,58 @@ export function sampleDashboard(days = 30, seed = 7): Dashboard {
       { kind: 'error', sub: 'load', msg: 'audio failed to load', src: 'victory.mp3', n: 2, visitors: 2, last_seen: new Date(Date.now() - 3600e3 * 50).toISOString() },
     ],
     answers: { stored_range: Math.round(completed * 7.3), invalid_range: Math.round(completed * 1.1), stored_all: Math.round(completed * 9) },
+  };
+}
+
+// ---------------------------------------------------------------- review panel
+
+/** Made-up unmatched answers on real prompts, with an in-memory backend. */
+export function sampleReviewBackend(loadQuestions: () => Promise<readonly Question[]>): ReviewBackend {
+  let rows: Unmatched[] | null = null;
+  const decisions: Decision[] = [];
+  const ago = (h: number) => new Date(Date.now() - h * 3600e3).toISOString();
+  const typos = (s: string) => (s.length > 5 ? s.slice(0, 2) + s.slice(3) : s + s.slice(-1));
+  async function seed() {
+    if (rows) return rows;
+    const qs = (await loadQuestions()).filter((q) => !q.tags.includes('genre:nsfw')).slice(0, 6);
+    const extra = [['pineapple chunks', 14], ['bbq chicken', 9], ['anchovies'], ['lol', 2], ['idk', 3], ['corn', 4]] as const;
+    rows = qs.flatMap((q, i) => {
+      const a = q.validAnswers[(i * 3) % q.validAnswers.length]!;
+      return [
+        { question_id: q.id, typed: typos(a.canonical.toLowerCase()), sample: typos(a.canonical), times: 12 - i, players: 9 - i, last_seen: ago(i + 1) },
+        { question_id: q.id, typed: extra[i]![0], sample: extra[i]![0], times: (extra[i]![1] ?? 1) + 1, players: extra[i]![1] ?? 1, last_seen: ago(5 * i + 2) },
+      ];
+    });
+    return rows;
+  }
+  const without = (u: Unmatched) => !decisions.some((d) => d.question_id === u.question_id && d.typed === u.typed);
+  return {
+    unmatched: async () => (await seed()).filter(without),
+    decisions: async () => [...decisions],
+    async decide(d) {
+      const u = (await seed()).find((r) => r.question_id === d.question_id && r.typed === d.typed);
+      const rec: Decision = {
+        question_id: d.question_id,
+        typed: d.typed,
+        decision: d.decision,
+        answer_id: d.decision === 'dismissed' ? null : d.answer_id ?? null,
+        label: d.decision === 'valid' ? d.label ?? null : null,
+        planet: d.decision === 'valid' ? d.planet ?? null : null,
+        backfilled: d.decision === 'dismissed' ? 0 : u?.players ?? 0,
+        decided_at: new Date().toISOString(),
+        synced_at: null,
+      };
+      decisions.unshift(rec);
+      return rec;
+    },
+    async undo(q, typed) {
+      const i = decisions.findIndex((d) => d.question_id === q && d.typed === typed);
+      if (i >= 0) decisions.splice(i, 1);
+    },
+    async markSynced() {
+      let n = 0;
+      for (const d of decisions) if (d.decision !== 'dismissed' && !d.synced_at) ((d.synced_at = new Date().toISOString()), n++);
+      return n;
+    },
   };
 }

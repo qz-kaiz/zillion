@@ -10,6 +10,8 @@ import { createPopularityRarityProvider } from './services/popularityRarity';
 import { localPlayer } from './services/player';
 import { clearSessionName, sessionName, setSessionName } from './services/identity';
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
+import { fetchAnswerAdditions } from './services/answerAdditions';
+import { applyAdditions } from './core/additions';
 import { mountApp } from './ui/app';
 import { dailyKey, dailyQuestions, msUntilNextDaily } from './core/daily';
 import { createSupabaseLeaderboard, saveDaily, savedDaily } from './services/leaderboard';
@@ -39,8 +41,15 @@ addEventListener('pagehide', () => {
 // The question bank is most of the code by size, so it loads in its own file
 // while the start screen is already up. Nothing needs it until a game starts.
 const real = createSupabaseRarityProvider({ url: SUPABASE_URL, key: SUPABASE_KEY });
-const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider }> = import('./content').then(({ questionBank }) => {
+// Answers the owner accepted on the dashboard since the last sheet sync count
+// right away; the lookup gives up after a couple of seconds.
+const additions = fetchAnswerAdditions({ url: SUPABASE_URL, key: SUPABASE_KEY });
+const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider }> = Promise.all([
+  import('./content'),
+  additions,
+]).then(([{ questionBank }, extra]) => {
   const questions = questionBank.questions;
+  applyAdditions(questions, extra);
   // Until a question has about 50 real answers, the popularity estimate fills in.
   const prior = createPopularityRarityProvider(questions);
   const blended = createBlendedRarityProvider(real, prior, {

@@ -47,6 +47,10 @@ IP address, user agent string, names, emails, typed answers, exact location.
 Visitors with Global Privacy Control or Do Not Track turned on, bots and
 automated browsers are not tracked at all.
 
+## Answers that didn't count
+
+The dashboard also lists the answers players typed that matched nothing, with buttons to accept them. It needs `supabase/migrations/004_answer_review.sql`; see `docs/answer-review.md`.
+
 ## How it is protected
 
 - The browser can only call `track_events`. It can't read anything back: both

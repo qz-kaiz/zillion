@@ -1,6 +1,8 @@
 // Core data model. Pure types only: no DOM, no network, no framework.
 // Everything else in the app (UI, services, future multiplayer) speaks these types.
 
+import type { DestinationId } from './scoring';
+
 export type QuestionId = string;
 export type AnswerId = string;
 export type PlayerId = string;
@@ -18,6 +20,11 @@ export interface ValidAnswer {
    * Leave out when unknown.
    */
   popularity?: number;
+  /**
+   * The planet an editor picked for this answer in the question sheet, such
+   * as 'moon' or 'saturn'. Beats the popularity ranking (see core/bands.ts).
+   */
+  planet?: DestinationId;
 }
 
 export interface Question {

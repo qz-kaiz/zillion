@@ -9,7 +9,7 @@ import {
   handRatingToPopularity,
   hasPopularity,
 } from '../src/core/popularity';
-import { shareOf } from '../src/core/scoring';
+import { destinationFor, shareOf } from '../src/core/scoring';
 import { createPopularityRarityProvider } from '../src/services/popularityRarity';
 
 const q = (pops: (number | undefined)[]): Question => ({
@@ -79,10 +79,10 @@ describe('fitAlpha', () => {
 });
 
 describe('createPopularityRarityProvider', () => {
-  it('serves estimated stats whose shares match the estimate', async () => {
+  it('serves banded stats: the most popular answer lands on the Moon', async () => {
     const question = q([60, 30, 10]);
-    const stats = await createPopularityRarityProvider([question], { alpha: 1 }).getStats('q');
-    expect(shareOf(stats, 'a0')).toBeCloseTo(0.6);
+    const stats = await createPopularityRarityProvider([question]).getStats('q');
+    expect(destinationFor(shareOf(stats, 'a0'))!.id).toBe('moon');
   });
 
   it('falls back to the seeded estimate for unscored questions', async () => {

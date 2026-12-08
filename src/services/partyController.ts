@@ -21,6 +21,8 @@ import {
   type PromptSource,
 } from '../core/party';
 import { typedLabel } from '../ui/autocorrectPop';
+import { drawPrompt, slotCount } from '../core/draw';
+import { inGenres, type GenreId } from '../core/genre';
 import { pointsFor, shareOf } from '../core/scoring';
 import type { RarityProvider } from './rarity';
 import type { RoomMessage, RoomTransport } from './room';
@@ -68,13 +70,18 @@ export function partyPrompts(questions: readonly Question[], rand = Math.random)
   const pool = questions.filter((q) => q.validAnswers.length >= 12);
   const usable = pool.length ? pool : [...questions];
   return {
-    next(used) {
-      const fresh = usable.filter((q) => !used.includes(q.id));
-      const from = fresh.length ? fresh : usable;
-      const q = from[Math.floor(rand() * from.length)]!;
+    next(used, genres) {
+      // The host's genres, falling back to everything if they leave nothing.
+      const chosen = genres ? inGenres(usable, genres) : usable;
+      const q = drawPrompt(chosen.length ? chosen : usable, used, rand);
       return { id: q.id, answerCount: q.validAnswers.length };
     },
   };
+}
+
+/** How many different prompts a party with these genres can draw (families count once). */
+export function promptsAvailable(questions: readonly Question[], genres: readonly GenreId[]): number {
+  return slotCount(inGenres(questions.filter((q) => q.validAnswers.length >= 12), genres));
 }
 
 /**

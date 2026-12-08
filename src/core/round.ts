@@ -5,6 +5,7 @@
 import { GENRES, genreOf } from './genre';
 import type { Answer, AnswerId, PlayerId, Question, QuestionId, Round, RoundId } from './model';
 import { QUESTIONS_PER_ROUND } from './model';
+import { memberOf, slotsOf, type Slot } from './draw';
 import { seededRandom, shuffled } from './random';
 
 export class RoundError extends Error {}
@@ -12,29 +13,32 @@ export class RoundError extends Error {}
 /**
  * Picks `count` distinct questions, deterministically for a given seed: one
  * from each genre first (so a 7-question round covers all 7 genres), then any
- * others to make up the count, in shuffled order.
+ * others to make up the count, in shuffled order. At most one variant of a
+ * template family (see core/draw.ts) per round.
  */
 export function pickQuestions(
   questions: readonly Question[],
   seed: string | number,
   count = QUESTIONS_PER_ROUND,
 ): QuestionId[] {
-  if (questions.length < count) {
-    throw new RoundError(`Need ${count} questions, bank has ${questions.length}`);
+  const slots = slotsOf(questions);
+  if (slots.length < count) {
+    throw new RoundError(`Need ${count} questions, bank has ${slots.length}`);
   }
   const rand = seededRandom(seed);
-  const pool = shuffled(questions, rand);
-  const picked: Question[] = [];
+  // A template family is one slot, so it is no likelier than a single prompt.
+  const pool = shuffled(slots, rand);
+  const picked: Slot[] = [];
   for (const genre of shuffled(GENRES, rand)) {
     if (picked.length >= count) break;
-    const q = pool.find((x) => genreOf(x) === genre.id);
-    if (q) picked.push(q);
+    const s = pool.find((x) => genreOf(x.members[0]!) === genre.id);
+    if (s) picked.push(s);
   }
-  for (const q of pool) {
+  for (const s of pool) {
     if (picked.length >= count) break;
-    if (!picked.includes(q)) picked.push(q);
+    if (!picked.includes(s)) picked.push(s);
   }
-  return shuffled(picked, rand).map((q) => q.id);
+  return shuffled(picked, rand).map((s) => memberOf(s, rand).id);
 }
 
 export function createRound(id: RoundId, playerId: PlayerId, questionIds: QuestionId[]): Round {

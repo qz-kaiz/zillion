@@ -53,6 +53,15 @@ describe('fromSheet', () => {
     expect(bandedPlanets(q!)).toEqual({ one: 'moon', two: 'pluto' });
   });
 
+  it('reads a template family from the Family column', () => {
+    const r = fromSheet(
+      [qRow({ ID: 'wordplay-poly', Prompt: 'Name a word that starts with POLY-.', Genre: 'Wordplay', Family: 'Wordplay prefix' })],
+      [aRow('wordplay-poly', 'Polygon')],
+    );
+    expect(r.genres.get('wordplay')![0]!.family).toBe('wordplay-prefix');
+    expect(genres.get('world')![0]!.family).toBeUndefined();
+  });
+
   it('names one Pluto answer: the picked one, else the rarest', () => {
     expect(genres.get('science-math')![0]!.plutoAnswerId).toBe('two');
     expect(genres.get('world')![0]!.plutoAnswerId).toBe('beta');

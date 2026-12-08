@@ -40,6 +40,12 @@ export interface Question {
    * popularity is used (see designatedPluto in core/scoring.ts).
    */
   plutoAnswerId?: AnswerId;
+  /**
+   * Template prompts share a family (e.g. 'wordplay-prefix' for "starts with
+   * POLY-", "MICRO-", ...). A family counts as one prompt when drawing, so it
+   * appears no more often than any single prompt (see core/draw.ts).
+   */
+  family?: string;
 }
 
 export interface QuestionBank {

@@ -21,6 +21,24 @@ export function isGenreId(value: string): value is GenreId {
   return GENRE_IDS.has(value);
 }
 
+/** Every genre that may be offered in Rocket Party by default. */
+export const DEFAULT_PARTY_GENRES: GenreId[] = GENRES.map((g) => g.id);
+
+/** Keep known genre ids, once each, in GENRES order. */
+export function cleanGenreList(ids: readonly unknown[]): GenreId[] {
+  const want = new Set(ids.filter((x): x is string => typeof x === 'string'));
+  return GENRES.map((g) => g.id).filter((id) => want.has(id));
+}
+
+/** Questions in any of the given genres. */
+export function inGenres<Q extends Pick<Question, 'tags'>>(questions: readonly Q[], genres: readonly GenreId[]): Q[] {
+  const set = new Set<string>(genres);
+  return questions.filter((q) => {
+    const g = genreOf(q);
+    return g !== null && set.has(g);
+  });
+}
+
 /** The question's genre, read from its `genre:<id>` tag, or null if it has none. */
 export function genreOf(question: Pick<Question, 'tags'>): GenreId | null {
   for (const tag of question.tags) {

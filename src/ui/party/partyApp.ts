@@ -52,6 +52,9 @@ const SETTING_LABELS: { key: NumericSetting; label: string; unit?: string; mode?
   { key: 'minSeconds', label: 'Shortest turn', unit: 's', mode: 'hearts' },
 ];
 
+/** Above this many rockets, name tags shrink to one line each. */
+const COMPACT_TAGS = 6;
+
 const MODES: { id: PartyMode; title: string; blurb: (rounds: number) => string }[] = [
   { id: 'hearts', title: '♥ Hearts', blurb: () => 'Last rocket flying. Rare answers earn hearts back.' },
   { id: 'points', title: '★ Points', blurb: (n) => `${n} rounds, no hearts. Highest score wins.` },
@@ -97,6 +100,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     );
     // Wait for the last answer's box to finish, then hold until the new prompt lands.
     window.setTimeout(() => {
+      if (finaleRunning) return;
       layer.append(el);
       window.setTimeout(() => el.remove(), 2400);
     }, 1200);
@@ -151,6 +155,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
   };
 
   const toast = (text: string, color = '#ffd23f', big = false) => {
+    if (finaleRunning) return;
     const el = h('div', { class: `toast${big ? ' big' : ''}`, style: `--c:${color}` }, text);
     toasts.append(el);
     window.setTimeout(() => el.remove(), big ? 2600 : 1900);
@@ -338,24 +343,31 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     scene.setRockets(
       seatedPlayers(s).map((p) => ({ id: p.id, color: p.color, active: p.id === cur && !launching, out: p.eliminated })),
     );
-    // Name tags under each rocket.
-    const nodes = seatedPlayers(s).map((p) => {
+    // Name tags under each rocket. Big rooms get compact one-line tags
+    // (name and a single number), staggered on two lines like the rockets.
+    const seated = seatedPlayers(s);
+    const compact = seated.length > COMPACT_TAGS;
+    const nodes = seated.map((p) => {
       const pointsMode = s.settings.mode === 'points';
-      const hearts = s.phase === 'lobby' || pointsMode ? '' : '♥'.repeat(p.hearts);
+      const showHearts = s.phase !== 'lobby' && !pointsMode;
+      const hearts = compact ? (p.hearts > 0 ? `♥${p.hearts}` : '') : '♥'.repeat(p.hearts);
       const rank = pointsMode ? standings(s).findIndex((q) => q.id === p.id) + 1 : 0;
+      const score = compact ? String(p.score) : rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score);
       return h(
         'div',
         {
-          class: `tag${p.id === cur ? ' active' : ''}${p.eliminated ? ' out' : ''}${p.id === view?.me ? ' me' : ''}`,
+          class: `tag${compact ? ' compact' : ''}${p.id === cur ? ' active' : ''}${p.eliminated ? ' out' : ''}${p.id === view?.me ? ' me' : ''}`,
           'data-id': p.id,
           style: `--c:${rocketColor(p.color).main}`,
+          title: p.name,
         },
         h('span', { class: 'tag-name' }, p.name + (p.id === s.hostId ? ' ★' : '')),
-        s.phase === 'lobby' || pointsMode ? null : h('span', { class: 'tag-hearts' }, hearts || '✕'),
-        s.phase === 'lobby' ? null : h('span', { class: 'tag-score' }, lastPlanet(p), rank && p.score > 0 ? `#${rank} · ${p.score}` : String(p.score)),
+        showHearts ? h('span', { class: 'tag-hearts' }, hearts || '×') : null,
+        s.phase === 'lobby' || (compact && showHearts) ? null : h('span', { class: 'tag-score' }, compact ? null : lastPlanet(p), score),
       );
     });
     tags.replaceChildren(...nodes);
+    tags.classList.toggle('two-rows', compact);
   }
 
   const placeTags = () => {
@@ -363,19 +375,28 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     const baseline = baselineCss();
     scene.setBaseline(baseline);
     const n = cols.length;
+    const twoRows = cols.some((c) => c.back);
     tags.style.top = `${baseline + 6}px`;
+    // With two rows, each line of tags only holds every other rocket, so each tag gets twice the room.
+    const room = window.innerWidth / Math.max(1, n) * (twoRows ? 2 : 1) - 4;
     tags.querySelectorAll<HTMLElement>('.tag').forEach((el) => {
       const c = cols.find((x) => x.id === el.dataset.id);
       if (!c) return;
-      el.style.left = `${c.x}px`;
-      el.style.maxWidth = `${Math.max(48, window.innerWidth / Math.max(1, n) - 4)}px`;
+      el.style.left = `${Math.min(window.innerWidth - room / 2 - 2, Math.max(room / 2 + 2, c.x))}px`;
+      el.style.maxWidth = `${Math.max(44, room)}px`;
+      el.classList.toggle('back', c.back);
     });
   };
   window.addEventListener('resize', placeTags);
 
   function baselineCss() {
     const H = window.innerHeight;
-    if (shownPhase === 'lobby') return Math.round(H * 0.62);
+    if (shownPhase === 'lobby') {
+      // Stand the rockets just above the mode picker, leaving room for the name tags.
+      const panel = layer.querySelector('.lobby-bottom')?.getBoundingClientRect();
+      const tagRoom = tags.classList.contains('two-rows') ? 72 : 54;
+      return Math.round(panel ? Math.min(H * 0.62, panel.top - tagRoom) : H * 0.62);
+    }
     if (shownPhase === 'playing' || shownPhase === 'finished') return Math.round(H - 190);
     return Math.round(H * 0.78);
   }
@@ -716,10 +737,11 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
           lastHandoffSound = Date.now();
           window.setTimeout(() => playSound('handoff'), 220);
         }
-        if (d?.id === 'pluto') oneInAZillion();
+        // The last answer of the game goes straight into the finale: no pop-up text there.
+        if (d?.id === 'pluto' && s.phase !== 'finished') oneInAZillion();
         if (d && s.settings.mode === 'points') {
           scene.flyby(e.playerId, d.id, DESTINATIONS.findIndex((x) => x.id === d.id));
-          planetBurst(d.id, e.points);
+          if (s.phase !== 'finished') planetBurst(d.id, e.points);
         }
         break;
       }
@@ -742,7 +764,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         break;
       case 'prompt':
         if (s.settings.mode === 'points') {
-          if (s.round !== toastedRound && s.round > 1) roundCard(s.round, s.settings.rounds); else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
+          if (s.round !== toastedRound && s.round > 1) roundCard(s.round, s.settings.rounds);
+          else if (s.round === toastedRound) toast('All answers taken: new prompt!', '#3ee7ff');
           toastedRound = s.round;
         } else if (e.number > 1) toast('New prompt!', '#3ee7ff');
         break;
@@ -767,25 +790,31 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     setScreen('party-results');
     finaleRunning = true;
     live.clear();
+    toasts.replaceChildren();
+    layer.querySelectorAll('.planet-burst, .round-card, .zillion-fx').forEach((el) => el.remove());
     tags.classList.add('hidden');
     layer.classList.add('finale');
+    // No captions: just the winner, with their name riding under the rocket,
+    // while everyone else falls into the black hole.
     const winner = s.winnerId ? playerById(s, s.winnerId) : undefined;
-    const caption = h('div', { class: 'finale-caption' }, 'The race is over…');
-    layer.append(caption);
-    const say = (text: string, color = '#fff') => {
-      caption.textContent = text;
-      caption.style.color = color;
-      caption.classList.remove('show');
-      void caption.offsetWidth;
-      caption.classList.add('show');
-    };
+    const label = winner
+      ? h('div', { class: 'finale-name', style: `--c:${rocketColor(winner.color).main}`, 'aria-live': 'polite' }, winner.name)
+      : null;
+    if (label) layer.append(label);
     const done = scene.finale(s.winnerId);
-    say('The race is over…');
-    window.setTimeout(() => say('A black hole tears open!', '#c9a2ff'), 1300);
-    window.setTimeout(() => say(winner ? `Only ${winner.name} has the fuel to escape…` : 'Nobody escapes…', winner ? rocketColor(winner.color).main : '#fff'), 3000);
-    window.setTimeout(() => say(winner ? `${winner.name} escapes!` : '', winner ? rocketColor(winner.color).main : '#fff'), 4700);
+    let follow = 0;
+    const track = () => {
+      const box = winner && label ? scene.rocketBoxCss(winner.id) : null;
+      if (box && label) {
+        label.style.transform = `translate(${box.x}px, ${box.bottom + 10}px) translateX(-50%)`;
+        label.classList.toggle('show', box.bottom > 0);
+      }
+      follow = requestAnimationFrame(track);
+    };
+    track();
     await done;
-    caption.remove();
+    cancelAnimationFrame(follow);
+    label?.remove();
     layer.classList.remove('finale');
     tags.classList.remove('hidden');
     finaleRunning = false;
@@ -826,7 +855,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
         ),
         h(
           'ol',
-          { class: 'results' },
+          { class: `results${ranked.length > COMPACT_TAGS ? ' compact' : ''}` },
           ...ranked.map((p, i) =>
             h(
               'li',

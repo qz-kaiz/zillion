@@ -76,7 +76,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
           : null,
       ),
-      h('p', { class: 'start-foot' }, '✦ one in a zillion ✦'),
+      h('p', { class: 'start-foot' }, '★ one in a zillion ★'),
     );
   }
 

@@ -6,7 +6,7 @@ import { h } from './dom';
 import { getAudioSettings, playSound, setAudioSettings } from './sound';
 
 export function mountSettings() {
-  const gear = h('button', { class: 'settings-gear', type: 'button', 'aria-label': 'Settings', title: 'Settings' }, '⚙');
+  const gear = h('button', { class: 'settings-gear', type: 'button', 'aria-label': 'Settings', title: 'Settings' }, '⚙\uFE0E');
   const dialog = h('dialog', { class: 'panel settings-dialog', 'aria-labelledby': 'settings-title' });
   document.body.append(gear, dialog);
 

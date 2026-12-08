@@ -1579,6 +1579,24 @@ body:has(.mission) .rocket-tags, body:has(.mission) .settings-gear { opacity: 0;
 .mc-unlock .mc-genre-icon { filter: grayscale(1) brightness(0.7); }
 .mc-unlock.confirm { color: #fff; background: rgb(255 79 123 / 0.22); box-shadow: inset 0 0 0 3px var(--danger); }
 .mc-unlock.confirm .mc-genre-icon { filter: none; }
+.mc-code-wrap { display: grid; gap: 6px; }
+.mc-code { cursor: default; color: #fff; background: rgb(255 79 123 / 0.14); }
+.mc-code .mc-genre-icon { filter: none; }
+.mc-code.wrong { box-shadow: inset 0 0 0 3px var(--danger); }
+.mc-code-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  color: #fff;
+  background: rgb(0 0 0 / 0.35);
+  border: 0;
+  box-shadow: inset 0 0 0 2px rgb(255 79 123 / 0.5);
+}
+.mc-code-note { margin: 0; font-size: 0.75rem; color: var(--ink-dim); }
+.mc-code.wrong + .mc-code-note { color: #ff8aa8; }
 .badge-18, .chip-18 {
   display: inline-block;
   margin: 8px 0 0;

@@ -1463,6 +1463,517 @@
       "plutoAnswerId": "queer-ya-historical-fiction"
     },
     {
+      "id": "local-school-hawaii",
+      "prompt": "Name a school in Hawai'i",
+      "tags": [
+        "genre:local",
+        "source:Hawaii DOE school directory; Wikipedia List of high schools in Hawaii; UH system"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "punahou",
+          "canonical": "Punahou",
+          "aliases": [
+            "punahou school"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "iolani",
+          "canonical": "Iolani",
+          "aliases": [
+            "iolani school"
+          ],
+          "popularity": 904695
+        },
+        {
+          "id": "kamehameha",
+          "canonical": "Kamehameha",
+          "aliases": [
+            "kamehameha schools",
+            "kamehameha kapalama",
+            "ksk",
+            "kamehameha maui",
+            "kamehameha hawaii"
+          ],
+          "popularity": 818473
+        },
+        {
+          "id": "saint-louis",
+          "canonical": "Saint Louis",
+          "aliases": [
+            "st. louis",
+            "saint louis school"
+          ],
+          "popularity": 740468
+        },
+        {
+          "id": "university-of-hawaii",
+          "canonical": "University of Hawaii",
+          "aliases": [
+            "UH",
+            "UH Manoa",
+            "university of hawaii at manoa",
+            "manoa"
+          ],
+          "popularity": 669898
+        },
+        {
+          "id": "mid-pacific",
+          "canonical": "Mid-Pacific",
+          "aliases": [
+            "mid-pac",
+            "mid-pacific institute"
+          ],
+          "popularity": 606053
+        },
+        {
+          "id": "kahuku-high-school",
+          "canonical": "Kahuku High School",
+          "aliases": [
+            "kahuku"
+          ],
+          "popularity": 548293
+        },
+        {
+          "id": "mililani-high-school",
+          "canonical": "Mililani High School",
+          "aliases": [
+            "mililani"
+          ],
+          "popularity": 496038
+        },
+        {
+          "id": "moanalua-high-school",
+          "canonical": "Moanalua High School",
+          "aliases": [
+            "moanalua",
+            "moanalua high"
+          ],
+          "popularity": 448763
+        },
+        {
+          "id": "kalani-high-school",
+          "canonical": "Kalani High School",
+          "aliases": [
+            "kalani"
+          ],
+          "popularity": 405993
+        },
+        {
+          "id": "roosevelt-high-school",
+          "canonical": "Roosevelt High School",
+          "aliases": [
+            "roosevelt",
+            "president theodore roosevelt high school"
+          ],
+          "popularity": 367300
+        },
+        {
+          "id": "mckinley-high-school",
+          "canonical": "McKinley High School",
+          "aliases": [
+            "mckinley"
+          ],
+          "popularity": 332294
+        },
+        {
+          "id": "farrington-high-school",
+          "canonical": "Farrington High School",
+          "aliases": [
+            "farrington"
+          ],
+          "popularity": 300625
+        },
+        {
+          "id": "kaiser-high-school",
+          "canonical": "Kaiser High School",
+          "aliases": [
+            "kaiser"
+          ],
+          "popularity": 271974
+        },
+        {
+          "id": "waianae-high-school",
+          "canonical": "Waianae High School",
+          "aliases": [
+            "waianae"
+          ],
+          "popularity": 246053
+        },
+        {
+          "id": "campbell-high-school",
+          "canonical": "Campbell High School",
+          "aliases": [
+            "campbell",
+            "james campbell high school"
+          ],
+          "popularity": 222603
+        },
+        {
+          "id": "kapolei-high-school",
+          "canonical": "Kapolei High School",
+          "aliases": [
+            "kapolei"
+          ],
+          "popularity": 201388
+        },
+        {
+          "id": "leilehua-high-school",
+          "canonical": "Leilehua High School",
+          "aliases": [
+            "leilehua"
+          ],
+          "popularity": 182195
+        },
+        {
+          "id": "castle-high-school",
+          "canonical": "Castle High School",
+          "aliases": [
+            "castle"
+          ],
+          "popularity": 164831
+        },
+        {
+          "id": "kailua-high-school",
+          "canonical": "Kailua High School",
+          "aliases": [
+            "kailua"
+          ],
+          "popularity": 149121
+        },
+        {
+          "id": "radford-high-school",
+          "canonical": "Radford High School",
+          "aliases": [
+            "radford"
+          ],
+          "popularity": 134909
+        },
+        {
+          "id": "aiea-high-school",
+          "canonical": "Aiea High School",
+          "aliases": [
+            "aiea"
+          ],
+          "popularity": 122052
+        },
+        {
+          "id": "pearl-city-high-school",
+          "canonical": "Pearl City High School",
+          "aliases": [
+            "pearl city"
+          ],
+          "popularity": 110420
+        },
+        {
+          "id": "waipahu-high-school",
+          "canonical": "Waipahu High School",
+          "aliases": [
+            "waipahu"
+          ],
+          "popularity": 99896
+        },
+        {
+          "id": "damien",
+          "canonical": "Damien",
+          "aliases": [
+            "damien memorial school"
+          ],
+          "popularity": 90375
+        },
+        {
+          "id": "maryknoll",
+          "canonical": "Maryknoll",
+          "aliases": [
+            "maryknoll school"
+          ],
+          "popularity": 81762
+        },
+        {
+          "id": "sacred-hearts-academy",
+          "canonical": "Sacred Hearts Academy",
+          "aliases": [
+            "sacred hearts"
+          ],
+          "popularity": 73970
+        },
+        {
+          "id": "hawaii-baptist-academy",
+          "canonical": "Hawaii Baptist Academy",
+          "aliases": [
+            "HBA"
+          ],
+          "popularity": 66920
+        },
+        {
+          "id": "hawaii-pacific-university",
+          "canonical": "Hawaii Pacific University",
+          "aliases": [
+            "HPU"
+          ],
+          "popularity": 60542
+        },
+        {
+          "id": "chaminade-university",
+          "canonical": "Chaminade University",
+          "aliases": [
+            "chaminade"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "byu-hawaii",
+          "canonical": "BYU-Hawaii",
+          "aliases": [
+            "byuh"
+          ],
+          "popularity": 49552
+        },
+        {
+          "id": "kapiolani-community-college",
+          "canonical": "Kapiolani Community College",
+          "aliases": [
+            "KCC",
+            "kapiolani cc"
+          ],
+          "popularity": 44830
+        },
+        {
+          "id": "leeward-community-college",
+          "canonical": "Leeward Community College",
+          "aliases": [
+            "leeward cc"
+          ],
+          "popularity": 40557
+        },
+        {
+          "id": "honolulu-community-college",
+          "canonical": "Honolulu Community College",
+          "aliases": [
+            "honolulu cc"
+          ],
+          "popularity": 36692
+        },
+        {
+          "id": "windward-community-college",
+          "canonical": "Windward Community College",
+          "aliases": [
+            "windward cc"
+          ],
+          "popularity": 33195
+        },
+        {
+          "id": "uh-hilo",
+          "canonical": "UH Hilo",
+          "aliases": [
+            "university of hawaii at hilo"
+          ],
+          "popularity": 30031
+        },
+        {
+          "id": "kalaheo-high-school",
+          "canonical": "Kalaheo High School",
+          "aliases": [
+            "kalaheo"
+          ],
+          "popularity": 27169
+        },
+        {
+          "id": "nanakuli-high-school",
+          "canonical": "Nanakuli High School",
+          "aliases": [
+            "nanakuli"
+          ],
+          "popularity": 24580
+        },
+        {
+          "id": "waialua-high-school",
+          "canonical": "Waialua High School",
+          "aliases": [
+            "waialua"
+          ],
+          "popularity": 22237
+        },
+        {
+          "id": "kaimuki-high-school",
+          "canonical": "Kaimuki High School",
+          "aliases": [
+            "kaimuki"
+          ],
+          "popularity": 20118
+        },
+        {
+          "id": "le-jardin-academy",
+          "canonical": "Le Jardin Academy",
+          "aliases": [
+            "le jardin"
+          ],
+          "popularity": 18201
+        },
+        {
+          "id": "island-pacific-academy",
+          "canonical": "Island Pacific Academy",
+          "aliases": [
+            "IPA"
+          ],
+          "popularity": 16466
+        },
+        {
+          "id": "saint-andrew-s-schools",
+          "canonical": "Saint Andrew's Schools",
+          "aliases": [
+            "st. andrew's",
+            "st andrews priory",
+            "saint andrew's priory"
+          ],
+          "popularity": 14897
+        },
+        {
+          "id": "assets-school",
+          "canonical": "Assets School",
+          "aliases": [
+            "assets"
+          ],
+          "popularity": 13477
+        },
+        {
+          "id": "hanalani-schools",
+          "canonical": "Hanalani Schools",
+          "aliases": [
+            "hanalani"
+          ],
+          "popularity": 12192
+        },
+        {
+          "id": "maui-high-school",
+          "canonical": "Maui High School",
+          "aliases": [
+            "maui high"
+          ],
+          "popularity": 11030
+        },
+        {
+          "id": "baldwin-high-school",
+          "canonical": "Baldwin High School",
+          "aliases": [
+            "baldwin"
+          ],
+          "popularity": 9979
+        },
+        {
+          "id": "king-kekaulike-high-school",
+          "canonical": "King Kekaulike High School",
+          "aliases": [
+            "king kekaulike",
+            "kekaulike"
+          ],
+          "popularity": 9028
+        },
+        {
+          "id": "seabury-hall",
+          "canonical": "Seabury Hall",
+          "aliases": [
+            "seabury"
+          ],
+          "popularity": 8168
+        },
+        {
+          "id": "hilo-high-school",
+          "canonical": "Hilo High School",
+          "aliases": [
+            "hilo high"
+          ],
+          "popularity": 7389
+        },
+        {
+          "id": "waiakea-high-school",
+          "canonical": "Waiakea High School",
+          "aliases": [
+            "waiakea"
+          ],
+          "popularity": 6685
+        },
+        {
+          "id": "kealakehe-high-school",
+          "canonical": "Kealakehe High School",
+          "aliases": [
+            "kealakehe"
+          ],
+          "popularity": 6048
+        },
+        {
+          "id": "konawaena-high-school",
+          "canonical": "Konawaena High School",
+          "aliases": [
+            "konawaena"
+          ],
+          "popularity": 5472
+        },
+        {
+          "id": "hawaii-preparatory-academy",
+          "canonical": "Hawaii Preparatory Academy",
+          "aliases": [
+            "HPA"
+          ],
+          "popularity": 4950
+        },
+        {
+          "id": "kauai-high-school",
+          "canonical": "Kauai High School",
+          "aliases": [
+            "kauai high"
+          ],
+          "popularity": 4478
+        },
+        {
+          "id": "kapaa-high-school",
+          "canonical": "Kapaa High School",
+          "aliases": [
+            "kapaa"
+          ],
+          "popularity": 4051
+        },
+        {
+          "id": "waimea-high-school",
+          "canonical": "Waimea High School",
+          "aliases": [
+            "waimea"
+          ],
+          "popularity": 3665
+        },
+        {
+          "id": "molokai-high-school",
+          "canonical": "Molokai High School",
+          "aliases": [
+            "molokai"
+          ],
+          "popularity": 3316
+        },
+        {
+          "id": "lanai-high-and-elementary-school",
+          "canonical": "Lanai High and Elementary School",
+          "aliases": [
+            "lanai high",
+            "lanai school"
+          ],
+          "popularity": 3000
+        },
+        {
+          "id": "lahainaluna-high-school",
+          "canonical": "Lahainaluna High School",
+          "aliases": [
+            "lahainaluna"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "lahainaluna-high-school",
+      "dailyFrom": "2026-12-09"
+    },
+    {
       "id": "local-highschool-football-player-hawaii",
       "prompt": "Name a current high school football player (Hawai'i).",
       "tags": [
@@ -13051,6 +13562,1658 @@
       ],
       "plutoAnswerId": "kaizen-cuyno",
       "strictMatch": true,
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "local-beach-hawaii",
+      "prompt": "Name a beach in Hawai'i.",
+      "tags": [
+        "genre:local",
+        "source:Hawaii state parks / tourism beach lists; Wikipedia beaches of each island"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "waikiki-beach",
+          "canonical": "Waikiki Beach",
+          "aliases": [
+            "waikiki"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "hanauma-bay",
+          "canonical": "Hanauma Bay",
+          "aliases": [
+            "hanauma"
+          ],
+          "popularity": 896187
+        },
+        {
+          "id": "sandy-beach",
+          "canonical": "Sandy Beach",
+          "aliases": [
+            "sandys"
+          ],
+          "popularity": 803151
+        },
+        {
+          "id": "lanikai-beach",
+          "canonical": "Lanikai Beach",
+          "aliases": [
+            "lanikai"
+          ],
+          "popularity": 719773
+        },
+        {
+          "id": "kailua-beach",
+          "canonical": "Kailua Beach",
+          "aliases": [
+            "kailua"
+          ],
+          "popularity": 645051
+        },
+        {
+          "id": "waimea-bay",
+          "canonical": "Waimea Bay",
+          "aliases": [
+            "waimea"
+          ],
+          "popularity": 578086
+        },
+        {
+          "id": "sunset-beach",
+          "canonical": "Sunset Beach",
+          "aliases": [
+            "sunset"
+          ],
+          "popularity": 518073
+        },
+        {
+          "id": "pipeline",
+          "canonical": "Pipeline",
+          "aliases": [
+            "banzai pipeline",
+            "ehukai beach",
+            "ehukai"
+          ],
+          "popularity": 464290
+        },
+        {
+          "id": "ala-moana-beach",
+          "canonical": "Ala Moana Beach",
+          "aliases": [
+            "ala moana",
+            "ala moana beach park",
+            "magic island"
+          ],
+          "popularity": 416091
+        },
+        {
+          "id": "makapuu-beach",
+          "canonical": "Makapuu Beach",
+          "aliases": [
+            "makapuu"
+          ],
+          "popularity": 372895
+        },
+        {
+          "id": "waimanalo-beach",
+          "canonical": "Waimanalo Beach",
+          "aliases": [
+            "waimanalo"
+          ],
+          "popularity": 334184
+        },
+        {
+          "id": "ko-olina",
+          "canonical": "Ko Olina",
+          "aliases": [
+            "ko olina lagoons"
+          ],
+          "popularity": 299491
+        },
+        {
+          "id": "bellows-beach",
+          "canonical": "Bellows Beach",
+          "aliases": [
+            "bellows"
+          ],
+          "popularity": 268400
+        },
+        {
+          "id": "haleiwa-beach",
+          "canonical": "Haleiwa Beach",
+          "aliases": [
+            "haleiwa"
+          ],
+          "popularity": 240536
+        },
+        {
+          "id": "kaanapali-beach",
+          "canonical": "Kaanapali Beach",
+          "aliases": [
+            "kaanapali"
+          ],
+          "popularity": 215565
+        },
+        {
+          "id": "laniakea-beach",
+          "canonical": "Laniakea Beach",
+          "aliases": [
+            "turtle beach",
+            "laniakea"
+          ],
+          "popularity": 193187
+        },
+        {
+          "id": "makena-beach",
+          "canonical": "Makena Beach",
+          "aliases": [
+            "big beach",
+            "makena"
+          ],
+          "popularity": 173132
+        },
+        {
+          "id": "poipu-beach",
+          "canonical": "Poipu Beach",
+          "aliases": [
+            "poipu"
+          ],
+          "popularity": 155158
+        },
+        {
+          "id": "hanalei-bay",
+          "canonical": "Hanalei Bay",
+          "aliases": [
+            "hanalei"
+          ],
+          "popularity": 139051
+        },
+        {
+          "id": "hapuna-beach",
+          "canonical": "Hapuna Beach",
+          "aliases": [
+            "hapuna"
+          ],
+          "popularity": 124615
+        },
+        {
+          "id": "punaluu-black-sand-beach",
+          "canonical": "Punaluu Black Sand Beach",
+          "aliases": [
+            "punaluu",
+            "black sand beach"
+          ],
+          "popularity": 111679
+        },
+        {
+          "id": "papakolea-green-sand-beach",
+          "canonical": "Papakolea Green Sand Beach",
+          "aliases": [
+            "green sand beach",
+            "papakolea"
+          ],
+          "popularity": 100085
+        },
+        {
+          "id": "yokohama-bay",
+          "canonical": "Yokohama Bay",
+          "aliases": [
+            "yokohama",
+            "keawaula"
+          ],
+          "popularity": 89695
+        },
+        {
+          "id": "makaha-beach",
+          "canonical": "Makaha Beach",
+          "aliases": [
+            "makaha"
+          ],
+          "popularity": 80383
+        },
+        {
+          "id": "kualoa-beach",
+          "canonical": "Kualoa Beach",
+          "aliases": [
+            "kualoa"
+          ],
+          "popularity": 72038
+        },
+        {
+          "id": "diamond-head-beach",
+          "canonical": "Diamond Head Beach",
+          "aliases": [
+            "diamond head"
+          ],
+          "popularity": 64560
+        },
+        {
+          "id": "kaimana-beach",
+          "canonical": "Kaimana Beach",
+          "aliases": [
+            "sans souci",
+            "kaimana"
+          ],
+          "popularity": 57858
+        },
+        {
+          "id": "shark-s-cove",
+          "canonical": "Shark's Cove",
+          "aliases": [],
+          "popularity": 51851
+        },
+        {
+          "id": "pupukea-beach",
+          "canonical": "Pupukea Beach",
+          "aliases": [
+            "pupukea"
+          ],
+          "popularity": 46468
+        },
+        {
+          "id": "electric-beach",
+          "canonical": "Electric Beach",
+          "aliases": [
+            "kahe point"
+          ],
+          "popularity": 41644
+        },
+        {
+          "id": "kahala-beach",
+          "canonical": "Kahala Beach",
+          "aliases": [
+            "kahala"
+          ],
+          "popularity": 37321
+        },
+        {
+          "id": "mokuleia-beach",
+          "canonical": "Mokuleia Beach",
+          "aliases": [
+            "mokuleia"
+          ],
+          "popularity": 33447
+        },
+        {
+          "id": "kahana-bay",
+          "canonical": "Kahana Bay",
+          "aliases": [
+            "kahana"
+          ],
+          "popularity": 29975
+        },
+        {
+          "id": "chun-s-reef",
+          "canonical": "Chun's Reef",
+          "aliases": [
+            "chuns"
+          ],
+          "popularity": 26863
+        },
+        {
+          "id": "kaena-point",
+          "canonical": "Kaena Point",
+          "aliases": [
+            "kaena"
+          ],
+          "popularity": 24074
+        },
+        {
+          "id": "tunnels-beach",
+          "canonical": "Tunnels Beach",
+          "aliases": [
+            "tunnels",
+            "makua beach"
+          ],
+          "popularity": 21575
+        },
+        {
+          "id": "kapalua-bay",
+          "canonical": "Kapalua Bay",
+          "aliases": [
+            "kapalua"
+          ],
+          "popularity": 19335
+        },
+        {
+          "id": "napili-bay",
+          "canonical": "Napili Bay",
+          "aliases": [
+            "napili"
+          ],
+          "popularity": 17328
+        },
+        {
+          "id": "wailea-beach",
+          "canonical": "Wailea Beach",
+          "aliases": [
+            "wailea"
+          ],
+          "popularity": 15529
+        },
+        {
+          "id": "hookipa-beach",
+          "canonical": "Hookipa Beach",
+          "aliases": [
+            "hookipa"
+          ],
+          "popularity": 13917
+        },
+        {
+          "id": "baldwin-beach",
+          "canonical": "Baldwin Beach",
+          "aliases": [
+            "baldwin"
+          ],
+          "popularity": 12472
+        },
+        {
+          "id": "red-sand-beach",
+          "canonical": "Red Sand Beach",
+          "aliases": [
+            "kaihalulu"
+          ],
+          "popularity": 11177
+        },
+        {
+          "id": "waianapanapa",
+          "canonical": "Waianapanapa",
+          "aliases": [
+            "waianapanapa black sand beach"
+          ],
+          "popularity": 10017
+        },
+        {
+          "id": "kua-bay",
+          "canonical": "Kua Bay",
+          "aliases": [
+            "manini'owali"
+          ],
+          "popularity": 8977
+        },
+        {
+          "id": "magic-sands",
+          "canonical": "Magic Sands",
+          "aliases": [
+            "laaloa",
+            "white sands"
+          ],
+          "popularity": 8045
+        },
+        {
+          "id": "mauna-kea-beach",
+          "canonical": "Mauna Kea Beach",
+          "aliases": [
+            "kaunaoa"
+          ],
+          "popularity": 7210
+        },
+        {
+          "id": "anaehoomalu-bay",
+          "canonical": "Anaehoomalu Bay",
+          "aliases": [
+            "a bay"
+          ],
+          "popularity": 6461
+        },
+        {
+          "id": "richardson-beach",
+          "canonical": "Richardson Beach",
+          "aliases": [
+            "richardsons"
+          ],
+          "popularity": 5791
+        },
+        {
+          "id": "kee-beach",
+          "canonical": "Kee Beach",
+          "aliases": [
+            "ke'e"
+          ],
+          "popularity": 5190
+        },
+        {
+          "id": "anini-beach",
+          "canonical": "Anini Beach",
+          "aliases": [
+            "anini"
+          ],
+          "popularity": 4651
+        },
+        {
+          "id": "kalapaki-beach",
+          "canonical": "Kalapaki Beach",
+          "aliases": [
+            "kalapaki"
+          ],
+          "popularity": 4168
+        },
+        {
+          "id": "polihale-beach",
+          "canonical": "Polihale Beach",
+          "aliases": [
+            "polihale"
+          ],
+          "popularity": 3735
+        },
+        {
+          "id": "hulopoe-bay",
+          "canonical": "Hulopoe Bay",
+          "aliases": [
+            "hulopoe"
+          ],
+          "popularity": 3348
+        },
+        {
+          "id": "papohaku-beach",
+          "canonical": "Papohaku Beach",
+          "aliases": [
+            "papohaku"
+          ],
+          "popularity": 3000
+        },
+        {
+          "id": "shipwreck-beach-kauai",
+          "canonical": "Shipwreck Beach (Kauai)",
+          "aliases": [
+            "shipwreck beach",
+            "shipwrecks",
+            "keoneloa bay",
+            "keoneloa"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "shipwreck-beach-kauai",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "local-kendama-trick",
+      "prompt": "Name a kendama trick.",
+      "tags": [
+        "genre:local",
+        "source:Sweets Kendamas First 50 Tricks; YoYoTricks.com kendama trick list"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "big-cup",
+          "canonical": "Big Cup",
+          "aliases": [],
+          "popularity": 1000000
+        },
+        {
+          "id": "small-cup",
+          "canonical": "Small Cup",
+          "aliases": [],
+          "popularity": 906232
+        },
+        {
+          "id": "base-cup",
+          "canonical": "Base Cup",
+          "aliases": [
+            "bottom cup"
+          ],
+          "popularity": 821256
+        },
+        {
+          "id": "spike",
+          "canonical": "Spike",
+          "aliases": [],
+          "popularity": 744249
+        },
+        {
+          "id": "airplane",
+          "canonical": "Airplane",
+          "aliases": [],
+          "popularity": 674462
+        },
+        {
+          "id": "lighthouse",
+          "canonical": "Lighthouse",
+          "aliases": [],
+          "popularity": 611219
+        },
+        {
+          "id": "around-the-world",
+          "canonical": "Around the World",
+          "aliases": [],
+          "popularity": 553906
+        },
+        {
+          "id": "moshikame",
+          "canonical": "Moshikame",
+          "aliases": [],
+          "popularity": 501967
+        },
+        {
+          "id": "bird",
+          "canonical": "Bird",
+          "aliases": [],
+          "popularity": 454899
+        },
+        {
+          "id": "earth-turn",
+          "canonical": "Earth Turn",
+          "aliases": [],
+          "popularity": 412244
+        },
+        {
+          "id": "juggle",
+          "canonical": "Juggle",
+          "aliases": [],
+          "popularity": 373588
+        },
+        {
+          "id": "around-japan",
+          "canonical": "Around Japan",
+          "aliases": [],
+          "popularity": 338558
+        },
+        {
+          "id": "around-the-block",
+          "canonical": "Around the Block",
+          "aliases": [],
+          "popularity": 306812
+        },
+        {
+          "id": "swing-spike",
+          "canonical": "Swing Spike",
+          "aliases": [],
+          "popularity": 278043
+        },
+        {
+          "id": "stunt-plane",
+          "canonical": "Stunt Plane",
+          "aliases": [],
+          "popularity": 251971
+        },
+        {
+          "id": "around-the-usa",
+          "canonical": "Around the USA",
+          "aliases": [
+            "around usa"
+          ],
+          "popularity": 228344
+        },
+        {
+          "id": "around-europe",
+          "canonical": "Around Europe",
+          "aliases": [],
+          "popularity": 206933
+        },
+        {
+          "id": "penguin-catch",
+          "canonical": "Penguin Catch",
+          "aliases": [
+            "penguin"
+          ],
+          "popularity": 187529
+        },
+        {
+          "id": "candlestick",
+          "canonical": "Candlestick",
+          "aliases": [],
+          "popularity": 169945
+        },
+        {
+          "id": "orbit",
+          "canonical": "Orbit",
+          "aliases": [],
+          "popularity": 154010
+        },
+        {
+          "id": "gunslinger",
+          "canonical": "Gunslinger",
+          "aliases": [],
+          "popularity": 139568
+        },
+        {
+          "id": "ken-flip",
+          "canonical": "Ken Flip",
+          "aliases": [],
+          "popularity": 126481
+        },
+        {
+          "id": "downspike",
+          "canonical": "Downspike",
+          "aliases": [],
+          "popularity": 114621
+        },
+        {
+          "id": "jumping-stick",
+          "canonical": "Jumping Stick",
+          "aliases": [
+            "j-stick"
+          ],
+          "popularity": 103874
+        },
+        {
+          "id": "slip-stick",
+          "canonical": "Slip Stick",
+          "aliases": [
+            "slip-on stick"
+          ],
+          "popularity": 94134
+        },
+        {
+          "id": "ladybug",
+          "canonical": "Ladybug",
+          "aliases": [],
+          "popularity": 85307
+        },
+        {
+          "id": "turntable",
+          "canonical": "Turntable",
+          "aliases": [],
+          "popularity": 77308
+        },
+        {
+          "id": "hanging-spike",
+          "canonical": "Hanging Spike",
+          "aliases": [],
+          "popularity": 70059
+        },
+        {
+          "id": "whirlwind",
+          "canonical": "Whirlwind",
+          "aliases": [],
+          "popularity": 63489
+        },
+        {
+          "id": "spacewalk",
+          "canonical": "Spacewalk",
+          "aliases": [],
+          "popularity": 57536
+        },
+        {
+          "id": "lunar",
+          "canonical": "Lunar",
+          "aliases": [],
+          "popularity": 52141
+        },
+        {
+          "id": "lighthouse-flip",
+          "canonical": "Lighthouse Flip",
+          "aliases": [],
+          "popularity": 47252
+        },
+        {
+          "id": "stilt",
+          "canonical": "Stilt",
+          "aliases": [],
+          "popularity": 42821
+        },
+        {
+          "id": "nightingale",
+          "canonical": "Nightingale",
+          "aliases": [],
+          "popularity": 38806
+        },
+        {
+          "id": "bird-over-the-valley",
+          "canonical": "Bird Over the Valley",
+          "aliases": [],
+          "popularity": 35167
+        },
+        {
+          "id": "lunar-flip",
+          "canonical": "Lunar Flip",
+          "aliases": [],
+          "popularity": 31870
+        },
+        {
+          "id": "bungee",
+          "canonical": "Bungee",
+          "aliases": [
+            "bungie"
+          ],
+          "popularity": 28881
+        },
+        {
+          "id": "baseball",
+          "canonical": "Baseball",
+          "aliases": [],
+          "popularity": 26173
+        },
+        {
+          "id": "karate-chop",
+          "canonical": "Karate Chop",
+          "aliases": [],
+          "popularity": 23719
+        },
+        {
+          "id": "clack-back",
+          "canonical": "Clack Back",
+          "aliases": [],
+          "popularity": 21495
+        },
+        {
+          "id": "flying-top",
+          "canonical": "Flying Top",
+          "aliases": [],
+          "popularity": 19479
+        },
+        {
+          "id": "frying-pan",
+          "canonical": "Frying Pan",
+          "aliases": [],
+          "popularity": 17653
+        },
+        {
+          "id": "rising-dragon",
+          "canonical": "Rising Dragon",
+          "aliases": [],
+          "popularity": 15998
+        },
+        {
+          "id": "flying-v",
+          "canonical": "Flying V",
+          "aliases": [],
+          "popularity": 14497
+        },
+        {
+          "id": "mars-turn",
+          "canonical": "Mars Turn",
+          "aliases": [],
+          "popularity": 13138
+        },
+        {
+          "id": "vacuum",
+          "canonical": "Vacuum",
+          "aliases": [],
+          "popularity": 11906
+        },
+        {
+          "id": "scooping-goldfish",
+          "canonical": "Scooping Goldfish",
+          "aliases": [],
+          "popularity": 10790
+        },
+        {
+          "id": "ufo",
+          "canonical": "UFO",
+          "aliases": [],
+          "popularity": 9778
+        },
+        {
+          "id": "hand-roll",
+          "canonical": "Hand Roll",
+          "aliases": [],
+          "popularity": 8861
+        },
+        {
+          "id": "swirl",
+          "canonical": "Swirl",
+          "aliases": [],
+          "popularity": 8030
+        },
+        {
+          "id": "tightrope",
+          "canonical": "Tightrope",
+          "aliases": [],
+          "popularity": 7277
+        },
+        {
+          "id": "border-balance",
+          "canonical": "Border Balance",
+          "aliases": [
+            "boarders balance"
+          ],
+          "popularity": 6595
+        },
+        {
+          "id": "zero-gravity",
+          "canonical": "Zero Gravity",
+          "aliases": [],
+          "popularity": 5976
+        },
+        {
+          "id": "handcuff",
+          "canonical": "Handcuff",
+          "aliases": [],
+          "popularity": 5416
+        },
+        {
+          "id": "revolver",
+          "canonical": "Revolver",
+          "aliases": [],
+          "popularity": 4908
+        },
+        {
+          "id": "hurricane",
+          "canonical": "Hurricane",
+          "aliases": [],
+          "popularity": 4448
+        },
+        {
+          "id": "carousel",
+          "canonical": "Carousel",
+          "aliases": [],
+          "popularity": 4031
+        },
+        {
+          "id": "lunar-rover",
+          "canonical": "Lunar Rover",
+          "aliases": [],
+          "popularity": 3653
+        },
+        {
+          "id": "dragon-dance",
+          "canonical": "Dragon Dance",
+          "aliases": [],
+          "popularity": 3310
+        },
+        {
+          "id": "around-prefecture",
+          "canonical": "Around Prefecture",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "underbird",
+          "canonical": "Underbird",
+          "aliases": [],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "underbird",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "local-building-on-campus",
+      "prompt": "Name a building on campus.",
+      "tags": [
+        "genre:local",
+        "source:punahou.edu/contact/buildings-and-facilities"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "dillingham-hall",
+          "canonical": "Dillingham Hall",
+          "aliases": [],
+          "popularity": 1000000
+        },
+        {
+          "id": "cooke-library",
+          "canonical": "Cooke Library",
+          "aliases": [],
+          "popularity": 876318
+        },
+        {
+          "id": "thurston-memorial-chapel",
+          "canonical": "Thurston Memorial Chapel",
+          "aliases": [
+            "thurston chapel",
+            "the chapel"
+          ],
+          "popularity": 767934
+        },
+        {
+          "id": "the-tank",
+          "canonical": "The Tank",
+          "aliases": [],
+          "popularity": 672954
+        },
+        {
+          "id": "bishop-hall",
+          "canonical": "Bishop Hall",
+          "aliases": [
+            "bishop learning center",
+            "bishop"
+          ],
+          "popularity": 589722
+        },
+        {
+          "id": "mamiya-science-center",
+          "canonical": "Mamiya Science Center",
+          "aliases": [
+            "mamiya"
+          ],
+          "popularity": 516784
+        },
+        {
+          "id": "pauahi-hall",
+          "canonical": "Pauahi Hall",
+          "aliases": [
+            "pauahi"
+          ],
+          "popularity": 452867
+        },
+        {
+          "id": "castle-hall",
+          "canonical": "Castle Hall",
+          "aliases": [],
+          "popularity": 396856
+        },
+        {
+          "id": "old-school-hall",
+          "canonical": "Old School Hall",
+          "aliases": [
+            "old school"
+          ],
+          "popularity": 347772
+        },
+        {
+          "id": "alexander-field",
+          "canonical": "Alexander Field",
+          "aliases": [],
+          "popularity": 304759
+        },
+        {
+          "id": "hemmeter-fieldhouse",
+          "canonical": "Hemmeter Fieldhouse",
+          "aliases": [
+            "hemmeter"
+          ],
+          "popularity": 267066
+        },
+        {
+          "id": "pratt-aquatic-center",
+          "canonical": "Pratt Aquatic Center",
+          "aliases": [
+            "waterhouse pool",
+            "elizabeth p. waterhouse memorial pool",
+            "pool"
+          ],
+          "popularity": 234035
+        },
+        {
+          "id": "wo-international-center",
+          "canonical": "Wo International Center",
+          "aliases": [
+            "wo center"
+          ],
+          "popularity": 205089
+        },
+        {
+          "id": "luke-center-for-public-service",
+          "canonical": "Luke Center for Public Service",
+          "aliases": [
+            "luke center"
+          ],
+          "popularity": 179723
+        },
+        {
+          "id": "sullivan-administration-building",
+          "canonical": "Sullivan Administration Building",
+          "aliases": [
+            "sullivan"
+          ],
+          "popularity": 157495
+        },
+        {
+          "id": "montague-hall",
+          "canonical": "Montague Hall",
+          "aliases": [
+            "montague"
+          ],
+          "popularity": 138015
+        },
+        {
+          "id": "kosasa-grades-2-5-community",
+          "canonical": "Kosasa Grades 2-5 Community",
+          "aliases": [
+            "kosasa"
+          ],
+          "popularity": 120945
+        },
+        {
+          "id": "omidyar-k-1-neighborhood",
+          "canonical": "Omidyar K-1 Neighborhood",
+          "aliases": [
+            "omidyar"
+          ],
+          "popularity": 105987
+        },
+        {
+          "id": "castle-art-center",
+          "canonical": "Castle Art Center",
+          "aliases": [
+            "art center"
+          ],
+          "popularity": 92878
+        },
+        {
+          "id": "cooke-hall",
+          "canonical": "Cooke Hall",
+          "aliases": [],
+          "popularity": 81391
+        },
+        {
+          "id": "griffiths-hall",
+          "canonical": "Griffiths Hall",
+          "aliases": [
+            "griffiths"
+          ],
+          "popularity": 71324
+        },
+        {
+          "id": "wilcox-hall",
+          "canonical": "Wilcox Hall",
+          "aliases": [
+            "wilcox"
+          ],
+          "popularity": 62503
+        },
+        {
+          "id": "bingham-hall",
+          "canonical": "Bingham Hall",
+          "aliases": [
+            "bingham"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "dole-hall",
+          "canonical": "Dole Hall",
+          "aliases": [
+            "dole"
+          ],
+          "popularity": 47998
+        },
+        {
+          "id": "alumni-house",
+          "canonical": "Alumni House",
+          "aliases": [],
+          "popularity": 42061
+        },
+        {
+          "id": "weinberg-hall",
+          "canonical": "Weinberg Hall",
+          "aliases": [
+            "weinberg"
+          ],
+          "popularity": 36859
+        },
+        {
+          "id": "wodehouse-hall",
+          "canonical": "Wodehouse Hall",
+          "aliases": [
+            "wodehouse"
+          ],
+          "popularity": 32300
+        },
+        {
+          "id": "leong-hall",
+          "canonical": "Leong Hall",
+          "aliases": [
+            "leong"
+          ],
+          "popularity": 28305
+        },
+        {
+          "id": "forrest-hall",
+          "canonical": "Forrest Hall",
+          "aliases": [
+            "forrest"
+          ],
+          "popularity": 24805
+        },
+        {
+          "id": "higgins-hall",
+          "canonical": "Higgins Hall",
+          "aliases": [
+            "higgins"
+          ],
+          "popularity": 21737
+        },
+        {
+          "id": "thurston-p-e-center",
+          "canonical": "Thurston P.E. Center",
+          "aliases": [
+            "pe pavilion"
+          ],
+          "popularity": 19048
+        },
+        {
+          "id": "gates-learning-center",
+          "canonical": "Gates Learning Center",
+          "aliases": [
+            "gates"
+          ],
+          "popularity": 16692
+        },
+        {
+          "id": "kuaihelani-learning-center",
+          "canonical": "Kuaihelani Learning Center",
+          "aliases": [
+            "kuaihelani"
+          ],
+          "popularity": 14628
+        },
+        {
+          "id": "miyawaki-family-hall",
+          "canonical": "Miyawaki Family Hall",
+          "aliases": [
+            "miyawaki"
+          ],
+          "popularity": 12819
+        },
+        {
+          "id": "yamane-family-hall",
+          "canonical": "Yamane Family Hall",
+          "aliases": [
+            "yamane"
+          ],
+          "popularity": 11233
+        },
+        {
+          "id": "twigg-smith-pavilion",
+          "canonical": "Twigg-Smith Pavilion",
+          "aliases": [
+            "twigg smith"
+          ],
+          "popularity": 9844
+        },
+        {
+          "id": "mau-band-building",
+          "canonical": "Mau Band Building",
+          "aliases": [
+            "mau band and junior school band",
+            "band building"
+          ],
+          "popularity": 8626
+        },
+        {
+          "id": "chamberlain-field",
+          "canonical": "Chamberlain Field",
+          "aliases": [
+            "chamberlain"
+          ],
+          "popularity": 7559
+        },
+        {
+          "id": "rice-field",
+          "canonical": "Rice Field",
+          "aliases": [],
+          "popularity": 6624
+        },
+        {
+          "id": "rocky-hill",
+          "canonical": "Rocky Hill",
+          "aliases": [
+            "pu'u o manoa"
+          ],
+          "popularity": 5805
+        },
+        {
+          "id": "dillingham-tennis-complex",
+          "canonical": "Dillingham Tennis Complex",
+          "aliases": [
+            "tennis complex"
+          ],
+          "popularity": 5087
+        },
+        {
+          "id": "wo-family-tennis-courts",
+          "canonical": "Wo Family Tennis Courts",
+          "aliases": [
+            "wo tennis courts"
+          ],
+          "popularity": 4458
+        },
+        {
+          "id": "president-s-home",
+          "canonical": "President's Home",
+          "aliases": [],
+          "popularity": 3907
+        },
+        {
+          "id": "alexander-hall",
+          "canonical": "Alexander Hall",
+          "aliases": [],
+          "popularity": 3423
+        },
+        {
+          "id": "rocky-hill-apiary",
+          "canonical": "Rocky Hill Apiary",
+          "aliases": [
+            "apiary"
+          ],
+          "popularity": 3000
+        },
+        {
+          "id": "flanders-dance-pavilion",
+          "canonical": "Flanders Dance Pavilion",
+          "aliases": [
+            "flanders"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "flanders-dance-pavilion",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "local-name-area-oahu",
+      "prompt": "Name an area on Oahu (ex. Kaneohe)",
+      "tags": [
+        "genre:local",
+        "source:Wikipedia census-designated places and Honolulu neighborhoods on Oahu"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "kaneohe",
+          "canonical": "Kaneohe",
+          "aliases": [],
+          "popularity": 1000000
+        },
+        {
+          "id": "honolulu",
+          "canonical": "Honolulu",
+          "aliases": [],
+          "popularity": 914506
+        },
+        {
+          "id": "waikiki",
+          "canonical": "Waikiki",
+          "aliases": [],
+          "popularity": 836321
+        },
+        {
+          "id": "kailua",
+          "canonical": "Kailua",
+          "aliases": [],
+          "popularity": 764820
+        },
+        {
+          "id": "pearl-city",
+          "canonical": "Pearl City",
+          "aliases": [],
+          "popularity": 699433
+        },
+        {
+          "id": "kapolei",
+          "canonical": "Kapolei",
+          "aliases": [],
+          "popularity": 639635
+        },
+        {
+          "id": "mililani",
+          "canonical": "Mililani",
+          "aliases": [],
+          "popularity": 584950
+        },
+        {
+          "id": "ewa-beach",
+          "canonical": "Ewa Beach",
+          "aliases": [
+            "ewa"
+          ],
+          "popularity": 534940
+        },
+        {
+          "id": "aiea",
+          "canonical": "Aiea",
+          "aliases": [],
+          "popularity": 489206
+        },
+        {
+          "id": "hawaii-kai",
+          "canonical": "Hawaii Kai",
+          "aliases": [],
+          "popularity": 447382
+        },
+        {
+          "id": "waipahu",
+          "canonical": "Waipahu",
+          "aliases": [],
+          "popularity": 409133
+        },
+        {
+          "id": "haleiwa",
+          "canonical": "Haleiwa",
+          "aliases": [],
+          "popularity": 374155
+        },
+        {
+          "id": "north-shore",
+          "canonical": "North Shore",
+          "aliases": [],
+          "popularity": 342167
+        },
+        {
+          "id": "kahala",
+          "canonical": "Kahala",
+          "aliases": [],
+          "popularity": 312913
+        },
+        {
+          "id": "manoa",
+          "canonical": "Manoa",
+          "aliases": [],
+          "popularity": 286161
+        },
+        {
+          "id": "kaimuki",
+          "canonical": "Kaimuki",
+          "aliases": [],
+          "popularity": 261696
+        },
+        {
+          "id": "waianae",
+          "canonical": "Waianae",
+          "aliases": [],
+          "popularity": 239323
+        },
+        {
+          "id": "kalihi",
+          "canonical": "Kalihi",
+          "aliases": [],
+          "popularity": 218862
+        },
+        {
+          "id": "makiki",
+          "canonical": "Makiki",
+          "aliases": [],
+          "popularity": 200150
+        },
+        {
+          "id": "waimanalo",
+          "canonical": "Waimanalo",
+          "aliases": [],
+          "popularity": 183039
+        },
+        {
+          "id": "kahuku",
+          "canonical": "Kahuku",
+          "aliases": [],
+          "popularity": 167390
+        },
+        {
+          "id": "laie",
+          "canonical": "Laie",
+          "aliases": [],
+          "popularity": 153079
+        },
+        {
+          "id": "wahiawa",
+          "canonical": "Wahiawa",
+          "aliases": [],
+          "popularity": 139992
+        },
+        {
+          "id": "nanakuli",
+          "canonical": "Nanakuli",
+          "aliases": [],
+          "popularity": 128023
+        },
+        {
+          "id": "makaha",
+          "canonical": "Makaha",
+          "aliases": [],
+          "popularity": 117078
+        },
+        {
+          "id": "kakaako",
+          "canonical": "Kakaako",
+          "aliases": [],
+          "popularity": 107069
+        },
+        {
+          "id": "salt-lake",
+          "canonical": "Salt Lake",
+          "aliases": [],
+          "popularity": 97915
+        },
+        {
+          "id": "moanalua",
+          "canonical": "Moanalua",
+          "aliases": [],
+          "popularity": 89544
+        },
+        {
+          "id": "waialua",
+          "canonical": "Waialua",
+          "aliases": [],
+          "popularity": 81888
+        },
+        {
+          "id": "ala-moana",
+          "canonical": "Ala Moana",
+          "aliases": [],
+          "popularity": 74887
+        },
+        {
+          "id": "chinatown",
+          "canonical": "Chinatown",
+          "aliases": [],
+          "popularity": 68485
+        },
+        {
+          "id": "downtown",
+          "canonical": "Downtown",
+          "aliases": [],
+          "popularity": 62630
+        },
+        {
+          "id": "diamond-head",
+          "canonical": "Diamond Head",
+          "aliases": [],
+          "popularity": 57275
+        },
+        {
+          "id": "hauula",
+          "canonical": "Hauula",
+          "aliases": [],
+          "popularity": 52379
+        },
+        {
+          "id": "kaaawa",
+          "canonical": "Kaaawa",
+          "aliases": [],
+          "popularity": 47901
+        },
+        {
+          "id": "kahaluu",
+          "canonical": "Kahaluu",
+          "aliases": [],
+          "popularity": 43805
+        },
+        {
+          "id": "lanikai",
+          "canonical": "Lanikai",
+          "aliases": [],
+          "popularity": 40060
+        },
+        {
+          "id": "makakilo",
+          "canonical": "Makakilo",
+          "aliases": [],
+          "popularity": 36635
+        },
+        {
+          "id": "ko-olina",
+          "canonical": "Ko Olina",
+          "aliases": [],
+          "popularity": 33503
+        },
+        {
+          "id": "palolo",
+          "canonical": "Palolo",
+          "aliases": [],
+          "popularity": 30639
+        },
+        {
+          "id": "moiliili",
+          "canonical": "Moiliili",
+          "aliases": [],
+          "popularity": 28019
+        },
+        {
+          "id": "nuuanu",
+          "canonical": "Nuuanu",
+          "aliases": [],
+          "popularity": 25624
+        },
+        {
+          "id": "kapahulu",
+          "canonical": "Kapahulu",
+          "aliases": [],
+          "popularity": 23433
+        },
+        {
+          "id": "aina-haina",
+          "canonical": "Aina Haina",
+          "aliases": [],
+          "popularity": 21430
+        },
+        {
+          "id": "waikele",
+          "canonical": "Waikele",
+          "aliases": [],
+          "popularity": 19598
+        },
+        {
+          "id": "kunia",
+          "canonical": "Kunia",
+          "aliases": [
+            "royal kunia"
+          ],
+          "popularity": 17922
+        },
+        {
+          "id": "mokuleia",
+          "canonical": "Mokuleia",
+          "aliases": [],
+          "popularity": 16390
+        },
+        {
+          "id": "pupukea",
+          "canonical": "Pupukea",
+          "aliases": [],
+          "popularity": 14989
+        },
+        {
+          "id": "sunset-beach",
+          "canonical": "Sunset Beach",
+          "aliases": [],
+          "popularity": 13707
+        },
+        {
+          "id": "punaluu",
+          "canonical": "Punaluu",
+          "aliases": [],
+          "popularity": 12535
+        },
+        {
+          "id": "liliha",
+          "canonical": "Liliha",
+          "aliases": [],
+          "popularity": 11464
+        },
+        {
+          "id": "pauoa",
+          "canonical": "Pauoa",
+          "aliases": [],
+          "popularity": 10484
+        },
+        {
+          "id": "papakolea",
+          "canonical": "Papakolea",
+          "aliases": [],
+          "popularity": 9587
+        },
+        {
+          "id": "niu-valley",
+          "canonical": "Niu Valley",
+          "aliases": [
+            "niu"
+          ],
+          "popularity": 8768
+        },
+        {
+          "id": "kuliouou",
+          "canonical": "Kuliouou",
+          "aliases": [],
+          "popularity": 8018
+        },
+        {
+          "id": "kalama-valley",
+          "canonical": "Kalama Valley",
+          "aliases": [],
+          "popularity": 7333
+        },
+        {
+          "id": "heeia",
+          "canonical": "Heeia",
+          "aliases": [],
+          "popularity": 6706
+        },
+        {
+          "id": "ahuimanu",
+          "canonical": "Ahuimanu",
+          "aliases": [],
+          "popularity": 6132
+        },
+        {
+          "id": "maunawili",
+          "canonical": "Maunawili",
+          "aliases": [],
+          "popularity": 5608
+        },
+        {
+          "id": "enchanted-lake",
+          "canonical": "Enchanted Lake",
+          "aliases": [],
+          "popularity": 5129
+        },
+        {
+          "id": "halawa",
+          "canonical": "Halawa",
+          "aliases": [],
+          "popularity": 4690
+        },
+        {
+          "id": "iwilei",
+          "canonical": "Iwilei",
+          "aliases": [],
+          "popularity": 4289
+        },
+        {
+          "id": "kalaeloa",
+          "canonical": "Kalaeloa",
+          "aliases": [],
+          "popularity": 3922
+        },
+        {
+          "id": "schofield-barracks",
+          "canonical": "Schofield Barracks",
+          "aliases": [
+            "schofield"
+          ],
+          "popularity": 3587
+        },
+        {
+          "id": "waipio",
+          "canonical": "Waipio",
+          "aliases": [],
+          "popularity": 3280
+        },
+        {
+          "id": "village-park",
+          "canonical": "Village Park",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "waikane",
+          "canonical": "Waikane",
+          "aliases": [],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "waikane",
       "dailyFrom": "2026-12-09"
     }
   ]

@@ -1,4 +1,2279 @@
 {
   "genre": "nsfw",
-  "questions": []
+  "questions": [
+    {
+      "id": "nsfw-vape-flavors",
+      "prompt": "Name a vape flavor.",
+      "tags": [
+        "genre:nsfw",
+        "source:Elf Bar / Lost Mary / Geek Bar flavor menus (versedvaper.com Elf Bar flavor list)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "mint",
+          "canonical": "Mint",
+          "aliases": [
+            "cool mint",
+            "spearmint",
+            "peppermint",
+            "mint ice"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "watermelon",
+          "canonical": "Watermelon",
+          "aliases": [],
+          "popularity": 898008
+        },
+        {
+          "id": "blue-razz-ice",
+          "canonical": "Blue Razz Ice",
+          "aliases": [
+            "blue razz",
+            "blue raspberry ice",
+            "blue raspberry",
+            "blue razz lemon"
+          ],
+          "popularity": 806418
+        },
+        {
+          "id": "strawberry",
+          "canonical": "Strawberry",
+          "aliases": [],
+          "popularity": 724169
+        },
+        {
+          "id": "mango",
+          "canonical": "Mango",
+          "aliases": [
+            "mango ice"
+          ],
+          "popularity": 650309
+        },
+        {
+          "id": "grape",
+          "canonical": "Grape",
+          "aliases": [
+            "grape ice"
+          ],
+          "popularity": 583983
+        },
+        {
+          "id": "strawberry-banana",
+          "canonical": "Strawberry Banana",
+          "aliases": [
+            "strawnana",
+            "strawberry nana",
+            "strawberry banana ice"
+          ],
+          "popularity": 524421
+        },
+        {
+          "id": "watermelon-ice",
+          "canonical": "Watermelon Ice",
+          "aliases": [
+            "watermelon mint"
+          ],
+          "popularity": 470934
+        },
+        {
+          "id": "menthol",
+          "canonical": "Menthol",
+          "aliases": [
+            "sweet menthol"
+          ],
+          "popularity": 422902
+        },
+        {
+          "id": "tobacco",
+          "canonical": "Tobacco",
+          "aliases": [
+            "classic tobacco",
+            "brown tobacco",
+            "mint tobacco"
+          ],
+          "popularity": 379770
+        },
+        {
+          "id": "blueberry",
+          "canonical": "Blueberry",
+          "aliases": [
+            "blueberry ice"
+          ],
+          "popularity": 341036
+        },
+        {
+          "id": "cotton-candy",
+          "canonical": "Cotton Candy",
+          "aliases": [
+            "cotton candy ice"
+          ],
+          "popularity": 306253
+        },
+        {
+          "id": "peach",
+          "canonical": "Peach",
+          "aliases": [
+            "peach ice"
+          ],
+          "popularity": 275017
+        },
+        {
+          "id": "pink-lemonade",
+          "canonical": "Pink Lemonade",
+          "aliases": [
+            "lemonade"
+          ],
+          "popularity": 246968
+        },
+        {
+          "id": "cherry",
+          "canonical": "Cherry",
+          "aliases": [
+            "cherry ice",
+            "black cherry"
+          ],
+          "popularity": 221779
+        },
+        {
+          "id": "sour-apple",
+          "canonical": "Sour Apple",
+          "aliases": [
+            "green apple",
+            "apple"
+          ],
+          "popularity": 199159
+        },
+        {
+          "id": "strawberry-kiwi",
+          "canonical": "Strawberry Kiwi",
+          "aliases": [],
+          "popularity": 178846
+        },
+        {
+          "id": "miami-mint",
+          "canonical": "Miami Mint",
+          "aliases": [],
+          "popularity": 160605
+        },
+        {
+          "id": "lush-ice",
+          "canonical": "Lush Ice",
+          "aliases": [],
+          "popularity": 144225
+        },
+        {
+          "id": "banana",
+          "canonical": "Banana",
+          "aliases": [
+            "banana ice"
+          ],
+          "popularity": 129515
+        },
+        {
+          "id": "pineapple",
+          "canonical": "Pineapple",
+          "aliases": [
+            "pineapple ice"
+          ],
+          "popularity": 116306
+        },
+        {
+          "id": "lychee",
+          "canonical": "Lychee",
+          "aliases": [
+            "lychee ice"
+          ],
+          "popularity": 104443
+        },
+        {
+          "id": "gummy-bear",
+          "canonical": "Gummy Bear",
+          "aliases": [
+            "gummy",
+            "gumi",
+            "gummies"
+          ],
+          "popularity": 93791
+        },
+        {
+          "id": "bubblegum",
+          "canonical": "Bubblegum",
+          "aliases": [],
+          "popularity": 84225
+        },
+        {
+          "id": "strawberry-ice",
+          "canonical": "Strawberry Ice",
+          "aliases": [],
+          "popularity": 75635
+        },
+        {
+          "id": "peach-mango-watermelon",
+          "canonical": "Peach Mango Watermelon",
+          "aliases": [
+            "PMW"
+          ],
+          "popularity": 67920
+        },
+        {
+          "id": "triple-berry",
+          "canonical": "Triple Berry",
+          "aliases": [
+            "triple berry ice",
+            "mixed berry",
+            "mixed berries"
+          ],
+          "popularity": 60993
+        },
+        {
+          "id": "sour-candy",
+          "canonical": "Sour Candy",
+          "aliases": [
+            "sour patch"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "cola",
+          "canonical": "Cola",
+          "aliases": [
+            "cola ice",
+            "coke"
+          ],
+          "popularity": 49186
+        },
+        {
+          "id": "coffee",
+          "canonical": "Coffee",
+          "aliases": [
+            "coffee tobacco"
+          ],
+          "popularity": 44169
+        },
+        {
+          "id": "vanilla",
+          "canonical": "Vanilla",
+          "aliases": [
+            "vanilla custard",
+            "custard"
+          ],
+          "popularity": 39664
+        },
+        {
+          "id": "fuji-apple",
+          "canonical": "Fuji Apple",
+          "aliases": [
+            "fuji",
+            "fuji ice"
+          ],
+          "popularity": 35619
+        },
+        {
+          "id": "clear",
+          "canonical": "Clear",
+          "aliases": [
+            "unflavored"
+          ],
+          "popularity": 31986
+        },
+        {
+          "id": "lemon-mint",
+          "canonical": "Lemon Mint",
+          "aliases": [],
+          "popularity": 28724
+        },
+        {
+          "id": "strawberry-watermelon",
+          "canonical": "Strawberry Watermelon",
+          "aliases": [],
+          "popularity": 25794
+        },
+        {
+          "id": "mango-peach",
+          "canonical": "Mango Peach",
+          "aliases": [],
+          "popularity": 23163
+        },
+        {
+          "id": "kiwi-passion-fruit-guava",
+          "canonical": "Kiwi Passion Fruit Guava",
+          "aliases": [
+            "KPG"
+          ],
+          "popularity": 20801
+        },
+        {
+          "id": "rainbow-candy",
+          "canonical": "Rainbow Candy",
+          "aliases": [
+            "rainbow",
+            "rainbow cloudz"
+          ],
+          "popularity": 18679
+        },
+        {
+          "id": "creamsicle",
+          "canonical": "Creamsicle",
+          "aliases": [
+            "frozen creamsicle",
+            "orange cream"
+          ],
+          "popularity": 16774
+        },
+        {
+          "id": "strawberry-mango",
+          "canonical": "Strawberry Mango",
+          "aliases": [],
+          "popularity": 15063
+        },
+        {
+          "id": "cranberry-grape",
+          "canonical": "Cranberry Grape",
+          "aliases": [],
+          "popularity": 13527
+        },
+        {
+          "id": "blackberry",
+          "canonical": "Blackberry",
+          "aliases": [
+            "blackberry ice"
+          ],
+          "popularity": 12147
+        },
+        {
+          "id": "pineapple-coconut",
+          "canonical": "Pineapple Coconut",
+          "aliases": [
+            "coconut",
+            "pina colada"
+          ],
+          "popularity": 10908
+        },
+        {
+          "id": "mojito",
+          "canonical": "Mojito",
+          "aliases": [
+            "red mojito"
+          ],
+          "popularity": 9796
+        },
+        {
+          "id": "sakura-grape",
+          "canonical": "Sakura Grape",
+          "aliases": [],
+          "popularity": 8797
+        },
+        {
+          "id": "honeydew",
+          "canonical": "Honeydew",
+          "aliases": [
+            "melon",
+            "honeydew melon"
+          ],
+          "popularity": 7900
+        },
+        {
+          "id": "passion-fruit",
+          "canonical": "Passion Fruit",
+          "aliases": [],
+          "popularity": 7094
+        },
+        {
+          "id": "guava",
+          "canonical": "Guava",
+          "aliases": [],
+          "popularity": 6370
+        },
+        {
+          "id": "dragon-fruit",
+          "canonical": "Dragon Fruit",
+          "aliases": [
+            "cherry dragonfruit"
+          ],
+          "popularity": 5721
+        },
+        {
+          "id": "energy-drink",
+          "canonical": "Energy Drink",
+          "aliases": [
+            "grape energy",
+            "blueberry energize"
+          ],
+          "popularity": 5137
+        },
+        {
+          "id": "strawberries-and-cream",
+          "canonical": "Strawberries and Cream",
+          "aliases": [
+            "strawberry cream"
+          ],
+          "popularity": 4613
+        },
+        {
+          "id": "nectarine",
+          "canonical": "Nectarine",
+          "aliases": [],
+          "popularity": 4143
+        },
+        {
+          "id": "lemon-lime",
+          "canonical": "Lemon Lime",
+          "aliases": [],
+          "popularity": 3720
+        },
+        {
+          "id": "watermelon-bubblegum",
+          "canonical": "Watermelon Bubblegum",
+          "aliases": [],
+          "popularity": 3341
+        },
+        {
+          "id": "black-ice",
+          "canonical": "Black Ice",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "matcha-ice",
+          "canonical": "Matcha Ice",
+          "aliases": [
+            "matcha"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "matcha-ice",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "nsfw-cart-brand",
+      "prompt": "Name a brand of yart.",
+      "tags": [
+        "genre:nsfw",
+        "source:Leafly brand catalog; outsfl.com Best THC carts 2026; widely sold cart brands"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "stiiizy",
+          "canonical": "Stiiizy",
+          "aliases": [
+            "stizzy",
+            "stiizy",
+            "stiiiizy"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "jeeter",
+          "canonical": "Jeeter",
+          "aliases": [
+            "jeeter juice"
+          ],
+          "popularity": 854701
+        },
+        {
+          "id": "muha-meds",
+          "canonical": "Muha Meds",
+          "aliases": [
+            "muha"
+          ],
+          "popularity": 730513
+        },
+        {
+          "id": "dank-vapes",
+          "canonical": "Dank Vapes",
+          "aliases": [
+            "dank"
+          ],
+          "popularity": 624370
+        },
+        {
+          "id": "raw-garden",
+          "canonical": "Raw Garden",
+          "aliases": [],
+          "popularity": 533650
+        },
+        {
+          "id": "select",
+          "canonical": "Select",
+          "aliases": [
+            "select elite"
+          ],
+          "popularity": 456111
+        },
+        {
+          "id": "packman",
+          "canonical": "Packman",
+          "aliases": [
+            "packmans",
+            "packman carts"
+          ],
+          "popularity": 389838
+        },
+        {
+          "id": "cookies",
+          "canonical": "Cookies",
+          "aliases": [],
+          "popularity": 333195
+        },
+        {
+          "id": "heavy-hitters",
+          "canonical": "Heavy Hitters",
+          "aliases": [],
+          "popularity": 284782
+        },
+        {
+          "id": "plug-play",
+          "canonical": "Plug Play",
+          "aliases": [],
+          "popularity": 243403
+        },
+        {
+          "id": "cake",
+          "canonical": "Cake",
+          "aliases": [
+            "cake carts",
+            "cake she hits different"
+          ],
+          "popularity": 208037
+        },
+        {
+          "id": "rove",
+          "canonical": "Rove",
+          "aliases": [],
+          "popularity": 177810
+        },
+        {
+          "id": "big-chief",
+          "canonical": "Big Chief",
+          "aliases": [
+            "big chief extracts"
+          ],
+          "popularity": 151974
+        },
+        {
+          "id": "kingpen",
+          "canonical": "Kingpen",
+          "aliases": [],
+          "popularity": 129892
+        },
+        {
+          "id": "west-coast-cure",
+          "canonical": "West Coast Cure",
+          "aliases": [
+            "WCC"
+          ],
+          "popularity": 111019
+        },
+        {
+          "id": "alien-labs",
+          "canonical": "Alien Labs",
+          "aliases": [],
+          "popularity": 94888
+        },
+        {
+          "id": "pax",
+          "canonical": "Pax",
+          "aliases": [
+            "pax era"
+          ],
+          "popularity": 81101
+        },
+        {
+          "id": "runtz",
+          "canonical": "Runtz",
+          "aliases": [],
+          "popularity": 69317
+        },
+        {
+          "id": "friendly-farms",
+          "canonical": "Friendly Farms",
+          "aliases": [],
+          "popularity": 59245
+        },
+        {
+          "id": "kurvana",
+          "canonical": "Kurvana",
+          "aliases": [],
+          "popularity": 50637
+        },
+        {
+          "id": "dime",
+          "canonical": "Dime",
+          "aliases": [
+            "dime industries"
+          ],
+          "popularity": 43279
+        },
+        {
+          "id": "brass-knuckles",
+          "canonical": "Brass Knuckles",
+          "aliases": [],
+          "popularity": 36991
+        },
+        {
+          "id": "smart-carts",
+          "canonical": "Smart Carts",
+          "aliases": [
+            "smart cart"
+          ],
+          "popularity": 31616
+        },
+        {
+          "id": "tko",
+          "canonical": "TKO",
+          "aliases": [
+            "tko extracts"
+          ],
+          "popularity": 27022
+        },
+        {
+          "id": "packwoods",
+          "canonical": "Packwoods",
+          "aliases": [],
+          "popularity": 23096
+        },
+        {
+          "id": "dabwoods",
+          "canonical": "Dabwoods",
+          "aliases": [],
+          "popularity": 19740
+        },
+        {
+          "id": "bloom",
+          "canonical": "Bloom",
+          "aliases": [
+            "the bloom brand"
+          ],
+          "popularity": 16872
+        },
+        {
+          "id": "legion-of-bloom",
+          "canonical": "Legion of Bloom",
+          "aliases": [],
+          "popularity": 14421
+        },
+        {
+          "id": "jetty",
+          "canonical": "Jetty",
+          "aliases": [
+            "jetty extracts"
+          ],
+          "popularity": 12325
+        },
+        {
+          "id": "moxie",
+          "canonical": "Moxie",
+          "aliases": [],
+          "popularity": 10534
+        },
+        {
+          "id": "absolute-xtracts",
+          "canonical": "Absolute Xtracts",
+          "aliases": [
+            "ABX"
+          ],
+          "popularity": 9004
+        },
+        {
+          "id": "old-pal",
+          "canonical": "Old Pal",
+          "aliases": [],
+          "popularity": 7695
+        },
+        {
+          "id": "torch",
+          "canonical": "Torch",
+          "aliases": [],
+          "popularity": 6577
+        },
+        {
+          "id": "exhale-wellness",
+          "canonical": "Exhale Wellness",
+          "aliases": [],
+          "popularity": 5622
+        },
+        {
+          "id": "budpop",
+          "canonical": "BudPop",
+          "aliases": [],
+          "popularity": 4805
+        },
+        {
+          "id": "binoid",
+          "canonical": "Binoid",
+          "aliases": [],
+          "popularity": 4107
+        },
+        {
+          "id": "mellow-fellow",
+          "canonical": "Mellow Fellow",
+          "aliases": [],
+          "popularity": 3510
+        },
+        {
+          "id": "3chi",
+          "canonical": "3Chi",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "drankz",
+          "canonical": "Drankz",
+          "aliases": [],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "drankz",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "nsfw-smirnoffice-flavor",
+      "prompt": "Name a smirnoff ice flavor.",
+      "tags": [
+        "genre:nsfw",
+        "source:Chowhound, Sporked and Tasting Table Smirnoff Ice flavor rankings"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "original",
+          "canonical": "Original",
+          "aliases": [
+            "regular",
+            "classic",
+            "zero sugar original",
+            "zero sugar"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "raspberry",
+          "canonical": "Raspberry",
+          "aliases": [
+            "red",
+            "zero sugar raspberry"
+          ],
+          "popularity": 767934
+        },
+        {
+          "id": "green-apple",
+          "canonical": "Green Apple",
+          "aliases": [
+            "apple"
+          ],
+          "popularity": 589722
+        },
+        {
+          "id": "pink-lemonade",
+          "canonical": "Pink Lemonade",
+          "aliases": [
+            "smash pink lemonade",
+            "zero sugar pink lemonade"
+          ],
+          "popularity": 452867
+        },
+        {
+          "id": "grape",
+          "canonical": "Grape",
+          "aliases": [],
+          "popularity": 347772
+        },
+        {
+          "id": "red-white-and-berry",
+          "canonical": "Red White & Berry",
+          "aliases": [
+            "red white and blue",
+            "smash red white and berry"
+          ],
+          "popularity": 267066
+        },
+        {
+          "id": "strawberry",
+          "canonical": "Strawberry",
+          "aliases": [],
+          "popularity": 205089
+        },
+        {
+          "id": "screwdriver",
+          "canonical": "Screwdriver",
+          "aliases": [
+            "smash screwdriver"
+          ],
+          "popularity": 157495
+        },
+        {
+          "id": "mango",
+          "canonical": "Mango",
+          "aliases": [],
+          "popularity": 120945
+        },
+        {
+          "id": "pineapple",
+          "canonical": "Pineapple",
+          "aliases": [],
+          "popularity": 92878
+        },
+        {
+          "id": "black-cherry",
+          "canonical": "Black Cherry",
+          "aliases": [
+            "cherry"
+          ],
+          "popularity": 71324
+        },
+        {
+          "id": "blue-raspberry-lemonade",
+          "canonical": "Blue Raspberry Lemonade",
+          "aliases": [
+            "blue raspberry",
+            "blue razz lemonade"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "peach-lemonade",
+          "canonical": "Peach Lemonade",
+          "aliases": [],
+          "popularity": 42061
+        },
+        {
+          "id": "pineapple-lemonade",
+          "canonical": "Pineapple Lemonade",
+          "aliases": [],
+          "popularity": 32300
+        },
+        {
+          "id": "watermelon-mimosa",
+          "canonical": "Watermelon Mimosa",
+          "aliases": [
+            "watermelon"
+          ],
+          "popularity": 24805
+        },
+        {
+          "id": "peach-bellini",
+          "canonical": "Peach Bellini",
+          "aliases": [
+            "peach"
+          ],
+          "popularity": 19048
+        },
+        {
+          "id": "margarita",
+          "canonical": "Margarita",
+          "aliases": [],
+          "popularity": 14628
+        },
+        {
+          "id": "strawberry-lemon",
+          "canonical": "Strawberry Lemon",
+          "aliases": [
+            "smash strawberry lemon"
+          ],
+          "popularity": 11233
+        },
+        {
+          "id": "hurricane-punch",
+          "canonical": "Hurricane Punch",
+          "aliases": [
+            "hurricane",
+            "punch"
+          ],
+          "popularity": 8626
+        },
+        {
+          "id": "orange-cream-pop",
+          "canonical": "Orange Cream Pop",
+          "aliases": [
+            "orange cream"
+          ],
+          "popularity": 6624
+        },
+        {
+          "id": "peach-mango",
+          "canonical": "Peach Mango",
+          "aliases": [
+            "smash peach mango"
+          ],
+          "popularity": 5087
+        },
+        {
+          "id": "lemon-shaved-ice",
+          "canonical": "Lemon Shaved Ice",
+          "aliases": [
+            "lemon"
+          ],
+          "popularity": 3907
+        },
+        {
+          "id": "triple-black",
+          "canonical": "Triple Black",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "cosmic-snow-cone",
+          "canonical": "Cosmic Snow Cone",
+          "aliases": [
+            "snow cone"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "cosmic-snow-cone",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "nsfw-brand-alcohol",
+      "prompt": "Name a brand of alcohol (ex. Tito's)",
+      "tags": [
+        "genre:nsfw",
+        "source:Major spirit, beer and seltzer brands (Diageo, Pernod Ricard, Bacardi, AB InBev portfolios) + Hawaii brands"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "tito-s",
+          "canonical": "Tito's",
+          "aliases": [],
+          "popularity": 1000000
+        },
+        {
+          "id": "smirnoff",
+          "canonical": "Smirnoff",
+          "aliases": [],
+          "popularity": 927332
+        },
+        {
+          "id": "jack-daniel-s",
+          "canonical": "Jack Daniel's",
+          "aliases": [
+            "jack"
+          ],
+          "popularity": 859945
+        },
+        {
+          "id": "hennessy",
+          "canonical": "Hennessy",
+          "aliases": [
+            "henny"
+          ],
+          "popularity": 797455
+        },
+        {
+          "id": "patron",
+          "canonical": "Patron",
+          "aliases": [],
+          "popularity": 739505
+        },
+        {
+          "id": "fireball",
+          "canonical": "Fireball",
+          "aliases": [],
+          "popularity": 685767
+        },
+        {
+          "id": "bud-light",
+          "canonical": "Bud Light",
+          "aliases": [],
+          "popularity": 635934
+        },
+        {
+          "id": "grey-goose",
+          "canonical": "Grey Goose",
+          "aliases": [],
+          "popularity": 589722
+        },
+        {
+          "id": "jose-cuervo",
+          "canonical": "Jose Cuervo",
+          "aliases": [
+            "cuervo"
+          ],
+          "popularity": 546868
+        },
+        {
+          "id": "bacardi",
+          "canonical": "Bacardi",
+          "aliases": [],
+          "popularity": 507129
+        },
+        {
+          "id": "corona",
+          "canonical": "Corona",
+          "aliases": [],
+          "popularity": 470277
+        },
+        {
+          "id": "captain-morgan",
+          "canonical": "Captain Morgan",
+          "aliases": [
+            "captain"
+          ],
+          "popularity": 436103
+        },
+        {
+          "id": "absolut",
+          "canonical": "Absolut",
+          "aliases": [],
+          "popularity": 404412
+        },
+        {
+          "id": "jameson",
+          "canonical": "Jameson",
+          "aliases": [],
+          "popularity": 375024
+        },
+        {
+          "id": "crown-royal",
+          "canonical": "Crown Royal",
+          "aliases": [
+            "crown"
+          ],
+          "popularity": 347772
+        },
+        {
+          "id": "modelo",
+          "canonical": "Modelo",
+          "aliases": [],
+          "popularity": 322500
+        },
+        {
+          "id": "don-julio",
+          "canonical": "Don Julio",
+          "aliases": [],
+          "popularity": 299065
+        },
+        {
+          "id": "casamigos",
+          "canonical": "Casamigos",
+          "aliases": [],
+          "popularity": 277333
+        },
+        {
+          "id": "coors-light",
+          "canonical": "Coors Light",
+          "aliases": [
+            "coors"
+          ],
+          "popularity": 257179
+        },
+        {
+          "id": "heineken",
+          "canonical": "Heineken",
+          "aliases": [],
+          "popularity": 238491
+        },
+        {
+          "id": "budweiser",
+          "canonical": "Budweiser",
+          "aliases": [
+            "bud"
+          ],
+          "popularity": 221160
+        },
+        {
+          "id": "michelob-ultra",
+          "canonical": "Michelob Ultra",
+          "aliases": [
+            "mich ultra",
+            "michelob"
+          ],
+          "popularity": 205089
+        },
+        {
+          "id": "white-claw",
+          "canonical": "White Claw",
+          "aliases": [],
+          "popularity": 190186
+        },
+        {
+          "id": "johnnie-walker",
+          "canonical": "Johnnie Walker",
+          "aliases": [
+            "johnny walker"
+          ],
+          "popularity": 176365
+        },
+        {
+          "id": "jim-beam",
+          "canonical": "Jim Beam",
+          "aliases": [],
+          "popularity": 163549
+        },
+        {
+          "id": "malibu",
+          "canonical": "Malibu",
+          "aliases": [],
+          "popularity": 151664
+        },
+        {
+          "id": "svedka",
+          "canonical": "Svedka",
+          "aliases": [],
+          "popularity": 140643
+        },
+        {
+          "id": "new-amsterdam",
+          "canonical": "New Amsterdam",
+          "aliases": [],
+          "popularity": 130423
+        },
+        {
+          "id": "ciroc",
+          "canonical": "Ciroc",
+          "aliases": [],
+          "popularity": 120945
+        },
+        {
+          "id": "twisted-tea",
+          "canonical": "Twisted Tea",
+          "aliases": [],
+          "popularity": 112157
+        },
+        {
+          "id": "high-noon",
+          "canonical": "High Noon",
+          "aliases": [],
+          "popularity": 104006
+        },
+        {
+          "id": "truly",
+          "canonical": "Truly",
+          "aliases": [],
+          "popularity": 96449
+        },
+        {
+          "id": "jagermeister",
+          "canonical": "Jagermeister",
+          "aliases": [
+            "jäger"
+          ],
+          "popularity": 89440
+        },
+        {
+          "id": "baileys",
+          "canonical": "Baileys",
+          "aliases": [],
+          "popularity": 82940
+        },
+        {
+          "id": "kahlua",
+          "canonical": "Kahlua",
+          "aliases": [],
+          "popularity": 76913
+        },
+        {
+          "id": "clase-azul",
+          "canonical": "Clase Azul",
+          "aliases": [],
+          "popularity": 71324
+        },
+        {
+          "id": "1800",
+          "canonical": "1800",
+          "aliases": [
+            "1800 tequila"
+          ],
+          "popularity": 66141
+        },
+        {
+          "id": "ketel-one",
+          "canonical": "Ketel One",
+          "aliases": [],
+          "popularity": 61335
+        },
+        {
+          "id": "miller-lite",
+          "canonical": "Miller Lite",
+          "aliases": [
+            "miller"
+          ],
+          "popularity": 56878
+        },
+        {
+          "id": "maker-s-mark",
+          "canonical": "Maker's Mark",
+          "aliases": [],
+          "popularity": 52745
+        },
+        {
+          "id": "bombay-sapphire",
+          "canonical": "Bombay Sapphire",
+          "aliases": [
+            "bombay"
+          ],
+          "popularity": 48912
+        },
+        {
+          "id": "tanqueray",
+          "canonical": "Tanqueray",
+          "aliases": [],
+          "popularity": 45357
+        },
+        {
+          "id": "hendrick-s",
+          "canonical": "Hendrick's",
+          "aliases": [],
+          "popularity": 42061
+        },
+        {
+          "id": "stella-artois",
+          "canonical": "Stella Artois",
+          "aliases": [
+            "stella"
+          ],
+          "popularity": 39005
+        },
+        {
+          "id": "guinness",
+          "canonical": "Guinness",
+          "aliases": [],
+          "popularity": 36171
+        },
+        {
+          "id": "asahi",
+          "canonical": "Asahi",
+          "aliases": [],
+          "popularity": 33542
+        },
+        {
+          "id": "sapporo",
+          "canonical": "Sapporo",
+          "aliases": [],
+          "popularity": 31105
+        },
+        {
+          "id": "kirin",
+          "canonical": "Kirin",
+          "aliases": [],
+          "popularity": 28844
+        },
+        {
+          "id": "jinro",
+          "canonical": "Jinro",
+          "aliases": [
+            "chamisul"
+          ],
+          "popularity": 26748
+        },
+        {
+          "id": "pabst-blue-ribbon",
+          "canonical": "Pabst Blue Ribbon",
+          "aliases": [
+            "PBR",
+            "pabst"
+          ],
+          "popularity": 24805
+        },
+        {
+          "id": "natural-light",
+          "canonical": "Natural Light",
+          "aliases": [
+            "natty light"
+          ],
+          "popularity": 23002
+        },
+        {
+          "id": "busch",
+          "canonical": "Busch",
+          "aliases": [
+            "busch light"
+          ],
+          "popularity": 21331
+        },
+        {
+          "id": "keystone",
+          "canonical": "Keystone",
+          "aliases": [
+            "keystone light"
+          ],
+          "popularity": 19781
+        },
+        {
+          "id": "four-loko",
+          "canonical": "Four Loko",
+          "aliases": [],
+          "popularity": 18343
+        },
+        {
+          "id": "mike-s-hard-lemonade",
+          "canonical": "Mike's Hard Lemonade",
+          "aliases": [
+            "mikes hard",
+            "mike's"
+          ],
+          "popularity": 17010
+        },
+        {
+          "id": "sailor-jerry",
+          "canonical": "Sailor Jerry",
+          "aliases": [],
+          "popularity": 15774
+        },
+        {
+          "id": "kraken",
+          "canonical": "Kraken",
+          "aliases": [],
+          "popularity": 14628
+        },
+        {
+          "id": "hornitos",
+          "canonical": "Hornitos",
+          "aliases": [],
+          "popularity": 13565
+        },
+        {
+          "id": "espolon",
+          "canonical": "Espolon",
+          "aliases": [],
+          "popularity": 12579
+        },
+        {
+          "id": "buchanan-s",
+          "canonical": "Buchanan's",
+          "aliases": [],
+          "popularity": 11665
+        },
+        {
+          "id": "belvedere",
+          "canonical": "Belvedere",
+          "aliases": [],
+          "popularity": 10817
+        },
+        {
+          "id": "seagram-s",
+          "canonical": "Seagram's",
+          "aliases": [],
+          "popularity": 10031
+        },
+        {
+          "id": "southern-comfort",
+          "canonical": "Southern Comfort",
+          "aliases": [
+            "soco"
+          ],
+          "popularity": 9302
+        },
+        {
+          "id": "bulleit",
+          "canonical": "Bulleit",
+          "aliases": [],
+          "popularity": 8626
+        },
+        {
+          "id": "woodford-reserve",
+          "canonical": "Woodford Reserve",
+          "aliases": [
+            "woodford"
+          ],
+          "popularity": 7999
+        },
+        {
+          "id": "wild-turkey",
+          "canonical": "Wild Turkey",
+          "aliases": [],
+          "popularity": 7418
+        },
+        {
+          "id": "buffalo-trace",
+          "canonical": "Buffalo Trace",
+          "aliases": [],
+          "popularity": 6879
+        },
+        {
+          "id": "macallan",
+          "canonical": "Macallan",
+          "aliases": [],
+          "popularity": 6379
+        },
+        {
+          "id": "glenlivet",
+          "canonical": "Glenlivet",
+          "aliases": [],
+          "popularity": 5916
+        },
+        {
+          "id": "glenfiddich",
+          "canonical": "Glenfiddich",
+          "aliases": [],
+          "popularity": 5486
+        },
+        {
+          "id": "chivas-regal",
+          "canonical": "Chivas Regal",
+          "aliases": [
+            "chivas"
+          ],
+          "popularity": 5087
+        },
+        {
+          "id": "dewar-s",
+          "canonical": "Dewar's",
+          "aliases": [],
+          "popularity": 4717
+        },
+        {
+          "id": "hpnotiq",
+          "canonical": "Hpnotiq",
+          "aliases": [],
+          "popularity": 4375
+        },
+        {
+          "id": "beefeater",
+          "canonical": "Beefeater",
+          "aliases": [],
+          "popularity": 4057
+        },
+        {
+          "id": "pappy-van-winkle",
+          "canonical": "Pappy Van Winkle",
+          "aliases": [
+            "pappy"
+          ],
+          "popularity": 3762
+        },
+        {
+          "id": "kona-brewing",
+          "canonical": "Kona Brewing",
+          "aliases": [
+            "kona",
+            "kona big wave"
+          ],
+          "popularity": 3489
+        },
+        {
+          "id": "koloa-rum",
+          "canonical": "Koloa Rum",
+          "aliases": [],
+          "popularity": 3235
+        },
+        {
+          "id": "ocean-vodka",
+          "canonical": "Ocean Vodka",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "tattersall-distilling",
+          "canonical": "Tattersall Distilling",
+          "aliases": [
+            "tattersall"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "tattersall-distilling",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "nsfw-name-std",
+      "prompt": "Name an STD.",
+      "tags": [
+        "genre:nsfw",
+        "source:CDC STI Treatment Guidelines disease list"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "chlamydia",
+          "canonical": "Chlamydia",
+          "aliases": [],
+          "popularity": 1000000
+        },
+        {
+          "id": "gonorrhea",
+          "canonical": "Gonorrhea",
+          "aliases": [
+            "the clap",
+            "gonorrhoea"
+          ],
+          "popularity": 747922
+        },
+        {
+          "id": "herpes",
+          "canonical": "Herpes",
+          "aliases": [
+            "HSV",
+            "genital herpes",
+            "HSV-2"
+          ],
+          "popularity": 559387
+        },
+        {
+          "id": "hiv",
+          "canonical": "HIV",
+          "aliases": [
+            "AIDS",
+            "HIV/AIDS"
+          ],
+          "popularity": 418377
+        },
+        {
+          "id": "syphilis",
+          "canonical": "Syphilis",
+          "aliases": [],
+          "popularity": 312913
+        },
+        {
+          "id": "hpv",
+          "canonical": "HPV",
+          "aliases": [
+            "human papillomavirus"
+          ],
+          "popularity": 234035
+        },
+        {
+          "id": "genital-warts",
+          "canonical": "Genital Warts",
+          "aliases": [
+            "warts"
+          ],
+          "popularity": 175040
+        },
+        {
+          "id": "crabs",
+          "canonical": "Crabs",
+          "aliases": [
+            "pubic lice"
+          ],
+          "popularity": 130916
+        },
+        {
+          "id": "trichomoniasis",
+          "canonical": "Trichomoniasis",
+          "aliases": [
+            "trich"
+          ],
+          "popularity": 97915
+        },
+        {
+          "id": "hepatitis-b",
+          "canonical": "Hepatitis B",
+          "aliases": [
+            "hep b"
+          ],
+          "popularity": 73233
+        },
+        {
+          "id": "hepatitis-c",
+          "canonical": "Hepatitis C",
+          "aliases": [
+            "hep c"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "scabies",
+          "canonical": "Scabies",
+          "aliases": [],
+          "popularity": 40965
+        },
+        {
+          "id": "mpox",
+          "canonical": "Mpox",
+          "aliases": [
+            "monkeypox"
+          ],
+          "popularity": 30639
+        },
+        {
+          "id": "bacterial-vaginosis",
+          "canonical": "Bacterial Vaginosis",
+          "aliases": [
+            "BV"
+          ],
+          "popularity": 22915
+        },
+        {
+          "id": "pelvic-inflammatory-disease",
+          "canonical": "Pelvic Inflammatory Disease",
+          "aliases": [
+            "PID"
+          ],
+          "popularity": 17139
+        },
+        {
+          "id": "mycoplasma-genitalium",
+          "canonical": "Mycoplasma Genitalium",
+          "aliases": [
+            "mycoplasma",
+            "MG"
+          ],
+          "popularity": 12819
+        },
+        {
+          "id": "hepatitis-a",
+          "canonical": "Hepatitis A",
+          "aliases": [
+            "hep a"
+          ],
+          "popularity": 9587
+        },
+        {
+          "id": "molluscum-contagiosum",
+          "canonical": "Molluscum Contagiosum",
+          "aliases": [
+            "molluscum"
+          ],
+          "popularity": 7171
+        },
+        {
+          "id": "nongonococcal-urethritis",
+          "canonical": "Nongonococcal Urethritis",
+          "aliases": [
+            "NGU"
+          ],
+          "popularity": 5363
+        },
+        {
+          "id": "lymphogranuloma-venereum",
+          "canonical": "Lymphogranuloma Venereum",
+          "aliases": [
+            "LGV"
+          ],
+          "popularity": 4011
+        },
+        {
+          "id": "donovanosis",
+          "canonical": "Donovanosis",
+          "aliases": [
+            "granuloma inguinale"
+          ],
+          "popularity": 3000
+        },
+        {
+          "id": "chancroid",
+          "canonical": "Chancroid",
+          "aliases": [],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "chancroid",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "nsfw-mind-altering-substance",
+      "prompt": "Name a mind-altering substance.",
+      "tags": [
+        "genre:nsfw",
+        "source:NIDA Commonly Used Drugs Charts; DEA Drug Fact Sheets"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "alcohol",
+          "canonical": "Alcohol",
+          "aliases": [
+            "booze",
+            "liquor",
+            "beer"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "weed",
+          "canonical": "Weed",
+          "aliases": [
+            "marijuana",
+            "cannabis",
+            "pot",
+            "THC"
+          ],
+          "popularity": 861610
+        },
+        {
+          "id": "caffeine",
+          "canonical": "Caffeine",
+          "aliases": [
+            "coffee"
+          ],
+          "popularity": 742372
+        },
+        {
+          "id": "nicotine",
+          "canonical": "Nicotine",
+          "aliases": [
+            "tobacco",
+            "cigarettes"
+          ],
+          "popularity": 639635
+        },
+        {
+          "id": "cocaine",
+          "canonical": "Cocaine",
+          "aliases": [
+            "coke"
+          ],
+          "popularity": 551116
+        },
+        {
+          "id": "shrooms",
+          "canonical": "Shrooms",
+          "aliases": [
+            "mushrooms",
+            "magic mushrooms",
+            "psilocybin"
+          ],
+          "popularity": 474847
+        },
+        {
+          "id": "lsd",
+          "canonical": "LSD",
+          "aliases": [
+            "acid"
+          ],
+          "popularity": 409133
+        },
+        {
+          "id": "mdma",
+          "canonical": "MDMA",
+          "aliases": [
+            "ecstasy",
+            "molly"
+          ],
+          "popularity": 352513
+        },
+        {
+          "id": "ketamine",
+          "canonical": "Ketamine",
+          "aliases": [
+            "special k",
+            "ket"
+          ],
+          "popularity": 303729
+        },
+        {
+          "id": "heroin",
+          "canonical": "Heroin",
+          "aliases": [],
+          "popularity": 261696
+        },
+        {
+          "id": "meth",
+          "canonical": "Meth",
+          "aliases": [
+            "methamphetamine",
+            "crystal meth"
+          ],
+          "popularity": 225480
+        },
+        {
+          "id": "adderall",
+          "canonical": "Adderall",
+          "aliases": [],
+          "popularity": 194276
+        },
+        {
+          "id": "xanax",
+          "canonical": "Xanax",
+          "aliases": [
+            "alprazolam"
+          ],
+          "popularity": 167390
+        },
+        {
+          "id": "dmt",
+          "canonical": "DMT",
+          "aliases": [],
+          "popularity": 144225
+        },
+        {
+          "id": "fentanyl",
+          "canonical": "Fentanyl",
+          "aliases": [],
+          "popularity": 124266
+        },
+        {
+          "id": "crack",
+          "canonical": "Crack",
+          "aliases": [
+            "crack cocaine"
+          ],
+          "popularity": 107069
+        },
+        {
+          "id": "lean",
+          "canonical": "Lean",
+          "aliases": [
+            "purple drank",
+            "sizzurp",
+            "codeine"
+          ],
+          "popularity": 92251
+        },
+        {
+          "id": "nitrous-oxide",
+          "canonical": "Nitrous Oxide",
+          "aliases": [
+            "whippets",
+            "laughing gas",
+            "nos"
+          ],
+          "popularity": 79485
+        },
+        {
+          "id": "ayahuasca",
+          "canonical": "Ayahuasca",
+          "aliases": [],
+          "popularity": 68485
+        },
+        {
+          "id": "opium",
+          "canonical": "Opium",
+          "aliases": [],
+          "popularity": 59007
+        },
+        {
+          "id": "oxycodone",
+          "canonical": "Oxycodone",
+          "aliases": [
+            "oxy",
+            "oxycontin",
+            "percocet"
+          ],
+          "popularity": 50841
+        },
+        {
+          "id": "pcp",
+          "canonical": "PCP",
+          "aliases": [
+            "angel dust"
+          ],
+          "popularity": 43805
+        },
+        {
+          "id": "peyote",
+          "canonical": "Peyote",
+          "aliases": [
+            "mescaline"
+          ],
+          "popularity": 37743
+        },
+        {
+          "id": "kratom",
+          "canonical": "Kratom",
+          "aliases": [],
+          "popularity": 32520
+        },
+        {
+          "id": "benzos",
+          "canonical": "Benzos",
+          "aliases": [
+            "benzodiazepines",
+            "valium"
+          ],
+          "popularity": 28019
+        },
+        {
+          "id": "morphine",
+          "canonical": "Morphine",
+          "aliases": [],
+          "popularity": 24142
+        },
+        {
+          "id": "ghb",
+          "canonical": "GHB",
+          "aliases": [],
+          "popularity": 20801
+        },
+        {
+          "id": "kava",
+          "canonical": "Kava",
+          "aliases": [],
+          "popularity": 17922
+        },
+        {
+          "id": "ambien",
+          "canonical": "Ambien",
+          "aliases": [],
+          "popularity": 15442
+        },
+        {
+          "id": "poppers",
+          "canonical": "Poppers",
+          "aliases": [],
+          "popularity": 13305
+        },
+        {
+          "id": "hash",
+          "canonical": "Hash",
+          "aliases": [
+            "hashish"
+          ],
+          "popularity": 11464
+        },
+        {
+          "id": "delta-8",
+          "canonical": "Delta-8",
+          "aliases": [],
+          "popularity": 9877
+        },
+        {
+          "id": "spice",
+          "canonical": "Spice",
+          "aliases": [
+            "k2",
+            "synthetic marijuana"
+          ],
+          "popularity": 8510
+        },
+        {
+          "id": "bath-salts",
+          "canonical": "Bath Salts",
+          "aliases": [],
+          "popularity": 7333
+        },
+        {
+          "id": "inhalants",
+          "canonical": "Inhalants",
+          "aliases": [
+            "huffing",
+            "glue"
+          ],
+          "popularity": 6318
+        },
+        {
+          "id": "ritalin",
+          "canonical": "Ritalin",
+          "aliases": [],
+          "popularity": 5443
+        },
+        {
+          "id": "tramadol",
+          "canonical": "Tramadol",
+          "aliases": [],
+          "popularity": 4690
+        },
+        {
+          "id": "betel-nut",
+          "canonical": "Betel Nut",
+          "aliases": [
+            "betel"
+          ],
+          "popularity": 4041
+        },
+        {
+          "id": "datura",
+          "canonical": "Datura",
+          "aliases": [
+            "jimsonweed"
+          ],
+          "popularity": 3482
+        },
+        {
+          "id": "ibogaine",
+          "canonical": "Ibogaine",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "salvia",
+          "canonical": "Salvia",
+          "aliases": [
+            "salvia divinorum"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "salvia",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "nsfw-top20-party-university",
+      "prompt": "Name a top 20 party university.",
+      "tags": [
+        "genre:nsfw",
+        "source:Niche 2026 Top Party Schools top 20 + Princeton Review 2025 party schools top 20 (Vanderbilt is Niche #31, kept as Kaiz's pick)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "university-of-alabama",
+          "canonical": "University of Alabama",
+          "aliases": [
+            "alabama",
+            "bama"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "university-of-georgia",
+          "canonical": "University of Georgia",
+          "aliases": [
+            "UGA",
+            "georgia"
+          ],
+          "popularity": 818473
+        },
+        {
+          "id": "florida-state-university",
+          "canonical": "Florida State University",
+          "aliases": [
+            "FSU",
+            "florida state"
+          ],
+          "popularity": 669898
+        },
+        {
+          "id": "university-of-wisconsin",
+          "canonical": "University of Wisconsin",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin-madison"
+          ],
+          "popularity": 548293
+        },
+        {
+          "id": "uc-santa-barbara",
+          "canonical": "UC Santa Barbara",
+          "aliases": [
+            "UCSB",
+            "santa barbara"
+          ],
+          "popularity": 448763
+        },
+        {
+          "id": "syracuse-university",
+          "canonical": "Syracuse University",
+          "aliases": [
+            "syracuse",
+            "cuse"
+          ],
+          "popularity": 367300
+        },
+        {
+          "id": "university-of-southern-california",
+          "canonical": "University of Southern California",
+          "aliases": [
+            "USC"
+          ],
+          "popularity": 300625
+        },
+        {
+          "id": "tulane-university",
+          "canonical": "Tulane University",
+          "aliases": [
+            "tulane"
+          ],
+          "popularity": 246053
+        },
+        {
+          "id": "west-virginia-university",
+          "canonical": "West Virginia University",
+          "aliases": [
+            "WVU",
+            "west virginia"
+          ],
+          "popularity": 201388
+        },
+        {
+          "id": "penn-state",
+          "canonical": "Penn State",
+          "aliases": [
+            "penn state university"
+          ],
+          "popularity": 164831
+        },
+        {
+          "id": "university-of-florida",
+          "canonical": "University of Florida",
+          "aliases": [
+            "UF",
+            "florida"
+          ],
+          "popularity": 134909
+        },
+        {
+          "id": "ohio-state-university",
+          "canonical": "Ohio State University",
+          "aliases": [
+            "ohio state",
+            "OSU"
+          ],
+          "popularity": 110420
+        },
+        {
+          "id": "university-of-mississippi",
+          "canonical": "University of Mississippi",
+          "aliases": [
+            "ole miss",
+            "mississippi"
+          ],
+          "popularity": 90375
+        },
+        {
+          "id": "university-of-illinois",
+          "canonical": "University of Illinois",
+          "aliases": [
+            "illinois",
+            "UIUC",
+            "illinois urbana-champaign"
+          ],
+          "popularity": 73970
+        },
+        {
+          "id": "university-of-iowa",
+          "canonical": "University of Iowa",
+          "aliases": [
+            "iowa"
+          ],
+          "popularity": 60542
+        },
+        {
+          "id": "university-of-texas",
+          "canonical": "University of Texas",
+          "aliases": [
+            "UT Austin",
+            "texas"
+          ],
+          "popularity": 49552
+        },
+        {
+          "id": "indiana-university",
+          "canonical": "Indiana University",
+          "aliases": [
+            "IU",
+            "indiana"
+          ],
+          "popularity": 40557
+        },
+        {
+          "id": "university-of-miami",
+          "canonical": "University of Miami",
+          "aliases": [
+            "miami",
+            "the U"
+          ],
+          "popularity": 33195
+        },
+        {
+          "id": "university-of-colorado-boulder",
+          "canonical": "University of Colorado Boulder",
+          "aliases": [
+            "CU Boulder",
+            "colorado"
+          ],
+          "popularity": 27169
+        },
+        {
+          "id": "university-of-tennessee",
+          "canonical": "University of Tennessee",
+          "aliases": [
+            "tennessee",
+            "UT knoxville"
+          ],
+          "popularity": 22237
+        },
+        {
+          "id": "university-of-south-carolina",
+          "canonical": "University of South Carolina",
+          "aliases": [
+            "south carolina"
+          ],
+          "popularity": 18201
+        },
+        {
+          "id": "university-of-maryland",
+          "canonical": "University of Maryland",
+          "aliases": [
+            "maryland",
+            "UMD"
+          ],
+          "popularity": 14897
+        },
+        {
+          "id": "ohio-university",
+          "canonical": "Ohio University",
+          "aliases": [
+            "OU athens"
+          ],
+          "popularity": 12192
+        },
+        {
+          "id": "miami-university",
+          "canonical": "Miami University",
+          "aliases": [
+            "miami of ohio",
+            "miami university of ohio"
+          ],
+          "popularity": 9979
+        },
+        {
+          "id": "howard-university",
+          "canonical": "Howard University",
+          "aliases": [
+            "howard"
+          ],
+          "popularity": 8168
+        },
+        {
+          "id": "james-madison-university",
+          "canonical": "James Madison University",
+          "aliases": [
+            "JMU",
+            "james madison"
+          ],
+          "popularity": 6685
+        },
+        {
+          "id": "depauw-university",
+          "canonical": "DePauw University",
+          "aliases": [
+            "depauw"
+          ],
+          "popularity": 5472
+        },
+        {
+          "id": "university-of-dayton",
+          "canonical": "University of Dayton",
+          "aliases": [
+            "dayton"
+          ],
+          "popularity": 4478
+        },
+        {
+          "id": "clark-atlanta-university",
+          "canonical": "Clark Atlanta University",
+          "aliases": [
+            "clark atlanta",
+            "CAU"
+          ],
+          "popularity": 3665
+        },
+        {
+          "id": "university-of-maine",
+          "canonical": "University of Maine",
+          "aliases": [
+            "maine"
+          ],
+          "popularity": 3000
+        },
+        {
+          "id": "vanderbilt",
+          "canonical": "Vanderbilt",
+          "aliases": [
+            "vanderbilt university",
+            "vandy"
+          ],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "vanderbilt",
+      "dailyFrom": "2026-12-09"
+    }
+  ]
 }

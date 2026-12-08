@@ -15,10 +15,17 @@ import { playSound, setScreen } from './sound';
 import { typedLabel } from './autocorrectPop';
 import { correctionFor } from '../core/match';
 import { NAME_MAX } from '../core/name';
+import { countdownText } from '../core/daily';
+import type { BoardRow, DailyResult, LeaderboardService, SubmitOutcome } from '../services/leaderboard';
+import { retro3d } from './retro';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
 const TICK_MS = 100;
+
+/** 'Tue, Dec 8' for a daily key. */
+const dayLabel = (key: string) =>
+  new Date(`${key}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
 export interface NameStore {
   get(): string | null;
@@ -26,9 +33,23 @@ export interface NameStore {
   set(raw: string): string | null;
 }
 
+/** Daily Zillion: one fixed set a day, one play, and a leaderboard. */
+export interface DailyHooks {
+  /** Today's key ('YYYY-MM-DD', Hawaii time). */
+  key(): string;
+  msUntilNext(): number;
+  newSession(key: string): Promise<GameSession>;
+  /** This device's saved result for the day, if it already played. */
+  saved(key: string): DailyResult | null;
+  /** Save the result on this device and send the score. Null when the board is unreachable. */
+  finish(result: DailyResult): Promise<SubmitOutcome | null>;
+  board: LeaderboardService;
+  playerId: string;
+}
+
 export interface AppOptions {
   onParty?: () => void;
-  onDaily?: () => void;
+  daily?: DailyHooks;
   /** The player's name for this visit. With it, the first screen asks for a name. */
   name?: NameStore;
 }
@@ -53,6 +74,9 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     layer.replaceChildren(screen);
     screen.querySelector<HTMLElement>('[autofocus]')?.focus({ preventScroll: true });
   };
+
+  /** What the current round is: a normal Solo flight or today's Daily. */
+  let run: { kind: 'solo' } | { kind: 'daily'; key: string; outcome?: Promise<SubmitOutcome | null> } = { kind: 'solo' };
 
   const planetImg = (id: BodyId, r = 10, cls = 'planet-icon') =>
     h('img', { class: cls, src: bodyDataUrl(id, r), alt: '' });
@@ -118,6 +142,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         session = await pending;
         pending = null;
       }
+      run = { kind: 'solo' };
       session.start();
       questionScreen();
     };
@@ -135,8 +160,13 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         h('h1', { class: 'logo' }, 'ZILLION'),
         orbit,
         h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Solo'),
-        opts.onDaily
-          ? h('button', { class: 'btn btn-daily', onclick: () => opts.onDaily?.() }, 'Daily Zillion')
+        opts.daily
+          ? h(
+              'button',
+              { class: 'btn btn-daily', onclick: () => show(dailyIntro()) },
+              'Daily Zillion',
+              opts.daily.saved(opts.daily.key()) ? h('small', { class: 'daily-done' }, ' ✓') : null,
+            )
           : null,
         opts.onParty
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
@@ -434,6 +464,47 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       show(startScreen());
     };
 
+    let bottom: HTMLElement;
+    let rankLine: HTMLElement | null = null;
+    if (run.kind === 'daily' && opts.daily) {
+      const daily = opts.daily;
+      const r = run;
+      if (!r.outcome) {
+        const result: DailyResult = {
+          key: r.key,
+          name: opts.name?.get() ?? 'Pilot',
+          score: total,
+          plutos: answers.filter((a) => destinationFor(a.share)?.id === 'pluto').length,
+          answers: answers.map((a) => ({
+            prompt: session.questionById(a.questionId)?.prompt ?? '',
+            answer: a.raw.trim(),
+            planet: destinationFor(a.share)?.id ?? '',
+            points: a.points,
+          })),
+        };
+        r.outcome = daily.finish(result);
+      }
+      // The next Solo flight gets a fresh session.
+      if (!pending) pending = Promise.resolve(newSession());
+      const line = h('p', { class: 'daily-rank' }, 'Sending your score…');
+      rankLine = line;
+      void r.outcome.then((o) => {
+        line.textContent = o ? `#${o.rank} of ${o.players} today` : 'Leaderboard offline: your score is saved on this device.';
+      });
+      bottom = h(
+        'div',
+        { class: 'bottom-bar two' },
+        h('button', { class: 'btn', onclick: () => show(startScreen()) }, 'Home'),
+        h('button', { class: 'btn btn-daily', onclick: () => show(dailyBoard(r.key)), autofocus: true }, 'Leaderboard'),
+      );
+    } else {
+      bottom = h(
+        'div',
+        { class: 'bottom-bar' },
+        h('button', { class: 'btn btn-primary', onclick: again, autofocus: true }, 'Fly again'),
+      );
+    }
+
     show(
       h(
         'main',
@@ -441,7 +512,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         h(
           'section',
           { class: 'panel total-card' },
-          h('p', { class: 'eyebrow' }, 'Mission report'),
+          h('p', { class: 'eyebrow' }, run.kind === 'daily' ? `Daily Zillion · ${dayLabel(run.key)}` : 'Mission report'),
           h('p', { class: 'total' }, String(total)),
           h('p', { class: 'total-sub' }, `points out of ${answers.length * 100}`),
           farthest >= 0
@@ -452,13 +523,131 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
                 ` Farthest reach: ${DESTINATIONS[farthest]!.name}`,
               )
             : null,
+          rankLine,
         ),
         h('ol', { class: 'results' }, ...rows),
+        bottom,
+      ),
+    );
+  }
+
+  // ---------- Daily Zillion ----------
+  function dailyIntro(): HTMLElement {
+    const daily = opts.daily!;
+    const key = daily.key();
+    if (daily.saved(key)) return dailyBoard(key);
+    scene.setDrift();
+    setScreen('solo-start');
+    const status = h('p', { class: 'form-error', role: 'status' });
+    const launch = h('button', { class: 'btn btn-daily', autofocus: true }, 'Launch');
+    let starting = false;
+    launch.addEventListener('click', async () => {
+      if (starting) return;
+      starting = true;
+      launch.disabled = true;
+      status.textContent = 'Loading today’s prompts…';
+      try {
+        session = await daily.newSession(key);
+      } catch {
+        starting = false;
+        launch.disabled = false;
+        status.textContent = 'Could not load today’s prompts. Try again.';
+        return;
+      }
+      run = { kind: 'daily', key };
+      session.start();
+      questionScreen();
+    });
+    // Played already on another browser with this device id? Show that instead.
+    void daily.board
+      .played(daily.playerId, key)
+      .then((p) => {
+        if (!p || starting || !layer.contains(launch)) return;
+        daily.finish({ key, name: opts.name?.get() ?? 'Pilot', ...p });
+        show(dailyBoard(key));
+      })
+      .catch(() => {});
+    return h(
+      'main',
+      { class: 'screen start daily-intro' },
+      h(
+        'div',
+        { class: 'start-hero' },
+        h('h1', { class: 'daily-title' }, retro3d('DAILY'), retro3d('ZILLION', 'alt')),
+        h('p', { class: 'daily-date' }, dayLabel(key)),
         h(
-          'div',
-          { class: 'bottom-bar' },
-          h('button', { class: 'btn btn-primary', onclick: again, autofocus: true }, 'Fly again'),
+          'section',
+          { class: 'panel daily-rules' },
+          h('p', {}, h('b', {}, '7 prompts'), ', the same for everyone today.'),
+          h('p', {}, h('b', {}, 'One shot.'), ' Your first flight is your score.'),
+          h('p', {}, 'Rarest answers climb the leaderboard.'),
         ),
+        launch,
+        status,
+        h('button', { class: 'link-btn', onclick: () => show(startScreen()) }, '← Back'),
+      ),
+      h('p', { class: 'start-foot' }, `Next set in ${countdownText(daily.msUntilNext())}`),
+    );
+  }
+
+  function dailyBoard(key: string, tab: 'today' | 'all' = 'today'): HTMLElement {
+    const daily = opts.daily!;
+    scene.setDrift();
+    setScreen('solo-end');
+    const mine = daily.saved(key);
+    const list = h('ol', { class: 'board' }, h('li', { class: 'board-empty' }, 'Loading…'));
+    const fill = (rows: BoardRow[]) => {
+      if (!rows.length) {
+        list.replaceChildren(h('li', { class: 'board-empty' }, 'No scores yet. Be the first!'));
+        return;
+      }
+      let prev = 0;
+      list.replaceChildren(
+        ...rows.map((r) => {
+          const gap = prev && r.rank > prev + 1 && r.me;
+          prev = r.rank;
+          return h(
+            'li',
+            { class: `board-row${r.me ? ' me' : ''}${r.rank <= 3 ? ` top${r.rank}` : ''}${gap ? ' gap' : ''}` },
+            h('span', { class: 'board-rank' }, `#${r.rank}`),
+            h('span', { class: 'board-name' }, r.name, r.me ? h('small', {}, ' (you)') : null),
+            h(
+              'span',
+              { class: 'board-plutos', title: 'Plutos' },
+              r.plutos ? h('img', { src: bodyDataUrl('pluto', 5), alt: 'Pluto', class: 'planet-dot' }) : null,
+              r.plutos ? `×${r.plutos}` : '',
+            ),
+            h('span', { class: 'board-score' }, String(r.score), r.days !== undefined ? h('small', {}, ` · ${r.days}d`) : null),
+          );
+        }),
+      );
+    };
+    const load = tab === 'today' ? daily.board.today(key, daily.playerId) : daily.board.allTime(daily.playerId);
+    void load.then(fill).catch(() => {
+      list.replaceChildren(h('li', { class: 'board-empty' }, 'Leaderboard offline right now. Your score is saved and will count once it’s back.'));
+      // Retry sending a score that didn't get through.
+      if (mine) void daily.finish(mine);
+    });
+    const tabBtn = (id: 'today' | 'all', label: string) =>
+      h('button', { class: `mc-tab${tab === id ? ' on' : ''}`, role: 'tab', 'aria-selected': tab === id ? 'true' : 'false', onclick: () => show(dailyBoard(key, id)) }, label);
+    return h(
+      'main',
+      { class: 'screen end daily-board' },
+      h(
+        'section',
+        { class: 'panel total-card' },
+        h('h1', { class: 'board-title' }, retro3d('LEADERBOARD', 'small')),
+        h('p', { class: 'eyebrow' }, `Daily Zillion · ${dayLabel(key)}`),
+        mine ? h('p', { class: 'total' }, String(mine.score)) : null,
+        mine ? h('p', { class: 'total-sub' }, `your score today${mine.plutos ? ` · ${mine.plutos} Pluto${mine.plutos > 1 ? 's' : ''}` : ''}`) : null,
+      ),
+      h('nav', { class: 'mc-tabs board-tabs', role: 'tablist' }, tabBtn('today', 'Today'), tabBtn('all', 'All time')),
+      list,
+      h('p', { class: 'board-next' }, `Next Daily in ${countdownText(daily.msUntilNext())}`),
+      h(
+        'div',
+        { class: 'bottom-bar' },
+        h('button', { class: 'btn btn-primary', onclick: () => show(startScreen()), autofocus: true }, 'Home'),
       ),
     );
   }

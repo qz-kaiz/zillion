@@ -7,6 +7,7 @@ import { GENRES, type GenreId } from '../../core/genre';
 import { SETTING_LIMITS, type NumericSetting, type PartyMode, type PartySettings } from '../../core/party';
 import { h } from '../dom';
 import { genreIconUrl } from './genreIcons';
+import { retro3d } from '../retro';
 
 export type MissionTab = 'mode' | 'genres' | 'crew' | 'clock';
 
@@ -50,10 +51,7 @@ const SETTINGS: Record<'crew' | 'clock', { key: NumericSetting; label: string; u
   ],
 };
 
-/** Chunky 3D retro letters: an extruded pixel title with a moving shine. */
-export function retro3d(text: string, cls = ''): HTMLElement {
-  return h('span', { class: `retro3d ${cls}`.trim(), 'data-text': text }, text);
-}
+export { retro3d };
 
 const fmt = (v: number, unit?: string) => (unit === '♥' ? `${v} ♥` : `${v}${unit ? ` ${unit}` : ''}`);
 

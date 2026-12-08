@@ -46,6 +46,12 @@ export interface Question {
    * appears no more often than any single prompt (see core/draw.ts).
    */
   family?: string;
+  /**
+   * First Daily Zillion day ('YYYY-MM-DD', Hawaii time) this prompt may appear
+   * on. Set by the sheet import for new prompts so that adding prompts never
+   * changes a day that has already started. Unset = always eligible.
+   */
+  dailyFrom?: string;
 }
 
 export interface QuestionBank {

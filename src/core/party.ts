@@ -121,6 +121,8 @@ export interface PartyState {
   turn: number;
   /** Full laps completed on the current prompt. */
   lap: number;
+  /** Hearts mode: turns each player has had on the current prompt (answers and misses). */
+  promptTurns?: Record<PlayerId, number>;
   turnStartedAt: number;
   turnMs: number;
   promptId: QuestionId | null;
@@ -331,6 +333,15 @@ export function startParty(state: PartyState, now: number, prompts: PromptSource
   return newPrompt(s, now, prompts, 0);
 }
 
+/** Hearts mode: a prompt runs at most this many rounds (everyone's turn once), whatever the room size. */
+export const HEARTS_PROMPT_ROUNDS = 3;
+
+const turnsOnPrompt = (s: PartyState, id: PlayerId | undefined) => (id ? (s.promptTurns?.[id] ?? 0) : 0);
+const countPromptTurn = (s: PartyState, id: PlayerId): PartyState => ({
+  ...s,
+  promptTurns: { ...s.promptTurns, [id]: turnsOnPrompt(s, id) + 1 },
+});
+
 function turnMsFor(settings: PartySettings, lap: number): number {
   // Points mode keeps the clock fixed so every turn is equally fair.
   if (settings.mode === 'points') return settings.turnSeconds * 1000;
@@ -348,6 +359,7 @@ function newPrompt(state: PartyState, now: number, prompts: PromptSource, startT
     usedPrompts: [...state.usedPrompts, id],
     said: [],
     strike: null,
+    promptTurns: {},
     lap: 0,
     turn: startTurn,
     turnStartedAt: now,
@@ -440,6 +452,7 @@ export function submitPartyAnswer(
   }
 
   if (s.settings.mode === 'points') return { state: endPointsTurn(s, now, prompts, 'answer'), outcome: { kind: 'ok' } };
+  s = countPromptTurn(s, playerId);
 
   // Prompt used up: everyone keeps their hearts, fresh prompt.
   const { index, wrapped } = nextActiveIndex(s, s.turn);
@@ -451,7 +464,8 @@ export function submitPartyAnswer(
 
 /**
  * Hand the turn to the next player on the same prompt, unless a strike's
- * circle has come back around, which brings a fresh prompt.
+ * circle has come back around or the prompt has run its rounds, which
+ * brings a fresh prompt.
  */
 function passTurn(
   s: PartyState,
@@ -467,6 +481,8 @@ function passTurn(
     if (turnsLeft <= 0) return newPrompt(s, now, prompts, index);
     s = { ...s, strike: { ...s.strike, turnsLeft } };
   }
+  // The next player has already had every round on this prompt: fresh prompt, their turn.
+  if (turnsOnPrompt(s, s.order[index]) >= HEARTS_PROMPT_ROUNDS) return newPrompt(s, now, prompts, index);
   const lap = wrapped ? s.lap + 1 : s.lap;
   return { ...s, turn: index, lap, turnStartedAt: now, turnMs: turnMsFor(s.settings, lap) };
 }
@@ -529,7 +545,7 @@ function loseHeart(state: PartyState, id: PlayerId, now: number, prompts: Prompt
   }));
   s = emit(s, { type: 'heart-lost', playerId: id, hearts: Math.max(0, hearts) });
   if (hearts <= 0) s = emit(s, { type: 'eliminated', playerId: id });
-  s = { ...s, turnsTaken: s.turnsTaken + 1 };
+  s = countPromptTurn({ ...s, turnsTaken: s.turnsTaken + 1 }, id);
   if (checkFinished(s)) return finish(s);
   const { index, wrapped } = nextActiveIndex(s, s.turn);
   // A second miss on the same prompt: fresh prompt with the next player.

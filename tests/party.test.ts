@@ -13,6 +13,7 @@ import {
   startParty,
   submitPartyAnswer,
   timeoutTurn,
+  HEARTS_PROMPT_ROUNDS,
   POINTS_GAP,
   turnRemainingMs,
   updateSettings,
@@ -126,14 +127,14 @@ describe('turns', () => {
   });
 
   it('shrinks the timer each lap down to the minimum', () => {
-    let { s, src } = started(2, { turnSeconds: 10, shrinkPerLap: 2, minSeconds: 6 });
+    let { s, src } = started(2, { turnSeconds: 10, shrinkPerLap: 2, minSeconds: 7 });
     let t = 0;
     const timers: number[] = [];
-    for (let i = 0; i < 8; i++) {
+    for (let i = 0; i < 6; i++) {
       timers.push(s.turnMs);
       s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 100), src).state;
     }
-    expect(timers).toEqual([10_000, 10_000, 8_000, 8_000, 6_000, 6_000, 6_000, 6_000]);
+    expect(timers).toEqual([10_000, 10_000, 8_000, 8_000, 7_000, 7_000]);
   });
 
   it('starts a new prompt when every valid answer has been said', () => {
@@ -148,6 +149,52 @@ describe('turns', () => {
 });
 
 describe('hearts', () => {
+  it.each([2, 5, 12])('a prompt runs at most 3 rounds with %i players, then a fresh one starts', (n) => {
+    let { s, src } = started(n, { maxPlayers: 12 });
+    expect(activePlayers(s)).toHaveLength(n);
+    const first = currentPlayerId(s)!;
+    let t = 0;
+    for (let i = 0; i < n * HEARTS_PROMPT_ROUNDS; i++) {
+      expect(s.promptId).toBe('p1');
+      s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 100), src).state;
+    }
+    expect(s.promptId).toBe('p2');
+    expect(s.said).toEqual([]);
+    expect(s.turnMs).toBe(15_000);
+    // Turn order carries on: the player who opened the last prompt opens this one.
+    expect(currentPlayerId(s)).toBe(first);
+  });
+
+  it('misses count toward the 3 rounds, and the timer resets with the fresh prompt', () => {
+    let { s, src } = started(2, { startingHearts: 5, maxHearts: 5 });
+    const [a, b] = s.order as [string, string];
+    let t = 0;
+    // Two rounds of answers, then a misses and b answers: third round done.
+    for (let i = 0; i < 4; i++) s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 100), src).state;
+    expect(currentPlayerId(s)).toBe(a);
+    s = timeoutTurn(s, s.turnStartedAt + s.turnMs, src);
+    expect(s.promptId).toBe('p1');
+    expect(currentPlayerId(s)).toBe(b);
+    s = submitPartyAnswer(s, b, ok('last'), s.turnStartedAt + 100, src).state;
+    expect(s.promptId).toBe('p2');
+    expect(currentPlayerId(s)).toBe(a);
+  });
+
+  it('players knocked out mid-prompt do not stretch it past 3 rounds', () => {
+    let { s, src } = started(3, { startingHearts: 1, maxHearts: 1 });
+    const [, b, c] = s.order as [string, string, string];
+    let t = 0;
+    s = submitPartyAnswer(s, currentPlayerId(s)!, ok('a0'), (t += 100), src).state; // a
+    s = submitPartyAnswer(s, b, ok('b0'), (t += 100), src).state;
+    s = leaveParty(s, c, (t += 100));
+    for (let i = 1; i < HEARTS_PROMPT_ROUNDS; i++) {
+      s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`a${i}`), (t += 100), src).state;
+      if (i < HEARTS_PROMPT_ROUNDS - 1) expect(s.promptId).toBe('p1');
+      s = submitPartyAnswer(s, currentPlayerId(s)!, ok(`b${i}`), (t += 100), src).state;
+    }
+    expect(s.promptId).toBe('p2');
+  });
+
   it('a timeout costs a heart and the prompt carries on with the next player', () => {
     const { s, src } = started(3);
     const loser = currentPlayerId(s)!;

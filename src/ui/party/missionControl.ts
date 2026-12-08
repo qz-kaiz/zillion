@@ -4,7 +4,7 @@
 // open tab, which the caller keeps.
 
 import { GENRES, type GenreId } from '../../core/genre';
-import { SETTING_LIMITS, type NumericSetting, type PartyMode, type PartySettings } from '../../core/party';
+import { HEARTS_PROMPT_ROUNDS, SETTING_LIMITS, type NumericSetting, type PartyMode, type PartySettings } from '../../core/party';
 import { h } from '../dom';
 import { genreIconUrl } from './genreIcons';
 import { retro3d } from '../retro';
@@ -32,7 +32,7 @@ export interface MissionDeps {
 }
 
 const MODES: { id: PartyMode; title: string; blurb: (s: PartySettings) => string }[] = [
-  { id: 'hearts', title: '♥ HEARTS', blurb: () => 'Last rocket flying. Miss a turn and lose a heart; rare answers win hearts back.' },
+  { id: 'hearts', title: '♥ HEARTS', blurb: () => `Last rocket flying. Miss a turn and lose a heart; rare answers win hearts back. New prompt every ${HEARTS_PROMPT_ROUNDS} rounds.` },
   { id: 'points', title: '★ POINTS', blurb: (s) => `${s.rounds} rounds, no hearts. Everyone answers each round. Highest score wins.` },
 ];
 

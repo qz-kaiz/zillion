@@ -126,12 +126,16 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       input.disabled = true;
       submitBtn.disabled = true;
       input.blur();
+      let cargo = answer.raw.trim();
       if (answer.autocorrected) {
         const corrected = q.validAnswers.find((v) => v.id === answer.matchedAnswerId)?.canonical;
-        if (corrected) await showAutocorrect(promptCard, typedLabel(answer.raw), corrected);
+        if (corrected) {
+          await showAutocorrect(promptCard, typedLabel(answer.raw), corrected);
+          cargo = corrected;
+        }
       }
       window.setTimeout(() => playSound('handoff'), 180);
-      await launchSequence(answer);
+      await launchSequence(answer, cargo);
       revealScreen(q, answer);
     };
     const finish = async (raw: string | null) => {
@@ -200,7 +204,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   }
 
   // ---------- Launch ----------
-  async function launchSequence(answer: Answer): Promise<void> {
+  async function launchSequence(answer: Answer, cargo: string): Promise<void> {
     setScreen('solo-launch');
     const dest = destinationIndex(answer.share);
     const label = h('p', { class: 'ticker-main' }, dest < 0 ? 'Ignition…' : 'Liftoff!');
@@ -215,6 +219,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     );
     await scene.launch({
       destination: dest,
+      cargo,
       onPass: (id) => {
         const d = DESTINATIONS.find((x) => x.id === id)!;
         label.textContent = `Passing ${d.name}`;

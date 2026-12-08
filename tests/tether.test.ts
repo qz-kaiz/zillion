@@ -68,3 +68,20 @@ describe('tether reel', () => {
     expect(t.box({ x: 0, y: 0 }).top.y).toBeCloseTo(12, 0);
   });
 });
+
+describe('tether calm', () => {
+  it('swings less after a sideways jolt when calmed', () => {
+    const peak = (calm: number) => {
+      const t = new Tether({ ropeLength: 20, boxHeight: 6 });
+      let x = 0;
+      let max = 0;
+      for (let e = 0; e < 3000; e += 16) {
+        if (e < 300) x += 3;
+        t.step({ x, y: 0 }, 16, 0, calm);
+        max = Math.max(max, Math.abs(t.box({ x, y: 0 }).angle));
+      }
+      return max;
+    };
+    expect(peak(1)).toBeLessThan(peak(0));
+  });
+});

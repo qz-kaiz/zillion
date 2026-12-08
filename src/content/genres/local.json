@@ -1526,13 +1526,17 @@
         {
           "id": "evan-cazimero",
           "canonical": "Evan Cazimero",
-          "aliases": [],
+          "aliases": [
+            "Evan Duke Cazimero"
+          ],
           "popularity": 100
         },
         {
           "id": "frank-abreu",
           "canonical": "Frank Abreu",
-          "aliases": [],
+          "aliases": [
+            "Frank Kapohai Abreu"
+          ],
           "popularity": 100
         },
         {
@@ -1715,7 +1719,8 @@
           "id": "samson-kaohelaulii-kala",
           "canonical": "Samson Kaohelaulii-Kala",
           "aliases": [
-            "Samson Kaohelaulii"
+            "Samson Kaohelaulii",
+            "Samson Kala"
           ],
           "popularity": 30
         },
@@ -1835,7 +1840,7 @@
           "id": "anthony-sardine-jr",
           "canonical": "Anthony Sardine Jr.",
           "aliases": [
-            "Anthony Jr."
+            "Anthony Sardine"
           ],
           "popularity": 10
         },
@@ -2072,12 +2077,6 @@
           "popularity": 10
         },
         {
-          "id": "evan-duke-cazimero",
-          "canonical": "Evan Duke Cazimero",
-          "aliases": [],
-          "popularity": 10
-        },
-        {
           "id": "evan-mendoza",
           "canonical": "Evan Mendoza",
           "aliases": [],
@@ -2092,12 +2091,6 @@
         {
           "id": "fisiikaho-valikoula",
           "canonical": "Fisiikaho Valikoula",
-          "aliases": [],
-          "popularity": 10
-        },
-        {
-          "id": "frank-kapohai-abreu",
-          "canonical": "Frank Kapohai Abreu",
           "aliases": [],
           "popularity": 10
         },
@@ -3170,7 +3163,7 @@
           "id": "arnubi-bruhn-jr",
           "canonical": "Arnubi Bruhn Jr.",
           "aliases": [
-            "Arnubi Jr."
+            "Arnubi Bruhn"
           ],
           "popularity": 3
         },
@@ -3336,9 +3329,7 @@
         {
           "id": "brayden-k-aloha",
           "canonical": "Brayden K-Aloha",
-          "aliases": [
-            "Brayden K"
-          ],
+          "aliases": [],
           "popularity": 3
         },
         {
@@ -3559,7 +3550,7 @@
           "id": "clynt-apo-jr",
           "canonical": "Clynt Apo Jr.",
           "aliases": [
-            "Clynt Jr."
+            "Clynt Apo"
           ],
           "popularity": 3
         },
@@ -3688,9 +3679,7 @@
         {
           "id": "david-tai-v",
           "canonical": "David Tai V",
-          "aliases": [
-            "David V"
-          ],
+          "aliases": [],
           "popularity": 3
         },
         {
@@ -4718,14 +4707,8 @@
           "id": "karsyn-dulay-gorai",
           "canonical": "Karsyn Dulay-Gorai",
           "aliases": [
-            "Karsyn Dulay"
-          ],
-          "popularity": 3
-        },
-        {
-          "id": "karsyn-troy-dulay-gorai",
-          "canonical": "Karsyn-Troy Dulay-Gorai",
-          "aliases": [
+            "Karsyn Dulay",
+            "Karsyn-Troy Dulay-Gorai",
             "Karsyn-Troy Dulay"
           ],
           "popularity": 3
@@ -4900,14 +4883,10 @@
         },
         {
           "id": "kendol-kahoalii-pu",
-          "canonical": "Kendol Kahoalii, Pu",
-          "aliases": [],
-          "popularity": 3
-        },
-        {
-          "id": "kendol-pokela-kahoalii-pu",
-          "canonical": "Kendol Pokela Kahoalii Pu",
-          "aliases": [],
+          "canonical": "Kendol Kahoalii Pu",
+          "aliases": [
+            "Kendol Pokela Kahoalii Pu"
+          ],
           "popularity": 3
         },
         {
@@ -4920,7 +4899,7 @@
           "id": "keoki-duarte-jr",
           "canonical": "Keoki Duarte Jr.",
           "aliases": [
-            "Keoki Jr."
+            "Keoki Duarte"
           ],
           "popularity": 3
         },
@@ -5144,7 +5123,7 @@
           "id": "lance-fatiaki-jr",
           "canonical": "Lance Fatiaki Jr.",
           "aliases": [
-            "Lance Jr."
+            "Lance Fatiaki"
           ],
           "popularity": 3
         },
@@ -5718,13 +5697,8 @@
         {
           "id": "paka-chandler",
           "canonical": "Paka Chandler",
-          "aliases": [],
-          "popularity": 3
-        },
-        {
-          "id": "paka-cintron-chandler",
-          "canonical": "Paka Cintron-Chandler",
           "aliases": [
+            "Paka Cintron-Chandler",
             "Paka Cintron"
           ],
           "popularity": 3
@@ -5796,7 +5770,7 @@
         },
         {
           "id": "pu-uwai-ka-ai-ohelo",
-          "canonical": "Pu'uwai Ka?ai'ohelo",
+          "canonical": "Pu'uwai Ka'ai'ohelo",
           "aliases": [],
           "popularity": 3
         },
@@ -5950,9 +5924,9 @@
         },
         {
           "id": "senituri-aveai-iii",
-          "canonical": "Senituri Aveai Iii",
+          "canonical": "Senituri Aveai III",
           "aliases": [
-            "Senituri Iii"
+            "Senituri Aveai"
           ],
           "popularity": 3
         },
@@ -6352,7 +6326,7 @@
           "id": "william-kahea-jr",
           "canonical": "William Kahea Jr.",
           "aliases": [
-            "William Jr."
+            "William Kahea"
           ],
           "popularity": 3
         },
@@ -6539,7 +6513,7 @@
           "id": "abraham-aj-alvarez-jr",
           "canonical": "Abraham \"AJ\" Alvarez Jr",
           "aliases": [
-            "Abraham Jr"
+            "Abraham \"AJ\" Alvarez"
           ],
           "popularity": 1
         },
@@ -6883,15 +6857,11 @@
           "popularity": 1
         },
         {
-          "id": "aukahimainaale-ale-elisara",
-          "canonical": "Aukahimainaale Ale Elisara",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
           "id": "aukahimainaale-elisara",
           "canonical": "Aukahimainaale Elisara",
-          "aliases": [],
+          "aliases": [
+            "Aukahimainaale Ale Elisara"
+          ],
           "popularity": 1
         },
         {
@@ -6949,18 +6919,12 @@
           "popularity": 1
         },
         {
-          "id": "azariah-aj-withy-allen",
-          "canonical": "Azariah Aj Withy-Allen",
-          "aliases": [
-            "Azariah Aj Withy"
-          ],
-          "popularity": 1
-        },
-        {
           "id": "azariah-withy-allen",
           "canonical": "Azariah Withy-Allen",
           "aliases": [
-            "Azariah Withy"
+            "Azariah Withy",
+            "Azariah Aj Withy-Allen",
+            "Azariah Aj Withy"
           ],
           "popularity": 1
         },
@@ -7138,7 +7102,7 @@
           "id": "brian-pohlmeyer-jr",
           "canonical": "Brian Pohlmeyer Jr.",
           "aliases": [
-            "Brian Jr."
+            "Brian Pohlmeyer"
           ],
           "popularity": 1
         },
@@ -7779,7 +7743,7 @@
           "id": "danny-valdez-jr",
           "canonical": "Danny Valdez Jr.",
           "aliases": [
-            "Danny Jr."
+            "Danny Valdez"
           ],
           "popularity": 1
         },
@@ -7811,7 +7775,7 @@
           "id": "david-jardine-jr",
           "canonical": "David Jardine Jr.",
           "aliases": [
-            "David Jr."
+            "David Jardine"
           ],
           "popularity": 1
         },
@@ -7993,7 +7957,7 @@
           "id": "duke-mier-jr",
           "canonical": "Duke Mier Jr.",
           "aliases": [
-            "Duke Jr."
+            "Duke Mier"
           ],
           "popularity": 1
         },
@@ -8116,12 +8080,6 @@
           "popularity": 1
         },
         {
-          "id": "elijah-neiken-rosal",
-          "canonical": "Elijah Neiken Rosal",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
           "id": "elijah-renon",
           "canonical": "Elijah Renon",
           "aliases": [],
@@ -8130,7 +8088,9 @@
         {
           "id": "elijah-rosal",
           "canonical": "Elijah Rosal",
-          "aliases": [],
+          "aliases": [
+            "Elijah Neiken Rosal"
+          ],
           "popularity": 1
         },
         {
@@ -8451,9 +8411,9 @@
         },
         {
           "id": "henry-kanahele-iv",
-          "canonical": "Henry Kanahele Iv",
+          "canonical": "Henry Kanahele IV",
           "aliases": [
-            "Henry Iv"
+            "Henry Kanahele"
           ],
           "popularity": 1
         },
@@ -8832,9 +8792,9 @@
         },
         {
           "id": "james-simelton-iii",
-          "canonical": "James Simelton Iii",
+          "canonical": "James Simelton III",
           "aliases": [
-            "James Iii"
+            "James Simelton"
           ],
           "popularity": 1
         },
@@ -8846,9 +8806,9 @@
         },
         {
           "id": "jason-coloma-jr",
-          "canonical": "Jason Coloma, Jr.",
+          "canonical": "Jason Coloma Jr.",
           "aliases": [
-            "Jason Jr."
+            "Jason Coloma"
           ],
           "popularity": 1
         },
@@ -9231,9 +9191,9 @@
         },
         {
           "id": "joseph-wells-iv",
-          "canonical": "Joseph Wells Iv",
+          "canonical": "Joseph Wells IV",
           "aliases": [
-            "Joseph Iv"
+            "Joseph Wells"
           ],
           "popularity": 1
         },
@@ -11090,9 +11050,9 @@
         },
         {
           "id": "michael-santiago-iii",
-          "canonical": "Michael Santiago Iii",
+          "canonical": "Michael Santiago III",
           "aliases": [
-            "Michael Iii"
+            "Michael Santiago"
           ],
           "popularity": 1
         },
@@ -11161,9 +11121,7 @@
         {
           "id": "moshe-bryant-jr",
           "canonical": "Moshe Bryant Jr.",
-          "aliases": [
-            "Moshe Jr."
-          ],
+          "aliases": [],
           "popularity": 1
         },
         {
@@ -11360,7 +11318,7 @@
           "id": "norman-kolu-kon-iii",
           "canonical": "Norman \"Kolu\" Kon III",
           "aliases": [
-            "Norman III"
+            "Norman \"Kolu\" Kon"
           ],
           "popularity": 1
         },
@@ -11468,7 +11426,7 @@
           "id": "peter-alaoan-jr",
           "canonical": "Peter Alaoan Jr.",
           "aliases": [
-            "Peter Jr."
+            "Peter Alaoan"
           ],
           "popularity": 1
         },
@@ -11506,7 +11464,7 @@
         },
         {
           "id": "piha-reyes",
-          "canonical": "Piha Reyes^",
+          "canonical": "Piha Reyes",
           "aliases": [],
           "popularity": 1
         },
@@ -11869,12 +11827,6 @@
         {
           "id": "sage-oyakawa",
           "canonical": "Sage Oyakawa",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
-          "id": "samson-kala",
-          "canonical": "Samson Kala",
           "aliases": [],
           "popularity": 1
         },
@@ -12530,7 +12482,7 @@
           "id": "trenson-himalaya-jr",
           "canonical": "Trenson Himalaya Jr.",
           "aliases": [
-            "Trenson Jr."
+            "Trenson Himalaya"
           ],
           "popularity": 1
         },
@@ -13084,20 +13036,16 @@
         {
           "id": "zystn-paakaula",
           "canonical": "Zystn Paakaula",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
-          "id": "zystn-z-ne-paakaula",
-          "canonical": "Zystn-Z'ne Paakaula",
-          "aliases": [],
+          "aliases": [
+            "Zystn-Z'ne Paakaula"
+          ],
           "popularity": 1
         },
         {
           "id": "kaizen-cuyno",
           "canonical": "Kaizen Cuyno",
           "aliases": [],
-          "popularity": 1,
+          "popularity": 500,
           "planet": "pluto"
         }
       ],

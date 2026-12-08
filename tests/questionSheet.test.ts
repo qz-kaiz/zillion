@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Question } from '../src/core/model';
-import { FIXED_RARITY_TAG, estimatedShares, fitAlpha, planetTargetShare } from '../src/core/popularity';
+import { bandedPlanets } from '../src/core/bands';
+import { planetTargetShare } from '../src/core/popularity';
 import { destinationFor } from '../src/core/scoring';
 import { fromSheet, refreshComputed, similarPrompts, toSheet, type AnswerRow, type QuestionRow } from '../scripts/questions/sheet';
 import { fromCsv, toCsv } from '../scripts/questions/sheet-io';
@@ -45,14 +46,11 @@ describe('fromSheet', () => {
     ]);
   });
 
-  it('gives a new question an id from its prompt and fixes picked planets', () => {
+  it('gives a new question an id from its prompt and keeps picked planets', () => {
     const [q] = genres.get('science-math')!;
     expect(q!.id).toBe('science-math-new-thing');
-    expect(q!.tags).toContain(FIXED_RARITY_TAG);
-    expect(fitAlpha(q!)).toBe(1);
-    const shares = estimatedShares(q!);
-    expect(destinationFor(shares.two!)!.name).toBe('Pluto');
-    expect(destinationFor(shares.one!)!.name).toBe('Moon');
+    expect(q!.validAnswers.map((a) => a.planet)).toEqual(['moon', 'pluto']);
+    expect(bandedPlanets(q!)).toEqual({ one: 'moon', two: 'pluto' });
   });
 
   it('names one Pluto answer: the picked one, else the rarest', () => {

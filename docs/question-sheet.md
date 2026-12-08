@@ -10,7 +10,7 @@ The question bank lives in a Google Sheet, [Zillion question bank](https://docs.
 
 ## Rarity
 
-An answer's rarity comes from, in order: the planet picked in **Rarity** (the answer gets the share in the middle of that planet's band), then **Popularity (data)** (raw score; only ratios within a question matter), else it counts as a deep cut. A question with any picked planet is tagged `rarity:fixed`: its shares are worked out at import and used as they are (alpha 1, not scaled up to 100%).
+Before real answers come in, each prompt's answers are ranked by **Popularity (data)** and dealt into planet bands by share of the answer list (`src/core/bands.ts`): the most popular 30% land on the Moon, the next 10% on Mercury, the next 40% on Venus, Mars, Jupiter and Saturn (10% each), and the rarest 20% on Uranus and Neptune (10% each). Ties go to the shorter answer, then to sheet order. On word games, each letter past five costs a little rank, so short everyday words sit near the Moon and long, unusual words are rewarded. The most popular answer is always on the Moon. A planet picked in **Rarity** beats the ranking. Real answer counts take over as they come in (they outweigh the estimate after about 50 answers to a question).
 
 **One Pluto per prompt.** Each question has exactly one Pluto answer (`plutoAnswerId`): the answer picked as Pluto in Rarity, otherwise the answer with the lowest popularity (first on a tie). It always lands on Pluto; every other answer stops at Neptune, however rare. A second Pluto pick in one question is treated as Neptune, with a warning. The rule is applied in the game by `createOnePlutoRarityProvider`.
 

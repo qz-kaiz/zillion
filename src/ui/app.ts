@@ -14,13 +14,23 @@ import { SpaceScene } from './space/scene';
 import { playSound, setScreen } from './sound';
 import { typedLabel } from './autocorrectPop';
 import { correctionFor } from '../core/match';
+import { NAME_MAX } from '../core/name';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
 const TICK_MS = 100;
 
+export interface NameStore {
+  get(): string | null;
+  /** Save a name for this visit; returns the cleaned name or null when blank. */
+  set(raw: string): string | null;
+}
+
 export interface AppOptions {
   onParty?: () => void;
+  onDaily?: () => void;
+  /** The player's name for this visit. With it, the first screen asks for a name. */
+  name?: NameStore;
 }
 
 export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: AppOptions = {}): () => void {
@@ -47,8 +57,60 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   const planetImg = (id: BodyId, r = 10, cls = 'planet-icon') =>
     h('img', { class: cls, src: bodyDataUrl(id, r), alt: '' });
 
+  // ---------- Entrance ----------
+  // Pick a name once per visit. Solo, Daily and Rocket Party all use it.
+  function entranceScreen(): HTMLElement {
+    scene.setDrift();
+    setScreen('solo-start');
+    const names = opts.name!;
+    const input = h('input', {
+      class: 'answer-input name-input',
+      type: 'text',
+      placeholder: 'Your name',
+      maxlength: NAME_MAX,
+      value: names.get() ?? '',
+      autocomplete: 'off',
+      autocapitalize: 'words',
+      spellcheck: 'false',
+      enterkeyhint: 'go',
+      'aria-label': 'Your name',
+      autofocus: true,
+    });
+    const err = h('p', { class: 'form-error', role: 'alert' });
+    const enter = (e: Event) => {
+      e.preventDefault();
+      if (!names.set(input.value)) {
+        err.textContent = 'Pick a name to fly with.';
+        playSound('wrong');
+        input.focus();
+        return;
+      }
+      show(startScreen());
+    };
+    return h(
+      'main',
+      { class: 'screen start entrance' },
+      h(
+        'div',
+        { class: 'start-hero' },
+        h('h1', { class: 'logo' }, 'ZILLION'),
+        h(
+          'form',
+          { class: 'entrance-card panel', onsubmit: enter },
+          h('label', { class: 'eyebrow', for: 'entrance-name' }, 'Who’s flying today?'),
+          Object.assign(input, { id: 'entrance-name' }),
+          err,
+          h('button', { class: 'btn btn-primary', type: 'submit' }, 'Enter'),
+          h('p', { class: 'entrance-note' }, 'Just for this visit. Nothing is saved.'),
+        ),
+      ),
+      h('p', { class: 'start-foot' }, '★ one in a zillion ★'),
+    );
+  }
+
   // ---------- Start ----------
   function startScreen(): HTMLElement {
+    if (opts.name && !opts.name.get()) return entranceScreen();
     scene.setDrift();
     setScreen('solo-start');
     const go = async () => {
@@ -73,8 +135,21 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         h('h1', { class: 'logo' }, 'ZILLION'),
         orbit,
         h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Solo'),
+        opts.onDaily
+          ? h('button', { class: 'btn btn-daily', onclick: () => opts.onDaily?.() }, 'Daily Zillion')
+          : null,
         opts.onParty
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
+          : null,
+        opts.name
+          ? h(
+              'p',
+              { class: 'flying-as' },
+              'Flying as ',
+              h('b', {}, opts.name.get() ?? ''),
+              ' · ',
+              h('button', { class: 'link-btn inline', type: 'button', onclick: () => show(entranceScreen()) }, 'change'),
+            )
           : null,
       ),
       h('p', { class: 'start-foot' }, '★ one in a zillion ★'),

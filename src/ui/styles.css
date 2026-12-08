@@ -1219,3 +1219,24 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 .reveal .ticket .eyebrow { font-size: 0.6rem; letter-spacing: 0.1em; }
 .reveal .popular li { font-size: 0.6rem; line-height: 1.6; padding: 6px 8px; }
 .reveal .popular { min-height: 6.6em; }
+
+/* =========================================================
+   Entrance (name for this visit)
+   ========================================================= */
+
+.entrance-card { display: grid; gap: 12px; width: 100%; padding: 22px 20px; text-align: center; }
+.entrance-card .eyebrow { margin: 0; }
+.entrance-card .name-input { text-align: center; font-size: 1.3rem; }
+.entrance-card .form-error:empty { display: none; }
+.entrance-note { margin: 0; font-size: 0.75rem; color: var(--ink-dim); }
+.flying-as { margin: 0; font-size: 0.9rem; color: var(--ink-soft); text-align: center; }
+.flying-as b { color: var(--ink); }
+.link-btn.inline { padding: 2px 4px; text-decoration: underline; font-size: inherit; }
+.btn-daily {
+  width: 100%;
+  font-size: 1.3rem;
+  padding: 18px 22px;
+  background: linear-gradient(180deg, #fff27a 0%, #ffd23f 45%, #d99a12 100%);
+  color: #3a2504;
+  text-shadow: 0 2px 0 rgb(255 255 255 / 0.4);
+}

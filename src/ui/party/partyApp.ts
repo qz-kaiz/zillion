@@ -30,9 +30,12 @@ import { playSound, setScreen } from '../sound';
 export interface PartyAppDeps {
   controller: () => PartyController;
   onExit: () => void;
+  /** The name picked on the entrance screen for this visit. */
+  name: () => string | null;
+  /** Go back to the entrance screen to pick another name. */
+  onChangeName?: () => void;
 }
 
-const NAME_KEY = 'zillion.name';
 /** The room this tab was last in, so a reload can get back in with one tap. */
 const ROOM_KEY = 'zillion.room';
 const lastRoom = (): string => {
@@ -182,15 +185,6 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
     scene.setBaseline(window.innerHeight * 0.78);
     tags.replaceChildren();
     live.clear();
-    const name = h('input', {
-      class: 'answer-input',
-      placeholder: 'Your name',
-      maxlength: 14,
-      value: localStorage.getItem(NAME_KEY) ?? '',
-      autocomplete: 'off',
-      'aria-label': 'Your name',
-      autofocus: true,
-    });
     const code = h('input', {
       class: 'answer-input code-input',
       placeholder: 'CODE',
@@ -199,18 +193,17 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
       autocomplete: 'off',
       autocapitalize: 'characters',
       'aria-label': 'Room code',
+      autofocus: true,
     });
     code.addEventListener('input', () => (code.value = normalizeRoomCode(code.value)));
     const err = h('p', { class: 'form-error', role: 'alert' }, error ?? '');
     const busy = (b: boolean) => layer.querySelectorAll('button').forEach((x) => (x.disabled = b));
     const getName = () => {
-      const n = name.value.trim();
+      const n = deps.name();
       if (!n) {
-        err.textContent = 'Enter your name first.';
-        name.focus();
+        err.textContent = 'Pick a name on the entrance screen first.';
         return null;
       }
-      localStorage.setItem(NAME_KEY, n);
       return n;
     };
     const create = async () => {
@@ -256,7 +249,23 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
           { class: 'panel menu-card' },
           h('p', { class: 'eyebrow' }, 'Multiplayer'),
           h('h1', { class: 'party-title' }, 'ROCKET PARTY'),
-          name,
+          h(
+            'p',
+            { class: 'flying-as' },
+            'Flying as ',
+            h('b', {}, deps.name() ?? '?'),
+            deps.onChangeName ? ' · ' : null,
+            deps.onChangeName
+              ? h('button', {
+                  class: 'link-btn inline',
+                  type: 'button',
+                  onclick: () => {
+                    deps.onChangeName?.();
+                    exit();
+                  },
+                }, 'change')
+              : null,
+          ),
           h('button', { class: 'btn btn-primary', onclick: create }, 'Create room'),
           h('div', { class: 'or' }, h('span', {}, 'or join one')),
           h(

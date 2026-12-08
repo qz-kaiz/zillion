@@ -8,6 +8,7 @@ import { createBlendedRarityProvider } from './services/blendedRarity';
 import { createOnePlutoRarityProvider } from './services/onePlutoRarity';
 import { createPopularityRarityProvider } from './services/popularityRarity';
 import { localPlayer } from './services/player';
+import { clearSessionName, sessionName, setSessionName } from './services/identity';
 import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { mountApp } from './ui/app';
 import { mountParty } from './ui/party/partyApp';
@@ -68,7 +69,7 @@ function solo() {
         'solo',
       );
     },
-    { onParty: () => void party() },
+    { onParty: () => void party(), name: { get: () => sessionName(), set: (raw) => setSessionName(raw) } },
   );
 }
 
@@ -90,6 +91,8 @@ async function party() {
       events.watchParty((cb) => c.onChange(cb));
       return c;
     },
+    name: () => sessionName(),
+    onChangeName: () => clearSessionName(),
     onExit: () => {
       events.leftParty();
       solo();

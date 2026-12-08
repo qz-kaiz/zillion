@@ -136,3 +136,25 @@ describe('autocorrect', () => {
     expect(tieNoPop.match('mixx').answerId).toBe('mint');
   });
 });
+
+describe('strict match', () => {
+  const players: Question = {
+    id: 'local-players',
+    prompt: 'Name a player.',
+    tags: ['genre:local'],
+    timeLimitSec: 25,
+    validAnswers: [
+      { id: 'jacob-rosemeyer', canonical: 'Jacob Rosemeyer', aliases: [] },
+      { id: 'titan-teo', canonical: "Titan Te'o", aliases: ['Titan Teo'] },
+    ],
+  };
+  it('still accepts exact names, aliases and small typos', () => {
+    const m = createMatcher({ ...players, strictMatch: true });
+    expect(m.match('titan teo').kind).toBe('exact');
+    expect(m.match('Jacob Rosemayer')).toEqual({ answerId: 'jacob-rosemeyer', kind: 'fuzzy' });
+  });
+  it('does not autocorrect a made-up name to a real one', () => {
+    expect(createMatcher(players).match('Jason Romero').kind).toBe('autocorrect');
+    expect(createMatcher({ ...players, strictMatch: true }).match('Jason Romero').kind).toBe('none');
+  });
+});

@@ -77,7 +77,7 @@ export function createMatcher(question: Question): Matcher {
 
       // Autocorrect: a generous last resort for guesses that merely resemble an
       // answer. Fewest edits wins, then higher popularity, then earlier in the list.
-      if (key.length < AUTOCORRECT_MIN_LENGTH) return NO_MATCH;
+      if (question.strictMatch || key.length < AUTOCORRECT_MIN_LENGTH) return NO_MATCH;
       const exclude = opts?.exclude;
       let pick: { id: AnswerId; d: number; popularity: number; order: number } | null = null;
       for (const v of variants) {

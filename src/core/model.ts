@@ -52,6 +52,12 @@ export interface Question {
    * changes a day that has already started. Unset = always eligible.
    */
   dailyFrom?: string;
+  /**
+   * Turns off the autocorrect tier, so only exact spellings, aliases and small
+   * typos count. For prompts with a long list of real names (e.g. current
+   * football players), where autocorrect would accept almost any made-up name.
+   */
+  strictMatch?: true;
 }
 
 export interface QuestionBank {

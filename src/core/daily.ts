@@ -3,7 +3,11 @@
 // from the date alone, so no server is needed to agree on it.
 
 import type { Question, QuestionId } from './model';
+import { QUESTIONS_PER_ROUND } from './model';
+import { genreOf } from './genre';
 import { pickQuestions } from './round';
+
+const QUESTIONS_PER_DAY = QUESTIONS_PER_ROUND;
 
 /**
  * The day turns over at midnight Hawaii time (UTC-10, no daylight saving),
@@ -46,9 +50,30 @@ export function dailyPool(questions: readonly Question[], key: string): Question
   return questions.filter((q) => !q.dailyFrom || q.dailyFrom <= key);
 }
 
+/**
+ * A prompt chosen by hand to open a day's Daily, by day key. It is played
+ * first and the other 6 are drawn as usual from the rest of the pool. A pin
+ * whose prompt is missing or not yet eligible is ignored.
+ */
+export const DAILY_PINS: Readonly<Record<string, QuestionId>> = {
+  '2026-12-09': 'local-highschool-football-player-hawaii',
+};
+
 /** The 7 prompts for a day. */
-export function dailyQuestions(questions: readonly Question[], key: string): QuestionId[] {
+export function dailyQuestions(
+  questions: readonly Question[],
+  key: string,
+  pins: Readonly<Record<string, QuestionId>> = DAILY_PINS,
+): QuestionId[] {
   // Sorted by id so the bank's file order can't change the pick.
   const pool = dailyPool(questions, key).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-  return pickQuestions(pool, `daily:${key}`);
+  const pinned = pool.find((q) => q.id === pins[key]);
+  if (!pinned) return pickQuestions(pool, `daily:${key}`);
+  // The pin fills its genre's slot, so the other 6 come from the other genres
+  // (as on any other day), unless that leaves too few prompts to draw from.
+  const others = pool.filter((q) => q !== pinned);
+  const otherGenres = others.filter((q) => genreOf(q) !== genreOf(pinned));
+  const from = otherGenres.length >= QUESTIONS_PER_DAY * 2 ? otherGenres : others;
+  const rest = pickQuestions(from, `daily:${key}`, QUESTIONS_PER_DAY - 1);
+  return [pinned.id, ...rest];
 }

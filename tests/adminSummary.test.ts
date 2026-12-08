@@ -56,6 +56,7 @@ describe('dashboard numbers', () => {
     expect(d.totals.errors).toBe(2);
     expect(d.now.active).toBe(0);
     expect(d.perf.load_ms_p50).toBeNull();
+    expect(d.answers).toBeNull();
   });
 
   it('keeps sample data in shape', () => {

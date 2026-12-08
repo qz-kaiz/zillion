@@ -94,6 +94,7 @@ declare
   today date;
   since timestamptz;
   result jsonb;
+  answers jsonb;
 begin
   if not public.is_analytics_admin() then
     raise exception 'not authorized' using errcode = '42501';
@@ -104,6 +105,17 @@ begin
   end if;
   today := (now() at time zone tz)::date;
   since := ((today - (days - 1))::timestamp at time zone tz);
+
+  -- Answer counts come from 001_answers.sql; leave them out if it isn't installed.
+  if to_regclass('public.answers') is not null then
+    execute $q$
+      select jsonb_build_object(
+        'stored_range',  count(*) filter (where created_at >= $1),
+        'invalid_range', count(*) filter (where created_at >= $1 and answer_id is null),
+        'stored_all',    count(*))
+      from public.answers
+    $q$ into answers using since;
+  end if;
 
   with ev as (
     select e.*, (e.created_at at time zone tz)::date as day
@@ -201,11 +213,7 @@ begin
                       from visits where props->>'load_ms' ~ '^[0-9]+$')
     ),
     'errors', (select coalesce(jsonb_agg(errs), '[]'::jsonb) from errs),
-    'answers', jsonb_build_object(
-      'stored_range',  (select count(*) from public.answers where created_at >= since),
-      'invalid_range', (select count(*) from public.answers where created_at >= since and answer_id is null),
-      'stored_all',    (select count(*) from public.answers)
-    )
+    'answers', answers
   ) into result;
 
   return result;

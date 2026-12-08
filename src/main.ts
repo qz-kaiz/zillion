@@ -16,7 +16,21 @@ import { createSupabaseTransport } from './services/supabaseRoom';
 import { mountSettings } from './ui/settingsPanel';
 import { unlockAudioOnGesture } from './ui/sound';
 import { installGlobalSounds } from './ui/audio/globalSounds';
+import { cleanMessage } from './services/analytics/describe';
+import { installAnalytics } from './services/analytics/install';
+import { GameEvents } from './services/analytics/gameEvents';
 import './ui/styles.css';
+
+// Anonymous usage events for the owner's dashboard (admin.html). Opted-out
+// visitors and bots get a tracker that sends nothing.
+let game: GameEvents | null = null;
+const tracker = installAnalytics({ url: SUPABASE_URL, key: SUPABASE_KEY, currentMode: () => game?.currentMode() });
+game = new GameEvents(tracker);
+const events = game;
+addEventListener('pagehide', () => {
+  events.quitOpenRound();
+  void tracker.flush(true);
+});
 
 // The question bank is most of the code by size, so it loads in its own file
 // while the start screen is already up. Nothing needs it until a game starts.
@@ -26,7 +40,10 @@ const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider 
   // Until a question has a few hundred real answers, the popularity estimate fills in.
   const prior = createPopularityRarityProvider(questions);
   const rarity = createBlendedRarityProvider(real, prior, {
-    onError: (err) => console.warn('[zillion] rarity backend unavailable, using estimates', err),
+    onError: (err) => {
+      console.warn('[zillion] rarity backend unavailable, using estimates', err);
+      tracker.track('backend_error', { op: 'rarity', msg: cleanMessage(err) });
+    },
   });
   return { questions, rarity };
 });
@@ -43,7 +60,10 @@ function solo() {
     root,
     async () => {
       const { questions, rarity } = await content;
-      return createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity, mode: 'solo' });
+      return events.watchSession(
+        createGameSession(player, pickQuestions(questions, Date.now()), { questions, rarity, mode: 'solo' }),
+        'solo',
+      );
     },
     { onParty: () => void party() },
   );
@@ -53,6 +73,7 @@ async function party() {
   const { questions, rarity } = await content;
   stopSolo?.();
   stopSolo = null;
+  events.quitOpenRound();
   mountParty(root, {
     controller: () => {
       const c = new PartyController({
@@ -63,9 +84,13 @@ async function party() {
       });
       // Local test rooms expose the controller so test scripts can read the room state.
       if (localRooms) (window as unknown as { zillionParty?: PartyController }).zillionParty = c;
+      events.watchParty((cb) => c.onChange(cb));
       return c;
     },
-    onExit: solo,
+    onExit: () => {
+      events.leftParty();
+      solo();
+    },
   });
 }
 

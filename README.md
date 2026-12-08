@@ -41,3 +41,9 @@ only call two functions: `get_stats` and `submit_answer`.
 Until a question has a few hundred real answers, rarity is blended with a seeded estimate
 (`src/services/blendedRarity.ts`). If the backend is unreachable, the game falls back to the
 estimate and keeps working.
+
+## Usage dashboard
+
+Anonymous usage events (visits, rounds, party games, errors) go to Supabase, and the owner reads
+them at `/zillion/admin.html` (sample data at `/zillion/admin.html?demo`). Setup steps, what is
+collected and how it is protected: [docs/analytics.md](docs/analytics.md).

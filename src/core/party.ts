@@ -4,7 +4,7 @@
 // network or timers.
 
 import type { PlayerId, QuestionId } from './model';
-import { cleanGenreList, DEFAULT_PARTY_GENRES, type GenreId } from './genre';
+import { cleanGenreList, DEFAULT_PARTY_GENRES, isAdultGenre, type GenreId } from './genre';
 import { seededRandom, shuffled } from './random';
 
 /**
@@ -17,6 +17,8 @@ export interface PartySettings {
   mode: PartyMode;
   /** Genres prompts are drawn from (Rocket Party only). Never empty. */
   genres: GenreId[];
+  /** The host opted in to 18+ prompts. Off by default; adult genres need it. */
+  adult: boolean;
   /** Points mode: how many rounds (everyone answers once per round). */
   rounds: number;
   maxPlayers: number;
@@ -31,6 +33,7 @@ export interface PartySettings {
 export const DEFAULT_SETTINGS: PartySettings = {
   mode: 'hearts',
   genres: DEFAULT_PARTY_GENRES,
+  adult: false,
   rounds: 10,
   maxPlayers: 8,
   startingHearts: 3,
@@ -41,7 +44,7 @@ export const DEFAULT_SETTINGS: PartySettings = {
   minSeconds: 6,
 };
 
-export type NumericSetting = Exclude<keyof PartySettings, 'mode' | 'genres'>;
+export type NumericSetting = Exclude<keyof PartySettings, 'mode' | 'genres' | 'adult'>;
 
 export const SETTING_LIMITS: Record<NumericSetting, { min: number; max: number; step: number }> = {
   rounds: { min: 5, max: 20, step: 1 },
@@ -57,9 +60,15 @@ export const SETTING_LIMITS: Record<NumericSetting, { min: number; max: number; 
 export function clampSettings(s: Partial<PartySettings>, base = DEFAULT_SETTINGS): PartySettings {
   const out = { ...base };
   if (s.mode === 'hearts' || s.mode === 'points') out.mode = s.mode;
+  if (typeof s.adult === 'boolean') out.adult = s.adult;
   if (Array.isArray(s.genres)) {
     const genres = cleanGenreList(s.genres);
     if (genres.length) out.genres = genres;
+  }
+  // Adult genres only with the opt-in; never leave the list empty.
+  if (!out.adult) {
+    const safe = out.genres.filter((g) => !isAdultGenre(g));
+    out.genres = safe.length ? safe : DEFAULT_PARTY_GENRES;
   }
   for (const key of Object.keys(SETTING_LIMITS) as NumericSetting[]) {
     const v = s[key];

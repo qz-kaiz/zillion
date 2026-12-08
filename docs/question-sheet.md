@@ -32,3 +32,7 @@ The older pipeline (`questions:build` from specs and cache, `build:hand` from ha
 - **Pile-up**: over half the answers land on one planet (usually Neptune, now that only one answer can reach Pluto).
 - **Narrow spread**: answers use five or fewer of the nine planets.
 - The tier rules from `TIER_RULES` (too few answers, top answer too flat or too big, no common answers, too few deep cuts).
+
+## 18+ prompts (Rocket Party only)
+
+Rows with Genre `18+` (or `nsfw`) build into `src/content/genres/nsfw.json`. They never appear in Solo or Daily, and in Rocket Party only after the host taps "Unlock 18+ prompts" twice in Mission Control. Answers to them are never sent to the server. Note that the site is public and prompts ship in the page code, so anyone who digs through it could read them.

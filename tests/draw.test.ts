@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { drawPrompt, slotCount, slotsOf } from '../src/core/draw';
 import { clampSettings, DEFAULT_SETTINGS } from '../src/core/party';
-import { GENRES } from '../src/core/genre';
+import { GENRES, SAFE_GENRES } from '../src/core/genre';
 import type { Question } from '../src/core/model';
 import { pickQuestions } from '../src/core/round';
 import { seededRandom } from '../src/core/random';
@@ -62,8 +62,9 @@ describe('prompt families', () => {
 describe('party genres', () => {
   const bank = [q('f1', 'food'), q('f2', 'food'), q('w1', 'world'), q('e1', 'entertainment')];
 
-  it('defaults to every genre', () => {
-    expect(DEFAULT_SETTINGS.genres).toEqual(GENRES.map((g) => g.id));
+  it('defaults to every genre except 18+', () => {
+    expect(DEFAULT_SETTINGS.genres).toEqual(SAFE_GENRES.map((g) => g.id));
+    expect(DEFAULT_SETTINGS.adult).toBe(false);
   });
 
   it('drops unknown genres and refuses an empty list', () => {
@@ -83,5 +84,33 @@ describe('party genres', () => {
 
   it('counts prompts available for a genre choice', () => {
     expect(promptsAvailable(bank, ['food', 'world'])).toBe(3);
+  });
+});
+
+describe('18+ genre', () => {
+  const adult = Array.from({ length: 10 }, (_, i) => q(`x${i}`, 'nsfw'));
+  const safe = SAFE_GENRES.flatMap((g) => [1, 2].map((n) => q(`${g.id}-${n}`, g.id)));
+  const bank = [...safe, ...adult];
+
+  it('never appears in Solo or Daily rounds', () => {
+    for (let s = 0; s < 500; s++) {
+      expect(pickQuestions(bank, `day-${s}`).some((id) => id.startsWith('x'))).toBe(false);
+    }
+  });
+
+  it('needs the host opt-in before it can be chosen', () => {
+    expect(clampSettings({ genres: ['nsfw'] }).genres).toEqual(DEFAULT_SETTINGS.genres);
+    expect(clampSettings({ genres: ['food', 'nsfw'] }).genres).toEqual(['food']);
+    expect(clampSettings({ adult: true, genres: ['nsfw'] }).genres).toEqual(['nsfw']);
+    // Turning the opt-in off drops it again.
+    const on = clampSettings({ adult: true, genres: ['food', 'nsfw'] });
+    expect(clampSettings({ adult: false }, on).genres).toEqual(['food']);
+  });
+
+  it('is not drawn in a party unless chosen', () => {
+    const src = partyPrompts(bank, seededRandom('p'));
+    for (let i = 0; i < 300; i++) expect(src.next([]).id.startsWith('x')).toBe(false);
+    for (let i = 0; i < 300; i++) expect(src.next([], DEFAULT_SETTINGS.genres).id.startsWith('x')).toBe(false);
+    expect(src.next([], ['nsfw']).id.startsWith('x')).toBe(true);
   });
 });

@@ -479,6 +479,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): () => void {
               h('span', { class: 'chip' }, st.mode === 'points' ? `★ ${st.rounds} rounds` : `♥ ${st.startingHearts} hearts`),
               h('span', { class: 'chip' }, `${st.turnSeconds}s turns`),
               h('span', { class: 'chip' }, genreSummary(st)),
+              st.adult ? h('span', { class: 'chip chip-18' }, '18+') : null,
             ),
             h('span', { class: 'mission-card-go' }, isHost ? 'Edit ›' : 'View ›'),
           ),

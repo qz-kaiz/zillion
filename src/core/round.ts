@@ -2,7 +2,7 @@
 // current time and returns a new Round. No timers, no DOM, no network, so
 // the same rules can later run on a server or be driven by a shared clock.
 
-import { GENRES, genreOf } from './genre';
+import { genreOf, safeQuestions, SAFE_GENRES } from './genre';
 import type { Answer, AnswerId, PlayerId, Question, QuestionId, Round, RoundId } from './model';
 import { QUESTIONS_PER_ROUND } from './model';
 import { memberOf, slotsOf, type Slot } from './draw';
@@ -21,7 +21,8 @@ export function pickQuestions(
   seed: string | number,
   count = QUESTIONS_PER_ROUND,
 ): QuestionId[] {
-  const slots = slotsOf(questions);
+  // Solo and Daily rounds never include adult prompts.
+  const slots = slotsOf(safeQuestions(questions));
   if (slots.length < count) {
     throw new RoundError(`Need ${count} questions, bank has ${slots.length}`);
   }
@@ -29,7 +30,7 @@ export function pickQuestions(
   // A template family is one slot, so it is no likelier than a single prompt.
   const pool = shuffled(slots, rand);
   const picked: Slot[] = [];
-  for (const genre of shuffled(GENRES, rand)) {
+  for (const genre of shuffled(SAFE_GENRES, rand)) {
     if (picked.length >= count) break;
     const s = pool.find((x) => genreOf(x.members[0]!) === genre.id);
     if (s) picked.push(s);

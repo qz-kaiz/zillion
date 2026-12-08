@@ -65,10 +65,13 @@ export function promptsNeeded(s: PartySettings): number {
 export function genreSummary(s: PartySettings): string {
   const all = GENRES.filter((g) => !('adult' in g && g.adult));
   const on = s.genres;
-  if (all.every((g) => on.includes(g.id)) && on.length === all.length) return 'All genres';
+  if (all.every((g) => on.includes(g.id))) return on.length === all.length ? 'All genres' : 'All genres + 18+';
   const names = GENRES.filter((g) => on.includes(g.id)).map((g) => g.name);
   return names.length <= 2 ? names.join(' + ') : `${names.length} genres`;
 }
+
+/** First tap on "Unlock 18+" arms this; a second tap within a few seconds unlocks. */
+let adultConfirm = false;
 
 export function missionControl(d: MissionDeps): HTMLElement {
   const s = d.settings;
@@ -152,6 +155,47 @@ export function missionControl(d: MissionDeps): HTMLElement {
       h('span', { class: 'mc-genre-count' }, count === 0 ? 'soon' : `${count}`),
     );
   };
+  // 18+ slot: off by default, the host unlocks it with a two-tap confirm.
+  const adultGenres = GENRES.filter((g) => 'adult' in g && g.adult);
+  const adultBlock = !adultGenres.length
+    ? null
+    : s.adult
+      ? h(
+          'div',
+          { class: 'mc-adult on' },
+          h('p', { class: 'mc-adult-head' }, h('b', {}, '18+ prompts unlocked'), ro ? null : h('button', { type: 'button', class: 'mc-chip', onclick: () => d.set({ adult: false }) }, 'Lock')),
+          h('div', { class: 'mc-genres' }, ...adultGenres.map(tile)),
+        )
+      : ro
+        ? null
+        : h(
+            'div',
+            { class: 'mc-adult' },
+            h(
+              'button',
+              {
+                type: 'button',
+                class: `mc-unlock${adultConfirm ? ' confirm' : ''}`,
+                onclick: () => {
+                  if (!adultConfirm) {
+                    adultConfirm = true;
+                    window.setTimeout(() => (adultConfirm = false), 6000);
+                    d.onTab(d.tab); // redraw with the confirm prompt
+                    return;
+                  }
+                  adultConfirm = false;
+                  d.set({ adult: true, genres: [...s.genres, ...adultGenres.map((g) => g.id)] });
+                },
+              },
+              h('img', { class: 'mc-genre-icon', src: genreIconUrl('nsfw'), alt: '' }),
+              h(
+                'span',
+                {},
+                adultConfirm ? 'Everyone here is 18+ and OK with it? Tap again to unlock.' : 'Unlock 18+ prompts (friends only)',
+              ),
+            ),
+          );
+
   const genres = section(
     'genres',
     'GENRES',
@@ -176,6 +220,7 @@ export function missionControl(d: MissionDeps): HTMLElement {
           ),
         ),
     h('div', { class: 'mc-genres' }, ...safe.map(tile)),
+    adultBlock,
     h(
       'p',
       { class: `mc-note${available < need ? ' warn' : ''}` },
@@ -217,6 +262,7 @@ export function missionControl(d: MissionDeps): HTMLElement {
         { class: 'mc-top' },
         h('h2', { class: 'mc-title' }, retro3d('MISSION'), retro3d('CONTROL', 'alt')),
         h('p', { class: 'mc-sub' }, ro ? `Set by ${d.hostName}` : 'Set up your party, then close to wait for your crew.'),
+        s.adult ? h('p', { class: 'badge-18' }, '18+ prompts on') : null,
       ),
       tabs,
       h('div', { class: 'mc-body' }, mode, genres, crew, clock),

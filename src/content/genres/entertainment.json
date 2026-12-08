@@ -27736,6 +27736,759 @@
         }
       ],
       "plutoAnswerId": "husker-du"
+    },
+    {
+      "id": "entertainment-creator-5mil-followers",
+      "prompt": "Name a creator with more than 5 million followers on Social Media.",
+      "tags": [
+        "genre:entertainment",
+        "source:Wikipedia List of most-followed TikTok accounts / most-subscribed YouTube channels"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "mrbeast",
+          "canonical": "MrBeast",
+          "aliases": [
+            "jimmy donaldson"
+          ],
+          "popularity": 1000000
+        },
+        {
+          "id": "khaby-lame",
+          "canonical": "Khaby Lame",
+          "aliases": [
+            "khaby"
+          ],
+          "popularity": 898008
+        },
+        {
+          "id": "charli-d-amelio",
+          "canonical": "Charli D'Amelio",
+          "aliases": [
+            "charli"
+          ],
+          "popularity": 806418
+        },
+        {
+          "id": "kai-cenat",
+          "canonical": "Kai Cenat",
+          "aliases": [],
+          "popularity": 724169
+        },
+        {
+          "id": "ishowspeed",
+          "canonical": "IShowSpeed",
+          "aliases": [
+            "speed"
+          ],
+          "popularity": 650309
+        },
+        {
+          "id": "addison-rae",
+          "canonical": "Addison Rae",
+          "aliases": [],
+          "popularity": 583983
+        },
+        {
+          "id": "logan-paul",
+          "canonical": "Logan Paul",
+          "aliases": [],
+          "popularity": 524421
+        },
+        {
+          "id": "jake-paul",
+          "canonical": "Jake Paul",
+          "aliases": [],
+          "popularity": 470934
+        },
+        {
+          "id": "pewdiepie",
+          "canonical": "PewDiePie",
+          "aliases": [
+            "felix kjellberg"
+          ],
+          "popularity": 422902
+        },
+        {
+          "id": "bella-poarch",
+          "canonical": "Bella Poarch",
+          "aliases": [],
+          "popularity": 379770
+        },
+        {
+          "id": "zach-king",
+          "canonical": "Zach King",
+          "aliases": [],
+          "popularity": 341036
+        },
+        {
+          "id": "ksi",
+          "canonical": "KSI",
+          "aliases": [],
+          "popularity": 306253
+        },
+        {
+          "id": "dude-perfect",
+          "canonical": "Dude Perfect",
+          "aliases": [],
+          "popularity": 275017
+        },
+        {
+          "id": "dixie-d-amelio",
+          "canonical": "Dixie D'Amelio",
+          "aliases": [],
+          "popularity": 246968
+        },
+        {
+          "id": "brent-rivera",
+          "canonical": "Brent Rivera",
+          "aliases": [],
+          "popularity": 221779
+        },
+        {
+          "id": "markiplier",
+          "canonical": "Markiplier",
+          "aliases": [],
+          "popularity": 199159
+        },
+        {
+          "id": "ninja",
+          "canonical": "Ninja",
+          "aliases": [
+            "tyler blevins"
+          ],
+          "popularity": 178846
+        },
+        {
+          "id": "emma-chamberlain",
+          "canonical": "Emma Chamberlain",
+          "aliases": [],
+          "popularity": 160605
+        },
+        {
+          "id": "james-charles",
+          "canonical": "James Charles",
+          "aliases": [],
+          "popularity": 144225
+        },
+        {
+          "id": "david-dobrik",
+          "canonical": "David Dobrik",
+          "aliases": [],
+          "popularity": 129515
+        },
+        {
+          "id": "mark-rober",
+          "canonical": "Mark Rober",
+          "aliases": [],
+          "popularity": 116306
+        },
+        {
+          "id": "loren-gray",
+          "canonical": "Loren Gray",
+          "aliases": [],
+          "popularity": 104443
+        },
+        {
+          "id": "brooke-monk",
+          "canonical": "Brooke Monk",
+          "aliases": [],
+          "popularity": 93791
+        },
+        {
+          "id": "alix-earle",
+          "canonical": "Alix Earle",
+          "aliases": [],
+          "popularity": 84225
+        },
+        {
+          "id": "bretman-rock",
+          "canonical": "Bretman Rock",
+          "aliases": [],
+          "popularity": 75635
+        },
+        {
+          "id": "pokimane",
+          "canonical": "Pokimane",
+          "aliases": [],
+          "popularity": 67920
+        },
+        {
+          "id": "dream",
+          "canonical": "Dream",
+          "aliases": [],
+          "popularity": 60993
+        },
+        {
+          "id": "sssniperwolf",
+          "canonical": "SSSniperwolf",
+          "aliases": [
+            "sniperwolf"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "jacksepticeye",
+          "canonical": "Jacksepticeye",
+          "aliases": [],
+          "popularity": 49186
+        },
+        {
+          "id": "unspeakable",
+          "canonical": "Unspeakable",
+          "aliases": [],
+          "popularity": 44169
+        },
+        {
+          "id": "preston",
+          "canonical": "Preston",
+          "aliases": [
+            "prestonplayz"
+          ],
+          "popularity": 39664
+        },
+        {
+          "id": "ryan-s-world",
+          "canonical": "Ryan's World",
+          "aliases": [
+            "ryan kaji"
+          ],
+          "popularity": 35619
+        },
+        {
+          "id": "like-nastya",
+          "canonical": "Like Nastya",
+          "aliases": [
+            "nastya"
+          ],
+          "popularity": 31986
+        },
+        {
+          "id": "vlad-and-niki",
+          "canonical": "Vlad and Niki",
+          "aliases": [],
+          "popularity": 28724
+        },
+        {
+          "id": "smosh",
+          "canonical": "Smosh",
+          "aliases": [],
+          "popularity": 25794
+        },
+        {
+          "id": "sidemen",
+          "canonical": "Sidemen",
+          "aliases": [],
+          "popularity": 23163
+        },
+        {
+          "id": "airrack",
+          "canonical": "Airrack",
+          "aliases": [],
+          "popularity": 20801
+        },
+        {
+          "id": "alan-chikin-chow",
+          "canonical": "Alan Chikin Chow",
+          "aliases": [
+            "alan chow"
+          ],
+          "popularity": 18679
+        },
+        {
+          "id": "lexi-rivera",
+          "canonical": "Lexi Rivera",
+          "aliases": [],
+          "popularity": 16774
+        },
+        {
+          "id": "ben-azelart",
+          "canonical": "Ben Azelart",
+          "aliases": [],
+          "popularity": 15063
+        },
+        {
+          "id": "stokes-twins",
+          "canonical": "Stokes Twins",
+          "aliases": [],
+          "popularity": 13527
+        },
+        {
+          "id": "spencer-x",
+          "canonical": "Spencer X",
+          "aliases": [],
+          "popularity": 12147
+        },
+        {
+          "id": "michael-le",
+          "canonical": "Michael Le",
+          "aliases": [
+            "just michael le"
+          ],
+          "popularity": 10908
+        },
+        {
+          "id": "willie-salim",
+          "canonical": "Willie Salim",
+          "aliases": [],
+          "popularity": 9796
+        },
+        {
+          "id": "niana-guerrero",
+          "canonical": "Niana Guerrero",
+          "aliases": [],
+          "popularity": 8797
+        },
+        {
+          "id": "mikayla-nogueira",
+          "canonical": "Mikayla Nogueira",
+          "aliases": [],
+          "popularity": 7900
+        },
+        {
+          "id": "druski",
+          "canonical": "Druski",
+          "aliases": [],
+          "popularity": 7094
+        },
+        {
+          "id": "xqc",
+          "canonical": "xQc",
+          "aliases": [],
+          "popularity": 6370
+        },
+        {
+          "id": "adin-ross",
+          "canonical": "Adin Ross",
+          "aliases": [],
+          "popularity": 5721
+        },
+        {
+          "id": "tfue",
+          "canonical": "Tfue",
+          "aliases": [],
+          "popularity": 5137
+        },
+        {
+          "id": "nelk-boys",
+          "canonical": "Nelk Boys",
+          "aliases": [
+            "nelk"
+          ],
+          "popularity": 4613
+        },
+        {
+          "id": "dhar-mann",
+          "canonical": "Dhar Mann",
+          "aliases": [],
+          "popularity": 4143
+        },
+        {
+          "id": "liza-koshy",
+          "canonical": "Liza Koshy",
+          "aliases": [],
+          "popularity": 3720
+        },
+        {
+          "id": "lilly-singh",
+          "canonical": "Lilly Singh",
+          "aliases": [],
+          "popularity": 3341
+        },
+        {
+          "id": "casey-neistat",
+          "canonical": "Casey Neistat",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "joe-bartolozzi",
+          "canonical": "Joe Bartolozzi",
+          "aliases": [],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "joe-bartolozzi",
+      "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "entertainment-name-designer-brand",
+      "prompt": "Name a designer brand",
+      "tags": [
+        "genre:entertainment",
+        "source:Major luxury fashion houses (Lyst Index / Business of Fashion)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "gucci",
+          "canonical": "Gucci",
+          "aliases": [],
+          "popularity": 1000000
+        },
+        {
+          "id": "louis-vuitton",
+          "canonical": "Louis Vuitton",
+          "aliases": [
+            "LV"
+          ],
+          "popularity": 898008
+        },
+        {
+          "id": "prada",
+          "canonical": "Prada",
+          "aliases": [],
+          "popularity": 806418
+        },
+        {
+          "id": "chanel",
+          "canonical": "Chanel",
+          "aliases": [],
+          "popularity": 724169
+        },
+        {
+          "id": "versace",
+          "canonical": "Versace",
+          "aliases": [],
+          "popularity": 650309
+        },
+        {
+          "id": "dior",
+          "canonical": "Dior",
+          "aliases": [
+            "christian dior"
+          ],
+          "popularity": 583983
+        },
+        {
+          "id": "balenciaga",
+          "canonical": "Balenciaga",
+          "aliases": [],
+          "popularity": 524421
+        },
+        {
+          "id": "hermes",
+          "canonical": "Hermes",
+          "aliases": [],
+          "popularity": 470934
+        },
+        {
+          "id": "fendi",
+          "canonical": "Fendi",
+          "aliases": [],
+          "popularity": 422902
+        },
+        {
+          "id": "burberry",
+          "canonical": "Burberry",
+          "aliases": [],
+          "popularity": 379770
+        },
+        {
+          "id": "givenchy",
+          "canonical": "Givenchy",
+          "aliases": [],
+          "popularity": 341036
+        },
+        {
+          "id": "saint-laurent",
+          "canonical": "Saint Laurent",
+          "aliases": [
+            "YSL",
+            "yves saint laurent"
+          ],
+          "popularity": 306253
+        },
+        {
+          "id": "armani",
+          "canonical": "Armani",
+          "aliases": [
+            "giorgio armani",
+            "emporio armani"
+          ],
+          "popularity": 275017
+        },
+        {
+          "id": "valentino",
+          "canonical": "Valentino",
+          "aliases": [],
+          "popularity": 246968
+        },
+        {
+          "id": "dolce-and-gabbana",
+          "canonical": "Dolce & Gabbana",
+          "aliases": [
+            "D&G"
+          ],
+          "popularity": 221779
+        },
+        {
+          "id": "off-white",
+          "canonical": "Off-White",
+          "aliases": [],
+          "popularity": 199159
+        },
+        {
+          "id": "ralph-lauren",
+          "canonical": "Ralph Lauren",
+          "aliases": [
+            "polo ralph lauren",
+            "polo"
+          ],
+          "popularity": 178846
+        },
+        {
+          "id": "michael-kors",
+          "canonical": "Michael Kors",
+          "aliases": [],
+          "popularity": 160605
+        },
+        {
+          "id": "coach",
+          "canonical": "Coach",
+          "aliases": [],
+          "popularity": 144225
+        },
+        {
+          "id": "calvin-klein",
+          "canonical": "Calvin Klein",
+          "aliases": [],
+          "popularity": 129515
+        },
+        {
+          "id": "tommy-hilfiger",
+          "canonical": "Tommy Hilfiger",
+          "aliases": [],
+          "popularity": 116306
+        },
+        {
+          "id": "kate-spade",
+          "canonical": "Kate Spade",
+          "aliases": [],
+          "popularity": 104443
+        },
+        {
+          "id": "marc-jacobs",
+          "canonical": "Marc Jacobs",
+          "aliases": [],
+          "popularity": 93791
+        },
+        {
+          "id": "tom-ford",
+          "canonical": "Tom Ford",
+          "aliases": [],
+          "popularity": 84225
+        },
+        {
+          "id": "moncler",
+          "canonical": "Moncler",
+          "aliases": [],
+          "popularity": 75635
+        },
+        {
+          "id": "bottega-veneta",
+          "canonical": "Bottega Veneta",
+          "aliases": [
+            "bottega"
+          ],
+          "popularity": 67920
+        },
+        {
+          "id": "celine",
+          "canonical": "Celine",
+          "aliases": [],
+          "popularity": 60993
+        },
+        {
+          "id": "christian-louboutin",
+          "canonical": "Christian Louboutin",
+          "aliases": [
+            "louboutin"
+          ],
+          "popularity": 54772
+        },
+        {
+          "id": "miu-miu",
+          "canonical": "Miu Miu",
+          "aliases": [],
+          "popularity": 49186
+        },
+        {
+          "id": "alexander-mcqueen",
+          "canonical": "Alexander McQueen",
+          "aliases": [
+            "mcqueen"
+          ],
+          "popularity": 44169
+        },
+        {
+          "id": "balmain",
+          "canonical": "Balmain",
+          "aliases": [],
+          "popularity": 39664
+        },
+        {
+          "id": "loewe",
+          "canonical": "Loewe",
+          "aliases": [],
+          "popularity": 35619
+        },
+        {
+          "id": "jimmy-choo",
+          "canonical": "Jimmy Choo",
+          "aliases": [],
+          "popularity": 31986
+        },
+        {
+          "id": "moschino",
+          "canonical": "Moschino",
+          "aliases": [],
+          "popularity": 28724
+        },
+        {
+          "id": "kenzo",
+          "canonical": "Kenzo",
+          "aliases": [],
+          "popularity": 25794
+        },
+        {
+          "id": "chloe",
+          "canonical": "Chloe",
+          "aliases": [],
+          "popularity": 23163
+        },
+        {
+          "id": "ferragamo",
+          "canonical": "Ferragamo",
+          "aliases": [
+            "salvatore ferragamo"
+          ],
+          "popularity": 20801
+        },
+        {
+          "id": "stella-mccartney",
+          "canonical": "Stella McCartney",
+          "aliases": [],
+          "popularity": 18679
+        },
+        {
+          "id": "vivienne-westwood",
+          "canonical": "Vivienne Westwood",
+          "aliases": [],
+          "popularity": 16774
+        },
+        {
+          "id": "rick-owens",
+          "canonical": "Rick Owens",
+          "aliases": [],
+          "popularity": 15063
+        },
+        {
+          "id": "maison-margiela",
+          "canonical": "Maison Margiela",
+          "aliases": [
+            "margiela"
+          ],
+          "popularity": 13527
+        },
+        {
+          "id": "amiri",
+          "canonical": "Amiri",
+          "aliases": [],
+          "popularity": 12147
+        },
+        {
+          "id": "palm-angels",
+          "canonical": "Palm Angels",
+          "aliases": [],
+          "popularity": 10908
+        },
+        {
+          "id": "fear-of-god",
+          "canonical": "Fear of God",
+          "aliases": [],
+          "popularity": 9796
+        },
+        {
+          "id": "chrome-hearts",
+          "canonical": "Chrome Hearts",
+          "aliases": [],
+          "popularity": 8797
+        },
+        {
+          "id": "goyard",
+          "canonical": "Goyard",
+          "aliases": [],
+          "popularity": 7900
+        },
+        {
+          "id": "jacquemus",
+          "canonical": "Jacquemus",
+          "aliases": [],
+          "popularity": 7094
+        },
+        {
+          "id": "comme-des-garcons",
+          "canonical": "Comme des Garcons",
+          "aliases": [
+            "cdg"
+          ],
+          "popularity": 6370
+        },
+        {
+          "id": "thom-browne",
+          "canonical": "Thom Browne",
+          "aliases": [],
+          "popularity": 5721
+        },
+        {
+          "id": "acne-studios",
+          "canonical": "Acne Studios",
+          "aliases": [],
+          "popularity": 5137
+        },
+        {
+          "id": "lanvin",
+          "canonical": "Lanvin",
+          "aliases": [],
+          "popularity": 4613
+        },
+        {
+          "id": "issey-miyake",
+          "canonical": "Issey Miyake",
+          "aliases": [],
+          "popularity": 4143
+        },
+        {
+          "id": "manolo-blahnik",
+          "canonical": "Manolo Blahnik",
+          "aliases": [],
+          "popularity": 3720
+        },
+        {
+          "id": "yohji-yamamoto",
+          "canonical": "Yohji Yamamoto",
+          "aliases": [],
+          "popularity": 3341
+        },
+        {
+          "id": "the-row",
+          "canonical": "The Row",
+          "aliases": [],
+          "popularity": 3000
+        },
+        {
+          "id": "ann-demeulemeester",
+          "canonical": "Ann Demeulemeester",
+          "aliases": [],
+          "popularity": 500,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "ann-demeulemeester",
+      "dailyFrom": "2026-12-09"
     }
   ]
 }

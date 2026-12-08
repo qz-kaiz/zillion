@@ -21632,6 +21632,278 @@ world-country-where-french-is-an-official-language,Name a country where French i
 world-country-where-french-is-an-official-language,Name a country where French is an official language.,Djibouti,,,2922,Neptune,,Claude estimate,djibouti
 world-country-where-french-is-an-official-language,Name a country where French is an official language.,Equatorial Guinea,,,2919,Neptune,,Claude estimate,equatorial-guinea
 world-country-where-french-is-an-official-language,Name a country where French is an official language.,Comoros,,Pluto,972,Pluto,,Claude estimate,comoros
+nsfw-vape-flavors,Name a vape flavor.,Mint,"cool mint, spearmint, peppermint, mint ice",,1000000,Moon,,Claude estimate (Dec 8 sheet batch),mint
+nsfw-vape-flavors,Name a vape flavor.,Watermelon,,,898008,Moon,,Claude estimate (Dec 8 sheet batch),watermelon
+nsfw-vape-flavors,Name a vape flavor.,Blue Razz Ice,"blue razz, blue raspberry ice, blue raspberry, blue razz lemon",,806418,Moon,,Claude estimate (Dec 8 sheet batch),blue-razz-ice
+nsfw-vape-flavors,Name a vape flavor.,Strawberry,,,724169,Moon,,Claude estimate (Dec 8 sheet batch),strawberry
+nsfw-vape-flavors,Name a vape flavor.,Mango,mango ice,,650309,Moon,,Claude estimate (Dec 8 sheet batch),mango
+nsfw-vape-flavors,Name a vape flavor.,Grape,grape ice,,583983,Moon,,Claude estimate (Dec 8 sheet batch),grape
+nsfw-vape-flavors,Name a vape flavor.,Strawberry Banana,"strawnana, strawberry nana, strawberry banana ice",,524421,Moon,,Claude estimate (Dec 8 sheet batch),strawberry-banana
+nsfw-vape-flavors,Name a vape flavor.,Watermelon Ice,watermelon mint,,470934,Moon,,Claude estimate (Dec 8 sheet batch),watermelon-ice
+nsfw-vape-flavors,Name a vape flavor.,Menthol,sweet menthol,,422902,Moon,,Claude estimate (Dec 8 sheet batch),menthol
+nsfw-vape-flavors,Name a vape flavor.,Tobacco,"classic tobacco, brown tobacco, mint tobacco",,379770,Moon,,Claude estimate (Dec 8 sheet batch),tobacco
+nsfw-vape-flavors,Name a vape flavor.,Blueberry,blueberry ice,,341036,Moon,,Claude estimate (Dec 8 sheet batch),blueberry
+nsfw-vape-flavors,Name a vape flavor.,Cotton Candy,cotton candy ice,,306253,Moon,,Claude estimate (Dec 8 sheet batch),cotton-candy
+nsfw-vape-flavors,Name a vape flavor.,Peach,peach ice,,275017,Moon,,Claude estimate (Dec 8 sheet batch),peach
+nsfw-vape-flavors,Name a vape flavor.,Pink Lemonade,lemonade,,246968,Moon,,Claude estimate (Dec 8 sheet batch),pink-lemonade
+nsfw-vape-flavors,Name a vape flavor.,Cherry,"cherry ice, black cherry",,221779,Moon,,Claude estimate (Dec 8 sheet batch),cherry
+nsfw-vape-flavors,Name a vape flavor.,Sour Apple,"green apple, apple",,199159,Moon,,Claude estimate (Dec 8 sheet batch),sour-apple
+nsfw-vape-flavors,Name a vape flavor.,Strawberry Kiwi,,,178846,Mercury,,Claude estimate (Dec 8 sheet batch),strawberry-kiwi
+nsfw-vape-flavors,Name a vape flavor.,Miami Mint,,,160605,Mercury,,Claude estimate (Dec 8 sheet batch),miami-mint
+nsfw-vape-flavors,Name a vape flavor.,Lush Ice,,,144225,Mercury,,Claude estimate (Dec 8 sheet batch),lush-ice
+nsfw-vape-flavors,Name a vape flavor.,Banana,banana ice,,129515,Mercury,,Claude estimate (Dec 8 sheet batch),banana
+nsfw-vape-flavors,Name a vape flavor.,Pineapple,pineapple ice,,116306,Mercury,,Claude estimate (Dec 8 sheet batch),pineapple
+nsfw-vape-flavors,Name a vape flavor.,Lychee,lychee ice,,104443,Mercury,,Claude estimate (Dec 8 sheet batch),lychee
+nsfw-vape-flavors,Name a vape flavor.,Gummy Bear,"gummy, gumi, gummies",,93791,Venus,,Claude estimate (Dec 8 sheet batch),gummy-bear
+nsfw-vape-flavors,Name a vape flavor.,Bubblegum,bubble gum,,84225,Venus,,Claude estimate (Dec 8 sheet batch),bubblegum
+nsfw-vape-flavors,Name a vape flavor.,Strawberry Ice,,,75635,Venus,,Claude estimate (Dec 8 sheet batch),strawberry-ice
+nsfw-vape-flavors,Name a vape flavor.,Peach Mango Watermelon,PMW,,67920,Venus,,Claude estimate (Dec 8 sheet batch),peach-mango-watermelon
+nsfw-vape-flavors,Name a vape flavor.,Triple Berry,"triple berry ice, mixed berry, mixed berries",,60993,Venus,,Claude estimate (Dec 8 sheet batch),triple-berry
+nsfw-vape-flavors,Name a vape flavor.,Sour Candy,sour patch,,54772,Mars,,Claude estimate (Dec 8 sheet batch),sour-candy
+nsfw-vape-flavors,Name a vape flavor.,Cola,"cola ice, coke",,49186,Mars,,Claude estimate (Dec 8 sheet batch),cola
+nsfw-vape-flavors,Name a vape flavor.,Coffee,coffee tobacco,,44169,Mars,,Claude estimate (Dec 8 sheet batch),coffee
+nsfw-vape-flavors,Name a vape flavor.,Vanilla,"vanilla custard, custard",,39664,Mars,,Claude estimate (Dec 8 sheet batch),vanilla
+nsfw-vape-flavors,Name a vape flavor.,Fuji Apple,"fuji, fuji ice",,35619,Mars,,Claude estimate (Dec 8 sheet batch),fuji-apple
+nsfw-vape-flavors,Name a vape flavor.,Clear,unflavored,,31986,Mars,,Claude estimate (Dec 8 sheet batch),clear
+nsfw-vape-flavors,Name a vape flavor.,Lemon Mint,,,28724,Jupiter,,Claude estimate (Dec 8 sheet batch),lemon-mint
+nsfw-vape-flavors,Name a vape flavor.,Strawberry Watermelon,,,25794,Jupiter,,Claude estimate (Dec 8 sheet batch),strawberry-watermelon
+nsfw-vape-flavors,Name a vape flavor.,Mango Peach,,,23163,Jupiter,,Claude estimate (Dec 8 sheet batch),mango-peach
+nsfw-vape-flavors,Name a vape flavor.,Kiwi Passion Fruit Guava,KPG,,20801,Jupiter,,Claude estimate (Dec 8 sheet batch),kiwi-passion-fruit-guava
+nsfw-vape-flavors,Name a vape flavor.,Rainbow Candy,"rainbow, rainbow cloudz",,18679,Jupiter,,Claude estimate (Dec 8 sheet batch),rainbow-candy
+nsfw-vape-flavors,Name a vape flavor.,Creamsicle,"frozen creamsicle, orange cream",,16774,Saturn,,Claude estimate (Dec 8 sheet batch),creamsicle
+nsfw-vape-flavors,Name a vape flavor.,Strawberry Mango,,,15063,Saturn,,Claude estimate (Dec 8 sheet batch),strawberry-mango
+nsfw-vape-flavors,Name a vape flavor.,Cranberry Grape,,,13527,Saturn,,Claude estimate (Dec 8 sheet batch),cranberry-grape
+nsfw-vape-flavors,Name a vape flavor.,Blackberry,blackberry ice,,12147,Saturn,,Claude estimate (Dec 8 sheet batch),blackberry
+nsfw-vape-flavors,Name a vape flavor.,Pineapple Coconut,"coconut, pina colada",,10908,Saturn,,Claude estimate (Dec 8 sheet batch),pineapple-coconut
+nsfw-vape-flavors,Name a vape flavor.,Mojito,red mojito,,9796,Saturn,,Claude estimate (Dec 8 sheet batch),mojito
+nsfw-vape-flavors,Name a vape flavor.,Sakura Grape,,,8797,Uranus,,Claude estimate (Dec 8 sheet batch),sakura-grape
+nsfw-vape-flavors,Name a vape flavor.,Honeydew,"melon, honeydew melon",,7900,Uranus,,Claude estimate (Dec 8 sheet batch),honeydew
+nsfw-vape-flavors,Name a vape flavor.,Passion Fruit,,,7094,Uranus,,Claude estimate (Dec 8 sheet batch),passion-fruit
+nsfw-vape-flavors,Name a vape flavor.,Guava,,,6370,Uranus,,Claude estimate (Dec 8 sheet batch),guava
+nsfw-vape-flavors,Name a vape flavor.,Dragon Fruit,"dragonfruit, cherry dragonfruit",,5721,Uranus,,Claude estimate (Dec 8 sheet batch),dragon-fruit
+nsfw-vape-flavors,Name a vape flavor.,Energy Drink,"grape energy, blueberry energize",,5137,Neptune,,Claude estimate (Dec 8 sheet batch),energy-drink
+nsfw-vape-flavors,Name a vape flavor.,Strawberries and Cream,strawberry cream,,4613,Neptune,,Claude estimate (Dec 8 sheet batch),strawberries-and-cream
+nsfw-vape-flavors,Name a vape flavor.,Nectarine,,,4143,Neptune,,Claude estimate (Dec 8 sheet batch),nectarine
+nsfw-vape-flavors,Name a vape flavor.,Lemon Lime,,,3720,Neptune,,Claude estimate (Dec 8 sheet batch),lemon-lime
+nsfw-vape-flavors,Name a vape flavor.,Watermelon Bubblegum,,,3341,Neptune,,Claude estimate (Dec 8 sheet batch),watermelon-bubblegum
+nsfw-vape-flavors,Name a vape flavor.,Black Ice,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),black-ice
+nsfw-vape-flavors,Name a vape flavor.,Matcha Ice,matcha,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),matcha-ice
+nsfw-cart-brand,Name a brand of yart.,Stiiizy,"stizzy, stiizy, stiiiizy",,1000000,Moon,,Claude estimate (Dec 8 sheet batch),stiiizy
+nsfw-cart-brand,Name a brand of yart.,Jeeter,jeeter juice,,854701,Moon,,Claude estimate (Dec 8 sheet batch),jeeter
+nsfw-cart-brand,Name a brand of yart.,Muha Meds,"muha, muhameds",,730513,Moon,,Claude estimate (Dec 8 sheet batch),muha-meds
+nsfw-cart-brand,Name a brand of yart.,Dank Vapes,"dank, dankvapes",,624370,Moon,,Claude estimate (Dec 8 sheet batch),dank-vapes
+nsfw-cart-brand,Name a brand of yart.,Raw Garden,,,533650,Moon,,Claude estimate (Dec 8 sheet batch),raw-garden
+nsfw-cart-brand,Name a brand of yart.,Select,select elite,,456111,Moon,,Claude estimate (Dec 8 sheet batch),select
+nsfw-cart-brand,Name a brand of yart.,Packman,"packmans, packman carts",,389838,Moon,,Claude estimate (Dec 8 sheet batch),packman
+nsfw-cart-brand,Name a brand of yart.,Cookies,,,333195,Moon,,Claude estimate (Dec 8 sheet batch),cookies
+nsfw-cart-brand,Name a brand of yart.,Heavy Hitters,,,284782,Moon,,Claude estimate (Dec 8 sheet batch),heavy-hitters
+nsfw-cart-brand,Name a brand of yart.,Plug Play,plugplay,,243403,Moon,,Claude estimate (Dec 8 sheet batch),plug-play
+nsfw-cart-brand,Name a brand of yart.,Cake,"cake carts, cake she hits different",,208037,Moon,,Claude estimate (Dec 8 sheet batch),cake
+nsfw-cart-brand,Name a brand of yart.,Rove,,,177810,Mercury,,Claude estimate (Dec 8 sheet batch),rove
+nsfw-cart-brand,Name a brand of yart.,Big Chief,big chief extracts,,151974,Mercury,,Claude estimate (Dec 8 sheet batch),big-chief
+nsfw-cart-brand,Name a brand of yart.,Kingpen,,,129892,Mercury,,Claude estimate (Dec 8 sheet batch),kingpen
+nsfw-cart-brand,Name a brand of yart.,West Coast Cure,WCC,,111019,Mercury,,Claude estimate (Dec 8 sheet batch),west-coast-cure
+nsfw-cart-brand,Name a brand of yart.,Alien Labs,,,94888,Venus,,Claude estimate (Dec 8 sheet batch),alien-labs
+nsfw-cart-brand,Name a brand of yart.,Pax,pax era,,81101,Venus,,Claude estimate (Dec 8 sheet batch),pax
+nsfw-cart-brand,Name a brand of yart.,Runtz,,,69317,Venus,,Claude estimate (Dec 8 sheet batch),runtz
+nsfw-cart-brand,Name a brand of yart.,Friendly Farms,,,59245,Venus,,Claude estimate (Dec 8 sheet batch),friendly-farms
+nsfw-cart-brand,Name a brand of yart.,Kurvana,,,50637,Mars,,Claude estimate (Dec 8 sheet batch),kurvana
+nsfw-cart-brand,Name a brand of yart.,Dime,dime industries,,43279,Mars,,Claude estimate (Dec 8 sheet batch),dime
+nsfw-cart-brand,Name a brand of yart.,Brass Knuckles,,,36991,Mars,,Claude estimate (Dec 8 sheet batch),brass-knuckles
+nsfw-cart-brand,Name a brand of yart.,Smart Carts,smart cart,,31616,Mars,,Claude estimate (Dec 8 sheet batch),smart-carts
+nsfw-cart-brand,Name a brand of yart.,TKO,tko extracts,,27022,Jupiter,,Claude estimate (Dec 8 sheet batch),tko
+nsfw-cart-brand,Name a brand of yart.,Packwoods,,,23096,Jupiter,,Claude estimate (Dec 8 sheet batch),packwoods
+nsfw-cart-brand,Name a brand of yart.,Dabwoods,,,19740,Jupiter,,Claude estimate (Dec 8 sheet batch),dabwoods
+nsfw-cart-brand,Name a brand of yart.,Bloom,the bloom brand,,16872,Jupiter,,Claude estimate (Dec 8 sheet batch),bloom
+nsfw-cart-brand,Name a brand of yart.,Legion of Bloom,,,14421,Saturn,,Claude estimate (Dec 8 sheet batch),legion-of-bloom
+nsfw-cart-brand,Name a brand of yart.,Jetty,jetty extracts,,12325,Saturn,,Claude estimate (Dec 8 sheet batch),jetty
+nsfw-cart-brand,Name a brand of yart.,Moxie,,,10534,Saturn,,Claude estimate (Dec 8 sheet batch),moxie
+nsfw-cart-brand,Name a brand of yart.,Absolute Xtracts,ABX,,9004,Uranus,,Claude estimate (Dec 8 sheet batch),absolute-xtracts
+nsfw-cart-brand,Name a brand of yart.,Old Pal,,,7695,Uranus,,Claude estimate (Dec 8 sheet batch),old-pal
+nsfw-cart-brand,Name a brand of yart.,Torch,,,6577,Uranus,,Claude estimate (Dec 8 sheet batch),torch
+nsfw-cart-brand,Name a brand of yart.,Exhale Wellness,,,5622,Uranus,,Claude estimate (Dec 8 sheet batch),exhale-wellness
+nsfw-cart-brand,Name a brand of yart.,BudPop,,,4805,Neptune,,Claude estimate (Dec 8 sheet batch),budpop
+nsfw-cart-brand,Name a brand of yart.,Binoid,,,4107,Neptune,,Claude estimate (Dec 8 sheet batch),binoid
+nsfw-cart-brand,Name a brand of yart.,Mellow Fellow,,,3510,Neptune,,Claude estimate (Dec 8 sheet batch),mellow-fellow
+nsfw-cart-brand,Name a brand of yart.,3Chi,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),3chi
+nsfw-cart-brand,Name a brand of yart.,Drankz,,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),drankz
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Original,"regular, classic, zero sugar original, zero sugar",,1000000,Moon,,Claude estimate (Dec 8 sheet batch),original
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Raspberry,"red, zero sugar raspberry",,767934,Moon,,Claude estimate (Dec 8 sheet batch),raspberry
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Green Apple,apple,,589722,Moon,,Claude estimate (Dec 8 sheet batch),green-apple
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Pink Lemonade,"smash pink lemonade, zero sugar pink lemonade",,452867,Moon,,Claude estimate (Dec 8 sheet batch),pink-lemonade
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Grape,,,347772,Moon,,Claude estimate (Dec 8 sheet batch),grape
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Red White & Berry,"red white and berry, red white and blue, smash red white and berry",,267066,Moon,,Claude estimate (Dec 8 sheet batch),red-white-and-berry
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Strawberry,,,205089,Moon,,Claude estimate (Dec 8 sheet batch),strawberry
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Screwdriver,smash screwdriver,,157495,Mercury,,Claude estimate (Dec 8 sheet batch),screwdriver
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Mango,,,120945,Mercury,,Claude estimate (Dec 8 sheet batch),mango
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Pineapple,,,92878,Venus,,Claude estimate (Dec 8 sheet batch),pineapple
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Black Cherry,cherry,,71324,Venus,,Claude estimate (Dec 8 sheet batch),black-cherry
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Blue Raspberry Lemonade,"blue raspberry, blue razz lemonade",,54772,Mars,,Claude estimate (Dec 8 sheet batch),blue-raspberry-lemonade
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Peach Lemonade,,,42061,Mars,,Claude estimate (Dec 8 sheet batch),peach-lemonade
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Pineapple Lemonade,,,32300,Mars,,Claude estimate (Dec 8 sheet batch),pineapple-lemonade
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Watermelon Mimosa,watermelon,,24805,Jupiter,,Claude estimate (Dec 8 sheet batch),watermelon-mimosa
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Peach Bellini,peach,,19048,Jupiter,,Claude estimate (Dec 8 sheet batch),peach-bellini
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Margarita,,,14628,Saturn,,Claude estimate (Dec 8 sheet batch),margarita
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Strawberry Lemon,smash strawberry lemon,,11233,Saturn,,Claude estimate (Dec 8 sheet batch),strawberry-lemon
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Hurricane Punch,"hurricane, punch",,8626,Uranus,,Claude estimate (Dec 8 sheet batch),hurricane-punch
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Orange Cream Pop,orange cream,,6624,Uranus,,Claude estimate (Dec 8 sheet batch),orange-cream-pop
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Peach Mango,"smash peach mango, peach + mango",,5087,Uranus,,Claude estimate (Dec 8 sheet batch),peach-mango
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Lemon Shaved Ice,lemon,,3907,Neptune,,Claude estimate (Dec 8 sheet batch),lemon-shaved-ice
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Triple Black,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),triple-black
+nsfw-smirnoffice-flavor,Name a smirnoff ice flavor.,Cosmic Snow Cone,snow cone,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),cosmic-snow-cone
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Tito's,titos,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),tito-s
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Smirnoff,,,927332,Moon,,Claude estimate (Dec 8 sheet batch),smirnoff
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Jack Daniel's,"jack daniels, jack",,859945,Moon,,Claude estimate (Dec 8 sheet batch),jack-daniel-s
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Hennessy,henny,,797455,Moon,,Claude estimate (Dec 8 sheet batch),hennessy
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Patron,patrón,,739505,Moon,,Claude estimate (Dec 8 sheet batch),patron
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Fireball,,,685767,Moon,,Claude estimate (Dec 8 sheet batch),fireball
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Bud Light,,,635934,Moon,,Claude estimate (Dec 8 sheet batch),bud-light
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Grey Goose,,,589722,Moon,,Claude estimate (Dec 8 sheet batch),grey-goose
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Jose Cuervo,cuervo,,546868,Moon,,Claude estimate (Dec 8 sheet batch),jose-cuervo
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Bacardi,,,507129,Moon,,Claude estimate (Dec 8 sheet batch),bacardi
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Corona,,,470277,Moon,,Claude estimate (Dec 8 sheet batch),corona
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Captain Morgan,captain,,436103,Moon,,Claude estimate (Dec 8 sheet batch),captain-morgan
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Absolut,,,404412,Moon,,Claude estimate (Dec 8 sheet batch),absolut
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Jameson,,,375024,Moon,,Claude estimate (Dec 8 sheet batch),jameson
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Crown Royal,crown,,347772,Moon,,Claude estimate (Dec 8 sheet batch),crown-royal
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Modelo,,,322500,Moon,,Claude estimate (Dec 8 sheet batch),modelo
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Don Julio,,,299065,Moon,,Claude estimate (Dec 8 sheet batch),don-julio
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Casamigos,,,277333,Moon,,Claude estimate (Dec 8 sheet batch),casamigos
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Coors Light,coors,,257179,Moon,,Claude estimate (Dec 8 sheet batch),coors-light
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Heineken,,,238491,Moon,,Claude estimate (Dec 8 sheet batch),heineken
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Budweiser,bud,,221160,Moon,,Claude estimate (Dec 8 sheet batch),budweiser
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Michelob Ultra,"mich ultra, michelob",,205089,Moon,,Claude estimate (Dec 8 sheet batch),michelob-ultra
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),White Claw,,,190186,Moon,,Claude estimate (Dec 8 sheet batch),white-claw
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Johnnie Walker,johnny walker,,176365,Mercury,,Claude estimate (Dec 8 sheet batch),johnnie-walker
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Jim Beam,,,163549,Mercury,,Claude estimate (Dec 8 sheet batch),jim-beam
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Malibu,,,151664,Mercury,,Claude estimate (Dec 8 sheet batch),malibu
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Svedka,,,140643,Mercury,,Claude estimate (Dec 8 sheet batch),svedka
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),New Amsterdam,,,130423,Mercury,,Claude estimate (Dec 8 sheet batch),new-amsterdam
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Ciroc,cîroc,,120945,Mercury,,Claude estimate (Dec 8 sheet batch),ciroc
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Twisted Tea,,,112157,Mercury,,Claude estimate (Dec 8 sheet batch),twisted-tea
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),High Noon,,,104006,Mercury,,Claude estimate (Dec 8 sheet batch),high-noon
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Truly,,,96449,Venus,,Claude estimate (Dec 8 sheet batch),truly
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Jagermeister,"jäger, jager",,89440,Venus,,Claude estimate (Dec 8 sheet batch),jagermeister
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Baileys,,,82940,Venus,,Claude estimate (Dec 8 sheet batch),baileys
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Kahlua,kahlúa,,76913,Venus,,Claude estimate (Dec 8 sheet batch),kahlua
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Clase Azul,,,71324,Venus,,Claude estimate (Dec 8 sheet batch),clase-azul
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),1800,1800 tequila,,66141,Venus,,Claude estimate (Dec 8 sheet batch),1800
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Ketel One,,,61335,Venus,,Claude estimate (Dec 8 sheet batch),ketel-one
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Miller Lite,miller,,56878,Venus,,Claude estimate (Dec 8 sheet batch),miller-lite
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Maker's Mark,makers mark,,52745,Mars,,Claude estimate (Dec 8 sheet batch),maker-s-mark
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Bombay Sapphire,bombay,,48912,Mars,,Claude estimate (Dec 8 sheet batch),bombay-sapphire
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Tanqueray,,,45357,Mars,,Claude estimate (Dec 8 sheet batch),tanqueray
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Hendrick's,hendricks,,42061,Mars,,Claude estimate (Dec 8 sheet batch),hendrick-s
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Stella Artois,stella,,39005,Mars,,Claude estimate (Dec 8 sheet batch),stella-artois
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Guinness,,,36171,Mars,,Claude estimate (Dec 8 sheet batch),guinness
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Asahi,,,33542,Mars,,Claude estimate (Dec 8 sheet batch),asahi
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Sapporo,,,31105,Mars,,Claude estimate (Dec 8 sheet batch),sapporo
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Kirin,,,28844,Jupiter,,Claude estimate (Dec 8 sheet batch),kirin
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Jinro,chamisul,,26748,Jupiter,,Claude estimate (Dec 8 sheet batch),jinro
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Pabst Blue Ribbon,"PBR, pabst",,24805,Jupiter,,Claude estimate (Dec 8 sheet batch),pabst-blue-ribbon
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Natural Light,natty light,,23002,Jupiter,,Claude estimate (Dec 8 sheet batch),natural-light
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Busch,busch light,,21331,Jupiter,,Claude estimate (Dec 8 sheet batch),busch
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Keystone,keystone light,,19781,Jupiter,,Claude estimate (Dec 8 sheet batch),keystone
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Four Loko,,,18343,Jupiter,,Claude estimate (Dec 8 sheet batch),four-loko
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Mike's Hard Lemonade,"mikes hard, mike's",,17010,Jupiter,,Claude estimate (Dec 8 sheet batch),mike-s-hard-lemonade
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Sailor Jerry,,,15774,Saturn,,Claude estimate (Dec 8 sheet batch),sailor-jerry
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Kraken,,,14628,Saturn,,Claude estimate (Dec 8 sheet batch),kraken
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Hornitos,,,13565,Saturn,,Claude estimate (Dec 8 sheet batch),hornitos
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Espolon,espolòn,,12579,Saturn,,Claude estimate (Dec 8 sheet batch),espolon
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Buchanan's,buchanans,,11665,Saturn,,Claude estimate (Dec 8 sheet batch),buchanan-s
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Belvedere,,,10817,Saturn,,Claude estimate (Dec 8 sheet batch),belvedere
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Seagram's,seagrams,,10031,Saturn,,Claude estimate (Dec 8 sheet batch),seagram-s
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Southern Comfort,soco,,9302,Uranus,,Claude estimate (Dec 8 sheet batch),southern-comfort
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Bulleit,,,8626,Uranus,,Claude estimate (Dec 8 sheet batch),bulleit
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Woodford Reserve,woodford,,7999,Uranus,,Claude estimate (Dec 8 sheet batch),woodford-reserve
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Wild Turkey,,,7418,Uranus,,Claude estimate (Dec 8 sheet batch),wild-turkey
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Buffalo Trace,,,6879,Uranus,,Claude estimate (Dec 8 sheet batch),buffalo-trace
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Macallan,the macallan,,6379,Uranus,,Claude estimate (Dec 8 sheet batch),macallan
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Glenlivet,the glenlivet,,5916,Uranus,,Claude estimate (Dec 8 sheet batch),glenlivet
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Glenfiddich,,,5486,Uranus,,Claude estimate (Dec 8 sheet batch),glenfiddich
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Chivas Regal,chivas,,5087,Neptune,,Claude estimate (Dec 8 sheet batch),chivas-regal
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Dewar's,dewars,,4717,Neptune,,Claude estimate (Dec 8 sheet batch),dewar-s
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Hpnotiq,,,4375,Neptune,,Claude estimate (Dec 8 sheet batch),hpnotiq
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Beefeater,,,4057,Neptune,,Claude estimate (Dec 8 sheet batch),beefeater
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Pappy Van Winkle,pappy,,3762,Neptune,,Claude estimate (Dec 8 sheet batch),pappy-van-winkle
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Kona Brewing,"kona, kona big wave",,3489,Neptune,,Claude estimate (Dec 8 sheet batch),kona-brewing
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Koloa Rum,,,3235,Neptune,,Claude estimate (Dec 8 sheet batch),koloa-rum
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Ocean Vodka,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),ocean-vodka
+nsfw-brand-alcohol,Name a brand of alcohol (ex. Tito's),Tattersall Distilling,tattersall,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),tattersall-distilling
+local-school-hawaii,Name a school in Hawai'i,Punahou,punahou school,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),punahou
+local-school-hawaii,Name a school in Hawai'i,Iolani,"ʻiolani, iolani school",,904695,Moon,,Claude estimate (Dec 8 sheet batch),iolani
+local-school-hawaii,Name a school in Hawai'i,Kamehameha,"kamehameha schools, kamehameha kapalama, ksk, kamehameha maui, kamehameha hawaii",,818473,Moon,,Claude estimate (Dec 8 sheet batch),kamehameha
+local-school-hawaii,Name a school in Hawai'i,Saint Louis,"st. louis, st louis, saint louis school",,740468,Moon,,Claude estimate (Dec 8 sheet batch),saint-louis
+local-school-hawaii,Name a school in Hawai'i,University of Hawaii,"UH, UH Manoa, university of hawaii at manoa, manoa",,669898,Moon,,Claude estimate (Dec 8 sheet batch),university-of-hawaii
+local-school-hawaii,Name a school in Hawai'i,Mid-Pacific,"mid-pac, mid pac, mid-pacific institute",,606053,Moon,,Claude estimate (Dec 8 sheet batch),mid-pacific
+local-school-hawaii,Name a school in Hawai'i,Kahuku High School,kahuku,,548293,Moon,,Claude estimate (Dec 8 sheet batch),kahuku-high-school
+local-school-hawaii,Name a school in Hawai'i,Mililani High School,mililani,,496038,Moon,,Claude estimate (Dec 8 sheet batch),mililani-high-school
+local-school-hawaii,Name a school in Hawai'i,Moanalua High School,"moanalua, moanalua high",,448763,Moon,,Claude estimate (Dec 8 sheet batch),moanalua-high-school
+local-school-hawaii,Name a school in Hawai'i,Kalani High School,kalani,,405993,Moon,,Claude estimate (Dec 8 sheet batch),kalani-high-school
+local-school-hawaii,Name a school in Hawai'i,Roosevelt High School,"roosevelt, president theodore roosevelt high school",,367300,Moon,,Claude estimate (Dec 8 sheet batch),roosevelt-high-school
+local-school-hawaii,Name a school in Hawai'i,McKinley High School,mckinley,,332294,Moon,,Claude estimate (Dec 8 sheet batch),mckinley-high-school
+local-school-hawaii,Name a school in Hawai'i,Farrington High School,farrington,,300625,Moon,,Claude estimate (Dec 8 sheet batch),farrington-high-school
+local-school-hawaii,Name a school in Hawai'i,Kaiser High School,kaiser,,271974,Moon,,Claude estimate (Dec 8 sheet batch),kaiser-high-school
+local-school-hawaii,Name a school in Hawai'i,Waianae High School,waianae,,246053,Moon,,Claude estimate (Dec 8 sheet batch),waianae-high-school
+local-school-hawaii,Name a school in Hawai'i,Campbell High School,"campbell, james campbell high school",,222603,Moon,,Claude estimate (Dec 8 sheet batch),campbell-high-school
+local-school-hawaii,Name a school in Hawai'i,Kapolei High School,kapolei,,201388,Moon,,Claude estimate (Dec 8 sheet batch),kapolei-high-school
+local-school-hawaii,Name a school in Hawai'i,Leilehua High School,leilehua,,182195,Moon,,Claude estimate (Dec 8 sheet batch),leilehua-high-school
+local-school-hawaii,Name a school in Hawai'i,Castle High School,castle,,164831,Mercury,,Claude estimate (Dec 8 sheet batch),castle-high-school
+local-school-hawaii,Name a school in Hawai'i,Kailua High School,kailua,,149121,Mercury,,Claude estimate (Dec 8 sheet batch),kailua-high-school
+local-school-hawaii,Name a school in Hawai'i,Radford High School,radford,,134909,Mercury,,Claude estimate (Dec 8 sheet batch),radford-high-school
+local-school-hawaii,Name a school in Hawai'i,Aiea High School,aiea,,122052,Mercury,,Claude estimate (Dec 8 sheet batch),aiea-high-school
+local-school-hawaii,Name a school in Hawai'i,Pearl City High School,pearl city,,110420,Mercury,,Claude estimate (Dec 8 sheet batch),pearl-city-high-school
+local-school-hawaii,Name a school in Hawai'i,Waipahu High School,waipahu,,99896,Mercury,,Claude estimate (Dec 8 sheet batch),waipahu-high-school
+local-school-hawaii,Name a school in Hawai'i,Damien,damien memorial school,,90375,Venus,,Claude estimate (Dec 8 sheet batch),damien
+local-school-hawaii,Name a school in Hawai'i,Maryknoll,maryknoll school,,81762,Venus,,Claude estimate (Dec 8 sheet batch),maryknoll
+local-school-hawaii,Name a school in Hawai'i,Sacred Hearts Academy,sacred hearts,,73970,Venus,,Claude estimate (Dec 8 sheet batch),sacred-hearts-academy
+local-school-hawaii,Name a school in Hawai'i,Hawaii Baptist Academy,HBA,,66920,Venus,,Claude estimate (Dec 8 sheet batch),hawaii-baptist-academy
+local-school-hawaii,Name a school in Hawai'i,Hawaii Pacific University,HPU,,60542,Venus,,Claude estimate (Dec 8 sheet batch),hawaii-pacific-university
+local-school-hawaii,Name a school in Hawai'i,Chaminade University,chaminade,,54772,Mars,,Claude estimate (Dec 8 sheet batch),chaminade-university
+local-school-hawaii,Name a school in Hawai'i,BYU-Hawaii,"byuh, byu hawaii",,49552,Mars,,Claude estimate (Dec 8 sheet batch),byu-hawaii
+local-school-hawaii,Name a school in Hawai'i,Kapiolani Community College,"KCC, kapiolani cc",,44830,Mars,,Claude estimate (Dec 8 sheet batch),kapiolani-community-college
+local-school-hawaii,Name a school in Hawai'i,Leeward Community College,leeward cc,,40557,Mars,,Claude estimate (Dec 8 sheet batch),leeward-community-college
+local-school-hawaii,Name a school in Hawai'i,Honolulu Community College,honolulu cc,,36692,Mars,,Claude estimate (Dec 8 sheet batch),honolulu-community-college
+local-school-hawaii,Name a school in Hawai'i,Windward Community College,windward cc,,33195,Mars,,Claude estimate (Dec 8 sheet batch),windward-community-college
+local-school-hawaii,Name a school in Hawai'i,UH Hilo,university of hawaii at hilo,,30031,Jupiter,,Claude estimate (Dec 8 sheet batch),uh-hilo
+local-school-hawaii,Name a school in Hawai'i,Kalaheo High School,kalaheo,,27169,Jupiter,,Claude estimate (Dec 8 sheet batch),kalaheo-high-school
+local-school-hawaii,Name a school in Hawai'i,Nanakuli High School,nanakuli,,24580,Jupiter,,Claude estimate (Dec 8 sheet batch),nanakuli-high-school
+local-school-hawaii,Name a school in Hawai'i,Waialua High School,waialua,,22237,Jupiter,,Claude estimate (Dec 8 sheet batch),waialua-high-school
+local-school-hawaii,Name a school in Hawai'i,Kaimuki High School,kaimuki,,20118,Jupiter,,Claude estimate (Dec 8 sheet batch),kaimuki-high-school
+local-school-hawaii,Name a school in Hawai'i,Le Jardin Academy,le jardin,,18201,Jupiter,,Claude estimate (Dec 8 sheet batch),le-jardin-academy
+local-school-hawaii,Name a school in Hawai'i,Island Pacific Academy,IPA,,16466,Saturn,,Claude estimate (Dec 8 sheet batch),island-pacific-academy
+local-school-hawaii,Name a school in Hawai'i,Saint Andrew's Schools,"st. andrew's, st andrews priory, saint andrew's priory",,14897,Saturn,,Claude estimate (Dec 8 sheet batch),saint-andrew-s-schools
+local-school-hawaii,Name a school in Hawai'i,Assets School,assets,,13477,Saturn,,Claude estimate (Dec 8 sheet batch),assets-school
+local-school-hawaii,Name a school in Hawai'i,Hanalani Schools,hanalani,,12192,Saturn,,Claude estimate (Dec 8 sheet batch),hanalani-schools
+local-school-hawaii,Name a school in Hawai'i,Maui High School,maui high,,11030,Saturn,,Claude estimate (Dec 8 sheet batch),maui-high-school
+local-school-hawaii,Name a school in Hawai'i,Baldwin High School,baldwin,,9979,Saturn,,Claude estimate (Dec 8 sheet batch),baldwin-high-school
+local-school-hawaii,Name a school in Hawai'i,King Kekaulike High School,"king kekaulike, kekaulike",,9028,Uranus,,Claude estimate (Dec 8 sheet batch),king-kekaulike-high-school
+local-school-hawaii,Name a school in Hawai'i,Seabury Hall,seabury,,8168,Uranus,,Claude estimate (Dec 8 sheet batch),seabury-hall
+local-school-hawaii,Name a school in Hawai'i,Hilo High School,hilo high,,7389,Uranus,,Claude estimate (Dec 8 sheet batch),hilo-high-school
+local-school-hawaii,Name a school in Hawai'i,Waiakea High School,waiakea,,6685,Uranus,,Claude estimate (Dec 8 sheet batch),waiakea-high-school
+local-school-hawaii,Name a school in Hawai'i,Kealakehe High School,kealakehe,,6048,Uranus,,Claude estimate (Dec 8 sheet batch),kealakehe-high-school
+local-school-hawaii,Name a school in Hawai'i,Konawaena High School,konawaena,,5472,Uranus,,Claude estimate (Dec 8 sheet batch),konawaena-high-school
+local-school-hawaii,Name a school in Hawai'i,Hawaii Preparatory Academy,HPA,,4950,Neptune,,Claude estimate (Dec 8 sheet batch),hawaii-preparatory-academy
+local-school-hawaii,Name a school in Hawai'i,Kauai High School,kauai high,,4478,Neptune,,Claude estimate (Dec 8 sheet batch),kauai-high-school
+local-school-hawaii,Name a school in Hawai'i,Kapaa High School,kapaa,,4051,Neptune,,Claude estimate (Dec 8 sheet batch),kapaa-high-school
+local-school-hawaii,Name a school in Hawai'i,Waimea High School,waimea,,3665,Neptune,,Claude estimate (Dec 8 sheet batch),waimea-high-school
+local-school-hawaii,Name a school in Hawai'i,Molokai High School,molokai,,3316,Neptune,,Claude estimate (Dec 8 sheet batch),molokai-high-school
+local-school-hawaii,Name a school in Hawai'i,Lanai High and Elementary School,"lanai high, lanai school",,3000,Neptune,,Claude estimate (Dec 8 sheet batch),lanai-high-and-elementary-school
+local-school-hawaii,Name a school in Hawai'i,Lahainaluna High School,"lahaina-luna high school, lahainaluna, lahaina luna",Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),lahainaluna-high-school
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tua Tagovailoa,tua,,1000000,Moon,Off,Alumni seed: not a current player,tua-tagovailoa
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Marcus Mariota,mariota,,639635,Moon,Off,Alumni seed: not a current player,marcus-mariota
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Manti Te'o,"manti teo, manti",,409133,Moon,Off,Alumni seed: not a current player,manti-te-o
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tyson Alualu,,,261696,Moon,Off,Alumni seed: not a current player,tyson-alualu
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Olin Kreutz,,,167390,Mercury,Off,Alumni seed: not a current player,olin-kreutz
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jesse Sapolu,,,107069,Mercury,Off,Alumni seed: not a current player,jesse-sapolu
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Mosi Tatupu,,,68485,Venus,Off,Alumni seed: not a current player,mosi-tatupu
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Max Unger,,,43805,Mars,Off,Alumni seed: not a current player,max-unger
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ma'a Tanuvasa,maa tanuvasa,,28019,Jupiter,Off,Alumni seed: not a current player,ma-a-tanuvasa
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Vince Manuwai,,,17922,Jupiter,Off,Alumni seed: not a current player,vince-manuwai
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kurt Gouveia,,,11464,Saturn,Off,Alumni seed: not a current player,kurt-gouveia
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Timmy Chang,,,7333,Uranus,Off,Alumni seed: not a current player,timmy-chang
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chris Naeole,,,4690,Uranus,Off,Alumni seed: not a current player,chris-naeole
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ashley Lelie,,,3000,Neptune,Off,Alumni seed: not a current player,ashley-lelie
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chazz-Michael Kapahu,Chazz Kapahu,,2000,Moon,,Kapolei Sr (2025 All-Hawaii),chazz-michael-kapahu
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ricky Li'ili'i,,,2000,Moon,,Saint Louis Jr (2025 All-Hawaii),ricky-li-ili-i
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Siale Reid,,,2000,Moon,,Kahuku Jr (2025 All-Hawaii),siale-reid
@@ -23454,3 +23726,438 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zyrin Boyd,,,1,Venus,,Keaau Jr,zyrin-boyd
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zystn Paakaula,Zystn-Z'ne Paakaula,,1,Saturn,,Kamehameha So,zystn-paakaula
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaizen Cuyno,,Pluto,500,Pluto,,Kaiz's Pluto pick (kept from the sheet),kaizen-cuyno
+local-beach-hawaii,Name a beach in Hawai'i.,Waikiki Beach,waikiki,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),waikiki-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Hanauma Bay,hanauma,,896187,Moon,,Claude estimate (Dec 8 sheet batch),hanauma-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Sandy Beach,"sandys, sandy's",,803151,Moon,,Claude estimate (Dec 8 sheet batch),sandy-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Lanikai Beach,lanikai,,719773,Moon,,Claude estimate (Dec 8 sheet batch),lanikai-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kailua Beach,kailua,,645051,Moon,,Claude estimate (Dec 8 sheet batch),kailua-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Waimea Bay,waimea,,578086,Moon,,Claude estimate (Dec 8 sheet batch),waimea-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Sunset Beach,sunset,,518073,Moon,,Claude estimate (Dec 8 sheet batch),sunset-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Pipeline,"banzai pipeline, ehukai beach, ehukai",,464290,Moon,,Claude estimate (Dec 8 sheet batch),pipeline
+local-beach-hawaii,Name a beach in Hawai'i.,Ala Moana Beach,"ala moana, ala moana beach park, magic island",,416091,Moon,,Claude estimate (Dec 8 sheet batch),ala-moana-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Makapuu Beach,"makapuu, makapu'u",,372895,Moon,,Claude estimate (Dec 8 sheet batch),makapuu-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Waimanalo Beach,waimanalo,,334184,Moon,,Claude estimate (Dec 8 sheet batch),waimanalo-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Ko Olina,ko olina lagoons,,299491,Moon,,Claude estimate (Dec 8 sheet batch),ko-olina
+local-beach-hawaii,Name a beach in Hawai'i.,Bellows Beach,bellows,,268400,Moon,,Claude estimate (Dec 8 sheet batch),bellows-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Haleiwa Beach,haleiwa,,240536,Moon,,Claude estimate (Dec 8 sheet batch),haleiwa-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kaanapali Beach,kaanapali,,215565,Moon,,Claude estimate (Dec 8 sheet batch),kaanapali-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Laniakea Beach,"turtle beach, laniakea",,193187,Moon,,Claude estimate (Dec 8 sheet batch),laniakea-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Makena Beach,"big beach, makena",,173132,Mercury,,Claude estimate (Dec 8 sheet batch),makena-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Poipu Beach,poipu,,155158,Mercury,,Claude estimate (Dec 8 sheet batch),poipu-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Hanalei Bay,hanalei,,139051,Mercury,,Claude estimate (Dec 8 sheet batch),hanalei-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Hapuna Beach,hapuna,,124615,Mercury,,Claude estimate (Dec 8 sheet batch),hapuna-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Punaluu Black Sand Beach,"punaluu, punalu'u, black sand beach",,111679,Mercury,,Claude estimate (Dec 8 sheet batch),punaluu-black-sand-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Papakolea Green Sand Beach,"green sand beach, papakolea",,100085,Mercury,,Claude estimate (Dec 8 sheet batch),papakolea-green-sand-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Yokohama Bay,"yokohama, keawaula",,89695,Venus,,Claude estimate (Dec 8 sheet batch),yokohama-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Makaha Beach,makaha,,80383,Venus,,Claude estimate (Dec 8 sheet batch),makaha-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kualoa Beach,kualoa,,72038,Venus,,Claude estimate (Dec 8 sheet batch),kualoa-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Diamond Head Beach,diamond head,,64560,Venus,,Claude estimate (Dec 8 sheet batch),diamond-head-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kaimana Beach,"sans souci, kaimana",,57858,Venus,,Claude estimate (Dec 8 sheet batch),kaimana-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Shark's Cove,sharks cove,,51851,Mars,,Claude estimate (Dec 8 sheet batch),shark-s-cove
+local-beach-hawaii,Name a beach in Hawai'i.,Pupukea Beach,pupukea,,46468,Mars,,Claude estimate (Dec 8 sheet batch),pupukea-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Electric Beach,kahe point,,41644,Mars,,Claude estimate (Dec 8 sheet batch),electric-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kahala Beach,kahala,,37321,Mars,,Claude estimate (Dec 8 sheet batch),kahala-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Mokuleia Beach,mokuleia,,33447,Mars,,Claude estimate (Dec 8 sheet batch),mokuleia-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kahana Bay,kahana,,29975,Jupiter,,Claude estimate (Dec 8 sheet batch),kahana-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Chun's Reef,"chuns reef, chuns",,26863,Jupiter,,Claude estimate (Dec 8 sheet batch),chun-s-reef
+local-beach-hawaii,Name a beach in Hawai'i.,Kaena Point,kaena,,24074,Jupiter,,Claude estimate (Dec 8 sheet batch),kaena-point
+local-beach-hawaii,Name a beach in Hawai'i.,Tunnels Beach,"tunnels, makua beach",,21575,Jupiter,,Claude estimate (Dec 8 sheet batch),tunnels-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kapalua Bay,kapalua,,19335,Jupiter,,Claude estimate (Dec 8 sheet batch),kapalua-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Napili Bay,napili,,17328,Jupiter,,Claude estimate (Dec 8 sheet batch),napili-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Wailea Beach,wailea,,15529,Saturn,,Claude estimate (Dec 8 sheet batch),wailea-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Hookipa Beach,"hookipa, ho'okipa",,13917,Saturn,,Claude estimate (Dec 8 sheet batch),hookipa-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Baldwin Beach,baldwin,,12472,Saturn,,Claude estimate (Dec 8 sheet batch),baldwin-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Red Sand Beach,kaihalulu,,11177,Saturn,,Claude estimate (Dec 8 sheet batch),red-sand-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Waianapanapa,waianapanapa black sand beach,,10017,Saturn,,Claude estimate (Dec 8 sheet batch),waianapanapa
+local-beach-hawaii,Name a beach in Hawai'i.,Kua Bay,"manini'owali, maniniowali",,8977,Uranus,,Claude estimate (Dec 8 sheet batch),kua-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Magic Sands,"laaloa, la'aloa, white sands",,8045,Uranus,,Claude estimate (Dec 8 sheet batch),magic-sands
+local-beach-hawaii,Name a beach in Hawai'i.,Mauna Kea Beach,kaunaoa,,7210,Uranus,,Claude estimate (Dec 8 sheet batch),mauna-kea-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Anaehoomalu Bay,"a bay, a-bay",,6461,Uranus,,Claude estimate (Dec 8 sheet batch),anaehoomalu-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Richardson Beach,"richardsons, richardson's",,5791,Uranus,,Claude estimate (Dec 8 sheet batch),richardson-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kee Beach,"ke'e, kee",,5190,Uranus,,Claude estimate (Dec 8 sheet batch),kee-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Anini Beach,anini,,4651,Neptune,,Claude estimate (Dec 8 sheet batch),anini-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Kalapaki Beach,kalapaki,,4168,Neptune,,Claude estimate (Dec 8 sheet batch),kalapaki-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Polihale Beach,polihale,,3735,Neptune,,Claude estimate (Dec 8 sheet batch),polihale-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Hulopoe Bay,hulopoe,,3348,Neptune,,Claude estimate (Dec 8 sheet batch),hulopoe-bay
+local-beach-hawaii,Name a beach in Hawai'i.,Papohaku Beach,papohaku,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),papohaku-beach
+local-beach-hawaii,Name a beach in Hawai'i.,Shipwreck Beach (Kauai),"shipwreck beach, shipwrecks, shipwreck beach kauai, keoneloa bay, keoneloa",Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),shipwreck-beach-kauai
+local-kendama-trick,Name a kendama trick.,Big Cup,,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),big-cup
+local-kendama-trick,Name a kendama trick.,Small Cup,,,906232,Moon,,Claude estimate (Dec 8 sheet batch),small-cup
+local-kendama-trick,Name a kendama trick.,Base Cup,bottom cup,,821256,Moon,,Claude estimate (Dec 8 sheet batch),base-cup
+local-kendama-trick,Name a kendama trick.,Spike,,,744249,Moon,,Claude estimate (Dec 8 sheet batch),spike
+local-kendama-trick,Name a kendama trick.,Airplane,,,674462,Moon,,Claude estimate (Dec 8 sheet batch),airplane
+local-kendama-trick,Name a kendama trick.,Lighthouse,,,611219,Moon,,Claude estimate (Dec 8 sheet batch),lighthouse
+local-kendama-trick,Name a kendama trick.,Around the World,,,553906,Moon,,Claude estimate (Dec 8 sheet batch),around-the-world
+local-kendama-trick,Name a kendama trick.,Moshikame,moshi kame,,501967,Moon,,Claude estimate (Dec 8 sheet batch),moshikame
+local-kendama-trick,Name a kendama trick.,Bird,,,454899,Moon,,Claude estimate (Dec 8 sheet batch),bird
+local-kendama-trick,Name a kendama trick.,Earth Turn,earthturn,,412244,Moon,,Claude estimate (Dec 8 sheet batch),earth-turn
+local-kendama-trick,Name a kendama trick.,Juggle,,,373588,Moon,,Claude estimate (Dec 8 sheet batch),juggle
+local-kendama-trick,Name a kendama trick.,Around Japan,,,338558,Moon,,Claude estimate (Dec 8 sheet batch),around-japan
+local-kendama-trick,Name a kendama trick.,Around the Block,,,306812,Moon,,Claude estimate (Dec 8 sheet batch),around-the-block
+local-kendama-trick,Name a kendama trick.,Swing Spike,,,278043,Moon,,Claude estimate (Dec 8 sheet batch),swing-spike
+local-kendama-trick,Name a kendama trick.,Stunt Plane,stuntplane,,251971,Moon,,Claude estimate (Dec 8 sheet batch),stunt-plane
+local-kendama-trick,Name a kendama trick.,Around the USA,around usa,,228344,Moon,,Claude estimate (Dec 8 sheet batch),around-the-usa
+local-kendama-trick,Name a kendama trick.,Around Europe,,,206933,Moon,,Claude estimate (Dec 8 sheet batch),around-europe
+local-kendama-trick,Name a kendama trick.,Penguin Catch,penguin,,187529,Moon,,Claude estimate (Dec 8 sheet batch),penguin-catch
+local-kendama-trick,Name a kendama trick.,Candlestick,,,169945,Mercury,,Claude estimate (Dec 8 sheet batch),candlestick
+local-kendama-trick,Name a kendama trick.,Orbit,,,154010,Mercury,,Claude estimate (Dec 8 sheet batch),orbit
+local-kendama-trick,Name a kendama trick.,Gunslinger,,,139568,Mercury,,Claude estimate (Dec 8 sheet batch),gunslinger
+local-kendama-trick,Name a kendama trick.,Ken Flip,,,126481,Mercury,,Claude estimate (Dec 8 sheet batch),ken-flip
+local-kendama-trick,Name a kendama trick.,Downspike,down spike,,114621,Mercury,,Claude estimate (Dec 8 sheet batch),downspike
+local-kendama-trick,Name a kendama trick.,Jumping Stick,"j-stick, j stick",,103874,Mercury,,Claude estimate (Dec 8 sheet batch),jumping-stick
+local-kendama-trick,Name a kendama trick.,Slip Stick,"slipstick, slip-on stick",,94134,Venus,,Claude estimate (Dec 8 sheet batch),slip-stick
+local-kendama-trick,Name a kendama trick.,Ladybug,,,85307,Venus,,Claude estimate (Dec 8 sheet batch),ladybug
+local-kendama-trick,Name a kendama trick.,Turntable,,,77308,Venus,,Claude estimate (Dec 8 sheet batch),turntable
+local-kendama-trick,Name a kendama trick.,Hanging Spike,,,70059,Venus,,Claude estimate (Dec 8 sheet batch),hanging-spike
+local-kendama-trick,Name a kendama trick.,Whirlwind,,,63489,Venus,,Claude estimate (Dec 8 sheet batch),whirlwind
+local-kendama-trick,Name a kendama trick.,Spacewalk,space walk,,57536,Venus,,Claude estimate (Dec 8 sheet batch),spacewalk
+local-kendama-trick,Name a kendama trick.,Lunar,,,52141,Mars,,Claude estimate (Dec 8 sheet batch),lunar
+local-kendama-trick,Name a kendama trick.,Lighthouse Flip,,,47252,Mars,,Claude estimate (Dec 8 sheet batch),lighthouse-flip
+local-kendama-trick,Name a kendama trick.,Stilt,,,42821,Mars,,Claude estimate (Dec 8 sheet batch),stilt
+local-kendama-trick,Name a kendama trick.,Nightingale,,,38806,Mars,,Claude estimate (Dec 8 sheet batch),nightingale
+local-kendama-trick,Name a kendama trick.,Bird Over the Valley,,,35167,Mars,,Claude estimate (Dec 8 sheet batch),bird-over-the-valley
+local-kendama-trick,Name a kendama trick.,Lunar Flip,,,31870,Mars,,Claude estimate (Dec 8 sheet batch),lunar-flip
+local-kendama-trick,Name a kendama trick.,Bungee,bungie,,28881,Jupiter,,Claude estimate (Dec 8 sheet batch),bungee
+local-kendama-trick,Name a kendama trick.,Baseball,,,26173,Jupiter,,Claude estimate (Dec 8 sheet batch),baseball
+local-kendama-trick,Name a kendama trick.,Karate Chop,,,23719,Jupiter,,Claude estimate (Dec 8 sheet batch),karate-chop
+local-kendama-trick,Name a kendama trick.,Clack Back,,,21495,Jupiter,,Claude estimate (Dec 8 sheet batch),clack-back
+local-kendama-trick,Name a kendama trick.,Flying Top,,,19479,Jupiter,,Claude estimate (Dec 8 sheet batch),flying-top
+local-kendama-trick,Name a kendama trick.,Frying Pan,,,17653,Jupiter,,Claude estimate (Dec 8 sheet batch),frying-pan
+local-kendama-trick,Name a kendama trick.,Rising Dragon,,,15998,Saturn,,Claude estimate (Dec 8 sheet batch),rising-dragon
+local-kendama-trick,Name a kendama trick.,Flying V,,,14497,Saturn,,Claude estimate (Dec 8 sheet batch),flying-v
+local-kendama-trick,Name a kendama trick.,Mars Turn,,,13138,Saturn,,Claude estimate (Dec 8 sheet batch),mars-turn
+local-kendama-trick,Name a kendama trick.,Vacuum,,,11906,Saturn,,Claude estimate (Dec 8 sheet batch),vacuum
+local-kendama-trick,Name a kendama trick.,Scooping Goldfish,,,10790,Saturn,,Claude estimate (Dec 8 sheet batch),scooping-goldfish
+local-kendama-trick,Name a kendama trick.,UFO,,,9778,Saturn,,Claude estimate (Dec 8 sheet batch),ufo
+local-kendama-trick,Name a kendama trick.,Hand Roll,,,8861,Uranus,,Claude estimate (Dec 8 sheet batch),hand-roll
+local-kendama-trick,Name a kendama trick.,Swirl,,,8030,Uranus,,Claude estimate (Dec 8 sheet batch),swirl
+local-kendama-trick,Name a kendama trick.,Tightrope,,,7277,Uranus,,Claude estimate (Dec 8 sheet batch),tightrope
+local-kendama-trick,Name a kendama trick.,Border Balance,boarders balance,,6595,Uranus,,Claude estimate (Dec 8 sheet batch),border-balance
+local-kendama-trick,Name a kendama trick.,Zero Gravity,,,5976,Uranus,,Claude estimate (Dec 8 sheet batch),zero-gravity
+local-kendama-trick,Name a kendama trick.,Handcuff,,,5416,Uranus,,Claude estimate (Dec 8 sheet batch),handcuff
+local-kendama-trick,Name a kendama trick.,Revolver,,,4908,Neptune,,Claude estimate (Dec 8 sheet batch),revolver
+local-kendama-trick,Name a kendama trick.,Hurricane,,,4448,Neptune,,Claude estimate (Dec 8 sheet batch),hurricane
+local-kendama-trick,Name a kendama trick.,Carousel,,,4031,Neptune,,Claude estimate (Dec 8 sheet batch),carousel
+local-kendama-trick,Name a kendama trick.,Lunar Rover,,,3653,Neptune,,Claude estimate (Dec 8 sheet batch),lunar-rover
+local-kendama-trick,Name a kendama trick.,Dragon Dance,,,3310,Neptune,,Claude estimate (Dec 8 sheet batch),dragon-dance
+local-kendama-trick,Name a kendama trick.,Around Prefecture,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),around-prefecture
+local-kendama-trick,Name a kendama trick.,Underbird,,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),underbird
+nsfw-name-std,Name an STD.,Chlamydia,,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),chlamydia
+nsfw-name-std,Name an STD.,Gonorrhea,"the clap, gonorrhoea",,747922,Moon,,Claude estimate (Dec 8 sheet batch),gonorrhea
+nsfw-name-std,Name an STD.,Herpes,"HSV, genital herpes, HSV-2",,559387,Moon,,Claude estimate (Dec 8 sheet batch),herpes
+nsfw-name-std,Name an STD.,HIV,"AIDS, HIV/AIDS",,418377,Moon,,Claude estimate (Dec 8 sheet batch),hiv
+nsfw-name-std,Name an STD.,Syphilis,,,312913,Moon,,Claude estimate (Dec 8 sheet batch),syphilis
+nsfw-name-std,Name an STD.,HPV,human papillomavirus,,234035,Moon,,Claude estimate (Dec 8 sheet batch),hpv
+nsfw-name-std,Name an STD.,Genital Warts,warts,,175040,Mercury,,Claude estimate (Dec 8 sheet batch),genital-warts
+nsfw-name-std,Name an STD.,Crabs,pubic lice,,130916,Mercury,,Claude estimate (Dec 8 sheet batch),crabs
+nsfw-name-std,Name an STD.,Trichomoniasis,trich,,97915,Venus,,Claude estimate (Dec 8 sheet batch),trichomoniasis
+nsfw-name-std,Name an STD.,Hepatitis B,hep b,,73233,Venus,,Claude estimate (Dec 8 sheet batch),hepatitis-b
+nsfw-name-std,Name an STD.,Hepatitis C,hep c,,54772,Mars,,Claude estimate (Dec 8 sheet batch),hepatitis-c
+nsfw-name-std,Name an STD.,Scabies,,,40965,Mars,,Claude estimate (Dec 8 sheet batch),scabies
+nsfw-name-std,Name an STD.,Mpox,monkeypox,,30639,Mars,,Claude estimate (Dec 8 sheet batch),mpox
+nsfw-name-std,Name an STD.,Bacterial Vaginosis,BV,,22915,Jupiter,,Claude estimate (Dec 8 sheet batch),bacterial-vaginosis
+nsfw-name-std,Name an STD.,Pelvic Inflammatory Disease,PID,,17139,Jupiter,,Claude estimate (Dec 8 sheet batch),pelvic-inflammatory-disease
+nsfw-name-std,Name an STD.,Mycoplasma Genitalium,"mycoplasma, MG",,12819,Saturn,,Claude estimate (Dec 8 sheet batch),mycoplasma-genitalium
+nsfw-name-std,Name an STD.,Hepatitis A,hep a,,9587,Saturn,,Claude estimate (Dec 8 sheet batch),hepatitis-a
+nsfw-name-std,Name an STD.,Molluscum Contagiosum,molluscum,,7171,Uranus,,Claude estimate (Dec 8 sheet batch),molluscum-contagiosum
+nsfw-name-std,Name an STD.,Nongonococcal Urethritis,NGU,,5363,Uranus,,Claude estimate (Dec 8 sheet batch),nongonococcal-urethritis
+nsfw-name-std,Name an STD.,Lymphogranuloma Venereum,LGV,,4011,Neptune,,Claude estimate (Dec 8 sheet batch),lymphogranuloma-venereum
+nsfw-name-std,Name an STD.,Donovanosis,granuloma inguinale,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),donovanosis
+nsfw-name-std,Name an STD.,Chancroid,,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),chancroid
+local-building-on-campus,Name a building on campus.,Dillingham Hall,,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),dillingham-hall
+local-building-on-campus,Name a building on campus.,Cooke Library,,,876318,Moon,,Claude estimate (Dec 8 sheet batch),cooke-library
+local-building-on-campus,Name a building on campus.,Thurston Memorial Chapel,"thurston chapel, the chapel, chapel",,767934,Moon,,Claude estimate (Dec 8 sheet batch),thurston-memorial-chapel
+local-building-on-campus,Name a building on campus.,The Tank,tank,,672954,Moon,,Claude estimate (Dec 8 sheet batch),the-tank
+local-building-on-campus,Name a building on campus.,Bishop Hall,"bishop learning center, bishop",,589722,Moon,,Claude estimate (Dec 8 sheet batch),bishop-hall
+local-building-on-campus,Name a building on campus.,Mamiya Science Center,mamiya,,516784,Moon,,Claude estimate (Dec 8 sheet batch),mamiya-science-center
+local-building-on-campus,Name a building on campus.,Pauahi Hall,pauahi,,452867,Moon,,Claude estimate (Dec 8 sheet batch),pauahi-hall
+local-building-on-campus,Name a building on campus.,Castle Hall,,,396856,Moon,,Claude estimate (Dec 8 sheet batch),castle-hall
+local-building-on-campus,Name a building on campus.,Old School Hall,old school,,347772,Moon,,Claude estimate (Dec 8 sheet batch),old-school-hall
+local-building-on-campus,Name a building on campus.,Alexander Field,,,304759,Moon,,Claude estimate (Dec 8 sheet batch),alexander-field
+local-building-on-campus,Name a building on campus.,Hemmeter Fieldhouse,hemmeter,,267066,Moon,,Claude estimate (Dec 8 sheet batch),hemmeter-fieldhouse
+local-building-on-campus,Name a building on campus.,Pratt Aquatic Center,"waterhouse pool, elizabeth p. waterhouse memorial pool, pool",,234035,Moon,,Claude estimate (Dec 8 sheet batch),pratt-aquatic-center
+local-building-on-campus,Name a building on campus.,Wo International Center,wo center,,205089,Moon,,Claude estimate (Dec 8 sheet batch),wo-international-center
+local-building-on-campus,Name a building on campus.,Luke Center for Public Service,luke center,,179723,Mercury,,Claude estimate (Dec 8 sheet batch),luke-center-for-public-service
+local-building-on-campus,Name a building on campus.,Sullivan Administration Building,sullivan,,157495,Mercury,,Claude estimate (Dec 8 sheet batch),sullivan-administration-building
+local-building-on-campus,Name a building on campus.,Montague Hall,montague,,138015,Mercury,,Claude estimate (Dec 8 sheet batch),montague-hall
+local-building-on-campus,Name a building on campus.,Kosasa Grades 2-5 Community,kosasa,,120945,Mercury,,Claude estimate (Dec 8 sheet batch),kosasa-grades-2-5-community
+local-building-on-campus,Name a building on campus.,Omidyar K-1 Neighborhood,omidyar,,105987,Mercury,,Claude estimate (Dec 8 sheet batch),omidyar-k-1-neighborhood
+local-building-on-campus,Name a building on campus.,Castle Art Center,art center,,92878,Venus,,Claude estimate (Dec 8 sheet batch),castle-art-center
+local-building-on-campus,Name a building on campus.,Cooke Hall,,,81391,Venus,,Claude estimate (Dec 8 sheet batch),cooke-hall
+local-building-on-campus,Name a building on campus.,Griffiths Hall,griffiths,,71324,Venus,,Claude estimate (Dec 8 sheet batch),griffiths-hall
+local-building-on-campus,Name a building on campus.,Wilcox Hall,wilcox,,62503,Venus,,Claude estimate (Dec 8 sheet batch),wilcox-hall
+local-building-on-campus,Name a building on campus.,Bingham Hall,bingham,,54772,Mars,,Claude estimate (Dec 8 sheet batch),bingham-hall
+local-building-on-campus,Name a building on campus.,Dole Hall,dole,,47998,Mars,,Claude estimate (Dec 8 sheet batch),dole-hall
+local-building-on-campus,Name a building on campus.,Alumni House,,,42061,Mars,,Claude estimate (Dec 8 sheet batch),alumni-house
+local-building-on-campus,Name a building on campus.,Weinberg Hall,weinberg,,36859,Mars,,Claude estimate (Dec 8 sheet batch),weinberg-hall
+local-building-on-campus,Name a building on campus.,Wodehouse Hall,wodehouse,,32300,Mars,,Claude estimate (Dec 8 sheet batch),wodehouse-hall
+local-building-on-campus,Name a building on campus.,Leong Hall,leong,,28305,Jupiter,,Claude estimate (Dec 8 sheet batch),leong-hall
+local-building-on-campus,Name a building on campus.,Forrest Hall,forrest,,24805,Jupiter,,Claude estimate (Dec 8 sheet batch),forrest-hall
+local-building-on-campus,Name a building on campus.,Higgins Hall,higgins,,21737,Jupiter,,Claude estimate (Dec 8 sheet batch),higgins-hall
+local-building-on-campus,Name a building on campus.,Thurston P.E. Center,"thurston pe center, pe pavilion, p.e. pavilion",,19048,Jupiter,,Claude estimate (Dec 8 sheet batch),thurston-p-e-center
+local-building-on-campus,Name a building on campus.,Gates Learning Center,gates,,16692,Saturn,,Claude estimate (Dec 8 sheet batch),gates-learning-center
+local-building-on-campus,Name a building on campus.,Kuaihelani Learning Center,kuaihelani,,14628,Saturn,,Claude estimate (Dec 8 sheet batch),kuaihelani-learning-center
+local-building-on-campus,Name a building on campus.,Miyawaki Family Hall,miyawaki,,12819,Saturn,,Claude estimate (Dec 8 sheet batch),miyawaki-family-hall
+local-building-on-campus,Name a building on campus.,Yamane Family Hall,yamane,,11233,Saturn,,Claude estimate (Dec 8 sheet batch),yamane-family-hall
+local-building-on-campus,Name a building on campus.,Twigg-Smith Pavilion,twigg smith,,9844,Saturn,,Claude estimate (Dec 8 sheet batch),twigg-smith-pavilion
+local-building-on-campus,Name a building on campus.,Mau Band Building,"mau band and junior school band, band building",,8626,Uranus,,Claude estimate (Dec 8 sheet batch),mau-band-building
+local-building-on-campus,Name a building on campus.,Chamberlain Field,chamberlain,,7559,Uranus,,Claude estimate (Dec 8 sheet batch),chamberlain-field
+local-building-on-campus,Name a building on campus.,Rice Field,,,6624,Uranus,,Claude estimate (Dec 8 sheet batch),rice-field
+local-building-on-campus,Name a building on campus.,Rocky Hill,"pu'u o manoa, puu o manoa",,5805,Uranus,,Claude estimate (Dec 8 sheet batch),rocky-hill
+local-building-on-campus,Name a building on campus.,Dillingham Tennis Complex,tennis complex,,5087,Neptune,,Claude estimate (Dec 8 sheet batch),dillingham-tennis-complex
+local-building-on-campus,Name a building on campus.,Wo Family Tennis Courts,wo tennis courts,,4458,Neptune,,Claude estimate (Dec 8 sheet batch),wo-family-tennis-courts
+local-building-on-campus,Name a building on campus.,President's Home,presidents home,,3907,Neptune,,Claude estimate (Dec 8 sheet batch),president-s-home
+local-building-on-campus,Name a building on campus.,Alexander Hall,,,3423,Neptune,,Claude estimate (Dec 8 sheet batch),alexander-hall
+local-building-on-campus,Name a building on campus.,Rocky Hill Apiary,apiary,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),rocky-hill-apiary
+local-building-on-campus,Name a building on campus.,Flanders Dance Pavilion,flanders,Pluto,500,Pluto,,"Claude estimate (Dec 8 sheet batch); Pluto is Claude pick, Kaiz to confirm",flanders-dance-pavilion
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,MrBeast,"mr beast, jimmy donaldson",,1000000,Moon,,Claude estimate (Dec 8 sheet batch),mrbeast
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Khaby Lame,khaby,,898008,Moon,,Claude estimate (Dec 8 sheet batch),khaby-lame
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Charli D'Amelio,"charli damelio, charli",,806418,Moon,,Claude estimate (Dec 8 sheet batch),charli-d-amelio
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Kai Cenat,,,724169,Moon,,Claude estimate (Dec 8 sheet batch),kai-cenat
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,IShowSpeed,"speed, ishowspeed",,650309,Moon,,Claude estimate (Dec 8 sheet batch),ishowspeed
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Addison Rae,,,583983,Moon,,Claude estimate (Dec 8 sheet batch),addison-rae
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Logan Paul,,,524421,Moon,,Claude estimate (Dec 8 sheet batch),logan-paul
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Jake Paul,,,470934,Moon,,Claude estimate (Dec 8 sheet batch),jake-paul
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,PewDiePie,"pewdiepie, felix kjellberg",,422902,Moon,,Claude estimate (Dec 8 sheet batch),pewdiepie
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Bella Poarch,,,379770,Moon,,Claude estimate (Dec 8 sheet batch),bella-poarch
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Zach King,,,341036,Moon,,Claude estimate (Dec 8 sheet batch),zach-king
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,KSI,,,306253,Moon,,Claude estimate (Dec 8 sheet batch),ksi
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Dude Perfect,,,275017,Moon,,Claude estimate (Dec 8 sheet batch),dude-perfect
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Dixie D'Amelio,dixie damelio,,246968,Moon,,Claude estimate (Dec 8 sheet batch),dixie-d-amelio
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Brent Rivera,,,221779,Moon,,Claude estimate (Dec 8 sheet batch),brent-rivera
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Markiplier,,,199159,Moon,,Claude estimate (Dec 8 sheet batch),markiplier
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Ninja,tyler blevins,,178846,Mercury,,Claude estimate (Dec 8 sheet batch),ninja
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Emma Chamberlain,,,160605,Mercury,,Claude estimate (Dec 8 sheet batch),emma-chamberlain
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,James Charles,,,144225,Mercury,,Claude estimate (Dec 8 sheet batch),james-charles
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,David Dobrik,,,129515,Mercury,,Claude estimate (Dec 8 sheet batch),david-dobrik
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Mark Rober,,,116306,Mercury,,Claude estimate (Dec 8 sheet batch),mark-rober
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Loren Gray,,,104443,Mercury,,Claude estimate (Dec 8 sheet batch),loren-gray
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Brooke Monk,,,93791,Venus,,Claude estimate (Dec 8 sheet batch),brooke-monk
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Alix Earle,,,84225,Venus,,Claude estimate (Dec 8 sheet batch),alix-earle
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Bretman Rock,,,75635,Venus,,Claude estimate (Dec 8 sheet batch),bretman-rock
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Pokimane,,,67920,Venus,,Claude estimate (Dec 8 sheet batch),pokimane
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Dream,,,60993,Venus,,Claude estimate (Dec 8 sheet batch),dream
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,SSSniperwolf,sniperwolf,,54772,Mars,,Claude estimate (Dec 8 sheet batch),sssniperwolf
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Jacksepticeye,jack septiceye,,49186,Mars,,Claude estimate (Dec 8 sheet batch),jacksepticeye
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Unspeakable,,,44169,Mars,,Claude estimate (Dec 8 sheet batch),unspeakable
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Preston,prestonplayz,,39664,Mars,,Claude estimate (Dec 8 sheet batch),preston
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Ryan's World,ryan kaji,,35619,Mars,,Claude estimate (Dec 8 sheet batch),ryan-s-world
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Like Nastya,nastya,,31986,Mars,,Claude estimate (Dec 8 sheet batch),like-nastya
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Vlad and Niki,,,28724,Jupiter,,Claude estimate (Dec 8 sheet batch),vlad-and-niki
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Smosh,,,25794,Jupiter,,Claude estimate (Dec 8 sheet batch),smosh
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Sidemen,,,23163,Jupiter,,Claude estimate (Dec 8 sheet batch),sidemen
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Airrack,,,20801,Jupiter,,Claude estimate (Dec 8 sheet batch),airrack
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Alan Chikin Chow,alan chow,,18679,Jupiter,,Claude estimate (Dec 8 sheet batch),alan-chikin-chow
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Lexi Rivera,,,16774,Saturn,,Claude estimate (Dec 8 sheet batch),lexi-rivera
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Ben Azelart,,,15063,Saturn,,Claude estimate (Dec 8 sheet batch),ben-azelart
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Stokes Twins,,,13527,Saturn,,Claude estimate (Dec 8 sheet batch),stokes-twins
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Spencer X,,,12147,Saturn,,Claude estimate (Dec 8 sheet batch),spencer-x
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Michael Le,just michael le,,10908,Saturn,,Claude estimate (Dec 8 sheet batch),michael-le
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Willie Salim,,,9796,Saturn,,Claude estimate (Dec 8 sheet batch),willie-salim
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Niana Guerrero,,,8797,Uranus,,Claude estimate (Dec 8 sheet batch),niana-guerrero
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Mikayla Nogueira,,,7900,Uranus,,Claude estimate (Dec 8 sheet batch),mikayla-nogueira
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Druski,,,7094,Uranus,,Claude estimate (Dec 8 sheet batch),druski
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,xQc,,,6370,Uranus,,Claude estimate (Dec 8 sheet batch),xqc
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Adin Ross,,,5721,Uranus,,Claude estimate (Dec 8 sheet batch),adin-ross
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Tfue,,,5137,Neptune,,Claude estimate (Dec 8 sheet batch),tfue
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Nelk Boys,nelk,,4613,Neptune,,Claude estimate (Dec 8 sheet batch),nelk-boys
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Dhar Mann,,,4143,Neptune,,Claude estimate (Dec 8 sheet batch),dhar-mann
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Liza Koshy,,,3720,Neptune,,Claude estimate (Dec 8 sheet batch),liza-koshy
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Lilly Singh,,,3341,Neptune,,Claude estimate (Dec 8 sheet batch),lilly-singh
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Casey Neistat,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),casey-neistat
+entertainment-creator-5mil-followers,Name a creator with more than 5 million followers on Social Media.,Joe Bartolozzi,,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),joe-bartolozzi
+nsfw-mind-altering-substance,Name a mind-altering substance.,Alcohol,"booze, liquor, beer",,1000000,Moon,,Claude estimate (Dec 8 sheet batch),alcohol
+nsfw-mind-altering-substance,Name a mind-altering substance.,Weed,"marijuana, cannabis, pot, THC",,861610,Moon,,Claude estimate (Dec 8 sheet batch),weed
+nsfw-mind-altering-substance,Name a mind-altering substance.,Caffeine,coffee,,742372,Moon,,Claude estimate (Dec 8 sheet batch),caffeine
+nsfw-mind-altering-substance,Name a mind-altering substance.,Nicotine,"tobacco, cigarettes",,639635,Moon,,Claude estimate (Dec 8 sheet batch),nicotine
+nsfw-mind-altering-substance,Name a mind-altering substance.,Cocaine,coke,,551116,Moon,,Claude estimate (Dec 8 sheet batch),cocaine
+nsfw-mind-altering-substance,Name a mind-altering substance.,Shrooms,"mushrooms, magic mushrooms, psilocybin",,474847,Moon,,Claude estimate (Dec 8 sheet batch),shrooms
+nsfw-mind-altering-substance,Name a mind-altering substance.,LSD,acid,,409133,Moon,,Claude estimate (Dec 8 sheet batch),lsd
+nsfw-mind-altering-substance,Name a mind-altering substance.,MDMA,"ecstasy, molly",,352513,Moon,,Claude estimate (Dec 8 sheet batch),mdma
+nsfw-mind-altering-substance,Name a mind-altering substance.,Ketamine,"special k, ket",,303729,Moon,,Claude estimate (Dec 8 sheet batch),ketamine
+nsfw-mind-altering-substance,Name a mind-altering substance.,Heroin,,,261696,Moon,,Claude estimate (Dec 8 sheet batch),heroin
+nsfw-mind-altering-substance,Name a mind-altering substance.,Meth,"methamphetamine, crystal meth",,225480,Moon,,Claude estimate (Dec 8 sheet batch),meth
+nsfw-mind-altering-substance,Name a mind-altering substance.,Adderall,,,194276,Moon,,Claude estimate (Dec 8 sheet batch),adderall
+nsfw-mind-altering-substance,Name a mind-altering substance.,Xanax,alprazolam,,167390,Mercury,,Claude estimate (Dec 8 sheet batch),xanax
+nsfw-mind-altering-substance,Name a mind-altering substance.,DMT,,,144225,Mercury,,Claude estimate (Dec 8 sheet batch),dmt
+nsfw-mind-altering-substance,Name a mind-altering substance.,Fentanyl,,,124266,Mercury,,Claude estimate (Dec 8 sheet batch),fentanyl
+nsfw-mind-altering-substance,Name a mind-altering substance.,Crack,crack cocaine,,107069,Mercury,,Claude estimate (Dec 8 sheet batch),crack
+nsfw-mind-altering-substance,Name a mind-altering substance.,Lean,"purple drank, sizzurp, codeine",,92251,Venus,,Claude estimate (Dec 8 sheet batch),lean
+nsfw-mind-altering-substance,Name a mind-altering substance.,Nitrous Oxide,"whippets, laughing gas, nos",,79485,Venus,,Claude estimate (Dec 8 sheet batch),nitrous-oxide
+nsfw-mind-altering-substance,Name a mind-altering substance.,Ayahuasca,,,68485,Venus,,Claude estimate (Dec 8 sheet batch),ayahuasca
+nsfw-mind-altering-substance,Name a mind-altering substance.,Opium,,,59007,Venus,,Claude estimate (Dec 8 sheet batch),opium
+nsfw-mind-altering-substance,Name a mind-altering substance.,Oxycodone,"oxy, oxycontin, percocet",,50841,Mars,,Claude estimate (Dec 8 sheet batch),oxycodone
+nsfw-mind-altering-substance,Name a mind-altering substance.,PCP,angel dust,,43805,Mars,,Claude estimate (Dec 8 sheet batch),pcp
+nsfw-mind-altering-substance,Name a mind-altering substance.,Peyote,mescaline,,37743,Mars,,Claude estimate (Dec 8 sheet batch),peyote
+nsfw-mind-altering-substance,Name a mind-altering substance.,Kratom,,,32520,Mars,,Claude estimate (Dec 8 sheet batch),kratom
+nsfw-mind-altering-substance,Name a mind-altering substance.,Benzos,"benzodiazepines, valium",,28019,Jupiter,,Claude estimate (Dec 8 sheet batch),benzos
+nsfw-mind-altering-substance,Name a mind-altering substance.,Morphine,,,24142,Jupiter,,Claude estimate (Dec 8 sheet batch),morphine
+nsfw-mind-altering-substance,Name a mind-altering substance.,GHB,,,20801,Jupiter,,Claude estimate (Dec 8 sheet batch),ghb
+nsfw-mind-altering-substance,Name a mind-altering substance.,Kava,,,17922,Jupiter,,Claude estimate (Dec 8 sheet batch),kava
+nsfw-mind-altering-substance,Name a mind-altering substance.,Ambien,,,15442,Saturn,,Claude estimate (Dec 8 sheet batch),ambien
+nsfw-mind-altering-substance,Name a mind-altering substance.,Poppers,,,13305,Saturn,,Claude estimate (Dec 8 sheet batch),poppers
+nsfw-mind-altering-substance,Name a mind-altering substance.,Hash,hashish,,11464,Saturn,,Claude estimate (Dec 8 sheet batch),hash
+nsfw-mind-altering-substance,Name a mind-altering substance.,Delta-8,delta 8,,9877,Saturn,,Claude estimate (Dec 8 sheet batch),delta-8
+nsfw-mind-altering-substance,Name a mind-altering substance.,Spice,"k2, synthetic marijuana",,8510,Uranus,,Claude estimate (Dec 8 sheet batch),spice
+nsfw-mind-altering-substance,Name a mind-altering substance.,Bath Salts,,,7333,Uranus,,Claude estimate (Dec 8 sheet batch),bath-salts
+nsfw-mind-altering-substance,Name a mind-altering substance.,Inhalants,"huffing, glue",,6318,Uranus,,Claude estimate (Dec 8 sheet batch),inhalants
+nsfw-mind-altering-substance,Name a mind-altering substance.,Ritalin,,,5443,Uranus,,Claude estimate (Dec 8 sheet batch),ritalin
+nsfw-mind-altering-substance,Name a mind-altering substance.,Tramadol,,,4690,Neptune,,Claude estimate (Dec 8 sheet batch),tramadol
+nsfw-mind-altering-substance,Name a mind-altering substance.,Betel Nut,betel,,4041,Neptune,,Claude estimate (Dec 8 sheet batch),betel-nut
+nsfw-mind-altering-substance,Name a mind-altering substance.,Datura,jimsonweed,,3482,Neptune,,Claude estimate (Dec 8 sheet batch),datura
+nsfw-mind-altering-substance,Name a mind-altering substance.,Ibogaine,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),ibogaine
+nsfw-mind-altering-substance,Name a mind-altering substance.,Salvia,salvia divinorum,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),salvia
+nsfw-top20-party-university,Name a top 20 party university.,University of Alabama,"alabama, bama",,1000000,Moon,,Claude estimate (Dec 8 sheet batch),university-of-alabama
+nsfw-top20-party-university,Name a top 20 party university.,University of Georgia,"UGA, georgia",,818473,Moon,,Claude estimate (Dec 8 sheet batch),university-of-georgia
+nsfw-top20-party-university,Name a top 20 party university.,Florida State University,"FSU, florida state",,669898,Moon,,Claude estimate (Dec 8 sheet batch),florida-state-university
+nsfw-top20-party-university,Name a top 20 party university.,University of Wisconsin,"wisconsin, uw madison, wisconsin-madison",,548293,Moon,,Claude estimate (Dec 8 sheet batch),university-of-wisconsin
+nsfw-top20-party-university,Name a top 20 party university.,UC Santa Barbara,"UCSB, santa barbara",,448763,Moon,,Claude estimate (Dec 8 sheet batch),uc-santa-barbara
+nsfw-top20-party-university,Name a top 20 party university.,Syracuse University,"syracuse, cuse",,367300,Moon,,Claude estimate (Dec 8 sheet batch),syracuse-university
+nsfw-top20-party-university,Name a top 20 party university.,University of Southern California,USC,,300625,Moon,,Claude estimate (Dec 8 sheet batch),university-of-southern-california
+nsfw-top20-party-university,Name a top 20 party university.,Tulane University,tulane,,246053,Moon,,Claude estimate (Dec 8 sheet batch),tulane-university
+nsfw-top20-party-university,Name a top 20 party university.,West Virginia University,"WVU, west virginia",,201388,Moon,,Claude estimate (Dec 8 sheet batch),west-virginia-university
+nsfw-top20-party-university,Name a top 20 party university.,Penn State,penn state university,,164831,Mercury,,Claude estimate (Dec 8 sheet batch),penn-state
+nsfw-top20-party-university,Name a top 20 party university.,University of Florida,"UF, florida",,134909,Mercury,,Claude estimate (Dec 8 sheet batch),university-of-florida
+nsfw-top20-party-university,Name a top 20 party university.,Ohio State University,"ohio state, OSU",,110420,Mercury,,Claude estimate (Dec 8 sheet batch),ohio-state-university
+nsfw-top20-party-university,Name a top 20 party university.,University of Mississippi,"ole miss, mississippi",,90375,Venus,,Claude estimate (Dec 8 sheet batch),university-of-mississippi
+nsfw-top20-party-university,Name a top 20 party university.,University of Illinois,"illinois, UIUC, illinois urbana-champaign",,73970,Venus,,Claude estimate (Dec 8 sheet batch),university-of-illinois
+nsfw-top20-party-university,Name a top 20 party university.,University of Iowa,iowa,,60542,Venus,,Claude estimate (Dec 8 sheet batch),university-of-iowa
+nsfw-top20-party-university,Name a top 20 party university.,University of Texas,"UT Austin, texas",,49552,Mars,,Claude estimate (Dec 8 sheet batch),university-of-texas
+nsfw-top20-party-university,Name a top 20 party university.,Indiana University,"IU, indiana",,40557,Mars,,Claude estimate (Dec 8 sheet batch),indiana-university
+nsfw-top20-party-university,Name a top 20 party university.,University of Miami,"miami, the U",,33195,Mars,,Claude estimate (Dec 8 sheet batch),university-of-miami
+nsfw-top20-party-university,Name a top 20 party university.,University of Colorado Boulder,"CU Boulder, colorado",,27169,Jupiter,,Claude estimate (Dec 8 sheet batch),university-of-colorado-boulder
+nsfw-top20-party-university,Name a top 20 party university.,University of Tennessee,"tennessee, UT knoxville",,22237,Jupiter,,Claude estimate (Dec 8 sheet batch),university-of-tennessee
+nsfw-top20-party-university,Name a top 20 party university.,University of South Carolina,south carolina,,18201,Jupiter,,Claude estimate (Dec 8 sheet batch),university-of-south-carolina
+nsfw-top20-party-university,Name a top 20 party university.,University of Maryland,"maryland, UMD",,14897,Saturn,,Claude estimate (Dec 8 sheet batch),university-of-maryland
+nsfw-top20-party-university,Name a top 20 party university.,Ohio University,OU athens,,12192,Saturn,,Claude estimate (Dec 8 sheet batch),ohio-university
+nsfw-top20-party-university,Name a top 20 party university.,Miami University,"miami of ohio, miami university of ohio",,9979,Saturn,,Claude estimate (Dec 8 sheet batch),miami-university
+nsfw-top20-party-university,Name a top 20 party university.,Howard University,howard,,8168,Uranus,,Claude estimate (Dec 8 sheet batch),howard-university
+nsfw-top20-party-university,Name a top 20 party university.,James Madison University,"JMU, james madison",,6685,Uranus,,Claude estimate (Dec 8 sheet batch),james-madison-university
+nsfw-top20-party-university,Name a top 20 party university.,DePauw University,depauw,,5472,Uranus,,Claude estimate (Dec 8 sheet batch),depauw-university
+nsfw-top20-party-university,Name a top 20 party university.,University of Dayton,dayton,,4478,Neptune,,Claude estimate (Dec 8 sheet batch),university-of-dayton
+nsfw-top20-party-university,Name a top 20 party university.,Clark Atlanta University,"clark atlanta, CAU",,3665,Neptune,,Claude estimate (Dec 8 sheet batch),clark-atlanta-university
+nsfw-top20-party-university,Name a top 20 party university.,University of Maine,maine,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),university-of-maine
+nsfw-top20-party-university,Name a top 20 party university.,Vanderbilt,"vanderbilt university, vandy",Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),vanderbilt
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kaneohe,,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),kaneohe
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Honolulu,,,914506,Moon,,Claude estimate (Dec 8 sheet batch),honolulu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waikiki,,,836321,Moon,,Claude estimate (Dec 8 sheet batch),waikiki
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kailua,,,764820,Moon,,Claude estimate (Dec 8 sheet batch),kailua
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Pearl City,,,699433,Moon,,Claude estimate (Dec 8 sheet batch),pearl-city
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kapolei,,,639635,Moon,,Claude estimate (Dec 8 sheet batch),kapolei
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Mililani,,,584950,Moon,,Claude estimate (Dec 8 sheet batch),mililani
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Ewa Beach,ewa,,534940,Moon,,Claude estimate (Dec 8 sheet batch),ewa-beach
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Aiea,,,489206,Moon,,Claude estimate (Dec 8 sheet batch),aiea
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Hawaii Kai,,,447382,Moon,,Claude estimate (Dec 8 sheet batch),hawaii-kai
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waipahu,,,409133,Moon,,Claude estimate (Dec 8 sheet batch),waipahu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Haleiwa,,,374155,Moon,,Claude estimate (Dec 8 sheet batch),haleiwa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),North Shore,,,342167,Moon,,Claude estimate (Dec 8 sheet batch),north-shore
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kahala,,,312913,Moon,,Claude estimate (Dec 8 sheet batch),kahala
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Manoa,,,286161,Moon,,Claude estimate (Dec 8 sheet batch),manoa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kaimuki,,,261696,Moon,,Claude estimate (Dec 8 sheet batch),kaimuki
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waianae,,,239323,Moon,,Claude estimate (Dec 8 sheet batch),waianae
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kalihi,,,218862,Moon,,Claude estimate (Dec 8 sheet batch),kalihi
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Makiki,,,200150,Moon,,Claude estimate (Dec 8 sheet batch),makiki
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waimanalo,,,183039,Moon,,Claude estimate (Dec 8 sheet batch),waimanalo
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kahuku,,,167390,Mercury,,Claude estimate (Dec 8 sheet batch),kahuku
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Laie,,,153079,Mercury,,Claude estimate (Dec 8 sheet batch),laie
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Wahiawa,,,139992,Mercury,,Claude estimate (Dec 8 sheet batch),wahiawa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Nanakuli,,,128023,Mercury,,Claude estimate (Dec 8 sheet batch),nanakuli
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Makaha,,,117078,Mercury,,Claude estimate (Dec 8 sheet batch),makaha
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kakaako,,,107069,Mercury,,Claude estimate (Dec 8 sheet batch),kakaako
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Salt Lake,,,97915,Venus,,Claude estimate (Dec 8 sheet batch),salt-lake
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Moanalua,,,89544,Venus,,Claude estimate (Dec 8 sheet batch),moanalua
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waialua,,,81888,Venus,,Claude estimate (Dec 8 sheet batch),waialua
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Ala Moana,,,74887,Venus,,Claude estimate (Dec 8 sheet batch),ala-moana
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Chinatown,,,68485,Venus,,Claude estimate (Dec 8 sheet batch),chinatown
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Downtown,,,62630,Venus,,Claude estimate (Dec 8 sheet batch),downtown
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Diamond Head,,,57275,Venus,,Claude estimate (Dec 8 sheet batch),diamond-head
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Hauula,,,52379,Mars,,Claude estimate (Dec 8 sheet batch),hauula
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kaaawa,,,47901,Mars,,Claude estimate (Dec 8 sheet batch),kaaawa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kahaluu,,,43805,Mars,,Claude estimate (Dec 8 sheet batch),kahaluu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Lanikai,,,40060,Mars,,Claude estimate (Dec 8 sheet batch),lanikai
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Makakilo,,,36635,Mars,,Claude estimate (Dec 8 sheet batch),makakilo
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Ko Olina,,,33503,Mars,,Claude estimate (Dec 8 sheet batch),ko-olina
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Palolo,,,30639,Mars,,Claude estimate (Dec 8 sheet batch),palolo
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Moiliili,,,28019,Jupiter,,Claude estimate (Dec 8 sheet batch),moiliili
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Nuuanu,,,25624,Jupiter,,Claude estimate (Dec 8 sheet batch),nuuanu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kapahulu,,,23433,Jupiter,,Claude estimate (Dec 8 sheet batch),kapahulu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Aina Haina,,,21430,Jupiter,,Claude estimate (Dec 8 sheet batch),aina-haina
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waikele,,,19598,Jupiter,,Claude estimate (Dec 8 sheet batch),waikele
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kunia,royal kunia,,17922,Jupiter,,Claude estimate (Dec 8 sheet batch),kunia
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Mokuleia,,,16390,Saturn,,Claude estimate (Dec 8 sheet batch),mokuleia
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Pupukea,,,14989,Saturn,,Claude estimate (Dec 8 sheet batch),pupukea
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Sunset Beach,,,13707,Saturn,,Claude estimate (Dec 8 sheet batch),sunset-beach
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Punaluu,,,12535,Saturn,,Claude estimate (Dec 8 sheet batch),punaluu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Liliha,,,11464,Saturn,,Claude estimate (Dec 8 sheet batch),liliha
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Pauoa,,,10484,Saturn,,Claude estimate (Dec 8 sheet batch),pauoa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Papakolea,,,9587,Saturn,,Claude estimate (Dec 8 sheet batch),papakolea
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Niu Valley,niu,,8768,Uranus,,Claude estimate (Dec 8 sheet batch),niu-valley
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kuliouou,,,8018,Uranus,,Claude estimate (Dec 8 sheet batch),kuliouou
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kalama Valley,,,7333,Uranus,,Claude estimate (Dec 8 sheet batch),kalama-valley
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Heeia,,,6706,Uranus,,Claude estimate (Dec 8 sheet batch),heeia
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Ahuimanu,,,6132,Uranus,,Claude estimate (Dec 8 sheet batch),ahuimanu
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Maunawili,,,5608,Uranus,,Claude estimate (Dec 8 sheet batch),maunawili
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Enchanted Lake,,,5129,Neptune,,Claude estimate (Dec 8 sheet batch),enchanted-lake
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Halawa,,,4690,Neptune,,Claude estimate (Dec 8 sheet batch),halawa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Iwilei,,,4289,Neptune,,Claude estimate (Dec 8 sheet batch),iwilei
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Kalaeloa,,,3922,Neptune,,Claude estimate (Dec 8 sheet batch),kalaeloa
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Schofield Barracks,schofield,,3587,Neptune,,Claude estimate (Dec 8 sheet batch),schofield-barracks
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waipio,,,3280,Neptune,,Claude estimate (Dec 8 sheet batch),waipio
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Village Park,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),village-park
+local-name-area-oahu,Name an area on Oahu (ex. Kaneohe),Waikane,,Pluto,500,Pluto,,Claude estimate (Dec 8 sheet batch),waikane
+entertainment-name-designer-brand,Name a designer brand,Gucci,,,1000000,Moon,,Claude estimate (Dec 8 sheet batch),gucci
+entertainment-name-designer-brand,Name a designer brand,Louis Vuitton,LV,,898008,Moon,,Claude estimate (Dec 8 sheet batch),louis-vuitton
+entertainment-name-designer-brand,Name a designer brand,Prada,,,806418,Moon,,Claude estimate (Dec 8 sheet batch),prada
+entertainment-name-designer-brand,Name a designer brand,Chanel,,,724169,Moon,,Claude estimate (Dec 8 sheet batch),chanel
+entertainment-name-designer-brand,Name a designer brand,Versace,,,650309,Moon,,Claude estimate (Dec 8 sheet batch),versace
+entertainment-name-designer-brand,Name a designer brand,Dior,christian dior,,583983,Moon,,Claude estimate (Dec 8 sheet batch),dior
+entertainment-name-designer-brand,Name a designer brand,Balenciaga,,,524421,Moon,,Claude estimate (Dec 8 sheet batch),balenciaga
+entertainment-name-designer-brand,Name a designer brand,Hermes,hermès,,470934,Moon,,Claude estimate (Dec 8 sheet batch),hermes
+entertainment-name-designer-brand,Name a designer brand,Fendi,,,422902,Moon,,Claude estimate (Dec 8 sheet batch),fendi
+entertainment-name-designer-brand,Name a designer brand,Burberry,,,379770,Moon,,Claude estimate (Dec 8 sheet batch),burberry
+entertainment-name-designer-brand,Name a designer brand,Givenchy,,,341036,Moon,,Claude estimate (Dec 8 sheet batch),givenchy
+entertainment-name-designer-brand,Name a designer brand,Saint Laurent,"YSL, yves saint laurent",,306253,Moon,,Claude estimate (Dec 8 sheet batch),saint-laurent
+entertainment-name-designer-brand,Name a designer brand,Armani,"giorgio armani, emporio armani",,275017,Moon,,Claude estimate (Dec 8 sheet batch),armani
+entertainment-name-designer-brand,Name a designer brand,Valentino,,,246968,Moon,,Claude estimate (Dec 8 sheet batch),valentino
+entertainment-name-designer-brand,Name a designer brand,Dolce & Gabbana,"dolce and gabbana, D&G",,221779,Moon,,Claude estimate (Dec 8 sheet batch),dolce-and-gabbana
+entertainment-name-designer-brand,Name a designer brand,Off-White,off white,,199159,Moon,,Claude estimate (Dec 8 sheet batch),off-white
+entertainment-name-designer-brand,Name a designer brand,Ralph Lauren,"polo ralph lauren, polo",,178846,Mercury,,Claude estimate (Dec 8 sheet batch),ralph-lauren
+entertainment-name-designer-brand,Name a designer brand,Michael Kors,,,160605,Mercury,,Claude estimate (Dec 8 sheet batch),michael-kors
+entertainment-name-designer-brand,Name a designer brand,Coach,,,144225,Mercury,,Claude estimate (Dec 8 sheet batch),coach
+entertainment-name-designer-brand,Name a designer brand,Calvin Klein,,,129515,Mercury,,Claude estimate (Dec 8 sheet batch),calvin-klein
+entertainment-name-designer-brand,Name a designer brand,Tommy Hilfiger,,,116306,Mercury,,Claude estimate (Dec 8 sheet batch),tommy-hilfiger
+entertainment-name-designer-brand,Name a designer brand,Kate Spade,,,104443,Mercury,,Claude estimate (Dec 8 sheet batch),kate-spade
+entertainment-name-designer-brand,Name a designer brand,Marc Jacobs,,,93791,Venus,,Claude estimate (Dec 8 sheet batch),marc-jacobs
+entertainment-name-designer-brand,Name a designer brand,Tom Ford,,,84225,Venus,,Claude estimate (Dec 8 sheet batch),tom-ford
+entertainment-name-designer-brand,Name a designer brand,Moncler,,,75635,Venus,,Claude estimate (Dec 8 sheet batch),moncler
+entertainment-name-designer-brand,Name a designer brand,Bottega Veneta,bottega,,67920,Venus,,Claude estimate (Dec 8 sheet batch),bottega-veneta
+entertainment-name-designer-brand,Name a designer brand,Celine,céline,,60993,Venus,,Claude estimate (Dec 8 sheet batch),celine
+entertainment-name-designer-brand,Name a designer brand,Christian Louboutin,louboutin,,54772,Mars,,Claude estimate (Dec 8 sheet batch),christian-louboutin
+entertainment-name-designer-brand,Name a designer brand,Miu Miu,,,49186,Mars,,Claude estimate (Dec 8 sheet batch),miu-miu
+entertainment-name-designer-brand,Name a designer brand,Alexander McQueen,mcqueen,,44169,Mars,,Claude estimate (Dec 8 sheet batch),alexander-mcqueen
+entertainment-name-designer-brand,Name a designer brand,Balmain,,,39664,Mars,,Claude estimate (Dec 8 sheet batch),balmain
+entertainment-name-designer-brand,Name a designer brand,Loewe,,,35619,Mars,,Claude estimate (Dec 8 sheet batch),loewe
+entertainment-name-designer-brand,Name a designer brand,Jimmy Choo,,,31986,Mars,,Claude estimate (Dec 8 sheet batch),jimmy-choo
+entertainment-name-designer-brand,Name a designer brand,Moschino,,,28724,Jupiter,,Claude estimate (Dec 8 sheet batch),moschino
+entertainment-name-designer-brand,Name a designer brand,Kenzo,,,25794,Jupiter,,Claude estimate (Dec 8 sheet batch),kenzo
+entertainment-name-designer-brand,Name a designer brand,Chloe,chloé,,23163,Jupiter,,Claude estimate (Dec 8 sheet batch),chloe
+entertainment-name-designer-brand,Name a designer brand,Ferragamo,salvatore ferragamo,,20801,Jupiter,,Claude estimate (Dec 8 sheet batch),ferragamo
+entertainment-name-designer-brand,Name a designer brand,Stella McCartney,,,18679,Jupiter,,Claude estimate (Dec 8 sheet batch),stella-mccartney
+entertainment-name-designer-brand,Name a designer brand,Vivienne Westwood,,,16774,Saturn,,Claude estimate (Dec 8 sheet batch),vivienne-westwood
+entertainment-name-designer-brand,Name a designer brand,Rick Owens,,,15063,Saturn,,Claude estimate (Dec 8 sheet batch),rick-owens
+entertainment-name-designer-brand,Name a designer brand,Maison Margiela,margiela,,13527,Saturn,,Claude estimate (Dec 8 sheet batch),maison-margiela
+entertainment-name-designer-brand,Name a designer brand,Amiri,,,12147,Saturn,,Claude estimate (Dec 8 sheet batch),amiri
+entertainment-name-designer-brand,Name a designer brand,Palm Angels,,,10908,Saturn,,Claude estimate (Dec 8 sheet batch),palm-angels
+entertainment-name-designer-brand,Name a designer brand,Fear of God,,,9796,Saturn,,Claude estimate (Dec 8 sheet batch),fear-of-god
+entertainment-name-designer-brand,Name a designer brand,Chrome Hearts,,,8797,Uranus,,Claude estimate (Dec 8 sheet batch),chrome-hearts
+entertainment-name-designer-brand,Name a designer brand,Goyard,,,7900,Uranus,,Claude estimate (Dec 8 sheet batch),goyard
+entertainment-name-designer-brand,Name a designer brand,Jacquemus,,,7094,Uranus,,Claude estimate (Dec 8 sheet batch),jacquemus
+entertainment-name-designer-brand,Name a designer brand,Comme des Garcons,"cdg, comme des garçons",,6370,Uranus,,Claude estimate (Dec 8 sheet batch),comme-des-garcons
+entertainment-name-designer-brand,Name a designer brand,Thom Browne,,,5721,Uranus,,Claude estimate (Dec 8 sheet batch),thom-browne
+entertainment-name-designer-brand,Name a designer brand,Acne Studios,,,5137,Neptune,,Claude estimate (Dec 8 sheet batch),acne-studios
+entertainment-name-designer-brand,Name a designer brand,Lanvin,,,4613,Neptune,,Claude estimate (Dec 8 sheet batch),lanvin
+entertainment-name-designer-brand,Name a designer brand,Issey Miyake,,,4143,Neptune,,Claude estimate (Dec 8 sheet batch),issey-miyake
+entertainment-name-designer-brand,Name a designer brand,Manolo Blahnik,,,3720,Neptune,,Claude estimate (Dec 8 sheet batch),manolo-blahnik
+entertainment-name-designer-brand,Name a designer brand,Yohji Yamamoto,,,3341,Neptune,,Claude estimate (Dec 8 sheet batch),yohji-yamamoto
+entertainment-name-designer-brand,Name a designer brand,The Row,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),the-row
+entertainment-name-designer-brand,Name a designer brand,Ann Demeulemeester,,Pluto,500,Pluto,,"Claude estimate (Dec 8 sheet batch); Pluto is Claude pick, Kaiz to confirm",ann-demeulemeester

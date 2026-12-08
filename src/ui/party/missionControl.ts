@@ -3,6 +3,7 @@
 // the room state on every change, so it holds no state of its own beyond the
 // open tab, which the caller keeps.
 
+import { checkAdultCode } from '../../core/adultCode';
 import { GENRES, type GenreId } from '../../core/genre';
 import { HEARTS_PROMPT_ROUNDS, SETTING_LIMITS, type NumericSetting, type PartyMode, type PartySettings } from '../../core/party';
 import { h } from '../dom';
@@ -68,8 +69,11 @@ export function genreSummary(s: PartySettings): string {
   return names.length <= 2 ? names.join(' + ') : `${names.length} genres`;
 }
 
-/** First tap on "Unlock 18+" arms this; a second tap within a few seconds unlocks. */
-let adultConfirm = false;
+/**
+ * The 18+ code entry. Kept outside the panel because Mission Control is
+ * rebuilt on every room change, which would otherwise wipe what's typed.
+ */
+const adultEntry = { open: false, typed: '', wrong: false, checking: false };
 
 export function missionControl(d: MissionDeps): HTMLElement {
   const s = d.settings;
@@ -153,8 +157,69 @@ export function missionControl(d: MissionDeps): HTMLElement {
       h('span', { class: 'mc-genre-count' }, count === 0 ? 'soon' : `${count}`),
     );
   };
-  // 18+ slot: off by default, the host unlocks it with a two-tap confirm.
   const adultGenres = GENRES.filter((g) => 'adult' in g && g.adult);
+  // 18+ slot: off by default, the host unlocks it with a code.
+  const unlockAdult = () => {
+    Object.assign(adultEntry, { open: false, typed: '', wrong: false, checking: false });
+    d.set({ adult: true, genres: [...s.genres, ...adultGenres.map((g) => g.id)] });
+  };
+  const unlockButton = () =>
+    h(
+      'button',
+      {
+        type: 'button',
+        class: 'mc-unlock',
+        onclick: () => {
+          adultEntry.open = true;
+          d.onTab(d.tab); // redraw with the code form
+        },
+      },
+      h('img', { class: 'mc-genre-icon', src: genreIconUrl('nsfw'), alt: '' }),
+      h('span', {}, 'Unlock 18+ prompts (needs a code)'),
+    );
+  const codeForm = () => {
+    const input = h('input', {
+      class: 'mc-code-input',
+      type: 'password',
+      autocomplete: 'off',
+      autocapitalize: 'off',
+      spellcheck: 'false',
+      placeholder: '18+ code',
+      'aria-label': '18+ code',
+      oninput: (e: Event) => {
+        adultEntry.typed = (e.target as HTMLInputElement).value;
+        adultEntry.wrong = false;
+      },
+    }) as HTMLInputElement;
+    input.value = adultEntry.typed;
+    const submit = async (e: Event) => {
+      e.preventDefault();
+      if (adultEntry.checking) return;
+      adultEntry.checking = true;
+      const ok = await checkAdultCode(adultEntry.typed);
+      adultEntry.checking = false;
+      if (ok) unlockAdult();
+      else {
+        adultEntry.wrong = true;
+        adultEntry.typed = '';
+        d.onTab(d.tab);
+      }
+    };
+    const form = h(
+      'form',
+      { class: `mc-unlock mc-code${adultEntry.wrong ? ' wrong' : ''}`, onsubmit: submit },
+      h('img', { class: 'mc-genre-icon', src: genreIconUrl('nsfw'), alt: '' }),
+      input,
+      h('button', { type: 'submit', class: 'mc-chip' }, 'Unlock'),
+    );
+    window.setTimeout(() => input.focus(), 0);
+    return h(
+      'div',
+      { class: 'mc-code-wrap' },
+      form,
+      h('p', { class: 'mc-code-note' }, adultEntry.wrong ? 'Wrong code. Ask whoever runs the game.' : 'Everyone playing should be 18+ and OK with it.'),
+    );
+  };
   const adultBlock = !adultGenres.length
     ? null
     : s.adult
@@ -166,33 +231,7 @@ export function missionControl(d: MissionDeps): HTMLElement {
         )
       : ro
         ? null
-        : h(
-            'div',
-            { class: 'mc-adult' },
-            h(
-              'button',
-              {
-                type: 'button',
-                class: `mc-unlock${adultConfirm ? ' confirm' : ''}`,
-                onclick: () => {
-                  if (!adultConfirm) {
-                    adultConfirm = true;
-                    window.setTimeout(() => (adultConfirm = false), 6000);
-                    d.onTab(d.tab); // redraw with the confirm prompt
-                    return;
-                  }
-                  adultConfirm = false;
-                  d.set({ adult: true, genres: [...s.genres, ...adultGenres.map((g) => g.id)] });
-                },
-              },
-              h('img', { class: 'mc-genre-icon', src: genreIconUrl('nsfw'), alt: '' }),
-              h(
-                'span',
-                {},
-                adultConfirm ? 'Everyone here is 18+ and OK with it? Tap again to unlock.' : 'Unlock 18+ prompts (friends only)',
-              ),
-            ),
-          );
+        : h('div', { class: 'mc-adult' }, adultEntry.open ? codeForm() : unlockButton());
 
   const genres = section(
     'genres',

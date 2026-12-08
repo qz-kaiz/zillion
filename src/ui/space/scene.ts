@@ -28,6 +28,7 @@ import {
 import { BODY_COLOR, rocketSprite, type BodyId } from './pixels';
 import { drawEarth, prepareEarth } from './earth';
 import { drawPlanet } from './planets';
+import { TowBox } from './towBox';
 
 type Mode = 'drift' | 'pad' | 'launch' | 'orbit' | 'abort' | 'return';
 
@@ -36,6 +37,8 @@ export interface LaunchOptions {
   destination: number;
   /** Called as the rocket passes each body, with its id. */
   onPass?: (id: DestinationId) => void;
+  /** The answer to tow on a string behind the rocket (valid answers only). */
+  cargo?: string;
 }
 
 const BODY_SCALE: Record<BodyId, number> = {
@@ -105,6 +108,7 @@ export class SpaceScene {
   private ghostAt = 0;
   private landedAt = -1e9;
   private lastNozzle: { x: number; y: number } | null = null;
+  private tow: TowBox | null = null;
 
   constructor(private canvas: HTMLCanvasElement) {
     this.ctx = canvas.getContext('2d')!;
@@ -126,7 +130,7 @@ export class SpaceScene {
     if (this.mode !== 'drift') {
       this.ghost = this.mode;
       this.ghostAt = this.t;
-    }
+    } else this.tow = null;
     this.finishLaunch();
     this.mode = 'drift';
   }
@@ -146,8 +150,10 @@ export class SpaceScene {
       this.insertFrom = { x: this.rx, y: this.ry };
       this.returnAngle = this.angle;
       this.returnSize = this.size;
+      this.tow?.release(this.t);
       return;
     }
+    this.tow = null;
     this.mode = 'pad';
     this.modeStart = this.t;
     // Coming from deep space, Earth rises into view from below.
@@ -170,6 +176,16 @@ export class SpaceScene {
     this.camFrom = 0;
     this.camY = 0;
     this.placeOnPad();
+    this.tow = null;
+    if (opts.destination >= 0 && opts.cargo?.trim()) {
+      const a = this.towAnchor();
+      this.tow = new TowBox(opts.cargo, this.scale, {
+        floor: (x) => this.groundAt(x),
+        anchor: { x: a.x, y: a.y - this.camY },
+        padHalf: 10,
+        minX: 3,
+      });
+    }
     if (opts.destination < 0) {
       this.mode = 'abort';
       this.launchDur = ABORT_MS;
@@ -202,6 +218,7 @@ export class SpaceScene {
     this.cosmos.resize(fit.cssW, fit.cssH, fit.dpr);
     prepareEarth(this.earthR());
     if (this.mode === 'pad') this.placeOnPad();
+    this.tow?.rescale(this.scale);
   }
 
   private earthR() {
@@ -223,6 +240,14 @@ export class SpaceScene {
   private bodyR(id: BodyId, isDest: boolean) {
     const base = isDest ? Math.min(this.W * 0.2, 30) : Math.min(this.W * 0.1, 14);
     return Math.max(4, base * BODY_SCALE[id]);
+  }
+  /** World y of the ground (Earth's curved surface, or the pad) at x. */
+  private groundAt(x: number) {
+    const top = this.groundOffset();
+    const dx = x - this.W / 2;
+    if (Math.abs(dx) <= 10) return top - 1.5;
+    const R = this.earthR();
+    return top + R - Math.sqrt(Math.max(0, R * R - dx * dx));
   }
   private rocketH() {
     return rocketSprite().height;
@@ -260,6 +285,7 @@ export class SpaceScene {
     this.t += dt;
     const prevCam = this.camY;
     this.update(dt);
+    this.stepTow(dt);
     this.idle += dt * 0.012;
     this.speed = ((this.camY - prevCam) * this.scale) / dt;
     const view = { travel: this.camY * this.scale + this.idle, speed: this.speed };
@@ -358,6 +384,7 @@ export class SpaceScene {
 
     if (e >= T) {
       this.mode = 'orbit';
+      this.tow?.land(DESTINATIONS[this.dest]!.id, this.t);
       this.theta = Math.PI;
       this.modeStart = this.t;
       this.updateOrbit(0);
@@ -454,6 +481,31 @@ export class SpaceScene {
       this.camY = 0;
       this.placeOnPad();
     }
+  }
+
+  /** Swing the towed answer box along behind the rocket. */
+  private stepTow(dt: number) {
+    const tow = this.tow;
+    if (!tow) return;
+    if (tow.gone(this.t) || (this.mode === 'drift' && !this.ghost)) {
+      this.tow = null;
+      return;
+    }
+    const n = this.towAnchor();
+    // Buffeting grows with speed through space (css px per ms).
+    const turbulence = clamp01(Math.abs(this.speed) / 2.5);
+    tow.step({ x: n.x, y: n.y - this.camY }, dt, turbulence);
+  }
+
+  /** Where the string ties on: just under the nozzle, in screen art px. */
+  private towAnchor() {
+    const n = this.nozzle();
+    return { x: n.x, y: n.y - 0.5 * this.size };
+  }
+
+  private drawTow() {
+    if (!this.tow) return;
+    this.tow.draw(this.ctx, this.towAnchor(), this.t, this.scale * this.dpr);
   }
 
   private finishLaunch() {
@@ -623,7 +675,10 @@ export class SpaceScene {
           const pulse = 0.5 + 0.5 * Math.sin(this.t * 0.003);
           glow(ctx, x, sy, r * (2.1 + pulse * 0.3), BODY_COLOR[id], 0.12 + 0.22 * arrive * alpha);
           if (inOrbit) this.drawOrbitPath(false, arrive * alpha);
-          if (inOrbit && this.behind) this.drawRocket();
+          if (inOrbit && this.behind) {
+            this.drawTow();
+            this.drawRocket();
+          }
           drawPlanet(ctx, id, x, sy, r, pxPerUnit);
           if (inOrbit) this.drawOrbitPath(true, arrive * alpha);
         } else {
@@ -643,6 +698,7 @@ export class SpaceScene {
     for (const p of this.particles) if (p.kind === 'smoke') this.drawWorldParticle(p, alpha);
     if (!(inOrbit && this.behind)) this.drawRocket();
     for (const p of this.particles) if (p.kind !== 'smoke') this.drawWorldParticle(p, alpha);
+    if (showPlanets && !(inOrbit && this.behind)) this.drawTow();
   }
 
   private drawWorldParticle(p: Particle, alpha: number) {

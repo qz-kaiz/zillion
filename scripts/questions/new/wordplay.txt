@@ -1,0 +1,1901 @@
+#! Wordplay: 35 new prompts (Dec 8 overnight batch). Three template families: prefixes (8), rhymes (5), compounds (4).
+#! Word games also lose rank per letter past five (src/core/bands.ts), so short everyday words land on the Moon.
+
+## Name a word that starts with "poly".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Polygon
+=5
+Polyester
+Polynomial
+Polygraph
+Polynesia | Polynesian
+=4
+Polymer
+Polygamy
+Polyhedron
+Polytheism
+Polyp
+Polyglot
+Polystyrene
+=3
+Polymath
+Polyphonic
+Polyurethane
+Polygonal
+Polyamory | Polyamorous
+Polycarbonate
+Polyethylene
+Polypropylene
+Polytechnic
+=2
+Polysyllabic
+Polychrome
+Polymorph
+Polyunsaturated
+Polyphony
+Polypeptide
+Polysaccharide
+Polyvinyl
+Polyandry
+Polygyny
+Polyclinic
+=1
+Polyptych
+Polyhedral
+!Polydactyly
+
+## Name a word that starts with "micro".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Microwave
+Microphone
+=5
+Microscope
+Microsoft
+Microchip
+=4
+Microbe
+Micromanage
+Microscopic
+Microorganism
+Microbiology
+Micron
+Microplastic | Microplastics
+Microfiber
+=3
+Microbrew | Microbrewery
+Microcosm
+Microclimate
+Microeconomics
+Microsecond
+Microgram
+Microfilm
+Microbus
+Microprocessor
+Micronesia
+=2
+Microbiome
+Microburst
+Microcontroller
+Microfiche
+Microgravity
+Micrometer
+Microwatt
+Microdot
+Microloan
+Microsurgery
+Microtransaction
+=1
+Microcephaly
+Microlith
+Microbat
+!Microtome
+
+## Name a word that starts with "tele".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Telephone
+Television
+=5
+Telescope
+Teleport
+Telegram
+=4
+Telepathy | Telepathic
+Telegraph
+Telecom
+Telehealth
+Teleprompter
+Telethon
+Telemarketer | Telemarketing
+Telework
+Telenovela
+Teletubbies
+=3
+Telecommute
+Telekinesis
+Telemetry
+Telephoto
+Telecast
+Teleconference
+Telephonic
+Telegenic
+Teleportation
+=2
+Telemedicine
+Teletype
+Telecommunication
+Telesales
+Teleology
+Telepresence
+Teleconverter
+=1
+Telescopic
+Teleost
+!Telephotography
+
+## Name a word that starts with "auto".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Automatic
+Autograph
+=5
+Automobile
+Autopilot
+Autocorrect
+=4
+Autobiography
+Automation
+Autonomous
+Autopsy
+Autoimmune
+Autofill
+Autoplay
+Automaton
+=3
+Autocracy
+Autocrat
+Autonomy
+Autoclave
+Autofocus
+Autosave
+Autobot | Autobots
+Autonomic
+Autodidact
+Autoresponder
+=2
+Autograft
+Autogenous
+Autogiro
+Autonym
+Autotroph
+Autosome
+Autorickshaw
+=1
+Autochthonous
+Autarky
+!Autoschediasm
+
+## Name a word that starts with "photo".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Photo
+Photograph
+=5
+Photosynthesis
+Photographer
+Photoshop
+Photocopy
+=4
+Photogenic
+Photobomb
+Photography
+Photon
+Photo booth | Photobooth
+Photocopier
+Photojournalism
+Photoshoot
+=3
+Photosensitive
+Photovoltaic
+Photophobia
+Photoelectric
+Photosphere
+Photocell
+Photogrammetry
+Photorealistic
+=2
+Photoperiod
+Photolysis
+Photoreceptor
+Photocatalyst
+Photostat
+Photochemical
+Photoluminescence
+Photofinish | Photo finish
+=1
+Photophore
+Phototropism
+!Photomicrograph
+
+## Name a word that starts with "bio".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Biology
+Bio
+=5
+Biography
+Biodegradable
+Biohazard
+=4
+Biologist
+Biochemistry
+Biodiversity
+Bionic
+Biopsy
+Biofuel
+Biomass
+Biotech | Biotechnology
+Biosphere
+Bioluminescent | Bioluminescence
+=3
+Biographer
+Biological
+Biomedical
+Bioengineering
+Bioethics
+Biome
+Biomechanics
+Biometric
+Biopic
+Bioplastic
+Biorhythm
+=2
+Biofilm
+Biomarker
+Biomimicry
+Bioinformatics
+Biophysics
+Bioterrorism
+Biogas
+Biodome
+Biofeedback
+=1
+Biota
+Biocide
+!Biogeography
+
+## Name a word that starts with "hydro".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Hydrogen
+=5
+Hydroelectric
+Hydroplane
+=4
+Hydrophobic
+Hydroponic | Hydroponics
+Hydrofoil
+Hydrocarbon
+Hydrogen peroxide
+Hydrotherapy
+Hydroflask | Hydro Flask
+=3
+Hydrology
+Hydrosphere
+Hydrophilic
+Hydrocortisone
+Hydrochloric
+Hydrolysis
+Hydropower
+Hydrogel
+Hydrodynamic
+Hydrometer
+=2
+Hydrocephalus
+Hydrofluoric
+Hydrogenation
+Hydrography
+Hydrozoan
+Hydrothermal
+Hydroxide
+Hydroquinone
+=1
+Hydrophone
+Hydromancy
+!Hydrolase
+
+## Name a word that starts with "geo".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Geography
+Geometry
+=5
+Geology
+Geode
+Geocaching
+=4
+Geothermal
+Geologist
+Geographic
+Geometric
+Geopolitics
+Geoffrey
+Geolocation
+Geodesic
+=3
+Geomagnetic
+Geoscience
+Geocentric
+Geotag
+Geofence
+Geospatial
+Geophysics
+Geostationary
+Georgia
+Geoduck
+=2
+Geochemistry
+Geoengineering
+Geomancy
+Geodesy
+Geoglyph
+Geomorphology
+Geoid
+Geotropism
+=1
+Geophagy
+Geoponics
+!Geognosy
+
+## Name a word that rhymes with "cat".
+source: rhyming dictionary (perfect rhymes), Claude-rated frequency
+family: Wordplay rhyme
+=6
+Hat
+Bat
+=5
+Mat
+Rat
+Sat
+Fat
+That
+Flat
+=4
+Chat
+Pat
+Splat
+Brat
+Gnat
+Vat
+Spat
+Slat
+Scat
+=3
+Acrobat
+Combat
+Format
+Habitat
+Diplomat
+Doormat
+Thermostat
+Aristocrat
+Democrat
+Wombat
+Copycat
+Bureaucrat
+Laundromat
+=2
+Caveat
+Cravat
+Ziggurat
+Tit for tat
+Nat
+Matt
+Pratt
+Begat
+Dingbat
+Fruit bat
+=1
+Plutocrat
+Muskrat
+!Concordat
+
+## Name a word that rhymes with "blue".
+source: rhyming dictionary (perfect rhymes), Claude-rated frequency
+family: Wordplay rhyme
+=6
+True
+Shoe
+=5
+You
+Two
+Glue
+New
+Zoo
+Flew
+Do
+=4
+Blew
+Clue
+Crew
+Few
+Grew
+Knew
+Through
+Who
+Chew
+Drew
+Due
+Stew
+Moo
+Boo
+Goo
+=3
+Canoe
+Kangaroo
+Shampoo
+Tattoo
+Igloo
+Bamboo
+Cuckoo
+Taboo
+Review
+Avenue
+Barbecue
+Interview
+Rescue
+Statue
+Value
+Tissue
+Honolulu
+Peru
+=2
+Askew
+Construe
+Imbue
+Ensue
+Pursue
+Subdue
+Debut
+Rendezvous
+Corkscrew
+Caribou
+Fondue
+Kazoo
+Voodoo
+Haiku
+=1
+Ingenue
+Curlicue
+Gnu
+!Hullabaloo
+
+## Name a word that rhymes with "ring".
+source: rhyming dictionary (perfect rhymes), Claude-rated frequency
+family: Wordplay rhyme
+=6
+King
+Sing
+=5
+Thing
+Wing
+Spring
+Bring
+Swing
+=4
+Sting
+String
+Ding
+Fling
+Cling
+Sling
+Zing
+Bling
+Ping
+Wring
+=3
+Something
+Everything
+Anything
+Nothing
+Offspring
+Plaything
+Earring
+Bedspring
+Hamstring
+Shoestring
+Mainspring
+=2
+Wellspring
+Upswing
+Ming
+Ying
+Beijing
+=1
+Ching
+!Mudslinging
+
+## Name a word that rhymes with "snow".
+source: rhyming dictionary (perfect rhymes), Claude-rated frequency
+family: Wordplay rhyme
+=6
+Go
+No
+Slow
+=5
+Low
+Grow
+Show
+Flow
+Know
+Throw
+Toe
+Bow
+=4
+Glow
+Row
+Blow
+Crow
+Mow
+Doe
+Foe
+Joe
+Oh
+Owe
+Sew
+So
+Though
+Pro
+=3
+Below
+Ago
+Hello
+Tomato
+Potato
+Volcano
+Piano
+Radio
+Rainbow
+Shadow
+Window
+Elbow
+Pillow
+Yellow
+Tornado
+Burrito
+Plateau
+Bungalow
+=2
+Bestow
+Overflow
+Undertow
+Domino
+Buffalo
+Mistletoe
+Portfolio
+Tableau
+Status quo
+Escrow
+Portico
+=1
+Gigolo
+Furbelow
+!Imbroglio
+
+## Name a word that rhymes with "fun".
+source: rhyming dictionary (perfect rhymes), Claude-rated frequency
+family: Wordplay rhyme
+=6
+Sun
+Run
+=5
+Bun
+Done
+Gun
+One
+Won
+=4
+None
+Son
+Nun
+Pun
+Spun
+Stun
+Shun
+=3
+Begun
+Undone
+Outdone
+Someone
+Everyone
+Anyone
+Homerun | Home run
+Hot dog bun
+Overrun
+Rerun
+Shotgun
+Hun
+=2
+Honeybun
+Redone
+Underdone
+Overdone
+Ton
+=1
+!Hereupon
+
+## Name a compound word that starts with "rain".
+source: compound word lists (Merriam-Webster), Claude-rated frequency
+family: Wordplay compound
+=6
+Rainbow
+Raincoat
+=5
+Raindrop
+Rainforest | Rain forest
+Rainstorm
+Rainfall
+=4
+Rainwater
+Rainboots | Rain boots
+Rain check
+Rain gauge
+Rain dance
+Rainmaker
+Rain cloud
+Rainy day
+=3
+Rain jacket
+Rain shower
+Rain barrel
+Rainproof
+Rainout
+Rain delay
+Rain man
+Rain shadow
+Rain gear
+Rain hat
+=2
+Rainspout
+Rain date
+Rain belt
+Rainfly
+Rainband
+Rain tree
+=1
+Rainwash
+!Rainbird
+
+## Name a compound word that starts with "snow".
+source: compound word lists (Merriam-Webster), Claude-rated frequency
+family: Wordplay compound
+=6
+Snowman
+Snowball
+=5
+Snowflake
+Snowboard
+Snowstorm
+Snow cone
+=4
+Snowfall
+Snowshoe
+Snowmobile
+Snow angel
+Snowplow
+Snow day
+Snow globe
+Snowdrift
+Snow White
+=3
+Snow tire
+Snowbank
+Snowcap
+Snow leopard
+Snowblower
+Snowsuit
+Snow pea
+Snowbird
+Snow fort
+Snowdrop
+=2
+Snowfield
+Snowmelt
+Snowpack
+Snowline
+Snowcat
+Snow job
+Snowbound
+Snowshed
+=1
+Snowberry
+Snow goose
+!Snowscape
+
+## Name a compound word that starts with "sea".
+source: compound word lists (Merriam-Webster), Claude-rated frequency
+family: Wordplay compound
+=6
+Seashell
+Seafood
+=5
+Seahorse
+Seaweed
+Seagull
+Seashore
+Sea turtle
+=4
+Seaside
+Sea lion
+Seawater
+Sea salt
+Seasick
+Seaplane
+Sea urchin
+Seabed
+Seaport
+=3
+Seaboard
+Seafloor
+Sea star
+Seafarer
+Seaworthy
+Sea level
+Seawall
+Sea otter
+Sea cucumber
+Seabird
+Sea breeze
+Sea glass
+Sea monster
+=2
+Seascape
+Sea dog
+Sea legs
+Seaman
+Seamount
+Sea fog
+Sea change
+Sea bass
+Sea slug
+=1
+Seakale
+Seabeach
+!Seaquake
+
+## Name a compound word that starts with "back".
+source: compound word lists (Merriam-Webster), Claude-rated frequency
+family: Wordplay compound
+=6
+Backpack
+Backyard
+=5
+Backbone
+Backflip
+Background
+Backward | Backwards
+Backseat
+=4
+Backfire
+Backstage
+Backhand
+Backup
+Backstroke
+Backbend
+Backdoor
+Backlash
+Backlog
+Backspace
+=3
+Backfield
+Backstory
+Backboard
+Backdrop
+Backstab
+Backtrack
+Backorder
+Backhoe
+Backroom
+Backwater
+Backcountry
+Backwoods
+Backside
+=2
+Backbiting
+Backcourt
+Backhanded
+Backlight
+Backlit
+Backslash
+Backsplash
+Backstitch
+Backswing
+Backdate
+=1
+Backgammon
+Backsliding
+!Backronym
+
+## Name a synonym for "small".
+source: thesaurus (Merriam-Webster), Claude-rated frequency
+=6
+Tiny
+Little
+=5
+Mini
+Short
+Petite
+Teeny
+Wee
+=4
+Minor
+Micro
+Miniature
+Compact
+Minute
+Puny
+Slight
+Itty-bitty | Itty bitty
+Smol
+=3
+Diminutive
+Minuscule
+Pint-sized
+Pocket-sized
+Baby
+Dinky
+Measly
+Modest
+Bite-sized
+Teensy
+Petty
+Narrow
+=2
+Lilliputian
+Microscopic
+Infinitesimal
+Elfin
+Bantam
+Pygmy
+Negligible
+Trifling
+Paltry
+Meager
+Scant
+=1
+!Exiguous
+
+## Name a synonym for "fast".
+source: thesaurus (Merriam-Webster), Claude-rated frequency
+=6
+Quick
+Speedy
+=5
+Rapid
+Swift
+Hasty
+Zoom
+Brisk
+=4
+Fleet
+Nimble
+Zippy
+Snappy
+Express
+Lightning
+Hurried
+Accelerated
+Breakneck
+Turbo
+=3
+Prompt
+Expeditious
+Agile
+Supersonic
+Meteoric
+Rushed
+Hypersonic
+High-speed
+Whirlwind
+Flying
+=2
+Precipitate
+Expedient
+Mercurial
+Pacy
+Nippy
+Headlong
+Blistering
+=1
+Celeritous
+Volant
+!Alacritous
+
+## Name a synonym for "angry".
+source: thesaurus (Merriam-Webster), Claude-rated frequency
+=6
+Mad
+Furious
+=5
+Upset
+Irritated
+Annoyed
+Pissed | Pissed off
+Livid
+=4
+Enraged
+Heated
+Fuming
+Irate
+Cross
+Grumpy
+Salty
+Outraged
+Raging
+Seething
+Frustrated
+=3
+Bitter
+Hostile
+Agitated
+Aggravated
+Infuriated
+Incensed
+Indignant
+Vexed
+Sore
+Steamed
+Triggered
+Ticked off | Ticked
+Hot-headed
+=2
+Wrathful
+Irascible
+Choleric
+Apoplectic
+Splenetic
+Ireful
+Peeved
+Huffy
+Cranky
+Snappish
+Belligerent
+=1
+Wroth
+Riled
+!Bilious
+
+## Name a slang word that means "cool".
+source: Claude estimate (common English slang, old and new)
+=6
+Awesome
+Lit
+=5
+Dope
+Sick
+Fire
+Rad
+Chill
+=4
+Epic
+Sweet
+Legit
+Fresh
+Tight
+Slay
+Bussin
+Goated
+Hype
+Gnarly
+Clutch
+Fly
+Stoked
+=3
+Groovy
+Neat
+Swag
+Boss
+Wicked
+Tubular
+Phat
+Bomb
+Da bomb
+Hella
+Banger
+Valid
+Mint
+Choice
+=2
+Bodacious
+Righteous
+Nifty
+Keen
+Spiffy
+Snazzy
+Cracking
+Ace
+Peachy
+Hip
+Bangin
+Dank
+=1
+Hunky-dory
+Copacetic
+Bully
+!Cat's pajamas | Cats pajamas
+
+## Name a word that ends in "-ology".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+=6
+Biology
+Psychology
+=5
+Technology
+Geology
+Zoology
+Astrology
+Apology
+=4
+Sociology
+Archaeology | Archeology
+Anthropology
+Theology
+Ecology
+Mythology
+Criminology
+Dermatology
+Cardiology
+Neurology
+Paleontology
+Meteorology
+=3
+Anthology
+Terminology
+Ideology
+Methodology
+Chronology
+Radiology
+Oncology
+Pathology
+Physiology
+Entomology
+Ornithology
+Cosmology
+Etymology
+Musicology
+Seismology
+Toxicology
+Immunology
+Gynecology
+Volcanology
+=2
+Hematology
+Ophthalmology
+Urology
+Virology
+Herpetology
+Ichthyology
+Mixology
+Numerology
+Scientology
+Egyptology
+Futurology
+Graphology
+Phrenology
+Scatology
+Tautology
+=1
+Speleology
+Oology
+Dendrology
+Vexillology
+Campanology
+!Deltiology
+
+## Name a phobia (a fear ending in "-phobia").
+source: Wikipedia "List of phobias"
+=6
+Arachnophobia
+Claustrophobia
+=5
+Acrophobia
+Agoraphobia
+Homophobia
+Xenophobia
+Hydrophobia
+=4
+Trypophobia
+Coulrophobia
+Nyctophobia
+Aerophobia
+Ophidiophobia
+Germophobia | Mysophobia
+Thalassophobia
+Glossophobia
+Technophobia
+Triskaidekaphobia
+Arachibutyrophobia
+=3
+Hemophobia
+Trypanophobia
+Necrophobia
+Cynophobia
+Astraphobia
+Emetophobia
+Thanatophobia
+Social phobia
+Photophobia
+Entomophobia
+Ailurophobia
+Monophobia
+Hippopotomonstrosesquippedaliophobia
+=2
+Ombrophobia
+Chronophobia
+Gamophobia
+Phasmophobia
+Pogonophobia
+Somniphobia
+Atychiphobia
+Philophobia
+Ergophobia
+Nomophobia
+Selenophobia
+Galeophobia
+=1
+Anatidaephobia
+Omphalophobia
+Pteronophobia
+Ablutophobia
+!Hylophobia
+
+## Name a word with a double "o" in it.
+source: dictionary words, Claude-rated frequency
+=6
+Book
+Food
+=5
+Moon
+Cool
+School
+Good
+Door
+Room
+Zoo
+=4
+Look
+Tooth
+Foot
+Pool
+Floor
+Boot
+Wood
+Noon
+Spoon
+Soon
+Too
+Mood
+Hook
+Cook
+Poop
+=3
+Balloon
+Cartoon
+Raccoon
+Kangaroo
+Shampoo
+Igloo
+Bamboo
+Cookie
+Goofy
+Noodle
+Poodle
+Tattoo
+Football
+Goose
+Roof
+Proof
+Loop
+Hoop
+Broom
+Bloom
+Groom
+Moose
+=2
+Monsoon
+Typhoon
+Lagoon
+Harpoon
+Bassoon
+Platoon
+Saloon
+Snooze
+Doodle
+Boomerang
+Voodoo
+Coordinate
+Cooperate
+Brooklyn
+Hooligan
+Scooter
+Shoot
+Choose
+=1
+Zoology
+Bazooka
+Rooibos
+Snookered
+!Oolong
+
+## Name a word that starts with the letter X.
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+=6
+Xylophone
+X-ray | Xray
+=5
+Xbox
+Xenon
+Xerox
+Xenophobia
+=4
+Xmas
+Xavier
+Xanax
+Xena
+Xenomorph
+Xi
+Xylitol
+=3
+Xenophobe
+Xerophyte
+Xeriscape
+Xylem
+Xenogenesis
+Xenon lamp
+Xiaomi
+Xanadu
+Xenolith
+Xeric
+=2
+Xylograph
+Xenial
+Xerography
+Xebec
+Xenotransplant
+Xenoglossy
+Xerosis
+Xiphoid
+Xu
+=1
+Xylophagous
+Xanthic
+Xenia
+Xyst
+!Xanthophyll
+
+## Name a word with "ough" in it.
+source: dictionary words, Claude-rated frequency
+=6
+Tough
+Though
+=5
+Through
+Enough
+Rough
+Cough
+Dough
+=4
+Thought
+Bought
+Brought
+Fought
+Sought
+Ought
+Bough
+Trough
+Thorough
+Borough
+Doughnut
+Drought
+=3
+Although
+Throughout
+Plough
+Slough
+Sough
+Breakthrough
+Thoughtful
+Toughen
+Roughly
+Coughing
+Sourdough
+Afterthought
+=2
+Furlough
+Hiccough
+Lough
+Wrought
+Overwrought
+Thoroughfare
+Thoroughbred
+Cookie dough
+Ploughshare
+Roughage
+=1
+Chough
+Brougham
+!Clough
+
+## Name a word that starts with "kn".
+source: dictionary words, Claude-rated frequency
+=6
+Knife
+Knee
+=5
+Know
+Knock
+Knight
+Knot
+=4
+Knit
+Knob
+Knew
+Knowledge
+Knuckle
+Kneel
+Knead
+Knack
+Knapsack
+Knockout
+=3
+Knickknack
+Knickers
+Knave
+Knell
+Knelt
+Knoll
+Knotty
+Knowing
+Known
+Knucklehead
+Knitting
+Knothole
+Knockoff
+=2
+Knish
+Knurl
+Knotweed
+Knesset
+Knowhow
+Knavery
+Knightly
+Knobby
+Knockwurst
+=1
+Knar
+Knout
+!Knop
+
+## Name an animal with a four-letter name.
+source: Claude estimate (closed by letter count)
+=6
+Bear
+Lion
+Frog
+=5
+Fish
+Duck
+Deer
+Goat
+Wolf
+Bird
+Crab
+Seal
+=4
+Bull
+Calf
+Lamb
+Mule
+Swan
+Hawk
+Crow
+Dove
+Mole
+Toad
+Moth
+Worm
+Clam
+Kiwi
+Puma
+Lynx
+=3
+Orca
+Mink
+Ibex
+Yeti
+Gnat
+Wasp
+Slug
+Newt
+Tuna
+Bass
+Carp
+Sole
+Colt
+Foal
+Pony
+Hare
+Boar
+Lark
+Wren
+Kudu
+=2
+Dodo
+Gaur
+Kite
+Ibis
+Rook
+Teal
+Tern
+Vole
+Erne
+Pika
+Zebu
+Oryx
+Lory
+=2
+Nene
+=1
+Kaka
+Weka
+Napu
+!Tahr
+
+## Name a word that can come before "cake".
+source: compound word and phrase lists, Claude-rated frequency
+=6
+Cup | Cupcake
+Pan | Pancake
+Cheese | Cheesecake
+=5
+Birthday
+Chocolate
+Carrot
+Wedding
+Fish
+Crab
+=4
+Pound
+Sponge
+Coffee
+Ice cream
+Angel
+Rice
+Lava
+Fruit
+Funnel
+Short
+=3
+Johnny
+Hot
+Patty
+Tea
+Layer
+Bundt
+Mug
+Urinal
+Corn
+Oat
+Upside-down
+Potato
+Mochi
+=2
+Jaffa
+Bean
+Yellow
+Devil's food
+Seed
+Sheet
+Griddle
+Hoe
+Butter
+Cow
+=1
+!Battenberg
+
+## Name a word that can come after "ice".
+source: compound word and phrase lists, Claude-rated frequency
+=6
+Cream | Ice cream
+Cube | Ice cube
+=5
+Berg | Iceberg
+Skate | Ice skate, Ice skating
+Age | Ice age
+Pack | Ice pack
+Box | Ice box, Icebox
+=4
+Cold | Ice cold
+Hockey | Ice hockey
+Tea | Ice tea, Iced tea
+Rink | Ice rink
+Pick | Ice pick
+Cap | Ice cap
+Breaker | Ice breaker, Icebreaker
+Storm | Ice storm
+Queen | Ice queen
+Bucket | Ice bucket
+=3
+Fishing | Ice fishing
+Sheet | Ice sheet
+Shelf | Ice shelf
+Maker | Ice maker
+Pop | Ice pop
+Tray | Ice tray
+Water | Ice water
+Dancing | Ice dancing
+Sculpture | Ice sculpture
+Castle | Ice castle
+Cave | Ice cave
+Chest | Ice chest
+=2
+Field | Ice field
+Floe | Ice floe
+Plant | Ice plant
+Fog | Ice fog
+Wine | Ice wine
+Road | Ice road
+Hotel | Ice hotel
+House | Ice house
+Axe | Ice axe
+Blink | Ice blink
+=1
+Dam | Ice dam
+Pellet | Ice pellet
+!Fall | Ice fall
+
+## Name an onomatopoeia (a word that sounds like what it means).
+source: Wikipedia "List of English onomatopoeias"
+=6
+Boom
+Bang
+Buzz
+=5
+Pow
+Splash
+Moo
+Woof
+Meow
+Pop
+=4
+Bark
+Beep
+Crash
+Ding
+Hiss
+Oink
+Quack
+Ribbit
+Sizzle
+Zoom
+Achoo
+Bam
+Tick tock | Tick-tock
+Knock knock
+Vroom
+=3
+Clang
+Clap
+Crunch
+Drip
+Gulp
+Honk
+Hum
+Thud
+Whoosh
+Zap
+Boing
+Splat
+Click
+Creak
+Fizz
+Slurp
+Thump
+Tweet
+Baa
+Cock-a-doodle-doo
+Kaboom
+=2
+Murmur
+Rumble
+Sputter
+Squelch
+Twang
+Whir
+Clatter
+Gurgle
+Plop
+Screech
+Whack
+Thwack
+Clink
+Cuckoo
+Hiccup
+Purr
+Neigh
+=1
+Susurrus
+Ululate
+Brouhaha
+Kerplunk
+!Plink
+
+## Name a common acronym or abbreviation.
+source: Claude estimate
+=6
+LOL
+NASA
+=5
+FBI
+USA
+OMG
+ASAP
+BRB
+DIY
+=4
+CIA
+NBA
+NFL
+ATM
+TV
+DVD
+CEO
+GPS
+AI
+IDK
+BTW
+TBH
+FYI
+PS
+=3
+NATO
+UFO
+SCUBA
+LASER
+RSVP
+PIN
+CD
+DNA
+MVP
+ETA
+IRL
+FOMO
+YOLO
+SMH
+POV
+GOAT
+PhD
+VIP
+AKA
+RIP
+TBD
+=2
+UNESCO
+UNICEF
+OPEC
+AWOL
+NIMBY
+GIF
+JPEG
+HTML
+URL
+WiFi
+SWAT
+RADAR
+SONAR
+ZIP code
+PDF
+WWW
+CAPTCHA
+=1
+HTTP
+TASER
+Qantas
+!Snafu
+
+## Name a color that is also a food.
+source: Claude estimate
+=6
+Orange
+Lime
+=5
+Peach
+Lemon
+Chocolate
+Cherry
+Plum
+=4
+Caramel
+Mint
+Salmon
+Mustard
+Olive
+Tangerine
+Cream
+Raspberry
+Grape
+Coffee
+Eggplant
+=3
+Avocado
+Honey
+Butterscotch
+Cinnamon
+Vanilla
+Apricot
+Melon
+Pumpkin
+Wine
+Burgundy
+Coral
+Mocha
+Chestnut
+Strawberry
+Watermelon
+Blueberry
+Banana
+=2
+Cantaloupe
+Paprika
+Saffron
+Ginger
+Pistachio
+Licorice
+Mango
+Papaya
+Almond
+Wheat
+Tomato
+Mahogany
+Ube
+=1
+Persimmon
+Taffy
+!Aubergine
+
+## Name a word that ends in "-ship".
+source: dictionary words, Claude-rated frequency
+=6
+Friendship
+Relationship
+=5
+Spaceship
+Championship
+Ownership
+Leadership
+Worship
+=4
+Membership
+Partnership
+Citizenship
+Internship
+Scholarship
+Hardship
+Battleship
+Dictatorship
+Sponsorship
+Censorship
+Courtship
+Mothership
+=3
+Apprenticeship
+Authorship
+Craftsmanship
+Fellowship
+Kinship
+Lordship
+Readership
+Sportsmanship
+Statesmanship
+Township
+Penmanship
+Airship
+Flagship
+Warship
+Starship
+Showmanship
+=2
+Guardianship
+Stewardship
+Viewership
+Workmanship
+Brinkmanship
+Gamesmanship
+Horsemanship
+Musicianship
+Professorship
+Ladyship
+Chairmanship
+Receivership
+=1
+Wardship
+Ambassadorship
+Godship
+!Midshipmanship
+
+## Name a contraction (like "can't").
+source: closed list of standard English contractions
+=6
+Don't
+Can't
+=5
+Won't
+I'm
+It's
+Isn't
+You're
+=4
+Didn't
+Doesn't
+Wasn't
+Aren't
+Couldn't
+Wouldn't
+Shouldn't
+They're
+We're
+I'll
+I've
+That's
+Let's
+=3
+Haven't
+Hasn't
+Hadn't
+Weren't
+He's
+She's
+What's
+Where's
+There's
+Who's
+You'll
+We'll
+They'll
+I'd
+You'd
+She'd
+He'd
+We've
+You've
+They've
+Ain't
+Y'all
+=2
+Mustn't
+Needn't
+Shan't
+Might've
+Could've
+Would've
+Should've
+How's
+Here's
+When's
+Why's
+O'clock
+Ma'am
+=1
+Mightn't
+'Tis
+!Oughtn't

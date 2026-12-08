@@ -1,5 +1,5 @@
 import type { AnswerId, Question } from './model';
-import { compactKey, editDistance, keyVariants, typoAllowance } from './normalize';
+import { compactKey, editDistance, keyVariants, normalize, typoAllowance } from './normalize';
 
 export type MatchKind = 'exact' | 'fuzzy' | 'autocorrect' | 'none';
 
@@ -9,6 +9,16 @@ export interface MatchResult {
 }
 
 const NO_MATCH: MatchResult = { answerId: null, kind: 'none' };
+
+/**
+ * The answer's proper name when the player's text should be rewritten to it
+ * (a typo, an autocorrect or an alias), or null when they already typed it
+ * (ignoring case, spacing and punctuation).
+ */
+export function correctionFor(raw: string, canonical: string): string | null {
+  if (!raw.trim()) return null;
+  return normalize(raw) === normalize(canonical) ? null : canonical;
+}
 
 /** Precomputed lookup for one question. Build once, match many times. */
 export interface Matcher {

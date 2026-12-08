@@ -57,6 +57,11 @@ export interface PartyApp {
   leaveWarning(): string | null;
 }
 
+/** Identifies a control across rebuilds of the same panel (its label, else its text). */
+function focusKey(el: HTMLElement): string {
+  return `${el.tagName}|${el.getAttribute('aria-label') ?? el.textContent ?? ''}`;
+}
+
 export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
   const canvas = h('canvas', { class: 'space', 'aria-hidden': 'true' });
   const layer = h('div', { class: 'layer party' });
@@ -147,6 +152,12 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
   } | null = null;
 
   const show = (screen: HTMLElement) => {
+    // Rebuilding the screen you're already on (the lobby redraws on every room
+    // change) is a refresh, not a navigation: skip the entrance animation. Its
+    // transform would also make the screen the containing block for the
+    // fixed Mission Control overlay, squeezing it to the screen's width.
+    const prev = layer.firstElementChild;
+    if (prev && prev.className.replace(/\s*\brefresh\b/, '') === screen.className) screen.classList.add('refresh');
     layer.replaceChildren(screen);
     screen.querySelector<HTMLElement>('[autofocus]')?.focus({ preventScroll: true });
   };
@@ -174,6 +185,8 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
 
   // Mission Control (create game / settings) overlay in the lobby.
   let missionOpen = false;
+  /** Set when Mission Control opens; the next lobby render plays its entrance once. */
+  let missionEntering = false;
   let missionTab: MissionTab = 'mode';
 
   // ---------- Menu ----------
@@ -215,6 +228,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
       try {
         start();
         missionOpen = true;
+        missionEntering = true;
         missionTab = 'mode';
         rememberRoom(await ctl!.host(n));
       } catch (e) {
@@ -434,9 +448,16 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
       : h('p', { class: 'waiting' }, `Waiting for ${playerById(s, s.hostId)?.name ?? 'the leader'} to launch…`);
 
     const prevScroll = layer.querySelector('.mc-body')?.scrollTop ?? 0;
+    // The rebuilt panel gets fresh buttons: remember which one had focus so a
+    // host stepping a setting with the keyboard (or a guest tabbing around)
+    // doesn't lose their place on every change.
+    const focused = document.activeElement instanceof HTMLElement && document.activeElement.closest('.mission') ? focusKey(document.activeElement) : null;
     const st = s.settings;
+    const entering = missionEntering;
+    missionEntering = false;
     const mission = missionOpen
       ? missionControl({
+          entering,
           settings: st,
           isHost,
           hostName: playerById(s, s.hostId)?.name ?? 'the leader',
@@ -479,6 +500,7 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
               class: 'panel mission-card',
               onclick: () => {
                 missionOpen = true;
+                missionEntering = true;
                 render();
               },
             },
@@ -500,6 +522,10 @@ export function mountParty(root: HTMLElement, deps: PartyAppDeps): PartyApp {
     );
     const body = layer.querySelector('.mc-body');
     if (body) body.scrollTop = prevScroll;
+    if (focused) {
+      const again = [...layer.querySelectorAll<HTMLElement>('.mission button, .mission input')].find((el) => focusKey(el) === focused);
+      again?.focus({ preventScroll: true });
+    }
   }
 
   // ---------- Game ----------

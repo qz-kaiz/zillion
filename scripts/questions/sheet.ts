@@ -39,6 +39,9 @@ export const QUESTION_COLUMNS = [
   // prompt when rounds are drawn. Blank for normal prompts. Kept last so the
   // computed columns I:M don't move.
   'Family',
+  // "strict" turns off autocorrect for the prompt (Question.strictMatch), for
+  // long lists of real names where autocorrect would accept made-up ones.
+  'Match',
 ] as const;
 
 export const ANSWER_COLUMNS = [
@@ -168,6 +171,7 @@ export function toSheet(questions: Question[]): { questions: QuestionRow[]; answ
       'Similar prompts': (similar.get(q.id) ?? []).join(', '),
       Notes: '',
       Family: q.family ?? '',
+      Match: q.strictMatch ? 'strict' : '',
     });
     for (const a of q.validAnswers) {
       aRows.push({
@@ -238,7 +242,8 @@ export function fromSheet(qRows: Partial<QuestionRow>[], aRows: Partial<AnswerRo
     const source = (r.Source ?? '').trim() || 'sheet';
     const built = buildQuestion(id, genre, prompt, Number.isFinite(time) && time > 0 ? time : DEFAULT_TIME_SEC, source, rows, warnings);
     const family = slug((r.Family ?? '').trim());
-    genres.get(genre)!.push(family ? { ...built, family } : built);
+    const strict = /^strict$/i.test((r.Match ?? '').trim());
+    genres.get(genre)!.push({ ...built, ...(family ? { family } : {}), ...(strict ? { strictMatch: true as const } : {}) });
   });
   for (const id of answersFor.keys()) {
     if (!known.has(id)) warnings.push(`Answers for unknown question ID "${id}" were skipped`);

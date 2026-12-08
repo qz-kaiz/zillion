@@ -62,6 +62,15 @@ describe('fromSheet', () => {
     expect(genres.get('world')![0]!.family).toBeUndefined();
   });
 
+  it('turns off autocorrect when Match is "strict"', () => {
+    const r = fromSheet(
+      [qRow({ ID: 'local-players', Prompt: 'Name a player.', Genre: 'Local', Match: 'Strict' })],
+      [aRow('local-players', 'Kai Smith')],
+    );
+    expect(r.genres.get('local')![0]!.strictMatch).toBe(true);
+    expect(genres.get('world')![0]!.strictMatch).toBeUndefined();
+  });
+
   it('names one Pluto answer: the picked one, else the rarest', () => {
     expect(genres.get('science-math')![0]!.plutoAnswerId).toBe('two');
     expect(genres.get('world')![0]!.plutoAnswerId).toBe('beta');

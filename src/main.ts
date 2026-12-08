@@ -37,7 +37,7 @@ addEventListener('pagehide', () => {
 const real = createSupabaseRarityProvider({ url: SUPABASE_URL, key: SUPABASE_KEY });
 const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider }> = import('./content').then(({ questionBank }) => {
   const questions = questionBank.questions;
-  // Until a question has a few hundred real answers, the popularity estimate fills in.
+  // Until a question has about 50 real answers, the popularity estimate fills in.
   const prior = createPopularityRarityProvider(questions);
   const rarity = createBlendedRarityProvider(real, prior, {
     onError: (err) => {

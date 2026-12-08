@@ -30,6 +30,12 @@ export interface MissionDeps {
   /** Distinct prompts a game with these genres can draw. */
   promptsFor: (genres: readonly GenreId[]) => number;
   onClose: () => void;
+  /**
+   * True only on the render right after the panel opens. The panel is rebuilt
+   * on every room change, so an entrance animation on every build would make
+   * it shrink and grow each time the host touches a setting.
+   */
+  entering?: boolean;
 }
 
 const MODES: { id: PartyMode; title: string; blurb: (s: PartySettings) => string }[] = [
@@ -290,7 +296,7 @@ export function missionControl(d: MissionDeps): HTMLElement {
 
   return h(
     'div',
-    { class: 'mission', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Mission Control' },
+    { class: `mission${d.entering ? ' mc-enter' : ''}`, role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Mission Control' },
     h(
       'div',
       { class: 'mc-panel' },

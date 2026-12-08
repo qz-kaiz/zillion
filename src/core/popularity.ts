@@ -37,6 +37,33 @@ export const TARGET_TOP_SHARE = 0.234;
 /** Fitting never pushes the favourite above this share just to deepen the tail. */
 const MAX_FITTED_TOP_SHARE = 0.45;
 
+/**
+ * Tag for a question whose popularity scores are already answer shares, in
+ * millionths (an editor picked planets in the question sheet). Its alpha stays
+ * at 1 and its shares aren't scaled up to fill 100%, so each answer keeps the
+ * share it was given and the rest stands for answers nobody listed.
+ */
+export const FIXED_RARITY_TAG = 'rarity:fixed';
+/** Popularity of a rarity:fixed answer is its share times this. */
+export const FIXED_RARITY_SCALE = 1_000_000;
+
+/** Top of the Moon band and bottom of the Pluto band, as planetTargetShare uses them. */
+const MOON_CEILING = 0.4;
+const PLUTO_FLOOR = 0.0001;
+
+/**
+ * The share that puts an answer in the middle of a planet's band (the
+ * geometric mean of the band's edges), so an editor's pick survives small
+ * shifts. Null for an unknown planet name.
+ */
+export function planetTargetShare(planet: string): number | null {
+  const i = DESTINATIONS.findIndex((d) => d.id === planet.trim().toLowerCase() || d.name.toLowerCase() === planet.trim().toLowerCase());
+  if (i < 0) return null;
+  const upper = i === 0 ? MOON_CEILING : DESTINATIONS[i - 1]!.minShare;
+  const lower = DESTINATIONS[i]!.minShare || PLUTO_FLOOR;
+  return Math.sqrt(upper * lower);
+}
+
 /** True when at least one valid answer carries a popularity score. */
 export function hasPopularity(question: Question): boolean {
   return question.validAnswers.some((a) => isUsable(a.popularity));
@@ -53,7 +80,8 @@ export function estimatedShares(question: Question, alpha = fitAlpha(question)):
   const weights = question.validAnswers.map((a) =>
     Math.pow(isUsable(a.popularity) ? a.popularity : floor, alpha),
   );
-  const sum = weights.reduce((x, y) => x + y, 0);
+  let sum = weights.reduce((x, y) => x + y, 0);
+  if (question.tags.includes(FIXED_RARITY_TAG)) sum = Math.max(sum, FIXED_RARITY_SCALE);
   const shares: Record<AnswerId, number> = {};
   question.validAnswers.forEach((a, i) => {
     shares[a.id] = weights[i]! / sum;
@@ -93,7 +121,7 @@ const deepCuts = (q: Question, alpha: number) =>
  * TIER_RULES.minDeepCuts answers reach Uranus or beyond. 1 when nothing is scored.
  */
 export function fitAlpha(question: Question, target = TARGET_TOP_SHARE): number {
-  if (!hasPopularity(question)) return 1;
+  if (!hasPopularity(question) || question.tags.includes(FIXED_RARITY_TAG)) return 1;
   let lo = 0.01;
   let hi = 10;
   for (let i = 0; i < 50; i++) {

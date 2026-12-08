@@ -1,0 +1,39 @@
+name: Question sheet
+
+# Pulls the Google Sheet question bank (scripts/questions/sheet-data/google.json)
+# into the game: rebuilds src/content/genres/*.json and the CSV snapshot, runs
+# the tests, and commits to the branch it was started on. Start it from the
+# Actions tab. The sheet must be shared as "Anyone with the link can view".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: question-sheet-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run sheet:import -- --google
+      - run: npm test
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/genres scripts/questions/sheet-data
+          if git diff --cached --quiet; then
+            echo "Sheet matches the game; nothing to commit."
+          else
+            git commit -m "content: sync questions from the Google Sheet [skip ci]"
+            git push
+          fi

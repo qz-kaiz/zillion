@@ -20,7 +20,7 @@ src/
   core/       pure game logic: model, normalize, match, scoring, round (no DOM, no network)
   services/   adapters to the outside world, e.g. RarityProvider (fake now, Supabase in Phase 2)
   ui/         screens and components; talks to core and services only through main.ts
-  content/    questions.json (question bank with valid answers and aliases)
+  content/    genre JSON built from the question sheet (see docs/question-sheet.md)
   main.ts     composition root
 tests/        Vitest unit tests
 ```

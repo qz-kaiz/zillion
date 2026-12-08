@@ -15,7 +15,9 @@
     "questions:fetch": "tsx scripts/questions/fetch.ts",
     "questions:norms": "tsx scripts/questions/fetch-norms.ts",
     "questions:build": "tsx scripts/questions/build.ts",
-    "questions:misses": "tsx scripts/questions/misses.ts"
+    "questions:misses": "tsx scripts/questions/misses.ts",
+    "sheet:export": "tsx scripts/questions/sheet-export.ts",
+    "sheet:import": "tsx scripts/questions/sheet-import.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

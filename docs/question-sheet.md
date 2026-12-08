@@ -20,6 +20,8 @@ Before real answers come in, each prompt's answers are ranked by **Popularity (d
 2. `npm run sheet:import` rebuilds the genre JSON and refreshes the estimate and flag columns in the CSVs. `-- --check` only reports problems.
 3. Paste the refreshed computed columns back into the sheet (Questions I:M, Answers G and J).
 
+Answers accepted on the dashboard (**Answers that didn't count**) wait there until a sync: copy them into the Answers tab before step 1, and mark them as in the sheet once the update is live. See `docs/answer-review.md`.
+
 The **Question sheet** GitHub Action (Actions tab, Run workflow) does steps 1 and 2 with `--google` and commits to the chosen branch.
 
 `npm run sheet:export` writes the CSVs from the current genre JSON. It was used to seed the sheet; running it again would lose planet picks, so import from the sheet instead.

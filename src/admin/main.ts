@@ -6,7 +6,8 @@ import { SUPABASE_KEY, SUPABASE_URL } from '../config';
 import { optOut } from '../services/analytics/install';
 import { h } from '../ui/dom';
 import { barList, columnChart } from './charts';
-import { sampleDashboard } from './demo';
+import { sampleDashboard, sampleReviewBackend } from './demo';
+import { createReviewPanel, supabaseReviewBackend, type ReviewPanel } from './reviewPanel';
 import {
   agoLabel,
   compact,
@@ -35,6 +36,18 @@ const RANGES = [
 ];
 let days = Number(localStorage.getItem('zillion.admin.days')) || 30;
 let refreshTimer: number | undefined;
+let review: ReviewPanel | null = null;
+// The question bank (with prompt text) loads only for the review panel.
+const loadQuestions = () => import('../content').then((m) => m.questionBank.questions);
+
+/** The review panel keeps its own state across the dashboard's refreshes. */
+function reviewPanel(sb: Client | null, sample: boolean): HTMLElement {
+  if (!review) {
+    review = createReviewPanel(sample || !sb ? sampleReviewBackend(loadQuestions) : supabaseReviewBackend(sb), loadQuestions, sample);
+    void review.load(days);
+  }
+  return review.el;
+}
 
 // The owner's own visits shouldn't count.
 optOut();
@@ -174,12 +187,13 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
             days = r.days;
             localStorage.setItem('zillion.admin.days', String(days));
             void load(sb);
+            void review?.load(days);
           },
         },
         r.label,
       ),
     ),
-    h('button', { class: 'chip', onclick: () => void load(sb) }, '↻ Refresh'),
+    h('button', { class: 'chip', onclick: () => (void load(sb), void review?.load(days)) }, '↻ Refresh'),
     sb && !sample ? h('button', { class: 'chip', onclick: () => void sb.auth.signOut().then(() => loginScreen(sb)) }, 'Sign out') : null,
   );
 
@@ -256,11 +270,13 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
             ? tile('Answers stored', compact(d.answers.stored_range), `${compact(d.answers.stored_all)} all time`)
             : tile('Answers stored', '–', 'answers table not set up (001_answers.sql)'),
           tile('Not accepted', percentLabel(invalidRate), 'typed answers that matched nothing'),
+          h('a', { class: 'tile tile-link', href: '#review' }, h('div', { class: 'tile-label' }, 'Review them'), h('div', { class: 'tile-note' }, 'Answers that didn’t count ↓')),
           tile('Load time, typical', msLabel(d.perf.load_ms_p50), 'median page load'),
           tile('Load time, slow', msLabel(d.perf.load_ms_p90), '1 in 10 visits is slower'),
         ),
       ),
     ),
+    reviewPanel(sb, sample),
     h(
       'div',
       { class: 'grid3' },

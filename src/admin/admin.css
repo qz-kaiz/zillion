@@ -197,3 +197,52 @@ table.errors code { color: var(--ink); white-space: normal; word-break: break-wo
   .tile-value { font-size: 16px; }
   .top h1, .top h1 span { font-size: 15px; }
 }
+
+/* Answers that didn't count */
+.review .hint { color: var(--ink-dim); font-size: 12px; line-height: 1.5; }
+.review > .hint { margin: 0 0 10px; }
+.review .ranges { align-items: center; margin-bottom: 10px; }
+.chip.ok { border-color: var(--status-good); }
+.chip.quiet { background: transparent; color: var(--ink-dim); }
+.chip:disabled { opacity: 0.5; cursor: default; }
+.btn.small { padding: 6px 12px; }
+.tile-link { text-decoration: none; color: inherit; display: block; }
+.tile-link:hover { border-color: var(--edge); }
+.review-groups { display: grid; gap: 8px; }
+.review-group { background: var(--surface-2); border-radius: 8px; padding: 8px 10px; }
+.review-group summary { cursor: pointer; padding: 2px 0; }
+.review-group .prompt { font-weight: 600; }
+.review-table { margin-top: 6px; min-width: 520px; }
+.review-table td.typed span:first-child { color: var(--ink); font-weight: 600; word-break: break-word; }
+.review-table td.num, .review-table td.when { white-space: nowrap; color: var(--ink-soft); }
+.review-table td.actions { white-space: nowrap; text-align: right; }
+.review-table td.actions .chip { padding: 4px 10px; margin-left: 4px; }
+.review-table tr.form-row td { background: rgb(255 255 255 / 0.03); }
+.review-form { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.review-form label { display: inline-flex; gap: 6px; align-items: center; color: var(--ink-soft); }
+.review-form input, .review-form select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  padding: 6px 8px;
+  max-width: 100%;
+}
+.review-form .hint { flex-basis: 100%; margin: 0; }
+.pending { border: 1px solid var(--status-good); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+.pending h3 { margin-top: 0; }
+.pending-list { margin: 8px 0; padding-left: 18px; display: grid; gap: 6px; line-height: 1.5; }
+.pending-list .prompt { color: var(--ink-dim); }
+.pending-list .chip { padding: 2px 8px; }
+@media (max-width: 600px) {
+  .review-table { min-width: 0; }
+  .review-table thead { display: none; }
+  .review-table tr { display: flex; flex-wrap: wrap; gap: 2px 12px; padding: 6px 0; border-bottom: 1px solid var(--grid); }
+  .review-table td { border: 0; padding: 2px 0; }
+  .review-table td.typed { flex-basis: 100%; }
+  .review-table td.num[data-label]::after { content: ' ' attr(data-label); }
+  .review-table td.actions { flex-basis: 100%; text-align: left; white-space: normal; }
+  .review-table td.actions .chip { margin: 4px 6px 0 0; }
+  .review-table tr.form-row td { flex-basis: 100%; padding: 6px; }
+}

@@ -1,8 +1,8 @@
 -- Answers players typed that matched no valid answer, most common first.
 -- Run in the Supabase SQL editor (Dashboard > SQL Editor) after a game night.
--- Each row is a candidate for a new valid answer or alias: add it to the
--- question's spec (scripts/questions/specs/) or hand sheet
--- (scripts/questions/hand/), then rebuild the question files.
+-- The owner dashboard shows the same list with buttons to accept answers
+-- (admin.html, "Answers that didn't count"; docs/answer-review.md). This query
+-- is for digging further by hand.
 --
 -- Set the window by changing the interval; add a question_id filter to focus.
 select

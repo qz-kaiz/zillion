@@ -133,19 +133,64 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   }
 
   // ---------- Start ----------
+  async function startSolo(): Promise<void> {
+    if (pending) {
+      session = await pending;
+      pending = null;
+    } else if (run.kind === 'daily') {
+      session = await newSession();
+    }
+    run = { kind: 'solo' };
+    session.start();
+    questionScreen();
+  }
+
   function startScreen(): HTMLElement {
     if (opts.name && !opts.name.get()) return entranceScreen();
     scene.setDrift();
     setScreen('solo-start');
-    const go = async () => {
-      if (pending) {
-        session = await pending;
-        pending = null;
+    const daily = opts.daily;
+    const dailyDone = daily ? !!daily.saved(daily.key()) : true;
+    const status = h('p', { class: 'form-error', role: 'status' });
+    const blast = h('button', { class: 'btn btn-primary btn-blast', autofocus: true }, 'Blast off');
+    let starting = false;
+    // Everyone's first flight of the day is today's Daily Zillion; after
+    // that, Blast off goes to Unlimited (endless Solo flights).
+    blast.addEventListener('click', async () => {
+      if (starting) return;
+      starting = true;
+      blast.disabled = true;
+      if (daily && !daily.saved(daily.key())) {
+        const key = daily.key();
+        status.textContent = 'Loading today’s prompts…';
+        try {
+          session = await daily.newSession(key);
+        } catch {
+          // Daily couldn't load: don't block play, fly Unlimited instead.
+          status.textContent = '';
+          await startSolo();
+          return;
+        }
+        run = { kind: 'daily', key };
+        session.start();
+        questionScreen();
+        return;
       }
-      run = { kind: 'solo' };
-      session.start();
-      questionScreen();
-    };
+      await startSolo();
+    });
+    // Played today's Daily already on another browser with this device id?
+    // Count it, so Blast off goes straight to Unlimited.
+    if (daily && !dailyDone) {
+      const key = daily.key();
+      void daily.board
+        .played(daily.playerId, key)
+        .then((p) => {
+          if (!p || starting || !layer.contains(blast)) return;
+          void daily.finish({ key, name: opts.name?.get() ?? 'Pilot', ...p });
+          show(startScreen());
+        })
+        .catch(() => {});
+    }
     const orbit = h(
       'div',
       { class: 'orbit-strip', 'aria-hidden': 'true' },
@@ -159,14 +204,19 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         { class: 'start-hero' },
         h('h1', { class: 'logo' }, 'ZILLION'),
         orbit,
-        h('button', { class: 'btn btn-primary', onclick: go, autofocus: true }, 'Solo'),
-        opts.daily
-          ? h(
-              'button',
-              { class: 'btn btn-daily', onclick: () => show(dailyIntro()) },
-              'Daily Zillion',
-              opts.daily.saved(opts.daily.key()) ? h('small', { class: 'daily-done' }, ' ✓') : null,
-            )
+        blast,
+        h(
+          'p',
+          { class: 'blast-next' },
+          ...(daily
+            ? dailyDone
+              ? ['Today’s Zillion ✓ · Next up: ', h('b', {}, 'Unlimited')]
+              : ['First up: ', h('b', {}, 'Today’s Zillion'), ' · same 7 for all']
+            : ['Unlimited flights']),
+        ),
+        status,
+        daily
+          ? h('button', { class: 'link-btn inline', type: 'button', onclick: () => show(dailyBoard(daily.key())) }, 'Daily leaderboard')
           : null,
         opts.onParty
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
@@ -494,8 +544,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       bottom = h(
         'div',
         { class: 'bottom-bar two' },
-        h('button', { class: 'btn', onclick: () => show(startScreen()) }, 'Home'),
-        h('button', { class: 'btn btn-daily', onclick: () => show(dailyBoard(r.key)), autofocus: true }, 'Leaderboard'),
+        h('button', { class: 'btn btn-daily', onclick: () => show(dailyBoard(r.key)) }, 'Leaderboard'),
+        h('button', { class: 'btn btn-primary', onclick: () => void startSolo(), autofocus: true }, 'Unlimited →'),
       );
     } else {
       bottom = h(
@@ -532,64 +582,6 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
   }
 
   // ---------- Daily Zillion ----------
-  function dailyIntro(): HTMLElement {
-    const daily = opts.daily!;
-    const key = daily.key();
-    if (daily.saved(key)) return dailyBoard(key);
-    scene.setDrift();
-    setScreen('solo-start');
-    const status = h('p', { class: 'form-error', role: 'status' });
-    const launch = h('button', { class: 'btn btn-daily', autofocus: true }, 'Launch');
-    let starting = false;
-    launch.addEventListener('click', async () => {
-      if (starting) return;
-      starting = true;
-      launch.disabled = true;
-      status.textContent = 'Loading today’s prompts…';
-      try {
-        session = await daily.newSession(key);
-      } catch {
-        starting = false;
-        launch.disabled = false;
-        status.textContent = 'Could not load today’s prompts. Try again.';
-        return;
-      }
-      run = { kind: 'daily', key };
-      session.start();
-      questionScreen();
-    });
-    // Played already on another browser with this device id? Show that instead.
-    void daily.board
-      .played(daily.playerId, key)
-      .then((p) => {
-        if (!p || starting || !layer.contains(launch)) return;
-        daily.finish({ key, name: opts.name?.get() ?? 'Pilot', ...p });
-        show(dailyBoard(key));
-      })
-      .catch(() => {});
-    return h(
-      'main',
-      { class: 'screen start daily-intro' },
-      h(
-        'div',
-        { class: 'start-hero' },
-        h('h1', { class: 'daily-title' }, retro3d('DAILY'), retro3d('ZILLION', 'alt')),
-        h('p', { class: 'daily-date' }, dayLabel(key)),
-        h(
-          'section',
-          { class: 'panel daily-rules' },
-          h('p', {}, h('b', {}, '7 prompts'), ', the same for everyone today.'),
-          h('p', {}, h('b', {}, 'One shot.'), ' Your first flight is your score.'),
-          h('p', {}, 'Rarest answers climb the leaderboard.'),
-        ),
-        launch,
-        status,
-        h('button', { class: 'link-btn', onclick: () => show(startScreen()) }, '← Back'),
-      ),
-      h('p', { class: 'start-foot' }, `Next set in ${countdownText(daily.msUntilNext())}`),
-    );
-  }
-
   function dailyBoard(key: string, tab: 'today' | 'all' = 'today'): HTMLElement {
     const daily = opts.daily!;
     scene.setDrift();
@@ -646,8 +638,9 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       h('p', { class: 'board-next' }, `Next Daily in ${countdownText(daily.msUntilNext())}`),
       h(
         'div',
-        { class: 'bottom-bar' },
-        h('button', { class: 'btn btn-primary', onclick: () => show(startScreen()), autofocus: true }, 'Home'),
+        { class: mine ? 'bottom-bar two' : 'bottom-bar' },
+        h('button', { class: mine ? 'btn' : 'btn btn-primary', onclick: () => show(startScreen()), autofocus: !mine }, 'Home'),
+        mine ? h('button', { class: 'btn btn-primary', onclick: () => void startSolo(), autofocus: true }, 'Unlimited →') : null,
       ),
     );
   }

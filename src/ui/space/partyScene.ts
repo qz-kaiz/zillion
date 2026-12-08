@@ -27,6 +27,7 @@ import {
 } from './fx';
 import type { BodyId } from './pixels';
 import { drawPlanet } from './planets';
+import { fleetLayout, inBackRow } from './fleet';
 import { playerRocket, rocketColor, ROCKET_H, ROCKET_W } from './rockets';
 
 export interface SceneRocket {
@@ -81,6 +82,19 @@ const IGNITE_MS = 900;
 const CRUISE_SPEED = 0.55;
 const OVERHEAT_MS = 650;
 const FIRE = ['#fff6c2', '#ffe066', '#ffb02e', '#ff6a2a', '#ff2e5b'];
+/** Back-row rockets in a crowded room draw at 2/3 size (2 screen px per art px on phones). */
+const BACK_SCALE = 2 / 3;
+/** How far the back row sits above the front row, in rocket heights. */
+const BACK_LIFT = 0.55;
+/** The finale lasts this long before the results come up. */
+const FINALE_MS = 6600;
+
+export interface FinaleHooks {
+  /** A losing rocket starts to fall (i counts up from 0). */
+  onFall?: (id: string, i: number) => void;
+  /** The winner fires its engines and breaks away. */
+  onEscape?: () => void;
+}
 
 export class PartyScene {
   private ctx: CanvasRenderingContext2D;
@@ -149,9 +163,27 @@ export class PartyScene {
     return n <= 4 && this.W / n > ROCKET_W * 2.4 ? 2 : 1;
   }
 
+  /** True when the fleet is split into a front and a back row. */
+  twoRows(): boolean {
+    return fleetLayout(this.order.length, this.W).twoRows;
+  }
+
+  private isBack(id: string) {
+    return inBackRow(this.order.indexOf(id), this.twoRows());
+  }
+
   /** Column centres in CSS px, in rocket order, for aligning name tags. */
-  columnsCss(): { id: string; x: number }[] {
-    return this.order.map((id) => ({ id, x: (this.rockets.get(id)?.targetX ?? this.W / 2) * this.scale }));
+  columnsCss(): { id: string; x: number; back: boolean }[] {
+    return this.order.map((id) => ({ id, x: (this.rockets.get(id)?.targetX ?? this.W / 2) * this.scale, back: this.isBack(id) }));
+  }
+
+  /** A rocket's centre x and top/bottom edges in CSS px this frame. */
+  rocketBoxCss(id: string): { x: number; top: number; bottom: number } | null {
+    const r = this.rockets.get(id);
+    if (!r) return null;
+    const p = this.pose(r);
+    const h = (ROCKET_H * p.s * p.sy) / 2;
+    return { x: p.cx * this.scale, top: (p.cy - h) * this.scale, bottom: (p.cy + h) * this.scale };
   }
 
   /** Screen position (CSS px) of a rocket's nose this frame, for overlays. */
@@ -328,10 +360,12 @@ export class PartyScene {
    * The race is over: a black hole opens behind the fleet and swallows every
    * rocket but the winner, who fires everything and escapes. ~7 s.
    */
-  finale(winnerId: string | null): Promise<void> {
+  finale(winnerId: string | null, hooks: FinaleHooks = {}): Promise<void> {
     this.finaleAt = this.t;
     this.finaleWinner = winnerId ?? '';
+    this.finaleHooks = hooks;
     this.swallowed.clear();
+    this.falling.clear();
     return new Promise((resolve) => {
       this.finaleResolve = resolve;
     });
@@ -341,11 +375,23 @@ export class PartyScene {
   private finaleWinner = '';
   private finaleResolve: (() => void) | null = null;
   private swallowed = new Set<string>();
+  private falling = new Set<string>();
+  private finaleHooks: FinaleHooks = {};
   private escaped = false;
   private boostK = 0;
 
   private finaleOrder(id: string) {
     return this.order.filter((x) => x !== this.finaleWinner).indexOf(id);
+  }
+
+  /** Time between losers starting to fall, so even 11 of them are gone in ~2 s. */
+  private fallGap() {
+    const losers = Math.max(1, this.order.length - (this.finaleWinner ? 1 : 0));
+    return Math.min(260, 2100 / losers);
+  }
+
+  private fallStart(id: string) {
+    return 700 + this.finaleOrder(id) * this.fallGap();
   }
 
   private holePos() {
@@ -386,6 +432,10 @@ export class PartyScene {
     }
     for (const r of this.rockets.values()) {
       if (r.id === this.finaleWinner || this.swallowed.has(r.id)) continue;
+      if (!this.falling.has(r.id) && e >= this.fallStart(r.id) && !r.out) {
+        this.falling.add(r.id);
+        this.finaleHooks.onFall?.(r.id, this.falling.size - 1);
+      }
       if (this.pose(r).gone) {
         this.swallowed.add(r.id);
         this.flash = Math.max(this.flash, 0.35);
@@ -393,17 +443,20 @@ export class PartyScene {
       }
     }
     const winner = this.rockets.get(this.finaleWinner);
-    if (winner && !this.escaped && e > 4400) {
+    if (winner && !this.escaped && e > 4200) {
       this.escaped = true;
-      this.flash = 0.8;
-      this.shockwaves.push({ x: winner.x, y: 0, at: this.t, s: 0.8 });
+      this.flash = 0.5;
+      const p = this.pose(winner);
+      this.shockwaves.push({ x: p.cx, y: p.cy + (ROCKET_H * p.s) / 2, at: this.t, s: 0.5 });
+      this.finaleHooks.onEscape?.();
     }
-    if (e > 3200 && e < 4600 && winner) this.boost(winner.id);
+    // Three big engine bursts as the winner pulls free.
+    if (winner) for (const at of [3700, 4050, 4400]) if (e >= at && e - dt < at) this.boost(winner.id);
     if (e > 5900 && e - dt <= 5900) {
       this.flash = 0.6;
       this.shockwaves.push({ x: hole.x, y: hole.y, at: this.t, s: 1 });
     }
-    if (e >= 7000 && this.finaleResolve) {
+    if (e >= FINALE_MS && this.finaleResolve) {
       const done = this.finaleResolve;
       this.finaleResolve = null;
       done();
@@ -511,9 +564,11 @@ export class PartyScene {
 
   /** Rocket centre, tilt and scale for this frame. */
   private pose(r: RocketView) {
-    const s = this.rocketScale();
-    const n = this.order.length;
-    const stagger = n > 8 && this.order.indexOf(r.id) % 2 === 1 ? ROCKET_H * 0.6 : 0;
+    const back = this.isBack(r.id);
+    // A back-row rocket steps forward to full size while it is its turn.
+    const depth = back ? lerp(BACK_SCALE, 1, smoother(r.activeK)) : 1;
+    const s = this.rocketScale() * depth;
+    const stagger = back ? ROCKET_H * BACK_LIFT : 0;
     let cy = this.groundY() - (ROCKET_H * s) / 2 - stagger - this.climb;
     let cx = r.x;
     let angle = 0;
@@ -559,29 +614,34 @@ export class PartyScene {
       const e = this.t - this.finaleAt;
       const hole = this.holePos();
       if (r.id === this.finaleWinner) {
-        const tug = smoother((e - 1200) / 1800) * (1 - smoother((e - 3000) / 300));
-        cy += tug * 10 + Math.sin(this.t * 0.09) * tug * 1.2;
-        cx += Math.sin(this.t * 0.13) * tug * 1.4;
-        const go = easeInCubic(clamp01((e - 3300) / 1300));
-        cy -= go * (this.H + 80);
-        sy = 1 + go * 2.2;
-        sx = 1 - go * 0.35;
-        gone = e > 4700;
+        // Glide to centre stage, a little bigger, and hold there against the
+        // pull so everyone sees who won; then fire everything and break away.
+        const c = smoother((e - 200) / 1500);
+        cx = lerp(cx, this.W / 2, c);
+        cy = lerp(cy, this.H * 0.46, c);
+        angle *= 1 - c;
+        const tug = smoother((e - 1200) / 1000) * (1 - smoother((e - 3900) / 300));
+        cy += tug * 3 + Math.sin(this.t * 0.09) * tug * 0.8;
+        cx += Math.sin(this.t * 0.13) * tug * 0.9;
+        sx = sy = 1 + 0.5 * c;
+        const go = easeInCubic(clamp01((e - 4200) / 1200));
+        cy -= go * (this.H * 0.46 + ROCKET_H * s * 3);
+        sy *= 1 + go * 1.6;
+        sx *= 1 - go * 0.3;
+        gone = e > 5400;
       } else {
-        const start = 1300 + this.finaleOrder(r.id) * 260;
-        const u = clamp01((e - start) / 2300);
+        // Everyone else drops out of formation and tumbles into the hole.
+        const u = clamp01((e - this.fallStart(r.id)) / 1700);
         pull = u;
         if (u > 0) {
-          const k = u * u;
-          const a0 = Math.atan2(cy - hole.y, cx - hole.x);
-          const d0 = Math.hypot(cx - hole.x, cy - hole.y);
-          const a = a0 + k * 4.2;
-          const d = d0 * (1 - k);
-          cx = hole.x + Math.cos(a) * d;
-          cy = hole.y + Math.sin(a) * d;
-          angle += k * 9 + Math.sin(this.t * 0.08) * (1 - k) * 0.2;
-          sx = Math.max(0.05, (1 - k) * (1 - k * 0.5));
-          sy = Math.max(0.05, (1 - k) * (1 + k * 2.5));
+          const k = easeInCubic(u);
+          const lurch = Math.sin(Math.min(1, u * 4) * Math.PI) * 3 * (1 - u);
+          cx = lerp(cx, hole.x + (cx - hole.x) * 0.12, k) + Math.sin(u * 8 + r.phase) * 1.5 * (1 - u);
+          cy = lerp(cy - lurch, hole.y, k);
+          angle += (r.phase > Math.PI ? 1 : -1) * k * 6.5;
+          const shrink = 1 - smoother((u - 0.5) / 0.5) * 0.92;
+          sx = shrink;
+          sy = shrink;
         }
         gone = u >= 1;
       }
@@ -870,7 +930,7 @@ export class PartyScene {
     for (const p of this.particles) if (p.kind === 'smoke') drawParticle(ctx, p);
     for (const p of this.particles) if (p.kind === 'fire') drawParticle(ctx, p);
 
-    for (const id of this.order) {
+    for (const id of this.drawOrder()) {
       const r = this.rockets.get(id);
       if (!r) continue;
       const exploded = r.explodedAt !== null && this.t >= r.explodedAt;
@@ -895,6 +955,17 @@ export class PartyScene {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
   }
 
+  /** Back row first, then the front row, and whoever's turn it is on top. */
+  private drawOrder(): string[] {
+    const rank = (id: string) => {
+      const r = this.rockets.get(id);
+      if (this.finaleAt >= 0 && id === this.finaleWinner) return 3;
+      if (r && r.activeK > 0.5) return 2;
+      return this.isBack(id) ? 0 : 1;
+    };
+    return [...this.order].sort((a, b) => rank(a) - rank(b));
+  }
+
   private drawRocket(r: RocketView) {
     const { ctx } = this;
     const p = this.pose(r);
@@ -903,7 +974,7 @@ export class PartyScene {
     const flameOn = this.mode !== 'ground' || r.active;
     const boosting = this.t - r.boostAt < 700;
 
-    if (r.activeK > 0.02 && this.mode !== 'liftoff') this.drawActiveRing(p.cx, n.y, p.s, pal.main, r.activeK);
+    if (r.activeK > 0.02 && this.mode !== 'liftoff' && this.finaleAt < 0) this.drawActiveRing(p.cx, n.y, p.s, pal.main, r.activeK);
     if (flameOn) {
       const power = this.mode === 'ground' ? 0.3 : boosting ? 1.8 : this.thrust + 0.25 * r.activeK;
       plume(ctx, n.x, n.y - 0.6 * p.s, n.angle, 4.2 * p.s, power, this.t, r.phase);
@@ -921,6 +992,12 @@ export class PartyScene {
     const w = ROCKET_W * p.s;
     const h = ROCKET_H * p.s;
     ctx.drawImage(sprite, -w / 2, -h / 2, w, h);
+    // Back-row rockets sit in a little haze, like they are further away.
+    if (this.isBack(r.id) && r.activeK < 0.98 && this.finaleAt < 0) {
+      ctx.globalAlpha = 0.32 * (1 - r.activeK);
+      ctx.drawImage(tinted(sprite, `r${r.color}`, '#1b1446'), -w / 2, -h / 2, w, h);
+      ctx.globalAlpha = 1;
+    }
     if (p.pull > 0) {
       ctx.globalAlpha = Math.min(0.85, p.pull * 1.4);
       ctx.drawImage(tinted(sprite, `r${r.color}`, '#9b5cff'), -w / 2, -h / 2, w, h);
@@ -1004,13 +1081,12 @@ export class PartyScene {
     ctx.restore();
 
     // Launch pads.
-    const s = this.rocketScale();
-    for (const id of this.order) {
+    for (const id of this.drawOrder()) {
       const r = this.rockets.get(id);
       if (!r) continue;
-      const n = this.order.length;
-      const stagger = n > 8 && this.order.indexOf(id) % 2 === 1 ? ROCKET_H * 0.6 : 0;
-      const py = gy - stagger;
+      const back = this.isBack(id);
+      const s = this.rocketScale() * (back ? BACK_SCALE : 1);
+      const py = gy - (back ? ROCKET_H * BACK_LIFT : 0);
       const w = ROCKET_W * s * 1.35;
       const x = r.x - w / 2;
       const pal = rocketColor(r.color);

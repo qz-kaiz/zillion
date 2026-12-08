@@ -1,7 +1,8 @@
 // The answer box the solo rocket tows on a string after a valid answer: a
 // small galaxy-gradient card with a thin border and the answer in the pixel
-// font. The text starts white and takes on the colour of the planet the
-// rocket lands on. Physics live in ./tether; this file only draws.
+// font. Just before the rocket settles into orbit it lets go, and the box
+// glides onto the top of the planet and stays there; the text then turns
+// from white to the planet's colour. Rope physics live in ./tether.
 
 import type { DestinationId } from '../../core/scoring';
 import { Tether, type Vec } from './tether';
@@ -21,6 +22,10 @@ export const LANDING_TEXT_COLOR: Record<DestinationId, string> = {
 
 const FONT_STACK = "'Pixelify Sans', 'Press Start 2P', ui-monospace, monospace";
 const COLOR_MS = 650;
+/** Release to touchdown on the planet. */
+export const DROP_MS = 2000;
+const ROPE_FADE_MS = 450;
+const SETTLE_MS = 520;
 
 function rgb(hex: string): [number, number, number] {
   const n = parseInt(hex.slice(1, 7), 16);
@@ -47,14 +52,21 @@ export interface TowGround {
 
 export class TowBox {
   private tether: Tether;
+  private state: 'towed' | 'dropping' | 'planted' = 'towed';
   private landColor: string | null = null;
-  private landAt = 0;
-  private fadeFrom = -1;
+  private dropAt = 0;
+  private dropMs = DROP_MS;
+  private plantAt = 0;
+  private from = { x: 0, y: 0, angle: 0 };
+  private target: () => Vec = () => ({ x: 0, y: 0 });
+  private destId: DestinationId | null = null;
   private textCss: string;
-  /** Box size in art px; set on first draw once the font can be measured. */
+  /** Box size in art px. */
   private w = 0;
   private hgt = 0;
-  private fontPx = 0;
+  private cssFont = 15;
+  /** Per-character advances, keyed by device font size. */
+  private advances = new Map<number, number[]>();
 
   constructor(
     readonly text: string,
@@ -70,8 +82,11 @@ export class TowBox {
     // Sit left of the pad (the service tower is on the right), on screen.
     const want = -(ground.padHalf + this.w / 2 + 2);
     const dx = Math.max(want, ground.minX + this.w / 2 - ground.anchor.x);
-    const ropeLength = Math.min(44, Math.max(22, Math.hypot(dx, this.hgt) + 5));
-    this.tether = new Tether({ ropeLength, boxHeight: this.hgt, segments: 10, floor: ground.floor });
+    // Start with the string just taut, so liftoff lifts the box instead of
+    // snapping a slack line; it pays out to full length in the climb.
+    const taut = Math.hypot(dx, ground.anchor.y - (ground.floor(ground.anchor.x + dx) - this.hgt));
+    this.fullRope = Math.min(44, Math.max(24, taut + 2));
+    this.tether = new Tether({ ropeLength: taut + 0.5, boxHeight: this.hgt, segments: 10, floor: ground.floor });
     this.tether.layOnFloor(ground.anchor, dx);
   }
 
@@ -82,61 +97,122 @@ export class TowBox {
   }
 
   private measure() {
-    const ctx = document.createElement('canvas').getContext('2d')!;
     // ~15 CSS px text, smaller for long answers so the box stays on screen.
     const len = this.textCss.length;
-    const cssFont = len > 22 ? 11 : len > 14 ? 13 : 15;
-    ctx.font = `600 ${cssFont}px ${FONT_STACK}`;
-    const tw = ctx.measureText(this.textCss).width;
-    this.fontPx = cssFont / this.artPx;
+    this.cssFont = len > 22 ? 11 : len > 14 ? 13 : 15;
+    const tw = this.charAdvances(this.cssFont).reduce((a, b) => a + b, 0);
     this.w = tw / this.artPx + 8;
-    this.hgt = cssFont / this.artPx + 6;
-  }
-
-  step(anchor: Vec, dt: number, turbulence: number) {
-    // Once landed, reel the box in close so it stays clear of the results card.
-    if (this.landColor) {
-      const L = this.tether.ropeLength;
-      const target = 11;
-      if (L > target + 0.05) this.tether.setRopeLength(L + (target - L) * Math.min(1, dt * 0.003));
-    }
-    this.tether.step(anchor, dt, turbulence);
-  }
-
-  /** Snap the string back to hanging (e.g. after a teleport). */
-  settle() {
-    this.tether.reset();
-  }
-
-  land(id: DestinationId, now: number) {
-    if (this.landColor) return;
-    this.landColor = LANDING_TEXT_COLOR[id];
-    this.landAt = now;
-  }
-
-  release(now: number) {
-    if (this.fadeFrom < 0) this.fadeFrom = now;
-  }
-
-  /** Fully faded after a release. */
-  gone(now: number) {
-    return this.fadeFrom >= 0 && now - this.fadeFrom > 450;
+    this.hgt = this.cssFont / this.artPx + 6;
   }
 
   /**
-   * Draw in art-px space (the scene's transform). `k` is device px per art
-   * px, used to keep the text crisp.
+   * Width of each character on its own at a whole-pixel font size. Laying
+   * the text out glyph by glyph keeps the spacing exact at any scale and
+   * rotation (no ligatures, no sub-pixel rounding drift).
+   */
+  private charAdvances(px: number): number[] {
+    let adv = this.advances.get(px);
+    if (adv) return adv;
+    const ctx = document.createElement('canvas').getContext('2d')!;
+    ctx.font = `600 ${px}px ${FONT_STACK}`;
+    adv = [...this.textCss].map((ch) => ctx.measureText(ch).width);
+    // Fonts may still be loading; only cache once the pixel font is in.
+    if (document.fonts?.check?.(`600 ${px}px 'Pixelify Sans'`)) this.advances.set(px, adv);
+    return adv;
+  }
+
+  get towed() {
+    return this.state === 'towed';
+  }
+  get planted() {
+    return this.state === 'planted';
+  }
+
+  step(anchor: Vec, dt: number, turbulence: number, calm = 0) {
+    if (this.state === 'towed') {
+      const L = this.tether.ropeLength;
+      if (L < this.fullRope && !this.tether.onGround) this.tether.setRopeLength(Math.min(this.fullRope, L + dt * 0.009));
+      this.tether.step(anchor, dt, turbulence, calm);
+    }
+    if (this.state === 'dropping' && this.clock - this.dropAt >= this.dropMs) this.plant(this.dropAt + this.dropMs);
+  }
+  private clock = 0;
+  private fullRope = 22;
+
+  /**
+   * Let go of the string. The box glides from where it hangs onto `target`,
+   * the top-centre of the planet in screen art px (read every frame, since
+   * the camera may still be moving), and lands there.
+   */
+  drop(anchor: Vec, target: () => Vec, id: DestinationId, now: number, ms = DROP_MS) {
+    if (this.state !== 'towed') return;
+    const { top, angle } = this.tether.box(anchor);
+    this.from = { x: top.x, y: top.y, angle };
+    this.target = target;
+    this.destId = id;
+    this.dropAt = now;
+    this.dropMs = ms;
+    this.state = 'dropping';
+    if (ms <= 0) this.plant(now);
+  }
+
+  private plant(now: number) {
+    this.state = 'planted';
+    this.plantAt = now;
+    if (this.destId) this.landColor = LANDING_TEXT_COLOR[this.destId];
+  }
+
+  /**
+   * Draw in art-px space (the scene's transform). `anchor` is where the
+   * string ties onto the rocket, in screen art px; `k` is device px per art px.
    */
   draw(ctx: CanvasRenderingContext2D, anchor: Vec, now: number, k: number) {
-    const fade = this.fadeFrom < 0 ? 1 : Math.max(0, 1 - (now - this.fadeFrom) / 450);
-    if (fade <= 0) return;
-    const pts = this.tether.rope(anchor);
-    const { top, angle } = this.tether.box(anchor);
+    this.clock = now;
+    if (this.state === 'dropping' && now - this.dropAt >= this.dropMs) this.plant(this.dropAt + this.dropMs);
     const base = ctx.globalAlpha;
-    ctx.save();
-    ctx.globalAlpha = base * fade;
 
-    // The string: a smooth curve through the rope nodes.
+    if (this.state === 'towed') {
+      this.drawRope(ctx, this.tether.rope(anchor), 1, base);
+      const { top, angle } = this.tether.box(anchor);
+      this.drawCard(ctx, top.x, top.y, angle, false, 1, 1, now, k, base);
+      return;
+    }
+
+    const dest = this.target();
+    // Box top when resting on the planet: bottom edge just sinks into the surface.
+    const restX = dest.x;
+    const restY = dest.y - this.hgt + 0.6;
+
+    if (this.state === 'dropping') {
+      const s = Math.min(1, (now - this.dropAt) / this.dropMs);
+      const e = smooth(s);
+      // Arc out to the right (the rocket swings left into orbit) and up.
+      const arc = Math.sin(Math.PI * e);
+      const x = this.from.x + (restX - this.from.x) * e + arc * 14;
+      const y = this.from.y + (restY - this.from.y) * e - arc * 6;
+      const angle = this.from.angle * (1 - e) + Math.sin(Math.PI * 2 * e) * 0.12 * (1 - e);
+      // The cut string falls away.
+      const ropeA = 1 - Math.min(1, (now - this.dropAt) / ROPE_FADE_MS);
+      if (ropeA > 0) {
+        const mx = (anchor.x + x) / 2;
+        const my = (anchor.y + y) / 2 + 5;
+        this.drawRope(ctx, [anchor, { x: mx, y: my }, { x, y }], ropeA, base);
+      }
+      this.drawCard(ctx, x, y, angle, false, 1, 1, now, k, base);
+      return;
+    }
+
+    // Planted: a soft squash-and-settle on touchdown, anchored at the bottom.
+    const t = Math.min(1, (now - this.plantAt) / SETTLE_MS);
+    const wob = Math.sin(t * Math.PI * 2.5) * Math.pow(1 - t, 2);
+    const sy = 1 - 0.16 * wob;
+    const sx = 1 + 0.1 * wob;
+    this.drawCard(ctx, restX, restY + this.hgt, 0, true, sx, sy, now, k, base);
+  }
+
+  private drawRope(ctx: CanvasRenderingContext2D, pts: Vec[], alpha: number, base: number) {
+    ctx.save();
+    ctx.globalAlpha = base * alpha;
     ctx.strokeStyle = 'rgba(230,226,255,0.85)';
     ctx.lineWidth = 0.45;
     ctx.lineCap = 'round';
@@ -150,21 +226,37 @@ export class TowBox {
     const last = pts[pts.length - 1]!;
     ctx.lineTo(last.x, last.y);
     ctx.stroke();
+    ctx.restore();
+  }
 
-    // The box hangs from its top-centre.
-    const s = this.landColor ? Math.min(1, (now - this.landAt) / COLOR_MS) : 0;
-    const pop = this.landColor ? 1 + 0.14 * Math.sin(Math.PI * Math.min(1, s * 1.4)) : 1;
-    ctx.translate(top.x, top.y);
-    ctx.rotate(angle);
-    ctx.scale(pop, pop);
+  /** The card, pivoting on its top-centre (or bottom-centre when `fromBottom`). */
+  private drawCard(
+    ctx: CanvasRenderingContext2D,
+    px: number,
+    py: number,
+    angle: number,
+    fromBottom: boolean,
+    sx: number,
+    sy: number,
+    now: number,
+    k: number,
+    base: number,
+  ) {
+    const s = this.landColor ? Math.min(1, (now - this.plantAt) / COLOR_MS) : 0;
     const w = this.w;
     const hh = this.hgt;
     const x = -w / 2;
+    ctx.save();
+    ctx.globalAlpha = base;
+    ctx.translate(px, py);
+    ctx.rotate(angle);
+    ctx.scale(sx, sy);
+    if (fromBottom) ctx.translate(0, -hh);
 
     // Landing glow in the planet's colour.
-    if (this.landColor && s > 0) {
-      ctx.shadowColor = mix('#000000', this.landColor, 1);
-      ctx.shadowBlur = (6 + 10 * (1 - s)) * k;
+    if (this.landColor) {
+      ctx.shadowColor = this.landColor;
+      ctx.shadowBlur = (4 + 10 * (1 - s)) * k;
     } else {
       ctx.shadowColor = 'rgba(0,0,0,0.6)';
       ctx.shadowBlur = 3 * k;
@@ -182,9 +274,9 @@ export class TowBox {
     // A few fixed specks of starlight inside the box.
     ctx.fillStyle = 'rgba(255,255,255,0.55)';
     for (let i = 0; i < 6; i++) {
-      const sx = x + ((i * 37 + 11) % 100) / 100 * w;
-      const sy = (((i * 53 + 29) % 100) / 100) * hh;
-      ctx.fillRect(sx, sy, 0.35, 0.35);
+      const fx = x + (((i * 37 + 11) % 100) / 100) * w;
+      const fy = (((i * 53 + 29) % 100) / 100) * hh;
+      ctx.fillRect(fx, fy, 0.35, 0.35);
     }
     // Soft nebula wash.
     const neb = ctx.createRadialGradient(x + w * 0.7, hh * 0.3, 0, x + w * 0.7, hh * 0.3, w * 0.5);
@@ -201,21 +293,40 @@ export class TowBox {
     // Thin border, and the eyelet where the string ties on.
     const border = this.landColor ? mix('#cfc8ff', this.landColor, s * 0.8) : '#cfc8ff';
     ctx.strokeStyle = border;
-    ctx.globalAlpha = base * fade * 0.85;
+    ctx.globalAlpha = base * 0.85;
     ctx.lineWidth = 0.4;
     ctx.strokeRect(x + 0.2, 0.2, w - 0.4, hh - 0.4);
-    ctx.globalAlpha = base * fade;
-    ctx.fillStyle = border;
-    ctx.fillRect(-0.5, -0.6, 1, 0.8);
+    ctx.globalAlpha = base;
+    if (this.state !== 'planted') {
+      ctx.fillStyle = border;
+      ctx.fillRect(-0.5, -0.6, 1, 0.8);
+    }
 
-    // The answer: white, then the planet's colour.
+    // The answer, white then the planet's colour. Drawn in device pixels,
+    // glyph by glyph, at a whole-pixel size so the spacing never drifts.
+    ctx.translate(0, hh / 2 + 0.3);
+    ctx.scale(1 / k, 1 / k);
+    const fontDev = Math.max(6, Math.round((this.cssFont / this.artPx) * k));
+    const adv = this.charAdvances(fontDev);
+    const total = adv.reduce((a, b) => a + b, 0);
     ctx.fillStyle = this.landColor ? mix('#ffffff', this.landColor, s) : '#ffffff';
-    ctx.font = `600 ${this.fontPx}px ${FONT_STACK}`;
-    ctx.textAlign = 'center';
+    ctx.font = `600 ${fontDev}px ${FONT_STACK}`;
+    ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
     ctx.shadowColor = 'rgba(0,0,0,0.8)';
-    ctx.shadowOffsetY = 0.6 * k;
-    ctx.fillText(this.textCss, 0, hh / 2 + 0.3);
+    ctx.shadowOffsetY = Math.max(1, Math.round(0.6 * k));
+    let cx = Math.round(-total / 2);
+    const chars = [...this.textCss];
+    for (let i = 0; i < chars.length; i++) {
+      if (chars[i] !== ' ') ctx.fillText(chars[i]!, cx, 0);
+      cx += adv[i]!;
+    }
     ctx.restore();
   }
+}
+
+/** Smootherstep: starts and ends at rest. */
+function smooth(t: number) {
+  const x = Math.max(0, Math.min(1, t));
+  return x * x * x * (x * (x * 6 - 15) + 10);
 }

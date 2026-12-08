@@ -150,7 +150,6 @@ export class SpaceScene {
       this.insertFrom = { x: this.rx, y: this.ry };
       this.returnAngle = this.angle;
       this.returnSize = this.size;
-      this.tow?.release(this.t);
       return;
     }
     this.tow = null;
@@ -382,9 +381,11 @@ export class SpaceScene {
 
     this.exhaust(dt, e < IGNITION + 900);
 
+    // Shortly before orbit, let go of the answer box so it lands on the planet.
+    if (this.tow?.towed && e >= T - INSERTION - 600) this.dropTow();
+
     if (e >= T) {
       this.mode = 'orbit';
-      this.tow?.land(DESTINATIONS[this.dest]!.id, this.t);
       this.theta = Math.PI;
       this.modeStart = this.t;
       this.updateOrbit(0);
@@ -487,14 +488,27 @@ export class SpaceScene {
   private stepTow(dt: number) {
     const tow = this.tow;
     if (!tow) return;
-    if (tow.gone(this.t) || (this.mode === 'drift' && !this.ghost)) {
+    if (this.mode === 'pad' || (this.mode === 'drift' && !this.ghost)) {
       this.tow = null;
       return;
     }
     const n = this.towAnchor();
     // Buffeting grows with speed through space (css px per ms).
     const turbulence = clamp01(Math.abs(this.speed) / 2.5);
-    tow.step({ x: n.x, y: n.y - this.camY }, dt, turbulence);
+    // Calm for the first seconds after liftoff so the yank off the pad stays gentle.
+    const e = this.t - this.modeStart;
+    const calm = this.mode === 'launch' ? 1 - clamp01((e - IGNITION - 1400) / 1800) : 0;
+    tow.step({ x: n.x, y: n.y - this.camY }, dt, turbulence, calm);
+  }
+
+  private dropTow() {
+    const i = this.dest;
+    const id = DESTINATIONS[i]!.id;
+    const target = () => ({
+      x: this.bodyX(i),
+      y: this.bodyWorldY(i) + this.camY - this.bodyR(id, true),
+    });
+    this.tow?.drop(this.towAnchor(), target, id, this.t, this.reduced ? 0 : undefined);
   }
 
   /** Where the string ties on: just under the nozzle, in screen art px. */
@@ -675,11 +689,13 @@ export class SpaceScene {
           const pulse = 0.5 + 0.5 * Math.sin(this.t * 0.003);
           glow(ctx, x, sy, r * (2.1 + pulse * 0.3), BODY_COLOR[id], 0.12 + 0.22 * arrive * alpha);
           if (inOrbit) this.drawOrbitPath(false, arrive * alpha);
+          const planted = this.tow?.planted ?? false;
           if (inOrbit && this.behind) {
-            this.drawTow();
+            if (!planted) this.drawTow();
             this.drawRocket();
           }
           drawPlanet(ctx, id, x, sy, r, pxPerUnit);
+          if (planted) this.drawTow();
           if (inOrbit) this.drawOrbitPath(true, arrive * alpha);
         } else {
           drawPlanet(ctx, id, x, sy, r, pxPerUnit);
@@ -698,7 +714,7 @@ export class SpaceScene {
     for (const p of this.particles) if (p.kind === 'smoke') this.drawWorldParticle(p, alpha);
     if (!(inOrbit && this.behind)) this.drawRocket();
     for (const p of this.particles) if (p.kind !== 'smoke') this.drawWorldParticle(p, alpha);
-    if (showPlanets && !(inOrbit && this.behind)) this.drawTow();
+    if (showPlanets && !this.tow?.planted && !(inOrbit && this.behind)) this.drawTow();
   }
 
   private drawWorldParticle(p: Particle, alpha: number) {

@@ -100,19 +100,20 @@ export class Tether {
   /**
    * Advance by dt ms with the anchor now at `anchor` (world units).
    * `turbulence` 0..1 adds a buffeting side force, e.g. at high speed.
+   * `calm` 0..1 damps swinging relative to the anchor (e.g. right after liftoff).
    */
-  step(anchor: Vec, dt: number, turbulence = 0) {
+  step(anchor: Vec, dt: number, turbulence = 0, calm = 0) {
     if (dt <= 0) return;
     const steps = Math.ceil(dt / 12);
     const h = dt / steps;
     const from = this.a1 ?? anchor;
     for (let s = 1; s <= steps; s++) {
       const f = s / steps;
-      this.sub({ x: from.x + (anchor.x - from.x) * f, y: from.y + (anchor.y - from.y) * f }, h, turbulence);
+      this.sub({ x: from.x + (anchor.x - from.x) * f, y: from.y + (anchor.y - from.y) * f }, h, turbulence, calm);
     }
   }
 
-  private sub(anchor: Vec, h: number, turbulence: number) {
+  private sub(anchor: Vec, h: number, turbulence: number, calm: number) {
     const a1 = this.a1 ?? anchor;
     const a0 = this.a0 ?? a1;
     // Anchor velocity over the last step, and how much it changed (−accel·h²).
@@ -128,6 +129,17 @@ export class Tether {
     const h2 = h * h;
     this.gust += h;
     const n = this.p.length;
+    // Calm: bleed off motion relative to the anchor, so the load follows
+    // the rocket instead of whipping around it.
+    if (calm > 0) {
+      const keep = Math.max(0, 1 - calm * 0.004 * h);
+      for (let i = 1; i < n; i++) {
+        const pt = this.p[i]!;
+        const pv = this.prev[i]!;
+        pv.x = pt.x - (pt.x - pv.x) * keep;
+        pv.y = pt.y - (pt.y - pv.y) * keep;
+      }
+    }
     for (let i = 1; i < n; i++) {
       const pt = this.p[i]!;
       const pv = this.prev[i]!;
@@ -144,7 +156,7 @@ export class Tether {
       pt.x = nx;
       pt.y = ny;
     }
-    this.steadyBox(h);
+    this.steadyBox(h, calm);
     this.solve(anchor);
     this.a0 = a1;
     this.a1 = { ...anchor };
@@ -154,14 +166,14 @@ export class Tether {
    * The box is a stiff card, not a pair of loose beads: damp its spin and
    * never let it flip over on a hard yank.
    */
-  private steadyBox(h: number) {
+  private steadyBox(h: number, calm: number) {
     const n = this.p.length;
     const t = this.p[n - 2]!;
     const b = this.p[n - 1]!;
     const tv = this.prev[n - 2]!;
     const bv = this.prev[n - 1]!;
     // Pull the bottom's velocity toward the top's (angular damping).
-    const k = Math.min(1, 0.012 * h);
+    const k = Math.min(1, (0.012 + 0.03 * calm) * h);
     const rvx = b.x - bv.x - (t.x - tv.x);
     const rvy = b.y - bv.y - (t.y - tv.y);
     bv.x += rvx * k;
@@ -169,8 +181,9 @@ export class Tether {
     // Clamp the tilt.
     const L = this.opts.boxHeight;
     const ang = Math.atan2(b.x - t.x, b.y - t.y);
-    if (Math.abs(ang) > MAX_TILT) {
-      const c = Math.sign(ang) * MAX_TILT;
+    const maxTilt = MAX_TILT * (1 - 0.45 * calm);
+    if (Math.abs(ang) > maxTilt) {
+      const c = Math.sign(ang) * maxTilt;
       const nx = t.x + Math.sin(c) * L;
       const ny = t.y + Math.cos(c) * L;
       bv.x += nx - b.x;

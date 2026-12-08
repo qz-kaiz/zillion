@@ -64,7 +64,8 @@ export interface Dashboard {
   };
   perf: { load_ms_p50: number | null; load_ms_p90: number | null };
   errors: ErrorRow[];
-  answers: { stored_range: number; invalid_range: number; stored_all: number };
+  /** null when the answers table (001_answers.sql) isn't installed. */
+  answers: { stored_range: number; invalid_range: number; stored_all: number } | null;
 }
 
 /** a / b as a whole percentage, or null when b is 0. */
@@ -175,10 +176,12 @@ export function normalizeDashboard(raw: unknown): Dashboard {
       load_ms_p90: d.perf?.load_ms_p90 == null ? null : num(d.perf.load_ms_p90),
     },
     errors: (d.errors ?? []).map((e) => ({ ...e, n: num(e.n), visitors: num(e.visitors) })),
-    answers: {
-      stored_range: num(d.answers?.stored_range),
-      invalid_range: num(d.answers?.invalid_range),
-      stored_all: num(d.answers?.stored_all),
-    },
+    answers: d.answers
+      ? {
+          stored_range: num(d.answers.stored_range),
+          invalid_range: num(d.answers.invalid_range),
+          stored_all: num(d.answers.stored_all),
+        }
+      : null,
   };
 }

@@ -159,7 +159,7 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
   const labels = d.daily.map((r) => dayLabel(r.day));
   const funnel = roundFunnel(d.modes);
   const t = d.totals;
-  const invalidRate = percent(d.answers.invalid_range, d.answers.stored_range);
+  const invalidRate = d.answers ? percent(d.answers.invalid_range, d.answers.stored_range) : null;
 
   const rangeButtons = h(
     'div',
@@ -252,7 +252,9 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
         h(
           'div',
           { class: 'mini-tiles' },
-          tile('Answers stored', compact(d.answers.stored_range), `${compact(d.answers.stored_all)} all time`),
+          d.answers
+            ? tile('Answers stored', compact(d.answers.stored_range), `${compact(d.answers.stored_all)} all time`)
+            : tile('Answers stored', '–', 'answers table not set up (001_answers.sql)'),
           tile('Not accepted', percentLabel(invalidRate), 'typed answers that matched nothing'),
           tile('Load time, typical', msLabel(d.perf.load_ms_p50), 'median page load'),
           tile('Load time, slow', msLabel(d.perf.load_ms_p90), '1 in 10 visits is slower'),

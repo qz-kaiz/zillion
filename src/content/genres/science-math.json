@@ -724,7 +724,8 @@
           "aliases": [],
           "popularity": 19776
         }
-      ]
+      ],
+      "plutoAnswerId": "bohrium"
     },
     {
       "id": "science-planet-or-moon",
@@ -1497,7 +1498,8 @@
           "aliases": [],
           "popularity": 16569
         }
-      ]
+      ],
+      "plutoAnswerId": "stephano"
     },
     {
       "id": "science-famous-scientist",
@@ -1512,7 +1514,6 @@
           "id": "albert-einstein",
           "canonical": "Albert Einstein",
           "aliases": [
-            "Einstein",
             "Einstein"
           ],
           "popularity": 546290
@@ -1522,8 +1523,7 @@
           "canonical": "Isaac Newton",
           "aliases": [
             "Newton",
-            "Sir Isaac Newton",
-            "Newton"
+            "Sir Isaac Newton"
           ],
           "popularity": 333436
         },
@@ -1533,7 +1533,6 @@
           "aliases": [
             "Curie",
             "Madame Curie",
-            "Curie",
             "Marie Skłodowska-Curie"
           ],
           "popularity": 305047
@@ -1542,7 +1541,6 @@
           "id": "thomas-edison",
           "canonical": "Thomas Edison",
           "aliases": [
-            "Edison",
             "Edison"
           ],
           "popularity": 179057
@@ -1551,7 +1549,6 @@
           "id": "nikola-tesla",
           "canonical": "Nikola Tesla",
           "aliases": [
-            "Tesla",
             "Tesla"
           ],
           "popularity": 380122
@@ -1560,7 +1557,6 @@
           "id": "charles-darwin",
           "canonical": "Charles Darwin",
           "aliases": [
-            "Darwin",
             "Darwin"
           ],
           "popularity": 159841
@@ -1569,7 +1565,6 @@
           "id": "galileo-galilei",
           "canonical": "Galileo Galilei",
           "aliases": [
-            "Galileo",
             "Galileo"
           ],
           "popularity": 172975
@@ -1578,7 +1573,6 @@
           "id": "stephen-hawking",
           "canonical": "Stephen Hawking",
           "aliases": [
-            "Hawking",
             "Hawking"
           ],
           "popularity": 316798
@@ -1587,8 +1581,7 @@
           "id": "leonardo-da-vinci",
           "canonical": "Leonardo da Vinci",
           "aliases": [
-            "da Vinci",
-            "Da Vinci"
+            "da Vinci"
           ],
           "popularity": 313426
         },
@@ -1613,7 +1606,6 @@
           "id": "louis-pasteur",
           "canonical": "Louis Pasteur",
           "aliases": [
-            "Pasteur",
             "Pasteur"
           ],
           "popularity": 64847
@@ -1622,7 +1614,6 @@
           "id": "nicolaus-copernicus",
           "canonical": "Nicolaus Copernicus",
           "aliases": [
-            "Copernicus",
             "Copernicus"
           ],
           "popularity": 97653
@@ -1631,7 +1622,6 @@
           "id": "johannes-kepler",
           "canonical": "Johannes Kepler",
           "aliases": [
-            "Kepler",
             "Kepler"
           ],
           "popularity": 48105
@@ -1648,7 +1638,6 @@
           "id": "michael-faraday",
           "canonical": "Michael Faraday",
           "aliases": [
-            "Faraday",
             "Faraday"
           ],
           "popularity": 63968
@@ -1663,7 +1652,6 @@
           "id": "alan-turing",
           "canonical": "Alan Turing",
           "aliases": [
-            "Turing",
             "Turing"
           ],
           "popularity": 348363
@@ -1672,7 +1660,6 @@
           "id": "ada-lovelace",
           "canonical": "Ada Lovelace",
           "aliases": [
-            "Lovelace",
             "Lovelace"
           ],
           "popularity": 258071
@@ -1695,7 +1682,6 @@
           "id": "carl-sagan",
           "canonical": "Carl Sagan",
           "aliases": [
-            "Sagan",
             "Sagan"
           ],
           "popularity": 176085
@@ -1704,7 +1690,6 @@
           "id": "richard-feynman",
           "canonical": "Richard Feynman",
           "aliases": [
-            "Feynman",
             "Feynman"
           ],
           "popularity": 142684
@@ -1713,7 +1698,6 @@
           "id": "niels-bohr",
           "canonical": "Niels Bohr",
           "aliases": [
-            "Bohr",
             "Bohr"
           ],
           "popularity": 100303
@@ -1722,7 +1706,6 @@
           "id": "max-planck",
           "canonical": "Max Planck",
           "aliases": [
-            "Planck",
             "Planck"
           ],
           "popularity": 50612
@@ -1731,7 +1714,6 @@
           "id": "werner-heisenberg",
           "canonical": "Werner Heisenberg",
           "aliases": [
-            "Heisenberg",
             "Heisenberg"
           ],
           "popularity": 95888
@@ -1741,8 +1723,7 @@
           "canonical": "Erwin Schrödinger",
           "aliases": [
             "Schrodinger",
-            "Schroedinger",
-            "Schrödinger"
+            "Schroedinger"
           ],
           "popularity": 72753
         },
@@ -1750,7 +1731,6 @@
           "id": "dmitri-mendeleev",
           "canonical": "Dmitri Mendeleev",
           "aliases": [
-            "Mendeleev",
             "Mendeleev"
           ],
           "popularity": 43030
@@ -1760,9 +1740,7 @@
           "canonical": "J. Robert Oppenheimer",
           "aliases": [
             "Oppenheimer",
-            "Robert Oppenheimer",
-            "Robert Oppenheimer",
-            "Oppenheimer"
+            "Robert Oppenheimer"
           ],
           "popularity": 344987
         },
@@ -1843,7 +1821,6 @@
           "id": "edwin-hubble",
           "canonical": "Edwin Hubble",
           "aliases": [
-            "Hubble",
             "Hubble"
           ],
           "popularity": 24718
@@ -1900,7 +1877,6 @@
           "id": "james-clerk-maxwell",
           "canonical": "James Clerk Maxwell",
           "aliases": [
-            "Maxwell",
             "Maxwell"
           ],
           "popularity": 45695
@@ -3006,7 +2982,8 @@
           "aliases": [],
           "popularity": 35233
         }
-      ]
+      ],
+      "plutoAnswerId": "francoise-barre-sinoussi"
     },
     {
       "id": "science-bone",
@@ -3029,8 +3006,7 @@
           "id": "tibia",
           "canonical": "Tibia",
           "aliases": [
-            "shin bone",
-            "shinbone"
+            "shin bone"
           ],
           "popularity": 21580
         },
@@ -3079,7 +3055,6 @@
           "canonical": "Mandible",
           "aliases": [
             "jawbone",
-            "jaw bone",
             "jaw"
           ],
           "popularity": 15277
@@ -3094,8 +3069,7 @@
           "id": "clavicle",
           "canonical": "Clavicle",
           "aliases": [
-            "collarbone",
-            "collar bone"
+            "collarbone"
           ],
           "popularity": 30559
         },
@@ -3147,8 +3121,7 @@
           "id": "patella",
           "canonical": "Patella",
           "aliases": [
-            "kneecap",
-            "knee cap"
+            "kneecap"
           ],
           "popularity": 14789
         },
@@ -3157,7 +3130,6 @@
           "canonical": "Coccyx",
           "aliases": [
             "tailbone",
-            "tail bone",
             "Coccygeal vertebrae"
           ],
           "popularity": 21809
@@ -3279,7 +3251,6 @@
           "canonical": "Zygomatic bone",
           "aliases": [
             "cheekbone",
-            "cheek bone",
             "zygomatic"
           ],
           "popularity": 11612
@@ -3567,7 +3538,8 @@
           ],
           "popularity": 4594
         }
-      ]
+      ],
+      "plutoAnswerId": "trapezoid-bone"
     },
     {
       "id": "science-organ",
@@ -4047,7 +4019,8 @@
           "aliases": [],
           "popularity": 13449
         }
-      ]
+      ],
+      "plutoAnswerId": "bronchi"
     },
     {
       "id": "science-dinosaur",
@@ -4063,8 +4036,6 @@
           "canonical": "Tyrannosaurus",
           "aliases": [
             "T. rex",
-            "T rex",
-            "Trex",
             "Tyrannosaurus rex"
           ],
           "popularity": 140994
@@ -5812,7 +5783,8 @@
           "aliases": [],
           "popularity": 10777
         }
-      ]
+      ],
+      "plutoAnswerId": "ingenia"
     },
     {
       "id": "science-unit-of-measurement",
@@ -6956,7 +6928,8 @@
           "aliases": [],
           "popularity": 6767
         }
-      ]
+      ],
+      "plutoAnswerId": "cubic-yard"
     },
     {
       "id": "science-branch-of-science",
@@ -8095,7 +8068,8 @@
           "aliases": [],
           "popularity": 30951
         }
-      ]
+      ],
+      "plutoAnswerId": "climatology"
     },
     {
       "id": "science-gas",
@@ -8756,7 +8730,8 @@
           "aliases": [],
           "popularity": 1340
         }
-      ]
+      ],
+      "plutoAnswerId": "sulfur-oxide"
     },
     {
       "id": "science-rock-or-mineral",
@@ -10164,7 +10139,8 @@
           "aliases": [],
           "popularity": 7607
         }
-      ]
+      ],
+      "plutoAnswerId": "garnierite"
     },
     {
       "id": "science-constellation",
@@ -10875,7 +10851,8 @@
           "canonical": "Crab Nebula",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "pyxis"
     },
     {
       "id": "science-weather",
@@ -11724,7 +11701,8 @@
           "aliases": [],
           "popularity": 30262
         }
-      ]
+      ],
+      "plutoAnswerId": "flurries"
     },
     {
       "id": "science-number-1-to-100",
@@ -12535,7 +12513,8 @@
           ],
           "popularity": 100
         }
-      ]
+      ],
+      "plutoAnswerId": "20"
     },
     {
       "id": "science-prime-under-100",
@@ -12746,7 +12725,8 @@
           ],
           "popularity": 10
         }
-      ]
+      ],
+      "plutoAnswerId": "41"
     },
     {
       "id": "science-perfect-square-under-500",
@@ -12917,7 +12897,8 @@
           ],
           "popularity": 3
         }
-      ]
+      ],
+      "plutoAnswerId": "289"
     }
   ]
 }

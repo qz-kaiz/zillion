@@ -835,7 +835,8 @@
           "aliases": [],
           "popularity": 26957
         }
-      ]
+      ],
+      "plutoAnswerId": "arugula"
     },
     {
       "id": "food-fast-food-chain",
@@ -907,8 +908,7 @@
           "id": "in-n-out-burger",
           "canonical": "In-N-Out Burger",
           "aliases": [
-            "In-N-Out",
-            "In N Out"
+            "In-N-Out"
           ],
           "popularity": 56800
         },
@@ -1068,8 +1068,7 @@
           "id": "dunkin",
           "canonical": "Dunkin'",
           "aliases": [
-            "Dunkin Donuts",
-            "Dunkin' Donuts"
+            "Dunkin Donuts"
           ],
           "popularity": 46719
         },
@@ -1096,7 +1095,6 @@
           "canonical": "L&L Hawaiian Barbecue",
           "aliases": [
             "L&L",
-            "L and L",
             "L&L Drive-Inn"
           ],
           "popularity": 2540
@@ -1881,7 +1879,8 @@
           "aliases": [],
           "popularity": 1184
         }
-      ]
+      ],
+      "plutoAnswerId": "bahama-buck-s"
     },
     {
       "id": "food-breakfast-food",
@@ -2077,8 +2076,7 @@
           "id": "crepes",
           "canonical": "Crepes",
           "aliases": [
-            "crepe",
-            "crêpe"
+            "crepe"
           ],
           "popularity": 25619
         },
@@ -2862,7 +2860,8 @@
           "aliases": [],
           "popularity": 2676
         }
-      ]
+      ],
+      "plutoAnswerId": "zucchini-bread"
     },
     {
       "id": "food-ice-cream-flavor",
@@ -3770,7 +3769,8 @@
           "aliases": [],
           "popularity": 9103
         }
-      ]
+      ],
+      "plutoAnswerId": "chubby-hubby"
     },
     {
       "id": "food-candy",
@@ -3809,7 +3809,6 @@
           "canonical": "Reese's Peanut Butter Cups",
           "aliases": [
             "Reeses",
-            "Reese's",
             "Reese's Cups",
             "Reese's Sticks"
           ],
@@ -3833,8 +3832,7 @@
           "id": "hershey-bar",
           "canonical": "Hershey bar",
           "aliases": [
-            "Hershey's",
-            "Hersheys"
+            "Hershey's"
           ],
           "popularity": 10804
         },
@@ -5188,7 +5186,8 @@
           "aliases": [],
           "popularity": 442
         }
-      ]
+      ],
+      "plutoAnswerId": "kracie"
     },
     {
       "id": "food-condiment-or-sauce",
@@ -6279,7 +6278,8 @@
           "aliases": [],
           "popularity": 33059
         }
-      ]
+      ],
+      "plutoAnswerId": "tamarind-chutney"
     },
     {
       "id": "food-breakfast-cereal",
@@ -6435,8 +6435,7 @@
           "id": "frosted-mini-wheats",
           "canonical": "Frosted Mini-Wheats",
           "aliases": [
-            "Mini Wheats",
-            "Mini-Wheats"
+            "Mini Wheats"
           ],
           "popularity": 3418
         },
@@ -6879,7 +6878,8 @@
           "canonical": "Pop-Tarts Crunch",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "magic-spoon"
     },
     {
       "id": "food-pasta",
@@ -6961,7 +6961,6 @@
           "canonical": "Farfalle",
           "aliases": [
             "bow tie",
-            "bowtie",
             "bow ties",
             "Farfalline",
             "bow tie pasta"
@@ -7690,7 +7689,8 @@
           "canonical": "Bolognese",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "sedani"
     },
     {
       "id": "food-dessert",
@@ -9092,7 +9092,8 @@
           "aliases": [],
           "popularity": 17057
         }
-      ]
+      ],
+      "plutoAnswerId": "chocolate-haupia-pie"
     },
     {
       "id": "food-soda",
@@ -10155,7 +10156,8 @@
           "aliases": [],
           "popularity": 70829
         }
-      ]
+      ],
+      "plutoAnswerId": "sprecher"
     },
     {
       "id": "food-hawaiian-dish",
@@ -10176,8 +10178,7 @@
           "id": "spam-musubi",
           "canonical": "Spam musubi",
           "aliases": [
-            "musubi",
-            "Musubi"
+            "musubi"
           ],
           "popularity": 100
         },
@@ -10225,7 +10226,6 @@
           "canonical": "Lomi-lomi salmon",
           "aliases": [
             "lomi salmon",
-            "Lomi salmon",
             "Lomi lomi"
           ],
           "popularity": 30
@@ -10240,8 +10240,7 @@
           "id": "huli-huli-chicken",
           "canonical": "Huli-huli chicken",
           "aliases": [
-            "huli huli",
-            "Huli huli"
+            "huli huli"
           ],
           "popularity": 30
         },
@@ -11250,7 +11249,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "kulolo"
     },
     {
       "id": "food-dish-from-japan",
@@ -12272,7 +12272,8 @@
           "aliases": [],
           "popularity": 4687
         }
-      ]
+      ],
+      "plutoAnswerId": "soki-soba"
     },
     {
       "id": "food-dish-from-mexico",
@@ -13314,7 +13315,8 @@
           "aliases": [],
           "popularity": 2926
         }
-      ]
+      ],
+      "plutoAnswerId": "mulitas"
     },
     {
       "id": "food-dish-from-italy",
@@ -14373,7 +14375,8 @@
           "canonical": "Pici cacio e pepe",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "bomboloni"
     }
   ]
 }

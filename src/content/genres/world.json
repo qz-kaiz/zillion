@@ -354,7 +354,8 @@
           "aliases": [],
           "popularity": 205374
         }
-      ]
+      ],
+      "plutoAnswerId": "guinea-bissau"
     },
     {
       "id": "world-country-in-asia",
@@ -648,8 +649,7 @@
           "id": "turkey",
           "canonical": "Turkey",
           "aliases": [
-            "Turkiye",
-            "Türkiye"
+            "Turkiye"
           ],
           "popularity": 474475
         },
@@ -685,7 +685,8 @@
           "aliases": [],
           "popularity": 291616
         }
-      ]
+      ],
+      "plutoAnswerId": "kuwait"
     },
     {
       "id": "world-country-in-europe",
@@ -995,7 +996,8 @@
           "aliases": [],
           "popularity": 201184
         }
-      ]
+      ],
+      "plutoAnswerId": "san-marino"
     },
     {
       "id": "world-language",
@@ -2455,7 +2457,8 @@
           "aliases": [],
           "popularity": 2143
         }
-      ]
+      ],
+      "plutoAnswerId": "gilbertese"
     },
     {
       "id": "world-currency",
@@ -3885,7 +3888,8 @@
           "aliases": [],
           "popularity": 3332
         }
-      ]
+      ],
+      "plutoAnswerId": "samoan-tala"
     },
     {
       "id": "world-australian-animal",
@@ -5297,7 +5301,8 @@
           "aliases": [],
           "popularity": 17772
         }
-      ]
+      ],
+      "plutoAnswerId": "stick-nest-rat"
     },
     {
       "id": "world-ocean-or-sea",
@@ -6109,7 +6114,8 @@
           "aliases": [],
           "popularity": 16778
         }
-      ]
+      ],
+      "plutoAnswerId": "camotes-sea"
     },
     {
       "id": "world-island-nation",
@@ -6440,7 +6446,8 @@
           "aliases": [],
           "popularity": 563527
         }
-      ]
+      ],
+      "plutoAnswerId": "federated-states-of-micronesia"
     },
     {
       "id": "world-olympic-host-country",
@@ -6611,7 +6618,8 @@
           ],
           "popularity": 202283
         }
-      ]
+      ],
+      "plutoAnswerId": "yugoslavia"
     },
     {
       "id": "world-us-state",
@@ -6924,7 +6932,8 @@
           "aliases": [],
           "popularity": 169235
         }
-      ]
+      ],
+      "plutoAnswerId": "south-dakota"
     },
     {
       "id": "world-olympic-sport",
@@ -7928,7 +7937,8 @@
           "aliases": [],
           "popularity": 15958
         }
-      ]
+      ],
+      "plutoAnswerId": "pelota"
     }
   ]
 }

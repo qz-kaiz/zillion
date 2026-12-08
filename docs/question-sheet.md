@@ -4,13 +4,15 @@ The question bank lives in a Google Sheet, [Zillion question bank](https://docs.
 
 ## Tabs
 
-- **Questions**: ID, Genre, Prompt, Status (Live/Off), Time (sec), Source, then columns filled in for you: answer counts, the rarity model's estimates, Flags and Similar prompts.
+- **Questions**: ID, Genre, Prompt, Status (Live/Off), Time (sec), Source, then columns filled in for you: answer counts, the top answer's estimated share, the Pluto answer, how many answers land on Neptune, Flags and Similar prompts.
 - **Answers**: one row per valid answer. Question ID, Answer, Aliases (comma separated), Rarity (a planet you pick), Popularity (data), Est. planet, Status (Off removes it), Notes, Answer ID (keeps player counts attached; leave blank on new rows).
 - **Planets**: the share band and points for each planet.
 
 ## Rarity
 
 An answer's rarity comes from, in order: the planet picked in **Rarity** (the answer gets the share in the middle of that planet's band), then **Popularity (data)** (raw score; only ratios within a question matter), else it counts as a deep cut. A question with any picked planet is tagged `rarity:fixed`: its shares are worked out at import and used as they are (alpha 1, not scaled up to 100%).
+
+**One Pluto per prompt.** Each question has exactly one Pluto answer (`plutoAnswerId`): the answer picked as Pluto in Rarity, otherwise the answer with the lowest popularity (first on a tie). It always lands on Pluto; every other answer stops at Neptune, however rare. A second Pluto pick in one question is treated as Neptune, with a warning. The rule is applied in the game by `createOnePlutoRarityProvider`.
 
 ## Syncing
 
@@ -26,7 +28,7 @@ The older pipeline (`questions:build` from specs and cache, `build:hand` from ha
 
 ## Flags
 
-- **Easy Pluto**: 20+ answers land on Pluto (any player who knows a deep cut scores 100), or the model expects over 5% of players there.
-- **Pile-up**: over half the answers land on one planet other than Pluto.
+- **Pluto picked automatically**: other answers are exactly as rare as the automatic Pluto answer, so pick one in Rarity.
+- **Pile-up**: over half the answers land on one planet (usually Neptune, now that only one answer can reach Pluto).
 - **Narrow spread**: answers use five or fewer of the nine planets.
 - The tier rules from `TIER_RULES` (too few answers, top answer too flat or too big, no common answers, too few deep cuts).

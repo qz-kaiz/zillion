@@ -138,8 +138,7 @@
           "id": "vatican-city",
           "canonical": "Vatican City",
           "aliases": [
-            "the Vatican",
-            "Vatican"
+            "the Vatican"
           ],
           "popularity": 212472
         },
@@ -349,7 +348,7 @@
           "canonical": "Sacré-Cœur",
           "aliases": [
             "Sacre Coeur",
-            "Sacré-Cœur, Paris"
+            "Sacré-Cœur Paris"
           ],
           "popularity": 37152
         },
@@ -1032,7 +1031,8 @@
           "aliases": [],
           "popularity": 9950
         }
-      ]
+      ],
+      "plutoAnswerId": "gamla-stan"
     },
     {
       "id": "landmarks-us-national-park",
@@ -1432,7 +1432,8 @@
           "aliases": [],
           "popularity": 21651
         }
-      ]
+      ],
+      "plutoAnswerId": "kobuk-valley"
     },
     {
       "id": "landmarks-oahu",
@@ -1447,8 +1448,7 @@
           "id": "diamond-head",
           "canonical": "Diamond Head",
           "aliases": [
-            "Le'ahi",
-            "Leahi"
+            "Le'ahi"
           ],
           "popularity": 10568
         },
@@ -1544,8 +1544,7 @@
           "id": "byodo-in-temple",
           "canonical": "Byodo-In Temple",
           "aliases": [
-            "Byodo-In",
-            "Byodo In"
+            "Byodo-In"
           ]
         },
         {
@@ -1679,8 +1678,7 @@
           "id": "chinaman-s-hat",
           "canonical": "Chinaman's Hat",
           "aliases": [
-            "Mokoliʻi",
-            "Mokolii"
+            "Mokoliʻi"
           ],
           "popularity": 1746
         },
@@ -2141,7 +2139,8 @@
           "aliases": [],
           "popularity": 1480
         }
-      ]
+      ],
+      "plutoAnswerId": "mauna-lahilahi"
     },
     {
       "id": "landmarks-in-new-york-city",
@@ -3101,7 +3100,8 @@
           "aliases": [],
           "popularity": 38661
         }
-      ]
+      ],
+      "plutoAnswerId": "luna-park"
     },
     {
       "id": "landmarks-in-paris",
@@ -3796,7 +3796,8 @@
           "aliases": [],
           "popularity": 4518
         }
-      ]
+      ],
+      "plutoAnswerId": "pont-mirabeau"
     },
     {
       "id": "landmarks-in-london",
@@ -4647,7 +4648,8 @@
           "aliases": [],
           "popularity": 9214
         }
-      ]
+      ],
+      "plutoAnswerId": "columbia-road-flower-market"
     },
     {
       "id": "landmarks-bridge",
@@ -5838,7 +5840,8 @@
           "aliases": [],
           "popularity": 2225
         }
-      ]
+      ],
+      "plutoAnswerId": "seohae-bridge"
     },
     {
       "id": "landmarks-skyscraper",
@@ -7187,7 +7190,8 @@
           "aliases": [],
           "popularity": 1769
         }
-      ]
+      ],
+      "plutoAnswerId": "hon-kwok-city-center"
     },
     {
       "id": "landmarks-statue-or-monument",
@@ -7363,8 +7367,7 @@
           "id": "gateway-arch",
           "canonical": "Gateway Arch",
           "aliases": [
-            "St. Louis Arch",
-            "St Louis Arch"
+            "St. Louis Arch"
           ],
           "popularity": 53479
         },
@@ -8145,7 +8148,8 @@
           "aliases": [],
           "popularity": 19732
         }
-      ]
+      ],
+      "plutoAnswerId": "people-power-monument"
     },
     {
       "id": "landmarks-mountain-or-volcano",
@@ -8160,7 +8164,6 @@
           "id": "mount-everest",
           "canonical": "Mount Everest",
           "aliases": [
-            "Everest",
             "Everest"
           ],
           "popularity": 392626
@@ -8175,7 +8178,6 @@
           "id": "mount-kilimanjaro",
           "canonical": "Mount Kilimanjaro",
           "aliases": [
-            "Kilimanjaro",
             "Kilimanjaro"
           ],
           "popularity": 121822
@@ -8185,8 +8187,7 @@
           "canonical": "Mount Fuji",
           "aliases": [
             "Fuji",
-            "Fujisan",
-            "Fuji"
+            "Fujisan"
           ],
           "popularity": 111909
         },
@@ -8214,7 +8215,6 @@
           "id": "mount-rainier",
           "canonical": "Mount Rainier",
           "aliases": [
-            "Rainier",
             "Rainier"
           ],
           "popularity": 71418
@@ -8224,8 +8224,7 @@
           "canonical": "Mount St. Helens",
           "aliases": [
             "Mount Saint Helens",
-            "St Helens",
-            "St. Helens"
+            "St Helens"
           ],
           "popularity": 121238
         },
@@ -8233,7 +8232,6 @@
           "id": "mount-vesuvius",
           "canonical": "Mount Vesuvius",
           "aliases": [
-            "Vesuvius",
             "Vesuvius"
           ],
           "popularity": 83082
@@ -8242,7 +8240,6 @@
           "id": "mount-etna",
           "canonical": "Mount Etna",
           "aliases": [
-            "Etna",
             "Etna"
           ],
           "popularity": 52799
@@ -8281,8 +8278,7 @@
           "id": "diamond-head",
           "canonical": "Diamond Head",
           "aliases": [
-            "Le'ahi",
-            "Leahi"
+            "Le'ahi"
           ],
           "popularity": 10568
         },
@@ -9599,7 +9595,8 @@
           "aliases": [],
           "popularity": 21514
         }
-      ]
+      ],
+      "plutoAnswerId": "granite-peak"
     },
     {
       "id": "landmarks-museum",
@@ -11047,7 +11044,8 @@
           "aliases": [],
           "popularity": 2795
         }
-      ]
+      ],
+      "plutoAnswerId": "hawaii-state-art-museum"
     },
     {
       "id": "landmarks-theme-park",
@@ -11074,7 +11072,6 @@
           "id": "walt-disney-world",
           "canonical": "Walt Disney World",
           "aliases": [
-            "Disney World",
             "Disney World"
           ],
           "popularity": 72912
@@ -11185,7 +11182,6 @@
           "id": "six-flags-magic-mountain",
           "canonical": "Six Flags Magic Mountain",
           "aliases": [
-            "Magic Mountain",
             "Magic Mountain"
           ],
           "popularity": 22499
@@ -11299,7 +11295,6 @@
           "canonical": "PortAventura World",
           "aliases": [
             "PortAventura",
-            "Port Aventura",
             "Ferrari Land"
           ],
           "popularity": 5233
@@ -12179,7 +12174,8 @@
           "canonical": "Disneyland Park",
           "aliases": []
         }
-      ]
+      ],
+      "plutoAnswerId": "luna-park"
     },
     {
       "id": "landmarks-stadium",
@@ -12246,8 +12242,7 @@
           "id": "maracana-stadium",
           "canonical": "Maracanã Stadium",
           "aliases": [
-            "Maracana",
-            "Maracanã"
+            "Maracana"
           ],
           "popularity": 29476
         },
@@ -12312,8 +12307,7 @@
           "id": "michigan-stadium",
           "canonical": "Michigan Stadium",
           "aliases": [
-            "The Big House",
-            "Big House"
+            "The Big House"
           ],
           "popularity": 40414
         },
@@ -12461,8 +12455,7 @@
           "id": "beijing-national-stadium",
           "canonical": "Beijing National Stadium",
           "aliases": [
-            "Bird's Nest",
-            "Birds Nest"
+            "Bird's Nest"
           ],
           "popularity": 11475
         },
@@ -13898,7 +13891,8 @@
           "aliases": [],
           "popularity": 11043
         }
-      ]
+      ],
+      "plutoAnswerId": "hans-l-orange-park"
     },
     {
       "id": "landmarks-castle-or-palace",
@@ -13920,7 +13914,6 @@
           "canonical": "Palace of Versailles",
           "aliases": [
             "Versailles",
-            "Versailles",
             "Château de Versailles"
           ],
           "popularity": 95561
@@ -13929,7 +13922,6 @@
           "id": "neuschwanstein-castle",
           "canonical": "Neuschwanstein Castle",
           "aliases": [
-            "Neuschwanstein",
             "Neuschwanstein"
           ],
           "popularity": 105822
@@ -14056,8 +14048,7 @@
           "id": "bran-castle",
           "canonical": "Bran Castle",
           "aliases": [
-            "Dracula's Castle",
-            "Draculas Castle"
+            "Dracula's Castle"
           ],
           "popularity": 35195
         },
@@ -15577,7 +15568,8 @@
           "aliases": [],
           "popularity": 5946
         }
-      ]
+      ],
+      "plutoAnswerId": "palazzo-ducale"
     }
   ]
 }

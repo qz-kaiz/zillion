@@ -55,6 +55,17 @@ describe('fromSheet', () => {
     expect(destinationFor(shares.one!)!.name).toBe('Moon');
   });
 
+  it('names one Pluto answer: the picked one, else the rarest', () => {
+    expect(genres.get('science-math')![0]!.plutoAnswerId).toBe('two');
+    expect(genres.get('world')![0]!.plutoAnswerId).toBe('beta');
+    const two = fromSheet([qRow({ ID: 'world-p', Prompt: 'p' })], [
+      aRow('world-p', 'X', { Rarity: 'Pluto' }),
+      aRow('world-p', 'Y', { Rarity: 'Pluto' }),
+    ]);
+    expect(two.genres.get('world')![0]!.plutoAnswerId).toBe('x');
+    expect(two.warnings.some((w) => w.includes('second Pluto'))).toBe(true);
+  });
+
   it('drops an alias that belongs to another answer, with a warning', () => {
     expect(genres.get('science-math')![0]!.validAnswers[1]!.aliases).toEqual([]);
     expect(warnings.some((w) => w.includes('"One"'))).toBe(true);
@@ -92,7 +103,7 @@ describe('toSheet', () => {
     const qs = fromCsv(toCsv(Object.keys(sheet.questions[0]!), sheet.questions)) as Partial<QuestionRow>[];
     const as = fromCsv(toCsv(Object.keys(sheet.answers[0]!), sheet.answers)) as Partial<AnswerRow>[];
     const [back] = fromSheet(qs, as).genres.get('world')!;
-    expect(back).toEqual({ ...q, validAnswers: [{ ...q.validAnswers[0]!, aliases: ['Ay Eh'] }, q.validAnswers[1]] });
+    expect(back).toEqual({ ...q, validAnswers: [{ ...q.validAnswers[0]!, aliases: ['Ay Eh'] }, q.validAnswers[1]], plutoAnswerId: 'a' });
   });
 });
 

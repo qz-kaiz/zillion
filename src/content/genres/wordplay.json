@@ -1210,7 +1210,8 @@
           "aliases": [],
           "popularity": 2.195142
         }
-      ]
+      ],
+      "plutoAnswerId": "monet"
     },
     {
       "id": "wordplay-rhymes-with-light",
@@ -1869,7 +1870,8 @@
           "aliases": [],
           "popularity": 1.735842
         }
-      ]
+      ],
+      "plutoAnswerId": "meteorite"
     },
     {
       "id": "wordplay-rhymes-with-cake",
@@ -2126,7 +2128,8 @@
           "aliases": [],
           "popularity": 1.004309
         }
-      ]
+      ],
+      "plutoAnswerId": "pancake"
     },
     {
       "id": "wordplay-rhymes-with-bear",
@@ -2713,7 +2716,8 @@
           "aliases": [],
           "popularity": 2.358556
         }
-      ]
+      ],
+      "plutoAnswerId": "mair"
     },
     {
       "id": "wordplay-starts-with-qu",
@@ -3216,7 +3220,8 @@
           "aliases": [],
           "popularity": 3.450698
         }
-      ]
+      ],
+      "plutoAnswerId": "quiver"
     },
     {
       "id": "wordplay-ends-with-ock",
@@ -3551,7 +3556,8 @@
           "aliases": [],
           "popularity": 0.736091
         }
-      ]
+      ],
+      "plutoAnswerId": "fock"
     },
     {
       "id": "wordplay-contains-zz",
@@ -4030,7 +4036,8 @@
           "aliases": [],
           "popularity": 0.12192
         }
-      ]
+      ],
+      "plutoAnswerId": "guzzling"
     },
     {
       "id": "wordplay-ends-with-ful",
@@ -4677,7 +4684,8 @@
           "aliases": [],
           "popularity": 0.314536
         }
-      ]
+      ],
+      "plutoAnswerId": "baleful"
     },
     {
       "id": "wordplay-before-ball",
@@ -4988,8 +4996,7 @@
           "id": "poke",
           "canonical": "Poke",
           "aliases": [
-            "Pokeball",
-            "Poké Ball"
+            "Pokeball"
           ],
           "popularity": 10
         },
@@ -5377,7 +5384,8 @@
           "aliases": [],
           "popularity": 3
         }
-      ]
+      ],
+      "plutoAnswerId": "butter"
     },
     {
       "id": "wordplay-compound-sun",
@@ -5840,7 +5848,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "sunfish"
     },
     {
       "id": "wordplay-compound-fire",
@@ -6397,7 +6406,8 @@
           "aliases": [],
           "popularity": 3
         }
-      ]
+      ],
+      "plutoAnswerId": "fireboat"
     },
     {
       "id": "wordplay-three-letter-animal",
@@ -6684,7 +6694,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "kid"
     },
     {
       "id": "wordplay-synonym-happy",
@@ -7103,7 +7114,8 @@
           "aliases": [],
           "popularity": 17.528519
         }
-      ]
+      ],
+      "plutoAnswerId": "amped"
     },
     {
       "id": "wordplay-synonym-big",
@@ -7414,7 +7426,8 @@
           "aliases": [],
           "popularity": 1.805615
         }
-      ]
+      ],
+      "plutoAnswerId": "ginormous"
     },
     {
       "id": "wordplay-palindrome",
@@ -7813,7 +7826,8 @@
           "aliases": [],
           "popularity": 0.447844
         }
-      ]
+      ],
+      "plutoAnswerId": "repaper"
     },
     {
       "id": "wordplay-food-starting-with-p",
@@ -8924,7 +8938,8 @@
           "aliases": [],
           "popularity": 1
         }
-      ]
+      ],
+      "plutoAnswerId": "prosciutto"
     }
   ]
 }

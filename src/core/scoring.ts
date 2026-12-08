@@ -1,6 +1,6 @@
 // All score math lives here. Pure functions, no I/O.
 
-import type { Answer, AnswerId, RarityStats } from './model';
+import type { Answer, AnswerId, Question, RarityStats } from './model';
 
 export const MAX_POINTS = 100;
 
@@ -55,4 +55,52 @@ export function destinationFor(share: number | null): Destination | null {
 export function destinationIndex(share: number | null): number {
   const d = destinationFor(share);
   return d ? DESTINATIONS.indexOf(d) : -1;
+}
+
+/** Smallest share that still lands on Neptune: every answer but the designated Pluto is held at or above it. */
+const NEPTUNE_FLOOR = DESTINATIONS.find((d) => d.id === 'neptune')!.minShare;
+/** Largest share the designated Pluto answer is shown with, safely inside Pluto's band. */
+const PLUTO_CEILING = NEPTUNE_FLOOR / 2;
+
+/**
+ * Each prompt has exactly one Pluto answer: question.plutoAnswerId when it
+ * names a valid answer, otherwise the answer with the lowest popularity
+ * (the first one, on a tie; unscored answers only when nothing is scored, the
+ * last answer then). Null for a question with no answers.
+ */
+export function designatedPluto(question: Pick<Question, 'validAnswers' | 'plutoAnswerId'>): AnswerId | null {
+  const answers = question.validAnswers;
+  if (question.plutoAnswerId && answers.some((a) => a.id === question.plutoAnswerId)) return question.plutoAnswerId;
+  let best: AnswerId | null = null;
+  let lowest = Infinity;
+  for (const a of answers) {
+    const p = a.popularity;
+    if (typeof p === 'number' && Number.isFinite(p) && p > 0 && p < lowest) {
+      lowest = p;
+      best = a.id;
+    }
+  }
+  return best ?? answers[answers.length - 1]?.id ?? null;
+}
+
+/**
+ * The share an answer is played with, given that only the designated answer
+ * may land on Pluto: that one is held inside Pluto's band, every other answer
+ * at Neptune or commoner.
+ */
+export function playedShare(share: number, isPluto: boolean): number {
+  return isPluto ? Math.min(share, PLUTO_CEILING) : Math.max(share, NEPTUNE_FLOOR);
+}
+
+/**
+ * RarityStats rewritten so shareOf() follows the one-Pluto rule for every
+ * answer id in `answerIds` (ids missing from the stats count as 0).
+ */
+export function withOnePluto(stats: RarityStats, answerIds: readonly AnswerId[], plutoId: AnswerId | null): RarityStats {
+  const total = stats.total > 0 ? stats.total : 1;
+  const counts: Record<AnswerId, number> = {};
+  for (const id of new Set([...Object.keys(stats.counts), ...answerIds])) {
+    counts[id] = playedShare(shareOf({ ...stats, total }, id), id === plutoId) * total;
+  }
+  return { ...stats, counts, total };
 }

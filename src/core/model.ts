@@ -27,6 +27,12 @@ export interface Question {
   tags: string[];
   timeLimitSec: number;
   validAnswers: ValidAnswer[];
+  /**
+   * The one answer that lands on Pluto. Every other answer stops at Neptune at
+   * most. When unset (or not a valid answer id), the rarest answer by
+   * popularity is used (see designatedPluto in core/scoring.ts).
+   */
+  plutoAnswerId?: AnswerId;
 }
 
 export interface QuestionBank {

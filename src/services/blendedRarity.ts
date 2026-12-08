@@ -8,24 +8,14 @@ export interface BlendOptions {
    * counts outweigh the estimate once a question has about 50 answers.
    */
   priorWeight?: number;
-  /**
-   * How much the asking player's own answer counts, added to every answer's
-   * count (and once to the total). An answer nobody has given yet is then at
-   * least selfWeight / (total + selfWeight + k) common. With the defaults, a
-   * deep cut can reach Saturn at first, Uranus after about 15 real answers to
-   * the question, Neptune after about 65 and Pluto after about 600. 0 turns this off.
-   */
-  selfWeight?: number;
   onError?: (err: unknown) => void;
 }
 
 export const DEFAULT_PRIOR_WEIGHT = 50;
-export const DEFAULT_SELF_WEIGHT = 0.5;
 
 /**
  * Blends real counts with a prior so rarity makes sense before many people
- * have played, and counts the asking player in:
- * share = (count + s + k × priorShare) / (total + s + k).
+ * have played: share = (count + k × priorShare) / (total + k).
  * If the real backend fails, the prior alone is used and the game carries on.
  */
 export function createBlendedRarityProvider(
@@ -34,7 +24,6 @@ export function createBlendedRarityProvider(
   opts: BlendOptions = {},
 ): RarityProvider {
   const k = opts.priorWeight ?? DEFAULT_PRIOR_WEIGHT;
-  const self = opts.selfWeight ?? DEFAULT_SELF_WEIGHT;
   const report = opts.onError ?? (() => {});
 
   return {
@@ -49,9 +38,9 @@ export function createBlendedRarityProvider(
       const ids = new Set([...Object.keys(p.counts), ...Object.keys(r.counts)]);
       const counts: Record<string, number> = {};
       for (const id of ids) {
-        counts[id] = (r.counts[id] ?? 0) + (p.total > 0 ? k * shareOf(p, id) : 0) + self;
+        counts[id] = (r.counts[id] ?? 0) + (p.total > 0 ? k * shareOf(p, id) : 0);
       }
-      return { questionId, counts, total: r.total + (p.total > 0 ? k : 0) + self };
+      return { questionId, counts, total: r.total + (p.total > 0 ? k : 0) };
     },
     async recordAnswer(submission) {
       if (!real.recordAnswer) return;

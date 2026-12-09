@@ -18,6 +18,9 @@ import { NAME_MAX } from '../core/name';
 import { countdownText } from '../core/daily';
 import type { BoardRow, DailyResult, LeaderboardService, SubmitOutcome } from '../services/leaderboard';
 import { retro3d } from './retro';
+import type { Streak } from '../core/streak';
+import type { ShareInput } from '../core/share';
+import { shareButton, shareCard, streakBadge, streakLine, yesterdayPanel, type YesterdayData } from './dailyExtras';
 
 export type SessionFactory = () => GameSession | Promise<GameSession>;
 
@@ -45,6 +48,10 @@ export interface DailyHooks {
   finish(result: DailyResult): Promise<SubmitOutcome | null>;
   board: LeaderboardService;
   playerId: string;
+  /** This device's play streak as of today. */
+  streak?(): Streak;
+  /** Yesterday's rarest answer per prompt, for the home screen. */
+  yesterday?(): Promise<YesterdayData | null>;
 }
 
 export interface AppOptions {
@@ -223,6 +230,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         orbit,
         blast,
         status,
+        daily?.streak ? streakLine(daily.streak()) : null,
+        homeShare(daily),
         opts.onParty
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
           : null,
@@ -236,6 +245,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
               h('button', { class: 'link-btn inline', type: 'button', onclick: () => show(entranceScreen()) }, 'change'),
             )
           : null,
+        daily?.yesterday ? yesterdayPanel(daily.yesterday()) : null,
       ),
       daily ? homeBoard(daily) : null,
       h('p', { class: 'start-foot' }, '★ one in a zillion ★'),
@@ -527,6 +537,8 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
 
     let bottom: HTMLElement;
     let rankLine: HTMLElement | null = null;
+    let extra: HTMLElement | null = null;
+    let badge: HTMLElement | null = null;
     if (run.kind === 'daily' && opts.daily) {
       const daily = opts.daily;
       const r = run;
@@ -549,9 +561,19 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       if (!pending) pending = Promise.resolve(newSession());
       const line = h('p', { class: 'daily-rank' }, 'Sending your score…');
       rankLine = line;
+      let rank: ShareInput['rank'] = null;
       void r.outcome.then((o) => {
+        if (o) rank = { rank: o.rank, players: o.players };
         line.textContent = o ? `#${o.rank} of ${o.players} today` : 'Leaderboard offline: your score is saved on this device.';
       });
+      extra = shareCard(() => ({
+        key: r.key,
+        score: total,
+        planets: answers.map((a) => destinationFor(a.share)?.id ?? ''),
+        streak: daily.streak?.().current,
+        rank,
+      }));
+      badge = daily.streak ? streakBadge(daily.streak()) : null;
       bottom = h(
         'div',
         { class: 'bottom-bar two' },
@@ -585,7 +607,9 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
               )
             : null,
           rankLine,
+          badge,
         ),
+        extra,
         h('ol', { class: 'results' }, ...rows),
         bottom,
       ),
@@ -619,6 +643,24 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         );
       }),
     );
+  }
+
+  /** What a saved Daily result shares as. */
+  function shareInputFor(r: DailyResult): ShareInput {
+    return {
+      key: r.key,
+      score: r.score,
+      planets: r.answers.map((a) => a.planet),
+      streak: opts.daily?.streak?.().current,
+      rank: r.rank ?? null,
+    };
+  }
+
+  /** "Share today's result" on the home screen, once today's Daily is played. */
+  function homeShare(daily: DailyHooks | undefined): HTMLElement | null {
+    const mine = daily?.saved(daily.key());
+    if (!mine || !mine.answers.length) return null;
+    return shareButton(() => shareInputFor(daily!.saved(daily!.key()) ?? mine), 'link-btn inline home-share', 'Share today’s result');
   }
 
   /** Home screen leaderboard: always visible, Today / All time. */

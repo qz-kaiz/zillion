@@ -13,7 +13,10 @@ import { createSupabaseRarityProvider } from './services/supabaseRarity';
 import { fetchAnswerAdditions } from './services/answerAdditions';
 import { applyAdditions } from './core/additions';
 import { mountApp, type SoloApp } from './ui/app';
-import { dailyKey, dailyQuestions, msUntilNextDaily } from './core/daily';
+import { dailyKey, dailyQuestions, msUntilNextDaily, shiftKey } from './core/daily';
+import { rarestAnswers } from './core/reveal';
+import { createDailyReveal } from './services/dailyReveal';
+import { currentStreak, recordPlayedDay } from './services/streak';
 import { createSupabaseLeaderboard, saveDaily, savedDaily } from './services/leaderboard';
 import { mountParty, type PartyApp } from './ui/party/partyApp';
 import { PartyController, promptsAvailable } from './services/partyController';
@@ -64,6 +67,24 @@ const content: Promise<{ questions: readonly Question[]; rarity: RarityProvider 
 });
 const player = localPlayer();
 const board = createSupabaseLeaderboard({ url: SUPABASE_URL, key: SUPABASE_KEY });
+const reveal = createDailyReveal({ url: SUPABASE_URL, key: SUPABASE_KEY, stats: real });
+
+// Streaks started with this feature: count a Daily this device already
+// played today or yesterday.
+{
+  const today = dailyKey(Date.now());
+  for (const k of [shiftKey(today, -1), today]) if (savedDaily(k)) recordPlayedDay(k);
+}
+
+async function yesterdayRarest() {
+  const { questions } = await content;
+  const today = dailyKey(Date.now());
+  const key = shiftKey(today, -1);
+  const ids = dailyQuestions(questions, key);
+  const day = await reveal.counts(key, ids);
+  // A prompt that is also in today's set is left out: no spoilers.
+  return { key, source: day.source, players: day.players, rows: rarestAnswers(questions, ids, day.counts, dailyQuestions(questions, today)) };
+}
 
 const root = document.querySelector<HTMLElement>('#app')!;
 // Add ?local to the address to test Rocket Party across tabs on one device.
@@ -117,9 +138,12 @@ function solo() {
         },
         saved: (key) => savedDaily(key),
         finish: async (result) => {
+          recordPlayedDay(result.key);
           saveDaily(result);
           try {
-            return await board.submit(player.id, result);
+            const out = await board.submit(player.id, result);
+            if (out.rank > 0) saveDaily({ ...result, rank: { rank: out.rank, players: out.players } });
+            return out;
           } catch (err) {
             tracker.track('backend_error', { op: 'daily', msg: cleanMessage(err) });
             return null;
@@ -127,6 +151,12 @@ function solo() {
         },
         board,
         playerId: player.id,
+        streak: () => currentStreak(dailyKey(Date.now())),
+        yesterday: () =>
+          yesterdayRarest().catch((err) => {
+            tracker.track('backend_error', { op: 'reveal', msg: cleanMessage(err) });
+            return null;
+          }),
       },
     },
   );

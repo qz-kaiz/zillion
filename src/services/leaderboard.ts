@@ -17,6 +17,8 @@ export interface DailyResult {
   score: number;
   plutos: number;
   answers: DailyAnswerSummary[];
+  /** Where this score placed, once the board answered (this device only). */
+  rank?: { rank: number; players: number };
 }
 
 export interface BoardRow {

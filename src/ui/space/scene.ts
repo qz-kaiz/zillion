@@ -178,12 +178,17 @@ export class SpaceScene {
     this.tow = null;
     if (opts.destination >= 0 && opts.cargo?.trim()) {
       const a = this.towAnchor();
-      this.tow = new TowBox(opts.cargo, this.scale, {
-        floor: (x) => this.groundAt(x),
-        anchor: { x: a.x, y: a.y - this.camY },
-        padHalf: 10,
-        minX: 3,
-      });
+      this.tow = new TowBox(
+        opts.cargo,
+        this.scale,
+        {
+          floor: (x) => this.groundAt(x),
+          anchor: { x: a.x, y: a.y - this.camY },
+          padHalf: 10,
+          minX: 3,
+        },
+        DESTINATIONS[opts.destination]?.id,
+      );
     }
     if (opts.destination < 0) {
       this.mode = 'abort';

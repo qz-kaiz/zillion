@@ -1,8 +1,9 @@
 // The answer box the solo rocket tows on a string after a valid answer: a
 // small galaxy-gradient card with a thin border and the answer in the pixel
 // font. Just before the rocket settles into orbit it lets go, and the box
-// glides onto the top of the planet and stays there; the text then turns
-// from white to the planet's colour. Rope physics live in ./tether.
+// glides onto the top of the planet and stays there. The box wears the
+// colour of the planet it will land on from the start (border, text and
+// glow), so nothing changes colour on landing. Rope physics live in ./tether.
 
 import type { DestinationId } from '../../core/scoring';
 import { Tether, type Vec } from './tether';
@@ -21,7 +22,6 @@ export const LANDING_TEXT_COLOR: Record<DestinationId, string> = {
 };
 
 const FONT_STACK = "'Pixelify Sans', 'Pixel Symbols', ui-monospace, monospace";
-const COLOR_MS = 650;
 /** Release to touchdown on the planet. */
 export const DROP_MS = 2000;
 const ROPE_FADE_MS = 450;
@@ -72,8 +72,11 @@ export class TowBox {
     readonly text: string,
     private artPx: number,
     ground?: TowGround,
+    /** The planet this box will land on: its colour from the first frame. */
+    landing?: DestinationId,
   ) {
     this.textCss = text.trim().slice(0, 40);
+    if (landing) this.landColor = LANDING_TEXT_COLOR[landing];
     this.measure();
     if (!ground) {
       this.tether = new Tether({ ropeLength: 22, boxHeight: this.hgt, segments: 9 });
@@ -159,7 +162,8 @@ export class TowBox {
   private plant(now: number) {
     this.state = 'planted';
     this.plantAt = now;
-    if (this.destId) this.landColor = LANDING_TEXT_COLOR[this.destId];
+    // A box made without its planet takes the colour where it lands.
+    if (!this.landColor && this.destId) this.landColor = LANDING_TEXT_COLOR[this.destId];
   }
 
   /**
@@ -174,7 +178,7 @@ export class TowBox {
     if (this.state === 'towed') {
       this.drawRope(ctx, this.tether.rope(anchor), 1, base);
       const { top, angle } = this.tether.box(anchor);
-      this.drawCard(ctx, top.x, top.y, angle, false, 1, 1, now, k, base);
+      this.drawCard(ctx, top.x, top.y, angle, false, 1, 1, k, base);
       return;
     }
 
@@ -198,7 +202,7 @@ export class TowBox {
         const my = (anchor.y + y) / 2 + 5;
         this.drawRope(ctx, [anchor, { x: mx, y: my }, { x, y }], ropeA, base);
       }
-      this.drawCard(ctx, x, y, angle, false, 1, 1, now, k, base);
+      this.drawCard(ctx, x, y, angle, false, 1, 1, k, base);
       return;
     }
 
@@ -207,7 +211,7 @@ export class TowBox {
     const wob = Math.sin(t * Math.PI * 2.5) * Math.pow(1 - t, 2);
     const sy = 1 - 0.16 * wob;
     const sx = 1 + 0.1 * wob;
-    this.drawCard(ctx, restX, restY + this.hgt, 0, true, sx, sy, now, k, base);
+    this.drawCard(ctx, restX, restY + this.hgt, 0, true, sx, sy, k, base);
   }
 
   private drawRope(ctx: CanvasRenderingContext2D, pts: Vec[], alpha: number, base: number) {
@@ -238,11 +242,9 @@ export class TowBox {
     fromBottom: boolean,
     sx: number,
     sy: number,
-    now: number,
     k: number,
     base: number,
   ) {
-    const s = this.landColor ? Math.min(1, (now - this.plantAt) / COLOR_MS) : 0;
     const w = this.w;
     const hh = this.hgt;
     const x = -w / 2;
@@ -253,10 +255,10 @@ export class TowBox {
     ctx.scale(sx, sy);
     if (fromBottom) ctx.translate(0, -hh);
 
-    // Landing glow in the planet's colour.
+    // A soft glow in the planet's colour.
     if (this.landColor) {
       ctx.shadowColor = this.landColor;
-      ctx.shadowBlur = (4 + 10 * (1 - s)) * k;
+      ctx.shadowBlur = 4 * k;
     } else {
       ctx.shadowColor = 'rgba(0,0,0,0.6)';
       ctx.shadowBlur = 3 * k;
@@ -291,7 +293,7 @@ export class TowBox {
     ctx.fillRect(x, 0, w, hh);
 
     // Thin border, and the eyelet where the string ties on.
-    const border = this.landColor ? mix('#cfc8ff', this.landColor, s * 0.8) : '#cfc8ff';
+    const border = this.landColor ? mix('#cfc8ff', this.landColor, 0.8) : '#cfc8ff';
     ctx.strokeStyle = border;
     ctx.globalAlpha = base * 0.85;
     ctx.lineWidth = 0.4;
@@ -302,14 +304,14 @@ export class TowBox {
       ctx.fillRect(-0.5, -0.6, 1, 0.8);
     }
 
-    // The answer, white then the planet's colour. Drawn in device pixels,
+    // The answer, in the planet's colour. Drawn in device pixels,
     // glyph by glyph, at a whole-pixel size so the spacing never drifts.
     ctx.translate(0, hh / 2 + 0.3);
     ctx.scale(1 / k, 1 / k);
     const fontDev = Math.max(6, Math.round((this.cssFont / this.artPx) * k));
     const adv = this.charAdvances(fontDev);
     const total = adv.reduce((a, b) => a + b, 0);
-    ctx.fillStyle = this.landColor ? mix('#ffffff', this.landColor, s) : '#ffffff';
+    ctx.fillStyle = this.landColor ?? '#ffffff';
     ctx.font = `600 ${fontDev}px ${FONT_STACK}`;
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';

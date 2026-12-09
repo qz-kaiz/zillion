@@ -1275,7 +1275,7 @@
           "id": "hawaiian",
           "canonical": "Hawaiian",
           "aliases": [],
-          "popularity": 93000390
+          "popularity": 11489
         },
         {
           "id": "samoan",
@@ -11337,7 +11337,7 @@
           "id": "wailuku",
           "canonical": "Wailuku",
           "aliases": [],
-          "popularity": 9550
+          "popularity": 2823
         },
         {
           "id": "han",
@@ -11939,7 +11939,7 @@
           "aliases": [
             "Waiau"
           ],
-          "popularity": 9700
+          "popularity": 2880
         },
         {
           "id": "lake-ladoga",
@@ -15048,7 +15048,7 @@
           "id": "hawaiiloa",
           "canonical": "Hawaiiloa",
           "aliases": [],
-          "popularity": 9740
+          "popularity": 2877
         },
         {
           "id": "mau-piailug",
@@ -15775,7 +15775,7 @@
           "aliases": [
             "Hawaiian Kingdom"
           ],
-          "popularity": 9720
+          "popularity": 2874
         },
         {
           "id": "ming-dynasty",
@@ -16073,7 +16073,7 @@
           "id": "kamehameha-day",
           "canonical": "Kamehameha Day",
           "aliases": [],
-          "popularity": 9780
+          "popularity": 944
         },
         {
           "id": "lei-day",
@@ -17269,7 +17269,7 @@
             "Kamehameha I",
             "Kamehameha the Great"
           ],
-          "popularity": 1996000
+          "popularity": 2859
         },
         {
           "id": "henry-viii",
@@ -17506,7 +17506,7 @@
           "id": "kamehameha-iii",
           "canonical": "Kamehameha III",
           "aliases": [],
-          "popularity": 2889
+          "popularity": 2859
         },
         {
           "id": "queen-emma",

@@ -817,7 +817,7 @@
           "id": "portuguese-sausage",
           "canonical": "Portuguese sausage",
           "aliases": [],
-          "popularity": 55189186
+          "popularity": 1826
         },
         {
           "id": "teriyaki-chicken",
@@ -1090,7 +1090,7 @@
           "id": "zippy-s",
           "canonical": "Zippy's",
           "aliases": [],
-          "popularity": 55189186
+          "popularity": 5046
         },
         {
           "id": "l-and-l-hawaiian-barbecue",
@@ -1099,7 +1099,7 @@
             "L&L",
             "L&L Drive-Inn"
           ],
-          "popularity": 38780950
+          "popularity": 5046
         },
         {
           "id": "teriyaki-madness",
@@ -2114,19 +2114,19 @@
           "aliases": [
             "musubi"
           ],
-          "popularity": 18644
+          "popularity": 2080
         },
         {
           "id": "loco-moco",
           "canonical": "Loco moco",
           "aliases": [],
-          "popularity": 12243
+          "popularity": 2080
         },
         {
           "id": "portuguese-sausage",
           "canonical": "Portuguese sausage",
           "aliases": [],
-          "popularity": 6437
+          "popularity": 2080
         },
         {
           "id": "breakfast-sandwich",
@@ -2177,7 +2177,7 @@
           "aliases": [
             "malasadas"
           ],
-          "popularity": 6872
+          "popularity": 2080
         },
         {
           "id": "pop-tarts",
@@ -3139,7 +3139,7 @@
           "id": "haupia",
           "canonical": "Haupia",
           "aliases": [],
-          "popularity": 55189186
+          "popularity": 1.5
         },
         {
           "id": "kona-coffee",
@@ -3668,7 +3668,7 @@
           "id": "li-hing-mui",
           "canonical": "Li hing mui",
           "aliases": [],
-          "popularity": 7028
+          "popularity": 1.5
         },
         {
           "id": "azuki",
@@ -4266,7 +4266,7 @@
           "aliases": [
             "li hing"
           ],
-          "popularity": 30681945
+          "popularity": 1.5
         },
         {
           "id": "white-rabbit",
@@ -5265,7 +5265,7 @@
           "id": "crack-seed",
           "canonical": "Crack seed",
           "aliases": [],
-          "popularity": 31268851
+          "popularity": 1.5
         },
         {
           "id": "li-hing-gummy-bears",
@@ -5285,7 +5285,7 @@
           "id": "hawaiian-host",
           "canonical": "Hawaiian Host",
           "aliases": [],
-          "popularity": 674
+          "popularity": 1.5
         }
       ],
       "plutoAnswerId": "whatchamacallit"
@@ -6343,7 +6343,7 @@
           "aliases": [
             "li hing"
           ],
-          "popularity": 7910
+          "popularity": 1.5
         },
         {
           "id": "chili-pepper-water",
@@ -7320,7 +7320,7 @@
           "id": "saimin",
           "canonical": "Saimin",
           "aliases": [],
-          "popularity": 5950
+          "popularity": 1.5
         },
         {
           "id": "lo-mein",
@@ -7945,7 +7945,7 @@
             "shaved ice",
             "Hawaiian shave ice"
           ],
-          "popularity": 74174520
+          "popularity": 1382
         },
         {
           "id": "malasada",
@@ -7953,13 +7953,13 @@
           "aliases": [
             "malasadas"
           ],
-          "popularity": 35358557
+          "popularity": 1382
         },
         {
           "id": "haupia",
           "canonical": "Haupia",
           "aliases": [],
-          "popularity": 78090099
+          "popularity": 1382
         },
         {
           "id": "butter-mochi",
@@ -9267,7 +9267,7 @@
           "id": "spam-musubi",
           "canonical": "Spam musubi",
           "aliases": [],
-          "popularity": 16565
+          "popularity": 1382
         }
       ],
       "plutoAnswerId": "coco-puffs"
@@ -9561,7 +9561,7 @@
           "id": "hawaiian-sun",
           "canonical": "Hawaiian Sun",
           "aliases": [],
-          "popularity": 46837194
+          "popularity": 1.5
         },
         {
           "id": "la-croix",
@@ -10257,7 +10257,7 @@
           "id": "aloha-maid",
           "canonical": "Aloha Maid",
           "aliases": [],
-          "popularity": 45475185
+          "popularity": 1.5
         },
         {
           "id": "pepsi-blue",
@@ -10385,7 +10385,8 @@
           "id": "spam-musubi",
           "canonical": "Spam musubi",
           "aliases": [
-            "musubi"
+            "musubi",
+            "Spam masubi"
           ],
           "popularity": 100
         },
@@ -10602,7 +10603,8 @@
           "id": "okinawan-sweet-potato",
           "canonical": "Okinawan sweet potato",
           "aliases": [
-            "sweet potato"
+            "sweet potato",
+            "Purple sweet potato"
           ],
           "popularity": 1
         },
@@ -10632,7 +10634,7 @@
           "id": "lumpia",
           "canonical": "Lumpia",
           "aliases": [],
-          "popularity": 1
+          "popularity": 10
         },
         {
           "id": "chili-and-rice",
@@ -10692,7 +10694,7 @@
           "aliases": [
             "Portuguese sausage eggs and rice"
           ],
-          "popularity": 3
+          "popularity": 10
         },
         {
           "id": "furikake-salmon",
@@ -10851,12 +10853,6 @@
           "popularity": 30
         },
         {
-          "id": "spam-masubi",
-          "canonical": "Spam masubi",
-          "aliases": [],
-          "popularity": 3
-        },
-        {
           "id": "bento",
           "canonical": "Bento",
           "aliases": [],
@@ -10989,15 +10985,11 @@
           "popularity": 1
         },
         {
-          "id": "kim-chee",
-          "canonical": "Kim chee",
-          "aliases": [],
-          "popularity": 10
-        },
-        {
           "id": "kimchi",
           "canonical": "Kimchi",
-          "aliases": [],
+          "aliases": [
+            "Kim chee"
+          ],
           "popularity": 10
         },
         {
@@ -11013,15 +11005,11 @@
           "popularity": 3
         },
         {
-          "id": "musubi-with-ume",
-          "canonical": "Musubi with ume",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
           "id": "ume-musubi",
           "canonical": "Ume musubi",
-          "aliases": [],
+          "aliases": [
+            "Musubi with ume"
+          ],
           "popularity": 1
         },
         {
@@ -11297,19 +11285,9 @@
         {
           "id": "ulu",
           "canonical": "Ulu",
-          "aliases": [],
-          "popularity": 3
-        },
-        {
-          "id": "breadfruit",
-          "canonical": "Breadfruit",
-          "aliases": [],
-          "popularity": 3
-        },
-        {
-          "id": "purple-sweet-potato",
-          "canonical": "Purple sweet potato",
-          "aliases": [],
+          "aliases": [
+            "Breadfruit"
+          ],
           "popularity": 3
         },
         {
@@ -12491,13 +12469,13 @@
           "id": "spam-musubi",
           "canonical": "Spam musubi",
           "aliases": [],
-          "popularity": 36986382
+          "popularity": 1.5
         },
         {
           "id": "saimin",
           "canonical": "Saimin",
           "aliases": [],
-          "popularity": 8305
+          "popularity": 1.5
         }
       ],
       "plutoAnswerId": "shoyu-ramen"
@@ -16500,7 +16478,7 @@
           "id": "saimin",
           "canonical": "Saimin",
           "aliases": [],
-          "popularity": 99400
+          "popularity": 2862
         },
         {
           "id": "minestrone",
@@ -17309,7 +17287,7 @@
           "id": "haupia-cake",
           "canonical": "Haupia cake",
           "aliases": [],
-          "popularity": 9730
+          "popularity": 2871
         },
         {
           "id": "mochi-cake",
@@ -17876,7 +17854,7 @@
           "aliases": [
             "Alaea salt"
           ],
-          "popularity": 9660
+          "popularity": 2853
         },
         {
           "id": "star-anise",
@@ -20297,7 +20275,7 @@
           "id": "maui-style",
           "canonical": "Maui Style",
           "aliases": [],
-          "popularity": 29580
+          "popularity": 2865
         },
         {
           "id": "kitchen-cooked",
@@ -20459,7 +20437,7 @@
           "id": "hawaiian-chips",
           "canonical": "Hawaiian Chips",
           "aliases": [],
-          "popularity": 2877
+          "popularity": 2865
         },
         {
           "id": "ruffles-ridges",
@@ -20957,7 +20935,7 @@
           "id": "mamaki",
           "canonical": "Mamaki",
           "aliases": [],
-          "popularity": 9760
+          "popularity": 2883
         },
         {
           "id": "arnold-palmer",
@@ -21461,7 +21439,7 @@
           "id": "spam-musubi",
           "canonical": "Spam musubi",
           "aliases": [],
-          "popularity": 29640
+          "popularity": 2871
         },
         {
           "id": "inari",
@@ -21858,13 +21836,13 @@
           "aliases": [
             "Wahoo"
           ],
-          "popularity": 9770
+          "popularity": 2868
         },
         {
           "id": "opakapaka",
           "canonical": "Opakapaka",
           "aliases": [],
-          "popularity": 9760
+          "popularity": 2868
         },
         {
           "id": "crawfish",
@@ -22057,7 +22035,7 @@
           "id": "kona-crab",
           "canonical": "Kona crab",
           "aliases": [],
-          "popularity": 2892
+          "popularity": 2868
         },
         {
           "id": "slipper-lobster",
@@ -22443,7 +22421,7 @@
           "id": "maui-onion",
           "canonical": "Maui onion",
           "aliases": [],
-          "popularity": 9830
+          "popularity": 2907
         },
         {
           "id": "papaya-seed",
@@ -22584,7 +22562,7 @@
           "id": "malasada",
           "canonical": "Malasada",
           "aliases": [],
-          "popularity": 99800
+          "popularity": 2892
         },
         {
           "id": "jelly",
@@ -22873,7 +22851,7 @@
           "aliases": [
             "Haupia"
           ],
-          "popularity": 99400
+          "popularity": 2886
         },
         {
           "id": "lemon-meringue",
@@ -22977,7 +22955,7 @@
           "id": "lilikoi-chiffon",
           "canonical": "Lilikoi chiffon",
           "aliases": [],
-          "popularity": 9770
+          "popularity": 2886
         },
         {
           "id": "cottage-pie",
@@ -23205,7 +23183,7 @@
           "id": "zippy-s",
           "canonical": "Zippy's",
           "aliases": [],
-          "popularity": 29580
+          "popularity": 2871
         },
         {
           "id": "ruby-tuesday",
@@ -24449,7 +24427,7 @@
           "id": "li-hing-mui",
           "canonical": "Li hing mui",
           "aliases": [],
-          "popularity": 2910
+          "popularity": 2877
         },
         {
           "id": "dragon-fruit",
@@ -25073,7 +25051,7 @@
           "id": "lilikoi",
           "canonical": "Lilikoi",
           "aliases": [],
-          "popularity": 9710
+          "popularity": 2868
         },
         {
           "id": "butter-mochi",

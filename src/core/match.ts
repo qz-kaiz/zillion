@@ -1,6 +1,22 @@
 import type { AnswerId, Question } from './model';
 import { compactKey, editDistance, keyVariants, normalize, typoAllowance } from './normalize';
 
+// Category words players add or leave off a name ("Gobi Desert" for Gobi,
+// "Qing" for Qing dynasty, "Volcanoes National Park" for Volcanoes). Dropped
+// from the player's text, these let an exact spelling match.
+const INPUT_GENERIC = /\b(national park|national monument|desert|lake|dynasty|empire|mount|mt|mountain|volcano|beach|island|islands|river|zoo|aquarium|museum|city|state)\b/g;
+// Dropped from an answer's own spellings too, only where the rest can't mean
+// anything else: "Qing dynasty" also matches "qing", "Lake Zurich" "zurich".
+const ANSWER_GENERIC = /\b(desert|lake|dynasty|empire|national park|mount|mt)\b/g;
+
+/** Compact keys for `text` with the category words in `pattern` removed (none if nothing changes). */
+function withoutGeneric(text: string, pattern: RegExp): string[] {
+  const base = normalize(text);
+  const stripped = base.replace(pattern, ' ').replace(/\s+/g, ' ').trim();
+  if (stripped === base || stripped.replace(/ /g, '').length < 3) return [];
+  return [stripped.replace(/ /g, '')];
+}
+
 export type MatchKind = 'exact' | 'fuzzy' | 'autocorrect' | 'none';
 
 export interface MatchResult {
@@ -34,6 +50,21 @@ export function createMatcher(question: Question): Matcher {
       if (key) exact.set(key, a.id);
     }
   }
+  // Short forms without category words, unless the genre is wordplay (where
+  // "lake" or "mount" is the point) or the short form is another answer's.
+  if (!question.tags.includes('genre:wordplay')) {
+    const shortForms = new Map<string, AnswerId | null>();
+    for (const a of question.validAnswers) {
+      for (const spelling of [a.canonical, ...a.aliases]) {
+        for (const k of withoutGeneric(spelling, ANSWER_GENERIC)) {
+          if (exact.has(k)) continue;
+          const seen = shortForms.get(k);
+          shortForms.set(k, seen === undefined || seen === a.id ? a.id : null);
+        }
+      }
+    }
+    for (const [k, id] of shortForms) if (id) exact.set(k, id);
+  }
   const entries = [...exact.entries()];
 
   // Autocorrect candidates: every compact spelling with its answer's order and popularity.
@@ -53,6 +84,14 @@ export function createMatcher(question: Question): Matcher {
       for (const v of variants) {
         const id = exact.get(v);
         if (id) return { answerId: id, kind: 'exact' };
+      }
+      if (!question.tags.includes('genre:wordplay')) {
+        for (const k of withoutGeneric(raw, INPUT_GENERIC)) {
+          for (const v of keyVariants(k)) {
+            const id = exact.get(v);
+            if (id) return { answerId: id, kind: 'exact' };
+          }
+        }
       }
 
       // Fuzzy: find the closest spelling within the typo allowance. If the

@@ -677,7 +677,8 @@
           "aliases": [
             "Brewers"
           ],
-          "popularity": 51495895
+          "popularity": 51495895,
+          "planet": "mercury"
         },
         {
           "id": "minnesota-twins",
@@ -2591,7 +2592,9 @@
         {
           "id": "toy-story",
           "canonical": "Toy Story",
-          "aliases": [],
+          "aliases": [
+            "Toy Story 1"
+          ],
           "popularity": 535886731
         },
         {
@@ -2657,7 +2660,9 @@
         {
           "id": "cars",
           "canonical": "Cars",
-          "aliases": [],
+          "aliases": [
+            "Cars 1"
+          ],
           "popularity": 138414549
         },
         {
@@ -5416,6 +5421,32 @@
           "id": "bubbly",
           "canonical": "Bubbly",
           "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "shut-it-down",
+          "canonical": "Shut It Down",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "resistance",
+          "canonical": "Resistance",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jungle",
+          "canonical": "Jungle",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "cece-s-interlude",
+          "canonical": "Cece's Interlude",
+          "aliases": [
+            "Cece Interlude"
+          ],
           "popularity": 1
         }
       ],
@@ -23726,6 +23757,36 @@
           "aliases": [],
           "popularity": 939,
           "planet": "pluto"
+        },
+        {
+          "id": "rick-ross",
+          "canonical": "Rick Ross",
+          "aliases": [],
+          "popularity": 9735
+        },
+        {
+          "id": "lil-peep",
+          "canonical": "Lil Peep",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "lil-tecca",
+          "canonical": "Lil Tecca",
+          "aliases": [],
+          "popularity": 2863
+        },
+        {
+          "id": "warren-g",
+          "canonical": "Warren G",
+          "aliases": [],
+          "popularity": 2845
+        },
+        {
+          "id": "tay-k",
+          "canonical": "Tay-K",
+          "aliases": [],
+          "popularity": 942
         }
       ],
       "plutoAnswerId": "kool-keith"
@@ -24069,6 +24130,12 @@
           "aliases": [],
           "popularity": 947,
           "planet": "pluto"
+        },
+        {
+          "id": "katseye",
+          "canonical": "Katseye",
+          "aliases": [],
+          "popularity": 950
         }
       ],
       "plutoAnswerId": "shinhwa"
@@ -24450,6 +24517,14 @@
           "aliases": [],
           "popularity": 940,
           "planet": "pluto"
+        },
+        {
+          "id": "the-addams-family",
+          "canonical": "The Addams Family",
+          "aliases": [
+            "Adams Family"
+          ],
+          "popularity": 2884
         }
       ],
       "plutoAnswerId": "urinetown"
@@ -27733,6 +27808,12 @@
           "aliases": [],
           "popularity": 935,
           "planet": "pluto"
+        },
+        {
+          "id": "hanson",
+          "canonical": "Hanson",
+          "aliases": [],
+          "popularity": 2856
         }
       ],
       "plutoAnswerId": "husker-du"

@@ -17930,6 +17930,13 @@
           "aliases": [],
           "popularity": 937,
           "planet": "pluto"
+        },
+        {
+          "id": "lmao",
+          "canonical": "LMAO",
+          "aliases": [],
+          "popularity": 9685,
+          "planet": "mercury"
         }
       ],
       "plutoAnswerId": "snafu"

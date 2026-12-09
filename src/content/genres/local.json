@@ -1458,6 +1458,41 @@
           "canonical": "Vibe Coding: Code, Create & Launch with AI",
           "aliases": [],
           "popularity": 1
+        },
+        {
+          "id": "jrotc",
+          "canonical": "JROTC",
+          "aliases": [],
+          "popularity": 3,
+          "planet": "neptune"
+        },
+        {
+          "id": "college-guidance",
+          "canonical": "College Guidance",
+          "aliases": [],
+          "popularity": 3,
+          "planet": "mercury"
+        },
+        {
+          "id": "dance",
+          "canonical": "Dance",
+          "aliases": [],
+          "popularity": 3,
+          "planet": "jupiter"
+        },
+        {
+          "id": "ke-kilohana",
+          "canonical": "Ke Kilohana",
+          "aliases": [],
+          "popularity": 3,
+          "planet": "mars"
+        },
+        {
+          "id": "culinary-chem",
+          "canonical": "Culinary Chem",
+          "aliases": [],
+          "popularity": 3,
+          "planet": "jupiter"
         }
       ],
       "plutoAnswerId": "queer-ya-historical-fiction"

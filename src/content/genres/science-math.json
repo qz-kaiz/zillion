@@ -6936,6 +6936,12 @@
           "canonical": "Diopter",
           "aliases": [],
           "popularity": 39215
+        },
+        {
+          "id": "zeptosecond",
+          "canonical": "Zeptosecond",
+          "aliases": [],
+          "popularity": 12334
         }
       ],
       "plutoAnswerId": "erg"
@@ -14607,6 +14613,14 @@
           "aliases": [],
           "popularity": 933,
           "planet": "pluto"
+        },
+        {
+          "id": "flying-fish",
+          "canonical": "Flying fish",
+          "aliases": [
+            "Malolo"
+          ],
+          "popularity": 2850
         }
       ],
       "plutoAnswerId": "weke"
@@ -16152,7 +16166,9 @@
         {
           "id": "opihi",
           "canonical": "Opihi",
-          "aliases": [],
+          "aliases": [
+            "Limpet"
+          ],
           "popularity": 2838
         },
         {
@@ -16197,6 +16213,14 @@
           "aliases": [],
           "popularity": 939,
           "planet": "pluto"
+        },
+        {
+          "id": "sea-pickle",
+          "canonical": "Sea pickle",
+          "aliases": [
+            "Pyrosome"
+          ],
+          "popularity": 942
         }
       ],
       "plutoAnswerId": "yeti-crab"
@@ -16333,7 +16357,9 @@
         {
           "id": "leopard-shark",
           "canonical": "Leopard shark",
-          "aliases": [],
+          "aliases": [
+            "Leopard"
+          ],
           "popularity": 9810
         },
         {
@@ -16907,6 +16933,12 @@
           "aliases": [],
           "popularity": 932,
           "planet": "pluto"
+        },
+        {
+          "id": "acacia",
+          "canonical": "Acacia",
+          "aliases": [],
+          "popularity": 9560
         }
       ],
       "plutoAnswerId": "loulu"
@@ -18044,6 +18076,35 @@
           "aliases": [],
           "popularity": 938,
           "planet": "pluto"
+        },
+        {
+          "id": "small-intestine",
+          "canonical": "Small intestine",
+          "aliases": [
+            "Intestine",
+            "Intestines"
+          ],
+          "popularity": 9725
+        },
+        {
+          "id": "big-toe",
+          "canonical": "Big toe",
+          "aliases": [],
+          "popularity": 6245
+        },
+        {
+          "id": "cornea",
+          "canonical": "Cornea",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "metacarpal",
+          "canonical": "Metacarpal",
+          "aliases": [
+            "Fifth metacarpal"
+          ],
+          "popularity": 941
         }
       ],
       "plutoAnswerId": "tragus"
@@ -21535,7 +21596,9 @@
         {
           "id": "vitamin-c",
           "canonical": "Vitamin C",
-          "aliases": [],
+          "aliases": [
+            "C"
+          ],
           "popularity": 2000000
         },
         {
@@ -21621,7 +21684,9 @@
         {
           "id": "omega-3",
           "canonical": "Omega-3",
-          "aliases": [],
+          "aliases": [
+            "Fish oil"
+          ],
           "popularity": 29580
         },
         {

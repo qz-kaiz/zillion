@@ -1,0 +1,498 @@
+{
+ "note": "Dec 9: from player answers",
+ "aliases": [
+  [
+   "landmarks-landmark-in-tokyo",
+   "imperial-palace",
+   [
+    "Palace",
+    "Tokyo Imperial Palace"
+   ]
+  ],
+  [
+   "landmarks-mountain-or-volcano",
+   "mont-blanc",
+   [
+    "Blanc"
+   ]
+  ],
+  [
+   "landmarks-statue-or-monument",
+   "christ-the-redeemer",
+   [
+    "Jesus statue",
+    "Jesus",
+    "Cristo Redentor",
+    "Rio Jesus"
+   ]
+  ],
+  [
+   "food-dish-from-korea",
+   "japchae",
+   [
+    "Glass noodles"
+   ]
+  ],
+  [
+   "food-dish-from-korea",
+   "mandu",
+   [
+    "Korean dumplings",
+    "Dumpling"
+   ]
+  ],
+  [
+   "food-dish-from-korea",
+   "haemul-pajeon",
+   [
+    "Seafood pancake"
+   ]
+  ],
+  [
+   "food-dessert",
+   "shave-ice",
+   [
+    "Hawaiian shave ice"
+   ]
+  ],
+  [
+   "food-dish-from-france",
+   "escargot",
+   [
+    "Snails"
+   ]
+  ],
+  [
+   "science-math-vitamin-or-mineral-nutrient",
+   "vitamin-c",
+   [
+    "C"
+   ]
+  ],
+  [
+   "science-math-vitamin-or-mineral-nutrient",
+   "omega-3",
+   [
+    "Fish oil"
+   ]
+  ],
+  [
+   "world-island-nation",
+   "sao-tome-and-principe",
+   [
+    "Principe"
+   ]
+  ],
+  [
+   "food-spice-or-herb",
+   "pepper",
+   [
+    "White pepper"
+   ]
+  ],
+  [
+   "science-math-type-of-shark",
+   "leopard-shark",
+   [
+    "Leopard"
+   ]
+  ],
+  [
+   "landmarks-famous-ancient-ruin-or-archaeological-site",
+   "valley-of-the-kings",
+   [
+    "King Tut's tomb",
+    "Tutankhamun's tomb"
+   ]
+  ],
+  [
+   "landmarks-in-london",
+   "london-eye",
+   [
+    "Ferris wheel"
+   ]
+  ],
+  [
+   "landmarks-theme-park",
+   "six-flags",
+   [
+    "6 Flags"
+   ]
+  ],
+  [
+   "landmarks-famous-street-or-road",
+   "hollywood-boulevard",
+   [
+    "Hollywood",
+    "Hollywood Blvd"
+   ]
+  ],
+  [
+   "landmarks-stadium",
+   "angel-stadium",
+   [
+    "Angels Stadium"
+   ]
+  ],
+  [
+   "world-us-president",
+   "john-adams",
+   [
+    "Adams"
+   ]
+  ],
+  [
+   "food-sandwich",
+   "turkey",
+   [
+    "Turkey and provolone",
+    "Turkey provolone"
+   ]
+  ],
+  [
+   "entertainment-disney-pixar-movie",
+   "cars",
+   [
+    "Cars 1"
+   ]
+  ],
+  [
+   "entertainment-disney-pixar-movie",
+   "toy-story",
+   [
+    "Toy Story 1"
+   ]
+  ],
+  [
+   "science-math-sea-creature",
+   "opihi",
+   [
+    "Limpet"
+   ]
+  ]
+ ],
+ "rarity": [
+  [
+   "world-50-biggest-cities-in-the-united-states",
+   "honolulu",
+   "Moon"
+  ],
+  [
+   "entertainment-mlb-team",
+   "milwaukee-brewers",
+   "Mercury"
+  ]
+ ],
+ "accepted": [
+  [
+   "food-dish-from-china",
+   "Rice",
+   "",
+   "Moon",
+   "rice"
+  ],
+  [
+   "local-class-you-can-take-at-punahou",
+   "JROTC",
+   "",
+   "Neptune",
+   "jrotc"
+  ],
+  [
+   "landmarks-landmark-in-tokyo",
+   "Kyoto",
+   "",
+   "Jupiter",
+   "kyoto"
+  ],
+  [
+   "local-class-you-can-take-at-punahou",
+   "College Guidance",
+   "",
+   "Mercury",
+   "college-guidance"
+  ],
+  [
+   "local-class-you-can-take-at-punahou",
+   "Dance",
+   "",
+   "Jupiter",
+   "dance"
+  ],
+  [
+   "local-class-you-can-take-at-punahou",
+   "Ke Kilohana",
+   "",
+   "Mars",
+   "ke-kilohana"
+  ],
+  [
+   "local-class-you-can-take-at-punahou",
+   "Culinary Chem",
+   "",
+   "Jupiter",
+   "culinary-chem"
+  ],
+  [
+   "wordplay-common-acronym-or-abbreviation",
+   "LMAO",
+   "",
+   "Mercury",
+   "lmao"
+  ]
+ ],
+ "new": [
+  [
+   "food-kind-of-seafood",
+   "Prawn",
+   "Tahitian prawn",
+   "Mercury"
+  ],
+  [
+   "food-kind-of-seafood",
+   "King crab",
+   "Alaskan king crab",
+   "Venus"
+  ],
+  [
+   "food-kind-of-seafood",
+   "Seaweed",
+   "Kelp, Limu, Nori, Dried seaweed, Dried kelp",
+   "Jupiter"
+  ],
+  [
+   "food-kind-of-seafood",
+   "Kona crab",
+   "",
+   "Saturn"
+  ],
+  [
+   "food-kind-of-seafood",
+   "Slipper lobster",
+   "",
+   "Uranus"
+  ],
+  [
+   "food-kind-of-seafood",
+   "Krill",
+   "",
+   "Neptune"
+  ],
+  [
+   "landmarks-landmark-in-tokyo",
+   "Azabu-Juban",
+   "Juban, Azabu Juban",
+   "Uranus"
+  ],
+  [
+   "food-dish-from-china",
+   "Rice cake",
+   "Nian gao, Ricecake",
+   "Saturn"
+  ],
+  [
+   "food-dish-from-china",
+   "Beijing beef",
+   "",
+   "Uranus"
+  ],
+  [
+   "food-ice-cream-flavor",
+   "Biscoff",
+   "Lotus Biscoff",
+   "Saturn"
+  ],
+  [
+   "food-ice-cream-flavor",
+   "Yuzu",
+   "",
+   "Uranus"
+  ],
+  [
+   "food-ice-cream-flavor",
+   "Gold Medal Ribbon",
+   "",
+   "Neptune"
+  ],
+  [
+   "food-type-of-cookie",
+   "Almond cookie",
+   "Almond",
+   "Jupiter"
+  ],
+  [
+   "food-type-of-cookie",
+   "Pecan sandies",
+   "Pecan, Pecan cookie",
+   "Saturn"
+  ],
+  [
+   "food-type-of-cookie",
+   "Meringue cookie",
+   "Meringue",
+   "Uranus"
+  ],
+  [
+   "food-type-of-cookie",
+   "S'mores cookie",
+   "S'mores, Smores",
+   "Uranus"
+  ],
+  [
+   "science-math-tree",
+   "Acacia",
+   "",
+   "Jupiter"
+  ],
+  [
+   "science-math-fish",
+   "Flying fish",
+   "Malolo",
+   "Saturn"
+  ],
+  [
+   "science-math-sea-creature",
+   "Sea pickle",
+   "Pyrosome",
+   "Neptune"
+  ],
+  [
+   "science-math-part-of-the-human-body",
+   "Small intestine",
+   "Intestine, Intestines",
+   "Venus"
+  ],
+  [
+   "science-math-part-of-the-human-body",
+   "Big toe",
+   "",
+   "Jupiter"
+  ],
+  [
+   "science-math-part-of-the-human-body",
+   "Cornea",
+   "",
+   "Saturn"
+  ],
+  [
+   "science-math-part-of-the-human-body",
+   "Metacarpal",
+   "Fifth metacarpal",
+   "Neptune"
+  ],
+  [
+   "science-unit-of-measurement",
+   "Zeptosecond",
+   "",
+   "Neptune"
+  ],
+  [
+   "landmarks-famous-landmark-in-the-united-states",
+   "Lake Tahoe",
+   "Tahoe",
+   "Jupiter"
+  ],
+  [
+   "landmarks-famous-landmark-in-the-united-states",
+   "Redwood National Park",
+   "Redwoods, Redwood forest",
+   "Saturn"
+  ],
+  [
+   "landmarks-famous-zoo-or-aquarium",
+   "San Francisco Zoo",
+   "",
+   "Uranus"
+  ],
+  [
+   "landmarks-museum",
+   "Palace of Versailles",
+   "Versailles",
+   "Jupiter"
+  ],
+  [
+   "world-empire-from-history",
+   "Bulgarian Empire",
+   "Bulgarian",
+   "Uranus"
+  ],
+  [
+   "world-lake",
+   "Lake Zurich",
+   "Zurichsee",
+   "Saturn"
+  ],
+  [
+   "entertainment-famous-rapper",
+   "Rick Ross",
+   "",
+   "Venus"
+  ],
+  [
+   "entertainment-famous-rapper",
+   "Lil Peep",
+   "",
+   "Mars"
+  ],
+  [
+   "entertainment-famous-rapper",
+   "Lil Tecca",
+   "",
+   "Saturn"
+  ],
+  [
+   "entertainment-famous-rapper",
+   "Warren G",
+   "",
+   "Uranus"
+  ],
+  [
+   "entertainment-famous-rapper",
+   "Tay-K",
+   "",
+   "Neptune"
+  ],
+  [
+   "entertainment-song-by-drake",
+   "Shut It Down",
+   "",
+   "Uranus"
+  ],
+  [
+   "entertainment-song-by-drake",
+   "Resistance",
+   "",
+   "Uranus"
+  ],
+  [
+   "entertainment-song-by-drake",
+   "Jungle",
+   "",
+   "Uranus"
+  ],
+  [
+   "entertainment-song-by-drake",
+   "Cece's Interlude",
+   "Cece Interlude",
+   "Neptune"
+  ],
+  [
+   "entertainment-broadway-musical",
+   "The Addams Family",
+   "Adams Family",
+   "Jupiter"
+  ],
+  [
+   "entertainment-famous-band",
+   "Hanson",
+   "",
+   "Saturn"
+  ],
+  [
+   "entertainment-k-pop-group",
+   "Katseye",
+   "",
+   "Neptune"
+  ]
+ ]
+}

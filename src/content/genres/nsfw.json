@@ -728,6 +728,23 @@
           "aliases": [],
           "popularity": 500,
           "planet": "pluto"
+        },
+        {
+          "id": "cali-clear",
+          "canonical": "Cali Clear",
+          "aliases": [
+            "Cali Clears",
+            "Cali Clear Carts"
+          ],
+          "popularity": 400000
+        },
+        {
+          "id": "clean-carts",
+          "canonical": "Clean Carts",
+          "aliases": [
+            "Clean Cart"
+          ],
+          "popularity": 250000
         }
       ],
       "plutoAnswerId": "drankz",

@@ -58,6 +58,13 @@ export interface Question {
    * football players), where autocorrect would accept almost any made-up name.
    */
   strictMatch?: true;
+  /**
+   * 'deep' spreads the answers toward the far planets: only answers an editor
+   * picked for the Moon land there, and most of the rest go to Mars through
+   * Neptune (see DEEP_PLANET_BANDS in core/bands.ts). For prompts where nearly
+   * every answer is a real feat, such as naming a current high school player.
+   */
+  spread?: 'deep';
 }
 
 export interface QuestionBank {

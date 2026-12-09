@@ -14132,6 +14132,7 @@
       ],
       "plutoAnswerId": "kaizen-cuyno",
       "strictMatch": true,
+      "spread": "deep",
       "dailyFrom": "2026-12-09"
     },
     {

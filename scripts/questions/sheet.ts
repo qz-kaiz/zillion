@@ -42,6 +42,9 @@ export const QUESTION_COLUMNS = [
   // "strict" turns off autocorrect for the prompt (Question.strictMatch), for
   // long lists of real names where autocorrect would accept made-up ones.
   'Match',
+  // "deep" keeps the Moon for picked answers only and sends most of the rest
+  // to Mars through Neptune (Question.spread).
+  'Spread',
 ] as const;
 
 export const ANSWER_COLUMNS = [
@@ -172,6 +175,7 @@ export function toSheet(questions: Question[]): { questions: QuestionRow[]; answ
       Notes: '',
       Family: q.family ?? '',
       Match: q.strictMatch ? 'strict' : '',
+      Spread: q.spread ?? '',
     });
     for (const a of q.validAnswers) {
       aRows.push({
@@ -243,7 +247,13 @@ export function fromSheet(qRows: Partial<QuestionRow>[], aRows: Partial<AnswerRo
     const built = buildQuestion(id, genre, prompt, Number.isFinite(time) && time > 0 ? time : DEFAULT_TIME_SEC, source, rows, warnings);
     const family = slug((r.Family ?? '').trim());
     const strict = /^strict$/i.test((r.Match ?? '').trim());
-    genres.get(genre)!.push({ ...built, ...(family ? { family } : {}), ...(strict ? { strictMatch: true as const } : {}) });
+    const deep = /^deep$/i.test((r.Spread ?? '').trim());
+    genres.get(genre)!.push({
+      ...built,
+      ...(family ? { family } : {}),
+      ...(strict ? { strictMatch: true as const } : {}),
+      ...(deep ? { spread: 'deep' as const } : {}),
+    });
   });
   for (const id of answersFor.keys()) {
     if (!known.has(id)) warnings.push(`Answers for unknown question ID "${id}" were skipped`);

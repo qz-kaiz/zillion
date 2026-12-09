@@ -10859,7 +10859,7 @@
           "id": "hokule-a",
           "canonical": "Hōkūleʻa",
           "aliases": [],
-          "popularity": 34599963
+          "popularity": 1.5
         },
         {
           "id": "milky-way",
@@ -13840,7 +13840,7 @@
           "aliases": [
             "Hawaiian goose"
           ],
-          "popularity": 29400
+          "popularity": 2805
         },
         {
           "id": "mynah",
@@ -14106,13 +14106,13 @@
           "aliases": [
             "Pacific golden plover"
           ],
-          "popularity": 2811
+          "popularity": 2805
         },
         {
           "id": "apapane",
           "canonical": "Apapane",
           "aliases": [],
-          "popularity": 2808
+          "popularity": 2805
         },
         {
           "id": "iiwi",
@@ -14227,7 +14227,7 @@
           "id": "ahi",
           "canonical": "Ahi",
           "aliases": [],
-          "popularity": 99400
+          "popularity": 2823
         },
         {
           "id": "trout",
@@ -14307,7 +14307,7 @@
             "Humuhumu",
             "Reef triggerfish"
           ],
-          "popularity": 29460
+          "popularity": 2823
         },
         {
           "id": "stingray",
@@ -14393,13 +14393,13 @@
           "aliases": [
             "Wahoo"
           ],
-          "popularity": 9680
+          "popularity": 2823
         },
         {
           "id": "opakapaka",
           "canonical": "Opakapaka",
           "aliases": [],
-          "popularity": 9670
+          "popularity": 2823
         },
         {
           "id": "butterflyfish",
@@ -16169,7 +16169,7 @@
           "aliases": [
             "Limpet"
           ],
-          "popularity": 2838
+          "popularity": 945
         },
         {
           "id": "vampire-squid",
@@ -16625,7 +16625,7 @@
           "id": "koa",
           "canonical": "Koa",
           "aliases": [],
-          "popularity": 29460
+          "popularity": 2820
         },
         {
           "id": "ohia",
@@ -16633,7 +16633,7 @@
           "aliases": [
             "Ohia lehua"
           ],
-          "popularity": 29430
+          "popularity": 2820
         },
         {
           "id": "mango-tree",
@@ -16735,7 +16735,7 @@
           "id": "kukui",
           "canonical": "Kukui",
           "aliases": [],
-          "popularity": 9640
+          "popularity": 2820
         },
         {
           "id": "rainbow-eucalyptus",
@@ -16869,13 +16869,13 @@
           "id": "kiawe",
           "canonical": "Kiawe",
           "aliases": [],
-          "popularity": 2826
+          "popularity": 2820
         },
         {
           "id": "milo",
           "canonical": "Milo",
           "aliases": [],
-          "popularity": 2823
+          "popularity": 2820
         },
         {
           "id": "hau",
@@ -17070,7 +17070,7 @@
           "id": "pikake",
           "canonical": "Pikake",
           "aliases": [],
-          "popularity": 29430
+          "popularity": 2829
         },
         {
           "id": "hydrangea",
@@ -17186,7 +17186,7 @@
           "aliases": [
             "Ohia lehua"
           ],
-          "popularity": 9620
+          "popularity": 2829
         },
         {
           "id": "tuberose",

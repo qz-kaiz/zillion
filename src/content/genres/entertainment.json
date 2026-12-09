@@ -1726,7 +1726,7 @@
             "Hawaii Rainbow Warriors",
             "Rainbow Warriors"
           ],
-          "popularity": 57254534
+          "popularity": 17179
         },
         {
           "id": "san-diego-state",
@@ -23915,7 +23915,7 @@
           "id": "ipu",
           "canonical": "Ipu",
           "aliases": [],
-          "popularity": 9670
+          "popularity": 2835
         },
         {
           "id": "synthesizer",
@@ -24029,7 +24029,7 @@
           "id": "uli-uli",
           "canonical": "Uli uli",
           "aliases": [],
-          "popularity": 2844
+          "popularity": 2835
         },
         {
           "id": "ohe-hano-ihu",
@@ -24037,13 +24037,13 @@
           "aliases": [
             "Nose flute"
           ],
-          "popularity": 2841
+          "popularity": 2835
         },
         {
           "id": "pahu",
           "canonical": "Pahu",
           "aliases": [],
-          "popularity": 2838
+          "popularity": 2835
         },
         {
           "id": "taiko",
@@ -28856,7 +28856,7 @@
           "id": "kolohe-kai",
           "canonical": "Kolohe Kai",
           "aliases": [],
-          "popularity": 2832
+          "popularity": 2829
         },
         {
           "id": "three-plus",

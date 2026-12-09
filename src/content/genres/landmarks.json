@@ -1451,7 +1451,8 @@
           "id": "diamond-head",
           "canonical": "Diamond Head",
           "aliases": [
-            "Le'ahi"
+            "Le'ahi",
+            "Diamond Head State Monument"
           ],
           "popularity": 1000000000
         },
@@ -1499,7 +1500,7 @@
           "aliases": [
             "Duke statue"
           ],
-          "popularity": 1
+          "popularity": 30117820
         },
         {
           "id": "aloha-tower",
@@ -1563,7 +1564,9 @@
         {
           "id": "dole-plantation",
           "canonical": "Dole Plantation",
-          "aliases": [],
+          "aliases": [
+            "Dole Plantation Pineapple Garden Maze"
+          ],
           "popularity": 199371866
         },
         {
@@ -1621,7 +1624,9 @@
         {
           "id": "kailua-beach",
           "canonical": "Kailua Beach",
-          "aliases": [],
+          "aliases": [
+            "Kailua Beach Park"
+          ],
           "popularity": 115543783
         },
         {
@@ -1670,13 +1675,17 @@
         {
           "id": "ka-ena-point",
           "canonical": "Kaʻena Point",
-          "aliases": [],
+          "aliases": [
+            "Kaena Point State Park"
+          ],
           "popularity": 53275065
         },
         {
           "id": "manoa-falls",
           "canonical": "Mānoa Falls",
-          "aliases": [],
+          "aliases": [
+            "Manoa Falls Trail"
+          ],
           "popularity": 82469244
         },
         {
@@ -1704,7 +1713,9 @@
         {
           "id": "ko-olina",
           "canonical": "Ko Olina",
-          "aliases": [],
+          "aliases": [
+            "Ko Olina Lagoons"
+          ],
           "popularity": 39749141
         },
         {
@@ -1738,15 +1749,12 @@
           "id": "tantalus",
           "canonical": "Tantalus",
           "aliases": [
-            "Puʻu ʻŌhiʻa"
+            "Puʻu ʻŌhiʻa",
+            "Tantalus Lookout",
+            "Puu Ualakaa State Park",
+            "Puʻu ʻUalakaʻa"
           ],
-          "popularity": 1
-        },
-        {
-          "id": "diamond-head-state-monument",
-          "canonical": "Diamond Head State Monument",
-          "aliases": [],
-          "popularity": 1
+          "popularity": 3
         },
         {
           "id": "uss-bowfin",
@@ -1885,22 +1893,8 @@
           "popularity": 29052723
         },
         {
-          "id": "puu-ualakaa-state-park",
-          "canonical": "Puu Ualakaa State Park",
-          "aliases": [
-            "puu ualakaa"
-          ],
-          "popularity": 1
-        },
-        {
           "id": "round-top",
           "canonical": "Round Top",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
-          "id": "tantalus-lookout",
-          "canonical": "Tantalus Lookout",
           "aliases": [],
           "popularity": 1
         },
@@ -1970,12 +1964,6 @@
           "popularity": 9819
         },
         {
-          "id": "kaena-point-state-park",
-          "canonical": "Kaena Point State Park",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
           "id": "makaha-beach",
           "canonical": "Makaha Beach",
           "aliases": [],
@@ -1994,12 +1982,6 @@
           "popularity": 3537
         },
         {
-          "id": "ko-olina-lagoons",
-          "canonical": "Ko Olina Lagoons",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
           "id": "wet-n-wild-hawaii",
           "canonical": "Wet'n'Wild Hawaii",
           "aliases": [],
@@ -2012,23 +1994,11 @@
           "popularity": 1
         },
         {
-          "id": "dole-plantation-pineapple-garden-maze",
-          "canonical": "Dole Plantation Pineapple Garden Maze",
-          "aliases": [],
-          "popularity": 1
-        },
-        {
           "id": "lanikai-pillboxes",
           "canonical": "Lanikai Pillboxes",
           "aliases": [
             "pillbox hike"
           ],
-          "popularity": 1
-        },
-        {
-          "id": "kailua-beach-park",
-          "canonical": "Kailua Beach Park",
-          "aliases": [],
           "popularity": 1
         },
         {
@@ -2108,12 +2078,6 @@
           "popularity": 1
         },
         {
-          "id": "manoa-falls-trail",
-          "canonical": "Manoa Falls Trail",
-          "aliases": [],
-          "popularity": 15868
-        },
-        {
           "id": "lulumahu-falls",
           "canonical": "Lulumahu Falls",
           "aliases": [],
@@ -2180,7 +2144,7 @@
           "popularity": 28064139
         }
       ],
-      "plutoAnswerId": "duke-kahanamoku-statue"
+      "plutoAnswerId": "kuhio-beach"
     },
     {
       "id": "landmarks-in-new-york-city",
@@ -6519,7 +6483,7 @@
           "id": "first-hawaiian-center",
           "canonical": "First Hawaiian Center",
           "aliases": [],
-          "popularity": 8445
+          "popularity": 3241
         },
         {
           "id": "ala-moana-hotel",
@@ -6549,7 +6513,7 @@
           "id": "aloha-tower",
           "canonical": "Aloha Tower",
           "aliases": [],
-          "popularity": 9737
+          "popularity": 3241
         },
         {
           "id": "first-canadian-place",
@@ -7557,7 +7521,7 @@
             "Kamehameha statue",
             "Kamehameha I statue"
           ],
-          "popularity": 53275065
+          "popularity": 1.5
         },
         {
           "id": "duke-kahanamoku-statue",
@@ -8387,7 +8351,7 @@
           "id": "haleakala",
           "canonical": "Haleakalā",
           "aliases": [],
-          "popularity": 51495895
+          "popularity": 4412
         },
         {
           "id": "diamond-head",
@@ -8395,7 +8359,7 @@
           "aliases": [
             "Le'ahi"
           ],
-          "popularity": 199371866
+          "popularity": 4412
         },
         {
           "id": "mount-olympus",
@@ -9280,7 +9244,7 @@
           "id": "pu-u-o-o",
           "canonical": "Puʻu ʻŌʻō",
           "aliases": [],
-          "popularity": 5694
+          "popularity": 4412
         },
         {
           "id": "loihi",
@@ -9288,7 +9252,7 @@
           "aliases": [
             "kamaʻehuakanaloa"
           ],
-          "popularity": 13504
+          "popularity": 4412
         },
         {
           "id": "mount-ka-ala",
@@ -9322,7 +9286,7 @@
           "aliases": [
             "koolau"
           ],
-          "popularity": 7704
+          "popularity": 4412
         },
         {
           "id": "wai-anae-range",
@@ -9992,7 +9956,7 @@
           "aliases": [
             "HoMA"
           ],
-          "popularity": 78090099
+          "popularity": 9655
         },
         {
           "id": "pearl-harbor-aviation-museum",
@@ -12626,7 +12590,7 @@
           "id": "aloha-stadium",
           "canonical": "Aloha Stadium",
           "aliases": [],
-          "popularity": 61918380
+          "popularity": 9393
         },
         {
           "id": "clarence-t-c-ching-athletics-complex",
@@ -14315,7 +14279,7 @@
           "id": "iolani-palace",
           "canonical": "ʻIolani Palace",
           "aliases": [],
-          "popularity": 61918380
+          "popularity": 1231
         },
         {
           "id": "cinderella-castle",
@@ -17877,7 +17841,9 @@
         {
           "id": "kona",
           "canonical": "Kona",
-          "aliases": [],
+          "aliases": [
+            "Kailua-Kona"
+          ],
           "popularity": 99600
         },
         {
@@ -17991,12 +17957,6 @@
           "popularity": 9800
         },
         {
-          "id": "kailua-kona",
-          "canonical": "Kailua-Kona",
-          "aliases": [],
-          "popularity": 9790
-        },
-        {
           "id": "captain-cook-monument",
           "canonical": "Captain Cook Monument",
           "aliases": [],
@@ -18072,10 +18032,8 @@
         },
         {
           "id": "puukohola-puukohola-heiau",
-          "canonical": "Puukohola Puukohola Heiau",
-          "aliases": [
-            "Puʻukoholā Heiau"
-          ],
+          "canonical": "Puʻukoholā Heiau",
+          "aliases": [],
           "popularity": 2898
         },
         {
@@ -19574,7 +19532,7 @@
           "aliases": [
             "Laie Temple"
           ],
-          "popularity": 9680
+          "popularity": 2874
         },
         {
           "id": "chartres-cathedral",
@@ -19817,7 +19775,7 @@
           "id": "hiilawe",
           "canonical": "Hiilawe",
           "aliases": [],
-          "popularity": 9780
+          "popularity": 2883
         },
         {
           "id": "waimoku-falls",
@@ -19976,25 +19934,25 @@
           "id": "lanikai",
           "canonical": "Lanikai",
           "aliases": [],
-          "popularity": 1998000
+          "popularity": 2865
         },
         {
           "id": "sunset-beach",
           "canonical": "Sunset Beach",
           "aliases": [],
-          "popularity": 99800
+          "popularity": 2865
         },
         {
           "id": "waimea-bay",
           "canonical": "Waimea Bay",
           "aliases": [],
-          "popularity": 99700
+          "popularity": 2865
         },
         {
           "id": "hanauma-bay",
           "canonical": "Hanauma Bay",
           "aliases": [],
-          "popularity": 99600
+          "popularity": 2865
         },
         {
           "id": "malibu",
@@ -20022,13 +19980,13 @@
           "aliases": [
             "Ala Moana"
           ],
-          "popularity": 29760
+          "popularity": 2865
         },
         {
           "id": "kailua-beach",
           "canonical": "Kailua Beach",
           "aliases": [],
-          "popularity": 29730
+          "popularity": 2865
         },
         {
           "id": "ipanema",
@@ -20072,13 +20030,13 @@
           "id": "makapuu",
           "canonical": "Makapuu",
           "aliases": [],
-          "popularity": 29520
+          "popularity": 2865
         },
         {
           "id": "waimanalo",
           "canonical": "Waimanalo",
           "aliases": [],
-          "popularity": 29490
+          "popularity": 2865
         },
         {
           "id": "huntington-beach",
@@ -20126,7 +20084,7 @@
           "id": "ko-olina",
           "canonical": "Ko Olina",
           "aliases": [],
-          "popularity": 9750
+          "popularity": 2865
         },
         {
           "id": "sandy-beach",
@@ -20307,7 +20265,7 @@
           "id": "oahu",
           "canonical": "Oahu",
           "aliases": [],
-          "popularity": 2000000
+          "popularity": 2826
         },
         {
           "id": "maui",
@@ -20357,13 +20315,13 @@
           "id": "lanai",
           "canonical": "Lanai",
           "aliases": [],
-          "popularity": 29760
+          "popularity": 2826
         },
         {
           "id": "molokai",
           "canonical": "Molokai",
           "aliases": [],
-          "popularity": 29730
+          "popularity": 2826
         },
         {
           "id": "australia",
@@ -20557,13 +20515,13 @@
           "id": "niihau",
           "canonical": "Niihau",
           "aliases": [],
-          "popularity": 2877
+          "popularity": 2826
         },
         {
           "id": "kahoolawe",
           "canonical": "Kahoolawe",
           "aliases": [],
-          "popularity": 2874
+          "popularity": 2826
         },
         {
           "id": "tasmania",
@@ -20722,7 +20680,7 @@
           "aliases": [
             "Kalākaua"
           ],
-          "popularity": 2000000
+          "popularity": 2871
         },
         {
           "id": "hollywood-boulevard",
@@ -20817,7 +20775,7 @@
           "id": "ala-moana-boulevard",
           "canonical": "Ala Moana Boulevard",
           "aliases": [],
-          "popularity": 29550
+          "popularity": 2871
         },
         {
           "id": "h-1",
@@ -20981,7 +20939,7 @@
           "aliases": [
             "Kam Highway"
           ],
-          "popularity": 2877
+          "popularity": 2871
         },
         {
           "id": "ocean-drive",
@@ -21104,7 +21062,7 @@
           "id": "aloha-tower",
           "canonical": "Aloha Tower",
           "aliases": [],
-          "popularity": 29730
+          "popularity": 2889
         },
         {
           "id": "willis-tower",
@@ -21635,7 +21593,7 @@
           "id": "haleakala",
           "canonical": "Haleakalā",
           "aliases": [],
-          "popularity": 99500
+          "popularity": 2874
         },
         {
           "id": "victoria-falls",
@@ -21914,7 +21872,7 @@
           "aliases": [
             "Ala Moana"
           ],
-          "popularity": 2000000
+          "popularity": 2877
         },
         {
           "id": "mall-of-america",
@@ -21926,7 +21884,7 @@
           "id": "kahala-mall",
           "canonical": "Kahala Mall",
           "aliases": [],
-          "popularity": 99800
+          "popularity": 2877
         },
         {
           "id": "rodeo-drive",
@@ -21950,7 +21908,7 @@
           "id": "pearlridge",
           "canonical": "Pearlridge",
           "aliases": [],
-          "popularity": 99400
+          "popularity": 2877
         },
         {
           "id": "international-market-place",
@@ -21962,13 +21920,13 @@
           "id": "royal-hawaiian-center",
           "canonical": "Royal Hawaiian Center",
           "aliases": [],
-          "popularity": 29760
+          "popularity": 2877
         },
         {
           "id": "ka-makana-alii",
           "canonical": "Ka Makana Alii",
           "aliases": [],
-          "popularity": 29730
+          "popularity": 2877
         },
         {
           "id": "windward-mall",
@@ -22026,13 +21984,13 @@
           "id": "kapolei-commons",
           "canonical": "Kapolei Commons",
           "aliases": [],
-          "popularity": 9820
+          "popularity": 2877
         },
         {
           "id": "mililani-town-center",
           "canonical": "Mililani Town Center",
           "aliases": [],
-          "popularity": 9810
+          "popularity": 2877
         },
         {
           "id": "pearl-city",
@@ -22226,7 +22184,7 @@
             "HNL",
             "Daniel K. Inouye International"
           ],
-          "popularity": 1998000
+          "popularity": 2871
         },
         {
           "id": "jfk",
@@ -22300,7 +22258,7 @@
           "aliases": [
             "KOA"
           ],
-          "popularity": 29700
+          "popularity": 2871
         },
         {
           "id": "lihue-airport",
@@ -22366,7 +22324,7 @@
           "aliases": [
             "ITO"
           ],
-          "popularity": 9820
+          "popularity": 2871
         },
         {
           "id": "newark",
@@ -22633,7 +22591,7 @@
           "id": "honolulu-zoo",
           "canonical": "Honolulu Zoo",
           "aliases": [],
-          "popularity": 2000000
+          "popularity": 2880
         },
         {
           "id": "san-diego-zoo",
@@ -22645,7 +22603,7 @@
           "id": "waikiki-aquarium",
           "canonical": "Waikiki Aquarium",
           "aliases": [],
-          "popularity": 99800
+          "popularity": 2880
         },
         {
           "id": "monterey-bay-aquarium",
@@ -22681,7 +22639,7 @@
           "id": "maui-ocean-center",
           "canonical": "Maui Ocean Center",
           "aliases": [],
-          "popularity": 29760
+          "popularity": 2880
         },
         {
           "id": "shedd-aquarium",
@@ -22947,7 +22905,7 @@
             "University of Hawaii",
             "UH Manoa"
           ],
-          "popularity": 1998000
+          "popularity": 2853
         },
         {
           "id": "stanford",
@@ -23054,7 +23012,7 @@
           "aliases": [
             "HPU"
           ],
-          "popularity": 29490
+          "popularity": 2853
         },
         {
           "id": "cornell",
@@ -23175,13 +23133,13 @@
           "id": "byu-hawaii",
           "canonical": "BYU Hawaii",
           "aliases": [],
-          "popularity": 2895
+          "popularity": 2853
         },
         {
           "id": "uh-hilo",
           "canonical": "UH Hilo",
           "aliases": [],
-          "popularity": 2892
+          "popularity": 2853
         },
         {
           "id": "tokyo-university",
@@ -23507,13 +23465,13 @@
           "aliases": [
             "Puʻukoholā Heiau"
           ],
-          "popularity": 9700
+          "popularity": 2871
         },
         {
           "id": "puuhonua-o-honaunau",
           "canonical": "Puuhonua o Honaunau",
           "aliases": [],
-          "popularity": 9690
+          "popularity": 2871
         },
         {
           "id": "gobekli-tepe",
@@ -23648,7 +23606,7 @@
           "aliases": [
             "Kapiʻolani"
           ],
-          "popularity": 1998000
+          "popularity": 2859
         },
         {
           "id": "golden-gate-park",
@@ -23660,7 +23618,7 @@
           "id": "ala-moana-beach-park",
           "canonical": "Ala Moana Beach Park",
           "aliases": [],
-          "popularity": 99700
+          "popularity": 2859
         },
         {
           "id": "hyde-park",
@@ -23854,7 +23812,7 @@
           "id": "hoomaluhia",
           "canonical": "Hoomaluhia",
           "aliases": [],
-          "popularity": 9650
+          "popularity": 2859
         },
         {
           "id": "regent-s-park",
@@ -23985,13 +23943,13 @@
           "aliases": [
             "Pink Palace"
           ],
-          "popularity": 2000000
+          "popularity": 2880
         },
         {
           "id": "hilton-hawaiian-village",
           "canonical": "Hilton Hawaiian Village",
           "aliases": [],
-          "popularity": 1998000
+          "popularity": 2880
         },
         {
           "id": "bellagio",
@@ -24049,7 +24007,7 @@
           "id": "halekulani",
           "canonical": "Halekulani",
           "aliases": [],
-          "popularity": 29700
+          "popularity": 2880
         },
         {
           "id": "kahala-hotel",
@@ -24057,13 +24015,13 @@
           "aliases": [
             "Kahala Resort"
           ],
-          "popularity": 29670
+          "popularity": 2880
         },
         {
           "id": "aulani",
           "canonical": "Aulani",
           "aliases": [],
-          "popularity": 29640
+          "popularity": 2880
         },
         {
           "id": "four-seasons",

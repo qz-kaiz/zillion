@@ -2023,7 +2023,8 @@
           "aliases": [
             "Chazz Kapahu"
           ],
-          "popularity": 2000
+          "popularity": 2000,
+          "planet": "moon"
         },
         {
           "id": "ricky-li-ili-i",
@@ -2053,7 +2054,8 @@
           "id": "esaiah-wong",
           "canonical": "Esaiah Wong",
           "aliases": [],
-          "popularity": 100
+          "popularity": 100,
+          "planet": "mars"
         },
         {
           "id": "ethan-kamahele-tolbert",
@@ -3302,7 +3304,8 @@
           "aliases": [
             "Simione Lakalaka"
           ],
-          "popularity": 10
+          "popularity": 10,
+          "planet": "uranus"
         },
         {
           "id": "siosiua-afungia",
@@ -4291,7 +4294,8 @@
           "id": "drew-kinney",
           "canonical": "Drew Kinney",
           "aliases": [],
-          "popularity": 3
+          "popularity": 3,
+          "planet": "moon"
         },
         {
           "id": "drew-taylor",
@@ -6101,7 +6105,8 @@
           "aliases": [
             "Lele"
           ],
-          "popularity": 3
+          "popularity": 3,
+          "planet": "neptune"
         },
         {
           "id": "moae-miranda",
@@ -13610,7 +13615,8 @@
           "id": "zion-white",
           "canonical": "Zion White",
           "aliases": [],
-          "popularity": 10
+          "popularity": 10,
+          "planet": "moon"
         },
         {
           "id": "taua-fonoti",
@@ -13664,7 +13670,8 @@
           "id": "hunter-fujikawa",
           "canonical": "Hunter Fujikawa",
           "aliases": [],
-          "popularity": 3
+          "popularity": 3,
+          "planet": "moon"
         },
         {
           "id": "tayden-satele",
@@ -13829,10 +13836,13 @@
           "popularity": 3
         },
         {
-          "id": "dylan-sato",
-          "canonical": "Dylan Sato",
-          "aliases": [],
-          "popularity": 3
+          "id": "dylon-sato",
+          "canonical": "Dylon Sato",
+          "aliases": [
+            "Dylan Sato"
+          ],
+          "popularity": 3,
+          "planet": "neptune"
         },
         {
           "id": "asa-alshemary",

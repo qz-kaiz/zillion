@@ -1,10 +1,10 @@
 Question ID,Prompt,Answer,Aliases,Rarity,Popularity (data),Est. planet,Status,Notes,Answer ID
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chazz-Michael Kapahu,Chazz Kapahu,,2000,Moon,,Kapolei Sr (2025 All-Hawaii),chazz-michael-kapahu
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chazz-Michael Kapahu,Chazz Kapahu,Moon,2000,Moon,,Kapolei Sr (2025 All-Hawaii),chazz-michael-kapahu
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ricky Li'ili'i,,,2000,Moon,,Saint Louis Jr (2025 All-Hawaii),ricky-li-ili-i
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Siale Reid,,,2000,Moon,,Kahuku Jr (2025 All-Hawaii),siale-reid
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chaseton Wong,,,100,Moon,,KS-Hawaii Sr (2025 All-Hawaii),chaseton-wong
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Dallas Enriquez,,,100,Moon,,KS-Hawaii Jr (2025 All-Hawaii),dallas-enriquez
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Esaiah Wong,,,100,Moon,,Kamehameha Jr (2025 All-Hawaii),esaiah-wong
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Esaiah Wong,,Mars,100,Mars,,Kamehameha Jr (2025 All-Hawaii),esaiah-wong
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ethan Kamahele-Tolbert,Ethan Kamahele,,100,Moon,,PAC-5 Sr (2025 All-Hawaii),ethan-kamahele-tolbert
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ethan Toia,,,100,Moon,,Aiea Sr (2025 All-Hawaii),ethan-toia
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Evan Cazimero,Evan Duke Cazimero,,100,Moon,,Kamehameha Sr (2025 All-Hawaii),evan-cazimero
@@ -198,7 +198,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Shaison Fatz Kupukaa,Shaison Kupukaa,,10,Moon,,Campbell Sr,shaison-fatz-kupukaa
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Shay Hunter,,,10,Moon,,Mililani Sr,shay-hunter
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Shayden Domingo,,,10,Moon,,Konawaena So (2025 All-Hawaii),shayden-domingo
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Simione Lakalaka-Sole,Simione Lakalaka,,10,Moon,,Punahou Sr,simione-lakalaka-sole
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Simione Lakalaka-Sole,Simione Lakalaka,Uranus,10,Uranus,,Punahou Sr,simione-lakalaka-sole
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Siosiua Afungia,,,10,Moon,,Campbell Jr (2025 All-Hawaii),siosiua-afungia
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Skyler Pate,,,10,Moon,,Kapolei Sr,skyler-pate
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Stryker Su'a,Stryker Sua,,10,Moon,,Leilehua Sr,stryker-su-a
@@ -355,7 +355,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Dominick Kelley,,,3,Mercury,,Kamehameha Jr,dominick-kelley
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Donavon Lacson,,,3,Moon,,Saint Louis Jr,donavon-lacson
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Dream Vistante,,,3,Moon,,Moanalua Sr,dream-vistante
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Drew Kinney,,,3,Moon,,Punahou Jr,drew-kinney
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Drew Kinney,,Moon,3,Moon,,Punahou Jr,drew-kinney
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Drew Taylor,,,3,Moon,,Kalaheo Sr,drew-taylor
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Duke De Cambra,Duke Cambra,,3,Moon,,Waianae Sr,duke-de-cambra
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Dylan Decambra,,,3,Moon,,Waianae Sr,dylan-decambra
@@ -425,7 +425,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Javon Lino,,,3,Moon,,Radford Sr,javon-lino
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jay-Ciah Catekista,Jay Catekista,,3,Mercury,,Leilehua Jr,jay-ciah-catekista
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jay-Scott De Soto-Osborne,"Jay De Soto-Osborne, Jay-Scott De Soto, Jay-Scott Soto-Osborne",,3,Venus,,Waiakea Sr,jay-scott-de-soto-osborne
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jay-Sean Aqunio,Jay Aqunio,,3,Mercury,,Damien Sr,jay-sean-aqunio
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jay-Sean Aqunio,Jay Aqunio,,3,Moon,,Damien Sr,jay-sean-aqunio
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jayden Barton,,,3,Moon,,Kalaheo Sr,jayden-barton
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jayden Santiago,,,3,Mercury,,King Kekaulike Sr,jayden-santiago
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jaystin Pereira,,,3,Mercury,,Baldwin Sr,jaystin-pereira
@@ -436,20 +436,20 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jeyden Nishimura,,,3,Mercury,,Keaau Sr,jeyden-nishimura
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jeyvin Asuncion,,,3,Mercury,,Kauai Sr,jeyvin-asuncion
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jezzen Makepa,,,3,Moon,,Waianae Sr,jezzen-makepa
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,John Nahoo'opi'i,,,3,Mercury,,Waialua Sr,john-nahoo-opi-i
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,John Nahoo'opi'i,,,3,Moon,,Waialua Sr,john-nahoo-opi-i
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,John-Michael Defreitas,"John Michael Defreitas, John Defreitas",,3,Venus,,Moanalua Sr,john-michael-defreitas
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,John-Michael Kaio,John Kaio,,3,Mercury,,Waianae Sr,john-michael-kaio
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Johnny Ah You,Johnny You,,3,Moon,,Kahuku Jr,johnny-ah-you
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jonah Kihoi,,,3,Moon,,Hilo Sr,jonah-kihoi
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jonah Saunders,,,3,Mercury,,Pearl City Sr,jonah-saunders
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jonah Saunders,,,3,Moon,,Pearl City Sr,jonah-saunders
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jonathan Maddox,,,3,Mercury,,Campbell Jr,jonathan-maddox
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jonathan Nishita,,,3,Mercury,,Iolani Sr,jonathan-nishita
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jonathan Peneueta,,,3,Mercury,,Mililani Jr,jonathan-peneueta
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jordan Jardine,,,3,Mercury,,Honokaa Sr,jordan-jardine
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jordan Jardine,,,3,Moon,,Honokaa Sr,jordan-jardine
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jordan Mamea-Mekuli,Jordan Mamea,,3,Mercury,,Keaau Sr,jordan-mamea-mekuli
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jordan Pefua,,,3,Moon,,Waipahu Sr,jordan-pefua
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jordan Rodriguez,,,3,Mercury,,"Moanalua, Radford Sr",jordan-rodriguez
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Joseph Aguilar,,,3,Mercury,,Maui Sr,joseph-aguilar
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Joseph Aguilar,,,3,Moon,,Maui Sr,joseph-aguilar
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Joseph Allen,,,3,Moon,,Keaau Sr,joseph-allen
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Joseph Kamakea,,,3,Mercury,,Waianae Sr,joseph-kamakea
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Joseph Malish,,,3,Moon,,Kalani Sr,joseph-malish
@@ -640,7 +640,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Michael Gordon,,,3,Mercury,,Moanalua Sr,michael-gordon
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Michael Pong,,,3,Moon,,Hilo Sr,michael-pong
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Midas Tafea,,,3,Moon,,Mililani Jr,midas-tafea
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Mikaele Saole,Lele,,3,Moon,,Punahou Jr,mikaele-saole
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Mikaele Saole,Lele,Neptune,3,Neptune,,Punahou Jr,mikaele-saole
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Moae Miranda,,,3,Moon,,King Kekaulike Sr,moae-miranda
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Montana James Omoso,Montana Omoso,,3,Mercury,,Damien Sr,montana-james-omoso
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Naden Nihipali,,,3,Mercury,,Pearl City Sr,naden-nihipali
@@ -715,7 +715,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Steven Winner,,,3,Moon,,Leilehua Jr,steven-winner
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Stone Siatafu,,,3,Moon,,Castle Sr,stone-siatafu
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Storm Kane,,,3,Moon,,Kalaheo Sr,storm-kane
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tabu-Rinthon Nathan,Tabu Nathan,,3,Venus,,Farrington Jr,tabu-rinthon-nathan
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tabu-Rinthon Nathan,Tabu Nathan,,3,Mercury,,Farrington Jr,tabu-rinthon-nathan
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Taiga Moriyama,,,3,Mercury,,Hawaii Prep Sr,taiga-moriyama
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Talenja Pedro,,,3,Moon,,Farrington Jr,talenja-pedro
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Talon Anama,,,3,Moon,,Kapaa Sr,talon-anama
@@ -728,7 +728,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tavita Sila,,,3,Moon,,Kahuku Jr,tavita-sila
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tayden Ellazar-Texeira,Tayden Ellazar,,3,Venus,,Pearl City Sr,tayden-ellazar-texeira
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Terrell Williams,,,3,Mercury,,Moanalua Sr,terrell-williams
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tetupuariki Akanoa,,,3,Venus,,Kahuku Jr,tetupuariki-akanoa
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tetupuariki Akanoa,,,3,Mercury,,Kahuku Jr,tetupuariki-akanoa
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Teva Anderson,,,3,Moon,,Honokaa Sr,teva-anderson
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tevita Pauni,,,3,Moon,,Kahuku Jr,tevita-pauni
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Thaddeus Suka-Faletusi,Thaddeus Suka,,3,Venus,,Waianae Sr,thaddeus-suka-faletusi
@@ -781,7 +781,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zion Lefotu,,,3,Moon,,Saint Louis Jr,zion-lefotu
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zion Sarmiento,,,3,Mercury,,Kauai Sr,zion-sarmiento
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zirie Agbulos,,,3,Moon,,Waipahu Sr,zirie-agbulos
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zyreh Piper-English,Zyreh Piper,,3,Venus,,Kalani Sr,zyreh-piper-english
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zyreh Piper-English,Zyreh Piper,,3,Mercury,,Kalani Sr,zyreh-piper-english
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zyren Kahalehoe-Kukahiko,Zyren Kahalehoe,,3,Venus,,Kapolei Jr,zyren-kahalehoe-kukahiko
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,'Ilikea Hoohuli,,,1,Saturn,,Nanakuli Jr,ilikea-hoohuli
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Aaron Galo,,,1,Venus,,Moanalua So,aaron-galo
@@ -892,8 +892,8 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Bryce Aurelio,,,1,Jupiter,,Kau Fr,bryce-aurelio
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Brycen Acio,,,1,Venus,,Lahainaluna Jr,brycen-acio
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Brydan Gaoiran,,,1,Saturn,,Pearl City So,brydan-gaoiran
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Bubu Tevaga,,,1,Mars,,Maui Jr,bubu-tevaga
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caden Ah Yee,Caden Yee,,1,Mars,,Kau So,caden-ah-yee
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Bubu Tevaga,,,1,Venus,,Maui Jr,bubu-tevaga
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caden Ah Yee,Caden Yee,,1,Venus,,Kau So,caden-ah-yee
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caden Dellafave,,,1,Saturn,,Baldwin Jr,caden-dellafave
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caden Fluker,,,1,Mars,,Kalaheo Jr,caden-fluker
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caden Nakamoto,,,1,Saturn,,Saint Louis Fr,caden-nakamoto
@@ -917,7 +917,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caton Blanco,,,1,Mars,,Keaau Jr,caton-blanco
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Cayden Kaaina,,,1,Jupiter,,Saint Louis So,cayden-kaaina
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Caynin Makainai-Maiava,Caynin Makainai,,1,Neptune,,Kalaheo Jr,caynin-makainai-maiava
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Celtic Ma'ae,,,1,Mars,,Radford Fr,celtic-ma-ae
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Celtic Ma'ae,,,1,Venus,,Radford Fr,celtic-ma-ae
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chaden Tafao,,,1,Mars,,Iolani So,chaden-tafao
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Champ Borges,,,1,Mars,,Campbell So,champ-borges
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chance Ancheta,,,1,Saturn,,Damien So,chance-ancheta
@@ -929,7 +929,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Charley Saimon,,,1,Saturn,,Kaimuki So,charley-saimon
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Charmzson Shimabukur,,,1,Neptune,,Castle So,charmzson-shimabukur
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chase Dacuag Tokunaga,Chase Tokunaga,,1,Neptune,,Aiea Jr,chase-dacuag-tokunaga
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chase Ellis,,,1,Mars,,Kaiser Jr,chase-ellis
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chase Ellis,,,1,Venus,,Kaiser Jr,chase-ellis
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chauncey Villanueva Tugaoen,Chauncey Tugaoen,,1,Neptune,,Waianae Jr,chauncey-villanueva-tugaoen
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chayse Foronda-Ebia,Chayse Foronda,,1,Neptune,,Moanalua So,chayse-foronda-ebia
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Chayzen Perez-Garcia,Chayzen Perez,,1,Neptune,,Damien Jr,chayzen-perez-garcia
@@ -1063,7 +1063,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Fatboy Jesus-Kapesi,Fatboy Jesus,,1,Neptune,,Aiea So,fatboy-jesus-kapesi
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Filipo Muller,,,1,Jupiter,,Waianae Jr,filipo-muller
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Firstson Noy,,,1,Mars,,Kaimuki Fr,firstson-noy
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Forrest Jackman,,,1,Uranus,,Baldwin So,forrest-jackman
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Forrest Jackman,,,1,Saturn,,Baldwin So,forrest-jackman
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Fox Holi,,,1,Venus,,Baldwin Fr,fox-holi
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Furrian Cassidy-Ventura,Furrian Cassidy,,1,Neptune,,Waialua So,furrian-cassidy-ventura
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Fyah Amodo,,,1,Venus,,Keaau So,fyah-amodo
@@ -1079,7 +1079,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Guyson Mahaulu,,,1,Saturn,,Waianae Jr,guyson-mahaulu
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ha'aheo Collo-Carvalho,Ha'aheo Collo,,1,Neptune,,Honokaa So,ha-aheo-collo-carvalho
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Haiven Prado,,,1,Mars,,Keaau Fr,haiven-prado
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Harley Williams,,,1,Uranus,,Kalaheo So,harley-williams
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Harley Williams,,,1,Saturn,,Kalaheo So,harley-williams
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Haweo Cabilao,,,1,Jupiter,,Iolani Jr,haweo-cabilao
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Hayden Akau,,,1,Mars,,Kealakehe Jr,hayden-akau
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Hayzen Kamana,,,1,Jupiter,,Nanakuli Jr,hayzen-kamana
@@ -1234,9 +1234,9 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Justin Johnny,,,1,Jupiter,,Radford Jr,justin-johnny
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Justin Kauhane,,,1,Saturn,,Iolani Jr,justin-kauhane
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Justyce Albarado-Schmidt,Justyce Albarado,,1,Neptune,,Waimea So,justyce-albarado-schmidt
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ka'o'ea Cossey,Kaoea Cossey,,1,Jupiter,,Kamehameha So,ka-o-ea-cossey
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ka'o'ea Cossey,Kaoea Cossey,,1,Mars,,Kamehameha So,ka-o-ea-cossey
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaai Colton,,,1,Mars,,Kaiser,kaai-colton
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kade Stephen,,,1,Jupiter,,Kapaa So,kade-stephen
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kade Stephen,,,1,Mars,,Kapaa So,kade-stephen
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaden Wallace,,,1,Jupiter,,Moanalua Jr,kaden-wallace
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaeles Ishibashi,,,1,Uranus,,Keaau Fr,kaeles-ishibashi
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaena Resurrection,,,1,Neptune,,Pearl City Jr,kaena-resurrection
@@ -1245,7 +1245,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaeo Hardy,,,1,Venus,,Kaiser So,kaeo-hardy
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kage Yadao,,,1,Venus,,Honokaa Jr,kage-yadao
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaha'aheo Lewis-Elaban,Kaha'aheo Lewis,,1,Neptune,,Nanakuli Jr,kaha-aheo-lewis-elaban
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kahale Payao,,,1,Jupiter,,KS-Hawaii So,kahale-payao
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kahale Payao,,,1,Mars,,KS-Hawaii So,kahale-payao
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kahekili Bascar-Adams,Kahekili Bascar,,1,Neptune,,Baldwin Jr,kahekili-bascar-adams
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kahi Andrade-Rose,Kahi Andrade,,1,Uranus,,Kaiser,kahi-andrade-rose
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kahi Maximino,,,1,Jupiter,,Lahainaluna Jr,kahi-maximino
@@ -1254,7 +1254,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kai Rapozo,,,1,Venus,,Kapaa Jr,kai-rapozo
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kai Reeves,,,1,Venus,,Moanalua Jr,kai-reeves
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kai'kena Guzman,,,1,Saturn,,KS-Maui Jr,kai-kena-guzman
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaiehu Iokia,,,1,Jupiter,,Nanakuli Jr,kaiehu-iokia
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaiehu Iokia,,,1,Mars,,Nanakuli Jr,kaiehu-iokia
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaihe Keene,,,1,Mars,,Iolani Jr,kaihe-keene
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaihei Keene,,,1,Jupiter,,Iolani Jr,kaihei-keene
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kaikea Kailiawa,,,1,Uranus,,Kau So,kaikea-kailiawa
@@ -1560,14 +1560,14 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Patrick Kailiawa,,,1,Uranus,,Kau Jr,patrick-kailiawa
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Paxtin Goodhue-Souza,Paxtin Goodhue,,1,Neptune,,Keaau Fr,paxtin-goodhue-souza
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Payton-Cody Sombrio,Payton Sombrio,,1,Neptune,,Waiakea Jr,payton-cody-sombrio
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Peiton Tamala,,,1,Saturn,,Honokaa Fr,peiton-tamala
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Peiton Tamala,,,1,Jupiter,,Honokaa Fr,peiton-tamala
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Pele Sefo,,,1,Venus,,Kealakehe Jr,pele-sefo
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Perefoti Ieremia,,,1,Uranus,,Pearl City Jr,perefoti-ieremia
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Peter Alaoan Jr.,Peter Alaoan,,1,Saturn,,Hilo Jr,peter-alaoan-jr
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Peter Moku,,,1,Venus,,Kaiser,peter-moku
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Peyton Serquina,,,1,Uranus,,Kapaa So,peyton-serquina
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Phaedon-Ilin Bedolla,Phaedon Bedolla,,1,Neptune,,Keaau Fr,phaedon-ilin-bedolla
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Phenyx Newman,,,1,Saturn,,Waianae Jr,phenyx-newman
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Phenyx Newman,,,1,Jupiter,,Waianae Jr,phenyx-newman
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Pierce Kawai,,,1,Jupiter,,Nanakuli So,pierce-kawai
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Piha Reyes,,,1,Venus,,Saint Louis So,piha-reyes
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Po'okela Montero,,,1,Uranus,,Iolani Jr,po-okela-montero
@@ -1820,7 +1820,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zyler Yoshida,,,1,Saturn,,Baldwin So,zyler-yoshida
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zyrin Boyd,,,1,Venus,,Keaau Jr,zyrin-boyd
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zystn Paakaula,Zystn-Z'ne Paakaula,,1,Saturn,,Kamehameha So,zystn-paakaula
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zion White,,,10,Moon,,Mililani Sr (ScoringLive 2026 roster),zion-white
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Zion White,,Moon,10,Moon,,Mililani Sr (ScoringLive 2026 roster),zion-white
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Taua Fonoti,,,1,Mars,,Mililani So (ScoringLive 2026 roster),taua-fonoti
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Toa Sam,,,3,Moon,,Mililani Jr (ScoringLive 2026 roster),toa-sam
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Matai Sam,,,1,Venus,,Mililani So (ScoringLive 2026 roster),matai-sam
@@ -1829,7 +1829,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Hayden Bajet,,,3,Moon,,Mililani Jr (ScoringLive 2026 roster),hayden-bajet
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Temaru Isaacs-Kalahiki,,,10,Moon,,Mililani Sr (ScoringLive 2026 roster),temaru-isaacs-kalahiki
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Lexton Magno,,,3,Moon,,Mililani Jr (ScoringLive 2026 roster),lexton-magno
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Hunter Fujikawa,,,3,Mercury,,Mililani Jr (ScoringLive 2026 roster),hunter-fujikawa
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Hunter Fujikawa,,Moon,3,Moon,,Mililani Jr (ScoringLive 2026 roster),hunter-fujikawa
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Tayden Satele,,,1,Saturn,,Mililani Fr (ScoringLive 2026 roster),tayden-satele
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Shayzen Cabato-Machado,,,3,Venus,,Mililani Jr (ScoringLive 2026 roster),shayzen-cabato-machado
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kellen Furuya,,,3,Moon,,Mililani Jr (ScoringLive 2026 roster),kellen-furuya
@@ -1845,7 +1845,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Seth Goins,,,1,Venus,,Mililani So (ScoringLive 2026 roster),seth-goins
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Ioane Paselio,,,3,Moon,,Mililani Jr (ScoringLive 2026 roster),ioane-paselio
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Christian Kahale-Nobriga,,,10,Moon,,Mililani Sr (ScoringLive 2026 roster),christian-kahale-nobriga
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Faavaefou Penitusi,,,3,Venus,,Mililani Jr (ScoringLive 2026 roster),faavaefou-penitusi
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Faavaefou Penitusi,,,3,Mercury,,Mililani Jr (ScoringLive 2026 roster),faavaefou-penitusi
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Lincoln Uiagalelei,,,10,Moon,,Mililani Sr (ScoringLive 2026 roster),lincoln-uiagalelei
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jerusalen Alailefaleula,,,3,Venus,,Mililani Jr (ScoringLive 2026 roster),jerusalen-alailefaleula
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Kai Kobayashi,,,1,Saturn,,Punahou II Fr (on Punahou varsity roster too; ScoringLive 2026),kai-kobayashi
@@ -1857,7 +1857,7 @@ local-highschool-football-player-hawaii,Name a current high school football play
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Cooper Beard,,,3,Moon,,Punahou Jr (ScoringLive 2026 roster),cooper-beard
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Morgan Kominek,,,10,Moon,,Punahou Sr (ScoringLive 2026 roster),morgan-kominek
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Jason Asano,,,3,Moon,,Punahou Jr (ScoringLive 2026 roster),jason-asano
-local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Dylan Sato,,,3,Moon,,Punahou Jr (ScoringLive 2026 roster),dylan-sato
+local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Dylon Sato,Dylan Sato,Neptune,3,Neptune,,Punahou Jr (ScoringLive 2026 roster),dylon-sato
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Asa Alshemary,,,3,Moon,,Punahou Jr (ScoringLive 2026 roster),asa-alshemary
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Adam Eberhardt,,,1,Saturn,,Punahou So (ScoringLive 2026 roster),adam-eberhardt
 local-highschool-football-player-hawaii,Name a current high school football player (Hawai'i).,Craig Mizokami,,,10,Moon,,Punahou Sr (ScoringLive 2026 roster),craig-mizokami

@@ -1740,7 +1740,8 @@ body:has(.mission) .rocket-tags, body:has(.mission) .settings-gear { opacity: 0;
 .streak-best { color: var(--ink-dim); }
 .streak-line.risk .flame { animation: flame-flicker 900ms steps(2) infinite; }
 @keyframes flame-flicker { 50% { opacity: 0.45; transform: scale(0.9); } }
-.start-hero .home-share { margin-top: -10px; font-size: 0.85rem; color: var(--cyan); }
+.home-daily { display: grid; gap: 6px; justify-items: center; }
+.start-hero .home-share { font-size: 0.85rem; color: var(--cyan); }
 .start-hero .home-share.done { color: var(--gold); text-decoration: none; }
 
 .streak-badge {

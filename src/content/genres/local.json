@@ -2748,7 +2748,8 @@
           "id": "jayzen-makaneole-joseph",
           "canonical": "Jayzen Makaneole-Joseph",
           "aliases": [
-            "Jayzen Makaneole"
+            "Jayzen Makaneole",
+            "Jayzen Joseph"
           ],
           "popularity": 10
         },
@@ -3012,7 +3013,7 @@
         },
         {
           "id": "lj-jelf",
-          "canonical": "Lj Jelf",
+          "canonical": "LJ Jelf",
           "aliases": [],
           "popularity": 10
         },
@@ -3232,8 +3233,10 @@
         },
         {
           "id": "samson-satele",
-          "canonical": "Samson Satele",
-          "aliases": [],
+          "canonical": "Toa Satele",
+          "aliases": [
+            "Samson Satele"
+          ],
           "popularity": 10
         },
         {
@@ -3392,8 +3395,10 @@
         },
         {
           "id": "urijahhonu-enos",
-          "canonical": "Urijahhonu Enos",
-          "aliases": [],
+          "canonical": "Urijah Honu Enos",
+          "aliases": [
+            "Urijah Enos"
+          ],
           "popularity": 10
         },
         {
@@ -4999,7 +5004,9 @@
         {
           "id": "kaeden-kalilimoku",
           "canonical": "Kaeden Kalilimoku",
-          "aliases": [],
+          "aliases": [
+            "Kaedan Kalilimoku"
+          ],
           "popularity": 3
         },
         {
@@ -13318,7 +13325,9 @@
         {
           "id": "xayleus-malepeai",
           "canonical": "Xayleus Malepeai",
-          "aliases": [],
+          "aliases": [
+            "Xay Malepeai"
+          ],
           "popularity": 1
         },
         {
@@ -13553,9 +13562,179 @@
           "popularity": 1
         },
         {
+          "id": "zion-white",
+          "canonical": "Zion White",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "taua-fonoti",
+          "canonical": "Taua Fonoti",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "toa-sam",
+          "canonical": "Toa Sam",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "matai-sam",
+          "canonical": "Matai Sam",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "nainoa-lopez",
+          "canonical": "Nainoa Lopez",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "adrian-dias",
+          "canonical": "Adrian Dias",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "hayden-bajet",
+          "canonical": "Hayden Bajet",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "temaru-isaacs-kalahiki",
+          "canonical": "Temaru Isaacs-Kalahiki",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "lexton-magno",
+          "canonical": "Lexton Magno",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "hunter-fujikawa",
+          "canonical": "Hunter Fujikawa",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "tayden-satele",
+          "canonical": "Tayden Satele",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "shayzen-cabato-machado",
+          "canonical": "Shayzen Cabato-Machado",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kellen-furuya",
+          "canonical": "Kellen Furuya",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "tritan-paaluhi",
+          "canonical": "Tritan Paaluhi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "davin-hookano-okouchi",
+          "canonical": "Davin Hookano-Okouchi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "danten-kaheaku",
+          "canonical": "Danten Kaheaku",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "jaeden-jasper",
+          "canonical": "Jaeden Jasper",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "suniafinau-fangupo",
+          "canonical": "Suniafinau Fangupo",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kalai-nihipali",
+          "canonical": "Kalai Nihipali",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "chaysten-maauga",
+          "canonical": "Chaysten Maauga",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kobejames-kealoha",
+          "canonical": "Kobejames Kealoha",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "preston-ramiscao",
+          "canonical": "Preston Ramiscao",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "seth-goins",
+          "canonical": "Seth Goins",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ioane-paselio",
+          "canonical": "Ioane Paselio",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "christian-kahale-nobriga",
+          "canonical": "Christian Kahale-Nobriga",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "faavaefou-penitusi",
+          "canonical": "Faavaefou Penitusi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "lincoln-uiagalelei",
+          "canonical": "Lincoln Uiagalelei",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "jerusalen-alailefaleula",
+          "canonical": "Jerusalen Alailefaleula",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
           "id": "kaizen-cuyno",
           "canonical": "Kaizen Cuyno",
-          "aliases": [],
+          "aliases": [
+            "kaizen"
+          ],
           "popularity": 500,
           "planet": "pluto"
         }

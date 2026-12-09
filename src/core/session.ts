@@ -4,7 +4,7 @@
 // and Phase 2 swaps in Supabase without changing this file.
 
 import type { PlayMode, RarityProvider } from '../services/rarity';
-import { createMatcher, type Matcher } from './match';
+import { correctionFor, createMatcher, type Matcher } from './match';
 import type { Answer, Player, Question, QuestionId, Round } from './model';
 import {
   createRound,
@@ -40,6 +40,12 @@ export interface GameSession {
    * type again; a valid one (or a late one, as blank) closes it.
    */
   attempt(raw: string): Promise<AttemptResult>;
+  /**
+   * The answer's proper spelling when `raw` would be accepted only after a
+   * rewrite (typo, autocorrect or alias), else null. Records nothing and
+   * leaves the question open, so the UI can fix the box before submitting.
+   */
+  correction(raw: string): string | null;
   /** Close the current question with a blank answer (timer ran out). */
   timeout(): Promise<Answer>;
   next(): void;
@@ -149,6 +155,13 @@ export function createGameSession(
         return { kind: 'retry', reason: 'invalid' };
       }
       return { kind: 'done', answer: await close(raw) };
+    },
+    correction(raw) {
+      const q = question();
+      if (!q || round.status !== 'in-question') return null;
+      const { answerId } = matchers.get(q.id)!.match(raw);
+      const canonical = answerId ? q.validAnswers.find((a) => a.id === answerId)?.canonical : undefined;
+      return canonical ? correctionFor(raw, canonical) : null;
     },
     timeout: () => close(''),
     next() {

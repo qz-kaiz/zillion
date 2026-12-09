@@ -193,7 +193,7 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
         r.label,
       ),
     ),
-    h('button', { class: 'chip', onclick: () => (void load(sb), void review?.load(days)) }, '↻ Refresh'),
+    h('button', { class: 'chip', onclick: () => (void load(sb), void review?.load(days)) }, 'Refresh'),
     sb && !sample ? h('button', { class: 'chip', onclick: () => void sb.auth.signOut().then(() => loginScreen(sb)) }, 'Sign out') : null,
   );
 

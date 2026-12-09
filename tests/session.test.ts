@@ -137,6 +137,22 @@ describe('game session', () => {
     expect(recorded.map((x) => x.answerId)).toEqual([null, 'yellow']);
   });
 
+  it('suggests a correction without recording or closing the question', async () => {
+    const recorded: unknown[] = [];
+    const s = createGameSession({ id: 'p', displayName: 'P' }, ['q1', 'q2'], {
+      questions,
+      clock: () => 0,
+      rarity: { getStats: async (id) => stats[id]!, recordAnswer: async (x) => void recorded.push(x) },
+    });
+    s.start();
+    expect(s.correction('yelow')).toBe('Yellow');
+    expect(s.correction('  yellow ')).toBeNull();
+    expect(s.correction('Green')).toBeNull();
+    expect(s.correction('')).toBeNull();
+    expect(recorded).toEqual([]);
+    expect(s.round.status).toBe('in-question');
+  });
+
   it('closes the question as blank when an attempt arrives too late', async () => {
     let now = 0;
     const s = createGameSession({ id: 'p', displayName: 'P' }, ['q1', 'q2'], { questions, rarity, clock: () => now });

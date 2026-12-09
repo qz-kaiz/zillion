@@ -28,6 +28,12 @@ The **Question sheet** GitHub Action (Actions tab, Run workflow) does steps 1 an
 
 The older pipeline (`questions:build` from specs and cache, `build:hand` from hand CSVs) still works for fetching data for new questions, but its output overwrites the genre JSON: copy new questions into the sheet rather than committing that output.
 
+## Fixes from player data
+
+`scripts/questions/fixes/apply.py <fixes>.json` applies a batch of aliases, planet picks and new answers (from the "Answers that didn't count" data) to `sheet-data/answers.csv` and writes the matching sheet edits. Run `npm run sheet:import` after it, then copy the edits into the sheet. `2026-12-09-player-data.json` is the first batch.
+
+The matcher also ignores category words: "Gobi Desert" matches Gobi, "Volcanoes National Park" matches Volcanoes, and "Qing" matches Qing dynasty (see `src/core/match.ts`). Word games are left out, since there the word is the answer.
+
 ## Flags
 
 - **Pluto picked automatically**: other answers are exactly as rare as the automatic Pluto answer, so pick one in Rarity.

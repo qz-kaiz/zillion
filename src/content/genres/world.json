@@ -6367,7 +6367,8 @@
           "id": "sao-tome-and-principe",
           "canonical": "Sao Tome and Principe",
           "aliases": [
-            "Sao Tome"
+            "Sao Tome",
+            "Principe"
           ],
           "popularity": 84889
         },
@@ -10741,7 +10742,8 @@
           "id": "honolulu",
           "canonical": "Honolulu",
           "aliases": [],
-          "popularity": 9610
+          "popularity": 9610,
+          "planet": "moon"
         },
         {
           "id": "el-paso",
@@ -12051,6 +12053,14 @@
           ],
           "popularity": 955,
           "planet": "pluto"
+        },
+        {
+          "id": "lake-zurich",
+          "canonical": "Lake Zurich",
+          "aliases": [
+            "Zurichsee"
+          ],
+          "popularity": 2901
         }
       ],
       "plutoAnswerId": "lake-inle"
@@ -14575,7 +14585,9 @@
         {
           "id": "john-adams",
           "canonical": "John Adams",
-          "aliases": [],
+          "aliases": [
+            "Adams"
+          ],
           "popularity": 29610
         },
         {
@@ -15887,6 +15899,14 @@
           "aliases": [],
           "popularity": 952,
           "planet": "pluto"
+        },
+        {
+          "id": "bulgarian-empire",
+          "canonical": "Bulgarian Empire",
+          "aliases": [
+            "Bulgarian"
+          ],
+          "popularity": 2880
         }
       ],
       "plutoAnswerId": "srivijaya"

@@ -3815,6 +3815,26 @@
           "canonical": "Dippin' Dots",
           "aliases": [],
           "popularity": 8840
+        },
+        {
+          "id": "biscoff",
+          "canonical": "Biscoff",
+          "aliases": [
+            "Lotus Biscoff"
+          ],
+          "popularity": 3679
+        },
+        {
+          "id": "yuzu",
+          "canonical": "Yuzu",
+          "aliases": [],
+          "popularity": 246
+        },
+        {
+          "id": "gold-medal-ribbon",
+          "canonical": "Gold Medal Ribbon",
+          "aliases": [],
+          "popularity": 1
         }
       ],
       "plutoAnswerId": "pralines-and-cream"
@@ -7922,7 +7942,8 @@
           "id": "shave-ice",
           "canonical": "Shave ice",
           "aliases": [
-            "shaved ice"
+            "shaved ice",
+            "Hawaiian shave ice"
           ],
           "popularity": 74174520
         },
@@ -16140,7 +16161,10 @@
         {
           "id": "turkey",
           "canonical": "Turkey",
-          "aliases": [],
+          "aliases": [
+            "Turkey and provolone",
+            "Turkey provolone"
+          ],
           "popularity": 99600
         },
         {
@@ -17073,6 +17097,39 @@
           "aliases": [],
           "popularity": 952,
           "planet": "pluto"
+        },
+        {
+          "id": "almond-cookie",
+          "canonical": "Almond cookie",
+          "aliases": [
+            "Almond"
+          ],
+          "popularity": 2907
+        },
+        {
+          "id": "pecan-sandies",
+          "canonical": "Pecan sandies",
+          "aliases": [
+            "Pecan",
+            "Pecan cookie"
+          ],
+          "popularity": 2893
+        },
+        {
+          "id": "meringue-cookie",
+          "canonical": "Meringue cookie",
+          "aliases": [
+            "Meringue"
+          ],
+          "popularity": 2880
+        },
+        {
+          "id": "s-mores-cookie",
+          "canonical": "S'mores cookie",
+          "aliases": [
+            "S'mores"
+          ],
+          "popularity": 2880
         }
       ],
       "plutoAnswerId": "springerle"
@@ -17614,7 +17671,8 @@
           "id": "pepper",
           "canonical": "Pepper",
           "aliases": [
-            "Black pepper"
+            "Black pepper",
+            "White pepper"
           ],
           "popularity": 1998000
         },
@@ -18296,6 +18354,27 @@
           "aliases": [],
           "popularity": 949,
           "planet": "pluto"
+        },
+        {
+          "id": "rice",
+          "canonical": "Rice",
+          "aliases": [],
+          "popularity": 9745,
+          "planet": "moon"
+        },
+        {
+          "id": "rice-cake",
+          "canonical": "Rice cake",
+          "aliases": [
+            "Nian gao"
+          ],
+          "popularity": 2886
+        },
+        {
+          "id": "beijing-beef",
+          "canonical": "Beijing beef",
+          "aliases": [],
+          "popularity": 2871
         }
       ],
       "plutoAnswerId": "rou-jia-mo"
@@ -18686,7 +18765,9 @@
         {
           "id": "japchae",
           "canonical": "Japchae",
-          "aliases": [],
+          "aliases": [
+            "Glass noodles"
+          ],
           "popularity": 29790
         },
         {
@@ -18714,7 +18795,10 @@
         {
           "id": "mandu",
           "canonical": "Mandu",
-          "aliases": [],
+          "aliases": [
+            "Korean dumplings",
+            "Dumpling"
+          ],
           "popularity": 29670
         },
         {
@@ -18757,7 +18841,8 @@
           "id": "haemul-pajeon",
           "canonical": "Haemul pajeon",
           "aliases": [
-            "Pajeon"
+            "Pajeon",
+            "Seafood pancake"
           ],
           "popularity": 9830
         },
@@ -18961,7 +19046,9 @@
         {
           "id": "escargot",
           "canonical": "Escargot",
-          "aliases": [],
+          "aliases": [
+            "Snails"
+          ],
           "popularity": 99500
         },
         {
@@ -21937,6 +22024,52 @@
           "aliases": [],
           "popularity": 951,
           "planet": "pluto"
+        },
+        {
+          "id": "prawn",
+          "canonical": "Prawn",
+          "aliases": [
+            "Tahitian prawn"
+          ],
+          "popularity": 9830
+        },
+        {
+          "id": "king-crab",
+          "canonical": "King crab",
+          "aliases": [
+            "Alaskan king crab"
+          ],
+          "popularity": 9785
+        },
+        {
+          "id": "seaweed",
+          "canonical": "Seaweed",
+          "aliases": [
+            "Kelp",
+            "Limu",
+            "Nori",
+            "Dried seaweed",
+            "Dried kelp"
+          ],
+          "popularity": 2907
+        },
+        {
+          "id": "kona-crab",
+          "canonical": "Kona crab",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "slipper-lobster",
+          "canonical": "Slipper lobster",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "krill",
+          "canonical": "Krill",
+          "aliases": [],
+          "popularity": 954
         }
       ],
       "plutoAnswerId": "hapuupuu"

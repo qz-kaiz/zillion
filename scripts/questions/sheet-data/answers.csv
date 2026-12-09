@@ -445,19 +445,19 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Black cherry,cherry,,53275065,
 food-ice-cream-flavor,Name a flavor of ice cream.,Butterscotch,,,19215,Mars,,,butterscotch
 food-ice-cream-flavor,Name a flavor of ice cream.,Tutti frutti,,,10659,Jupiter,,,tutti-frutti
 food-ice-cream-flavor,Name a flavor of ice cream.,Spumoni,,,11653,Jupiter,,,spumoni
-food-ice-cream-flavor,Name a flavor of ice cream.,Stracciatella,,,11939,Jupiter,,,stracciatella
+food-ice-cream-flavor,Name a flavor of ice cream.,Stracciatella,,,11939,Mars,,,stracciatella
 food-ice-cream-flavor,Name a flavor of ice cream.,Dulce de leche,,,41847448,Moon,,Claude estimate,dulce-de-leche
 food-ice-cream-flavor,Name a flavor of ice cream.,Rum raisin,rum and raisin,,46837194,Moon,,Claude estimate,rum-raisin
 food-ice-cream-flavor,Name a flavor of ice cream.,French vanilla,,,40193,Mercury,,,french-vanilla
 food-ice-cream-flavor,Name a flavor of ice cream.,Pralines and cream,praline,,1,Pluto,,,pralines-and-cream
 food-ice-cream-flavor,Name a flavor of ice cream.,Cherry Garcia,,,927,Saturn,,,cherry-garcia
 food-ice-cream-flavor,Name a flavor of ice cream.,Chunky Monkey,,,1,Neptune,,,chunky-monkey
-food-ice-cream-flavor,Name a flavor of ice cream.,Phish Food,,,1,Neptune,,,phish-food
+food-ice-cream-flavor,Name a flavor of ice cream.,Phish Food,,,1,Uranus,,,phish-food
 food-ice-cream-flavor,Name a flavor of ice cream.,Black sesame,,,44194174,Moon,,Claude estimate,black-sesame
 food-ice-cream-flavor,Name a flavor of ice cream.,Lychee,,,57254534,Moon,,Claude estimate,lychee
 food-ice-cream-flavor,Name a flavor of ice cream.,Haupia,,,55189186,Moon,,Claude estimate,haupia
 food-ice-cream-flavor,Name a flavor of ice cream.,Kona coffee,,,3134,Saturn,,,kona-coffee
-food-ice-cream-flavor,Name a flavor of ice cream.,Bubblegum,,,12206,Jupiter,,,bubblegum
+food-ice-cream-flavor,Name a flavor of ice cream.,Bubblegum,,,12206,Mars,,,bubblegum
 food-ice-cream-flavor,Name a flavor of ice cream.,Superman,,,8277,Jupiter,,,superman
 food-ice-cream-flavor,Name a flavor of ice cream.,Pumpkin,,,39749141,Moon,,Claude estimate,pumpkin
 food-ice-cream-flavor,Name a flavor of ice cream.,Lavender,,,23862,Venus,,,lavender
@@ -471,7 +471,7 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Peppermint,,,40769817,Moon,,Cl
 food-ice-cream-flavor,Name a flavor of ice cream.,Coffee toffee,toffee,,18804,Mars,,,coffee-toffee
 food-ice-cream-flavor,Name a flavor of ice cream.,Maple walnut,,,1,Neptune,,,maple-walnut
 food-ice-cream-flavor,Name a flavor of ice cream.,Black walnut,,,18623,Mars,,,black-walnut
-food-ice-cream-flavor,Name a flavor of ice cream.,Pecan praline,,,20335,Mars,,,pecan-praline
+food-ice-cream-flavor,Name a flavor of ice cream.,Pecan praline,,,20335,Venus,,,pecan-praline
 food-ice-cream-flavor,Name a flavor of ice cream.,Almond,,,40817,Mercury,,,almond
 food-ice-cream-flavor,Name a flavor of ice cream.,Hazelnut,,,35073,Mercury,,,hazelnut
 food-ice-cream-flavor,Name a flavor of ice cream.,Gianduja,,,1,Uranus,,,gianduja
@@ -498,7 +498,7 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Watermelon,,,37871,Mercury,,,w
 food-ice-cream-flavor,Name a flavor of ice cream.,Pineapple,,,32516870,Mercury,,Claude estimate,pineapple
 food-ice-cream-flavor,Name a flavor of ice cream.,Passion fruit,lilikoi,,12518,Mars,,,passion-fruit
 food-ice-cream-flavor,Name a flavor of ice cream.,Guava,,,31879973,Mercury,,Claude estimate,guava
-food-ice-cream-flavor,Name a flavor of ice cream.,Papaya,,,34373,Venus,,,papaya
+food-ice-cream-flavor,Name a flavor of ice cream.,Papaya,,,34373,Mercury,,,papaya
 food-ice-cream-flavor,Name a flavor of ice cream.,Dragon fruit,pitaya,,748,Saturn,,Claude estimate,dragon-fruit
 food-ice-cream-flavor,Name a flavor of ice cream.,Durian,,,605,Uranus,,Claude estimate,durian
 food-ice-cream-flavor,Name a flavor of ice cream.,Jackfruit,,,56462,Mercury,,,jackfruit
@@ -509,9 +509,9 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Chocolate peanut butter,,,1,Ne
 food-ice-cream-flavor,Name a flavor of ice cream.,Double chocolate,,,1,Neptune,,,double-chocolate
 food-ice-cream-flavor,Name a flavor of ice cream.,Dark chocolate,,,20268,Mars,,,dark-chocolate
 food-ice-cream-flavor,Name a flavor of ice cream.,White chocolate,,,36986382,Moon,,Claude estimate,white-chocolate
-food-ice-cream-flavor,Name a flavor of ice cream.,Cookie butter,,,8067,Saturn,,,cookie-butter
+food-ice-cream-flavor,Name a flavor of ice cream.,Cookie butter,,,8067,Jupiter,,,cookie-butter
 food-ice-cream-flavor,Name a flavor of ice cream.,Cinnamon,,,38780950,Moon,,Claude estimate,cinnamon
-food-ice-cream-flavor,Name a flavor of ice cream.,Gingerbread,,,20536,Mars,,,gingerbread
+food-ice-cream-flavor,Name a flavor of ice cream.,Gingerbread,,,20536,Venus,,,gingerbread
 food-ice-cream-flavor,Name a flavor of ice cream.,Eggnog,,,718,Uranus,,Claude estimate,eggnog
 food-ice-cream-flavor,Name a flavor of ice cream.,Pumpkin spice,,,26347,Venus,,,pumpkin-spice
 food-ice-cream-flavor,Name a flavor of ice cream.,Maple,,,33410,Venus,,,maple
@@ -527,12 +527,12 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Hojicha,,,29620,Venus,,,hojich
 food-ice-cream-flavor,Name a flavor of ice cream.,Thai tea,,,15876,Mars,,,thai-tea
 food-ice-cream-flavor,Name a flavor of ice cream.,Coffee and donuts,,,576,Uranus,,,coffee-and-donuts
 food-ice-cream-flavor,Name a flavor of ice cream.,Mocha,,,48288287,Moon,,Claude estimate,mocha
-food-ice-cream-flavor,Name a flavor of ice cream.,Espresso,,,33181238,Mercury,,Claude estimate,espresso
+food-ice-cream-flavor,Name a flavor of ice cream.,Espresso,,,33181238,Moon,,Claude estimate,espresso
 food-ice-cream-flavor,Name a flavor of ice cream.,Irish cream,baileys,,10125,Jupiter,,,irish-cream
 food-ice-cream-flavor,Name a flavor of ice cream.,Bourbon,,,1,Uranus,,,bourbon
 food-ice-cream-flavor,Name a flavor of ice cream.,Rum,,,38588,Mercury,,,rum
 food-ice-cream-flavor,Name a flavor of ice cream.,Olive oil,,,30631,Venus,,,olive-oil
-food-ice-cream-flavor,Name a flavor of ice cream.,Sea salt,,,7759,Saturn,,,sea-salt
+food-ice-cream-flavor,Name a flavor of ice cream.,Sea salt,,,7759,Jupiter,,,sea-salt
 food-ice-cream-flavor,Name a flavor of ice cream.,Lavender honey,,,1,Neptune,,,lavender-honey
 food-ice-cream-flavor,Name a flavor of ice cream.,Rose,,,35358557,Moon,,Claude estimate,rose
 food-ice-cream-flavor,Name a flavor of ice cream.,Pandan,,,1,Uranus,,,pandan
@@ -553,7 +553,7 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Rainbow,,,31268851,Mercury,,Cl
 food-ice-cream-flavor,Name a flavor of ice cream.,Mint Oreo,,,1,Uranus,,,mint-oreo
 food-ice-cream-flavor,Name a flavor of ice cream.,Coffee Oreo,,,1,Neptune,,,coffee-oreo
 food-ice-cream-flavor,Name a flavor of ice cream.,Half Baked,,,17209,Mars,,,half-baked
-food-ice-cream-flavor,Name a flavor of ice cream.,Americone Dream,,,746,Uranus,,,americone-dream
+food-ice-cream-flavor,Name a flavor of ice cream.,Americone Dream,,,746,Saturn,,,americone-dream
 food-ice-cream-flavor,Name a flavor of ice cream.,Chubby Hubby,,,491,Uranus,,,chubby-hubby
 food-ice-cream-flavor,Name a flavor of ice cream.,Tonight Dough,,,1,Neptune,,,tonight-dough
 food-ice-cream-flavor,Name a flavor of ice cream.,Milk & Cookies,,,1,Neptune,,,milk-and-cookies
@@ -562,7 +562,7 @@ food-ice-cream-flavor,Name a flavor of ice cream.,Lemon sorbet,,,1,Neptune,,,lem
 food-ice-cream-flavor,Name a flavor of ice cream.,Raspberry sorbet,,,1,Neptune,,,raspberry-sorbet
 food-ice-cream-flavor,Name a flavor of ice cream.,Gelato,,,26909,Venus,,,gelato
 food-ice-cream-flavor,Name a flavor of ice cream.,Frozen yogurt,,,1000,Saturn,,Claude estimate,frozen-yogurt
-food-ice-cream-flavor,Name a flavor of ice cream.,Italian ice,,,7210,Saturn,,,italian-ice
+food-ice-cream-flavor,Name a flavor of ice cream.,Italian ice,,,7210,Jupiter,,,italian-ice
 food-ice-cream-flavor,Name a flavor of ice cream.,Dippin' Dots,,,8840,Jupiter,,,dippin-dots
 food-candy,Name a candy.,Snickers,Snickers Almond,,372041058,Moon,,Claude estimate,snickers
 food-candy,Name a candy.,Skittles,,,535886731,Moon,,Claude estimate,skittles
@@ -1173,7 +1173,7 @@ food-dessert,Name a dessert.,Tiramisu,,,106840738,Moon,,Claude estimate,tiramisu
 food-dessert,Name a dessert.,Crème brûlée,,,93000390,Moon,,Claude estimate,creme-brulee
 food-dessert,Name a dessert.,Pudding,,,138414549,Moon,,Claude estimate,pudding
 food-dessert,Name a dessert.,Mochi,,,82469244,Moon,,Claude estimate,mochi
-food-dessert,Name a dessert.,Shave ice,shaved ice,,74174520,Moon,,Claude estimate,shave-ice
+food-dessert,Name a dessert.,Shave ice,"shaved ice, Hawaiian shave ice",,74174520,Moon,,Claude estimate; Dec 9: from player answers,shave-ice
 food-dessert,Name a dessert.,Malasada,malasadas,,35358557,Moon,,Claude estimate,malasada
 food-dessert,Name a dessert.,Haupia,,,78090099,Moon,,Claude estimate,haupia
 food-dessert,Name a dessert.,Butter mochi,,,2344,Uranus,,,butter-mochi
@@ -2262,24 +2262,24 @@ entertainment-mlb-team,Name a current MLB team.,Chicago Cubs,Cubs,,287174589,Moo
 entertainment-mlb-team,Name a current MLB team.,Chicago White Sox,White Sox,,93000390,Venus,,Claude estimate,chicago-white-sox
 entertainment-mlb-team,Name a current MLB team.,Cincinnati Reds,Reds,,57254534,Uranus,,Claude estimate,cincinnati-reds
 entertainment-mlb-team,Name a current MLB team.,Cleveland Guardians,"Guardians, Cleveland Indians",,78090099,Mars,,Claude estimate,cleveland-guardians
-entertainment-mlb-team,Name a current MLB team.,Colorado Rockies,Rockies,,59490134,Saturn,,Claude estimate,colorado-rockies
+entertainment-mlb-team,Name a current MLB team.,Colorado Rockies,Rockies,,59490134,Uranus,,Claude estimate,colorado-rockies
 entertainment-mlb-team,Name a current MLB team.,Detroit Tigers,Tigers,,74174520,Jupiter,,Claude estimate,detroit-tigers
 entertainment-mlb-team,Name a current MLB team.,Houston Astros,Astros,,153893052,Moon,,Claude estimate,houston-astros
-entertainment-mlb-team,Name a current MLB team.,Kansas City Royals,Royals,,53275065,Uranus,,Claude estimate,kansas-city-royals
+entertainment-mlb-team,Name a current MLB team.,Kansas City Royals,Royals,,53275065,Neptune,,Claude estimate,kansas-city-royals
 entertainment-mlb-team,Name a current MLB team.,Los Angeles Angels,Angels,,115543783,Mercury,,Claude estimate,los-angeles-angels
 entertainment-mlb-team,Name a current MLB team.,Los Angeles Dodgers,"Dodgers, LA Dodgers",,535886731,Moon,,Claude estimate,los-angeles-dodgers
 entertainment-mlb-team,Name a current MLB team.,Miami Marlins,Marlins,,49837675,Neptune,,Claude estimate,miami-marlins
-entertainment-mlb-team,Name a current MLB team.,Milwaukee Brewers,Brewers,,51495895,Neptune,,Claude estimate,milwaukee-brewers
+entertainment-mlb-team,Name a current MLB team.,Milwaukee Brewers,Brewers,Mercury,51495895,Mercury,,Claude estimate; Dec 9: from player answers,milwaukee-brewers
 entertainment-mlb-team,Name a current MLB team.,Minnesota Twins,Twins,,67464142,Jupiter,,Claude estimate,minnesota-twins
 entertainment-mlb-team,Name a current MLB team.,New York Mets,Mets,,173544863,Moon,,Claude estimate,new-york-mets
 entertainment-mlb-team,Name a current MLB team.,New York Yankees,Yankees,,1000000000,Moon,,Claude estimate,new-york-yankees
 entertainment-mlb-team,Name a current MLB team.,Athletics,"A's, Oakland Athletics, Oakland A's",,64565815,Saturn,,Claude estimate,athletics
 entertainment-mlb-team,Name a current MLB team.,Philadelphia Phillies,Phillies,,125892541,Mercury,,Claude estimate,philadelphia-phillies
 entertainment-mlb-team,Name a current MLB team.,Pittsburgh Pirates,Pirates,,55189186,Uranus,,Claude estimate,pittsburgh-pirates
-entertainment-mlb-team,Name a current MLB team.,San Diego Padres,Padres,,106840738,Mercury,,Claude estimate,san-diego-padres
+entertainment-mlb-team,Name a current MLB team.,San Diego Padres,Padres,,106840738,Venus,,Claude estimate,san-diego-padres
 entertainment-mlb-team,Name a current MLB team.,San Francisco Giants,SF Giants,,234923789,Moon,,Claude estimate,san-francisco-giants
 entertainment-mlb-team,Name a current MLB team.,Seattle Mariners,Mariners,,99414786,Venus,,Claude estimate,seattle-mariners
-entertainment-mlb-team,Name a current MLB team.,St. Louis Cardinals,,,138414549,Moon,,Claude estimate,st-louis-cardinals
+entertainment-mlb-team,Name a current MLB team.,St. Louis Cardinals,,,138414549,Mercury,,Claude estimate,st-louis-cardinals
 entertainment-mlb-team,Name a current MLB team.,Tampa Bay Rays,Rays,,46837194,Pluto,,Claude estimate,tampa-bay-rays
 entertainment-mlb-team,Name a current MLB team.,Texas Rangers,,,82469244,Mars,,Claude estimate,texas-rangers
 entertainment-mlb-team,Name a current MLB team.,Toronto Blue Jays,Blue Jays,,87401295,Mars,,Claude estimate,toronto-blue-jays
@@ -2498,7 +2498,7 @@ entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Strange 
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Wish,,,27595967,Mars,,Claude estimate,wish
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Moana 2,,,25099431,Mars,,Claude estimate,moana-2
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Zootopia 2,,,28549400,Venus,,Claude estimate,zootopia-2
-entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Toy Story,,,535886731,Moon,,Claude estimate,toy-story
+entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Toy Story,Toy Story 1,,535886731,Moon,,Claude estimate; Dec 9: from player answers,toy-story
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Toy Story 2,,,51495895,Moon,,Claude estimate,toy-story-2
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Toy Story 3,,,49837675,Moon,,Claude estimate,toy-story-3
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Toy Story 4,,,24728806,Mars,,Claude estimate,toy-story-4
@@ -2509,7 +2509,7 @@ entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Finding 
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Finding Dory,,,42987031,Mercury,,Claude estimate,finding-dory
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,The Incredibles,,,87401295,Moon,,Claude estimate,the-incredibles
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Incredibles 2,,,24021134,Mars,,Claude estimate,incredibles-2
-entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Cars,,,138414549,Moon,,Claude estimate,cars
+entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Cars,Cars 1,,138414549,Moon,,Claude estimate; Dec 9: from player answers,cars
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Cars 2,,,43321,Jupiter,,,cars-2
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Cars 3,,,36966,Jupiter,,,cars-3
 entertainment-disney-pixar-movie,Name a Disney or Pixar animated movie.,Ratatouille,,,64565815,Moon,,Claude estimate,ratatouille
@@ -2851,20 +2851,20 @@ entertainment-song-by-drake,Name a song by Drake.,Hold On,,,1,Mars,,,hold-on
 entertainment-song-by-drake,Name a song by Drake.,Teenage Fever,,,3,Venus,,,teenage-fever
 entertainment-song-by-drake,Name a song by Drake.,Wants and Needs,,,3,Venus,,,wants-and-needs
 entertainment-song-by-drake,Name a song by Drake.,Life Is Good,,,3,Mercury,,,life-is-good
-entertainment-song-by-drake,Name a song by Drake.,Money in the Grave,,,3,Mars,,,money-in-the-grave
+entertainment-song-by-drake,Name a song by Drake.,Money in the Grave,,,3,Venus,,,money-in-the-grave
 entertainment-song-by-drake,Name a song by Drake.,Massive,,,3,Moon,,,massive
-entertainment-song-by-drake,Name a song by Drake.,Slime You Out,,,3,Venus,,,slime-you-out
+entertainment-song-by-drake,Name a song by Drake.,Slime You Out,,,3,Mercury,,,slime-you-out
 entertainment-song-by-drake,Name a song by Drake.,Nokia,,,10,Moon,,,nokia
 entertainment-song-by-drake,Name a song by Drake.,Over My Dead Body,,,1,Neptune,,,over-my-dead-body
 entertainment-song-by-drake,Name a song by Drake.,Shot for Me,,,1,Saturn,,,shot-for-me
-entertainment-song-by-drake,Name a song by Drake.,Crew Love,,,3,Mercury,,,crew-love
+entertainment-song-by-drake,Name a song by Drake.,Crew Love,,,3,Moon,,,crew-love
 entertainment-song-by-drake,Name a song by Drake.,The Motto,,,10,Moon,,,the-motto
 entertainment-song-by-drake,Name a song by Drake.,HYFR,,,3,Moon,,,hyfr
 entertainment-song-by-drake,Name a song by Drake.,Make Me Proud,,,1,Uranus,,,make-me-proud
 entertainment-song-by-drake,Name a song by Drake.,Lord Knows,,,1,Saturn,,,lord-knows
 entertainment-song-by-drake,Name a song by Drake.,Successful,,,3,Mercury,,,successful
 entertainment-song-by-drake,Name a song by Drake.,Find Your Love,,,3,Venus,,,find-your-love
-entertainment-song-by-drake,Name a song by Drake.,Miss Me,,,1,Jupiter,,,miss-me
+entertainment-song-by-drake,Name a song by Drake.,Miss Me,,,1,Mars,,,miss-me
 entertainment-song-by-drake,Name a song by Drake.,Fancy,,,1,Mars,,,fancy
 entertainment-song-by-drake,Name a song by Drake.,Fireworks,,,1,Saturn,,,fireworks
 entertainment-song-by-drake,Name a song by Drake.,Furthest Thing,,,1,Uranus,,,furthest-thing
@@ -2883,13 +2883,13 @@ entertainment-song-by-drake,Name a song by Drake.,Digital Dash,,,1,Uranus,,,digi
 entertainment-song-by-drake,Name a song by Drake.,Diamonds Dancing,,,1,Neptune,,,diamonds-dancing
 entertainment-song-by-drake,Name a song by Drake.,Charged Up,,,1,Saturn,,,charged-up
 entertainment-song-by-drake,Name a song by Drake.,Summer Sixteen,,,3,Venus,,,summer-sixteen
-entertainment-song-by-drake,Name a song by Drake.,Pop Style,,,1,Saturn,,,pop-style
-entertainment-song-by-drake,Name a song by Drake.,Child's Play,,,1,Uranus,,,child-s-play
+entertainment-song-by-drake,Name a song by Drake.,Pop Style,,,1,Jupiter,,,pop-style
+entertainment-song-by-drake,Name a song by Drake.,Child's Play,,,1,Saturn,,,child-s-play
 entertainment-song-by-drake,Name a song by Drake.,Too Good,,,10,Moon,,,too-good
 entertainment-song-by-drake,Name a song by Drake.,Feel No Ways,,,3,Mercury,,,feel-no-ways
 entertainment-song-by-drake,Name a song by Drake.,Views,,,1,Mars,,,views
 entertainment-song-by-drake,Name a song by Drake.,U With Me?,,,1,Jupiter,,,u-with-me
-entertainment-song-by-drake,Name a song by Drake.,Redemption,,,1,Uranus,,,redemption
+entertainment-song-by-drake,Name a song by Drake.,Redemption,,,1,Saturn,,,redemption
 entertainment-song-by-drake,Name a song by Drake.,Portland,,,3,Mercury,,,portland
 entertainment-song-by-drake,Name a song by Drake.,Gyalchester,,,1,Uranus,,,gyalchester
 entertainment-song-by-drake,Name a song by Drake.,Glow,,,1,Mars,,,glow
@@ -2901,16 +2901,16 @@ entertainment-song-by-drake,Name a song by Drake.,Elevate,,,1,Jupiter,,,elevate
 entertainment-song-by-drake,Name a song by Drake.,Emotionless,,,3,Venus,,,emotionless
 entertainment-song-by-drake,Name a song by Drake.,Don't Matter to Me,,,3,Venus,,,don-t-matter-to-me
 entertainment-song-by-drake,Name a song by Drake.,Mob Ties,,,1,Jupiter,,,mob-ties
-entertainment-song-by-drake,Name a song by Drake.,Survival,,,1,Saturn,,,survival
+entertainment-song-by-drake,Name a song by Drake.,Survival,,,1,Jupiter,,,survival
 entertainment-song-by-drake,Name a song by Drake.,I'm Upset,,,3,Moon,,,i-m-upset
 entertainment-song-by-drake,Name a song by Drake.,Diplomatic Immunity,,,1,Neptune,,,diplomatic-immunity
-entertainment-song-by-drake,Name a song by Drake.,Omertà,,,1,Jupiter,,,omerta
+entertainment-song-by-drake,Name a song by Drake.,Omertà,,,1,Mars,,,omerta
 entertainment-song-by-drake,Name a song by Drake.,War,,,1,Mars,,,war
 entertainment-song-by-drake,Name a song by Drake.,When to Say When,,,1,Uranus,,,when-to-say-when
 entertainment-song-by-drake,Name a song by Drake.,Chicago Freestyle,,,3,Mars,,,chicago-freestyle
-entertainment-song-by-drake,Name a song by Drake.,Demons,,,1,Jupiter,,,demons
+entertainment-song-by-drake,Name a song by Drake.,Demons,,,1,Mars,,,demons
 entertainment-song-by-drake,Name a song by Drake.,Pain 1993,,,1,Saturn,,,pain-1993
-entertainment-song-by-drake,Name a song by Drake.,Champagne Poetry,,,3,Mars,,,champagne-poetry
+entertainment-song-by-drake,Name a song by Drake.,Champagne Poetry,,,3,Venus,,,champagne-poetry
 entertainment-song-by-drake,Name a song by Drake.,Girls Want Girls,,,3,Venus,,,girls-want-girls
 entertainment-song-by-drake,Name a song by Drake.,Knife Talk,,,10,Moon,,,knife-talk
 entertainment-song-by-drake,Name a song by Drake.,Fair Trade,,,3,Mercury,,,fair-trade
@@ -2920,7 +2920,7 @@ entertainment-song-by-drake,Name a song by Drake.,Race My Mind,,,1,Uranus,,,race
 entertainment-song-by-drake,Name a song by Drake.,Texts Go Green,,,3,Venus,,,texts-go-green
 entertainment-song-by-drake,Name a song by Drake.,Sticky,,,3,Moon,,,sticky
 entertainment-song-by-drake,Name a song by Drake.,Falling Back,,,3,Venus,,,falling-back
-entertainment-song-by-drake,Name a song by Drake.,Calling My Name,,,1,Neptune,,,calling-my-name
+entertainment-song-by-drake,Name a song by Drake.,Calling My Name,,,1,Uranus,,,calling-my-name
 entertainment-song-by-drake,Name a song by Drake.,Spin Bout U,,,3,Mercury,,,spin-bout-u
 entertainment-song-by-drake,Name a song by Drake.,Circo Loco,,,3,Mercury,,,circo-loco
 entertainment-song-by-drake,Name a song by Drake.,Major Distribution,,,1,Neptune,,,major-distribution
@@ -5848,7 +5848,7 @@ world-island-nation,Name an island nation.,Mauritius,,,57254534,Mars,,Claude est
 world-island-nation,Name an island nation.,Seychelles,,,49837675,Mars,,Claude estimate,seychelles
 world-island-nation,Name an island nation.,Comoros,,,36986382,Uranus,,Claude estimate,comoros
 world-island-nation,Name an island nation.,Cabo Verde,Cape Verde,,37861234,Saturn,,Claude estimate,cabo-verde
-world-island-nation,Name an island nation.,Sao Tome and Principe,Sao Tome,,84889,Neptune,,,sao-tome-and-principe
+world-island-nation,Name an island nation.,Sao Tome and Principe,"Sao Tome, Principe",,84889,Neptune,,Dec 9: from player answers,sao-tome-and-principe
 world-island-nation,Name an island nation.,Malta,,,61918380,Venus,,Claude estimate,malta
 world-island-nation,Name an island nation.,Cyprus,,,64565815,Venus,,Claude estimate,cyprus
 world-island-nation,Name an island nation.,Singapore,,,93000390,Moon,,Claude estimate,singapore
@@ -8115,7 +8115,7 @@ landmarks-in-london,Name a landmark in London.,Big Ben,Elizabeth Tower,,10000000
 landmarks-in-london,Name a landmark in London.,Tower Bridge,,,535886731,Moon,,Claude estimate,tower-bridge
 landmarks-in-london,Name a landmark in London.,Tower of London,,,234923789,Moon,,Claude estimate,tower-of-london
 landmarks-in-london,Name a landmark in London.,Buckingham Palace,,,372041058,Moon,,Claude estimate,buckingham-palace
-landmarks-in-london,Name a landmark in London.,London Eye,,,287174589,Moon,,Claude estimate,london-eye
+landmarks-in-london,Name a landmark in London.,London Eye,Ferris wheel,,287174589,Moon,,Claude estimate; Dec 9: from player answers,london-eye
 landmarks-in-london,Name a landmark in London.,Westminster Abbey,,,199371866,Moon,,Claude estimate,westminster-abbey
 landmarks-in-london,Name a landmark in London.,Palace of Westminster,"Houses of Parliament, Parliament",,153893052,Moon,,Claude estimate,palace-of-westminster
 landmarks-in-london,Name a landmark in London.,British Museum,,,115543783,Moon,,Claude estimate,british-museum
@@ -8646,7 +8646,7 @@ landmarks-skyscraper,Name a famous skyscraper or tall building.,Namsan Tower,n s
 landmarks-skyscraper,Name a famous skyscraper or tall building.,Kiev TV Tower,,,13879,Jupiter,,,kiev-tv-tower
 landmarks-skyscraper,Name a famous skyscraper or tall building.,Stuttgart TV Tower,,,8861,Saturn,,,stuttgart-tv-tower
 landmarks-statue-or-monument,Name a famous statue or monument.,Statue of Liberty,Lady Liberty,,1000000000,Moon,,Claude estimate,statue-of-liberty
-landmarks-statue-or-monument,Name a famous statue or monument.,Christ the Redeemer,,,234923789,Moon,,Claude estimate,christ-the-redeemer
+landmarks-statue-or-monument,Name a famous statue or monument.,Christ the Redeemer,"Jesus statue, Jesus, Cristo Redentor, Rio Jesus",,234923789,Moon,,Claude estimate; Dec 9: from player answers,christ-the-redeemer
 landmarks-statue-or-monument,Name a famous statue or monument.,Mount Rushmore,,,535886731,Moon,,Claude estimate,mount-rushmore
 landmarks-statue-or-monument,Name a famous statue or monument.,Lincoln Memorial,Abraham Lincoln statue,,372041058,Moon,,Claude estimate,lincoln-memorial
 landmarks-statue-or-monument,Name a famous statue or monument.,Washington Monument,,,287174589,Moon,,Claude estimate,washington-monument
@@ -8798,7 +8798,7 @@ landmarks-mountain-or-volcano,Name a famous mountain or volcano.,K2,,,99414786,M
 landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Mount Kilimanjaro,"Kilimanjaro, Kilimanjaro",,173544863,Moon,,Claude estimate,mount-kilimanjaro
 landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Mount Fuji,"Fuji, Fujisan, Fuji",,535886731,Moon,,Claude estimate,mount-fuji
 landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Matterhorn,,,106840738,Moon,,Claude estimate,matterhorn
-landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Mont Blanc,,,93000390,Moon,,Claude estimate,mont-blanc
+landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Mont Blanc,Blanc,,93000390,Moon,,Claude estimate; Dec 9: from player answers,mont-blanc
 landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Denali,Mount McKinley,,125892541,Moon,,Claude estimate,denali
 landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Mount Rainier,"Rainier, Rainier",,138414549,Moon,,Claude estimate,mount-rainier
 landmarks-mountain-or-volcano,Name a famous mountain or volcano.,Mount St. Helens,"Mount Saint Helens, St Helens, St. Helens",,153893052,Moon,,Claude estimate,mount-st-helens
@@ -9076,7 +9076,7 @@ landmarks-museum,Name a famous museum.,Museum of the Moving Image,,,12361,Uranus
 landmarks-museum,Name a famous museum.,National Gallery of Art,,,36986382,Moon,,Claude estimate,national-gallery-of-art
 landmarks-museum,Name a famous museum.,Hirshhorn Museum,,,24554,Jupiter,,,hirshhorn-museum
 landmarks-museum,Name a famous museum.,National Museum of American History,,,61379,Moon,,,national-museum-of-american-history
-landmarks-museum,Name a famous museum.,National Portrait Gallery (United States),,,31846,Mars,,,national-portrait-gallery-united-states
+landmarks-museum,Name a famous museum.,National Portrait Gallery (United States),,,31846,Venus,,,national-portrait-gallery-united-states
 landmarks-museum,Name a famous museum.,International Spy Museum,,,25801,Mars,,,international-spy-museum
 landmarks-museum,Name a famous museum.,Museum of the Bible,,,58028,Moon,,,museum-of-the-bible
 landmarks-museum,Name a famous museum.,National Museum of the American Indian,,,28578,Mars,,,national-museum-of-the-american-indian
@@ -9161,7 +9161,7 @@ landmarks-museum,Name a famous museum.,Musée des Arts et Métiers,,,14086,Satur
 landmarks-museum,Name a famous museum.,Mucem,,,1,Neptune,,,mucem
 landmarks-museum,Name a famous museum.,Louvre Abu Dhabi,,,77758,Moon,,,louvre-abu-dhabi
 landmarks-museum,Name a famous museum.,Museum of the Future,,,48366,Mercury,,,museum-of-the-future
-landmarks-museum,Name a famous museum.,"Museum of Islamic Art, Doha",,,24716,Jupiter,,,museum-of-islamic-art-doha
+landmarks-museum,Name a famous museum.,"Museum of Islamic Art, Doha",,,24716,Mars,,,museum-of-islamic-art-doha
 landmarks-museum,Name a famous museum.,Pergamon Museum,,,81193,Moon,,,pergamon-museum
 landmarks-museum,Name a famous museum.,Neues Museum,,,33971,Venus,,,neues-museum
 landmarks-museum,Name a famous museum.,Altes Museum,,,35101,Venus,,,altes-museum
@@ -9178,7 +9178,7 @@ landmarks-museum,Name a famous museum.,Museum Ludwig,,,10656,Uranus,,,museum-lud
 landmarks-museum,Name a famous museum.,Kunsthistorisches Museum,,,83564,Moon,,,kunsthistorisches-museum
 landmarks-museum,Name a famous museum.,Albertina,,,25652,Mars,,,albertina
 landmarks-museum,Name a famous museum.,Belvedere,,,33874929,Moon,,Claude estimate,belvedere
-landmarks-museum,Name a famous museum.,Leopold Museum,,,12632,Saturn,,,leopold-museum
+landmarks-museum,Name a famous museum.,Leopold Museum,,,12632,Uranus,,,leopold-museum
 landmarks-museum,Name a famous museum.,"Natural History Museum, Vienna",,,15222,Saturn,,,natural-history-museum-vienna
 landmarks-museum,Name a famous museum.,Mauritshuis,,,45634,Mercury,,,mauritshuis
 landmarks-museum,Name a famous museum.,Kröller-Müller Museum,,,35411,Venus,,,kroller-muller-museum
@@ -9269,7 +9269,7 @@ landmarks-theme-park,Name a theme park or amusement park.,Universal Studios Japa
 landmarks-theme-park,Name a theme park or amusement park.,Universal Studios Singapore,,,38780950,Moon,,Claude estimate,universal-studios-singapore
 landmarks-theme-park,Name a theme park or amusement park.,Six Flags Magic Mountain,"Magic Mountain, Magic Mountain",,42987031,Moon,,Claude estimate,six-flags-magic-mountain
 landmarks-theme-park,Name a theme park or amusement park.,Six Flags Great Adventure,Great Adventure,,34599963,Moon,,Claude estimate,six-flags-great-adventure
-landmarks-theme-park,Name a theme park or amusement park.,Six Flags,,,287174589,Moon,,Claude estimate,six-flags
+landmarks-theme-park,Name a theme park or amusement park.,Six Flags,6 Flags,,287174589,Moon,,Claude estimate; Dec 9: from player answers,six-flags
 landmarks-theme-park,Name a theme park or amusement park.,Cedar Point,,,199371866,Moon,,Claude estimate,cedar-point
 landmarks-theme-park,Name a theme park or amusement park.,Knott's Berry Farm,,,234923789,Moon,,Claude estimate,knott-s-berry-farm
 landmarks-theme-park,Name a theme park or amusement park.,SeaWorld,,,153893052,Moon,,Claude estimate,seaworld
@@ -9518,7 +9518,7 @@ landmarks-stadium,Name a famous stadium or arena.,Chase Field,,,13959,Saturn,,,c
 landmarks-stadium,Name a famous stadium or arena.,Oracle Park,,,49837675,Moon,,Claude estimate,oracle-park
 landmarks-stadium,Name a famous stadium or arena.,Oakland Coliseum,,,38471,Moon,,,oakland-coliseum
 landmarks-stadium,Name a famous stadium or arena.,Petco Park,,,17525,Mars,,,petco-park
-landmarks-stadium,Name a famous stadium or arena.,Angel Stadium,,,17006,Jupiter,,,angel-stadium
+landmarks-stadium,Name a famous stadium or arena.,Angel Stadium,Angels Stadium,,17006,Jupiter,,Dec 9: from player answers,angel-stadium
 landmarks-stadium,Name a famous stadium or arena.,T-Mobile Park,,,15023,Jupiter,,,t-mobile-park
 landmarks-stadium,Name a famous stadium or arena.,Rogers Centre,,,31915,Mercury,,,rogers-centre
 landmarks-stadium,Name a famous stadium or arena.,Camden Yards,oriole park at camden yards,,46837194,Moon,,Claude estimate,camden-yards
@@ -10913,7 +10913,7 @@ science-unit-of-measurement,Name a unit of measurement.,Micrometre,micron,,23683
 science-unit-of-measurement,Name a unit of measurement.,Nanometre,nanometer,,93904,Venus,,,nanometre
 science-unit-of-measurement,Name a unit of measurement.,Picometre,,,34939,Saturn,,,picometre
 science-unit-of-measurement,Name a unit of measurement.,Angstrom,,,97433,Venus,,,angstrom
-science-unit-of-measurement,Name a unit of measurement.,Femtometre,,,19222,Neptune,,,femtometre
+science-unit-of-measurement,Name a unit of measurement.,Femtometre,,,19222,Uranus,,,femtometre
 science-unit-of-measurement,Name a unit of measurement.,Decimeter,,,14198,Neptune,,,decimeter
 science-unit-of-measurement,Name a unit of measurement.,Hectometre,,,7487,Neptune,,,hectometre
 science-unit-of-measurement,Name a unit of measurement.,Megameter,,,91730,Venus,,,megameter
@@ -10979,7 +10979,7 @@ science-unit-of-measurement,Name a unit of measurement.,Arcminute,"minute of arc
 science-unit-of-measurement,Name a unit of measurement.,Kilowatt-hour,"kwh, Watt-hour",,64262,Mars,,,kilowatt-hour
 science-unit-of-measurement,Name a unit of measurement.,Coulomb,,,22726506,Venus,,Claude estimate,coulomb
 science-unit-of-measurement,Name a unit of measurement.,Farad,,,85935,Mars,,,farad
-science-unit-of-measurement,Name a unit of measurement.,Henry,,,42466,Saturn,,,henry
+science-unit-of-measurement,Name a unit of measurement.,Henry,,,42466,Jupiter,,,henry
 science-unit-of-measurement,Name a unit of measurement.,Siemens,,,51628,Jupiter,,,siemens
 science-unit-of-measurement,Name a unit of measurement.,Tesla,,,96343,Venus,,,tesla
 science-unit-of-measurement,Name a unit of measurement.,Weber,,,36492,Saturn,,,weber
@@ -10987,7 +10987,7 @@ science-unit-of-measurement,Name a unit of measurement.,Gauss,,,34875,Saturn,,,g
 science-unit-of-measurement,Name a unit of measurement.,Lumen,,,23036180,Venus,,Claude estimate,lumen
 science-unit-of-measurement,Name a unit of measurement.,Lux,,,82916,Mars,,,lux
 science-unit-of-measurement,Name a unit of measurement.,Candela,,,32516870,Moon,,Claude estimate,candela
-science-unit-of-measurement,Name a unit of measurement.,Becquerel,,,59168,Jupiter,,,becquerel
+science-unit-of-measurement,Name a unit of measurement.,Becquerel,,,59168,Mars,,,becquerel
 science-unit-of-measurement,Name a unit of measurement.,Curie,,,29937,Uranus,,,curie
 science-unit-of-measurement,Name a unit of measurement.,Gray,,,95433,Venus,,,gray
 science-unit-of-measurement,Name a unit of measurement.,Sievert,,,99009,Venus,,,sievert
@@ -11018,7 +11018,7 @@ science-unit-of-measurement,Name a unit of measurement.,Baud,,,52857,Jupiter,,,b
 science-unit-of-measurement,Name a unit of measurement.,FLOPS,,,86196,Mars,,,flops
 science-unit-of-measurement,Name a unit of measurement.,Mach number,mach,,30117820,Mercury,,Claude estimate,mach-number
 science-unit-of-measurement,Name a unit of measurement.,G-force,,,21848004,Venus,,Claude estimate,g-force
-science-unit-of-measurement,Name a unit of measurement.,Barn,,,31154,Uranus,,,barn
+science-unit-of-measurement,Name a unit of measurement.,Barn,,,31154,Saturn,,,barn
 science-unit-of-measurement,Name a unit of measurement.,Sone,,,13688,Neptune,,,sone
 science-unit-of-measurement,Name a unit of measurement.,Phon,,,15670,Neptune,,,phon
 science-unit-of-measurement,Name a unit of measurement.,Diopter,,,39215,Saturn,,,diopter
@@ -13017,38 +13017,38 @@ entertainment-famous-rapper,Name a famous rapper.,Future,,,29580,Moon,,Claude es
 entertainment-famous-rapper,Name a famous rapper.,21 Savage,,,29550,Moon,,Claude estimate,21-savage
 entertainment-famous-rapper,Name a famous rapper.,Lil Baby,,,29520,Moon,,Claude estimate,lil-baby
 entertainment-famous-rapper,Name a famous rapper.,Megan Thee Stallion,,,29490,Moon,,Claude estimate,megan-thee-stallion
-entertainment-famous-rapper,Name a famous rapper.,"Tyler, the Creator",Tyler the Creator,,29460,Mercury,,Claude estimate,tyler-the-creator
-entertainment-famous-rapper,Name a famous rapper.,Doja Cat,,,29430,Mercury,,Claude estimate,doja-cat
+entertainment-famous-rapper,Name a famous rapper.,"Tyler, the Creator",Tyler the Creator,,29460,Moon,,Claude estimate,tyler-the-creator
+entertainment-famous-rapper,Name a famous rapper.,Doja Cat,,,29430,Moon,,Claude estimate,doja-cat
 entertainment-famous-rapper,Name a famous rapper.,Ice Cube,,,9800,Mercury,,Claude estimate,ice-cube
 entertainment-famous-rapper,Name a famous rapper.,Dr. Dre,,,9790,Mercury,,Claude estimate,dr-dre
 entertainment-famous-rapper,Name a famous rapper.,50 Cent,,,9780,Mercury,,Claude estimate,50-cent
 entertainment-famous-rapper,Name a famous rapper.,Nas,,,9770,Mercury,,Claude estimate,nas
-entertainment-famous-rapper,Name a famous rapper.,Kid Cudi,,,9760,Venus,,Claude estimate,kid-cudi
-entertainment-famous-rapper,Name a famous rapper.,Pitbull,,,9750,Venus,,Claude estimate,pitbull
+entertainment-famous-rapper,Name a famous rapper.,Kid Cudi,,,9760,Mercury,,Claude estimate,kid-cudi
+entertainment-famous-rapper,Name a famous rapper.,Pitbull,,,9750,Mercury,,Claude estimate,pitbull
 entertainment-famous-rapper,Name a famous rapper.,Lil Uzi Vert,,,9740,Venus,,Claude estimate,lil-uzi-vert
 entertainment-famous-rapper,Name a famous rapper.,Playboi Carti,,,9730,Venus,,Claude estimate,playboi-carti
 entertainment-famous-rapper,Name a famous rapper.,A$AP Rocky,ASAP Rocky,,9720,Venus,,Claude estimate,a-ap-rocky
 entertainment-famous-rapper,Name a famous rapper.,Mac Miller,,,9710,Venus,,Claude estimate,mac-miller
-entertainment-famous-rapper,Name a famous rapper.,Juice WRLD,,,9700,Mars,,Claude estimate,juice-wrld
-entertainment-famous-rapper,Name a famous rapper.,XXXTentacion,,,9690,Mars,,Claude estimate,xxxtentacion
+entertainment-famous-rapper,Name a famous rapper.,Juice WRLD,,,9700,Venus,,Claude estimate,juice-wrld
+entertainment-famous-rapper,Name a famous rapper.,XXXTentacion,,,9690,Venus,,Claude estimate,xxxtentacion
 entertainment-famous-rapper,Name a famous rapper.,Lil Nas X,,,9680,Mars,,Claude estimate,lil-nas-x
 entertainment-famous-rapper,Name a famous rapper.,Childish Gambino,,,9670,Mars,,Claude estimate,childish-gambino
 entertainment-famous-rapper,Name a famous rapper.,Chance the Rapper,,,9660,Mars,,Claude estimate,chance-the-rapper
 entertainment-famous-rapper,Name a famous rapper.,Metro Boomin,,,9650,Mars,,Claude estimate,metro-boomin
 entertainment-famous-rapper,Name a famous rapper.,Ludacris,,,9640,Mars,,Claude estimate,ludacris
-entertainment-famous-rapper,Name a famous rapper.,Missy Elliott,,,9630,Jupiter,,Claude estimate,missy-elliott
+entertainment-famous-rapper,Name a famous rapper.,Missy Elliott,,,9630,Mars,,Claude estimate,missy-elliott
 entertainment-famous-rapper,Name a famous rapper.,Logic,,,9620,Jupiter,,Claude estimate,logic
 entertainment-famous-rapper,Name a famous rapper.,Rakim,,,2883,Jupiter,,Claude estimate,rakim
 entertainment-famous-rapper,Name a famous rapper.,LL Cool J,,,2880,Jupiter,,Claude estimate,ll-cool-j
 entertainment-famous-rapper,Name a famous rapper.,Busta Rhymes,,,2877,Jupiter,,Claude estimate,busta-rhymes
 entertainment-famous-rapper,Name a famous rapper.,Andre 3000,,,2874,Jupiter,,Claude estimate,andre-3000
-entertainment-famous-rapper,Name a famous rapper.,Lauryn Hill,,,2871,Saturn,,Claude estimate,lauryn-hill
+entertainment-famous-rapper,Name a famous rapper.,Lauryn Hill,,,2871,Jupiter,,Claude estimate,lauryn-hill
 entertainment-famous-rapper,Name a famous rapper.,Queen Latifah,,,2868,Saturn,,Claude estimate,queen-latifah
 entertainment-famous-rapper,Name a famous rapper.,Wiz Khalifa,,,2865,Saturn,,Claude estimate,wiz-khalifa
 entertainment-famous-rapper,Name a famous rapper.,Gunna,,,2862,Saturn,,Claude estimate,gunna
 entertainment-famous-rapper,Name a famous rapper.,Young Thug,,,2859,Saturn,,Claude estimate,young-thug
 entertainment-famous-rapper,Name a famous rapper.,Polo G,,,2856,Saturn,,Claude estimate,polo-g
-entertainment-famous-rapper,Name a famous rapper.,Lil Durk,,,2853,Uranus,,Claude estimate,lil-durk
+entertainment-famous-rapper,Name a famous rapper.,Lil Durk,,,2853,Saturn,,Claude estimate,lil-durk
 entertainment-famous-rapper,Name a famous rapper.,Ice Spice,,,2850,Uranus,,Claude estimate,ice-spice
 entertainment-famous-rapper,Name a famous rapper.,GloRilla,,,2847,Uranus,,Claude estimate,glorilla
 entertainment-famous-rapper,Name a famous rapper.,Denzel Curry,,,2844,Uranus,,Claude estimate,denzel-curry
@@ -13082,12 +13082,12 @@ entertainment-k-pop-group,Name a K-pop group.,Girls' Generation,SNSD,,29490,Merc
 entertainment-k-pop-group,Name a K-pop group.,Mamamoo,,,9820,Mercury,,Claude estimate,mamamoo
 entertainment-k-pop-group,Name a K-pop group.,Monsta X,,,9810,Mercury,,Claude estimate,monsta-x
 entertainment-k-pop-group,Name a K-pop group.,ATEEZ,,,9800,Mercury,,Claude estimate,ateez
-entertainment-k-pop-group,Name a K-pop group.,Super Junior,,,9790,Venus,,Claude estimate,super-junior
+entertainment-k-pop-group,Name a K-pop group.,Super Junior,,,9790,Mercury,,Claude estimate,super-junior
 entertainment-k-pop-group,Name a K-pop group.,Shinee,,,9780,Venus,,Claude estimate,shinee
 entertainment-k-pop-group,Name a K-pop group.,2NE1,,,9770,Venus,,Claude estimate,2ne1
 entertainment-k-pop-group,Name a K-pop group.,Wonder Girls,,,9760,Venus,,Claude estimate,wonder-girls
 entertainment-k-pop-group,Name a K-pop group.,GOT7,,,9750,Venus,,Claude estimate,got7
-entertainment-k-pop-group,Name a K-pop group.,TWS,,,9740,Mars,,Claude estimate,tws
+entertainment-k-pop-group,Name a K-pop group.,TWS,,,9740,Venus,,Claude estimate,tws
 entertainment-k-pop-group,Name a K-pop group.,Kiss of Life,,,9730,Mars,,Claude estimate,kiss-of-life
 entertainment-k-pop-group,Name a K-pop group.,Babymonster,,,9720,Mars,,Claude estimate,babymonster
 entertainment-k-pop-group,Name a K-pop group.,Illit,,,9710,Mars,,Claude estimate,illit
@@ -13098,18 +13098,18 @@ entertainment-k-pop-group,Name a K-pop group.,Oh My Girl,,,9670,Jupiter,,Claude 
 entertainment-k-pop-group,Name a K-pop group.,Apink,,,2898,Jupiter,,Claude estimate,apink
 entertainment-k-pop-group,Name a K-pop group.,Infinite,,,2895,Jupiter,,Claude estimate,infinite
 entertainment-k-pop-group,Name a K-pop group.,Highlight,,,2892,Jupiter,,Claude estimate,highlight
-entertainment-k-pop-group,Name a K-pop group.,Winner,,,2889,Saturn,,Claude estimate,winner
+entertainment-k-pop-group,Name a K-pop group.,Winner,,,2889,Jupiter,,Claude estimate,winner
 entertainment-k-pop-group,Name a K-pop group.,iKON,,,2886,Saturn,,Claude estimate,ikon
 entertainment-k-pop-group,Name a K-pop group.,Astro,,,2883,Saturn,,Claude estimate,astro
 entertainment-k-pop-group,Name a K-pop group.,Everglow,,,2880,Saturn,,Claude estimate,everglow
 entertainment-k-pop-group,Name a K-pop group.,Loona,,,2877,Saturn,,Claude estimate,loona
-entertainment-k-pop-group,Name a K-pop group.,Dreamcatcher,,,2874,Uranus,,Claude estimate,dreamcatcher
+entertainment-k-pop-group,Name a K-pop group.,Dreamcatcher,,,2874,Saturn,,Claude estimate,dreamcatcher
 entertainment-k-pop-group,Name a K-pop group.,fromis_9,,,2871,Uranus,,Claude estimate,fromis-9
 entertainment-k-pop-group,Name a K-pop group.,STAYC,,,2868,Uranus,,Claude estimate,stayc
 entertainment-k-pop-group,Name a K-pop group.,Kep1er,,,2865,Uranus,,Claude estimate,kep1er
 entertainment-k-pop-group,Name a K-pop group.,Nmixx,,,2862,Uranus,,Claude estimate,nmixx
 entertainment-k-pop-group,Name a K-pop group.,The Boyz,,,2859,Uranus,,Claude estimate,the-boyz
-entertainment-k-pop-group,Name a K-pop group.,Cravity,,,2856,Neptune,,Claude estimate,cravity
+entertainment-k-pop-group,Name a K-pop group.,Cravity,,,2856,Uranus,,Claude estimate,cravity
 entertainment-k-pop-group,Name a K-pop group.,Sechs Kies,,,951,Neptune,,Claude estimate,sechs-kies
 entertainment-k-pop-group,Name a K-pop group.,H.O.T.,,,950,Neptune,,Claude estimate,h-o-t
 entertainment-k-pop-group,Name a K-pop group.,Fin.K.L,,,949,Neptune,,Claude estimate,fin-k-l
@@ -13151,7 +13151,7 @@ entertainment-broadway-musical,Name a Broadway musical.,Rocky Horror,,,9680,Mars
 entertainment-broadway-musical,Name a Broadway musical.,Mary Poppins,,,9670,Mars,,Claude estimate,mary-poppins
 entertainment-broadway-musical,Name a Broadway musical.,School of Rock,,,9660,Mars,,Claude estimate,school-of-rock
 entertainment-broadway-musical,Name a Broadway musical.,Beetlejuice,,,9650,Mars,,Claude estimate,beetlejuice
-entertainment-broadway-musical,Name a Broadway musical.,Heathers,,,9640,Jupiter,,Claude estimate,heathers
+entertainment-broadway-musical,Name a Broadway musical.,Heathers,,,9640,Mars,,Claude estimate,heathers
 entertainment-broadway-musical,Name a Broadway musical.,Waitress,,,9630,Jupiter,,Claude estimate,waitress
 entertainment-broadway-musical,Name a Broadway musical.,Sweeney Todd,,,2886,Jupiter,,Claude estimate,sweeney-todd
 entertainment-broadway-musical,Name a Broadway musical.,Miss Saigon,,,2883,Jupiter,,Claude estimate,miss-saigon
@@ -13642,7 +13642,7 @@ entertainment-famous-band,Name a famous band.,Fall Out Boy,,,29550,Moon,,Claude 
 entertainment-famous-band,Name a famous band.,Paramore,,,29520,Moon,,Claude estimate,paramore
 entertainment-famous-band,Name a famous band.,Arctic Monkeys,,,29490,Moon,,Claude estimate,arctic-monkeys
 entertainment-famous-band,Name a famous band.,Red Hot Chili Peppers,,,29460,Moon,,Claude estimate,red-hot-chili-peppers
-entertainment-famous-band,Name a famous band.,The Killers,,,29430,Mercury,,Claude estimate,the-killers
+entertainment-famous-band,Name a famous band.,The Killers,,,29430,Moon,,Claude estimate,the-killers
 entertainment-famous-band,Name a famous band.,Twenty One Pilots,,,29400,Mercury,,Claude estimate,twenty-one-pilots
 entertainment-famous-band,Name a famous band.,Fleetwood Mac,,,29370,Mercury,,Claude estimate,fleetwood-mac
 entertainment-famous-band,Name a famous band.,Foo Fighters,,,9780,Mercury,,Claude estimate,foo-fighters
@@ -13655,20 +13655,20 @@ entertainment-famous-band,Name a famous band.,Aerosmith,,,9720,Venus,,Claude est
 entertainment-famous-band,Name a famous band.,Bon Jovi,,,9710,Venus,,Claude estimate,bon-jovi
 entertainment-famous-band,Name a famous band.,Journey,,,9700,Venus,,Claude estimate,journey
 entertainment-famous-band,Name a famous band.,Kiss,,,9690,Venus,,Claude estimate,kiss
-entertainment-famous-band,Name a famous band.,Backstreet Boys,,,9680,Mars,,Claude estimate,backstreet-boys
+entertainment-famous-band,Name a famous band.,Backstreet Boys,,,9680,Venus,,Claude estimate,backstreet-boys
 entertainment-famous-band,Name a famous band.,NSYNC,*NSYNC,,9670,Mars,,Claude estimate,nsync
 entertainment-famous-band,Name a famous band.,Jonas Brothers,,,9660,Mars,,Claude estimate,jonas-brothers
 entertainment-famous-band,Name a famous band.,OneRepublic,,,9650,Mars,,Claude estimate,onerepublic
 entertainment-famous-band,Name a famous band.,The 1975,,,9640,Mars,,Claude estimate,the-1975
 entertainment-famous-band,Name a famous band.,Tame Impala,,,9630,Mars,,Claude estimate,tame-impala
 entertainment-famous-band,Name a famous band.,Gorillaz,,,9620,Mars,,Claude estimate,gorillaz
-entertainment-famous-band,Name a famous band.,The Beach Boys,,,9610,Jupiter,,Claude estimate,the-beach-boys
+entertainment-famous-band,Name a famous band.,The Beach Boys,,,9610,Mars,,Claude estimate,the-beach-boys
 entertainment-famous-band,Name a famous band.,ABBA,,,9600,Jupiter,,Claude estimate,abba
 entertainment-famous-band,Name a famous band.,Destiny's Child,,,9590,Jupiter,,Claude estimate,destiny-s-child
 entertainment-famous-band,Name a famous band.,The Doors,,,2874,Jupiter,,Claude estimate,the-doors
 entertainment-famous-band,Name a famous band.,The Who,,,2871,Jupiter,,Claude estimate,the-who
 entertainment-famous-band,Name a famous band.,Black Sabbath,,,2868,Jupiter,,Claude estimate,black-sabbath
-entertainment-famous-band,Name a famous band.,Van Halen,,,2865,Saturn,,Claude estimate,van-halen
+entertainment-famous-band,Name a famous band.,Van Halen,,,2865,Jupiter,,Claude estimate,van-halen
 entertainment-famous-band,Name a famous band.,The Clash,,,2862,Saturn,,Claude estimate,the-clash
 entertainment-famous-band,Name a famous band.,Ramones,,,2859,Saturn,,Claude estimate,ramones
 entertainment-famous-band,Name a famous band.,Sex Pistols,,,2856,Saturn,,Claude estimate,sex-pistols
@@ -13921,7 +13921,7 @@ food-sandwich,Name a sandwich.,Grilled cheese,,,2000000,Moon,,Claude estimate,gr
 food-sandwich,Name a sandwich.,PB&J,Peanut butter and jelly,,1998000,Moon,,Claude estimate,pb-and-j
 food-sandwich,Name a sandwich.,BLT,,,99800,Moon,,Claude estimate,blt
 food-sandwich,Name a sandwich.,Ham and cheese,,,99700,Moon,,Claude estimate,ham-and-cheese
-food-sandwich,Name a sandwich.,Turkey,,,99600,Moon,,Claude estimate,turkey
+food-sandwich,Name a sandwich.,Turkey,"Turkey and provolone, Turkey provolone",,99600,Moon,,Claude estimate; Dec 9: from player answers,turkey
 food-sandwich,Name a sandwich.,Club,,,99500,Moon,,Claude estimate,club
 food-sandwich,Name a sandwich.,Sub,"Submarine, Hoagie, Hero",,99400,Moon,,Claude estimate,sub
 food-sandwich,Name a sandwich.,Reuben,,,29790,Moon,,Claude estimate,reuben
@@ -14033,32 +14033,32 @@ food-type-of-cookie,Name a type of cookie.,Double chocolate,,,29700,Moon,,Claude
 food-type-of-cookie,Name a type of cookie.,Chocolate chip macadamia,"White chocolate macadamia, Macadamia nut",,29670,Moon,,Claude estimate,chocolate-chip-macadamia
 food-type-of-cookie,Name a type of cookie.,Thin Mints,,,29640,Moon,,Claude estimate,thin-mints
 food-type-of-cookie,Name a type of cookie.,Biscotti,,,29610,Moon,,Claude estimate,biscotti
-food-type-of-cookie,Name a type of cookie.,Animal crackers,,,29580,Mercury,,Claude estimate,animal-crackers
-food-type-of-cookie,Name a type of cookie.,Gingersnap,,,9850,Mercury,,Claude estimate,gingersnap
+food-type-of-cookie,Name a type of cookie.,Animal crackers,,,29580,Moon,,Claude estimate,animal-crackers
+food-type-of-cookie,Name a type of cookie.,Gingersnap,,,9850,Moon,,Claude estimate,gingersnap
 food-type-of-cookie,Name a type of cookie.,Snowball,"Russian tea cake, Mexican wedding cookie",,9840,Mercury,,Claude estimate,snowball
 food-type-of-cookie,Name a type of cookie.,Pinwheel,,,9830,Mercury,,Claude estimate,pinwheel
 food-type-of-cookie,Name a type of cookie.,Thumbprint,,,9820,Mercury,,Claude estimate,thumbprint
-food-type-of-cookie,Name a type of cookie.,Lady finger,Ladyfinger,,9810,Venus,,Claude estimate,lady-finger
-food-type-of-cookie,Name a type of cookie.,Molasses,,,9800,Venus,,Claude estimate,molasses
+food-type-of-cookie,Name a type of cookie.,Lady finger,Ladyfinger,,9810,Mercury,,Claude estimate,lady-finger
+food-type-of-cookie,Name a type of cookie.,Molasses,,,9800,Mercury,,Claude estimate,molasses
 food-type-of-cookie,Name a type of cookie.,Fig Newton,,,9790,Venus,,Claude estimate,fig-newton
 food-type-of-cookie,Name a type of cookie.,Chips Ahoy,,,9780,Venus,,Claude estimate,chips-ahoy
 food-type-of-cookie,Name a type of cookie.,Nutter Butter,,,9770,Venus,,Claude estimate,nutter-butter
-food-type-of-cookie,Name a type of cookie.,Samoas,,,9760,Mars,,Claude estimate,samoas
-food-type-of-cookie,Name a type of cookie.,Black and white,,,9750,Mars,,Claude estimate,black-and-white
+food-type-of-cookie,Name a type of cookie.,Samoas,,,9760,Venus,,Claude estimate,samoas
+food-type-of-cookie,Name a type of cookie.,Black and white,,,9750,Venus,,Claude estimate,black-and-white
 food-type-of-cookie,Name a type of cookie.,Butter cookie,,,9740,Mars,,Claude estimate,butter-cookie
 food-type-of-cookie,Name a type of cookie.,Linzer,,,9730,Mars,,Claude estimate,linzer
 food-type-of-cookie,Name a type of cookie.,Madeleine,,,9720,Mars,,Claude estimate,madeleine
-food-type-of-cookie,Name a type of cookie.,Biscoff,,,9710,Jupiter,,Claude estimate,biscoff
-food-type-of-cookie,Name a type of cookie.,Pizzelle,,,2910,Jupiter,,Claude estimate,pizzelle
+food-type-of-cookie,Name a type of cookie.,Biscoff,,,9710,Mars,,Claude estimate,biscoff
+food-type-of-cookie,Name a type of cookie.,Pizzelle,,,2910,Mars,,Claude estimate,pizzelle
 food-type-of-cookie,Name a type of cookie.,Stroopwafel,,,2907,Jupiter,,Claude estimate,stroopwafel
 food-type-of-cookie,Name a type of cookie.,Amaretti,,,2904,Jupiter,,Claude estimate,amaretti
 food-type-of-cookie,Name a type of cookie.,Speculoos,,,2901,Jupiter,,Claude estimate,speculoos
-food-type-of-cookie,Name a type of cookie.,Florentine,,,2898,Saturn,,Claude estimate,florentine
+food-type-of-cookie,Name a type of cookie.,Florentine,,,2898,Jupiter,,Claude estimate,florentine
 food-type-of-cookie,Name a type of cookie.,Rugelach,,,2895,Saturn,,Claude estimate,rugelach
 food-type-of-cookie,Name a type of cookie.,Hamantaschen,,,2892,Saturn,,Claude estimate,hamantaschen
 food-type-of-cookie,Name a type of cookie.,Alfajor,,,2889,Saturn,,Claude estimate,alfajor
-food-type-of-cookie,Name a type of cookie.,Polvorón,Polvoron,,2886,Uranus,,Claude estimate,polvoron
-food-type-of-cookie,Name a type of cookie.,Anzac biscuit,,,2883,Uranus,,Claude estimate,anzac-biscuit
+food-type-of-cookie,Name a type of cookie.,Polvorón,Polvoron,,2886,Saturn,,Claude estimate,polvoron
+food-type-of-cookie,Name a type of cookie.,Anzac biscuit,,,2883,Saturn,,Claude estimate,anzac-biscuit
 food-type-of-cookie,Name a type of cookie.,Digestive,,,2880,Uranus,,Claude estimate,digestive
 food-type-of-cookie,Name a type of cookie.,Tagalongs,,,2877,Uranus,,Claude estimate,tagalongs
 food-type-of-cookie,Name a type of cookie.,Coconut macaroon,,,2874,Uranus,,Claude estimate,coconut-macaroon
@@ -14149,7 +14149,7 @@ food-type-of-nut,Name a type of nut.,Sacha inchi,,,2919,Neptune,,Claude estimate
 food-type-of-nut,Name a type of nut.,Bunya nut,,,972,Neptune,,Claude estimate,bunya-nut
 food-type-of-nut,Name a type of nut.,Mongongo,,Pluto,971,Pluto,,Claude estimate,mongongo
 food-spice-or-herb,Name a spice or herb.,Salt,,,2000000,Moon,,Claude estimate,salt
-food-spice-or-herb,Name a spice or herb.,Pepper,Black pepper,,1998000,Moon,,Claude estimate,pepper
+food-spice-or-herb,Name a spice or herb.,Pepper,"Black pepper, White pepper",,1998000,Moon,,Claude estimate; Dec 9: from player answers,pepper
 food-spice-or-herb,Name a spice or herb.,Cinnamon,,,99800,Moon,,Claude estimate,cinnamon
 food-spice-or-herb,Name a spice or herb.,Garlic,,,99700,Moon,,Claude estimate,garlic
 food-spice-or-herb,Name a spice or herb.,Oregano,,,99600,Moon,,Claude estimate,oregano
@@ -14219,28 +14219,28 @@ food-dish-from-china,Name a dish from China.,Mapo tofu,,,29670,Moon,,Claude esti
 food-dish-from-china,Name a dish from China.,Char siu,Char siu pork,,29640,Moon,,Claude estimate,char-siu
 food-dish-from-china,Name a dish from China.,Bao,"Baozi, Manapua",,29610,Moon,,Claude estimate,bao
 food-dish-from-china,Name a dish from China.,Hot pot,,,29580,Moon,,Claude estimate,hot-pot
-food-dish-from-china,Name a dish from China.,General Tso's chicken,General Tso,,29550,Mercury,,Claude estimate,general-tso-s-chicken
+food-dish-from-china,Name a dish from China.,General Tso's chicken,General Tso,,29550,Moon,,Claude estimate,general-tso-s-chicken
 food-dish-from-china,Name a dish from China.,Beef and broccoli,,,29520,Mercury,,Claude estimate,beef-and-broccoli
 food-dish-from-china,Name a dish from China.,Chow fun,,,29490,Mercury,,Claude estimate,chow-fun
 food-dish-from-china,Name a dish from China.,Xiaolongbao,Soup dumplings,,9820,Mercury,,Claude estimate,xiaolongbao
 food-dish-from-china,Name a dish from China.,Har gow,,,9810,Mercury,,Claude estimate,har-gow
-food-dish-from-china,Name a dish from China.,Siu mai,Shumai,,9800,Venus,,Claude estimate,siu-mai
+food-dish-from-china,Name a dish from China.,Siu mai,Shumai,,9800,Mercury,,Claude estimate,siu-mai
 food-dish-from-china,Name a dish from China.,Congee,Jook,,9790,Venus,,Claude estimate,congee
 food-dish-from-china,Name a dish from China.,Crispy noodles,,,9780,Venus,,Claude estimate,crispy-noodles
 food-dish-from-china,Name a dish from China.,Dan dan noodles,,,9770,Venus,,Claude estimate,dan-dan-noodles
 food-dish-from-china,Name a dish from China.,Egg foo young,,,9760,Venus,,Claude estimate,egg-foo-young
-food-dish-from-china,Name a dish from China.,Hot and sour soup,,,9750,Mars,,Claude estimate,hot-and-sour-soup
+food-dish-from-china,Name a dish from China.,Hot and sour soup,,,9750,Venus,,Claude estimate,hot-and-sour-soup
 food-dish-from-china,Name a dish from China.,Mongolian beef,,,9740,Mars,,Claude estimate,mongolian-beef
 food-dish-from-china,Name a dish from China.,Chop suey,,,9730,Mars,,Claude estimate,chop-suey
 food-dish-from-china,Name a dish from China.,Scallion pancakes,,,9720,Mars,,Claude estimate,scallion-pancakes
 food-dish-from-china,Name a dish from China.,Cake noodles,,,9710,Mars,,Claude estimate,cake-noodles
 food-dish-from-china,Name a dish from China.,Gau gee,,,9700,Mars,,Claude estimate,gau-gee
-food-dish-from-china,Name a dish from China.,Mooncake,,,9690,Jupiter,,Claude estimate,mooncake
+food-dish-from-china,Name a dish from China.,Mooncake,,,9690,Mars,,Claude estimate,mooncake
 food-dish-from-china,Name a dish from China.,Egg tart,,,9680,Jupiter,,Claude estimate,egg-tart
 food-dish-from-china,Name a dish from China.,Char siu bao,,,2901,Jupiter,,Claude estimate,char-siu-bao
 food-dish-from-china,Name a dish from China.,Lion's head meatballs,,,2898,Jupiter,,Claude estimate,lion-s-head-meatballs
 food-dish-from-china,Name a dish from China.,Twice-cooked pork,,,2895,Jupiter,,Claude estimate,twice-cooked-pork
-food-dish-from-china,Name a dish from China.,Zongzi,Joong,,2892,Saturn,,Claude estimate,zongzi
+food-dish-from-china,Name a dish from China.,Zongzi,Joong,,2892,Jupiter,,Claude estimate,zongzi
 food-dish-from-china,Name a dish from China.,Cheung fun,,,2889,Saturn,,Claude estimate,cheung-fun
 food-dish-from-china,Name a dish from China.,Lo bak go,Turnip cake,,2886,Saturn,,Claude estimate,lo-bak-go
 food-dish-from-china,Name a dish from China.,Biang biang noodles,,,2883,Saturn,,Claude estimate,biang-biang-noodles
@@ -14313,17 +14313,17 @@ food-dish-from-korea,Name a dish from Korea.,Bulgogi,,,99700,Moon,,Claude estima
 food-dish-from-korea,Name a dish from Korea.,Korean fried chicken,,,99600,Moon,,Claude estimate,korean-fried-chicken
 food-dish-from-korea,Name a dish from Korea.,Kalbi,Galbi,,99500,Moon,,Claude estimate,kalbi
 food-dish-from-korea,Name a dish from Korea.,Tteokbokki,Ddeokbokki,,29820,Moon,,Claude estimate,tteokbokki
-food-dish-from-korea,Name a dish from Korea.,Japchae,,,29790,Moon,,Claude estimate,japchae
+food-dish-from-korea,Name a dish from Korea.,Japchae,Glass noodles,,29790,Moon,,Claude estimate; Dec 9: from player answers,japchae
 food-dish-from-korea,Name a dish from Korea.,Kimbap,Gimbap,,29760,Moon,,Claude estimate,kimbap
 food-dish-from-korea,Name a dish from Korea.,Kimchi fried rice,,,29730,Moon,,Claude estimate,kimchi-fried-rice
 food-dish-from-korea,Name a dish from Korea.,Ramyeon,Ramyun,,29700,Moon,,Claude estimate,ramyeon
-food-dish-from-korea,Name a dish from Korea.,Mandu,,,29670,Moon,,Claude estimate,mandu
+food-dish-from-korea,Name a dish from Korea.,Mandu,"Korean dumplings, Dumpling",,29670,Moon,,Claude estimate; Dec 9: from player answers,mandu
 food-dish-from-korea,Name a dish from Korea.,Kimchi jjigae,Kimchi stew,,29640,Moon,,Claude estimate,kimchi-jjigae
 food-dish-from-korea,Name a dish from Korea.,Meat jun,,,29610,Mercury,,Claude estimate,meat-jun
 food-dish-from-korea,Name a dish from Korea.,Bingsu,Patbingsu,,29580,Mercury,,Claude estimate,bingsu
 food-dish-from-korea,Name a dish from Korea.,Samgyeopsal,,,9850,Mercury,,Claude estimate,samgyeopsal
 food-dish-from-korea,Name a dish from Korea.,Sundubu jjigae,Soondubu,,9840,Mercury,,Claude estimate,sundubu-jjigae
-food-dish-from-korea,Name a dish from Korea.,Haemul pajeon,Pajeon,,9830,Venus,,Claude estimate,haemul-pajeon
+food-dish-from-korea,Name a dish from Korea.,Haemul pajeon,"Pajeon, Seafood pancake",,9830,Venus,,Claude estimate; Dec 9: from player answers,haemul-pajeon
 food-dish-from-korea,Name a dish from Korea.,Jajangmyeon,,,9820,Venus,,Claude estimate,jajangmyeon
 food-dish-from-korea,Name a dish from Korea.,Naengmyeon,,,9810,Venus,,Claude estimate,naengmyeon
 food-dish-from-korea,Name a dish from Korea.,Samgyetang,,,9800,Venus,,Claude estimate,samgyetang
@@ -14354,7 +14354,7 @@ food-dish-from-france,Name a dish from France.,Crêpe,Crepe,,1998000,Moon,,Claud
 food-dish-from-france,Name a dish from France.,French toast,,,99800,Moon,,Claude estimate,french-toast
 food-dish-from-france,Name a dish from France.,Baguette,,,99700,Moon,,Claude estimate,baguette
 food-dish-from-france,Name a dish from France.,Macaron,,,99600,Moon,,Claude estimate,macaron
-food-dish-from-france,Name a dish from France.,Escargot,,,99500,Moon,,Claude estimate,escargot
+food-dish-from-france,Name a dish from France.,Escargot,Snails,,99500,Moon,,Claude estimate; Dec 9: from player answers,escargot
 food-dish-from-france,Name a dish from France.,French onion soup,,,99400,Moon,,Claude estimate,french-onion-soup
 food-dish-from-france,Name a dish from France.,Crème brûlée,Creme brulee,,99300,Moon,,Claude estimate,creme-brulee
 food-dish-from-france,Name a dish from France.,Quiche,,,29760,Moon,,Claude estimate,quiche
@@ -14779,31 +14779,31 @@ food-kind-of-seafood,Name a kind of seafood.,Squid,Calamari,,29670,Moon,,Claude 
 food-kind-of-seafood,Name a kind of seafood.,Poke,,,29640,Moon,,Claude estimate,poke
 food-kind-of-seafood,Name a kind of seafood.,Mahi-mahi,Mahi mahi,,29610,Moon,,Claude estimate,mahi-mahi
 food-kind-of-seafood,Name a kind of seafood.,Cod,,,29580,Moon,,Claude estimate,cod
-food-kind-of-seafood,Name a kind of seafood.,Tilapia,,,29550,Mercury,,Claude estimate,tilapia
+food-kind-of-seafood,Name a kind of seafood.,Tilapia,,,29550,Moon,,Claude estimate,tilapia
 food-kind-of-seafood,Name a kind of seafood.,Swordfish,,,9840,Mercury,,Claude estimate,swordfish
 food-kind-of-seafood,Name a kind of seafood.,Halibut,,,9830,Mercury,,Claude estimate,halibut
 food-kind-of-seafood,Name a kind of seafood.,Sea bass,,,9820,Mercury,,Claude estimate,sea-bass
 food-kind-of-seafood,Name a kind of seafood.,Catfish,,,9810,Mercury,,Claude estimate,catfish
-food-kind-of-seafood,Name a kind of seafood.,Shellfish,,,9800,Venus,,Claude estimate,shellfish
+food-kind-of-seafood,Name a kind of seafood.,Shellfish,,,9800,Mercury,,Claude estimate,shellfish
 food-kind-of-seafood,Name a kind of seafood.,Eel,Unagi,,9790,Venus,,Claude estimate,eel
 food-kind-of-seafood,Name a kind of seafood.,Opah,,,9780,Venus,,Claude estimate,opah
 food-kind-of-seafood,Name a kind of seafood.,Ono,Wahoo,,9770,Venus,,Claude estimate,ono
-food-kind-of-seafood,Name a kind of seafood.,Opakapaka,,,9760,Mars,,Claude estimate,opakapaka
+food-kind-of-seafood,Name a kind of seafood.,Opakapaka,,,9760,Venus,,Claude estimate,opakapaka
 food-kind-of-seafood,Name a kind of seafood.,Crawfish,Crayfish,,9750,Mars,,Claude estimate,crawfish
 food-kind-of-seafood,Name a kind of seafood.,Sea urchin,Uni,,9740,Mars,,Claude estimate,sea-urchin
 food-kind-of-seafood,Name a kind of seafood.,Abalone,,,9730,Mars,,Claude estimate,abalone
 food-kind-of-seafood,Name a kind of seafood.,Fish roe,Roe,,9720,Mars,,Claude estimate,fish-roe
-food-kind-of-seafood,Name a kind of seafood.,Sardines,,,9710,Jupiter,,Claude estimate,sardines
-food-kind-of-seafood,Name a kind of seafood.,Anchovies,,,9700,Jupiter,,Claude estimate,anchovies
+food-kind-of-seafood,Name a kind of seafood.,Sardines,,,9710,Mars,,Claude estimate,sardines
+food-kind-of-seafood,Name a kind of seafood.,Anchovies,,,9700,Mars,,Claude estimate,anchovies
 food-kind-of-seafood,Name a kind of seafood.,Mackerel,,,2907,Jupiter,,Claude estimate,mackerel
 food-kind-of-seafood,Name a kind of seafood.,Snapper,,,2904,Jupiter,,Claude estimate,snapper
 food-kind-of-seafood,Name a kind of seafood.,Trout,,,2901,Jupiter,,Claude estimate,trout
-food-kind-of-seafood,Name a kind of seafood.,Flounder,,,2898,Saturn,,Claude estimate,flounder
+food-kind-of-seafood,Name a kind of seafood.,Flounder,,,2898,Jupiter,,Claude estimate,flounder
 food-kind-of-seafood,Name a kind of seafood.,Herring,,,2895,Saturn,,Claude estimate,herring
 food-kind-of-seafood,Name a kind of seafood.,Monkfish,,,2892,Saturn,,Claude estimate,monkfish
 food-kind-of-seafood,Name a kind of seafood.,Barramundi,,,2889,Saturn,,Claude estimate,barramundi
 food-kind-of-seafood,Name a kind of seafood.,Limpet,"Opihi, ʻOpihi",,2886,Saturn,,Claude estimate,limpet
-food-kind-of-seafood,Name a kind of seafood.,Sea cucumber,,,2883,Uranus,,Claude estimate,sea-cucumber
+food-kind-of-seafood,Name a kind of seafood.,Sea cucumber,,,2883,Saturn,,Claude estimate,sea-cucumber
 food-kind-of-seafood,Name a kind of seafood.,Caviar,,,2880,Uranus,,Claude estimate,caviar
 food-kind-of-seafood,Name a kind of seafood.,Conch,,,2877,Uranus,,Claude estimate,conch
 food-kind-of-seafood,Name a kind of seafood.,Cuttlefish,,,2874,Uranus,,Claude estimate,cuttlefish
@@ -15399,7 +15399,7 @@ landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Shibuya Crossing,Shibuya S
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Tokyo Skytree,Skytree,,99800,Moon,,Claude estimate,tokyo-skytree
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Senso-ji,"Sensoji, Asakusa Temple",,99700,Moon,,Claude estimate,senso-ji
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Tokyo Disneyland,Disneyland,,99600,Moon,,Claude estimate,tokyo-disneyland
-landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Imperial Palace,,,99500,Moon,,Claude estimate,imperial-palace
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Imperial Palace,"Palace, Tokyo Imperial Palace",,99500,Moon,,Claude estimate; Dec 9: from player answers,imperial-palace
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Meiji Shrine,Meiji Jingu,,99400,Moon,,Claude estimate,meiji-shrine
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Shinjuku,,,29790,Moon,,Claude estimate,shinjuku
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Akihabara,,,29760,Moon,,Claude estimate,akihabara
@@ -15418,22 +15418,22 @@ landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Asakusa,,,9800,Venus,,Clau
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Toyosu Market,,,9790,Venus,,Claude estimate,toyosu-market
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Tokyo Station,,,9780,Venus,,Claude estimate,tokyo-station
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Shinjuku Gyoen,,,9770,Venus,,Claude estimate,shinjuku-gyoen
-landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Ghibli Museum,,,9760,Mars,,Claude estimate,ghibli-museum
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Ghibli Museum,,,9760,Venus,,Claude estimate,ghibli-museum
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,teamLab Planets,teamLab,,9750,Mars,,Claude estimate,teamlab-planets
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Tokyo Dome,,,9740,Mars,,Claude estimate,tokyo-dome
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Kabukicho,,,9730,Mars,,Claude estimate,kabukicho
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Yasukuni Shrine,,,9720,Mars,,Claude estimate,yasukuni-shrine
-landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Gundam statue,,,9710,Jupiter,,Claude estimate,gundam-statue
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Gundam statue,,,9710,Mars,,Claude estimate,gundam-statue
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Nakamise Street,,,9700,Jupiter,,Claude estimate,nakamise-street
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Golden Gai,,,9690,Jupiter,,Claude estimate,golden-gai
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Ikebukuro,,,9680,Jupiter,,Claude estimate,ikebukuro
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Sunshine City,,,9670,Jupiter,,Claude estimate,sunshine-city
-landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Zojo-ji,,,2898,Saturn,,Claude estimate,zojo-ji
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Zojo-ji,,,2898,Jupiter,,Claude estimate,zojo-ji
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Kabuki-za,,,2895,Saturn,,Claude estimate,kabuki-za
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Tokyo Big Sight,,,2892,Saturn,,Claude estimate,tokyo-big-sight
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Yoyogi Park,,,2889,Saturn,,Claude estimate,yoyogi-park
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Kappabashi,,,2886,Saturn,,Claude estimate,kappabashi
-landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Omoide Yokocho,,,2883,Uranus,,Claude estimate,omoide-yokocho
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Omoide Yokocho,,,2883,Saturn,,Claude estimate,omoide-yokocho
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Nezu Shrine,,,2880,Uranus,,Claude estimate,nezu-shrine
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Gotokuji,,,2877,Uranus,,Claude estimate,gotokuji
 landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Hamarikyu Gardens,,,2874,Uranus,,Claude estimate,hamarikyu-gardens
@@ -16109,7 +16109,7 @@ landmarks-famous-island,Name a famous island.,Socotra,,,937,Neptune,,Claude esti
 landmarks-famous-island,Name a famous island.,Tristan da Cunha,,,936,Neptune,,Claude estimate,tristan-da-cunha
 landmarks-famous-island,Name a famous island.,Pitcairn,,Pluto,935,Pluto,,Claude estimate,pitcairn
 landmarks-famous-street-or-road,Name a famous street or road.,Kalakaua Avenue,Kalākaua,,2000000,Moon,,Claude estimate,kalakaua-avenue
-landmarks-famous-street-or-road,Name a famous street or road.,Hollywood Boulevard,,,1998000,Moon,,Claude estimate,hollywood-boulevard
+landmarks-famous-street-or-road,Name a famous street or road.,Hollywood Boulevard,"Hollywood, Hollywood Blvd",,1998000,Moon,,Claude estimate; Dec 9: from player answers,hollywood-boulevard
 landmarks-famous-street-or-road,Name a famous street or road.,Broadway,,,99800,Moon,,Claude estimate,broadway
 landmarks-famous-street-or-road,Name a famous street or road.,Times Square,,,99700,Moon,,Claude estimate,times-square
 landmarks-famous-street-or-road,Name a famous street or road.,Wall Street,,,99600,Moon,,Claude estimate,wall-street
@@ -16401,7 +16401,7 @@ landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Shedd Aquarium,,
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,National Zoo,Smithsonian Zoo,,29700,Moon,,Claude estimate,national-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Aquarium of the Pacific,,,29670,Moon,,Claude estimate,aquarium-of-the-pacific
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Churaumi Aquarium,Okinawa Churaumi,,29640,Moon,,Claude estimate,churaumi-aquarium
-landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Singapore Zoo,,,29610,Mercury,,Claude estimate,singapore-zoo
+landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Singapore Zoo,,,29610,Moon,,Claude estimate,singapore-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Dubai Aquarium,,,29580,Mercury,,Claude estimate,dubai-aquarium
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Animal Kingdom,,,29550,Mercury,,Claude estimate,animal-kingdom
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,San Diego Safari Park,,,29520,Mercury,,Claude estimate,san-diego-safari-park
@@ -16410,21 +16410,21 @@ landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Columbus Zoo,,,9
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Henry Doorly Zoo,Omaha Zoo,,9810,Venus,,Claude estimate,henry-doorly-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,St. Louis Zoo,,,9800,Venus,,Claude estimate,st-louis-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Cincinnati Zoo,,,9790,Venus,,Claude estimate,cincinnati-zoo
-landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Houston Zoo,,,9780,Mars,,Claude estimate,houston-zoo
+landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Houston Zoo,,,9780,Venus,,Claude estimate,houston-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Phoenix Zoo,,,9770,Mars,,Claude estimate,phoenix-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Los Angeles Zoo,,,9760,Mars,,Claude estimate,los-angeles-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Toronto Zoo,,,9750,Mars,,Claude estimate,toronto-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Australia Zoo,,,9740,Mars,,Claude estimate,australia-zoo
-landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Taronga Zoo,,,9730,Jupiter,,Claude estimate,taronga-zoo
+landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Taronga Zoo,,,9730,Mars,,Claude estimate,taronga-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,National Aquarium,,,9720,Jupiter,,Claude estimate,national-aquarium
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Ripley's Aquarium,,,9710,Jupiter,,Claude estimate,ripley-s-aquarium
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,New England Aquarium,,,9700,Jupiter,,Claude estimate,new-england-aquarium
-landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Berlin Zoo,,,2907,Saturn,,Claude estimate,berlin-zoo
+landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Berlin Zoo,,,2907,Jupiter,,Claude estimate,berlin-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,London Zoo,,,2904,Saturn,,Claude estimate,london-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Ueno Zoo,,,2901,Saturn,,Claude estimate,ueno-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Beijing Zoo,,,2898,Saturn,,Claude estimate,beijing-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Chester Zoo,,,2895,Saturn,,Claude estimate,chester-zoo
-landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Vienna Zoo,Schönbrunn Zoo,,2892,Uranus,,Claude estimate,vienna-zoo
+landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Vienna Zoo,Schönbrunn Zoo,,2892,Saturn,,Claude estimate,vienna-zoo
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Kaiyukan,,,2889,Uranus,,Claude estimate,kaiyukan
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Oceanogràfic,,,2886,Uranus,,Claude estimate,oceanografic
 landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,Two Oceans Aquarium,,,2883,Uranus,,Claude estimate,two-oceans-aquarium
@@ -16505,7 +16505,7 @@ landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin 
 landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Easter Island,Moai,,29640,Moon,,Claude estimate,easter-island
 landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Teotihuacan,,,29610,Moon,,Claude estimate,teotihuacan
 landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Tikal,,,29580,Moon,,Claude estimate,tikal
-landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Valley of the Kings,,,29550,Mercury,,Claude estimate,valley-of-the-kings
+landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Valley of the Kings,"King Tut's tomb, Tutankhamun's tomb",,29550,Mercury,,Claude estimate; Dec 9: from player answers,valley-of-the-kings
 landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Troy,,,29520,Mercury,,Claude estimate,troy
 landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Knossos,,,9830,Mercury,,Claude estimate,knossos
 landmarks-famous-ancient-ruin-or-archaeological-site,Name a famous ancient ruin or archaeological site.,Ephesus,,,9820,Mercury,,Claude estimate,ephesus
@@ -16749,7 +16749,7 @@ landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the Uni
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Lincoln Memorial,,,29610,Moon,,Claude estimate,lincoln-memorial
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Washington Monument,,,29580,Moon,,Claude estimate,washington-monument
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Gateway Arch,,,29550,Moon,,Claude estimate,gateway-arch
-landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Diamond Head,,,29520,Mercury,,Claude estimate,diamond-head
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Diamond Head,,,29520,Moon,,Claude estimate,diamond-head
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Disneyland,,,29490,Mercury,,Claude estimate,disneyland
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Walt Disney World,,,29460,Mercury,,Claude estimate,walt-disney-world
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Alcatraz,,,29430,Mercury,,Claude estimate,alcatraz
@@ -16760,13 +16760,13 @@ landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the Uni
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Lombard Street,,,9760,Venus,,Claude estimate,lombard-street
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Iolani Palace,ʻIolani Palace,,9750,Venus,,Claude estimate,iolani-palace
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Graceland,,,9740,Venus,,Claude estimate,graceland
-landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Alamo,,,9730,Mars,,Claude estimate,alamo
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Alamo,,,9730,Venus,,Claude estimate,alamo
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,French Quarter,,,9720,Mars,,Claude estimate,french-quarter
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Willis Tower,,,9710,Mars,,Claude estimate,willis-tower
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Cloud Gate,The Bean,,9700,Mars,,Claude estimate,cloud-gate
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Independence Hall,,,9690,Mars,,Claude estimate,independence-hall
-landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Monument Valley,,,9680,Jupiter,,Claude estimate,monument-valley
-landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Mount St. Helens,,,9670,Jupiter,,Claude estimate,mount-st-helens
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Monument Valley,,,9680,Mars,,Claude estimate,monument-valley
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Mount St. Helens,,,9670,Mars,,Claude estimate,mount-st-helens
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Kennedy Space Center,,,9660,Jupiter,,Claude estimate,kennedy-space-center
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Hollywood Walk of Fame,,,9650,Jupiter,,Claude estimate,hollywood-walk-of-fame
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Mount Vernon,,,2892,Jupiter,,Claude estimate,mount-vernon
@@ -16781,7 +16781,7 @@ landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the Uni
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Arches,,,2865,Uranus,,Claude estimate,arches
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Old Faithful,,,2862,Uranus,,Claude estimate,old-faithful
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Route 66,,,2859,Uranus,,Claude estimate,route-66
-landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Bourbon Street,,,2856,Uranus,,Claude estimate,bourbon-street
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Bourbon Street,,,2856,Neptune,,Claude estimate,bourbon-street
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Pike Place Market,,,2853,Neptune,,Claude estimate,pike-place-market
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Hearst Castle,,,2850,Neptune,,Claude estimate,hearst-castle
 landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Cadillac Ranch,,,949,Neptune,,Claude estimate,cadillac-ranch
@@ -17013,27 +17013,27 @@ science-math-fish,Name a fish.,Piranha,,,9710,Venus,,Claude estimate,piranha
 science-math-fish,Name a fish.,Eel,,,9700,Venus,,Claude estimate,eel
 science-math-fish,Name a fish.,Guppy,,,9690,Venus,,Claude estimate,guppy
 science-math-fish,Name a fish.,Ono,Wahoo,,9680,Venus,,Claude estimate,ono
-science-math-fish,Name a fish.,Opakapaka,,,9670,Mars,,Claude estimate,opakapaka
+science-math-fish,Name a fish.,Opakapaka,,,9670,Venus,,Claude estimate,opakapaka
 science-math-fish,Name a fish.,Butterflyfish,,,9660,Mars,,Claude estimate,butterflyfish
 science-math-fish,Name a fish.,Parrotfish,Uhu,,9650,Mars,,Claude estimate,parrotfish
 science-math-fish,Name a fish.,Tang,Yellow tang,,9640,Mars,,Claude estimate,tang
 science-math-fish,Name a fish.,Seahorse,,,9630,Mars,,Claude estimate,seahorse
 science-math-fish,Name a fish.,Carp,,,9620,Mars,,Claude estimate,carp
 science-math-fish,Name a fish.,Pike,,,9610,Mars,,Claude estimate,pike
-science-math-fish,Name a fish.,Sturgeon,,,9600,Jupiter,,Claude estimate,sturgeon
+science-math-fish,Name a fish.,Sturgeon,,,9600,Mars,,Claude estimate,sturgeon
 science-math-fish,Name a fish.,Sailfish,,,9590,Jupiter,,Claude estimate,sailfish
 science-math-fish,Name a fish.,Moray eel,,,2874,Jupiter,,Claude estimate,moray-eel
 science-math-fish,Name a fish.,Lionfish,,,2871,Jupiter,,Claude estimate,lionfish
 science-math-fish,Name a fish.,Anglerfish,,,2868,Jupiter,,Claude estimate,anglerfish
 science-math-fish,Name a fish.,Sunfish,Mola mola,,2865,Jupiter,,Claude estimate,sunfish
 science-math-fish,Name a fish.,Oarfish,,,2862,Jupiter,,Claude estimate,oarfish
-science-math-fish,Name a fish.,Haddock,,,2859,Saturn,,Claude estimate,haddock
+science-math-fish,Name a fish.,Haddock,,,2859,Jupiter,,Claude estimate,haddock
 science-math-fish,Name a fish.,Perch,,,2856,Saturn,,Claude estimate,perch
 science-math-fish,Name a fish.,Walleye,,,2853,Saturn,,Claude estimate,walleye
 science-math-fish,Name a fish.,Barramundi,,,2850,Saturn,,Claude estimate,barramundi
 science-math-fish,Name a fish.,Bluegill,,,2847,Saturn,,Claude estimate,bluegill
 science-math-fish,Name a fish.,Neon tetra,,,2844,Saturn,,Claude estimate,neon-tetra
-science-math-fish,Name a fish.,Discus,,,2841,Saturn,,Claude estimate,discus
+science-math-fish,Name a fish.,Discus,,,2841,Uranus,,Claude estimate,discus
 science-math-fish,Name a fish.,Oscar,,,2838,Uranus,,Claude estimate,oscar
 science-math-fish,Name a fish.,Triggerfish,,,2835,Uranus,,Claude estimate,triggerfish
 science-math-fish,Name a fish.,Wrasse,,,2832,Uranus,,Claude estimate,wrasse
@@ -17255,19 +17255,19 @@ science-math-sea-creature,Name a sea creature.,Orca,Killer whale,,29580,Moon,,Cl
 science-math-sea-creature,Name a sea creature.,Humpback whale,,,29550,Moon,,Claude estimate,humpback-whale
 science-math-sea-creature,Name a sea creature.,Manta ray,,,29520,Moon,,Claude estimate,manta-ray
 science-math-sea-creature,Name a sea creature.,Sea urchin,Wana,,29490,Moon,,Claude estimate,sea-urchin
-science-math-sea-creature,Name a sea creature.,Monk seal,,,29460,Mercury,,Claude estimate,monk-seal
+science-math-sea-creature,Name a sea creature.,Monk seal,,,29460,Moon,,Claude estimate,monk-seal
 science-math-sea-creature,Name a sea creature.,Eel,,,29430,Mercury,,Claude estimate,eel
 science-math-sea-creature,Name a sea creature.,Coral,,,29400,Mercury,,Claude estimate,coral
 science-math-sea-creature,Name a sea creature.,Sea cucumber,,,9790,Mercury,,Claude estimate,sea-cucumber
 science-math-sea-creature,Name a sea creature.,Sea lion,,,9780,Mercury,,Claude estimate,sea-lion
 science-math-sea-creature,Name a sea creature.,Seal,,,9770,Mercury,,Claude estimate,seal
-science-math-sea-creature,Name a sea creature.,Walrus,,,9760,Venus,,Claude estimate,walrus
+science-math-sea-creature,Name a sea creature.,Walrus,,,9760,Mercury,,Claude estimate,walrus
 science-math-sea-creature,Name a sea creature.,Manatee,,,9750,Venus,,Claude estimate,manatee
 science-math-sea-creature,Name a sea creature.,Narwhal,,,9740,Venus,,Claude estimate,narwhal
 science-math-sea-creature,Name a sea creature.,Blue whale,,,9730,Venus,,Claude estimate,blue-whale
 science-math-sea-creature,Name a sea creature.,Pufferfish,,,9720,Venus,,Claude estimate,pufferfish
 science-math-sea-creature,Name a sea creature.,Anglerfish,,,9710,Venus,,Claude estimate,anglerfish
-science-math-sea-creature,Name a sea creature.,Barracuda,,,9700,Mars,,Claude estimate,barracuda
+science-math-sea-creature,Name a sea creature.,Barracuda,,,9700,Venus,,Claude estimate,barracuda
 science-math-sea-creature,Name a sea creature.,Clam,,,9690,Mars,,Claude estimate,clam
 science-math-sea-creature,Name a sea creature.,Oyster,,,9680,Mars,,Claude estimate,oyster
 science-math-sea-creature,Name a sea creature.,Hermit crab,,,9670,Mars,,Claude estimate,hermit-crab
@@ -17286,13 +17286,13 @@ science-math-sea-creature,Name a sea creature.,Sponge,,,2865,Saturn,,Claude esti
 science-math-sea-creature,Name a sea creature.,Sand dollar,,,2862,Saturn,,Claude estimate,sand-dollar
 science-math-sea-creature,Name a sea creature.,Portuguese man o' war,,,2859,Saturn,,Claude estimate,portuguese-man-o-war
 science-math-sea-creature,Name a sea creature.,Box jellyfish,,,2856,Saturn,,Claude estimate,box-jellyfish
-science-math-sea-creature,Name a sea creature.,Leafy sea dragon,,,2853,Uranus,,Claude estimate,leafy-sea-dragon
+science-math-sea-creature,Name a sea creature.,Leafy sea dragon,,,2853,Saturn,,Claude estimate,leafy-sea-dragon
 science-math-sea-creature,Name a sea creature.,Giant squid,,,2850,Uranus,,Claude estimate,giant-squid
 science-math-sea-creature,Name a sea creature.,Sperm whale,,,2847,Uranus,,Claude estimate,sperm-whale
 science-math-sea-creature,Name a sea creature.,Mantis shrimp,,,2844,Uranus,,Claude estimate,mantis-shrimp
 science-math-sea-creature,Name a sea creature.,Lionfish,,,2841,Uranus,,Claude estimate,lionfish
-science-math-sea-creature,Name a sea creature.,Opihi,ʻOpihi,,2838,Uranus,,Claude estimate,opihi
-science-math-sea-creature,Name a sea creature.,Vampire squid,,,945,Neptune,,Claude estimate,vampire-squid
+science-math-sea-creature,Name a sea creature.,Opihi,"ʻOpihi, Limpet",,2838,Uranus,,Claude estimate; Dec 9: from player answers,opihi
+science-math-sea-creature,Name a sea creature.,Vampire squid,,,945,Uranus,,Claude estimate,vampire-squid
 science-math-sea-creature,Name a sea creature.,Goblin shark,,,944,Neptune,,Claude estimate,goblin-shark
 science-math-sea-creature,Name a sea creature.,Frilled shark,,,943,Neptune,,Claude estimate,frilled-shark
 science-math-sea-creature,Name a sea creature.,Sea pig,,,942,Neptune,,Claude estimate,sea-pig
@@ -17318,7 +17318,7 @@ science-math-type-of-shark,Name a type of shark.,Greenland shark,,,9850,Mercury,
 science-math-type-of-shark,Name a type of shark.,Oceanic whitetip,,,9840,Venus,,Claude estimate,oceanic-whitetip
 science-math-type-of-shark,Name a type of shark.,Sandbar shark,,,9830,Venus,,Claude estimate,sandbar-shark
 science-math-type-of-shark,Name a type of shark.,Galapagos shark,,,9820,Venus,,Claude estimate,galapagos-shark
-science-math-type-of-shark,Name a type of shark.,Leopard shark,,,9810,Venus,,Claude estimate,leopard-shark
+science-math-type-of-shark,Name a type of shark.,Leopard shark,Leopard,,9810,Venus,,Claude estimate; Dec 9: from player answers,leopard-shark
 science-math-type-of-shark,Name a type of shark.,Cookiecutter shark,,,9800,Mars,,Claude estimate,cookiecutter-shark
 science-math-type-of-shark,Name a type of shark.,Angel shark,,,9790,Mars,,Claude estimate,angel-shark
 science-math-type-of-shark,Name a type of shark.,Wobbegong,,,9780,Mars,,Claude estimate,wobbegong
@@ -17361,14 +17361,14 @@ science-math-tree,Name a tree.,Sequoia,,,29520,Moon,,Claude estimate,sequoia
 science-math-tree,Name a tree.,Monkeypod,,,29490,Moon,,Claude estimate,monkeypod
 science-math-tree,Name a tree.,Koa,,,29460,Moon,,Claude estimate,koa
 science-math-tree,Name a tree.,Ohia,"ʻŌhiʻa, Ohia lehua",,29430,Moon,,Claude estimate,ohia
-science-math-tree,Name a tree.,Mango tree,,,29400,Mercury,,Claude estimate,mango-tree
+science-math-tree,Name a tree.,Mango tree,,,29400,Moon,,Claude estimate,mango-tree
 science-math-tree,Name a tree.,Plumeria,,,29370,Mercury,,Claude estimate,plumeria
 science-math-tree,Name a tree.,Elm,,,29340,Mercury,,Claude estimate,elm
 science-math-tree,Name a tree.,Ash,,,9770,Mercury,,Claude estimate,ash
 science-math-tree,Name a tree.,Aspen,,,9760,Mercury,,Claude estimate,aspen
 science-math-tree,Name a tree.,Cypress,,,9750,Mercury,,Claude estimate,cypress
 science-math-tree,Name a tree.,Eucalyptus,,,9740,Mercury,,Claude estimate,eucalyptus
-science-math-tree,Name a tree.,Magnolia,,,9730,Venus,,Claude estimate,magnolia
+science-math-tree,Name a tree.,Magnolia,,,9730,Mercury,,Claude estimate,magnolia
 science-math-tree,Name a tree.,Dogwood,,,9720,Venus,,Claude estimate,dogwood
 science-math-tree,Name a tree.,Sycamore,,,9710,Venus,,Claude estimate,sycamore
 science-math-tree,Name a tree.,Poplar,,,9700,Venus,,Claude estimate,poplar
@@ -17388,7 +17388,7 @@ science-math-tree,Name a tree.,Jacaranda,,,9570,Jupiter,,Claude estimate,jacaran
 science-math-tree,Name a tree.,Shower tree,,,9560,Jupiter,,Claude estimate,shower-tree
 science-math-tree,Name a tree.,Beech,,,2865,Jupiter,,Claude estimate,beech
 science-math-tree,Name a tree.,Chestnut,,,2862,Jupiter,,Claude estimate,chestnut
-science-math-tree,Name a tree.,Mahogany,,,2859,Jupiter,,Claude estimate,mahogany
+science-math-tree,Name a tree.,Mahogany,,,2859,Saturn,,Claude estimate,mahogany
 science-math-tree,Name a tree.,Teak,,,2856,Saturn,,Claude estimate,teak
 science-math-tree,Name a tree.,Juniper,,,2853,Saturn,,Claude estimate,juniper
 science-math-tree,Name a tree.,Hemlock,,,2850,Saturn,,Claude estimate,hemlock
@@ -17545,31 +17545,31 @@ science-math-part-of-the-human-body,Name a part of the human body.,Heart,,,29550
 science-math-part-of-the-human-body,Name a part of the human body.,Brain,,,29520,Moon,,Claude estimate,brain
 science-math-part-of-the-human-body,Name a part of the human body.,Hair,,,29490,Moon,,Claude estimate,hair
 science-math-part-of-the-human-body,Name a part of the human body.,Teeth,,,29460,Moon,,Claude estimate,teeth
-science-math-part-of-the-human-body,Name a part of the human body.,Stomach,,,29430,Mercury,,Claude estimate,stomach
+science-math-part-of-the-human-body,Name a part of the human body.,Stomach,,,29430,Moon,,Claude estimate,stomach
 science-math-part-of-the-human-body,Name a part of the human body.,Back,,,29400,Mercury,,Claude estimate,back
 science-math-part-of-the-human-body,Name a part of the human body.,Lips,,,9790,Mercury,,Claude estimate,lips
 science-math-part-of-the-human-body,Name a part of the human body.,Tongue,,,9780,Mercury,,Claude estimate,tongue
 science-math-part-of-the-human-body,Name a part of the human body.,Chin,,,9770,Mercury,,Claude estimate,chin
 science-math-part-of-the-human-body,Name a part of the human body.,Cheek,,,9760,Mercury,,Claude estimate,cheek
-science-math-part-of-the-human-body,Name a part of the human body.,Forehead,,,9750,Venus,,Claude estimate,forehead
+science-math-part-of-the-human-body,Name a part of the human body.,Forehead,,,9750,Mercury,,Claude estimate,forehead
 science-math-part-of-the-human-body,Name a part of the human body.,Eyebrow,,,9740,Venus,,Claude estimate,eyebrow
 science-math-part-of-the-human-body,Name a part of the human body.,Eyelash,,,9730,Venus,,Claude estimate,eyelash
 science-math-part-of-the-human-body,Name a part of the human body.,Wrist,,,9720,Venus,,Claude estimate,wrist
 science-math-part-of-the-human-body,Name a part of the human body.,Ankle,,,9710,Venus,,Claude estimate,ankle
 science-math-part-of-the-human-body,Name a part of the human body.,Hip,,,9700,Venus,,Claude estimate,hip
-science-math-part-of-the-human-body,Name a part of the human body.,Chest,,,9690,Mars,,Claude estimate,chest
+science-math-part-of-the-human-body,Name a part of the human body.,Chest,,,9690,Venus,,Claude estimate,chest
 science-math-part-of-the-human-body,Name a part of the human body.,Belly button,,,9680,Mars,,Claude estimate,belly-button
 science-math-part-of-the-human-body,Name a part of the human body.,Thumb,,,9670,Mars,,Claude estimate,thumb
 science-math-part-of-the-human-body,Name a part of the human body.,Heel,,,9660,Mars,,Claude estimate,heel
 science-math-part-of-the-human-body,Name a part of the human body.,Skin,,,9650,Mars,,Claude estimate,skin
 science-math-part-of-the-human-body,Name a part of the human body.,Lungs,,,9640,Mars,,Claude estimate,lungs
-science-math-part-of-the-human-body,Name a part of the human body.,Liver,,,9630,Jupiter,,Claude estimate,liver
-science-math-part-of-the-human-body,Name a part of the human body.,Spine,,,9620,Jupiter,,Claude estimate,spine
+science-math-part-of-the-human-body,Name a part of the human body.,Liver,,,9630,Mars,,Claude estimate,liver
+science-math-part-of-the-human-body,Name a part of the human body.,Spine,,,9620,Mars,,Claude estimate,spine
 science-math-part-of-the-human-body,Name a part of the human body.,Skull,,,9610,Jupiter,,Claude estimate,skull
 science-math-part-of-the-human-body,Name a part of the human body.,Kidney,,,2880,Jupiter,,Claude estimate,kidney
 science-math-part-of-the-human-body,Name a part of the human body.,Pancreas,,,2877,Jupiter,,Claude estimate,pancreas
 science-math-part-of-the-human-body,Name a part of the human body.,Appendix,,,2874,Jupiter,,Claude estimate,appendix
-science-math-part-of-the-human-body,Name a part of the human body.,Spleen,,,2871,Saturn,,Claude estimate,spleen
+science-math-part-of-the-human-body,Name a part of the human body.,Spleen,,,2871,Jupiter,,Claude estimate,spleen
 science-math-part-of-the-human-body,Name a part of the human body.,Thigh,,,2868,Saturn,,Claude estimate,thigh
 science-math-part-of-the-human-body,Name a part of the human body.,Shin,,,2865,Saturn,,Claude estimate,shin
 science-math-part-of-the-human-body,Name a part of the human body.,Calf,,,2862,Saturn,,Claude estimate,calf
@@ -18132,7 +18132,7 @@ science-math-piece-of-science-lab-equipment,Name a piece of science lab equipmen
 science-math-piece-of-science-lab-equipment,Name a piece of science lab equipment.,Buchner funnel,,,954,Neptune,,Claude estimate,buchner-funnel
 science-math-piece-of-science-lab-equipment,Name a piece of science lab equipment.,Thiele tube,,,953,Neptune,,Claude estimate,thiele-tube
 science-math-piece-of-science-lab-equipment,Name a piece of science lab equipment.,Dean-Stark apparatus,,Pluto,952,Pluto,,Claude estimate,dean-stark-apparatus
-science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Vitamin C,,,2000000,Moon,,Claude estimate,vitamin-c
+science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Vitamin C,C,,2000000,Moon,,Claude estimate; Dec 9: from player answers,vitamin-c
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Iron,,,1998000,Moon,,Claude estimate,iron
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Vitamin D,,,99800,Moon,,Claude estimate,vitamin-d
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Calcium,,,99700,Moon,,Claude estimate,calcium
@@ -18146,7 +18146,7 @@ science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,M
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Vitamin K,,,29670,Mercury,,Claude estimate,vitamin-k
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Sodium,,,29640,Mercury,,Claude estimate,sodium
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Vitamin B,,,29610,Mercury,,Claude estimate,vitamin-b
-science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Omega-3,,,29580,Mercury,,Claude estimate,omega-3
+science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Omega-3,Fish oil,,29580,Mercury,,Claude estimate; Dec 9: from player answers,omega-3
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Folic acid,"Folate, B9",,9850,Venus,,Claude estimate,folic-acid
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Vitamin B6,B6,,9840,Venus,,Claude estimate,vitamin-b6
 science-math-vitamin-or-mineral-nutrient,Name a vitamin or mineral (nutrient).,Biotin,B7,,9830,Venus,,Claude estimate,biotin
@@ -20327,12 +20327,12 @@ world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities i
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,San Jose,,,9820,Mercury,,Claude estimate,san-jose
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Jacksonville,,,9810,Mercury,,Claude estimate,jacksonville
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Fort Worth,,,9800,Mercury,,Claude estimate,fort-worth
-world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Columbus,,,9790,Mercury,,Claude estimate,columbus
+world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Columbus,,,9790,Venus,,Claude estimate,columbus
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Charlotte,,,9780,Venus,,Claude estimate,charlotte
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Indianapolis,,,9770,Venus,,Claude estimate,indianapolis
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,"Washington, D.C.",Washington DC,,9760,Venus,,Claude estimate,washington-d-c
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Nashville,,,9750,Venus,,Claude estimate,nashville
-world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Detroit,,,9740,Venus,,Claude estimate,detroit
+world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Detroit,,,9740,Mars,,Claude estimate,detroit
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Memphis,,,9730,Mars,,Claude estimate,memphis
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Baltimore,,,9720,Mars,,Claude estimate,baltimore
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Milwaukee,,,9710,Mars,,Claude estimate,milwaukee
@@ -20343,9 +20343,9 @@ world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities i
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Sacramento,,,9660,Jupiter,,Claude estimate,sacramento
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Kansas City,,,9650,Jupiter,,Claude estimate,kansas-city
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Minneapolis,,,9640,Jupiter,,Claude estimate,minneapolis
-world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Tampa,,,9630,Jupiter,,Claude estimate,tampa
+world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Tampa,,,9630,Saturn,,Claude estimate,tampa
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,New Orleans,,,9620,Saturn,,Claude estimate,new-orleans
-world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Honolulu,,,9610,Saturn,,Claude estimate,honolulu
+world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Honolulu,,Moon,9610,Moon,,Claude estimate; Dec 9: from player answers,honolulu
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,El Paso,,,2880,Saturn,,Claude estimate,el-paso
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Fresno,,,2877,Saturn,,Claude estimate,fresno
 world-50-biggest-cities-in-the-united-states,Name one of the 50 biggest cities in the United States.,Mesa,,,2874,Saturn,,Claude estimate,mesa
@@ -20509,7 +20509,7 @@ world-lake,Name a lake.,Caspian Sea,Caspian,,29730,Moon,,Claude estimate,caspian
 world-lake,Name a lake.,Lake Titicaca,Titicaca,,29700,Moon,,Claude estimate,lake-titicaca
 world-lake,Name a lake.,Crater Lake,,,29670,Moon,,Claude estimate,crater-lake
 world-lake,Name a lake.,Lake Baikal,Baikal,,29640,Moon,,Claude estimate,lake-baikal
-world-lake,Name a lake.,Lake Placid,,,29610,Mercury,,Claude estimate,lake-placid
+world-lake,Name a lake.,Lake Placid,,,29610,Moon,,Claude estimate,lake-placid
 world-lake,Name a lake.,Lake Geneva,Geneva,,29580,Mercury,,Claude estimate,lake-geneva
 world-lake,Name a lake.,Lake Como,Como,,29550,Mercury,,Claude estimate,lake-como
 world-lake,Name a lake.,Dead Sea,,,29520,Mercury,,Claude estimate,dead-sea
@@ -20518,16 +20518,16 @@ world-lake,Name a lake.,Lake Tanganyika,Tanganyika,,9820,Venus,,Claude estimate,
 world-lake,Name a lake.,Lake Malawi,Malawi,,9810,Venus,,Claude estimate,lake-malawi
 world-lake,Name a lake.,Lake Powell,Powell,,9800,Venus,,Claude estimate,lake-powell
 world-lake,Name a lake.,Lake Okeechobee,Okeechobee,,9790,Venus,,Claude estimate,lake-okeechobee
-world-lake,Name a lake.,Lake Champlain,Champlain,,9780,Mars,,Claude estimate,lake-champlain
+world-lake,Name a lake.,Lake Champlain,Champlain,,9780,Venus,,Claude estimate,lake-champlain
 world-lake,Name a lake.,Lake Louise,,,9770,Mars,,Claude estimate,lake-louise
 world-lake,Name a lake.,Lake Winnipeg,Winnipeg,,9760,Mars,,Claude estimate,lake-winnipeg
 world-lake,Name a lake.,Great Bear Lake,,,9750,Mars,,Claude estimate,great-bear-lake
 world-lake,Name a lake.,Great Slave Lake,,,9740,Mars,,Claude estimate,great-slave-lake
-world-lake,Name a lake.,Lake Chad,,,9730,Jupiter,,Claude estimate,lake-chad
+world-lake,Name a lake.,Lake Chad,,,9730,Mars,,Claude estimate,lake-chad
 world-lake,Name a lake.,Lake Wilson,Wilson Lake,,9720,Jupiter,,Claude estimate,lake-wilson
 world-lake,Name a lake.,Salton Sea,,,9710,Jupiter,,Claude estimate,salton-sea
 world-lake,Name a lake.,Lake Waiau,Waiau,,9700,Jupiter,,Claude estimate,lake-waiau
-world-lake,Name a lake.,Lake Ladoga,Ladoga,,2907,Saturn,,Claude estimate,lake-ladoga
+world-lake,Name a lake.,Lake Ladoga,Ladoga,,2907,Jupiter,,Claude estimate,lake-ladoga
 world-lake,Name a lake.,Lake Balaton,Balaton,,2904,Saturn,,Claude estimate,lake-balaton
 world-lake,Name a lake.,Lake Garda,Garda,,2901,Saturn,,Claude estimate,lake-garda
 world-lake,Name a lake.,Lake Lucerne,Lucerne,,2898,Saturn,,Claude estimate,lake-lucerne
@@ -20932,7 +20932,7 @@ world-us-president,Name a US president.,Ronald Reagan,Reagan,,29730,Moon,,Claude
 world-us-president,Name a US president.,George W. Bush,"George Bush, Bush, W",,29700,Moon,,Claude estimate,george-w-bush
 world-us-president,Name a US president.,Bill Clinton,Clinton,,29670,Moon,,Claude estimate,bill-clinton
 world-us-president,Name a US president.,Richard Nixon,Nixon,,29640,Moon,,Claude estimate,richard-nixon
-world-us-president,Name a US president.,John Adams,,,29610,Mercury,,Claude estimate,john-adams
+world-us-president,Name a US president.,John Adams,Adams,,29610,Mercury,,Claude estimate; Dec 9: from player answers,john-adams
 world-us-president,Name a US president.,George H. W. Bush,George HW Bush,,9860,Mercury,,Claude estimate,george-h-w-bush
 world-us-president,Name a US president.,Jimmy Carter,Carter,,9850,Mercury,,Claude estimate,jimmy-carter
 world-us-president,Name a US president.,Andrew Jackson,Jackson,,9840,Mercury,,Claude estimate,andrew-jackson
@@ -21069,12 +21069,12 @@ world-empire-from-history,Name an empire from history.,Egyptian Empire,Ancient E
 world-empire-from-history,Name an empire from history.,Russian Empire,,,29670,Moon,,Claude estimate,russian-empire
 world-empire-from-history,Name an empire from history.,Japanese Empire,Empire of Japan,,29640,Moon,,Claude estimate,japanese-empire
 world-empire-from-history,Name an empire from history.,Galactic Empire,,,29610,Moon,,Claude estimate,galactic-empire
-world-empire-from-history,Name an empire from history.,Han dynasty,Han Empire,,29580,Mercury,,Claude estimate,han-dynasty
+world-empire-from-history,Name an empire from history.,Han dynasty,Han Empire,,29580,Moon,,Claude estimate,han-dynasty
 world-empire-from-history,Name an empire from history.,Qing dynasty,Qing Empire,,29550,Mercury,,Claude estimate,qing-dynasty
 world-empire-from-history,Name an empire from history.,Achaemenid Empire,Achaemenid,,9840,Mercury,,Claude estimate,achaemenid-empire
 world-empire-from-history,Name an empire from history.,Macedonian Empire,Alexander's Empire,,9830,Mercury,,Claude estimate,macedonian-empire
 world-empire-from-history,Name an empire from history.,Mughal Empire,Mughals,,9820,Mercury,,Claude estimate,mughal-empire
-world-empire-from-history,Name an empire from history.,French Empire,Napoleonic Empire,,9810,Venus,,Claude estimate,french-empire
+world-empire-from-history,Name an empire from history.,French Empire,Napoleonic Empire,,9810,Mercury,,Claude estimate,french-empire
 world-empire-from-history,Name an empire from history.,German Empire,,,9800,Venus,,Claude estimate,german-empire
 world-empire-from-history,Name an empire from history.,Austro-Hungarian Empire,Austria-Hungary,,9790,Venus,,Claude estimate,austro-hungarian-empire
 world-empire-from-history,Name an empire from history.,Portuguese Empire,,,9780,Venus,,Claude estimate,portuguese-empire
@@ -21093,7 +21093,7 @@ world-empire-from-history,Name an empire from history.,Songhai Empire,,,2898,Sat
 world-empire-from-history,Name an empire from history.,Ghana Empire,,,2895,Saturn,,Claude estimate,ghana-empire
 world-empire-from-history,Name an empire from history.,Sasanian Empire,Sassanid Empire,,2892,Saturn,,Claude estimate,sasanian-empire
 world-empire-from-history,Name an empire from history.,Seleucid Empire,,,2889,Saturn,,Claude estimate,seleucid-empire
-world-empire-from-history,Name an empire from history.,Abbasid Caliphate,,,2886,Uranus,,Claude estimate,abbasid-caliphate
+world-empire-from-history,Name an empire from history.,Abbasid Caliphate,,,2886,Saturn,,Claude estimate,abbasid-caliphate
 world-empire-from-history,Name an empire from history.,Umayyad Caliphate,,,2883,Uranus,,Claude estimate,umayyad-caliphate
 world-empire-from-history,Name an empire from history.,Dutch Empire,,,2880,Uranus,,Claude estimate,dutch-empire
 world-empire-from-history,Name an empire from history.,Timurid Empire,,,2877,Uranus,,Claude estimate,timurid-empire
@@ -24189,3 +24189,53 @@ entertainment-name-designer-brand,Name a designer brand,Manolo Blahnik,,,3720,Ne
 entertainment-name-designer-brand,Name a designer brand,Yohji Yamamoto,,,3341,Neptune,,Claude estimate (Dec 8 sheet batch),yohji-yamamoto
 entertainment-name-designer-brand,Name a designer brand,The Row,,,3000,Neptune,,Claude estimate (Dec 8 sheet batch),the-row
 entertainment-name-designer-brand,Name a designer brand,Ann Demeulemeester,,Pluto,500,Pluto,,"Claude estimate (Dec 8 sheet batch); Pluto is Claude pick, Kaiz to confirm",ann-demeulemeester
+food-dish-from-china,Name a dish from China.,Rice,,Moon,9745,Moon,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,rice
+local-class-you-can-take-at-punahou,Name a class you can take at Punahou.,JROTC,,Neptune,3,Neptune,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,jrotc
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Kyoto,,Jupiter,9755,Jupiter,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,kyoto
+local-class-you-can-take-at-punahou,Name a class you can take at Punahou.,College Guidance,,Mercury,3,Mercury,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,college-guidance
+local-class-you-can-take-at-punahou,Name a class you can take at Punahou.,Dance,,Jupiter,3,Jupiter,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,dance
+local-class-you-can-take-at-punahou,Name a class you can take at Punahou.,Ke Kilohana,,Mars,3,Mars,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,ke-kilohana
+local-class-you-can-take-at-punahou,Name a class you can take at Punahou.,Culinary Chem,,Jupiter,3,Jupiter,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,culinary-chem
+wordplay-common-acronym-or-abbreviation,Name a common acronym or abbreviation.,LMAO,,Mercury,9685,Mercury,,Accepted on the dashboard (Dec 8-9); Dec 9: from player answers,lmao
+food-kind-of-seafood,Name a kind of seafood.,Prawn,Tahitian prawn,,9830,Mercury,,Claude estimate (Dec 9: from player answers),prawn
+food-kind-of-seafood,Name a kind of seafood.,King crab,Alaskan king crab,,9785,Venus,,Claude estimate (Dec 9: from player answers),king-crab
+food-kind-of-seafood,Name a kind of seafood.,Seaweed,"Kelp, Limu, Nori, Dried seaweed, Dried kelp",,2907,Jupiter,,Claude estimate (Dec 9: from player answers),seaweed
+food-kind-of-seafood,Name a kind of seafood.,Kona crab,,,2892,Saturn,,Claude estimate (Dec 9: from player answers),kona-crab
+food-kind-of-seafood,Name a kind of seafood.,Slipper lobster,,,2877,Uranus,,Claude estimate (Dec 9: from player answers),slipper-lobster
+food-kind-of-seafood,Name a kind of seafood.,Krill,,,954,Neptune,,Claude estimate (Dec 9: from player answers),krill
+landmarks-landmark-in-tokyo,Name a landmark in Tokyo.,Azabu-Juban,"Juban, Azabu Juban",,2877,Uranus,,Claude estimate (Dec 9: from player answers),azabu-juban
+food-dish-from-china,Name a dish from China.,Rice cake,"Nian gao, Ricecake",,2886,Saturn,,Claude estimate (Dec 9: from player answers),rice-cake
+food-dish-from-china,Name a dish from China.,Beijing beef,,,2871,Uranus,,Claude estimate (Dec 9: from player answers),beijing-beef
+food-ice-cream-flavor,Name a flavor of ice cream.,Biscoff,Lotus Biscoff,,3679,Saturn,,Claude estimate (Dec 9: from player answers),biscoff
+food-ice-cream-flavor,Name a flavor of ice cream.,Yuzu,,,246,Uranus,,Claude estimate (Dec 9: from player answers),yuzu
+food-ice-cream-flavor,Name a flavor of ice cream.,Gold Medal Ribbon,,,1,Neptune,,Claude estimate (Dec 9: from player answers),gold-medal-ribbon
+food-type-of-cookie,Name a type of cookie.,Almond cookie,Almond,,2907,Jupiter,,Claude estimate (Dec 9: from player answers),almond-cookie
+food-type-of-cookie,Name a type of cookie.,Pecan sandies,"Pecan, Pecan cookie",,2893,Saturn,,Claude estimate (Dec 9: from player answers),pecan-sandies
+food-type-of-cookie,Name a type of cookie.,Meringue cookie,Meringue,,2880,Uranus,,Claude estimate (Dec 9: from player answers),meringue-cookie
+food-type-of-cookie,Name a type of cookie.,S'mores cookie,"S'mores, Smores",,2880,Uranus,,Claude estimate (Dec 9: from player answers),s-mores-cookie
+science-math-tree,Name a tree.,Acacia,,,9560,Jupiter,,Claude estimate (Dec 9: from player answers),acacia
+science-math-fish,Name a fish.,Flying fish,Malolo,,2850,Saturn,,Claude estimate (Dec 9: from player answers),flying-fish
+science-math-sea-creature,Name a sea creature.,Sea pickle,Pyrosome,,942,Neptune,,Claude estimate (Dec 9: from player answers),sea-pickle
+science-math-part-of-the-human-body,Name a part of the human body.,Small intestine,"Intestine, Intestines",,9725,Venus,,Claude estimate (Dec 9: from player answers),small-intestine
+science-math-part-of-the-human-body,Name a part of the human body.,Big toe,,,6245,Jupiter,,Claude estimate (Dec 9: from player answers),big-toe
+science-math-part-of-the-human-body,Name a part of the human body.,Cornea,,,2862,Saturn,,Claude estimate (Dec 9: from player answers),cornea
+science-math-part-of-the-human-body,Name a part of the human body.,Metacarpal,Fifth metacarpal,,941,Neptune,,Claude estimate (Dec 9: from player answers),metacarpal
+science-unit-of-measurement,Name a unit of measurement.,Zeptosecond,,,12334,Neptune,,Claude estimate (Dec 9: from player answers),zeptosecond
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Lake Tahoe,Tahoe,,9655,Jupiter,,Claude estimate (Dec 9: from player answers),lake-tahoe
+landmarks-famous-landmark-in-the-united-states,Name a famous landmark in the United States.,Redwood National Park,"Redwoods, Redwood forest",,2880,Saturn,,Claude estimate (Dec 9: from player answers),redwood-national-park
+landmarks-famous-zoo-or-aquarium,Name a famous zoo or aquarium.,San Francisco Zoo,,,2887,Uranus,,Claude estimate (Dec 9: from player answers),san-francisco-zoo
+landmarks-museum,Name a famous museum.,Palace of Versailles,Versailles,,22081,Jupiter,,Claude estimate (Dec 9: from player answers),palace-of-versailles
+world-empire-from-history,Name an empire from history.,Bulgarian Empire,Bulgarian,,2880,Uranus,,Claude estimate (Dec 9: from player answers),bulgarian-empire
+world-lake,Name a lake.,Lake Zurich,Zurichsee,,2901,Saturn,,Claude estimate (Dec 9: from player answers),lake-zurich
+entertainment-famous-rapper,Name a famous rapper.,Rick Ross,,,9735,Venus,,Claude estimate (Dec 9: from player answers),rick-ross
+entertainment-famous-rapper,Name a famous rapper.,Lil Peep,,,9670,Mars,,Claude estimate (Dec 9: from player answers),lil-peep
+entertainment-famous-rapper,Name a famous rapper.,Lil Tecca,,,2863,Saturn,,Claude estimate (Dec 9: from player answers),lil-tecca
+entertainment-famous-rapper,Name a famous rapper.,Warren G,,,2845,Uranus,,Claude estimate (Dec 9: from player answers),warren-g
+entertainment-famous-rapper,Name a famous rapper.,Tay-K,,,942,Neptune,,Claude estimate (Dec 9: from player answers),tay-k
+entertainment-song-by-drake,Name a song by Drake.,Shut It Down,,,1,Uranus,,Claude estimate (Dec 9: from player answers),shut-it-down
+entertainment-song-by-drake,Name a song by Drake.,Resistance,,,1,Uranus,,Claude estimate (Dec 9: from player answers),resistance
+entertainment-song-by-drake,Name a song by Drake.,Jungle,,,1,Jupiter,,Claude estimate (Dec 9: from player answers),jungle
+entertainment-song-by-drake,Name a song by Drake.,Cece's Interlude,Cece Interlude,,1,Neptune,,Claude estimate (Dec 9: from player answers),cece-s-interlude
+entertainment-broadway-musical,Name a Broadway musical.,The Addams Family,Adams Family,,2884,Jupiter,,Claude estimate (Dec 9: from player answers),the-addams-family
+entertainment-famous-band,Name a famous band.,Hanson,,,2856,Saturn,,Claude estimate (Dec 9: from player answers),hanson
+entertainment-k-pop-group,Name a K-pop group.,Katseye,,,950,Neptune,,Claude estimate (Dec 9: from player answers),katseye

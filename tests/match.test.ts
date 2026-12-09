@@ -158,3 +158,42 @@ describe('strict match', () => {
     expect(createMatcher({ ...players, strictMatch: true }).match('Jason Romero').kind).toBe('none');
   });
 });
+
+describe('category words (desert, lake, dynasty, national park...)', () => {
+  const make = (genre: string, answers: [string, string, string[]?][]): Question => ({
+    id: 'g',
+    prompt: 'Name one.',
+    tags: [`genre:${genre}`],
+    timeLimitSec: 25,
+    validAnswers: answers.map(([id, canonical, aliases]) => ({ id, canonical, aliases: aliases ?? [] })),
+  });
+  const world = createMatcher(
+    make('world', [
+      ['gobi', 'Gobi'],
+      ['qing-dynasty', 'Qing dynasty'],
+      ['lake-zurich', 'Lake Zurich'],
+      ['volcanoes', 'Hawaii Volcanoes', ['Volcanoes']],
+    ]),
+  );
+
+  it('ignores a category word the player added', () => {
+    expect(world.match('Gobi Desert')).toEqual({ answerId: 'gobi', kind: 'exact' });
+    expect(world.match('Volcanoes National Park')).toEqual({ answerId: 'volcanoes', kind: 'exact' });
+  });
+
+  it('accepts a name without its category word', () => {
+    expect(world.match('Qing')).toEqual({ answerId: 'qing-dynasty', kind: 'exact' });
+    expect(world.match('zurich')).toEqual({ answerId: 'lake-zurich', kind: 'exact' });
+  });
+
+  it('leaves word games alone', () => {
+    const words = createMatcher(make('wordplay', [['salt-lake', 'Salt Lake'], ['lake', 'Lake']]));
+    expect(words.match('salt').kind).not.toBe('exact');
+    expect(words.match('lake')).toEqual({ answerId: 'lake', kind: 'exact' });
+  });
+
+  it('does not let one short form stand for two answers', () => {
+    const m = createMatcher(make('world', [['a', 'Lake Victoria'], ['b', 'Victoria Desert']]));
+    expect(m.match('victoria').kind).not.toBe('exact');
+  });
+});

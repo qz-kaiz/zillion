@@ -3892,7 +3892,9 @@
         {
           "id": "london-eye",
           "canonical": "London Eye",
-          "aliases": [],
+          "aliases": [
+            "Ferris wheel"
+          ],
           "popularity": 287174589
         },
         {
@@ -7298,7 +7300,12 @@
         {
           "id": "christ-the-redeemer",
           "canonical": "Christ the Redeemer",
-          "aliases": [],
+          "aliases": [
+            "Jesus statue",
+            "Jesus",
+            "Cristo Redentor",
+            "Rio Jesus"
+          ],
           "popularity": 234923789
         },
         {
@@ -8306,7 +8313,9 @@
         {
           "id": "mont-blanc",
           "canonical": "Mont Blanc",
-          "aliases": [],
+          "aliases": [
+            "Blanc"
+          ],
           "popularity": 93000390
         },
         {
@@ -11168,6 +11177,14 @@
           "canonical": "Auckland War Memorial Museum",
           "aliases": [],
           "popularity": 18051
+        },
+        {
+          "id": "palace-of-versailles",
+          "canonical": "Palace of Versailles",
+          "aliases": [
+            "Versailles"
+          ],
+          "popularity": 22081
         }
       ],
       "plutoAnswerId": "tenement-museum"
@@ -11322,7 +11339,9 @@
         {
           "id": "six-flags",
           "canonical": "Six Flags",
-          "aliases": [],
+          "aliases": [
+            "6 Flags"
+          ],
           "popularity": 287174589
         },
         {
@@ -12939,7 +12958,9 @@
         {
           "id": "angel-stadium",
           "canonical": "Angel Stadium",
-          "aliases": [],
+          "aliases": [
+            "Angels Stadium"
+          ],
           "popularity": 17006
         },
         {
@@ -16051,7 +16072,10 @@
         {
           "id": "imperial-palace",
           "canonical": "Imperial Palace",
-          "aliases": [],
+          "aliases": [
+            "Palace",
+            "Tokyo Imperial Palace"
+          ],
           "popularity": 99500
         },
         {
@@ -16328,6 +16352,21 @@
           "aliases": [],
           "popularity": 951,
           "planet": "pluto"
+        },
+        {
+          "id": "kyoto",
+          "canonical": "Kyoto",
+          "aliases": [],
+          "popularity": 9755,
+          "planet": "jupiter"
+        },
+        {
+          "id": "azabu-juban",
+          "canonical": "Azabu-Juban",
+          "aliases": [
+            "Juban"
+          ],
+          "popularity": 2877
         }
       ],
       "plutoAnswerId": "kanda-myojin"
@@ -20688,7 +20727,10 @@
         {
           "id": "hollywood-boulevard",
           "canonical": "Hollywood Boulevard",
-          "aliases": [],
+          "aliases": [
+            "Hollywood",
+            "Hollywood Blvd"
+          ],
           "popularity": 1998000
         },
         {
@@ -22873,6 +22915,12 @@
           "aliases": [],
           "popularity": 955,
           "planet": "pluto"
+        },
+        {
+          "id": "san-francisco-zoo",
+          "canonical": "San Francisco Zoo",
+          "aliases": [],
+          "popularity": 2887
         }
       ],
       "plutoAnswerId": "loro-parque"
@@ -23363,7 +23411,10 @@
         {
           "id": "valley-of-the-kings",
           "canonical": "Valley of the Kings",
-          "aliases": [],
+          "aliases": [
+            "King Tut's tomb",
+            "Tutankhamun's tomb"
+          ],
           "popularity": 29550
         },
         {
@@ -25167,6 +25218,23 @@
           "aliases": [],
           "popularity": 946,
           "planet": "pluto"
+        },
+        {
+          "id": "lake-tahoe",
+          "canonical": "Lake Tahoe",
+          "aliases": [
+            "Tahoe"
+          ],
+          "popularity": 9655
+        },
+        {
+          "id": "redwood-national-park",
+          "canonical": "Redwood National Park",
+          "aliases": [
+            "Redwoods",
+            "Redwood forest"
+          ],
+          "popularity": 2880
         }
       ],
       "plutoAnswerId": "mystery-spot"

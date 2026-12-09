@@ -13,3 +13,13 @@ One fixed set of 7 prompts a day, the same for everyone, one play per day, and a
 ## One-time Supabase setup
 
 Run `supabase/migrations/003_daily.sql` in the Supabase SQL editor (Dashboard → SQL Editor → New query → paste → Run). It is safe to run again. Until it is run, Daily still plays and saves your score on the device, and the leaderboard says it is offline.
+
+## Streaks, sharing and yesterday's rarest
+
+- **Streak**: days in a row this device played the Daily (localStorage `zillion.dailyDays`, no accounts). It stays alive until the end of today (Hawaii time), and the home screen nudges "Play today for a 4-day streak". The Daily results screen shows a streak badge. Logic: `src/core/streak.ts`.
+- **Share card**: after the Daily, and on the home screen once it is played, "Share" opens the phone's share sheet or copies text to the clipboard on a computer. One planet emoji per answer (🌕 Moon … 🔵 Neptune, 🌟 Pluto, ⬛ no launch), score, Plutos, rank and streak. No answers, so no spoilers. Text: `src/core/share.ts`.
+- **Yesterday's rarest answers**: a closed panel on the home screen (left sidebar on wide screens) that reveals, per prompt of yesterday's Daily, the valid answer the fewest Daily players gave. A prompt that is also in today's set is left out. Counts come from `daily_answer_counts` in `supabase/migrations/005_daily_reveal.sql`, which only answers for days before today, so today's answers can't leak. Until that migration is run, the panel falls back to all-time counts ("Said once, ever").
+
+### One-time Supabase setup for the reveal
+
+Run `supabase/migrations/005_daily_reveal.sql` in the Supabase SQL editor (Dashboard → SQL Editor → New query → paste → Run). Safe to run again.

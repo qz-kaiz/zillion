@@ -230,11 +230,12 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         orbit,
         blast,
         status,
-        daily?.streak ? streakLine(daily.streak()) : null,
-        homeShare(daily),
         opts.onParty
           ? h('button', { class: 'btn btn-party', onclick: () => opts.onParty?.() }, 'Rocket Party')
           : null,
+        // Streak and share sit under both buttons, so Blast off and Rocket
+        // Party stay stacked together.
+        homeDaily(daily),
         opts.name
           ? h(
               'p',
@@ -660,6 +661,12 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       streak: opts.daily?.streak?.().current,
       rank: r.rank ?? null,
     };
+  }
+
+  /** The home screen's streak line and share link, grouped; null when neither shows. */
+  function homeDaily(daily: DailyHooks | undefined): HTMLElement | null {
+    const parts = [daily?.streak ? streakLine(daily.streak()) : null, homeShare(daily)].filter((x): x is HTMLElement => !!x);
+    return parts.length ? h('div', { class: 'home-daily' }, ...parts) : null;
   }
 
   /** "Share today's result" on the home screen, once today's Daily is played. */

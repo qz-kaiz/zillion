@@ -292,15 +292,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       noticeTimer = window.setTimeout(() => notice.classList.remove('show'), 1600);
     };
 
-    // Enter on a misspelling: rewrite the box to the real answer and show
-    // "typo -> fix" just above it, then launch.
+    // Enter on a misspelling: rewrite the box to the real answer and show a
+    // plain "typo → fix" line above it. The player presses Enter again to launch.
     const correction = h('p', { class: 'correction', role: 'status', 'aria-live': 'polite' });
     const showCorrection = (typed: string, fixed: string) => {
-      correction.replaceChildren(
-        h('s', { class: 'cx-from' }, typedLabel(typed)),
-        h('span', { class: 'cx-arrow' }, '->'),
-        h('span', { class: 'cx-to' }, fixed),
-      );
+      correction.textContent = `${typedLabel(typed)} → ${fixed}`;
       correction.classList.add('show');
       input.value = fixed;
       fancy.sync();
@@ -308,8 +304,9 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       void input.offsetWidth;
       input.classList.add('corrected');
       playSound('repeat', { rate: 1.5 });
-      return new Promise<void>((r) => window.setTimeout(r, 1200));
     };
+    // Editing the box again makes the line stale.
+    input.addEventListener('input', () => correction.classList.remove('show'));
 
     let done = false;
     let busy = false;
@@ -322,7 +319,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
       const canonical = q.validAnswers.find((v) => v.id === answer.matchedAnswerId)?.canonical;
       const fixed = canonical ? correctionFor(answer.raw, canonical) : null;
       const shown = fixed ?? answer.raw.trim();
-      if (fixed) await showCorrection(answer.raw, fixed);
+      if (fixed) {
+        // Only reached when the timer closed the question on a typo.
+        showCorrection(answer.raw, fixed);
+        await new Promise<void>((r) => window.setTimeout(r, 1200));
+      }
       if (!alive) return;
       window.setTimeout(() => alive && playSound('handoff'), 180);
       await launchSequence(answer, shown);
@@ -335,6 +336,11 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         done = true;
         const answer = await session.timeout();
         if (alive) await land(answer);
+        return;
+      }
+      const fixed = session.timeRemainingMs() > 0 ? session.correction(raw) : null;
+      if (fixed) {
+        showCorrection(raw, fixed);
         return;
       }
       if (raw.trim()) playSound('submit');

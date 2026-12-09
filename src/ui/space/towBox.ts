@@ -20,7 +20,7 @@ export const LANDING_TEXT_COLOR: Record<DestinationId, string> = {
   pluto: '#ff5fd7', // heart-of-Pluto magenta
 };
 
-const FONT_STACK = "'Pixelify Sans', 'Press Start 2P', ui-monospace, monospace";
+const FONT_STACK = "'Pixelify Sans', 'Pixel Symbols', ui-monospace, monospace";
 const COLOR_MS = 650;
 /** Release to touchdown on the planet. */
 export const DROP_MS = 2000;

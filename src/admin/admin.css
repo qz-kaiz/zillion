@@ -1,5 +1,15 @@
 /* Owner dashboard. Shares the game's colours and fonts, laid out for reading. */
 
+/* Pixel symbols (← ↑ → ↓ ▲ ▶ ▼ ◀ ★ ☆ ♥ ♦ ♪) cut from Press Start 2P (SIL OFL 1.1).
+   Google's hosted Press Start 2P leaves them out, so without this they fell back
+   to whatever system or emoji font the device had. */
+@font-face {
+  font-family: 'Pixel Symbols';
+  src: url('../assets/fonts/pixel-symbols.woff2') format('woff2');
+  unicode-range: U+2190-2193, U+25B2, U+25B6, U+25BC, U+25C0, U+2605-2606, U+2665-2666, U+266A;
+  font-display: block;
+}
+
 :root {
   --void: #07061a;
   --surface: #120f33;
@@ -14,9 +24,9 @@
   --status-critical: #dc3c3d;
   --status-warning: #fbb315;
   --status-good: #0aac23;
-  --font-num: 'Press Start 2P', ui-monospace, monospace;
-  --font-pixel: 'Pixelify Sans', ui-monospace, monospace;
-  --font: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-num: 'Press Start 2P', 'Pixel Symbols', ui-monospace, monospace;
+  --font-pixel: 'Pixelify Sans', 'Pixel Symbols', ui-monospace, monospace;
+  --font: var(--font-pixel);
   color-scheme: dark;
 }
 
@@ -126,7 +136,7 @@ body {
   margin-right: 6px;
   animation: pulse 2s ease-in-out infinite;
 }
-.tile.warn .tile-label::before { content: '⚠ '; color: var(--status-critical); }
+.tile.warn .tile-label::before { content: '! '; color: var(--status-critical); }
 @keyframes pulse { 50% { opacity: 0.35; } }
 @media (prefers-reduced-motion: reduce) { .tile.live .tile-label::before { animation: none; } }
 

@@ -40,7 +40,7 @@ export function showAutocorrect(
     'div',
     { class: ['ac-pop', opts.className].filter(Boolean).join(' ') },
     h('div', { class: 'ac-label' }, 'AUTOCORRECT!'),
-    h('div', { class: 'ac-row' }, h('s', { class: 'ac-from' }, typedLabel(typed)), h('span', { class: 'ac-arrow' }, '➜'), to),
+    h('div', { class: 'ac-row' }, h('s', { class: 'ac-from' }, typedLabel(typed)), h('span', { class: 'ac-arrow' }, '→'), to),
   );
   host.append(pop);
   playSound('repeat', { rate: 1.5 });

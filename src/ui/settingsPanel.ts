@@ -17,7 +17,7 @@ export interface HomeNav {
 
 /** Mounts the gear and its panel. Returns goHome, which asks first when leaving would lose progress. */
 export function mountSettings(nav?: HomeNav): { goHome: () => void } {
-  const gear = h('button', { class: 'settings-gear', type: 'button', 'aria-label': 'Settings', title: 'Settings' }, '⚙\uFE0E');
+  const gear = h('button', { class: 'settings-gear', type: 'button', 'aria-label': 'Settings', title: 'Settings' });
   const dialog = h('dialog', { class: 'panel settings-dialog', 'aria-labelledby': 'settings-title' });
   document.body.append(gear, dialog);
 
@@ -69,7 +69,7 @@ export function mountSettings(nav?: HomeNav): { goHome: () => void } {
         h('label', { class: 'mute-row', for: 'set-mute' }, mute, h('span', {}, 'Mute all sounds')),
         h('p', { class: 'settings-credit' }, 'Sounds & music generated with ElevenLabs'),
         nav && !nav.atHome()
-          ? h('button', { class: 'btn settings-home', type: 'button', onclick: () => goHome() }, '⌂\uFE0E Home screen')
+          ? h('button', { class: 'btn settings-home', type: 'button', onclick: () => goHome() }, '← Home screen')
           : null,
         h('button', { class: 'btn btn-primary', type: 'submit' }, 'Done'),
       ),

@@ -20657,8 +20657,12 @@
         },
         {
           "id": "pitcairn",
-          "canonical": "Pitcairn",
-          "aliases": [],
+          "canonical": "Epstein Island",
+          "aliases": [
+            "epstein",
+            "diddy",
+            "little saint james"
+          ],
           "popularity": 935,
           "planet": "pluto"
         }

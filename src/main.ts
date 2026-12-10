@@ -149,6 +149,14 @@ function solo() {
             return null;
           }
         },
+        finishUnlimited: async (result) => {
+          try {
+            return await board.submitUnlimited(player.id, { ...result, flightId: crypto.randomUUID() });
+          } catch (err) {
+            tracker.track('backend_error', { op: 'unlimited', msg: cleanMessage(err) });
+            return null;
+          }
+        },
         board,
         playerId: player.id,
         streak: () => currentStreak(dailyKey(Date.now())),

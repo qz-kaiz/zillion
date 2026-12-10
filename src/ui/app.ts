@@ -16,7 +16,7 @@ import { typedLabel } from './autocorrectPop';
 import { correctionFor } from '../core/match';
 import { NAME_MAX } from '../core/name';
 import { countdownText } from '../core/daily';
-import type { BoardRow, DailyResult, LeaderboardService, SubmitOutcome } from '../services/leaderboard';
+import type { BoardRow, DailyResult, LeaderboardService, SubmitOutcome, UnlimitedOutcome, UnlimitedResult } from '../services/leaderboard';
 import { retro3d } from './retro';
 import type { Streak } from '../core/streak';
 import type { ShareInput } from '../core/share';
@@ -46,6 +46,8 @@ export interface DailyHooks {
   saved(key: string): DailyResult | null;
   /** Save the result on this device and send the score. Null when the board is unreachable. */
   finish(result: DailyResult): Promise<SubmitOutcome | null>;
+  /** Bank a finished Unlimited flight toward the all-time board. Null when the board is unreachable. */
+  finishUnlimited?(result: Omit<UnlimitedResult, 'flightId'>): Promise<UnlimitedOutcome | null>;
   board: LeaderboardService;
   playerId: string;
   /** This device's play streak as of today. */
@@ -94,6 +96,9 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     layer.replaceChildren(screen);
     screen.querySelector<HTMLElement>('[autofocus]')?.focus({ preventScroll: true });
   };
+
+  /** Each finished Unlimited flight is banked once, however often its results show. */
+  const banked = new WeakMap<GameSession, Promise<UnlimitedOutcome | null>>();
 
   /** What the current round is: a normal Solo flight or today's Daily. */
   let run: { kind: 'solo' } | { kind: 'daily'; key: string; outcome?: Promise<SubmitOutcome | null> } = { kind: 'solo' };
@@ -586,6 +591,36 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
         { class: 'bottom-bar two' },
         h('button', { class: 'btn btn-daily', onclick: () => show(dailyBoard(r.key)) }, 'Leaderboard'),
         h('button', { class: 'btn btn-primary', onclick: () => void startSolo(), autofocus: true }, 'Unlimited →'),
+      );
+    } else if (opts.daily?.finishUnlimited) {
+      // Unlimited: every finished flight adds to the all-time leaderboard.
+      const daily = opts.daily;
+      const finishUnlimited = daily.finishUnlimited!;
+      let out = banked.get(session);
+      if (!out) {
+        out = finishUnlimited({
+          name: opts.name?.get() ?? 'Pilot',
+          score: total,
+          plutos: answers.filter((a) => destinationFor(a.share)?.id === 'pluto').length,
+        });
+        banked.set(session, out);
+      }
+      // Leaderboard → Unlimited must start a fresh flight, not this one.
+      if (!pending) pending = Promise.resolve(newSession());
+      const line = h('p', { class: 'daily-rank' }, 'Adding to your all-time score…');
+      rankLine = line;
+      void out.then((o) => {
+        line.textContent = !o
+          ? 'Leaderboard offline: this flight didn’t count toward all-time.'
+          : o.accepted
+            ? `+${total} all-time · total ${o.total.toLocaleString('en-US')}`
+            : `All-time total ${o.total.toLocaleString('en-US')}`;
+      });
+      bottom = h(
+        'div',
+        { class: 'bottom-bar two' },
+        h('button', { class: 'btn btn-daily', onclick: () => show(dailyBoard(daily.key(), 'all')) }, 'Leaderboard'),
+        h('button', { class: 'btn btn-primary', onclick: again, autofocus: true }, 'Fly again'),
       );
     } else {
       bottom = h(

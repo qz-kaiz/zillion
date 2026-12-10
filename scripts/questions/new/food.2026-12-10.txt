@@ -1,0 +1,1021 @@
+#! Food: 14 new prompts (Dec 10 Daily batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a potato chip flavor.
+source: Lay's, Pringles, Kettle and Doritos flavor lists, Claude-rated
+=6
+Sour cream and onion
+Barbecue | BBQ
+=5
+Salt and vinegar
+Original | Plain, Salted, Classic
+Cheddar | Cheese
+Jalapeño | Jalapeno
+=4
+Sweet onion | Maui onion
+Ranch
+Cheddar and sour cream
+Dill pickle | Pickle
+Flamin' Hot | Flamin Hot, Hot Cheetos flavor
+Nacho cheese
+Honey barbecue | Honey BBQ
+Sea salt
+Salt and pepper | Sea salt and black pepper
+Spicy | Hot
+Lime | Lime and chili
+=3
+Cool Ranch
+Wasabi
+Truffle
+Sriracha
+Buffalo | Buffalo wing
+Chili lime
+Ketchup
+Sweet chili
+Pizza
+Cheese and onion
+Garlic | Garlic parmesan
+Hot and spicy
+Furikake
+Mesquite barbecue
+Cracked pepper
+Jalapeño cheddar | Jalapeno cheddar
+Chile limón | Chile limon
+=2
+Teriyaki
+Seaweed | Nori
+Kimchi
+Li hing mui | Li hing
+Smoky bacon | Bacon
+Chicken and waffles
+Cheeseburger
+Honey butter
+Shrimp
+Hot dog
+Taco
+Lemon
+Cucumber
+Mustard
+Spicy dill
+Habanero
+=1
+Chocolate covered
+Pumpkin spice
+Cappuccino
+Biscuits and gravy
+Fried pickles
+Roast chicken
+!Prawn cocktail
+
+## Name a noodle dish.
+source: Wikipedia "List of noodle dishes", Claude-rated
+=6
+Ramen
+Saimin
+=5
+Pho
+Pad thai
+Udon
+Lo mein
+Chow mein
+Spaghetti
+=4
+Pancit
+Chow fun
+Yakisoba
+Soba
+Dan dan noodles
+Japchae
+Laksa
+Mac and cheese | Macaroni and cheese
+Lasagna
+Fettuccine Alfredo
+Pad see ew
+Drunken noodles | Pad kee mao
+Instant noodles | Cup noodles, Cup of noodles
+Shoyu ramen
+Tonkotsu ramen
+=3
+Jajangmyeon | Jjajangmyeon
+Bun cha
+Bun bo hue | Bún bò Huế
+Naengmyeon
+Beef noodle soup
+Zaru soba
+Tsukemen
+Mazesoba
+Chicken noodle soup
+Pancit canton
+Pancit bihon
+Spaghetti carbonara | Carbonara
+Fried saimin
+Singapore noodles
+Hokkien mee
+Mi goreng
+Cold soba
+Garlic noodles
+Ramyeon | Shin ramyun
+Buldak | Buldak noodles, Fire noodles
+=2
+Khao soi
+Biang biang noodles
+Char kway teow
+Mee siam
+Lagman
+Kalguksu
+Chicken long rice
+Somen salad
+Hiyashi chuka
+Mohinga
+Pancit palabok
+Pancit malabon
+Bun rieu
+Mi quang
+Wonton noodle soup | Wonton mee
+Cumin lamb noodles
+Ants climbing a tree
+Spätzle | Spaetzle
+Pho ga
+=1
+Rice noodle roll | Cheung fun
+Cao lau
+Okinawa soba
+Champon
+!Kishimen
+
+## Name a dish made with rice.
+source: Wikipedia "List of rice dishes", Claude-rated
+=6
+Fried rice
+Sushi
+=5
+Musubi | Spam musubi
+Loco moco
+Risotto
+Paella
+Burrito
+Rice bowl | Donburi
+Biryani
+=4
+Bibimbap
+Kimbap | Gimbap
+Arroz con pollo
+Rice pudding
+Jambalaya
+Congee | Jook, Juk
+Onigiri
+Curry rice | Japanese curry
+Omurice
+Poke bowl
+Katsudon
+Gyudon
+Oyakodon
+Spanish rice
+Red beans and rice
+Stuffed peppers
+=3
+Pilaf | Rice pilaf
+Nasi goreng
+Garlic rice | Sinangag
+Champorado
+Arroz caldo
+Chicken and rice
+Hainanese chicken rice | Chicken rice
+Mochi
+Dirty rice
+Dolma | Stuffed grape leaves
+Rice crispy treats | Rice Krispies treats
+Jollof rice
+Gumbo
+Chirashi
+Tamago kake gohan | TKG
+Kheer
+Mango sticky rice
+Bento
+Arancini
+Butter mochi
+=2
+Nasi lemak
+Pulao
+Chazuke | Ochazuke
+Kedgeree
+Arroz negro
+Tahdig
+Plov
+Khao man gai
+Bánh chưng | Banh chung
+Zongzi
+Tteokbokki
+Hoppin' John
+Puto
+Bibingka
+Suman
+Lugaw
+Com tam | Broken rice
+Okayu
+Yakimeshi
+=1
+Kitchari | Khichdi
+Gallo pinto
+Mujaddara
+!Sarma
+
+## Name a type of juice.
+source: Claude-rated (juice flavors sold in the US)
+=6
+Orange juice | OJ
+Apple juice
+=5
+Grape juice
+Cranberry juice
+Pineapple juice
+Lemonade
+Fruit punch | Punch
+=4
+Guava juice
+Mango juice
+POG | Passion orange guava
+Grapefruit juice
+Tomato juice
+Lilikoi juice | Passion fruit juice
+Carrot juice
+Strawberry juice
+Watermelon juice
+Coconut water
+Lime juice
+Lemon juice
+Apple cider | Cider
+=3
+Pomegranate juice
+Prune juice
+Peach juice
+Pear juice
+Cherry juice
+Green juice
+Celery juice
+V8 | Vegetable juice
+Tropical punch
+Mixed berry juice
+Kiwi juice
+Cucumber juice
+Beet juice
+Sugarcane juice
+Aloe vera juice | Aloe juice
+Calamansi juice
+Lychee juice
+=2
+Acai juice
+Blueberry juice
+Noni juice
+Wheatgrass juice
+Ginger juice | Ginger shot
+Papaya juice
+Tamarind juice
+Soursop juice | Guanabana juice
+Cantaloupe juice
+Honeydew juice
+Plum juice
+Starfruit juice
+Kale juice
+Spinach juice
+Clamato
+Tangerine juice
+Blackcurrant juice | Ribena
+=1
+Elderberry juice
+Sea buckthorn juice
+Jackfruit juice
+Dragon fruit juice
+Pickle juice
+!Lingonberry juice
+
+## Name a dish from Spain.
+source: Wikipedia "Spanish cuisine", Claude-rated
+=6
+Paella
+Churros
+=5
+Tapas
+Gazpacho
+Tortilla española | Spanish omelette, Spanish tortilla
+Sangria
+=4
+Patatas bravas
+Chorizo
+Jamón | Jamon, Jamón ibérico, Jamon serrano
+Croquetas | Croquettes
+Flan
+Empanadas
+Crema catalana
+Albóndigas | Albondigas, Spanish meatballs
+Gambas al ajillo | Garlic shrimp
+=3
+Pan con tomate | Pan tumaca
+Churros con chocolate
+Calamares | Fried calamari
+Salmorejo
+Fabada | Fabada asturiana
+Pulpo a la gallega | Galician octopus
+Manchego
+Turrón | Turron
+Pimientos de padrón | Padron peppers
+Arroz negro
+Fideuà | Fideua
+Bocadillo
+Cocido madrileño | Cocido
+Pintxos
+Tarta de Santiago
+Torrijas
+Paella valenciana
+Seafood paella
+=2
+Pisto
+Escalivada
+Ajoblanco
+Migas
+Leche frita
+Bacalao | Salt cod
+Morcilla
+Callos
+Rabo de toro | Oxtail stew
+Sobrasada
+Ensaimada
+Polvorones
+Cochinillo | Roast suckling pig
+Marmitako
+Huevos rotos
+Montaditos
+Arroz con leche
+Esqueixada
+=1
+Michirones
+Gachas
+Zarangollo
+Papas arrugadas
+!Olla podrida
+
+## Name a dish from Greece.
+source: Wikipedia "Greek cuisine", Claude-rated
+=6
+Gyro | Gyros
+Greek salad | Horiatiki
+=5
+Baklava
+Souvlaki
+Feta
+Tzatziki
+Spanakopita
+=4
+Moussaka
+Dolmades | Dolmas, Stuffed grape leaves
+Pita | Pita bread
+Kebab
+Greek yogurt
+Pastitsio
+Lamb chops
+Avgolemono
+Olives | Kalamata olives
+=3
+Tiropita
+Loukoumades
+Spanakorizo
+Keftedes | Greek meatballs
+Saganaki
+Galaktoboureko
+Fasolada
+Taramasalata
+Gigantes
+Kleftiko
+Stifado
+Grilled octopus | Octopus
+Halloumi
+Kourabiedes
+Melomakarona
+Bougatsa
+Horta
+Briam
+Gemista
+=2
+Kolokithokeftedes | Zucchini fritters
+Skordalia
+Fava
+Melitzanosalata
+Revithia
+Youvetsi
+Kokoretsi
+Magiritsa
+Koulouri
+Tsoureki
+Vasilopita
+Kataifi
+Loukoumi | Turkish delight
+Halva
+Ouzo
+Retsina
+Dakos
+Paximadia
+Psarosoupa
+=1
+Kakavia
+Kontosouvli
+Trahana
+Fasolakia
+Hilopites
+!Sfakianopita
+
+## Name a classic American dish.
+source: Claude-rated (dishes known as American classics)
+=6
+Hamburger | Burger, Cheeseburger
+Hot dog
+=5
+Apple pie
+Mac and cheese | Macaroni and cheese
+Fried chicken
+Barbecue ribs | Ribs, BBQ ribs
+Pizza
+Buffalo wings | Chicken wings, Wings
+=4
+Meatloaf
+Clam chowder
+Grilled cheese
+Pot roast
+Chili
+Cornbread
+Pancakes
+Peanut butter and jelly | PB&J, Peanut butter and jelly sandwich
+Mashed potatoes
+Thanksgiving turkey | Turkey
+Philly cheesesteak | Cheesesteak
+Biscuits and gravy
+French fries | Fries
+Sloppy joe
+Corn dog
+Brownies
+Chicken pot pie
+Chocolate chip cookies
+=3
+Lobster roll
+Jambalaya
+Gumbo
+Pulled pork
+Brisket
+Fried catfish
+Shrimp and grits
+Chicken and waffles
+Cobb salad
+Buffalo chicken
+Reuben | Reuben sandwich
+Club sandwich
+Chicago deep dish | Deep dish pizza
+New York cheesecake | Cheesecake
+Key lime pie
+Pecan pie
+Pumpkin pie
+Baked beans
+Corn on the cob
+Coleslaw
+Tater tots
+Nachos
+S'mores
+Casserole | Green bean casserole
+Chicken fried steak | Country fried steak
+=2
+Tuna casserole
+Sweet potato casserole
+Hush puppies
+Collard greens
+Crab cakes
+Po' boy | Po boy
+Muffuletta
+Fried green tomatoes
+Red velvet cake
+Boston cream pie
+Banana pudding
+Cioppino
+Hot brown
+Loose meat sandwich
+Cincinnati chili
+Frito pie
+Fajitas
+Johnnycake
+Chicken and dumplings
+Succotash
+Waldorf salad
+=1
+Scrapple
+Burgoo
+Hoppin' John
+Booyah
+Pasty
+!Goetta
+
+## Name a berry.
+source: Wikipedia "List of berries" (culinary sense), Claude-rated
+=6
+Strawberry
+Blueberry
+=5
+Raspberry
+Blackberry
+Cranberry
+=4
+Grape
+Gooseberry
+Goji berry | Goji
+Acai | Acai berry
+Elderberry
+Boysenberry
+Mulberry
+Huckleberry
+Banana
+=3
+Cherry
+Currant | Blackcurrant, Redcurrant
+Lingonberry
+Cloudberry
+Marionberry
+Loganberry
+Dewberry
+Salmonberry
+Bilberry
+Juniper berry
+Tomato
+Chokeberry | Aronia
+Ohelo | ʻŌhelo
+Kiwi
+Coffee berry | Coffee cherry
+Barberry
+Wolfberry
+Olallieberry
+Thimbleberry
+=2
+Serviceberry | Saskatoon berry
+Sea buckthorn
+Miracle berry | Miracle fruit
+Golden berry | Goldenberry, Ground cherry
+Akala | ʻĀkala
+Lilly pilly
+Snowberry
+Bearberry
+Baneberry
+Wineberry
+Tayberry
+Jostaberry
+Chokecherry
+Hackberry
+Pokeberry | Pokeweed
+Cape gooseberry
+Honeyberry | Haskap
+Muscadine
+Avocado
+Eggplant
+Pumpkin
+Watermelon
+=1
+Rowan berry | Rowanberry
+Sloe
+Crowberry
+Partridgeberry
+Barbados cherry | Acerola
+!Salal
+
+## Name a fast-food menu item.
+source: Claude-rated (menu items at big US fast-food chains)
+=6
+Big Mac
+French fries | Fries
+=5
+Chicken nuggets | McNuggets, Nuggets
+Whopper
+Cheeseburger
+McFlurry
+Frosty
+Happy Meal
+Quarter Pounder
+=4
+Baconator
+Crunchwrap Supreme | Crunchwrap
+Chalupa
+Spicy chicken sandwich
+McChicken
+Filet-O-Fish | Filet o fish
+Egg McMuffin | McMuffin
+Hash browns | Hash brown
+Chicken sandwich
+Double-Double | Double double
+Animal style fries
+Curly fries
+Chicken tenders | Chicken strips
+Onion rings
+Milkshake | Shake
+Doritos Locos Taco
+Mexican Pizza
+Waffle fries
+=3
+Spicy McChicken
+McGriddle | McGriddles
+Hot apple pie | Apple pie
+Dave's Single
+Junior Bacon Cheeseburger
+Taco Bell Baja Blast | Baja Blast
+Cinnamon Twists
+Crunchy taco
+Chick-fil-A sandwich | Chicken sandwich from Chick-fil-A
+Chick-fil-A nuggets
+Footlong | Subway footlong
+Blizzard
+Dilly Bar
+Chicken fries
+Impossible Whopper
+Big Box
+Twister
+Breakfast burrito
+Saimin from McDonald's | McDonald's saimin
+Spam breakfast | Spam eggs and rice
+Taro pie
+Haupia pie
+Mozzarella sticks
+Cheesy Gordita Crunch
+=2
+McRib
+Biggie Bag
+4 for 4 | 4 for $4
+Rodeo burger
+Croissan'wich
+Mac Snack Wrap | Snack wrap
+Monster Thickburger
+Famous Star
+Western Bacon Cheeseburger
+Jumbo Jack
+Munchie Meal
+Tater tots
+Cheese curds
+Butterburger
+Crispitos
+Quesarito
+Volcano Taco
+Nacho Fries
+Spicy potato soft taco
+Cajun fries
+=1
+Pizza Pocket
+Chicken McPops
+Arch Deluxe
+Hula Burger
+Shamrock Shake
+!McLobster
+
+## Name a Starbucks drink.
+source: Starbucks US menu, Claude-rated
+=6
+Frappuccino | Frap
+Pink Drink
+=5
+Caramel Macchiato
+Latte | Caffè latte
+Pumpkin Spice Latte | PSL
+Mocha Frappuccino
+Caramel Frappuccino
+Iced coffee
+Cold brew
+=4
+Java Chip Frappuccino
+Strawberry Açaí Refresher | Strawberry Acai Refresher
+Dragon Drink
+Mango Dragonfruit Refresher
+Vanilla Sweet Cream Cold Brew
+Iced Brown Sugar Oatmilk Shaken Espresso | Brown sugar shaken espresso
+Chai Tea Latte | Chai latte
+Matcha Latte | Green tea latte
+White Chocolate Mocha
+Cappuccino
+Americano | Caffè Americano
+Hot chocolate
+Strawberry Crème Frappuccino | Strawberry Frappuccino
+Vanilla Bean Crème Frappuccino
+Peppermint Mocha
+Iced Caramel Macchiato
+Espresso
+Flat White
+=3
+Paradise Drink
+Pineapple Passionfruit Refresher
+Salted Caramel Cream Cold Brew
+Iced White Chocolate Mocha
+Caffè Mocha | Mocha
+Double Chocolatey Chip Frappuccino
+Matcha Crème Frappuccino
+Chai Crème Frappuccino
+Cinnamon Dolce Latte
+Toasted White Chocolate Mocha
+Chestnut Praline Latte
+Caramel Brulée Latte
+Iced Chai
+Pistachio Latte
+London Fog
+Nitro Cold Brew
+Cortado
+Iced Shaken Espresso
+Iced Green Tea
+Iced Black Tea
+Passion Tango Tea
+Lemonade
+Pumpkin Cream Cold Brew
+Cookie Crumble Frappuccino
+Espresso Frappuccino
+Coffee Frappuccino
+Steamer | Steamed milk
+=2
+Honey Citrus Mint Tea | Medicine Ball
+Royal English Breakfast Latte
+Iced Lavender Cream Oatmilk Matcha
+Blonde Vanilla Latte
+Irish Cream Cold Brew
+Sugar Cookie Latte
+Holiday Spice Flat White
+Iced Hazelnut Oatmilk Shaken Espresso
+Chocolate Cream Cold Brew
+Caramel Ribbon Crunch Frappuccino
+Mocha Cookie Crumble Frappuccino
+Raspberry Cream Cake Frappuccino
+Unicorn Frappuccino
+Clover brewed coffee | Clover
+Pike Place
+Blonde Roast
+Caffè Misto
+Macchiato | Espresso Macchiato
+Con Panna | Espresso Con Panna
+Strawberry Matcha
+=1
+Zombie Frappuccino
+Oleato
+Undertow
+Red Eye
+Shot in the Dark
+!Doubleshot on Ice
+
+## Name a pizza chain.
+source: Claude-rated (US pizza chains, plus Hawaii)
+=6
+Domino's | Dominos
+Pizza Hut
+=5
+Papa John's | Papa Johns
+Little Caesars
+=4
+Round Table | Round Table Pizza
+California Pizza Kitchen | CPK
+Papa Murphy's
+Sbarro
+Blaze Pizza | Blaze
+MOD Pizza | MOD
+Costco pizza | Costco
+Marco's Pizza | Marco's
+Chuck E. Cheese
+=3
+Uno Pizzeria | Pizzeria Uno, Uno
+Hungry Howie's
+Jet's Pizza
+Godfather's Pizza
+Cicis | CiCi's Pizza
+Mountain Mike's
+Mazzio's
+Pieology
+&pizza
+Rosati's
+Donatos
+Giordano's
+Lou Malnati's
+Shakey's
+Pizza Inn
+Bertucci's
+Peter Piper Pizza
+Fox's Pizza
+Marion's Pizza
+=2
+Boston's North End Pizza | Boston's Pizza
+Upper Crust
+Happy Joe's
+Ledo Pizza
+Aurelio's
+Toppers Pizza
+Pizza Ranch
+Cassano's
+Hunt Brothers Pizza
+Westshore Pizza
+Imo's Pizza
+Mellow Mushroom
+Old Chicago
+=1
+Snappy Tomato
+Rocky Rococo
+Pizza Patrón | Pizza Patron
+LaRosa's
+Figaro's
+!Noble Roman's
+
+## Name an energy drink or sports drink brand.
+source: Claude-rated (US energy and sports drinks)
+=6
+Red Bull
+Monster
+Gatorade
+=5
+Celsius
+Powerade
+Bang
+Prime
+=4
+Rockstar
+Alani Nu | Alani
+Ghost
+5-hour Energy | 5 hour energy
+BodyArmor | Body Armor
+C4
+Reign
+Liquid I.V. | Liquid IV
+Vitaminwater | Vitamin Water
+=3
+NOS
+Full Throttle
+Bucked Up
+Starbucks Doubleshot | Doubleshot
+Bloom
+Electrolit
+Pedialyte
+Propel
+Gfuel | G Fuel
+Zoa
+Venom
+Amp
+Uptime
+Jocko Fuel
+Lucozade
+Mountain Dew Kickstart | Kickstart
+3D Energy
+Ryse
+Raze
+Guru
+=2
+Rip It
+XS
+Burn
+Relentless
+Sneak
+Clean Cause
+Hiball
+Runa
+Coca-Cola Energy
+Xyience
+Redline
+Nuun
+LMNT
+BioSteel
+Pocari Sweat
+Aquarius
+=1
+Tab Energy
+Jolt
+Lift Plus
+Purdey's
+Power Horse
+!Krating Daeng
+
+## Name a kind of dumpling.
+source: Wikipedia "List of dumplings", Claude-rated
+=6
+Gyoza
+Potsticker | Pot stickers
+=5
+Wonton
+Dim sum
+Bao | Steamed bun, Baozi
+Xiao long bao | Soup dumpling, XLB
+Pork hash | Siu mai, Shumai
+Mandu
+=4
+Pierogi | Pierogies
+Ravioli
+Empanada
+Har gow | Shrimp dumpling
+Manapua | Char siu bao
+Momo
+Samosa
+Tortellini
+Jiaozi
+Gnocchi
+Dumplings in chili oil | Chili oil dumplings
+=3
+Pelmeni
+Siopao
+Matzo ball
+Chicken and dumplings
+Khinkali
+Manti
+Kreplach
+Siomai
+Tangyuan
+Zongzi
+Knish
+Kopytka
+Pasty
+Sheng jian bao | Pan fried soup dumpling
+Tamale | Tamales
+Kibbeh
+=2
+Vareniki | Varenyky
+Knödel | Knoedel
+Spätzle | Spaetzle
+Gnudi
+Agnolotti
+Mezzelune
+Fufu
+Kenkey
+Banku
+Modak
+Kachori
+Bánh bột lọc | Banh bot loc
+Bánh bao | Banh bao
+Dango
+Kroppkaka
+Maultaschen
+Halušky | Haluski
+Kozhukattai
+Apple dumpling
+=1
+Pyzy
+Chuchvara
+Buuz
+Pitepalt
+!Klepe
+
+## Name a food that is purple.
+source: Claude-rated (foods that are purple)
+family: Food by color
+=6
+Grapes | Grape
+Eggplant
+=5
+Ube
+Purple sweet potato | Okinawan sweet potato
+Plum
+Blueberries | Blueberry
+Purple cabbage | Red cabbage
+=4
+Taro
+Poi
+Blackberries | Blackberry
+Beets | Beet
+Purple onion | Red onion
+Acai | Acai bowl
+Dragon fruit
+Purple carrots | Purple carrot
+Grape jelly
+Figs | Fig
+Ube ice cream
+Purple yam
+=3
+Passion fruit
+Purple potatoes | Purple potato
+Raisins
+Purple cauliflower
+Purple asparagus
+Kalamata olives
+Prunes | Prune
+Elderberries | Elderberry
+Mulberries | Mulberry
+Mangosteen
+Grape soda
+Grape popsicle
+Purple corn
+Ube halaya
+Taro mochi
+Ube pandesal
+Purple Skittles
+Grimace shake
+Purple rice | Black rice
+=2
+Huckleberries | Huckleberry
+Black currant
+Radicchio
+Purple kale
+Purple basil
+Purple bell pepper
+Purple yam chips
+Purple potato chips
+Ube cheesecake
+Taro boba | Taro milk tea
+Purple sticky rice
+Chicha morada
+Lavender
+Violet candy | Violet
+Concord grapes
+Damson plum
+Purple artichoke
+Purple tomatoes
+=1
+Purple okra
+Purple string beans
+!Purple kohlrabi
+Purple barley
+Purple sprouting broccoli

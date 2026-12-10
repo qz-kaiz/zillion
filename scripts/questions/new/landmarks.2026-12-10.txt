@@ -1,0 +1,1168 @@
+#! Landmarks: 14 new prompts (Dec 10 Daily batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a landmark in Chicago.
+source: Claude-rated (Chicago landmarks and attractions)
+=6
+The Bean | Cloud Gate
+Willis Tower | Sears Tower
+=5
+Navy Pier
+Wrigley Field
+Millennium Park
+Lake Michigan
+Magnificent Mile | The Mag Mile, Michigan Avenue
+=4
+Art Institute of Chicago | Art Institute
+John Hancock Center | 875 North Michigan, Hancock Tower
+Buckingham Fountain
+Soldier Field
+United Center
+Field Museum
+Shedd Aquarium
+Lincoln Park Zoo
+Chicago Riverwalk | Riverwalk
+The L | The El, Chicago L
+Grant Park
+Chicago River
+Museum of Science and Industry
+Trump Tower Chicago | Trump Tower
+=3
+Adler Planetarium
+Crown Fountain
+Lincoln Park
+Wrigley Building
+Tribune Tower
+Chicago Theatre
+Water Tower | Chicago Water Tower
+Marina City
+Guaranteed Rate Field | Rate Field, Comiskey Park
+Union Station
+Merchandise Mart
+360 Chicago
+Skydeck | Willis Tower Skydeck
+Oak Street Beach
+North Avenue Beach
+Maggie Daley Park
+The 606
+Chinatown
+Pilsen
+Wicker Park
+Garfield Park Conservatory
+Museum Campus
+Jay Pritzker Pavilion
+Aon Center
+St. Regis Chicago
+Second City
+=2
+Robie House
+Frank Lloyd Wright Home and Studio
+Rookery Building
+Monadnock Building
+Chicago Board of Trade Building
+Picasso statue | Chicago Picasso
+Flamingo
+Agora
+Holy Name Cathedral
+Fourth Presbyterian Church
+Old Town
+Logan Square
+Hyde Park
+University of Chicago
+Northwestern University
+Loyola University
+Jackson Park
+Washington Park
+Montrose Harbor
+Promontory Point
+Lurie Garden
+Chicago Cultural Center
+Harold Washington Library
+Federal Reserve Bank of Chicago
+Pullman
+Garfield Park
+=1
+Bahá'í House of Worship
+Graceland Cemetery
+Chess Pavilion
+Fountain of Time
+Rosehill Cemetery
+!Couch Mausoleum
+
+## Name a landmark in Dubai.
+source: Claude-rated (Dubai landmarks and attractions)
+=6
+Burj Khalifa
+Burj Al Arab
+=5
+Palm Jumeirah | The Palm
+Dubai Mall
+Dubai Fountain
+Museum of the Future
+Dubai Frame
+Atlantis The Palm | Atlantis
+=4
+Ski Dubai
+Mall of the Emirates
+Dubai Marina
+Jumeirah Beach | JBR, Jumeirah Beach Residence
+Dubai Miracle Garden | Miracle Garden
+Global Village
+Gold Souk
+Dubai Creek
+Ain Dubai
+Aquaventure | Aquaventure Waterpark
+Dubai Aquarium
+Burj Khalifa observation deck | At the Top
+Desert safari
+Dubai Airport | DXB
+=3
+Spice Souk
+Al Fahidi | Al Bastakiya
+Dubai Museum
+Jumeirah Mosque
+Emirates Towers
+Cayan Tower
+Princess Tower
+Marina Torch
+Dubai Opera
+Dubai Hills
+La Mer
+Kite Beach
+Bluewaters Island
+The World Islands | The World
+Wild Wadi
+IMG Worlds of Adventure | IMG Worlds
+Motiongate
+Legoland Dubai
+Dubai Parks and Resorts
+Dubai Butterfly Garden
+Dubai Safari Park
+Al Seef
+Abra | Abra boats
+Dubai Metro
+Emirates Palace
+Expo City | Expo 2020
+Sheikh Zayed Road
+City Walk
+Souk Madinat Jumeirah | Madinat Jumeirah
+=2
+Dubai Water Canal
+Zabeel Palace
+Al Mamzar Beach
+Hatta
+Dubai Creek Tower
+Etihad Museum
+Jumeirah Lakes Towers | JLT
+Business Bay
+Downtown Dubai
+Deira
+Bur Dubai
+Ras Al Khor
+Dragon Mart
+Ibn Battuta Mall
+Dubai Festival City
+Coca-Cola Arena
+Dubai World Trade Centre
+Meydan Racecourse
+Dubai Autodrome
+The Green Planet
+=1
+Al Shindagha
+Hindi Lane
+Textile Souk
+Perfume Souk
+Saruq Al Hadid
+!Al Quoz
+
+## Name a landmark in Barcelona.
+source: Claude-rated (Barcelona landmarks)
+=6
+Sagrada Família | Sagrada Familia
+Park Güell | Park Guell
+=5
+Camp Nou | Spotify Camp Nou
+La Rambla | Las Ramblas
+Casa Batlló | Casa Batllo
+Casa Milà | La Pedrera, Casa Mila
+Gothic Quarter | Barri Gòtic
+=4
+Barceloneta | Barceloneta Beach
+La Boqueria | Boqueria
+Montjuïc | Montjuic
+Magic Fountain | Font Màgica
+Picasso Museum
+Barcelona Cathedral
+Arc de Triomf
+Tibidabo
+Plaça de Catalunya | Placa de Catalunya
+Palau de la Música Catalana
+Columbus Monument | Mirador de Colom
+=3
+Santa Maria del Mar
+Poble Espanyol
+Port Vell
+Torre Glòries | Torre Agbar
+Hospital de Sant Pau | Sant Pau
+Palau Güell | Palau Guell
+Casa Vicens
+Ciutadella Park | Parc de la Ciutadella
+Montjuïc Castle
+MNAC | National Art Museum of Catalonia
+Fundació Joan Miró | Miro Museum
+Olympic Stadium | Estadi Olímpic
+Passeig de Gràcia | Passeig de Gracia
+El Born
+Gràcia | Gracia
+Liceu
+Barcelona Aquarium
+Bunkers del Carmel | Bunkers
+Labyrinth Park of Horta
+Mercat de Sant Antoni
+=2
+Casa Amatller
+Casa de les Punxes
+Plaça Reial | Placa Reial
+Plaça d'Espanya | Placa d'Espanya
+Las Arenas
+Montjuïc Cable Car
+Port Olímpic | Port Olimpic
+Hotel Arts
+W Barcelona
+Torre Bellesguard
+Pedralbes Monastery
+CosmoCaixa
+MACBA
+Sant Pau del Camp
+Carrer del Bisbe
+El Raval
+Poblenou
+Sarrià
+=1
+Mercat de Santa Caterina
+Moco Museum
+Parc del Laberint
+Turó de la Rovira
+Collserola Tower
+!Palau Baró de Quadras
+
+## Name a landmark in Seattle.
+source: Claude-rated (Seattle landmarks)
+=6
+Space Needle
+Pike Place Market | Pike Place
+=5
+Gum Wall
+Starbucks Reserve Roastery | First Starbucks, Original Starbucks
+Lumen Field
+T-Mobile Park
+Climate Pledge Arena
+Museum of Pop Culture | MoPOP, EMP Museum
+Chihuly Garden and Glass | Chihuly
+=4
+Mount Rainier
+Seattle Center
+Kerry Park
+Seattle Great Wheel | Great Wheel
+Fremont Troll
+Puget Sound
+Seattle Aquarium
+Woodland Park Zoo
+Pioneer Square
+Seattle Central Library
+University of Washington | UW
+Amazon Spheres | The Spheres
+Monorail | Seattle Center Monorail
+Ferry | Washington State Ferries
+=3
+Smith Tower
+Columbia Center
+Underground Tour | Seattle Underground
+Gas Works Park
+Discovery Park
+Alki Beach
+Ballard Locks | Hiram M. Chittenden Locks
+Lake Union
+Green Lake
+Capitol Hill
+Fremont
+Ballard
+Queen Anne
+Waterfront
+Olympic Sculpture Park
+Seattle Art Museum
+Museum of Flight
+Boeing Factory
+Kubota Garden
+Washington Park Arboretum
+Japanese Garden
+Volunteer Park
+Pacific Science Center
+Bainbridge Island
+=2
+Lenin statue
+Hat n' Boots
+Waiting for the Interurban
+Hammering Man
+Sleepless in Seattle houseboat
+Panama Hotel
+Paramount Theatre
+Benaroya Hall
+Fisher Pavilion
+Westlake Center
+Pike Place Fish Market
+Post Alley
+Golden Gardens
+Lincoln Park
+Denny Blaine
+Seward Park
+Mercer Island
+Husky Stadium
+Burke Museum
+=1
+Fremont Rocket
+Center for Wooden Boats
+Kinnear Park
+Ye Olde Curiosity Shop
+!Georgetown Steam Plant
+
+## Name a landmark in Boston.
+source: Claude-rated (Boston landmarks)
+=6
+Fenway Park
+Freedom Trail
+=5
+Harvard | Harvard University
+MIT
+Boston Common
+Faneuil Hall
+TD Garden
+Boston Harbor
+=4
+Quincy Market
+Paul Revere House
+Old North Church
+Bunker Hill Monument | Bunker Hill
+USS Constitution | Old Ironsides
+Boston Tea Party Museum | Boston Tea Party Ships
+Public Garden | Boston Public Garden
+Newbury Street
+Prudential Center | Prudential Tower, The Pru
+Copley Square
+Charles River
+Green Monster
+Cheers Bar | Cheers
+Massachusetts State House | State House
+Gillette Stadium
+=3
+John Hancock Tower | 200 Clarendon
+Trinity Church
+Boston Public Library
+Museum of Fine Arts | MFA
+Isabella Stewart Gardner Museum | Gardner Museum
+New England Aquarium
+Museum of Science
+Old State House
+Granary Burying Ground
+King's Chapel
+Beacon Hill
+North End
+Back Bay
+Seaport
+Chinatown
+Harvard Yard
+Make Way for Ducklings
+Swan Boats
+Boston Marathon finish line
+Long Wharf
+Zakim Bridge
+Harvard Bridge | Mass Ave Bridge
+Arnold Arboretum
+Castle Island
+=2
+Acorn Street
+Massachusetts Hall
+Widener Library
+Christian Science Plaza
+Mapparium
+Citgo Sign
+Old South Meeting House
+Boston Massacre site
+Ether Monument
+Shaw Memorial
+JFK Presidential Library
+Franklin Park Zoo
+Emerald Necklace
+Jamaica Pond
+Boston Harbor Islands
+Fort Independence
+Charlestown Navy Yard
+Custom House Tower
+=1
+Union Oyster House
+Skinny House
+Holocaust Memorial
+Paul Revere statue
+Leif Erikson statue
+!Steaming Tea Kettle
+
+## Name a landmark in Egypt.
+source: Claude-rated (Egyptian landmarks)
+=6
+Pyramids of Giza | Great Pyramid, Pyramids, Great Pyramid of Giza
+Sphinx | Great Sphinx
+=5
+Nile River | Nile
+Valley of the Kings
+Suez Canal
+Karnak Temple | Karnak
+Luxor Temple | Luxor
+Abu Simbel
+=4
+Egyptian Museum
+Grand Egyptian Museum | GEM
+Tutankhamun's tomb | King Tut's tomb
+Cairo Tower
+Aswan Dam | Aswan High Dam
+Temple of Hatshepsut | Hatshepsut Temple
+Saqqara | Step Pyramid, Pyramid of Djoser
+Alexandria Library | Bibliotheca Alexandrina
+Lighthouse of Alexandria
+Mount Sinai
+Red Sea
+Sharm El Sheikh
+Hurghada
+=3
+Valley of the Queens
+Colossi of Memnon
+Philae Temple | Philae
+Edfu Temple | Edfu
+Kom Ombo
+Dendera
+Abydos
+Red Pyramid
+Bent Pyramid
+Dahshur
+Memphis
+Khan el-Khalili
+Citadel of Saladin | Cairo Citadel
+Mosque of Muhammad Ali | Alabaster Mosque
+Al-Azhar Mosque
+Siwa Oasis
+White Desert
+Qaitbay Citadel
+Pompey's Pillar
+Catacombs of Kom El Shoqafa
+St. Catherine's Monastery
+Nefertari's tomb
+Ramesseum
+Medinet Habu
+Coptic Cairo
+Hanging Church
+Tahrir Square
+=2
+Temple of Kalabsha
+Wadi Al-Hitan | Valley of the Whales
+Black Desert
+Fayoum Oasis
+Lake Nasser
+Elephantine Island
+Unfinished Obelisk
+Nubian Museum
+Sultan Hassan Mosque
+Ibn Tulun Mosque
+Baron Empain Palace
+Montaza Palace
+Ras Muhammad
+Blue Hole Dahab | Dahab
+Tanis
+Amarna | Tell el-Amarna
+Beni Hasan
+Deir el-Medina
+=1
+Meidum Pyramid
+Serapeum
+Temple of Esna
+Karanis
+!Wadi Rayan
+
+## Name a landmark in China.
+source: Claude-rated (Chinese landmarks)
+=6
+Great Wall of China | Great Wall
+Forbidden City
+=5
+Terracotta Army | Terracotta Warriors
+Tiananmen Square
+Shanghai Tower
+The Bund
+Summer Palace
+Temple of Heaven
+=4
+Oriental Pearl Tower
+Zhangjiajie | Avatar Mountains
+Three Gorges Dam
+Potala Palace
+Yellow Mountain | Huangshan
+Li River | Guilin
+West Lake | Hangzhou
+Shanghai Disneyland
+Victoria Harbour
+Canton Tower
+Bird's Nest | Beijing National Stadium
+Giant Panda Base | Chengdu Panda Base
+Yangtze River
+Mount Everest
+=3
+Leshan Giant Buddha
+Mogao Caves
+Jiuzhaigou
+Yu Garden | Yuyuan Garden
+Shanghai World Financial Center | Bottle opener building
+Jin Mao Tower
+CCTV Headquarters
+Ming Tombs
+Lama Temple
+Hutongs
+Beihai Park
+Wangfujing
+Nanjing Road
+Pudong
+Shaolin Temple
+Mount Tai | Taishan
+Mount Emei
+Mount Hua | Huashan
+Longmen Grottoes
+Yungang Grottoes
+Suzhou gardens | Humble Administrator's Garden
+Wuzhen
+Zhouzhuang
+Fenghuang
+Pingyao
+Lijiang
+Shangri-La
+Rainbow Mountains | Zhangye Danxia
+Hong Kong
+Macau
+Tian Tan Buddha | Big Buddha
+=2
+Hanging Monastery
+Mutianyu
+Badaling
+Jinshanling
+Yellow Crane Tower
+Tengwang Pavilion
+Yueyang Tower
+Mount Wutai
+Mount Putuo
+Wudang Mountains
+Kaiping Diaolou
+Hakka Tulou | Fujian Tulou
+Longji Rice Terraces | Dragon's Backbone
+Yuanyang Rice Terraces
+Detian Falls
+Hukou Waterfall
+Tiger Leaping Gorge
+Stone Forest
+Reed Flute Cave
+Qinghai Lake
+Namtso
+Jokhang Temple
+Old Summer Palace | Yuanmingyuan
+Big Wild Goose Pagoda
+Xi'an City Wall
+=1
+Chengde Mountain Resort
+Confucius Temple Qufu
+Sanqing Mountain
+Mount Qingcheng
+!Dujiangyan
+
+## Name a landmark in India.
+source: Claude-rated (Indian landmarks)
+=6
+Taj Mahal
+=5
+Red Fort
+India Gate
+Gateway of India
+Golden Temple
+Qutub Minar | Qutb Minar
+Ganges River | Ganges, Ganga
+=4
+Lotus Temple
+Hawa Mahal
+Amber Fort | Amer Fort
+Agra Fort
+Humayun's Tomb
+Mysore Palace
+Charminar
+Victoria Memorial
+Akshardham
+Varanasi Ghats | Varanasi
+Statue of Unity
+Kerala backwaters | Backwaters
+Goa beaches | Goa
+Himalayas
+=3
+Ajanta Caves
+Ellora Caves
+Khajuraho
+Konark Sun Temple | Sun Temple
+Meenakshi Temple
+Fatehpur Sikri
+Jaisalmer Fort
+Mehrangarh Fort
+City Palace Jaipur | City Palace
+Jantar Mantar
+Lake Palace Udaipur | Lake Palace
+Howrah Bridge
+Marine Drive
+Elephanta Caves
+Hampi
+Sanchi Stupa
+Mahabodhi Temple
+Gol Gumbaz
+Jama Masjid
+Rashtrapati Bhavan
+Chandni Chowk
+Rann of Kutch
+Dal Lake
+Shimla
+Darjeeling
+Munnar
+Andaman Islands
+Tirupati
+Sabarimala
+=2
+Brihadeeswarar Temple
+Somnath Temple
+Kedarnath Temple
+Badrinath Temple
+Vaishno Devi
+Jagannath Temple | Puri
+Ramanathaswamy Temple
+Shore Temple
+Rani ki Vav
+Chittorgarh Fort
+Gwalior Fort
+Golconda Fort
+Bibi Ka Maqbara
+Sun Temple Modhera
+Living Root Bridges
+Nohkalikai Falls
+Dudhsagar Falls
+Jog Falls
+Valley of Flowers
+Pangong Lake
+Rohtang Pass
+Kaziranga
+Ranthambore
+Sundarbans
+Gir Forest
+=1
+Chand Baori
+Bhangarh Fort
+Lepakshi Temple
+Patwon ki Haveli
+!Kumbhalgarh
+
+## Name a landmark in Mexico.
+source: Claude-rated (Mexican landmarks)
+=6
+Chichén Itzá | Chichen Itza
+Cancún | Cancun
+=5
+Tulum ruins | Tulum
+Teotihuacan | Pyramid of the Sun
+Cabo San Lucas arch | El Arco, Arch of Cabo
+Cenotes | Cenote
+Zócalo | Zocalo
+Estadio Azteca | Azteca Stadium
+=4
+Palacio de Bellas Artes | Bellas Artes
+Frida Kahlo Museum | Casa Azul, Blue House
+Angel of Independence | El Ángel
+Chapultepec Castle
+Chapultepec Park
+Xochimilco
+Basilica of Guadalupe | Basilica de Guadalupe
+National Museum of Anthropology
+Copper Canyon
+Palenque
+Pyramid of the Moon
+Cozumel
+Isla Mujeres
+Xcaret
+=3
+Uxmal
+Monte Albán | Monte Alban
+Coba
+El Rey
+Templo Mayor
+Metropolitan Cathedral | Mexico City Cathedral
+Soumaya Museum
+Torre Latinoamericana
+Paseo de la Reforma | Reforma
+Coyoacán | Coyoacan
+Teatro Juárez
+Callejón del Beso
+Parroquia de San Miguel Arcángel | Parroquia
+Hierve el Agua
+Sumidero Canyon
+Cholula Pyramid | Great Pyramid of Cholula
+Popocatépetl | Popocatepetl
+Iztaccíhuatl | Iztaccihuatl
+Pico de Orizaba
+Sian Ka'an
+Bacalar Lagoon
+Isla Holbox | Holbox
+Malecón | Malecon
+Xel-Há | Xel-Ha
+Xplor
+Cenote Ik Kil | Ik Kil
+=2
+Ek Balam
+Calakmul
+Yaxchilan
+Bonampak
+Tajín | El Tajín
+Mitla
+Tzintzuntzan
+Las Pozas
+Grutas de Tolantongo | Tolantongo
+Basaseachi Falls
+Agua Azul
+Misol-Ha
+Lover's Beach
+Hidden Beach
+Marietas Islands
+Guanajuato mummies | Mummies of Guanajuato
+Pípila monument
+Biblioteca Vasconcelos
+Museo Jumex
+=1
+Casa Luis Barragán
+Torre Reforma
+La Quebrada cliff divers
+Cuetzalan
+Real de Catorce
+!Chacchoben
+
+## Name a landmark in Japan outside Tokyo.
+source: Claude-rated (Japanese landmarks outside Tokyo)
+=6
+Mount Fuji | Fuji, Fujisan
+Fushimi Inari | Fushimi Inari Shrine
+=5
+Osaka Castle
+Kinkaku-ji | Golden Pavilion
+Hiroshima Peace Memorial | A-Bomb Dome, Atomic Bomb Dome
+Nara Park | Nara deer
+Universal Studios Japan | USJ
+Arashiyama Bamboo Grove | Bamboo Forest
+Dotonbori
+=4
+Himeji Castle
+Itsukushima Shrine | Miyajima, Floating torii
+Todai-ji | Great Buddha of Nara
+Kiyomizu-dera
+Great Buddha of Kamakura | Kamakura Buddha
+Gion
+Tokyo Disneyland
+Tokyo DisneySea
+Osaka Aquarium | Kaiyukan
+Nijo Castle
+Ginkaku-ji | Silver Pavilion
+Okinawa
+Hokkaido
+Sapporo Snow Festival
+=3
+Shirakawa-go
+Nikko | Toshogu Shrine
+Hakone
+Lake Kawaguchi | Kawaguchiko
+Chureito Pagoda
+Philosopher's Path
+Ryoan-ji
+Sanjusangen-do
+Kyoto Tower
+Umeda Sky Building
+Abeno Harukas
+Tsutenkaku
+Shinsekai
+Kuromon Market
+Nishiki Market
+Peace Park Nagasaki
+Glover Garden
+Dazaifu Tenmangu
+Kumamoto Castle
+Matsumoto Castle
+Hiroshima Castle
+Shuri Castle
+Churaumi Aquarium
+Kenroku-en
+Koraku-en
+Kairaku-en
+Jigokudani | Snow Monkey Park
+Beppu
+Mount Koya | Koyasan
+Ise Shrine
+Izumo Taisha
+Yakushima
+=2
+Kurashiki
+Takayama
+Kanazawa
+Hida Furukawa
+Naoshima
+Benesse House
+Kumano Kodo
+Nachi Falls
+Tottori Sand Dunes
+Akiyoshido Cave
+Blue Pond | Biei
+Otaru Canal
+Mount Hakodate
+Shiretoko
+Lake Toya
+Zao Fox Village
+Ginzan Onsen
+Matsushima
+Hirosaki Castle
+Kakunodate
+Nagoya Castle
+Ghibli Park
+=1
+Kawachi Fuji Gardens
+Hitachi Seaside Park
+Motonosumi Shrine
+Ouchi-juku
+Tsumago
+!Magome
+
+## Name a famous lighthouse.
+source: Claude-rated (famous lighthouses)
+=6
+Lighthouse of Alexandria | Pharos of Alexandria
+Makapuʻu Lighthouse | Makapuu Lighthouse
+=5
+Diamond Head Lighthouse
+Portland Head Light
+Cape Hatteras Lighthouse | Cape Hatteras
+Peggy's Cove Lighthouse | Peggy's Cove
+Kilauea Lighthouse | Kīlauea Point Lighthouse
+=4
+Point Reyes Lighthouse
+Split Rock Lighthouse
+Pigeon Point Lighthouse
+Heceta Head Lighthouse
+Nubble Lighthouse | Cape Neddick
+Bass Harbor Head Light
+Statue of Liberty
+Tower of Hercules
+Eddystone Lighthouse
+Bell Rock Lighthouse
+Fastnet Lighthouse
+Cape Byron Lighthouse | Byron Bay Lighthouse
+Cape Reinga Lighthouse
+Lindau Lighthouse
+=3
+Barnegat Lighthouse
+Montauk Point Lighthouse | Montauk Lighthouse
+Boston Light
+Cape Cod Light | Highland Light
+Nauset Light
+Point Loma Lighthouse
+Point Bonita Lighthouse
+Point Vicente Lighthouse
+Yaquina Head Lighthouse
+Cape Disappointment Lighthouse
+Cape May Lighthouse
+St. Augustine Lighthouse
+Ponce de Leon Inlet Light
+Tybee Island Light
+Morris Island Lighthouse
+Hunting Island Lighthouse
+Marblehead Lighthouse
+Big Sable Point Lighthouse
+Grand Haven Lighthouse
+Molokai Lighthouse | Kalaupapa Lighthouse
+Nawiliwili Lighthouse
+Lahaina Lighthouse
+Barbers Point Lighthouse
+Aloha Tower
+Cape Kumukahi Lighthouse
+=2
+Les Éclaireurs Lighthouse
+Phare du Petit Minou
+Phare de Cordouan
+Hook Head Lighthouse
+Fanad Head Lighthouse
+Neist Point Lighthouse
+Belle Tout
+Beachy Head Lighthouse
+Smeaton's Tower
+Bishop Rock Lighthouse
+Rubjerg Knude Lighthouse
+Kõpu Lighthouse
+Jeddah Light
+Inubōsaki Lighthouse
+Cape Agulhas Lighthouse
+Cape of Good Hope Lighthouse
+Cape Point Lighthouse
+Faro de Punta Nariga
+Faro de Cabo de Palos
+Hornby Lighthouse
+=1
+Svartklubben
+Punta Carretas
+Ocracoke Light
+Thomas Point Shoal Light
+!Stannard Rock Light
+
+## Name a famous canyon or valley.
+source: Claude-rated (famous canyons and valleys)
+=6
+Grand Canyon
+Death Valley
+=5
+Waimea Canyon
+Yosemite Valley
+Valley of the Kings
+Napa Valley
+Silicon Valley
+Iao Valley | ʻĪao Valley
+=4
+Bryce Canyon
+Zion Canyon
+Antelope Canyon
+Monument Valley
+Copper Canyon
+Waipio Valley | Waipiʻo Valley
+Manoa Valley | Mānoa
+Kalalau Valley
+Rift Valley | Great Rift Valley
+Snake River Canyon
+Hells Canyon
+Black Canyon of the Gunnison
+Columbia River Gorge
+Fish River Canyon
+=3
+Kings Canyon
+Canyon de Chelly
+Horseshoe Bend
+Glen Canyon
+Marble Canyon
+Palo Duro Canyon
+Red Rock Canyon
+Royal Gorge
+Tara River Canyon
+Verdon Gorge
+Colca Canyon
+Cotahuasi Canyon
+Sumidero Canyon
+Yarlung Tsangpo Grand Canyon
+Tiger Leaping Gorge
+Three Gorges
+Blyde River Canyon
+Samaria Gorge
+Vikos Gorge
+Valley of Fire
+Shenandoah Valley
+Hudson Valley
+Ohio Valley
+San Fernando Valley | The Valley
+Central Valley
+Coachella Valley
+Rhine Valley
+Loire Valley
+Kathmandu Valley
+Indus Valley
+Jordan Valley
+Kahana Valley
+Moanalua Valley
+Makaha Valley
+Pololu Valley
+=2
+Sacred Valley
+Valle de la Luna | Valley of the Moon
+Ötztal
+Lauterbrunnen Valley | Lauterbrunnen
+Kali Gandaki Gorge
+Charyn Canyon
+Grand Canyon of the Yellowstone
+Cedar Breaks
+Paria Canyon
+Buckskin Gulch
+Echo Canyon
+Ausable Chasm
+Letchworth Gorge
+Watkins Glen
+Tallulah Gorge
+Linville Gorge
+Little River Canyon
+Owens Valley
+Squaw Valley | Palisades Tahoe
+Sun Valley
+Valley Forge
+=1
+Wadi Rum
+Wadi Mujib
+Vintgar Gorge
+Gorges du Tarn
+!Kaupo Gap
+
+## Name a famous cave.
+source: Claude-rated (famous caves)
+=6
+Carlsbad Caverns
+Mammoth Cave
+=5
+Thurston Lava Tube | Nāhuku
+Waitomo Glowworm Caves | Waitomo
+Blue Grotto
+Batcave
+=4
+Son Doong Cave | Son Doong
+Lascaux Cave | Lascaux
+Fingal's Cave
+Ice caves | Eisriesenwelt
+Kazumura Cave
+Luray Caverns
+Ruby Falls
+Howe Caverns
+Cave of the Crystals | Naica
+Phraya Nakhon Cave
+Tham Luang Cave | Thai cave
+Waianapanapa caves | Waiʻānapanapa
+Maniniholo Dry Cave
+Waikanaloa Wet Cave
+=3
+Jenolan Caves
+Reed Flute Cave
+Elephanta Caves
+Ajanta Caves
+Ellora Caves
+Mogao Caves
+Altamira Cave
+Chauvet Cave
+Skocjan Caves
+Postojna Cave
+Cave of Swallows
+Krubera Cave
+Phong Nha Cave
+Marble Caves
+Wind Cave
+Jewel Cave
+Lehman Caves
+Ape Cave
+Lava Beds
+Kaumana Caves
+Cave of the Winds
+Benagil Cave
+=2
+Grotte de Han
+Dachstein Ice Cave
+Hölloch
+Sarawak Chamber
+Deer Cave
+Clearwater Cave
+Gouffre Berger
+Lechuguilla Cave
+Ellison's Cave
+Fern Grotto
+Vatnajökull ice caves
+Mendenhall Ice Caves
+Gruta do Lago Azul
+Cueva de las Manos
+Batu Caves
+Pak Ou Caves
+=1
+Sistema Sac Actun
+!Movile Cave
+Shanidar Cave
+Blombos Cave
+Denisova Cave
+
+## Name a ride at Universal Studios.
+source: Universal Studios Hollywood, Orlando and Japan attractions, Claude-rated
+=6
+Harry Potter and the Forbidden Journey | Forbidden Journey
+Jurassic World: The Ride | Jurassic Park ride
+=5
+Hagrid's Magical Creatures Motorbike Adventure | Hagrid's
+Mario Kart: Bowser's Challenge | Mario Kart
+Escape from Gringotts | Gringotts
+Revenge of the Mummy | The Mummy
+The Simpsons Ride | Simpsons ride
+Despicable Me Minion Mayhem | Minion Mayhem
+Transformers: The Ride 3D | Transformers
+Studio Tour | Universal Studio Tour
+=4
+VelociCoaster | Jurassic World VelociCoaster
+The Incredible Hulk Coaster | Hulk Coaster
+Hogwarts Express
+Men in Black: Alien Attack | Men in Black
+E.T. Adventure | ET Adventure
+Kang & Kodos' Twirl 'n' Hurl
+Skull Island: Reign of Kong | Kong
+The Amazing Adventures of Spider-Man | Spider-Man
+Jurassic Park River Adventure
+Flight of the Hippogriff
+Dragon Challenge
+Fast & Furious: Supercharged | Fast and Furious
+Secret Life of Pets: Off the Leash
+Race Through New York Starring Jimmy Fallon | Jimmy Fallon ride
+Yoshi's Adventure
+Waterworld
+Shrek 4-D
+=3
+Doctor Doom's Fearfall
+Dudley Do-Right's Ripsaw Falls
+Popeye & Bluto's Bilge-Rat Barges
+Pteranodon Flyers
+The Cat in the Hat
+One Fish, Two Fish, Red Fish, Blue Fish
+Caro-Seuss-el
+Storm Force Accelatron
+Hollywood Rip Ride Rockit | Rip Ride Rockit
+Fievel's Playland
+Woody Woodpecker's Nuthouse Coaster
+Villain-Con Minion Blast
+Kung Fu Panda: The Emperor's Quest
+Stardust Racers
+Monsters Unchained: The Frankenstein Experiment
+Hiccup's Wing Gliders
+Mine-Cart Madness
+Harry Potter and the Battle at the Ministry | Battle at the Ministry
+Curse of the Werewolf
+Constellation Carousel
+The Flying Dinosaur
+Space Fantasy: The Ride
+Hollywood Dream: The Ride
+=2
+Twister...Ride It Out
+Back to the Future: The Ride | Back to the Future
+Jaws
+Earthquake: The Big One
+Terminator 2: 3-D | T2 3D
+Kongfrontation
+Ghostbusters Spooktacular
+Fear Factor Live
+Disaster!
+Beetlejuice's Graveyard Revue
+Poseidon's Fury
+Island Skipper Tours
+Bourne Stuntacular
+Universal's Horror Make-Up Show
+Animal Actors on Location
+Special Effects Show
+Dragon Racer's Rally
+Fyre Drill
+Le Cirque Arcanus
+=1
+Backdraft
+Funtastic World of Hanna-Barbera
+Alfred Hitchcock: The Art of Making Movies
+The Adventures of Rocky and Bullwinkle
+!Nickelodeon Studios tour

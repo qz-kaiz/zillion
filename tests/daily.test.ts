@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DAILY_PINS, countdownText, dailyKey, dailyPool, dailyQuestions, msUntilNextDaily, shiftKey } from '../src/core/daily';
+import { DAILY_PINS, countdownText, pinsFor, dailyKey, dailyPool, dailyQuestions, msUntilNextDaily, shiftKey } from '../src/core/daily';
 import { questionBank } from '../src/content';
 import { genreOf } from '../src/core/genre';
 
@@ -54,10 +54,24 @@ describe('daily pins', () => {
     const later = qs.map((q) => (q.id === pinId ? { ...q, dailyFrom: '2026-12-25' } : q));
     expect(dailyQuestions(later, '2026-12-20', pins)).not.toContain(pinId);
   });
+  it('can pin several prompts to one day, in order', () => {
+    const ids = [qs[5]!.id, qs[40]!.id];
+    const day = dailyQuestions(qs, '2026-12-20', { '2026-12-20': ids });
+    expect(day).toHaveLength(7);
+    expect(day.slice(0, 2)).toEqual(ids);
+    expect(new Set(day).size).toBe(7);
+    expect(dailyQuestions([...qs].reverse(), '2026-12-20', { '2026-12-20': ids })).toEqual(day);
+  });
   it('point at prompts that exist and can be played that day', () => {
-    for (const [key, id] of Object.entries(DAILY_PINS)) {
-      expect(dailyQuestions(qs, key)[0], `${key} pin ${id}`).toBe(id);
+    for (const key of Object.keys(DAILY_PINS)) {
+      const ids = pinsFor(DAILY_PINS, key);
+      expect(dailyQuestions(qs, key).slice(0, ids.length), `${key} pins ${ids.join(', ')}`).toEqual(ids);
     }
+  });
+  it('put the kendama and campus prompts in the Dec 10 Daily', () => {
+    const day = dailyQuestions(qs, '2026-12-10');
+    expect(day).toContain('local-kendama-trick');
+    expect(day).toContain('local-building-on-campus');
   });
 });
 

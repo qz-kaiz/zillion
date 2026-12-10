@@ -1,0 +1,1207 @@
+#! Entertainment: 14 new prompts (Dec 10 Daily batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a song by Justin Bieber.
+source: Justin Bieber discography, Claude-rated
+=6
+Baby
+Sorry
+=5
+Peaches
+Love Yourself
+Stay
+Ghost
+What Do You Mean? | What Do You Mean
+=4
+Yummy
+Intentions
+Boyfriend
+Never Say Never
+One Time
+Beauty and a Beat
+Holy
+Lonely
+Despacito
+I'm the One | Im the one
+Let Me Love You
+Cold Water
+Where Are Ü Now | Where Are U Now
+I Don't Care | I Dont Care
+10,000 Hours | 10000 Hours
+Anyone
+As Long As You Love Me
+=3
+Mistletoe
+Company
+Purpose
+Somebody to Love
+Eenie Meenie
+U Smile
+Confident
+Hold On
+Off My Face
+Down to Earth
+One Less Lonely Girl
+Favorite Girl
+Pray
+Changes
+Hold Tight
+Never Let You Go
+Daisies
+Yukon
+Friends
+2 Much
+All That Matters
+Bad Day
+Heartbreaker
+=2
+Love Me
+Up
+Mark My Words
+Life Is Worth Living
+Get Me
+Forever
+Habitual
+Unstable
+Die for You
+Somebody
+Swag
+All Around the World
+Recovery
+Roller Coaster
+Thought of You
+Fall
+Be Alright
+=1
+First Dance
+!Overboard
+Kiss and Tell
+Christmas Eve
+Fa La La
+
+## Name a song by The Weeknd.
+source: The Weeknd discography, Claude-rated
+=6
+Blinding Lights
+Starboy
+=5
+Save Your Tears
+Can't Feel My Face | Cant Feel My Face
+The Hills
+Die for You
+I Feel It Coming
+=4
+Earned It
+Call Out My Name
+After Hours
+In Your Eyes
+Heartless
+Popular
+Often
+Is There Someone Else?
+Out of Time
+Moth to a Flame
+Creepin'
+Pray for Me
+Reminder
+Party Monster
+Sacrifice
+Less Than Zero
+=3
+Wicked Games
+Take My Breath
+Snowchild
+Alone Again
+Faith
+Too Late
+Hardest to Love
+Scared to Live
+Escape from LA
+Until I Bleed Out
+Gasoline
+How Do I Make You Love Me?
+Rolling Stone
+Twenty Eight
+High for This
+House of Balloons
+The Morning
+Montreal
+Acquainted
+Tell Your Friends
+Shameless
+Real Life
+Love Me Harder
+Secrets
+Six Feet Under
+Rockin'
+True Colors
+Nothing Without You
+=2
+Belong to the World
+Losers
+Angel
+Wanderlust
+Kiss Land
+Adaptation
+Professional
+Live For
+Pretty
+Love in the Sky
+Initiation
+Coming Down
+Loft Music
+D.D.
+Prisoner
+Attention
+Stargirl Interlude
+Sidewalks
+Ordinary Life
+Repeat After Me
+Here We Go... Again
+Best Friends
+Phantom Regret by Jim
+Sao Paulo
+Dancing in the Flames
+Timeless
+Cry for Me
+=1
+Lonely Star
+The Knowing
+Gone
+Valerie
+Next
+!XO / The Host
+
+## Name a song by Billie Eilish.
+source: Billie Eilish discography, Claude-rated
+=6
+Bad Guy
+Birds of a Feather
+=5
+Lovely
+Ocean Eyes
+Happier Than Ever
+What Was I Made For?
+Lunch
+=4
+When the Party's Over
+Everything I Wanted
+Bellyache
+Idontwannabeyouanymore | I don't wanna be you anymore
+Wildflower
+No Time to Die
+Therefore I Am
+You Should See Me in a Crown
+Bury a Friend
+Chihiro
+Six Feet Under
+Copycat
+Lost Cause
+=3
+My Future
+Your Power
+NDA
+Oxytocin
+Getting Older
+Billie Bossa Nova
+Male Fantasy
+Halley's Comet
+I Love You
+Wish You Were Gay
+Xanny
+Listen Before I Go
+My Strange Addiction
+All the Good Girls Go to Hell
+Ilomilo
+Bitches Broken Hearts
+Watch
+Party Favor
+Hostage
+The Greatest
+L'Amour de Ma Vie
+Skinny
+TV
+The 30th
+Blue
+=2
+Goodbye
+8
+Not My Responsibility
+Overheated
+Everybody Dies
+Goldwing
+Bored
+Come Out and Play
+=1
+!Fingers Crossed
+When I Was Older
+
+## Name a DreamWorks animated movie.
+source: Wikipedia "List of DreamWorks Animation productions", Claude-rated
+=6
+Shrek
+Kung Fu Panda
+=5
+How to Train Your Dragon
+Madagascar
+Megamind
+Trolls
+The Boss Baby | Boss Baby
+=4
+Shrek 2
+Puss in Boots
+Puss in Boots: The Last Wish | The Last Wish
+The Bad Guys
+Monsters vs. Aliens | Monsters vs Aliens
+Over the Hedge
+Bee Movie
+Shark Tale
+Kung Fu Panda 2
+Kung Fu Panda 4
+How to Train Your Dragon 2
+The Croods
+The Wild Robot
+Home
+Spirit: Stallion of the Cimarron | Spirit
+=3
+Shrek the Third
+Shrek Forever After
+Madagascar: Escape 2 Africa | Madagascar 2
+Madagascar 3: Europe's Most Wanted | Madagascar 3
+Kung Fu Panda 3
+How to Train Your Dragon: The Hidden World
+The Croods: A New Age
+Trolls World Tour
+Trolls Band Together
+The Boss Baby: Family Business
+Penguins of Madagascar
+Rise of the Guardians
+Turbo
+Captain Underpants
+Abominable
+Ruby Gillman, Teenage Kraken
+The Prince of Egypt
+Flushed Away
+Chicken Run
+Antz
+The Road to El Dorado | El Dorado
+=2
+Mr. Peabody & Sherman | Mr Peabody and Sherman
+Spirit Untamed
+Wallace & Gromit: The Curse of the Were-Rabbit
+Sinbad: Legend of the Seven Seas | Sinbad
+Joseph: King of Dreams
+The Bad Guys 2
+Gabby's Dollhouse: The Movie
+Orion and the Dark
+Dog Man
+Shrek the Halls
+Merry Madagascar
+Kung Fu Panda Holiday
+Scared Shrekless
+=1
+Puss in Book
+Bilby
+Marooned
+Shrek 4-D
+!Bird Karma
+
+## Name a character from Stranger Things.
+source: Stranger Things cast list, Claude-rated
+=6
+Eleven | El, Jane Hopper
+Steve | Steve Harrington
+=5
+Dustin | Dustin Henderson
+Mike | Mike Wheeler
+Will | Will Byers
+Lucas | Lucas Sinclair
+Max | Max Mayfield
+Hopper | Jim Hopper, Chief Hopper
+Vecna | Henry Creel, One
+Eddie | Eddie Munson
+=4
+Nancy | Nancy Wheeler
+Jonathan | Jonathan Byers
+Joyce | Joyce Byers
+Robin | Robin Buckley
+Erica | Erica Sinclair
+Billy | Billy Hargrove
+Demogorgon
+Mind Flayer
+Barb | Barbara Holland
+Dr. Brenner | Brenner, Papa
+Murray | Murray Bauman
+Argyle
+=3
+Holly | Holly Wheeler
+Karen | Karen Wheeler
+Ted Wheeler
+Bob | Bob Newby
+Kali | Eight
+Chrissy | Chrissy Cunningham
+Jason | Jason Carver
+Suzie
+Dmitri | Enzo
+Yuri
+Alexei
+Dr. Owens | Owens
+Mr. Clarke | Scott Clarke
+Dart
+Demodogs
+Tommy H.
+Carol
+Keith
+=2
+Benny | Benny Hammond
+Heather Holloway
+Larry Kline
+Grigori
+Patrick | Patrick McKinney
+Fred | Fred Benson
+Victor Creel
+Angela
+Lonnie Byers
+Neil Hargrove
+Susan Hargrove
+Vickie
+Bruce Lowe
+Tom Holloway
+Dr. Kay
+=1
+Two
+!Sue Sinclair | Mrs. Sinclair
+
+## Name a character from Family Guy.
+source: Family Guy characters, Claude-rated
+=6
+Peter | Peter Griffin
+Stewie | Stewie Griffin
+=5
+Brian | Brian Griffin
+Lois | Lois Griffin
+Meg | Meg Griffin
+Chris | Chris Griffin
+Quagmire | Glenn Quagmire
+=4
+Cleveland | Cleveland Brown
+Joe | Joe Swanson
+Herbert
+Mort | Mort Goldman
+Consuela
+Mayor Adam West | Adam West
+Carter | Carter Pewterschmidt
+The Giant Chicken | Ernie the Giant Chicken
+Death
+Seamus
+Tom Tucker
+Bonnie | Bonnie Swanson
+Rupert
+=3
+Barbara Pewterschmidt | Babs
+Tricia Takanawa
+Neil Goldman
+Jerome
+Bruce
+Ollie Williams
+Joyce Kinney
+Donna Tubbs
+Loretta Brown
+Kevin Swanson
+Susie Swanson
+Jillian
+Evil Monkey
+Jesus
+Vinny
+Ida | Ida Quagmire
+James Woods
+Dr. Hartman
+Principal Shepherd
+Opie
+Mr. Washee Washee
+=2
+Francis Griffin
+Thelma Griffin
+Mickey McFinnigan
+Jasper
+Muriel Goldman
+Angela
+Bertram
+Rallo | Rallo Tubbs
+Cleveland Jr.
+Roberta Tubbs
+Dylan Flannigan
+Horace
+Greased-Up Deaf Guy
+=1
+Carl
+!Jesse | Herbert's dog
+
+## Name a Roblox game.
+source: Roblox most-visited experiences, Claude-rated
+=6
+Adopt Me! | Adopt Me
+Brookhaven | Brookhaven RP
+=5
+Blox Fruits
+Grow a Garden
+Murder Mystery 2 | MM2
+Dress to Impress | DTI
+Doors
+Steal a Brainrot
+=4
+Tower of Hell | TOH
+Jailbreak
+Arsenal
+Natural Disaster Survival
+Pet Simulator 99 | Pet Simulator, Pet Sim
+Royale High
+Piggy
+Bloxburg | Welcome to Bloxburg
+99 Nights in the Forest
+Bedwars
+Rivals
+Blade Ball
+The Strongest Battlegrounds
+Da Hood
+Funky Friday
+Dead Rails
+Fisch
+=3
+Work at a Pizza Place
+Bee Swarm Simulator
+Phantom Forces
+Theme Park Tycoon 2
+Shindo Life
+Mad City
+MeepCity
+Lumber Tycoon 2
+Flee the Facility
+Ninja Legends
+Speed Run 4
+Epic Minigames
+Islands
+Slap Battles
+Arm Wrestle Simulator
+Pressure
+Evade
+Anime Defenders
+Toilet Tower Defense
+Tower Defense Simulator | TDS
+Bubble Gum Simulator
+Car Dealership Tycoon
+Greenville
+Berry Avenue
+Livetopia
+Combat Warriors
+Break In
+Field Trip Z
+Restaurant Tycoon 2
+Hide and Seek Extreme
+Ink Game
+Forsaken
+=2
+Super Golf
+Survive the Killer
+Zombie Uprising
+Vehicle Simulator
+Dungeon Quest
+Booga Booga
+Apocalypse Rising
+Loomian Legacy
+Deepwoken
+King Legacy
+Grand Piece Online | GPO
+A One Piece Game
+Project Slayers
+Anime Fighters Simulator
+Mining Simulator
+Ultimate Driving
+Prison Life
+Life in Paradise
+Catalog Avatar Creator
+Pls Donate | PLS DONATE
+Bad Business
+=1
+Crossroads
+Sword Fights on the Heights
+Happy Home in Robloxia
+Build a Boat for Treasure
+!Stop it, Slender!
+
+## Name a video game franchise.
+source: Wikipedia "List of best-selling video game franchises", Claude-rated
+=6
+Mario | Super Mario
+Call of Duty | COD
+=5
+Pokémon | Pokemon
+Minecraft
+Grand Theft Auto | GTA
+Fortnite
+The Legend of Zelda | Zelda
+FIFA | EA Sports FC
+=4
+Madden | Madden NFL
+NBA 2K | 2K
+Halo
+Mario Kart
+Super Smash Bros. | Smash Bros, Smash
+Sonic | Sonic the Hedgehog
+Animal Crossing
+Assassin's Creed
+Overwatch
+Apex Legends
+Battlefield
+Need for Speed
+The Sims | Sims
+Kirby
+Street Fighter
+Mortal Kombat
+Tetris
+Pac-Man | Pac Man
+God of War
+Spider-Man | Marvel's Spider-Man
+Splatoon
+Resident Evil
+Red Dead Redemption | Red Dead
+=3
+Final Fantasy
+Kingdom Hearts
+Dark Souls
+Elden Ring
+The Elder Scrolls | Skyrim
+Fallout
+Gears of War
+Uncharted
+The Last of Us
+Donkey Kong
+Metroid
+Fire Emblem
+Tekken
+Just Dance
+Guitar Hero
+Rock Band
+Crash Bandicoot | Crash
+Spyro
+Lego games | Lego Star Wars
+Star Wars Battlefront
+Destiny
+Borderlands
+BioShock
+Far Cry
+Tom Clancy's Rainbow Six | Rainbow Six
+Ghost of Tsushima
+Five Nights at Freddy's | FNAF
+Diablo
+World of Warcraft | Warcraft
+StarCraft
+League of Legends
+Valorant
+Counter-Strike | CS:GO, CS2
+Rocket League
+Tony Hawk's Pro Skater | Tony Hawk
+Gran Turismo
+Forza
+Persona
+Dragon Ball
+Mega Man
+Castlevania
+=2
+Ratchet & Clank | Ratchet and Clank
+Sly Cooper
+Jak and Daxter
+Metal Gear | Metal Gear Solid
+Silent Hill
+Doom
+Wolfenstein
+Hitman
+Dead Space
+Mass Effect
+Dragon Age
+The Witcher
+Monster Hunter
+Yakuza | Like a Dragon
+Dragon Quest
+Xenoblade
+Pikmin
+Banjo-Kazooie
+Earthbound | Mother
+Professor Layton
+Danganronpa
+Ace Attorney
+Bloons | Bloons TD
+Plants vs. Zombies | Plants vs Zombies
+Angry Birds
+Saints Row
+Burnout
+Dynasty Warriors
+Shin Megami Tensei
+=1
+!Wild Arms
+Suikoden
+Chrono | Chrono Trigger
+Star Fox
+F-Zero
+
+## Name an NFL quarterback.
+source: Claude-rated (current and famous retired NFL quarterbacks)
+=6
+Patrick Mahomes | Mahomes
+Tom Brady | Brady
+=5
+Josh Allen
+Lamar Jackson
+Joe Burrow | Burrow
+Aaron Rodgers | Rodgers
+Peyton Manning
+Tua Tagovailoa | Tua
+Jalen Hurts
+=4
+Justin Herbert
+C.J. Stroud | CJ Stroud
+Dak Prescott | Dak
+Jayden Daniels
+Caleb Williams
+Brock Purdy | Purdy
+Russell Wilson
+Kyler Murray
+Trevor Lawrence
+Jared Goff
+Joe Montana
+Drew Brees
+Marcus Mariota | Mariota
+Matthew Stafford
+Bo Nix
+Baker Mayfield
+Jordan Love
+Kirk Cousins
+=3
+Eli Manning
+Ben Roethlisberger | Big Ben
+Brett Favre | Favre
+Dan Marino
+John Elway
+Cam Newton
+Philip Rivers
+Michael Vick
+Joe Namath
+Terry Bradshaw
+Troy Aikman
+Steve Young
+Kurt Warner
+Deshaun Watson
+Anthony Richardson
+Bryce Young
+Drake Maye
+Daniel Jones
+Geno Smith
+Sam Darnold
+Justin Fields
+Derek Carr
+Kenny Pickett
+Mac Jones
+Zach Wilson
+Johnny Manziel
+Tim Tebow
+Colin Kaepernick
+Shedeur Sanders
+Cam Ward
+J.J. McCarthy
+Michael Penix Jr. | Michael Penix
+=2
+Johnny Unitas
+Fran Tarkenton
+Roger Staubach
+Warren Moon
+Jim Kelly
+Bart Starr
+Dan Fouts
+Ken Stabler
+Andrew Luck
+Matt Ryan
+Tony Romo
+Carson Wentz
+Jameis Winston
+Ryan Fitzpatrick
+Joe Flacco
+Andy Dalton
+Mitchell Trubisky
+Teddy Bridgewater
+Jimmy Garoppolo
+Gardner Minshew
+Mason Rudolph
+Will Levis
+Jacoby Brissett
+Tyrod Taylor
+Jim Plunkett
+Timmy Chang
+Colt Brennan
+=1
+Sid Luckman
+Sammy Baugh
+Y. A. Tittle | YA Tittle
+Norm Van Brocklin
+Otto Graham
+!Bob Waterfield
+
+## Name a famous soccer player.
+source: Claude-rated (current and all-time soccer stars)
+=6
+Lionel Messi | Messi
+Cristiano Ronaldo | Ronaldo, CR7
+=5
+Neymar
+Kylian Mbappé | Mbappe, Mbappé
+Erling Haaland | Haaland
+Pelé | Pele
+=4
+Lamine Yamal | Yamal
+Jude Bellingham | Bellingham
+Vinícius Júnior | Vinicius Junior, Vini Jr
+Mohamed Salah | Salah
+David Beckham | Beckham
+Diego Maradona | Maradona
+Zlatan Ibrahimović | Zlatan, Ibrahimovic
+Ronaldinho
+Kevin De Bruyne | De Bruyne
+Harry Kane | Kane
+Robert Lewandowski | Lewandowski
+Luka Modrić | Modric
+Zinedine Zidane | Zidane
+Christian Pulisic | Pulisic
+Alex Morgan
+Megan Rapinoe | Rapinoe
+=3
+Ronaldo Nazário | R9, Ronaldo Nazario
+Thierry Henry | Henry
+Wayne Rooney | Rooney
+Sergio Ramos | Ramos
+Karim Benzema | Benzema
+Luis Suárez | Suarez, Luis Suarez
+Son Heung-min | Sonny, Son
+Antoine Griezmann | Griezmann
+Bukayo Saka | Saka
+Phil Foden | Foden
+Virgil van Dijk | Van Dijk
+Manuel Neuer | Neuer
+Gianluigi Buffon | Buffon
+Andrés Iniesta | Iniesta
+Xavi
+Johan Cruyff | Cruyff
+Franz Beckenbauer | Beckenbauer
+Mia Hamm
+Landon Donovan
+Paul Pogba | Pogba
+Eden Hazard | Hazard
+Gareth Bale | Bale
+Kaká | Kaka
+Steven Gerrard | Gerrard
+Frank Lampard | Lampard
+Rodri
+Pedri
+Gavi
+Jamal Musiala | Musiala
+Florian Wirtz | Wirtz
+Cole Palmer | Palmer
+Trinity Rodman
+Alexia Putellas | Putellas
+Aitana Bonmatí | Aitana Bonmati
+=2
+Bobby Charlton
+George Best
+Eusébio | Eusebio
+Alfredo Di Stéfano | Di Stefano
+Ferenc Puskás | Puskas
+Lev Yashin
+Michel Platini | Platini
+Marco van Basten | Van Basten
+Paolo Maldini | Maldini
+Roberto Baggio | Baggio
+Andrea Pirlo | Pirlo
+Francesco Totti | Totti
+Ruud Gullit
+Didier Drogba | Drogba
+Samuel Eto'o | Eto'o
+Rio Ferdinand
+Carles Puyol | Puyol
+Iker Casillas | Casillas
+Arjen Robben | Robben
+Kaoru Mitoma | Mitoma
+Takefusa Kubo | Kubo
+Hidetoshi Nakata | Nakata
+Clint Dempsey | Dempsey
+Tim Howard
+Abby Wambach
+Carli Lloyd
+Sophia Smith
+Alex Greenwood
+Sam Kerr
+=1
+Garrincha
+Gerd Müller | Gerd Muller
+Bobby Moore
+Socrates | Sócrates
+Hristo Stoichkov
+!George Weah
+
+## Name a reality TV show.
+source: Claude-rated (US reality TV)
+=6
+Survivor
+The Bachelor
+=5
+Love Island
+Keeping Up with the Kardashians | The Kardashians, Kardashians
+The Voice
+American Idol
+Shark Tank
+Big Brother
+=4
+The Amazing Race | Amazing Race
+America's Got Talent | AGT
+Dancing with the Stars | DWTS
+The Bachelorette
+Jersey Shore
+Too Hot to Handle
+Love Is Blind
+Hell's Kitchen
+MasterChef
+Selling Sunset
+The Real Housewives | Real Housewives
+Bachelor in Paradise
+Squid Game: The Challenge | Squid Game The Challenge
+Beast Games
+Kitchen Nightmares
+Cake Boss
+Teen Mom
+16 and Pregnant
+The Masked Singer
+Deadliest Catch
+Naked and Afraid
+=3
+RuPaul's Drag Race | Drag Race
+Queer Eye
+Project Runway
+Top Chef
+Chopped
+The Great British Bake Off | Bake Off, Great British Baking Show
+Nailed It!
+Vanderpump Rules
+The Challenge
+Fear Factor
+Wipeout
+Ninja Warrior | American Ninja Warrior
+Catfish
+Dance Moms
+Toddlers & Tiaras | Toddlers and Tiaras
+Hoarders
+Intervention
+Duck Dynasty
+Pawn Stars
+Storage Wars
+Love After Lockup
+90 Day Fiancé | 90 Day Fiance
+Married at First Sight
+Below Deck
+The Ultimatum
+Perfect Match
+Physical: 100
+The Circle
+Floor Is Lava
+Ridiculousness
+=2
+The Hills
+Laguna Beach
+The Real World
+The Osbournes
+The Simple Life
+Newlyweds
+Flavor of Love
+Rock of Love
+Temptation Island
+Are You the One?
+Ex on the Beach
+Vanderpump Villa
+Southern Charm
+Summer House
+Dog the Bounty Hunter
+Extreme Makeover: Home Edition
+Supernanny
+Wife Swap
+Trading Spaces
+Fixer Upper
+Property Brothers
+Bar Rescue
+Restaurant: Impossible
+Undercover Boss
+Ink Master
+American Chopper
+=1
+Joe Millionaire
+The Swan
+Average Joe
+Paradise Hotel
+!Kid Nation
+
+## Name a horror movie.
+source: Claude-rated (well-known horror films)
+=6
+The Conjuring
+It
+=5
+Scream
+Halloween
+Five Nights at Freddy's | FNAF
+Saw
+A Nightmare on Elm Street | Nightmare on Elm Street
+Annabelle
+=4
+The Exorcist
+Friday the 13th
+The Nun
+Insidious
+Get Out
+Us
+The Shining
+Smile
+Terrifier
+M3GAN | Megan
+The Ring
+Child's Play | Chucky
+Paranormal Activity
+The Purge
+A Quiet Place
+The Black Phone
+Final Destination
+Texas Chainsaw Massacre | The Texas Chain Saw Massacre
+Jaws
+Sinners
+Weapons
+=3
+Hereditary
+Midsommar
+Sinister
+Psycho
+The Grudge
+The Babadook
+Talk to Me
+Barbarian
+Nope
+X
+Pearl
+Evil Dead
+Coraline
+Longlegs
+Fear Street
+The Blair Witch Project | Blair Witch
+Carrie
+Poltergeist
+The Witch
+It Follows
+Don't Breathe
+The Strangers
+The Hills Have Eyes
+Jeepers Creepers
+The Cabin in the Woods
+Happy Death Day
+Ma
+Truth or Dare
+Lights Out
+Signs
+Alien
+The Thing
+Dawn of the Dead
+28 Days Later
+World War Z
+Train to Busan
+Nosferatu
+Abigail
+=2
+Rosemary's Baby
+Night of the Living Dead
+Hellraiser
+Candyman
+The Omen
+The Amityville Horror
+The Fly
+An American Werewolf in London
+Suspiria
+The Descent
+The Others
+The Orphanage
+Ju-On
+Audition
+Ringu
+Pulse
+Shutter
+Oculus
+Mama
+Crimson Peak
+Hush
+The Invisible Man
+Totally Killer
+Late Night with the Devil
+The Substance
+=1
+Session 9
+Lake Mungo
+Possession
+Kwaidan
+Onibaba
+!The Changeling
+
+## Name a streaming service.
+source: Claude-rated (streaming services in the US)
+=6
+Netflix
+Disney+ | Disney Plus
+=5
+Hulu
+YouTube
+Amazon Prime Video | Prime Video, Amazon Prime
+HBO Max | Max, HBO
+Spotify
+=4
+Apple TV+ | Apple TV, Apple TV Plus
+Paramount+ | Paramount Plus
+Peacock
+Crunchyroll
+Twitch
+Apple Music
+YouTube TV
+Tubi
+Pluto TV
+ESPN+ | ESPN Plus
+=3
+YouTube Music
+Amazon Music
+SoundCloud
+Pandora
+Tidal
+Sling TV | Sling
+Fubo | FuboTV
+Discovery+ | Discovery Plus
+Starz
+Showtime
+Roku Channel | The Roku Channel
+Freevee
+BET+
+AMC+
+Shudder
+Criterion Channel
+Funimation
+DAZN
+NBA League Pass
+Kick
+Vudu | Fandango at Home
+Plex
+=2
+Mubi
+Philo
+Hallmark+ | Hallmark Movies Now
+BritBox
+Acorn TV
+Curiosity Stream
+Hoopla
+Kanopy
+Crackle
+Deezer
+Audible
+Frndly TV
+Sundance Now
+Midnight Pulp
+Hidive
+Viki
+VRV
+Quibi
+=1
+CNN+
+FilmStruck
+Mixer
+!Seeso
+
+## Name a Disney Channel show.
+source: Disney Channel original series, Claude-rated
+=6
+Hannah Montana
+Wizards of Waverly Place
+=5
+That's So Raven
+The Suite Life of Zack & Cody | Suite Life of Zack and Cody, Suite Life
+Phineas and Ferb
+Good Luck Charlie
+Jessie
+Lizzie McGuire
+=4
+Austin & Ally | Austin and Ally
+Liv and Maddie
+Girl Meets World
+Sonny with a Chance
+Kim Possible
+Gravity Falls
+Bunk'd
+Shake It Up
+The Suite Life on Deck
+Raven's Home
+K.C. Undercover | KC Undercover
+Andi Mack
+Even Stevens
+Bluey
+Mickey Mouse Clubhouse
+Dog with a Blog
+Descendants
+High School Musical
+=3
+Cory in the House
+Jonas
+A.N.T. Farm | Ant Farm
+Lab Rats
+Best Friends Whenever
+Stuck in the Middle
+Coop & Cami Ask the World
+Sydney to the Max
+Big City Greens
+Amphibia
+The Owl House
+Star vs. the Forces of Evil
+Kiff
+Hailey's On It!
+Zombies
+Camp Rock
+Lilo & Stitch: The Series | Lilo and Stitch: The Series
+The Proud Family
+American Dragon: Jake Long | American Dragon
+Recess
+Doc McStuffins
+Sofia the First
+Jake and the Never Land Pirates
+Elena of Avalor
+Handy Manny
+Little Einsteins
+=2
+Boy Meets World
+Smart Guy
+So Weird
+Phil of the Future
+Life with Derek
+Pair of Kings
+Kickin' It
+I Didn't Do It
+Bizaardvark
+Mighty Med
+Gabby Duran & the Unsittables
+Secrets of Sulphur Springs
+Saturdays
+Fish Hooks
+Milo Murphy's Law
+Moon Girl and Devil Dinosaur
+The Replacements
+Dave the Barbarian
+Brandy & Mr. Whiskers
+The Buzz on Maggie
+=1
+!The Famous Jett Jackson
+Flash Forward
+Bug Juice
+Out of the Box
+Bear in the Big Blue House

@@ -1,0 +1,1095 @@
+#! World: 14 new prompts (Dec 10 Daily batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a city in France.
+source: Wikipedia "List of communes in France with over 20,000 inhabitants", Claude-rated
+=6
+Paris
+=5
+Marseille
+Lyon
+Nice
+Bordeaux
+Cannes
+=4
+Toulouse
+Strasbourg
+Lille
+Nantes
+Montpellier
+Avignon
+Versailles
+Reims
+Dijon
+Grenoble
+Calais
+=3
+Rennes
+Le Havre
+Saint-Tropez | St. Tropez
+Aix-en-Provence | Aix
+Toulon
+Orléans | Orleans
+Rouen
+Limoges
+Tours
+Amiens
+Nîmes | Nimes
+Metz
+Brest
+Clermont-Ferrand
+Le Mans
+Perpignan
+Caen
+Antibes
+Annecy
+Chamonix
+Carcassonne
+Biarritz
+Lourdes
+Cherbourg
+Dunkirk | Dunkerque
+Arles
+Saint-Malo
+Colmar
+=2
+Besançon | Besancon
+Mulhouse
+Nancy
+Poitiers
+Pau
+La Rochelle
+Bayonne
+Angers
+Saint-Étienne | Saint-Etienne
+Villeurbanne
+Boulogne-Billancourt
+Saint-Denis
+Argenteuil
+Montreuil
+Roubaix
+Tourcoing
+Nanterre
+Vitry-sur-Seine
+Créteil | Creteil
+Avranches
+Chartres
+Troyes
+Épernay | Epernay
+Cognac
+Grasse
+Menton
+Ajaccio
+Bastia
+=1
+Quimper
+Lorient
+Sète | Sete
+Albi
+Rodez
+!Carpentras
+
+## Name a city in the United Kingdom.
+source: Wikipedia "List of cities in the United Kingdom", Claude-rated
+=6
+London
+Manchester
+=5
+Liverpool
+Birmingham
+Edinburgh
+Oxford
+Cambridge
+Glasgow
+=4
+Leeds
+Bristol
+Newcastle
+Sheffield
+Belfast
+Cardiff
+Brighton
+Nottingham
+Bath
+York
+Southampton
+Leicester
+=3
+Coventry
+Aberdeen
+Dundee
+Inverness
+Swansea
+Plymouth
+Portsmouth
+Norwich
+Canterbury
+Exeter
+Derby
+Stoke-on-Trent | Stoke
+Wolverhampton
+Sunderland
+Reading
+Milton Keynes
+Luton
+Bolton
+Blackpool
+Preston
+Hull | Kingston upon Hull
+Bradford
+Stratford-upon-Avon | Stratford
+Windsor
+Dover
+Durham
+Chester
+Salisbury
+Winchester
+=2
+Lancaster
+Carlisle
+Gloucester
+Worcester
+Hereford
+Lincoln
+Peterborough
+Ely
+Wells
+St Albans
+Chelmsford
+Colchester
+Ipswich
+Bournemouth
+Cheltenham
+Huddersfield
+Wigan
+Stockport
+Middlesbrough
+Stirling
+Perth
+Newport
+Bangor
+St Davids
+Derry | Londonderry
+Armagh
+Lisburn
+Newry
+=1
+Truro
+Ripon
+Wakefield
+Lichfield
+Dunfermline
+!St Asaph
+
+## Name a city in Mexico.
+source: Wikipedia "List of cities in Mexico", Claude-rated
+=6
+Mexico City | CDMX, Ciudad de México
+Cancún | Cancun
+=5
+Tijuana
+Cabo San Lucas | Cabo, Los Cabos
+Guadalajara
+Monterrey
+Acapulco
+Puerto Vallarta
+=4
+Tulum
+Playa del Carmen
+Mazatlán | Mazatlan
+Oaxaca
+Puebla
+Juárez | Ciudad Juárez, Ciudad Juarez, Juarez
+Ensenada
+Mérida | Merida
+Cozumel
+Rosarito | Rosarito Beach
+Mexicali
+Chihuahua
+=3
+Veracruz
+León | Leon
+San Miguel de Allende
+Guanajuato
+Querétaro | Queretaro
+Toluca
+Culiacán | Culiacan
+Hermosillo
+Saltillo
+Aguascalientes
+Morelia
+Cuernavaca
+Taxco
+Ixtapa
+Zihuatanejo
+Puerto Escondido
+Huatulco
+La Paz
+San José del Cabo | San Jose del Cabo
+Nuevo Laredo
+Reynosa
+Matamoros
+Nogales
+Durango
+Zacatecas
+Tampico
+Villahermosa
+San Cristóbal de las Casas | San Cristobal
+Valladolid
+Isla Mujeres
+Sayulita
+=2
+Tuxtla Gutiérrez | Tuxtla
+Campeche
+Chetumal
+Tepic
+Colima
+Manzanillo
+Celaya
+Irapuato
+Pachuca
+Tlaxcala
+Xalapa | Jalapa
+Coatzacoalcos
+Torreón | Torreon
+Gómez Palacio
+Ciudad Obregón | Obregon
+Los Mochis
+Guaymas
+San Felipe
+Todos Santos
+Loreto
+Bacalar
+Holbox
+Palenque
+Real de Catorce
+=1
+Uruapan
+Zamora
+Tehuacán | Tehuacan
+Ciudad Victoria
+Ixtlán
+!Pátzcuaro | Patzcuaro
+
+## Name a city in Australia.
+source: Wikipedia "List of cities in Australia", Claude-rated
+=6
+Sydney
+Melbourne
+=5
+Brisbane
+Perth
+Adelaide
+Canberra
+Gold Coast
+=4
+Cairns
+Darwin
+Hobart
+Newcastle
+Byron Bay
+Alice Springs
+Townsville
+Sunshine Coast
+=3
+Geelong
+Wollongong
+Toowoomba
+Ballarat
+Bendigo
+Launceston
+Mackay
+Rockhampton
+Bundaberg
+Hervey Bay
+Port Macquarie
+Coffs Harbour
+Albury
+Wagga Wagga
+Mildura
+Shepparton
+Bunbury
+Fremantle
+Broome
+Kalgoorlie
+Mount Isa
+Noosa
+Surfers Paradise
+=2
+Orange
+Dubbo
+Tamworth
+Bathurst
+Armidale
+Lismore
+Gladstone
+Maryborough
+Gympie
+Warrnambool
+Devonport
+Burnie
+Whyalla
+Mount Gambier
+Port Augusta
+Port Lincoln
+Geraldton
+Albany
+Karratha
+Port Hedland
+Katherine
+Tennant Creek
+Cooktown
+Coober Pedy
+Echuca
+=1
+Wangaratta
+Goulburn
+Queanbeyan
+Nowra
+Broken Hill
+!Wodonga
+
+## Name a city in Germany.
+source: Wikipedia "List of cities in Germany by population", Claude-rated
+=6
+Berlin
+Munich | München, Munchen
+=5
+Hamburg
+Frankfurt
+Cologne | Köln, Koln
+Düsseldorf | Dusseldorf
+=4
+Stuttgart
+Dortmund
+Leipzig
+Dresden
+Bremen
+Hanover | Hannover
+Nuremberg | Nürnberg, Nurnberg
+Heidelberg
+Bonn
+Essen
+=3
+Duisburg
+Bochum
+Wuppertal
+Bielefeld
+Mannheim
+Karlsruhe
+Münster | Munster
+Augsburg
+Wiesbaden
+Mönchengladbach | Monchengladbach
+Gelsenkirchen
+Aachen
+Kiel
+Freiburg
+Lübeck | Lubeck
+Rostock
+Potsdam
+Mainz
+Erfurt
+Regensburg
+Würzburg | Wurzburg
+Wolfsburg
+Ingolstadt
+Rothenburg ob der Tauber | Rothenburg
+Garmisch-Partenkirchen | Garmisch
+Baden-Baden
+Trier
+Bamberg
+Weimar
+=2
+Braunschweig | Brunswick
+Chemnitz
+Halle
+Magdeburg
+Oberhausen
+Krefeld
+Kassel
+Hagen
+Hamm
+Saarbrücken | Saarbrucken
+Mülheim | Mulheim
+Ludwigshafen
+Leverkusen
+Oldenburg
+Osnabrück | Osnabruck
+Solingen
+Heilbronn
+Ulm
+Pforzheim
+Göttingen | Gottingen
+Darmstadt
+Jena
+Koblenz
+Passau
+Konstanz
+Füssen | Fussen
+Lüneburg | Luneburg
+=1
+Paderborn
+Bottrop
+Recklinghausen
+Bremerhaven
+Fürth | Furth
+!Hildesheim
+
+## Name a Roman god or goddess.
+source: Wikipedia "List of Roman deities", Claude-rated
+=6
+Jupiter
+Mars
+Venus
+=5
+Neptune
+Mercury
+Pluto
+Cupid
+Apollo
+=4
+Juno
+Minerva
+Diana
+Saturn
+Vulcan
+Bacchus
+Janus
+Ceres
+Vesta
+Aurora
+=3
+Fortuna
+Luna
+Sol
+Terra
+Faunus
+Proserpina
+Uranus | Caelus
+Mithras
+Bellona
+Victoria
+Flora
+Somnus
+Orcus
+Dis Pater | Dis
+Liber
+Quirinus
+Pomona
+Hercules
+Castor
+Pollux
+=2
+Fides
+Concordia
+Pax
+Spes
+Salus
+Libertas
+Nox
+Mors
+Tellus
+Ops
+Portunus
+Silvanus
+Vertumnus
+Fauna
+Bona Dea
+Lares
+Penates
+Genius
+Terminus
+Consus
+Volturnus
+Pales
+Cybele | Magna Mater
+Sol Invictus
+=1
+Robigus
+Cloacina
+Furrina
+Carmenta
+Laverna
+!Mefitis
+
+## Name a Roman emperor.
+source: Wikipedia "List of Roman emperors", Claude-rated
+=6
+Julius Caesar | Caesar
+Augustus | Octavian
+=5
+Nero
+Caligula
+Marcus Aurelius
+Constantine | Constantine the Great
+=4
+Commodus
+Hadrian
+Trajan
+Claudius
+Tiberius
+Vespasian
+Titus
+Diocletian
+Caracalla
+=3
+Domitian
+Nerva
+Antoninus Pius
+Lucius Verus
+Septimius Severus
+Elagabalus
+Severus Alexander
+Galba
+Otho
+Vitellius
+Theodosius | Theodosius the Great
+Justinian
+Valerian
+Aurelian
+Romulus Augustulus
+Maximian
+Galerius
+Julian | Julian the Apostate
+Geta
+Pertinax
+=2
+Didius Julianus
+Macrinus
+Maximinus Thrax
+Gordian III
+Gordian I
+Philip the Arab
+Decius
+Gallienus
+Claudius Gothicus
+Probus
+Carus
+Numerian
+Carinus
+Constantius II
+Constantius Chlorus
+Licinius
+Constans
+Valentinian I
+Valens
+Gratian
+Honorius
+Arcadius
+Valentinian III
+Majorian
+Anthemius
+Heraclius
+Basil II
+Constantine XI
+=1
+Jovian
+Tacitus
+Florianus
+Pupienus
+Balbinus
+!Aemilian
+
+## Name a country that uses the euro.
+source: Eurozone member states plus euro users outside the EU
+=6
+France
+Germany
+=5
+Italy
+Spain
+Greece
+Portugal
+Netherlands | Holland
+Ireland
+=4
+Belgium
+Austria
+Finland
+Croatia
+Luxembourg
+Monaco
+Vatican City | Vatican
+=3
+Slovakia
+Slovenia
+Estonia
+Latvia
+Lithuania
+Malta
+Cyprus
+San Marino
+Andorra
+Montenegro
+=2
+Bulgaria
+=1
+!Kosovo
+
+## Name a mountain range.
+source: Wikipedia "List of mountain ranges", Claude-rated
+=6
+Rocky Mountains | Rockies
+Himalayas | Himalaya
+=5
+Andes
+Alps
+Appalachian Mountains | Appalachians
+Sierra Nevada
+=4
+Ural Mountains | Urals
+Pyrenees
+Cascades | Cascade Range
+Koʻolau Range | Koolau, Koolaus
+Smoky Mountains | Great Smoky Mountains, Smokies
+Atlas Mountains | Atlas
+Carpathian Mountains | Carpathians
+Wai'anae Range | Waianae, Waianae Range
+=3
+Karakoram
+Hindu Kush
+Caucasus
+Apennines
+Dolomites
+Scottish Highlands | Highlands
+Blue Ridge Mountains | Blue Ridge
+Adirondacks
+White Mountains
+Green Mountains
+Ozarks | Ozark Mountains
+Black Hills
+Brooks Range
+Alaska Range
+Coast Mountains
+Olympic Mountains
+Tetons | Teton Range
+Wasatch
+Sierra Madre
+Great Dividing Range
+Southern Alps
+Drakensberg
+Zagros
+Altai
+Tian Shan
+Pamirs | Pamir Mountains
+Kunlun
+Japanese Alps
+=2
+Taurus Mountains
+Balkan Mountains
+Dinaric Alps
+Sudetes
+Tatra Mountains | Tatras
+Jura Mountains
+Vosges
+Harz
+Massif Central
+Cantabrian Mountains
+Sierra Morena
+Brecon Beacons
+Pennines
+Snowdonia
+Grampians
+Western Ghats
+Eastern Ghats
+Aravalli Range
+Vindhya Range
+Annamite Range
+Barisan Mountains
+Ruwenzori | Rwenzori
+Ethiopian Highlands
+Transantarctic Mountains
+Ellsworth Mountains
+Mackenzie Mountains
+Sangre de Cristo
+San Juan Mountains
+Bighorn Mountains
+=1
+Chugach Mountains
+Wind River Range
+Kopet Dag
+Sayan Mountains
+Verkhoyansk Range
+!Hijaz Mountains
+
+## Name a language spoken in Europe.
+source: Wikipedia "Languages of Europe", Claude-rated
+=6
+English
+Spanish
+French
+=5
+German
+Italian
+Portuguese
+Russian
+Greek
+Dutch
+=4
+Polish
+Swedish
+Norwegian
+Danish
+Ukrainian
+Turkish
+Irish | Irish Gaelic, Gaelic
+Finnish
+Czech
+Hungarian
+Romanian
+Croatian
+Serbian
+=3
+Welsh
+Scottish Gaelic
+Icelandic
+Catalan
+Basque
+Bulgarian
+Slovak
+Slovenian | Slovene
+Lithuanian
+Latvian
+Estonian
+Albanian
+Bosnian
+Macedonian
+Belarusian
+Maltese
+Luxembourgish
+Romani
+Yiddish
+Latin
+Armenian
+Georgian
+=2
+Galician
+Breton
+Corsican
+Sardinian
+Sicilian
+Neapolitan
+Venetian
+Occitan
+Frisian
+Faroese
+Sami | Sámi
+Cornish
+Manx
+Romansh
+Ladino
+Flemish
+Walloon
+Low German
+Swiss German
+Kashubian
+Sorbian
+Karelian
+Tatar
+Chechen
+=1
+Aromanian
+Gagauz
+Livonian
+Ladin
+Friulian
+!Võro | Voro
+
+## Name a Founding Father of the United States.
+source: Founding Fathers (Declaration, Constitution and Revolution leaders), Claude-rated
+=6
+George Washington | Washington
+Benjamin Franklin | Ben Franklin, Franklin
+Thomas Jefferson | Jefferson
+=5
+John Adams
+Alexander Hamilton | Hamilton
+James Madison | Madison
+=4
+John Hancock | Hancock
+John Jay
+Samuel Adams | Sam Adams
+Patrick Henry
+Paul Revere
+James Monroe
+Aaron Burr
+Thomas Paine
+=3
+Gouverneur Morris
+Robert Morris
+George Mason
+Roger Sherman
+John Dickinson
+Charles Carroll
+Benjamin Rush
+Richard Henry Lee
+Elbridge Gerry
+Nathanael Greene
+Henry Knox
+Rufus King
+Caesar Rodney
+=2
+James Wilson
+Edmund Randolph
+Charles Pinckney
+Charles Cotesworth Pinckney
+Oliver Ellsworth
+William Paterson
+Luther Martin
+Robert R. Livingston | Robert Livingston
+Josiah Bartlett
+Button Gwinnett
+Francis Hopkinson
+John Witherspoon
+George Wythe
+Stephen Hopkins
+William Ellery
+Thomas McKean
+Carter Braxton
+Lyman Hall
+Thomas Heyward Jr.
+Arthur Middleton
+=1
+Abraham Baldwin
+Pierce Butler
+Jared Ingersoll
+Hugh Williamson
+Nicholas Gilman
+!Daniel of St. Thomas Jenifer
+
+## Name a Pacific island nation or territory.
+source: Pacific island countries and territories (Oceania), Claude-rated
+=6
+Hawaiʻi | Hawaii
+Fiji
+=5
+Samoa
+Tonga
+Guam
+Tahiti | French Polynesia
+New Zealand
+Papua New Guinea | PNG
+=4
+Marshall Islands
+Micronesia | Federated States of Micronesia, FSM
+Palau
+Solomon Islands
+Vanuatu
+American Samoa
+New Caledonia
+Cook Islands
+Saipan | Northern Mariana Islands, CNMI
+Kiribati
+Tuvalu
+Easter Island | Rapa Nui
+=3
+Nauru
+Niue
+Tokelau
+Wallis and Futuna
+Pitcairn Islands | Pitcairn
+Norfolk Island
+Chuuk
+Pohnpei
+Yap
+Kosrae
+Tinian
+Rota
+Bora Bora
+Moorea
+Marquesas Islands | Marquesas
+Rarotonga
+Majuro
+Kwajalein
+Bikini Atoll
+=2
+Tonga Tapu | Tongatapu
+Vava'u
+Upolu
+Savai'i
+Tutuila
+Manu'a
+Viti Levu
+Vanua Levu
+Guadalcanal
+Bougainville
+Efate
+Espiritu Santo
+Tarawa
+Funafuti
+Wake Island
+Midway Atoll | Midway
+Johnston Atoll
+Palmyra Atoll | Palmyra
+Howland Island
+Baker Island
+Kingman Reef
+Jarvis Island
+=1
+Tuamotu
+Austral Islands
+Gambier Islands
+Clipperton Island
+Lord Howe Island
+!Rotuma
+
+## Name a city in Spain.
+source: Wikipedia "List of municipalities of Spain", Claude-rated
+=6
+Madrid
+Barcelona
+=5
+Seville | Sevilla
+Valencia
+Ibiza
+Málaga | Malaga
+=4
+Bilbao
+Granada
+Pamplona
+Toledo
+San Sebastián | San Sebastian, Donostia
+Salamanca
+Córdoba | Cordoba
+Marbella
+Palma | Palma de Mallorca, Mallorca
+Zaragoza
+=3
+Alicante
+Cádiz | Cadiz
+Murcia
+Valladolid
+Santiago de Compostela | Santiago
+Segovia
+Ávila | Avila
+Girona
+Tarragona
+Benidorm
+Torremolinos
+Ronda
+Gijón | Gijon
+Oviedo
+Santander
+Vigo
+A Coruña | La Coruña, Coruna
+León | Leon
+Burgos
+Logroño | Logrono
+Las Palmas
+Santa Cruz de Tenerife | Tenerife
+Menorca
+=2
+Vitoria-Gasteiz | Vitoria
+Badajoz
+Cáceres | Caceres
+Mérida | Merida
+Albacete
+Almería | Almeria
+Huelva
+Jaén | Jaen
+Jerez | Jerez de la Frontera
+Algeciras
+Cartagena
+Elche
+Castellón | Castellon
+Lleida
+Huesca
+Teruel
+Cuenca
+Guadalajara
+Soria
+Zamora
+Lugo
+Ourense
+Pontevedra
+Ceuta
+Melilla
+=1
+Sitges
+Figueres
+Reus
+Sabadell
+Terrassa
+!Úbeda | Ubeda
+
+## Name a civil rights leader.
+source: Claude-rated (US and world civil rights figures)
+=6
+Martin Luther King Jr. | MLK, Martin Luther King
+Rosa Parks
+=5
+Malcolm X
+Nelson Mandela | Mandela
+Harriet Tubman
+Frederick Douglass
+Mahatma Gandhi | Gandhi
+=4
+Cesar Chavez | César Chávez
+John Lewis
+Sojourner Truth
+Susan B. Anthony
+Booker T. Washington
+W. E. B. Du Bois | WEB Du Bois
+Ruby Bridges
+Thurgood Marshall
+Medgar Evers
+Harvey Milk
+Jackie Robinson
+Dolores Huerta
+Coretta Scott King
+Elizabeth Cady Stanton
+=3
+Bayard Rustin
+Fannie Lou Hamer
+Ella Baker
+Ida B. Wells
+Mary McLeod Bethune
+A. Philip Randolph
+Stokely Carmichael | Kwame Ture
+Huey P. Newton | Huey Newton
+Angela Davis
+Jesse Jackson
+Al Sharpton
+Ralph Abernathy
+Claudette Colvin
+James Baldwin
+Maya Angelou
+Fred Hampton
+Shirley Chisholm
+Desmond Tutu
+Steve Biko
+Gloria Steinem
+Marsha P. Johnson
+Fred Korematsu
+Patsy Mink
+=2
+Diane Nash
+Andrew Young
+Julian Bond
+James Farmer
+Whitney Young
+Roy Wilkins
+Dorothy Height
+Bobby Seale
+Marcus Garvey
+Mary Church Terrell
+Septima Clark
+Yuri Kochiyama
+Larry Itliong
+Philip Vera Cruz
+Grace Lee Boggs
+Wilma Mankiller
+Russell Means
+Dennis Banks
+Haunani-Kay Trask
+George Helm
+Sylvia Rivera
+Malala Yousafzai
+Corazon Aquino
+=1
+Bob Moses
+Amelia Boynton Robinson
+Daisy Bates
+Constance Baker Motley
+James Meredith
+!Viola Liuzzo

@@ -23039,6 +23039,6147 @@
         }
       ],
       "plutoAnswerId": "osmotic-power"
+    },
+    {
+      "id": "science-math-multiple-of-4-under-100",
+      "prompt": "Name a multiple of 4 under 100.",
+      "tags": [
+        "genre:science-math",
+        "source:math (4, 8, ... 96), Claude-rated for how often people pick each"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "4",
+          "canonical": "4",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "8",
+          "canonical": "8",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "12",
+          "canonical": "12",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "16",
+          "canonical": "16",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "20",
+          "canonical": "20",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "40",
+          "canonical": "40",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "24",
+          "canonical": "24",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "32",
+          "canonical": "32",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "48",
+          "canonical": "48",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "80",
+          "canonical": "80",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "28",
+          "canonical": "28",
+          "aliases": [],
+          "popularity": 9900
+        },
+        {
+          "id": "36",
+          "canonical": "36",
+          "aliases": [],
+          "popularity": 9890
+        },
+        {
+          "id": "44",
+          "canonical": "44",
+          "aliases": [],
+          "popularity": 9880
+        },
+        {
+          "id": "60",
+          "canonical": "60",
+          "aliases": [],
+          "popularity": 9870
+        },
+        {
+          "id": "64",
+          "canonical": "64",
+          "aliases": [],
+          "popularity": 9860
+        },
+        {
+          "id": "52",
+          "canonical": "52",
+          "aliases": [],
+          "popularity": 2955
+        },
+        {
+          "id": "56",
+          "canonical": "56",
+          "aliases": [],
+          "popularity": 2952
+        },
+        {
+          "id": "72",
+          "canonical": "72",
+          "aliases": [],
+          "popularity": 2949
+        },
+        {
+          "id": "76",
+          "canonical": "76",
+          "aliases": [],
+          "popularity": 2946
+        },
+        {
+          "id": "84",
+          "canonical": "84",
+          "aliases": [],
+          "popularity": 2943
+        },
+        {
+          "id": "88",
+          "canonical": "88",
+          "aliases": [],
+          "popularity": 2940
+        },
+        {
+          "id": "96",
+          "canonical": "96",
+          "aliases": [],
+          "popularity": 2937
+        },
+        {
+          "id": "68",
+          "canonical": "68",
+          "aliases": [],
+          "popularity": 978
+        },
+        {
+          "id": "92",
+          "canonical": "92",
+          "aliases": [],
+          "popularity": 977,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "92",
+      "family": "math-number-pick",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-even-number-between-20-and-60",
+      "prompt": "Name an even number between 20 and 60.",
+      "tags": [
+        "genre:science-math",
+        "source:math (22, 24, ... 58), Claude-rated for how often people pick each"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "22",
+          "canonical": "22",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "50",
+          "canonical": "50",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "24",
+          "canonical": "24",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "30",
+          "canonical": "30",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "40",
+          "canonical": "40",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "42",
+          "canonical": "42",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "26",
+          "canonical": "26",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "28",
+          "canonical": "28",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "32",
+          "canonical": "32",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "36",
+          "canonical": "36",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "44",
+          "canonical": "44",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "48",
+          "canonical": "48",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "34",
+          "canonical": "34",
+          "aliases": [],
+          "popularity": 9880
+        },
+        {
+          "id": "38",
+          "canonical": "38",
+          "aliases": [],
+          "popularity": 9870
+        },
+        {
+          "id": "46",
+          "canonical": "46",
+          "aliases": [],
+          "popularity": 9860
+        },
+        {
+          "id": "52",
+          "canonical": "52",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "54",
+          "canonical": "54",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "56",
+          "canonical": "56",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "58",
+          "canonical": "58",
+          "aliases": [],
+          "popularity": 982,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "58",
+      "family": "math-number-pick",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-type-of-cloud",
+      "prompt": "Name a type of cloud.",
+      "tags": [
+        "genre:science-math",
+        "source:World Meteorological Organization cloud types, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "cumulus",
+          "canonical": "Cumulus",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "cirrus",
+          "canonical": "Cirrus",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "stratus",
+          "canonical": "Stratus",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "cumulonimbus",
+          "canonical": "Cumulonimbus",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "nimbus",
+          "canonical": "Nimbus",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "altocumulus",
+          "canonical": "Altocumulus",
+          "aliases": [],
+          "popularity": 29850
+        },
+        {
+          "id": "altostratus",
+          "canonical": "Altostratus",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "cirrostratus",
+          "canonical": "Cirrostratus",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "cirrocumulus",
+          "canonical": "Cirrocumulus",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "nimbostratus",
+          "canonical": "Nimbostratus",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "stratocumulus",
+          "canonical": "Stratocumulus",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "storm-cloud",
+          "canonical": "Storm cloud",
+          "aliases": [
+            "Thundercloud"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "rain-cloud",
+          "canonical": "Rain cloud",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "funnel-cloud",
+          "canonical": "Funnel cloud",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "fog",
+          "canonical": "Fog",
+          "aliases": [],
+          "popularity": 9860
+        },
+        {
+          "id": "mammatus",
+          "canonical": "Mammatus",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "lenticular",
+          "canonical": "Lenticular",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "shelf-cloud",
+          "canonical": "Shelf cloud",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "wall-cloud",
+          "canonical": "Wall cloud",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "roll-cloud",
+          "canonical": "Roll cloud",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "contrail",
+          "canonical": "Contrail",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "mushroom-cloud",
+          "canonical": "Mushroom cloud",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "cumulus-congestus",
+          "canonical": "Cumulus congestus",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "anvil-cloud",
+          "canonical": "Anvil cloud",
+          "aliases": [
+            "Incus"
+          ],
+          "popularity": 9770
+        },
+        {
+          "id": "fair-weather-cloud",
+          "canonical": "Fair-weather cloud",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "pyrocumulus",
+          "canonical": "Pyrocumulus",
+          "aliases": [
+            "Fire cloud"
+          ],
+          "popularity": 9750
+        },
+        {
+          "id": "noctilucent",
+          "canonical": "Noctilucent",
+          "aliases": [],
+          "popularity": 2922
+        },
+        {
+          "id": "nacreous",
+          "canonical": "Nacreous",
+          "aliases": [
+            "Polar stratospheric cloud",
+            "Mother-of-pearl cloud"
+          ],
+          "popularity": 2919
+        },
+        {
+          "id": "asperitas",
+          "canonical": "Asperitas",
+          "aliases": [],
+          "popularity": 2916
+        },
+        {
+          "id": "kelvin-helmholtz",
+          "canonical": "Kelvin-Helmholtz",
+          "aliases": [
+            "Fluctus"
+          ],
+          "popularity": 2913
+        },
+        {
+          "id": "pileus",
+          "canonical": "Pileus",
+          "aliases": [
+            "Cap cloud"
+          ],
+          "popularity": 2910
+        },
+        {
+          "id": "arcus",
+          "canonical": "Arcus",
+          "aliases": [],
+          "popularity": 2907
+        },
+        {
+          "id": "virga",
+          "canonical": "Virga",
+          "aliases": [],
+          "popularity": 2904
+        },
+        {
+          "id": "undulatus",
+          "canonical": "Undulatus",
+          "aliases": [],
+          "popularity": 2901
+        },
+        {
+          "id": "castellanus",
+          "canonical": "Castellanus",
+          "aliases": [],
+          "popularity": 2898
+        },
+        {
+          "id": "fractus",
+          "canonical": "Fractus",
+          "aliases": [],
+          "popularity": 2895
+        },
+        {
+          "id": "velum",
+          "canonical": "Velum",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "pannus",
+          "canonical": "Pannus",
+          "aliases": [],
+          "popularity": 2889
+        },
+        {
+          "id": "tuba",
+          "canonical": "Tuba",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "lacunosus",
+          "canonical": "Lacunosus",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "morning-glory-cloud",
+          "canonical": "Morning Glory cloud",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "hole-punch-cloud",
+          "canonical": "Hole-punch cloud",
+          "aliases": [
+            "Fallstreak hole"
+          ],
+          "popularity": 2877
+        },
+        {
+          "id": "banner-cloud",
+          "canonical": "Banner cloud",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "flammagenitus",
+          "canonical": "Flammagenitus",
+          "aliases": [],
+          "popularity": 957
+        },
+        {
+          "id": "homogenitus",
+          "canonical": "Homogenitus",
+          "aliases": [],
+          "popularity": 956
+        },
+        {
+          "id": "cataractagenitus",
+          "canonical": "Cataractagenitus",
+          "aliases": [],
+          "popularity": 955
+        },
+        {
+          "id": "silvagenitus",
+          "canonical": "Silvagenitus",
+          "aliases": [],
+          "popularity": 954
+        },
+        {
+          "id": "murus",
+          "canonical": "Murus",
+          "aliases": [],
+          "popularity": 953
+        },
+        {
+          "id": "cauda",
+          "canonical": "Cauda",
+          "aliases": [],
+          "popularity": 952,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "cauda",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-part-of-a-cell",
+      "prompt": "Name a part of a cell.",
+      "tags": [
+        "genre:science-math",
+        "source:cell biology (organelles and structures), Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "nucleus",
+          "canonical": "Nucleus",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "mitochondria",
+          "canonical": "Mitochondria",
+          "aliases": [
+            "Mitochondrion",
+            "Powerhouse of the cell"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "cell-membrane",
+          "canonical": "Cell membrane",
+          "aliases": [
+            "Plasma membrane"
+          ],
+          "popularity": 99800
+        },
+        {
+          "id": "cytoplasm",
+          "canonical": "Cytoplasm",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "ribosome",
+          "canonical": "Ribosome",
+          "aliases": [
+            "Ribosomes"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "cell-wall",
+          "canonical": "Cell wall",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "chloroplast",
+          "canonical": "Chloroplast",
+          "aliases": [
+            "Chloroplasts"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "golgi-apparatus",
+          "canonical": "Golgi apparatus",
+          "aliases": [
+            "Golgi body",
+            "Golgi"
+          ],
+          "popularity": 29790
+        },
+        {
+          "id": "endoplasmic-reticulum",
+          "canonical": "Endoplasmic reticulum",
+          "aliases": [
+            "ER"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "vacuole",
+          "canonical": "Vacuole",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "lysosome",
+          "canonical": "Lysosome",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "dna",
+          "canonical": "DNA",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "nucleolus",
+          "canonical": "Nucleolus",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "chromosome",
+          "canonical": "Chromosome",
+          "aliases": [
+            "Chromosomes"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "nuclear-membrane",
+          "canonical": "Nuclear membrane",
+          "aliases": [
+            "Nuclear envelope"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "rough-er",
+          "canonical": "Rough ER",
+          "aliases": [
+            "Rough endoplasmic reticulum"
+          ],
+          "popularity": 29550
+        },
+        {
+          "id": "smooth-er",
+          "canonical": "Smooth ER",
+          "aliases": [
+            "Smooth endoplasmic reticulum"
+          ],
+          "popularity": 29520
+        },
+        {
+          "id": "cytoskeleton",
+          "canonical": "Cytoskeleton",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "centriole",
+          "canonical": "Centriole",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "centrosome",
+          "canonical": "Centrosome",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "vesicle",
+          "canonical": "Vesicle",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "peroxisome",
+          "canonical": "Peroxisome",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "flagellum",
+          "canonical": "Flagellum",
+          "aliases": [
+            "Flagella"
+          ],
+          "popularity": 9780
+        },
+        {
+          "id": "cilia",
+          "canonical": "Cilia",
+          "aliases": [
+            "Cilium"
+          ],
+          "popularity": 9770
+        },
+        {
+          "id": "microtubule",
+          "canonical": "Microtubule",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "microfilament",
+          "canonical": "Microfilament",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "plasmid",
+          "canonical": "Plasmid",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "chromatin",
+          "canonical": "Chromatin",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "nuclear-pore",
+          "canonical": "Nuclear pore",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "cytosol",
+          "canonical": "Cytosol",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "central-vacuole",
+          "canonical": "Central vacuole",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "pili",
+          "canonical": "Pili",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "capsule",
+          "canonical": "Capsule",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "genes",
+          "canonical": "Genes",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "rna",
+          "canonical": "RNA",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "organelle",
+          "canonical": "Organelle",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "intermediate-filament",
+          "canonical": "Intermediate filament",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "thylakoid",
+          "canonical": "Thylakoid",
+          "aliases": [],
+          "popularity": 2889
+        },
+        {
+          "id": "stroma",
+          "canonical": "Stroma",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "grana",
+          "canonical": "Grana",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "cristae",
+          "canonical": "Cristae",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "matrix",
+          "canonical": "Matrix",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "amyloplast",
+          "canonical": "Amyloplast",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "chromoplast",
+          "canonical": "Chromoplast",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "leucoplast",
+          "canonical": "Leucoplast",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "glyoxysome",
+          "canonical": "Glyoxysome",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "plasmodesmata",
+          "canonical": "Plasmodesmata",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "desmosome",
+          "canonical": "Desmosome",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "tight-junction",
+          "canonical": "Tight junction",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "gap-junction",
+          "canonical": "Gap junction",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "microvilli",
+          "canonical": "Microvilli",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "glycocalyx",
+          "canonical": "Glycocalyx",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "proteasome",
+          "canonical": "Proteasome",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "spliceosome",
+          "canonical": "Spliceosome",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "nucleoid",
+          "canonical": "Nucleoid",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "endosome",
+          "canonical": "Endosome",
+          "aliases": [],
+          "popularity": 945
+        },
+        {
+          "id": "phagosome",
+          "canonical": "Phagosome",
+          "aliases": [],
+          "popularity": 944
+        },
+        {
+          "id": "contractile-vacuole",
+          "canonical": "Contractile vacuole",
+          "aliases": [],
+          "popularity": 943
+        },
+        {
+          "id": "eyespot",
+          "canonical": "Eyespot",
+          "aliases": [],
+          "popularity": 942
+        },
+        {
+          "id": "pellicle",
+          "canonical": "Pellicle",
+          "aliases": [],
+          "popularity": 941
+        },
+        {
+          "id": "mesosome",
+          "canonical": "Mesosome",
+          "aliases": [],
+          "popularity": 940,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "mesosome",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-disease-or-illness",
+      "prompt": "Name a disease or illness.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (common and well-known diseases)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "cancer",
+          "canonical": "Cancer",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "flu",
+          "canonical": "Flu",
+          "aliases": [
+            "Influenza"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "covid-19",
+          "canonical": "COVID-19",
+          "aliases": [
+            "COVID",
+            "Coronavirus"
+          ],
+          "popularity": 99800
+        },
+        {
+          "id": "cold",
+          "canonical": "Cold",
+          "aliases": [
+            "Common cold"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "diabetes",
+          "canonical": "Diabetes",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "chickenpox",
+          "canonical": "Chickenpox",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "measles",
+          "canonical": "Measles",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "asthma",
+          "canonical": "Asthma",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "strep-throat",
+          "canonical": "Strep throat",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "pneumonia",
+          "canonical": "Pneumonia",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "malaria",
+          "canonical": "Malaria",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "tuberculosis",
+          "canonical": "Tuberculosis",
+          "aliases": [
+            "TB"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "hiv",
+          "canonical": "HIV",
+          "aliases": [
+            "AIDS"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "alzheimer-s",
+          "canonical": "Alzheimer's",
+          "aliases": [
+            "Alzheimer's disease"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "heart-disease",
+          "canonical": "Heart disease",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "polio",
+          "canonical": "Polio",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "ebola",
+          "canonical": "Ebola",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "mumps",
+          "canonical": "Mumps",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "bronchitis",
+          "canonical": "Bronchitis",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "leukemia",
+          "canonical": "Leukemia",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "stomach-flu",
+          "canonical": "Stomach flu",
+          "aliases": [
+            "Gastroenteritis"
+          ],
+          "popularity": 29400
+        },
+        {
+          "id": "pink-eye",
+          "canonical": "Pink eye",
+          "aliases": [
+            "Conjunctivitis"
+          ],
+          "popularity": 29370
+        },
+        {
+          "id": "food-poisoning",
+          "canonical": "Food poisoning",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "ear-infection",
+          "canonical": "Ear infection",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "smallpox",
+          "canonical": "Smallpox",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "plague",
+          "canonical": "Plague",
+          "aliases": [
+            "Black Death",
+            "Bubonic plague"
+          ],
+          "popularity": 29250
+        },
+        {
+          "id": "rabies",
+          "canonical": "Rabies",
+          "aliases": [],
+          "popularity": 29220
+        },
+        {
+          "id": "arthritis",
+          "canonical": "Arthritis",
+          "aliases": [],
+          "popularity": 29190
+        },
+        {
+          "id": "dengue",
+          "canonical": "Dengue",
+          "aliases": [
+            "Dengue fever"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "cholera",
+          "canonical": "Cholera",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "typhoid",
+          "canonical": "Typhoid",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "hepatitis",
+          "canonical": "Hepatitis",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "lyme-disease",
+          "canonical": "Lyme disease",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "parkinson-s",
+          "canonical": "Parkinson's",
+          "aliases": [
+            "Parkinson's disease"
+          ],
+          "popularity": 9670
+        },
+        {
+          "id": "depression",
+          "canonical": "Depression",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "anxiety",
+          "canonical": "Anxiety",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "scurvy",
+          "canonical": "Scurvy",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "leprosy",
+          "canonical": "Leprosy",
+          "aliases": [
+            "Hansen's disease"
+          ],
+          "popularity": 9630
+        },
+        {
+          "id": "tetanus",
+          "canonical": "Tetanus",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "whooping-cough",
+          "canonical": "Whooping cough",
+          "aliases": [
+            "Pertussis"
+          ],
+          "popularity": 9610
+        },
+        {
+          "id": "mononucleosis",
+          "canonical": "Mononucleosis",
+          "aliases": [
+            "Mono"
+          ],
+          "popularity": 9600
+        },
+        {
+          "id": "shingles",
+          "canonical": "Shingles",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "sinus-infection",
+          "canonical": "Sinus infection",
+          "aliases": [
+            "Sinusitis"
+          ],
+          "popularity": 9580
+        },
+        {
+          "id": "appendicitis",
+          "canonical": "Appendicitis",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "migraine",
+          "canonical": "Migraine",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "stroke",
+          "canonical": "Stroke",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "lupus",
+          "canonical": "Lupus",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "celiac-disease",
+          "canonical": "Celiac disease",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "crohn-s-disease",
+          "canonical": "Crohn's disease",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "cystic-fibrosis",
+          "canonical": "Cystic fibrosis",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "sickle-cell",
+          "canonical": "Sickle cell",
+          "aliases": [
+            "Sickle cell anemia"
+          ],
+          "popularity": 9500
+        },
+        {
+          "id": "anemia",
+          "canonical": "Anemia",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "hypertension",
+          "canonical": "Hypertension",
+          "aliases": [
+            "High blood pressure"
+          ],
+          "popularity": 9480
+        },
+        {
+          "id": "obesity",
+          "canonical": "Obesity",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "epilepsy",
+          "canonical": "Epilepsy",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "multiple-sclerosis",
+          "canonical": "Multiple sclerosis",
+          "aliases": [
+            "MS"
+          ],
+          "popularity": 9450
+        },
+        {
+          "id": "als",
+          "canonical": "ALS",
+          "aliases": [
+            "Lou Gehrig's disease"
+          ],
+          "popularity": 9440
+        },
+        {
+          "id": "mad-cow-disease",
+          "canonical": "Mad cow disease",
+          "aliases": [],
+          "popularity": 9430
+        },
+        {
+          "id": "hand-foot-and-mouth-disease",
+          "canonical": "Hand, foot and mouth disease",
+          "aliases": [],
+          "popularity": 9420
+        },
+        {
+          "id": "zika",
+          "canonical": "Zika",
+          "aliases": [],
+          "popularity": 9410
+        },
+        {
+          "id": "rheumatic-fever",
+          "canonical": "Rheumatic fever",
+          "aliases": [],
+          "popularity": 9400
+        },
+        {
+          "id": "scarlet-fever",
+          "canonical": "Scarlet fever",
+          "aliases": [],
+          "popularity": 9390
+        },
+        {
+          "id": "yellow-fever",
+          "canonical": "Yellow fever",
+          "aliases": [],
+          "popularity": 9380
+        },
+        {
+          "id": "bird-flu",
+          "canonical": "Bird flu",
+          "aliases": [
+            "Avian flu"
+          ],
+          "popularity": 9370
+        },
+        {
+          "id": "swine-flu",
+          "canonical": "Swine flu",
+          "aliases": [
+            "H1N1"
+          ],
+          "popularity": 9360
+        },
+        {
+          "id": "leptospirosis",
+          "canonical": "Leptospirosis",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "rat-lungworm",
+          "canonical": "Rat lungworm",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "diphtheria",
+          "canonical": "Diphtheria",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "rubella",
+          "canonical": "Rubella",
+          "aliases": [
+            "German measles"
+          ],
+          "popularity": 2796
+        },
+        {
+          "id": "encephalitis",
+          "canonical": "Encephalitis",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "meningitis",
+          "canonical": "Meningitis",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "sepsis",
+          "canonical": "Sepsis",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "gout",
+          "canonical": "Gout",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "osteoporosis",
+          "canonical": "Osteoporosis",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "glaucoma",
+          "canonical": "Glaucoma",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "cataracts",
+          "canonical": "Cataracts",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "psoriasis",
+          "canonical": "Psoriasis",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "eczema",
+          "canonical": "Eczema",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "huntington-s-disease",
+          "canonical": "Huntington's disease",
+          "aliases": [],
+          "popularity": 2766
+        },
+        {
+          "id": "muscular-dystrophy",
+          "canonical": "Muscular dystrophy",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "hemophilia",
+          "canonical": "Hemophilia",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "tay-sachs",
+          "canonical": "Tay-Sachs",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "narcolepsy",
+          "canonical": "Narcolepsy",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "vertigo",
+          "canonical": "Vertigo",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "tinnitus",
+          "canonical": "Tinnitus",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "ringworm",
+          "canonical": "Ringworm",
+          "aliases": [],
+          "popularity": 2745
+        },
+        {
+          "id": "athlete-s-foot",
+          "canonical": "Athlete's foot",
+          "aliases": [],
+          "popularity": 2742
+        },
+        {
+          "id": "lice",
+          "canonical": "Lice",
+          "aliases": [],
+          "popularity": 2739
+        },
+        {
+          "id": "scabies",
+          "canonical": "Scabies",
+          "aliases": [],
+          "popularity": 2736
+        },
+        {
+          "id": "pinworm",
+          "canonical": "Pinworm",
+          "aliases": [],
+          "popularity": 2733
+        },
+        {
+          "id": "giardia",
+          "canonical": "Giardia",
+          "aliases": [],
+          "popularity": 2730
+        },
+        {
+          "id": "botulism",
+          "canonical": "Botulism",
+          "aliases": [],
+          "popularity": 2727
+        },
+        {
+          "id": "salmonella",
+          "canonical": "Salmonella",
+          "aliases": [],
+          "popularity": 2724
+        },
+        {
+          "id": "e-coli",
+          "canonical": "E. coli",
+          "aliases": [],
+          "popularity": 2721
+        },
+        {
+          "id": "listeria",
+          "canonical": "Listeria",
+          "aliases": [],
+          "popularity": 2718
+        },
+        {
+          "id": "norovirus",
+          "canonical": "Norovirus",
+          "aliases": [],
+          "popularity": 2715
+        },
+        {
+          "id": "mrsa",
+          "canonical": "MRSA",
+          "aliases": [],
+          "popularity": 2712
+        },
+        {
+          "id": "kawasaki-disease",
+          "canonical": "Kawasaki disease",
+          "aliases": [],
+          "popularity": 2709
+        },
+        {
+          "id": "kuru",
+          "canonical": "Kuru",
+          "aliases": [],
+          "popularity": 902
+        },
+        {
+          "id": "chagas-disease",
+          "canonical": "Chagas disease",
+          "aliases": [],
+          "popularity": 901
+        },
+        {
+          "id": "sleeping-sickness",
+          "canonical": "Sleeping sickness",
+          "aliases": [],
+          "popularity": 900
+        },
+        {
+          "id": "elephantiasis",
+          "canonical": "Elephantiasis",
+          "aliases": [],
+          "popularity": 899
+        },
+        {
+          "id": "ergotism",
+          "canonical": "Ergotism",
+          "aliases": [],
+          "popularity": 898
+        },
+        {
+          "id": "fatal-familial-insomnia",
+          "canonical": "Fatal familial insomnia",
+          "aliases": [],
+          "popularity": 897,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "fatal-familial-insomnia",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-snake",
+      "prompt": "Name a snake.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (snake species and kinds)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "python",
+          "canonical": "Python",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "cobra",
+          "canonical": "Cobra",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "rattlesnake",
+          "canonical": "Rattlesnake",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "anaconda",
+          "canonical": "Anaconda",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "boa-constrictor",
+          "canonical": "Boa constrictor",
+          "aliases": [
+            "Boa"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "garter-snake",
+          "canonical": "Garter snake",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "king-cobra",
+          "canonical": "King cobra",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "black-mamba",
+          "canonical": "Black mamba",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "viper",
+          "canonical": "Viper",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "copperhead",
+          "canonical": "Copperhead",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "cottonmouth",
+          "canonical": "Cottonmouth",
+          "aliases": [
+            "Water moccasin"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "coral-snake",
+          "canonical": "Coral snake",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "corn-snake",
+          "canonical": "Corn snake",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "king-snake",
+          "canonical": "King snake",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "ball-python",
+          "canonical": "Ball python",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "green-mamba",
+          "canonical": "Green mamba",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "sea-snake",
+          "canonical": "Sea snake",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "brown-tree-snake",
+          "canonical": "Brown tree snake",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "taipan",
+          "canonical": "Taipan",
+          "aliases": [
+            "Inland taipan"
+          ],
+          "popularity": 29460
+        },
+        {
+          "id": "milk-snake",
+          "canonical": "Milk snake",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "rat-snake",
+          "canonical": "Rat snake",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "burmese-python",
+          "canonical": "Burmese python",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "reticulated-python",
+          "canonical": "Reticulated python",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "grass-snake",
+          "canonical": "Grass snake",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "adder",
+          "canonical": "Adder",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "asp",
+          "canonical": "Asp",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "krait",
+          "canonical": "Krait",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "bushmaster",
+          "canonical": "Bushmaster",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "fer-de-lance",
+          "canonical": "Fer-de-lance",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "gaboon-viper",
+          "canonical": "Gaboon viper",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "puff-adder",
+          "canonical": "Puff adder",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "pit-viper",
+          "canonical": "Pit viper",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "sidewinder",
+          "canonical": "Sidewinder",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "diamondback",
+          "canonical": "Diamondback",
+          "aliases": [
+            "Eastern diamondback"
+          ],
+          "popularity": 9670
+        },
+        {
+          "id": "mojave-rattlesnake",
+          "canonical": "Mojave rattlesnake",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "timber-rattlesnake",
+          "canonical": "Timber rattlesnake",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "hognose-snake",
+          "canonical": "Hognose snake",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "gopher-snake",
+          "canonical": "Gopher snake",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "bull-snake",
+          "canonical": "Bull snake",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "black-racer",
+          "canonical": "Black racer",
+          "aliases": [
+            "Racer"
+          ],
+          "popularity": 9610
+        },
+        {
+          "id": "coachwhip",
+          "canonical": "Coachwhip",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "indigo-snake",
+          "canonical": "Indigo snake",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "green-tree-python",
+          "canonical": "Green tree python",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "emerald-tree-boa",
+          "canonical": "Emerald tree boa",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "rubber-boa",
+          "canonical": "Rubber boa",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "rosy-boa",
+          "canonical": "Rosy boa",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "sand-boa",
+          "canonical": "Sand boa",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "eastern-brown-snake",
+          "canonical": "Eastern brown snake",
+          "aliases": [
+            "Brown snake"
+          ],
+          "popularity": 9530
+        },
+        {
+          "id": "tiger-snake",
+          "canonical": "Tiger snake",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "death-adder",
+          "canonical": "Death adder",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "boomslang",
+          "canonical": "Boomslang",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "mangrove-snake",
+          "canonical": "Mangrove snake",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "flying-snake",
+          "canonical": "Flying snake",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "blind-snake",
+          "canonical": "Blind snake",
+          "aliases": [
+            "Brahminy blind snake"
+          ],
+          "popularity": 9470
+        },
+        {
+          "id": "yellow-bellied-sea-snake",
+          "canonical": "Yellow-bellied sea snake",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "titanoboa",
+          "canonical": "Titanoboa",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "basilisk",
+          "canonical": "Basilisk",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "nagini",
+          "canonical": "Nagini",
+          "aliases": [],
+          "popularity": 9430
+        },
+        {
+          "id": "saw-scaled-viper",
+          "canonical": "Saw-scaled viper",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "russell-s-viper",
+          "canonical": "Russell's viper",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "horned-viper",
+          "canonical": "Horned viper",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "rhinoceros-viper",
+          "canonical": "Rhinoceros viper",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "bush-viper",
+          "canonical": "Bush viper",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "eyelash-viper",
+          "canonical": "Eyelash viper",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "massasauga",
+          "canonical": "Massasauga",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "water-snake",
+          "canonical": "Water snake",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "ribbon-snake",
+          "canonical": "Ribbon snake",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "ring-necked-snake",
+          "canonical": "Ring-necked snake",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "worm-snake",
+          "canonical": "Worm snake",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "mud-snake",
+          "canonical": "Mud snake",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "rainbow-snake",
+          "canonical": "Rainbow snake",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "pine-snake",
+          "canonical": "Pine snake",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "vine-snake",
+          "canonical": "Vine snake",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "twig-snake",
+          "canonical": "Twig snake",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "wolf-snake",
+          "canonical": "Wolf snake",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "cat-snake",
+          "canonical": "Cat snake",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "egg-eating-snake",
+          "canonical": "Egg-eating snake",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "spitting-cobra",
+          "canonical": "Spitting cobra",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "monocled-cobra",
+          "canonical": "Monocled cobra",
+          "aliases": [],
+          "popularity": 2766
+        },
+        {
+          "id": "banded-krait",
+          "canonical": "Banded krait",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "sea-krait",
+          "canonical": "Sea krait",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "olive-python",
+          "canonical": "Olive python",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "carpet-python",
+          "canonical": "Carpet python",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "blood-python",
+          "canonical": "Blood python",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "children-s-python",
+          "canonical": "Children's python",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "amethystine-python",
+          "canonical": "Amethystine python",
+          "aliases": [],
+          "popularity": 2745
+        },
+        {
+          "id": "barbados-threadsnake",
+          "canonical": "Barbados threadsnake",
+          "aliases": [],
+          "popularity": 914
+        },
+        {
+          "id": "sunbeam-snake",
+          "canonical": "Sunbeam snake",
+          "aliases": [],
+          "popularity": 913
+        },
+        {
+          "id": "wart-snake",
+          "canonical": "Wart snake",
+          "aliases": [],
+          "popularity": 912
+        },
+        {
+          "id": "kukri-snake",
+          "canonical": "Kukri snake",
+          "aliases": [],
+          "popularity": 911
+        },
+        {
+          "id": "shieldtail",
+          "canonical": "Shieldtail",
+          "aliases": [],
+          "popularity": 910
+        },
+        {
+          "id": "calabar-python",
+          "canonical": "Calabar python",
+          "aliases": [],
+          "popularity": 909,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "calabar-python",
+      "dailyFrom": "2026-12-10"
+    },
+    {
+      "id": "science-math-monkey-or-ape",
+      "prompt": "Name a monkey or ape.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (primates)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "gorilla",
+          "canonical": "Gorilla",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "chimpanzee",
+          "canonical": "Chimpanzee",
+          "aliases": [
+            "Chimp"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "orangutan",
+          "canonical": "Orangutan",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "baboon",
+          "canonical": "Baboon",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "bonobo",
+          "canonical": "Bonobo",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "capuchin",
+          "canonical": "Capuchin",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "spider-monkey",
+          "canonical": "Spider monkey",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "gibbon",
+          "canonical": "Gibbon",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "howler-monkey",
+          "canonical": "Howler monkey",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "mandrill",
+          "canonical": "Mandrill",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "macaque",
+          "canonical": "Macaque",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "squirrel-monkey",
+          "canonical": "Squirrel monkey",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "snow-monkey",
+          "canonical": "Snow monkey",
+          "aliases": [
+            "Japanese macaque"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "marmoset",
+          "canonical": "Marmoset",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "tamarin",
+          "canonical": "Tamarin",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "rhesus-monkey",
+          "canonical": "Rhesus monkey",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "proboscis-monkey",
+          "canonical": "Proboscis monkey",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "silverback",
+          "canonical": "Silverback",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "human",
+          "canonical": "Human",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "golden-lion-tamarin",
+          "canonical": "Golden lion tamarin",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "colobus",
+          "canonical": "Colobus",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "vervet-monkey",
+          "canonical": "Vervet monkey",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "langur",
+          "canonical": "Langur",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "gelada",
+          "canonical": "Gelada",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "titi-monkey",
+          "canonical": "Titi monkey",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "uakari",
+          "canonical": "Uakari",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "saki-monkey",
+          "canonical": "Saki monkey",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "woolly-monkey",
+          "canonical": "Woolly monkey",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "owl-monkey",
+          "canonical": "Owl monkey",
+          "aliases": [
+            "Night monkey"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "siamang",
+          "canonical": "Siamang",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "golden-snub-nosed-monkey",
+          "canonical": "Golden snub-nosed monkey",
+          "aliases": [
+            "Snub-nosed monkey"
+          ],
+          "popularity": 9700
+        },
+        {
+          "id": "barbary-macaque",
+          "canonical": "Barbary macaque",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "pygmy-marmoset",
+          "canonical": "Pygmy marmoset",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "cotton-top-tamarin",
+          "canonical": "Cotton-top tamarin",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "emperor-tamarin",
+          "canonical": "Emperor tamarin",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "drill",
+          "canonical": "Drill",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "patas-monkey",
+          "canonical": "Patas monkey",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "mangabey",
+          "canonical": "Mangabey",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "guenon",
+          "canonical": "Guenon",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "hanuman-langur",
+          "canonical": "Hanuman langur",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "muriqui",
+          "canonical": "Muriqui",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "douc",
+          "canonical": "Douc",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "talapoin",
+          "canonical": "Talapoin",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "allen-s-swamp-monkey",
+          "canonical": "Allen's swamp monkey",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "de-brazza-s-monkey",
+          "canonical": "De Brazza's monkey",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "diana-monkey",
+          "canonical": "Diana monkey",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "mona-monkey",
+          "canonical": "Mona monkey",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "red-colobus",
+          "canonical": "Red colobus",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "black-and-white-colobus",
+          "canonical": "Black-and-white colobus",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "hamadryas-baboon",
+          "canonical": "Hamadryas baboon",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "olive-baboon",
+          "canonical": "Olive baboon",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "chacma-baboon",
+          "canonical": "Chacma baboon",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "lion-tailed-macaque",
+          "canonical": "Lion-tailed macaque",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "crab-eating-macaque",
+          "canonical": "Crab-eating macaque",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "bonnet-macaque",
+          "canonical": "Bonnet macaque",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "toque-macaque",
+          "canonical": "Toque macaque",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "hoolock-gibbon",
+          "canonical": "Hoolock gibbon",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "lar-gibbon",
+          "canonical": "Lar gibbon",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "bornean-orangutan",
+          "canonical": "Bornean orangutan",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "sumatran-orangutan",
+          "canonical": "Sumatran orangutan",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "tapanuli-orangutan",
+          "canonical": "Tapanuli orangutan",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "mountain-gorilla",
+          "canonical": "Mountain gorilla",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "lowland-gorilla",
+          "canonical": "Lowland gorilla",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "gigantopithecus",
+          "canonical": "Gigantopithecus",
+          "aliases": [],
+          "popularity": 937
+        },
+        {
+          "id": "kipunji",
+          "canonical": "Kipunji",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "bald-uakari",
+          "canonical": "Bald uakari",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "tonkin-snub-nosed-monkey",
+          "canonical": "Tonkin snub-nosed monkey",
+          "aliases": [],
+          "popularity": 934
+        },
+        {
+          "id": "sclater-s-guenon",
+          "canonical": "Sclater's guenon",
+          "aliases": [],
+          "popularity": 933
+        },
+        {
+          "id": "golden-mantled-tamarin",
+          "canonical": "Golden-mantled tamarin",
+          "aliases": [],
+          "popularity": 932,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "golden-mantled-tamarin",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-horse-breed",
+      "prompt": "Name a horse breed.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (horse breeds)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "arabian",
+          "canonical": "Arabian",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "thoroughbred",
+          "canonical": "Thoroughbred",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "mustang",
+          "canonical": "Mustang",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "clydesdale",
+          "canonical": "Clydesdale",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "quarter-horse",
+          "canonical": "Quarter Horse",
+          "aliases": [
+            "American Quarter Horse"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "pony",
+          "canonical": "Pony",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "shetland-pony",
+          "canonical": "Shetland pony",
+          "aliases": [
+            "Shetland"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "appaloosa",
+          "canonical": "Appaloosa",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "paint-horse",
+          "canonical": "Paint horse",
+          "aliases": [
+            "Paint",
+            "Pinto"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "palomino",
+          "canonical": "Palomino",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "friesian",
+          "canonical": "Friesian",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "morgan",
+          "canonical": "Morgan",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "tennessee-walker",
+          "canonical": "Tennessee Walker",
+          "aliases": [
+            "Tennessee Walking Horse"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "percheron",
+          "canonical": "Percheron",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "shire",
+          "canonical": "Shire",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "belgian",
+          "canonical": "Belgian",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "andalusian",
+          "canonical": "Andalusian",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "lipizzaner",
+          "canonical": "Lipizzaner",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "miniature-horse",
+          "canonical": "Miniature horse",
+          "aliases": [
+            "Mini horse"
+          ],
+          "popularity": 29460
+        },
+        {
+          "id": "icelandic-horse",
+          "canonical": "Icelandic horse",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "welsh-pony",
+          "canonical": "Welsh pony",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "draft-horse",
+          "canonical": "Draft horse",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "haflinger",
+          "canonical": "Haflinger",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "hanoverian",
+          "canonical": "Hanoverian",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "akhal-teke",
+          "canonical": "Akhal-Teke",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "standardbred",
+          "canonical": "Standardbred",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "saddlebred",
+          "canonical": "Saddlebred",
+          "aliases": [
+            "American Saddlebred"
+          ],
+          "popularity": 9740
+        },
+        {
+          "id": "paso-fino",
+          "canonical": "Paso Fino",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "peruvian-paso",
+          "canonical": "Peruvian Paso",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "lusitano",
+          "canonical": "Lusitano",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "marwari",
+          "canonical": "Marwari",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "mongolian-horse",
+          "canonical": "Mongolian horse",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "przewalski-s-horse",
+          "canonical": "Przewalski's horse",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "gypsy-vanner",
+          "canonical": "Gypsy Vanner",
+          "aliases": [
+            "Gypsy horse"
+          ],
+          "popularity": 9670
+        },
+        {
+          "id": "connemara-pony",
+          "canonical": "Connemara pony",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "dartmouth-pony",
+          "canonical": "Dartmouth pony",
+          "aliases": [
+            "Dartmoor pony"
+          ],
+          "popularity": 9650
+        },
+        {
+          "id": "exmoor-pony",
+          "canonical": "Exmoor pony",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "fjord-horse",
+          "canonical": "Fjord horse",
+          "aliases": [
+            "Norwegian Fjord"
+          ],
+          "popularity": 9630
+        },
+        {
+          "id": "holsteiner",
+          "canonical": "Holsteiner",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "trakehner",
+          "canonical": "Trakehner",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "oldenburg",
+          "canonical": "Oldenburg",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "warmblood",
+          "canonical": "Warmblood",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "dutch-warmblood",
+          "canonical": "Dutch Warmblood",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "missouri-fox-trotter",
+          "canonical": "Missouri Fox Trotter",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "rocky-mountain-horse",
+          "canonical": "Rocky Mountain Horse",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "chincoteague-pony",
+          "canonical": "Chincoteague pony",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "brumby",
+          "canonical": "Brumby",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "criollo",
+          "canonical": "Criollo",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "mangalarga-marchador",
+          "canonical": "Mangalarga Marchador",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "falabella",
+          "canonical": "Falabella",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "suffolk-punch",
+          "canonical": "Suffolk Punch",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "cob",
+          "canonical": "Cob",
+          "aliases": [
+            "Welsh cob"
+          ],
+          "popularity": 9490
+        },
+        {
+          "id": "selle-francais",
+          "canonical": "Selle Français",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "knabstrupper",
+          "canonical": "Knabstrupper",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "kladruber",
+          "canonical": "Kladruber",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "furioso",
+          "canonical": "Furioso",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "camargue",
+          "canonical": "Camargue",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "barb",
+          "canonical": "Barb",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "boulonnais",
+          "canonical": "Boulonnais",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "ardennes",
+          "canonical": "Ardennes",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "comtois",
+          "canonical": "Comtois",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "breton",
+          "canonical": "Breton",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "noriker",
+          "canonical": "Noriker",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "kathiawari",
+          "canonical": "Kathiawari",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "karabakh",
+          "canonical": "Karabakh",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "turkmen",
+          "canonical": "Turkmen",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "yakutian-horse",
+          "canonical": "Yakutian horse",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "kiso-horse",
+          "canonical": "Kiso horse",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "dosanko",
+          "canonical": "Dosanko",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "misaki-horse",
+          "canonical": "Misaki horse",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "sable-island-horse",
+          "canonical": "Sable Island horse",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "banker-horse",
+          "canonical": "Banker horse",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "kiger-mustang",
+          "canonical": "Kiger Mustang",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "spanish-mustang",
+          "canonical": "Spanish Mustang",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "florida-cracker",
+          "canonical": "Florida Cracker",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "canadian-horse",
+          "canonical": "Canadian horse",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "nokota",
+          "canonical": "Nokota",
+          "aliases": [],
+          "popularity": 924
+        },
+        {
+          "id": "banei",
+          "canonical": "Banei",
+          "aliases": [],
+          "popularity": 923
+        },
+        {
+          "id": "galiceno",
+          "canonical": "Galiceno",
+          "aliases": [],
+          "popularity": 922
+        },
+        {
+          "id": "waler",
+          "canonical": "Waler",
+          "aliases": [],
+          "popularity": 921
+        },
+        {
+          "id": "dales-pony",
+          "canonical": "Dales pony",
+          "aliases": [],
+          "popularity": 920
+        },
+        {
+          "id": "hackney",
+          "canonical": "Hackney",
+          "aliases": [],
+          "popularity": 919,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "hackney",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-famous-female-scientist",
+      "prompt": "Name a famous female scientist.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (famous women in science)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "marie-curie",
+          "canonical": "Marie Curie",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "rosalind-franklin",
+          "canonical": "Rosalind Franklin",
+          "aliases": [],
+          "popularity": 99900
+        },
+        {
+          "id": "jane-goodall",
+          "canonical": "Jane Goodall",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "ada-lovelace",
+          "canonical": "Ada Lovelace",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "katherine-johnson",
+          "canonical": "Katherine Johnson",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "sally-ride",
+          "canonical": "Sally Ride",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "mae-jemison",
+          "canonical": "Mae Jemison",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "rachel-carson",
+          "canonical": "Rachel Carson",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "florence-nightingale",
+          "canonical": "Florence Nightingale",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "grace-hopper",
+          "canonical": "Grace Hopper",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "dorothy-vaughan",
+          "canonical": "Dorothy Vaughan",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "mary-jackson",
+          "canonical": "Mary Jackson",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "hedy-lamarr",
+          "canonical": "Hedy Lamarr",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "lise-meitner",
+          "canonical": "Lise Meitner",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "dian-fossey",
+          "canonical": "Dian Fossey",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "barbara-mcclintock",
+          "canonical": "Barbara McClintock",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "jennifer-doudna",
+          "canonical": "Jennifer Doudna",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "emmanuelle-charpentier",
+          "canonical": "Emmanuelle Charpentier",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "dorothy-hodgkin",
+          "canonical": "Dorothy Hodgkin",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "irene-joliot-curie",
+          "canonical": "Irène Joliot-Curie",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "chien-shiung-wu",
+          "canonical": "Chien-Shiung Wu",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "vera-rubin",
+          "canonical": "Vera Rubin",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "henrietta-leavitt",
+          "canonical": "Henrietta Leavitt",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "annie-jump-cannon",
+          "canonical": "Annie Jump Cannon",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "cecilia-payne-gaposchkin",
+          "canonical": "Cecilia Payne-Gaposchkin",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "jocelyn-bell-burnell",
+          "canonical": "Jocelyn Bell Burnell",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "margaret-hamilton",
+          "canonical": "Margaret Hamilton",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "katalin-kariko",
+          "canonical": "Katalin Karikó",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "tu-youyou",
+          "canonical": "Tu Youyou",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "gertrude-elion",
+          "canonical": "Gertrude Elion",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "rita-levi-montalcini",
+          "canonical": "Rita Levi-Montalcini",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "emmy-noether",
+          "canonical": "Emmy Noether",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "sophie-germain",
+          "canonical": "Sophie Germain",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "hypatia",
+          "canonical": "Hypatia",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "mary-anning",
+          "canonical": "Mary Anning",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "caroline-herschel",
+          "canonical": "Caroline Herschel",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "maria-mitchell",
+          "canonical": "Maria Mitchell",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "gerty-cori",
+          "canonical": "Gerty Cori",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "rosalyn-yalow",
+          "canonical": "Rosalyn Yalow",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "elizabeth-blackwell",
+          "canonical": "Elizabeth Blackwell",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "temple-grandin",
+          "canonical": "Temple Grandin",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "sylvia-earle",
+          "canonical": "Sylvia Earle",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "jane-cooke-wright",
+          "canonical": "Jane Cooke Wright",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "alice-ball",
+          "canonical": "Alice Ball",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "shirley-ann-jackson",
+          "canonical": "Shirley Ann Jackson",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "maryam-mirzakhani",
+          "canonical": "Maryam Mirzakhani",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "donna-strickland",
+          "canonical": "Donna Strickland",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "andrea-ghez",
+          "canonical": "Andrea Ghez",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "mary-somerville",
+          "canonical": "Mary Somerville",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "emilie-du-chatelet",
+          "canonical": "Émilie du Châtelet",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "ellen-ochoa",
+          "canonical": "Ellen Ochoa",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "valentina-tereshkova",
+          "canonical": "Valentina Tereshkova",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "kalpana-chawla",
+          "canonical": "Kalpana Chawla",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "eugenie-clark",
+          "canonical": "Eugenie Clark",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "birute-galdikas",
+          "canonical": "Biruté Galdikas",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "rachel-fuller-brown",
+          "canonical": "Rachel Fuller Brown",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "elizabeth-fulhame",
+          "canonical": "Elizabeth Fulhame",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "inge-lehmann",
+          "canonical": "Inge Lehmann",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "marie-tharp",
+          "canonical": "Marie Tharp",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "katharine-burr-blodgett",
+          "canonical": "Katharine Burr Blodgett",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "stephanie-kwolek",
+          "canonical": "Stephanie Kwolek",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "patricia-bath",
+          "canonical": "Patricia Bath",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "frances-arnold",
+          "canonical": "Frances Arnold",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "may-britt-moser",
+          "canonical": "May-Britt Moser",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "ada-yonath",
+          "canonical": "Ada Yonath",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "carolyn-bertozzi",
+          "canonical": "Carolyn Bertozzi",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "anne-l-huillier",
+          "canonical": "Anne L'Huillier",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "fei-fei-li",
+          "canonical": "Fei-Fei Li",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "kizzmekia-corbett",
+          "canonical": "Kizzmekia Corbett",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "nettie-stevens",
+          "canonical": "Nettie Stevens",
+          "aliases": [],
+          "popularity": 931
+        },
+        {
+          "id": "hertha-ayrton",
+          "canonical": "Hertha Ayrton",
+          "aliases": [],
+          "popularity": 930
+        },
+        {
+          "id": "williamina-fleming",
+          "canonical": "Williamina Fleming",
+          "aliases": [],
+          "popularity": 929
+        },
+        {
+          "id": "harriet-brooks",
+          "canonical": "Harriet Brooks",
+          "aliases": [],
+          "popularity": 928
+        },
+        {
+          "id": "ynes-mexia",
+          "canonical": "Ynes Mexia",
+          "aliases": [],
+          "popularity": 927,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "ynes-mexia",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-phone-brand",
+      "prompt": "Name a phone brand.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (smartphone and phone makers)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "apple",
+          "canonical": "Apple",
+          "aliases": [
+            "iPhone"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "samsung",
+          "canonical": "Samsung",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "google",
+          "canonical": "Google",
+          "aliases": [
+            "Pixel",
+            "Google Pixel"
+          ],
+          "popularity": 99800
+        },
+        {
+          "id": "motorola",
+          "canonical": "Motorola",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "lg",
+          "canonical": "LG",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "nokia",
+          "canonical": "Nokia",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "oneplus",
+          "canonical": "OnePlus",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "huawei",
+          "canonical": "Huawei",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "xiaomi",
+          "canonical": "Xiaomi",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "sony",
+          "canonical": "Sony",
+          "aliases": [
+            "Sony Xperia"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "blackberry",
+          "canonical": "BlackBerry",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "htc",
+          "canonical": "HTC",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "oppo",
+          "canonical": "Oppo",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "vivo",
+          "canonical": "Vivo",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "nothing",
+          "canonical": "Nothing",
+          "aliases": [
+            "Nothing Phone"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "alcatel",
+          "canonical": "Alcatel",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "zte",
+          "canonical": "ZTE",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "realme",
+          "canonical": "Realme",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "honor",
+          "canonical": "Honor",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "asus",
+          "canonical": "Asus",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "lenovo",
+          "canonical": "Lenovo",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "tecno",
+          "canonical": "Tecno",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "infinix",
+          "canonical": "Infinix",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "poco",
+          "canonical": "Poco",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "redmi",
+          "canonical": "Redmi",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "fairphone",
+          "canonical": "Fairphone",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "kyocera",
+          "canonical": "Kyocera",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "sharp",
+          "canonical": "Sharp",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "panasonic",
+          "canonical": "Panasonic",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "palm",
+          "canonical": "Palm",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "ericsson",
+          "canonical": "Ericsson",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "sony-ericsson",
+          "canonical": "Sony Ericsson",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "siemens",
+          "canonical": "Siemens",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "microsoft-lumia",
+          "canonical": "Microsoft Lumia",
+          "aliases": [
+            "Lumia"
+          ],
+          "popularity": 9670
+        },
+        {
+          "id": "tcl",
+          "canonical": "TCL",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "blu",
+          "canonical": "Blu",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "cat-phone",
+          "canonical": "Cat phone",
+          "aliases": [
+            "CAT"
+          ],
+          "popularity": 9640
+        },
+        {
+          "id": "doro",
+          "canonical": "Doro",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "jitterbug",
+          "canonical": "Jitterbug",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "meizu",
+          "canonical": "Meizu",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "itel",
+          "canonical": "Itel",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "micromax",
+          "canonical": "Micromax",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "lava",
+          "canonical": "Lava",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "karbonn",
+          "canonical": "Karbonn",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "gionee",
+          "canonical": "Gionee",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "coolpad",
+          "canonical": "Coolpad",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "sagem",
+          "canonical": "Sagem",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "vertu",
+          "canonical": "Vertu",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "essential",
+          "canonical": "Essential",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "light-phone",
+          "canonical": "Light Phone",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "punkt",
+          "canonical": "Punkt",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "fujitsu",
+          "canonical": "Fujitsu",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "nec",
+          "canonical": "NEC",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "casio",
+          "canonical": "Casio",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "danger",
+          "canonical": "Danger",
+          "aliases": [
+            "Sidekick"
+          ],
+          "popularity": 2838
+        },
+        {
+          "id": "handspring",
+          "canonical": "Handspring",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "kodak",
+          "canonical": "Kodak",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "yezz",
+          "canonical": "Yezz",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "ulefone",
+          "canonical": "Ulefone",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "doogee",
+          "canonical": "Doogee",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "oukitel",
+          "canonical": "Oukitel",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "benefon",
+          "canonical": "Benefon",
+          "aliases": [],
+          "popularity": 939
+        },
+        {
+          "id": "mitsubishi",
+          "canonical": "Mitsubishi",
+          "aliases": [],
+          "popularity": 938
+        },
+        {
+          "id": "sendo",
+          "canonical": "Sendo",
+          "aliases": [],
+          "popularity": 937
+        },
+        {
+          "id": "qtek",
+          "canonical": "Qtek",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "i-mate",
+          "canonical": "i-mate",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "wiko",
+          "canonical": "Wiko",
+          "aliases": [],
+          "popularity": 934,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "wiko",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-website",
+      "prompt": "Name a website.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (popular websites)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "google",
+          "canonical": "Google",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "youtube",
+          "canonical": "YouTube",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "amazon",
+          "canonical": "Amazon",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "instagram",
+          "canonical": "Instagram",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "tiktok",
+          "canonical": "TikTok",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "netflix",
+          "canonical": "Netflix",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "wikipedia",
+          "canonical": "Wikipedia",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "facebook",
+          "canonical": "Facebook",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "reddit",
+          "canonical": "Reddit",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "twitter",
+          "canonical": "Twitter",
+          "aliases": [
+            "X"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "chatgpt",
+          "canonical": "ChatGPT",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "pinterest",
+          "canonical": "Pinterest",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "roblox",
+          "canonical": "Roblox",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "spotify",
+          "canonical": "Spotify",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "snapchat",
+          "canonical": "Snapchat",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "twitch",
+          "canonical": "Twitch",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "discord",
+          "canonical": "Discord",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "ebay",
+          "canonical": "eBay",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "walmart",
+          "canonical": "Walmart",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "target",
+          "canonical": "Target",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "yahoo",
+          "canonical": "Yahoo",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "bing",
+          "canonical": "Bing",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "gmail",
+          "canonical": "Gmail",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "linkedin",
+          "canonical": "LinkedIn",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "zillow",
+          "canonical": "Zillow",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "quizlet",
+          "canonical": "Quizlet",
+          "aliases": [],
+          "popularity": 29250
+        },
+        {
+          "id": "canva",
+          "canonical": "Canva",
+          "aliases": [],
+          "popularity": 29220
+        },
+        {
+          "id": "google-classroom",
+          "canonical": "Google Classroom",
+          "aliases": [],
+          "popularity": 29190
+        },
+        {
+          "id": "coolmath-games",
+          "canonical": "Coolmath Games",
+          "aliases": [],
+          "popularity": 29160
+        },
+        {
+          "id": "khan-academy",
+          "canonical": "Khan Academy",
+          "aliases": [],
+          "popularity": 29130
+        },
+        {
+          "id": "craigslist",
+          "canonical": "Craigslist",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "etsy",
+          "canonical": "Etsy",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "shein",
+          "canonical": "Shein",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "temu",
+          "canonical": "Temu",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "nike",
+          "canonical": "Nike",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "apple",
+          "canonical": "Apple",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "microsoft",
+          "canonical": "Microsoft",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "outlook",
+          "canonical": "Outlook",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "hulu",
+          "canonical": "Hulu",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "disney",
+          "canonical": "Disney+",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "duolingo",
+          "canonical": "Duolingo",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "kahoot",
+          "canonical": "Kahoot",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "blooket",
+          "canonical": "Blooket",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "gimkit",
+          "canonical": "Gimkit",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "ixl",
+          "canonical": "IXL",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "desmos",
+          "canonical": "Desmos",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "wolfram-alpha",
+          "canonical": "Wolfram Alpha",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "chegg",
+          "canonical": "Chegg",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "course-hero",
+          "canonical": "Course Hero",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "grammarly",
+          "canonical": "Grammarly",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "turnitin",
+          "canonical": "Turnitin",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "schoology",
+          "canonical": "Schoology",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "canvas",
+          "canonical": "Canvas",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "powerschool",
+          "canonical": "PowerSchool",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "common-app",
+          "canonical": "Common App",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "college-board",
+          "canonical": "College Board",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "yelp",
+          "canonical": "Yelp",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "tripadvisor",
+          "canonical": "TripAdvisor",
+          "aliases": [],
+          "popularity": 9430
+        },
+        {
+          "id": "airbnb",
+          "canonical": "Airbnb",
+          "aliases": [],
+          "popularity": 9420
+        },
+        {
+          "id": "expedia",
+          "canonical": "Expedia",
+          "aliases": [],
+          "popularity": 9410
+        },
+        {
+          "id": "booking-com",
+          "canonical": "Booking.com",
+          "aliases": [],
+          "popularity": 9400
+        },
+        {
+          "id": "uber-eats",
+          "canonical": "Uber Eats",
+          "aliases": [],
+          "popularity": 9390
+        },
+        {
+          "id": "doordash",
+          "canonical": "DoorDash",
+          "aliases": [],
+          "popularity": 9380
+        },
+        {
+          "id": "grubhub",
+          "canonical": "GrubHub",
+          "aliases": [],
+          "popularity": 9370
+        },
+        {
+          "id": "imgur",
+          "canonical": "Imgur",
+          "aliases": [],
+          "popularity": 9360
+        },
+        {
+          "id": "tumblr",
+          "canonical": "Tumblr",
+          "aliases": [],
+          "popularity": 9350
+        },
+        {
+          "id": "quora",
+          "canonical": "Quora",
+          "aliases": [],
+          "popularity": 9340
+        },
+        {
+          "id": "stack-overflow",
+          "canonical": "Stack Overflow",
+          "aliases": [],
+          "popularity": 9330
+        },
+        {
+          "id": "github",
+          "canonical": "GitHub",
+          "aliases": [],
+          "popularity": 9320
+        },
+        {
+          "id": "medium",
+          "canonical": "Medium",
+          "aliases": [],
+          "popularity": 9310
+        },
+        {
+          "id": "substack",
+          "canonical": "Substack",
+          "aliases": [],
+          "popularity": 9300
+        },
+        {
+          "id": "weather-com",
+          "canonical": "Weather.com",
+          "aliases": [],
+          "popularity": 9290
+        },
+        {
+          "id": "espn",
+          "canonical": "ESPN",
+          "aliases": [],
+          "popularity": 9280
+        },
+        {
+          "id": "cnn",
+          "canonical": "CNN",
+          "aliases": [],
+          "popularity": 9270
+        },
+        {
+          "id": "fox-news",
+          "canonical": "Fox News",
+          "aliases": [],
+          "popularity": 9260
+        },
+        {
+          "id": "new-york-times",
+          "canonical": "New York Times",
+          "aliases": [
+            "NYT"
+          ],
+          "popularity": 9250
+        },
+        {
+          "id": "honolulu-civil-beat",
+          "canonical": "Honolulu Civil Beat",
+          "aliases": [
+            "Civil Beat"
+          ],
+          "popularity": 9240
+        },
+        {
+          "id": "star-advertiser",
+          "canonical": "Star-Advertiser",
+          "aliases": [
+            "Honolulu Star-Advertiser"
+          ],
+          "popularity": 9230
+        },
+        {
+          "id": "hawaii-news-now",
+          "canonical": "Hawaii News Now",
+          "aliases": [],
+          "popularity": 9220
+        },
+        {
+          "id": "slither-io",
+          "canonical": "Slither.io",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "agar-io",
+          "canonical": "Agar.io",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "krunker",
+          "canonical": "Krunker",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "poki",
+          "canonical": "Poki",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "crazygames",
+          "canonical": "CrazyGames",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "friv",
+          "canonical": "Friv",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "neal-fun",
+          "canonical": "Neal.fun",
+          "aliases": [],
+          "popularity": 2745
+        },
+        {
+          "id": "wordle",
+          "canonical": "Wordle",
+          "aliases": [],
+          "popularity": 2742
+        },
+        {
+          "id": "sporcle",
+          "canonical": "Sporcle",
+          "aliases": [],
+          "popularity": 2739
+        },
+        {
+          "id": "geoguessr",
+          "canonical": "GeoGuessr",
+          "aliases": [],
+          "popularity": 2736
+        },
+        {
+          "id": "letterboxd",
+          "canonical": "Letterboxd",
+          "aliases": [],
+          "popularity": 2733
+        },
+        {
+          "id": "goodreads",
+          "canonical": "Goodreads",
+          "aliases": [],
+          "popularity": 2730
+        },
+        {
+          "id": "genius",
+          "canonical": "Genius",
+          "aliases": [],
+          "popularity": 2727
+        },
+        {
+          "id": "urban-dictionary",
+          "canonical": "Urban Dictionary",
+          "aliases": [],
+          "popularity": 2724
+        },
+        {
+          "id": "know-your-meme",
+          "canonical": "Know Your Meme",
+          "aliases": [],
+          "popularity": 2721
+        },
+        {
+          "id": "fandom",
+          "canonical": "Fandom",
+          "aliases": [],
+          "popularity": 2718
+        },
+        {
+          "id": "imdb",
+          "canonical": "IMDb",
+          "aliases": [],
+          "popularity": 2715
+        },
+        {
+          "id": "rotten-tomatoes",
+          "canonical": "Rotten Tomatoes",
+          "aliases": [],
+          "popularity": 2712
+        },
+        {
+          "id": "steam",
+          "canonical": "Steam",
+          "aliases": [],
+          "popularity": 2709
+        },
+        {
+          "id": "epic-games",
+          "canonical": "Epic Games",
+          "aliases": [],
+          "popularity": 2706
+        },
+        {
+          "id": "nexus-mods",
+          "canonical": "Nexus Mods",
+          "aliases": [],
+          "popularity": 2703
+        },
+        {
+          "id": "archive-org",
+          "canonical": "Archive.org",
+          "aliases": [
+            "Internet Archive"
+          ],
+          "popularity": 2700
+        },
+        {
+          "id": "wayback-machine",
+          "canonical": "Wayback Machine",
+          "aliases": [],
+          "popularity": 2697
+        },
+        {
+          "id": "pastebin",
+          "canonical": "Pastebin",
+          "aliases": [],
+          "popularity": 2694
+        },
+        {
+          "id": "hacker-news",
+          "canonical": "Hacker News",
+          "aliases": [],
+          "popularity": 2691
+        },
+        {
+          "id": "product-hunt",
+          "canonical": "Product Hunt",
+          "aliases": [],
+          "popularity": 2688
+        },
+        {
+          "id": "behance",
+          "canonical": "Behance",
+          "aliases": [],
+          "popularity": 2685
+        },
+        {
+          "id": "dribbble",
+          "canonical": "Dribbble",
+          "aliases": [],
+          "popularity": 2682
+        },
+        {
+          "id": "deviantart",
+          "canonical": "DeviantArt",
+          "aliases": [],
+          "popularity": 2679
+        },
+        {
+          "id": "archive-of-our-own",
+          "canonical": "Archive of Our Own",
+          "aliases": [
+            "AO3"
+          ],
+          "popularity": 2676
+        },
+        {
+          "id": "wattpad",
+          "canonical": "Wattpad",
+          "aliases": [],
+          "popularity": 2673
+        },
+        {
+          "id": "webtoon",
+          "canonical": "Webtoon",
+          "aliases": [],
+          "popularity": 2670
+        },
+        {
+          "id": "crunchyroll",
+          "canonical": "Crunchyroll",
+          "aliases": [],
+          "popularity": 2667
+        },
+        {
+          "id": "bandcamp",
+          "canonical": "Bandcamp",
+          "aliases": [],
+          "popularity": 2664
+        },
+        {
+          "id": "soundcloud",
+          "canonical": "SoundCloud",
+          "aliases": [],
+          "popularity": 2661
+        },
+        {
+          "id": "neopets",
+          "canonical": "Neopets",
+          "aliases": [],
+          "popularity": 886
+        },
+        {
+          "id": "club-penguin",
+          "canonical": "Club Penguin",
+          "aliases": [],
+          "popularity": 885
+        },
+        {
+          "id": "webkinz",
+          "canonical": "Webkinz",
+          "aliases": [],
+          "popularity": 884
+        },
+        {
+          "id": "miniclip",
+          "canonical": "Miniclip",
+          "aliases": [],
+          "popularity": 883
+        },
+        {
+          "id": "addicting-games",
+          "canonical": "Addicting Games",
+          "aliases": [],
+          "popularity": 882
+        },
+        {
+          "id": "ask-jeeves",
+          "canonical": "Ask Jeeves",
+          "aliases": [],
+          "popularity": 881,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "ask-jeeves",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-3d-shape",
+      "prompt": "Name a 3D shape.",
+      "tags": [
+        "genre:science-math",
+        "source:geometry (solids), Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "cube",
+          "canonical": "Cube",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "sphere",
+          "canonical": "Sphere",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "pyramid",
+          "canonical": "Pyramid",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "cylinder",
+          "canonical": "Cylinder",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "cone",
+          "canonical": "Cone",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "rectangular-prism",
+          "canonical": "Rectangular prism",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "triangular-prism",
+          "canonical": "Triangular prism",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "prism",
+          "canonical": "Prism",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "cuboid",
+          "canonical": "Cuboid",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "square-pyramid",
+          "canonical": "Square pyramid",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "tetrahedron",
+          "canonical": "Tetrahedron",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "octahedron",
+          "canonical": "Octahedron",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "dodecahedron",
+          "canonical": "Dodecahedron",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "icosahedron",
+          "canonical": "Icosahedron",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "hexagonal-prism",
+          "canonical": "Hexagonal prism",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "torus",
+          "canonical": "Torus",
+          "aliases": [
+            "Donut"
+          ],
+          "popularity": 29550
+        },
+        {
+          "id": "hemisphere",
+          "canonical": "Hemisphere",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "pentagonal-prism",
+          "canonical": "Pentagonal prism",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "triangular-pyramid",
+          "canonical": "Triangular pyramid",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "pentagonal-pyramid",
+          "canonical": "Pentagonal pyramid",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "hexagonal-pyramid",
+          "canonical": "Hexagonal pyramid",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "ellipsoid",
+          "canonical": "Ellipsoid",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "spheroid",
+          "canonical": "Spheroid",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "polyhedron",
+          "canonical": "Polyhedron",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "platonic-solid",
+          "canonical": "Platonic solid",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "frustum",
+          "canonical": "Frustum",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "octagonal-prism",
+          "canonical": "Octagonal prism",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "cuboctahedron",
+          "canonical": "Cuboctahedron",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "parallelepiped",
+          "canonical": "Parallelepiped",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "trapezoidal-prism",
+          "canonical": "Trapezoidal prism",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "rhombohedron",
+          "canonical": "Rhombohedron",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "capsule",
+          "canonical": "Capsule",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "ovoid",
+          "canonical": "Ovoid",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "truncated-icosahedron",
+          "canonical": "Truncated icosahedron",
+          "aliases": [
+            "Soccer ball shape"
+          ],
+          "popularity": 2901
+        },
+        {
+          "id": "truncated-tetrahedron",
+          "canonical": "Truncated tetrahedron",
+          "aliases": [],
+          "popularity": 2898
+        },
+        {
+          "id": "truncated-octahedron",
+          "canonical": "Truncated octahedron",
+          "aliases": [],
+          "popularity": 2895
+        },
+        {
+          "id": "truncated-cube",
+          "canonical": "Truncated cube",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "rhombicuboctahedron",
+          "canonical": "Rhombicuboctahedron",
+          "aliases": [],
+          "popularity": 2889
+        },
+        {
+          "id": "icosidodecahedron",
+          "canonical": "Icosidodecahedron",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "stellated-octahedron",
+          "canonical": "Stellated octahedron",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "great-dodecahedron",
+          "canonical": "Great dodecahedron",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "small-stellated-dodecahedron",
+          "canonical": "Small stellated dodecahedron",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "antiprism",
+          "canonical": "Antiprism",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "bipyramid",
+          "canonical": "Bipyramid",
+          "aliases": [
+            "Dipyramid"
+          ],
+          "popularity": 2871
+        },
+        {
+          "id": "trapezohedron",
+          "canonical": "Trapezohedron",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "deltahedron",
+          "canonical": "Deltahedron",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "wedge",
+          "canonical": "Wedge",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "paraboloid",
+          "canonical": "Paraboloid",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "hyperboloid",
+          "canonical": "Hyperboloid",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "klein-bottle",
+          "canonical": "Klein bottle",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "mobius-strip",
+          "canonical": "Möbius strip",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "oloid",
+          "canonical": "Oloid",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "sphericon",
+          "canonical": "Sphericon",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "gomboc",
+          "canonical": "Gömböc",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "rhombic-dodecahedron",
+          "canonical": "Rhombic dodecahedron",
+          "aliases": [],
+          "popularity": 946
+        },
+        {
+          "id": "snub-cube",
+          "canonical": "Snub cube",
+          "aliases": [],
+          "popularity": 945
+        },
+        {
+          "id": "disdyakis-triacontahedron",
+          "canonical": "Disdyakis triacontahedron",
+          "aliases": [],
+          "popularity": 944
+        },
+        {
+          "id": "pentakis-dodecahedron",
+          "canonical": "Pentakis dodecahedron",
+          "aliases": [],
+          "popularity": 943
+        },
+        {
+          "id": "johnson-solid",
+          "canonical": "Johnson solid",
+          "aliases": [],
+          "popularity": 942
+        },
+        {
+          "id": "szilassi-polyhedron",
+          "canonical": "Szilassi polyhedron",
+          "aliases": [],
+          "popularity": 941,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "szilassi-polyhedron",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-star-other-than-the-sun",
+      "prompt": "Name a star other than the Sun.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (named stars)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "north-star",
+          "canonical": "North Star",
+          "aliases": [
+            "Polaris"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "sirius",
+          "canonical": "Sirius",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "betelgeuse",
+          "canonical": "Betelgeuse",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "rigel",
+          "canonical": "Rigel",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "vega",
+          "canonical": "Vega",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "alpha-centauri",
+          "canonical": "Alpha Centauri",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "proxima-centauri",
+          "canonical": "Proxima Centauri",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "aldebaran",
+          "canonical": "Aldebaran",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "antares",
+          "canonical": "Antares",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "arcturus",
+          "canonical": "Arcturus",
+          "aliases": [
+            "Hōkūleʻa"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "canopus",
+          "canonical": "Canopus",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "capella",
+          "canonical": "Capella",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "deneb",
+          "canonical": "Deneb",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "altair",
+          "canonical": "Altair",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "spica",
+          "canonical": "Spica",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "pollux",
+          "canonical": "Pollux",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "castor",
+          "canonical": "Castor",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "regulus",
+          "canonical": "Regulus",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "procyon",
+          "canonical": "Procyon",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "fomalhaut",
+          "canonical": "Fomalhaut",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "bellatrix",
+          "canonical": "Bellatrix",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "alnitak",
+          "canonical": "Alnitak",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "alnilam",
+          "canonical": "Alnilam",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "mintaka",
+          "canonical": "Mintaka",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "mizar",
+          "canonical": "Mizar",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "alcor",
+          "canonical": "Alcor",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "dubhe",
+          "canonical": "Dubhe",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "merak",
+          "canonical": "Merak",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "algol",
+          "canonical": "Algol",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "achernar",
+          "canonical": "Achernar",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "hadar",
+          "canonical": "Hadar",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "shaula",
+          "canonical": "Shaula",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "acrux",
+          "canonical": "Acrux",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "mimosa",
+          "canonical": "Mimosa",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "barnard-s-star",
+          "canonical": "Barnard's Star",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "wolf-359",
+          "canonical": "Wolf 359",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "tau-ceti",
+          "canonical": "Tau Ceti",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "epsilon-eridani",
+          "canonical": "Epsilon Eridani",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "trappist-1",
+          "canonical": "TRAPPIST-1",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "kepler-22",
+          "canonical": "Kepler-22",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "uy-scuti",
+          "canonical": "UY Scuti",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "vy-canis-majoris",
+          "canonical": "VY Canis Majoris",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "eta-carinae",
+          "canonical": "Eta Carinae",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "saiph",
+          "canonical": "Saiph",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "alhena",
+          "canonical": "Alhena",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "alphard",
+          "canonical": "Alphard",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "alpheratz",
+          "canonical": "Alpheratz",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "alkaid",
+          "canonical": "Alkaid",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "alioth",
+          "canonical": "Alioth",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "almach",
+          "canonical": "Almach",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "ankaa",
+          "canonical": "Ankaa",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "atria",
+          "canonical": "Atria",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "avior",
+          "canonical": "Avior",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "diphda",
+          "canonical": "Diphda",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "elnath",
+          "canonical": "Elnath",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "enif",
+          "canonical": "Enif",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "gacrux",
+          "canonical": "Gacrux",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "hamal",
+          "canonical": "Hamal",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "kaus-australis",
+          "canonical": "Kaus Australis",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "kochab",
+          "canonical": "Kochab",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "markab",
+          "canonical": "Markab",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "menkar",
+          "canonical": "Menkar",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "menkent",
+          "canonical": "Menkent",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "mirach",
+          "canonical": "Mirach",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "mirfak",
+          "canonical": "Mirfak",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "nunki",
+          "canonical": "Nunki",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "peacock",
+          "canonical": "Peacock",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "rasalhague",
+          "canonical": "Rasalhague",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "sadr",
+          "canonical": "Sadr",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "schedar",
+          "canonical": "Schedar",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "suhail",
+          "canonical": "Suhail",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "thuban",
+          "canonical": "Thuban",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "unukalhai",
+          "canonical": "Unukalhai",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "vindemiatrix",
+          "canonical": "Vindemiatrix",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "zubenelgenubi",
+          "canonical": "Zubenelgenubi",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "tabby-s-star",
+          "canonical": "Tabby's Star",
+          "aliases": [],
+          "popularity": 925
+        },
+        {
+          "id": "przybylski-s-star",
+          "canonical": "Przybylski's Star",
+          "aliases": [],
+          "popularity": 924
+        },
+        {
+          "id": "methuselah-star",
+          "canonical": "Methuselah star",
+          "aliases": [],
+          "popularity": 923
+        },
+        {
+          "id": "gliese-581",
+          "canonical": "Gliese 581",
+          "aliases": [],
+          "popularity": 922
+        },
+        {
+          "id": "luyten-s-star",
+          "canonical": "Luyten's Star",
+          "aliases": [],
+          "popularity": 921
+        },
+        {
+          "id": "sualocin",
+          "canonical": "Sualocin",
+          "aliases": [],
+          "popularity": 920,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "sualocin",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "science-math-unit-of-time",
+      "prompt": "Name a unit of time.",
+      "tags": [
+        "genre:science-math",
+        "source:Claude-rated (units of time)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "second",
+          "canonical": "Second",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "minute",
+          "canonical": "Minute",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "hour",
+          "canonical": "Hour",
+          "aliases": [],
+          "popularity": 1996000
+        },
+        {
+          "id": "day",
+          "canonical": "Day",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "week",
+          "canonical": "Week",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "month",
+          "canonical": "Month",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "year",
+          "canonical": "Year",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "decade",
+          "canonical": "Decade",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "century",
+          "canonical": "Century",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "millisecond",
+          "canonical": "Millisecond",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "millennium",
+          "canonical": "Millennium",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "fortnight",
+          "canonical": "Fortnight",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "season",
+          "canonical": "Season",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "quarter",
+          "canonical": "Quarter",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "semester",
+          "canonical": "Semester",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "lifetime",
+          "canonical": "Lifetime",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "microsecond",
+          "canonical": "Microsecond",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "nanosecond",
+          "canonical": "Nanosecond",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "picosecond",
+          "canonical": "Picosecond",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "eon",
+          "canonical": "Eon",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "era",
+          "canonical": "Era",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "epoch",
+          "canonical": "Epoch",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "age",
+          "canonical": "Age",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "period",
+          "canonical": "Period",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "leap-year",
+          "canonical": "Leap year",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "leap-second",
+          "canonical": "Leap second",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "weekend",
+          "canonical": "Weekend",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "half-hour",
+          "canonical": "Half hour",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "quarter-hour",
+          "canonical": "Quarter hour",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "trimester",
+          "canonical": "Trimester",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "generation",
+          "canonical": "Generation",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "score",
+          "canonical": "Score",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "moment",
+          "canonical": "Moment",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "instant",
+          "canonical": "Instant",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "jiffy",
+          "canonical": "Jiffy",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "femtosecond",
+          "canonical": "Femtosecond",
+          "aliases": [],
+          "popularity": 2895
+        },
+        {
+          "id": "attosecond",
+          "canonical": "Attosecond",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "zeptosecond",
+          "canonical": "Zeptosecond",
+          "aliases": [],
+          "popularity": 2889
+        },
+        {
+          "id": "yoctosecond",
+          "canonical": "Yoctosecond",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "planck-time",
+          "canonical": "Planck time",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "shake",
+          "canonical": "Shake",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "sidereal-day",
+          "canonical": "Sidereal day",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "solar-day",
+          "canonical": "Solar day",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "lunar-month",
+          "canonical": "Lunar month",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "olympiad",
+          "canonical": "Olympiad",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "lustrum",
+          "canonical": "Lustrum",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "indiction",
+          "canonical": "Indiction",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "saeculum",
+          "canonical": "Saeculum",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "kalpa",
+          "canonical": "Kalpa",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "megaannum",
+          "canonical": "Megaannum",
+          "aliases": [
+            "Ma"
+          ],
+          "popularity": 2853
+        },
+        {
+          "id": "gigaannum",
+          "canonical": "Gigaannum",
+          "aliases": [
+            "Ga"
+          ],
+          "popularity": 2850
+        },
+        {
+          "id": "sol",
+          "canonical": "Sol",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "watch",
+          "canonical": "Watch",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "bell",
+          "canonical": "Bell",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "nychthemeron",
+          "canonical": "Nychthemeron",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "helek",
+          "canonical": "Helek",
+          "aliases": [],
+          "popularity": 945
+        },
+        {
+          "id": "ke",
+          "canonical": "Ke",
+          "aliases": [],
+          "popularity": 944
+        },
+        {
+          "id": "svedberg",
+          "canonical": "Svedberg",
+          "aliases": [],
+          "popularity": 943
+        },
+        {
+          "id": "galactic-year",
+          "canonical": "Galactic year",
+          "aliases": [],
+          "popularity": 942
+        },
+        {
+          "id": "triennium",
+          "canonical": "Triennium",
+          "aliases": [],
+          "popularity": 941,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "triennium",
+      "dailyFrom": "2026-12-11"
     }
   ]
 }

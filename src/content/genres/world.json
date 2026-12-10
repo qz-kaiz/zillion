@@ -19484,6 +19484,6182 @@
         }
       ],
       "plutoAnswerId": "comoros"
+    },
+    {
+      "id": "world-city-in-france",
+      "prompt": "Name a city in France.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of communes in France with over 20,000 inhabitants\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "paris",
+          "canonical": "Paris",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "marseille",
+          "canonical": "Marseille",
+          "aliases": [],
+          "popularity": 99900
+        },
+        {
+          "id": "lyon",
+          "canonical": "Lyon",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "nice",
+          "canonical": "Nice",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "bordeaux",
+          "canonical": "Bordeaux",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "cannes",
+          "canonical": "Cannes",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "toulouse",
+          "canonical": "Toulouse",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "strasbourg",
+          "canonical": "Strasbourg",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "lille",
+          "canonical": "Lille",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "nantes",
+          "canonical": "Nantes",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "montpellier",
+          "canonical": "Montpellier",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "avignon",
+          "canonical": "Avignon",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "versailles",
+          "canonical": "Versailles",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "reims",
+          "canonical": "Reims",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "dijon",
+          "canonical": "Dijon",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "grenoble",
+          "canonical": "Grenoble",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "calais",
+          "canonical": "Calais",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "rennes",
+          "canonical": "Rennes",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "le-havre",
+          "canonical": "Le Havre",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "saint-tropez",
+          "canonical": "Saint-Tropez",
+          "aliases": [
+            "St. Tropez"
+          ],
+          "popularity": 9810
+        },
+        {
+          "id": "aix-en-provence",
+          "canonical": "Aix-en-Provence",
+          "aliases": [
+            "Aix"
+          ],
+          "popularity": 9800
+        },
+        {
+          "id": "toulon",
+          "canonical": "Toulon",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "orleans",
+          "canonical": "Orléans",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "rouen",
+          "canonical": "Rouen",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "limoges",
+          "canonical": "Limoges",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "tours",
+          "canonical": "Tours",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "amiens",
+          "canonical": "Amiens",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "nimes",
+          "canonical": "Nîmes",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "metz",
+          "canonical": "Metz",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "brest",
+          "canonical": "Brest",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "clermont-ferrand",
+          "canonical": "Clermont-Ferrand",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "le-mans",
+          "canonical": "Le Mans",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "perpignan",
+          "canonical": "Perpignan",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "caen",
+          "canonical": "Caen",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "antibes",
+          "canonical": "Antibes",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "annecy",
+          "canonical": "Annecy",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "chamonix",
+          "canonical": "Chamonix",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "carcassonne",
+          "canonical": "Carcassonne",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "biarritz",
+          "canonical": "Biarritz",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "lourdes",
+          "canonical": "Lourdes",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "cherbourg",
+          "canonical": "Cherbourg",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "dunkirk",
+          "canonical": "Dunkirk",
+          "aliases": [
+            "Dunkerque"
+          ],
+          "popularity": 9590
+        },
+        {
+          "id": "arles",
+          "canonical": "Arles",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "saint-malo",
+          "canonical": "Saint-Malo",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "colmar",
+          "canonical": "Colmar",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "besancon",
+          "canonical": "Besançon",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "mulhouse",
+          "canonical": "Mulhouse",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "nancy",
+          "canonical": "Nancy",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "poitiers",
+          "canonical": "Poitiers",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "pau",
+          "canonical": "Pau",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "la-rochelle",
+          "canonical": "La Rochelle",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "bayonne",
+          "canonical": "Bayonne",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "angers",
+          "canonical": "Angers",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "saint-etienne",
+          "canonical": "Saint-Étienne",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "villeurbanne",
+          "canonical": "Villeurbanne",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "boulogne-billancourt",
+          "canonical": "Boulogne-Billancourt",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "saint-denis",
+          "canonical": "Saint-Denis",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "argenteuil",
+          "canonical": "Argenteuil",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "montreuil",
+          "canonical": "Montreuil",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "roubaix",
+          "canonical": "Roubaix",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "tourcoing",
+          "canonical": "Tourcoing",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "nanterre",
+          "canonical": "Nanterre",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "vitry-sur-seine",
+          "canonical": "Vitry-sur-Seine",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "creteil",
+          "canonical": "Créteil",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "avranches",
+          "canonical": "Avranches",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "chartres",
+          "canonical": "Chartres",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "troyes",
+          "canonical": "Troyes",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "epernay",
+          "canonical": "Épernay",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "cognac",
+          "canonical": "Cognac",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "grasse",
+          "canonical": "Grasse",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "menton",
+          "canonical": "Menton",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "ajaccio",
+          "canonical": "Ajaccio",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "bastia",
+          "canonical": "Bastia",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "quimper",
+          "canonical": "Quimper",
+          "aliases": [],
+          "popularity": 927
+        },
+        {
+          "id": "lorient",
+          "canonical": "Lorient",
+          "aliases": [],
+          "popularity": 926
+        },
+        {
+          "id": "sete",
+          "canonical": "Sète",
+          "aliases": [],
+          "popularity": 925
+        },
+        {
+          "id": "albi",
+          "canonical": "Albi",
+          "aliases": [],
+          "popularity": 924
+        },
+        {
+          "id": "rodez",
+          "canonical": "Rodez",
+          "aliases": [],
+          "popularity": 923
+        },
+        {
+          "id": "carpentras",
+          "canonical": "Carpentras",
+          "aliases": [],
+          "popularity": 922,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "carpentras",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-city-in-the-united-kingdom",
+      "prompt": "Name a city in the United Kingdom.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of cities in the United Kingdom\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "london",
+          "canonical": "London",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "manchester",
+          "canonical": "Manchester",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "liverpool",
+          "canonical": "Liverpool",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "birmingham",
+          "canonical": "Birmingham",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "edinburgh",
+          "canonical": "Edinburgh",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "oxford",
+          "canonical": "Oxford",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "cambridge",
+          "canonical": "Cambridge",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "glasgow",
+          "canonical": "Glasgow",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "leeds",
+          "canonical": "Leeds",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "bristol",
+          "canonical": "Bristol",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "newcastle",
+          "canonical": "Newcastle",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "sheffield",
+          "canonical": "Sheffield",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "belfast",
+          "canonical": "Belfast",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "cardiff",
+          "canonical": "Cardiff",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "brighton",
+          "canonical": "Brighton",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "nottingham",
+          "canonical": "Nottingham",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "bath",
+          "canonical": "Bath",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "york",
+          "canonical": "York",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "southampton",
+          "canonical": "Southampton",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "leicester",
+          "canonical": "Leicester",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "coventry",
+          "canonical": "Coventry",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "aberdeen",
+          "canonical": "Aberdeen",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "dundee",
+          "canonical": "Dundee",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "inverness",
+          "canonical": "Inverness",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "swansea",
+          "canonical": "Swansea",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "plymouth",
+          "canonical": "Plymouth",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "portsmouth",
+          "canonical": "Portsmouth",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "norwich",
+          "canonical": "Norwich",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "canterbury",
+          "canonical": "Canterbury",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "exeter",
+          "canonical": "Exeter",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "derby",
+          "canonical": "Derby",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "stoke-on-trent",
+          "canonical": "Stoke-on-Trent",
+          "aliases": [
+            "Stoke"
+          ],
+          "popularity": 9690
+        },
+        {
+          "id": "wolverhampton",
+          "canonical": "Wolverhampton",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "sunderland",
+          "canonical": "Sunderland",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "reading",
+          "canonical": "Reading",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "milton-keynes",
+          "canonical": "Milton Keynes",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "luton",
+          "canonical": "Luton",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "bolton",
+          "canonical": "Bolton",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "blackpool",
+          "canonical": "Blackpool",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "preston",
+          "canonical": "Preston",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "hull",
+          "canonical": "Hull",
+          "aliases": [
+            "Kingston upon Hull"
+          ],
+          "popularity": 9600
+        },
+        {
+          "id": "bradford",
+          "canonical": "Bradford",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "stratford-upon-avon",
+          "canonical": "Stratford-upon-Avon",
+          "aliases": [
+            "Stratford"
+          ],
+          "popularity": 9580
+        },
+        {
+          "id": "windsor",
+          "canonical": "Windsor",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "dover",
+          "canonical": "Dover",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "durham",
+          "canonical": "Durham",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "chester",
+          "canonical": "Chester",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "salisbury",
+          "canonical": "Salisbury",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "winchester",
+          "canonical": "Winchester",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "lancaster",
+          "canonical": "Lancaster",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "carlisle",
+          "canonical": "Carlisle",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "gloucester",
+          "canonical": "Gloucester",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "worcester",
+          "canonical": "Worcester",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "hereford",
+          "canonical": "Hereford",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "lincoln",
+          "canonical": "Lincoln",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "peterborough",
+          "canonical": "Peterborough",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "ely",
+          "canonical": "Ely",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "wells",
+          "canonical": "Wells",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "st-albans",
+          "canonical": "St Albans",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "chelmsford",
+          "canonical": "Chelmsford",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "colchester",
+          "canonical": "Colchester",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "ipswich",
+          "canonical": "Ipswich",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "bournemouth",
+          "canonical": "Bournemouth",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "cheltenham",
+          "canonical": "Cheltenham",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "huddersfield",
+          "canonical": "Huddersfield",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "wigan",
+          "canonical": "Wigan",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "stockport",
+          "canonical": "Stockport",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "middlesbrough",
+          "canonical": "Middlesbrough",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "stirling",
+          "canonical": "Stirling",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "perth",
+          "canonical": "Perth",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "newport",
+          "canonical": "Newport",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "bangor",
+          "canonical": "Bangor",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "st-davids",
+          "canonical": "St Davids",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "derry",
+          "canonical": "Derry",
+          "aliases": [
+            "Londonderry"
+          ],
+          "popularity": 2781
+        },
+        {
+          "id": "armagh",
+          "canonical": "Armagh",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "lisburn",
+          "canonical": "Lisburn",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "newry",
+          "canonical": "Newry",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "truro",
+          "canonical": "Truro",
+          "aliases": [],
+          "popularity": 923
+        },
+        {
+          "id": "ripon",
+          "canonical": "Ripon",
+          "aliases": [],
+          "popularity": 922
+        },
+        {
+          "id": "wakefield",
+          "canonical": "Wakefield",
+          "aliases": [],
+          "popularity": 921
+        },
+        {
+          "id": "lichfield",
+          "canonical": "Lichfield",
+          "aliases": [],
+          "popularity": 920
+        },
+        {
+          "id": "dunfermline",
+          "canonical": "Dunfermline",
+          "aliases": [],
+          "popularity": 919
+        },
+        {
+          "id": "st-asaph",
+          "canonical": "St Asaph",
+          "aliases": [],
+          "popularity": 918,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "st-asaph",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-city-in-mexico",
+      "prompt": "Name a city in Mexico.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of cities in Mexico\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "mexico-city",
+          "canonical": "Mexico City",
+          "aliases": [
+            "CDMX",
+            "Ciudad de México"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "cancun",
+          "canonical": "Cancún",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "tijuana",
+          "canonical": "Tijuana",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "cabo-san-lucas",
+          "canonical": "Cabo San Lucas",
+          "aliases": [
+            "Cabo",
+            "Los Cabos"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "guadalajara",
+          "canonical": "Guadalajara",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "monterrey",
+          "canonical": "Monterrey",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "acapulco",
+          "canonical": "Acapulco",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "puerto-vallarta",
+          "canonical": "Puerto Vallarta",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "tulum",
+          "canonical": "Tulum",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "playa-del-carmen",
+          "canonical": "Playa del Carmen",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "mazatlan",
+          "canonical": "Mazatlán",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "oaxaca",
+          "canonical": "Oaxaca",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "puebla",
+          "canonical": "Puebla",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "juarez",
+          "canonical": "Juárez",
+          "aliases": [
+            "Ciudad Juárez"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "ensenada",
+          "canonical": "Ensenada",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "merida",
+          "canonical": "Mérida",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "cozumel",
+          "canonical": "Cozumel",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "rosarito",
+          "canonical": "Rosarito",
+          "aliases": [
+            "Rosarito Beach"
+          ],
+          "popularity": 29490
+        },
+        {
+          "id": "mexicali",
+          "canonical": "Mexicali",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "chihuahua",
+          "canonical": "Chihuahua",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "veracruz",
+          "canonical": "Veracruz",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "leon",
+          "canonical": "León",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "san-miguel-de-allende",
+          "canonical": "San Miguel de Allende",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "guanajuato",
+          "canonical": "Guanajuato",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "queretaro",
+          "canonical": "Querétaro",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "toluca",
+          "canonical": "Toluca",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "culiacan",
+          "canonical": "Culiacán",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "hermosillo",
+          "canonical": "Hermosillo",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "saltillo",
+          "canonical": "Saltillo",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "aguascalientes",
+          "canonical": "Aguascalientes",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "morelia",
+          "canonical": "Morelia",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "cuernavaca",
+          "canonical": "Cuernavaca",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "taxco",
+          "canonical": "Taxco",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "ixtapa",
+          "canonical": "Ixtapa",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "zihuatanejo",
+          "canonical": "Zihuatanejo",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "puerto-escondido",
+          "canonical": "Puerto Escondido",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "huatulco",
+          "canonical": "Huatulco",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "la-paz",
+          "canonical": "La Paz",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "san-jose-del-cabo",
+          "canonical": "San José del Cabo",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "nuevo-laredo",
+          "canonical": "Nuevo Laredo",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "reynosa",
+          "canonical": "Reynosa",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "matamoros",
+          "canonical": "Matamoros",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "nogales",
+          "canonical": "Nogales",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "durango",
+          "canonical": "Durango",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "zacatecas",
+          "canonical": "Zacatecas",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "tampico",
+          "canonical": "Tampico",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "villahermosa",
+          "canonical": "Villahermosa",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "san-cristobal-de-las-casas",
+          "canonical": "San Cristóbal de las Casas",
+          "aliases": [
+            "San Cristobal"
+          ],
+          "popularity": 9530
+        },
+        {
+          "id": "valladolid",
+          "canonical": "Valladolid",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "isla-mujeres",
+          "canonical": "Isla Mujeres",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "sayulita",
+          "canonical": "Sayulita",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "tuxtla-gutierrez",
+          "canonical": "Tuxtla Gutiérrez",
+          "aliases": [
+            "Tuxtla"
+          ],
+          "popularity": 2847
+        },
+        {
+          "id": "campeche",
+          "canonical": "Campeche",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "chetumal",
+          "canonical": "Chetumal",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "tepic",
+          "canonical": "Tepic",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "colima",
+          "canonical": "Colima",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "manzanillo",
+          "canonical": "Manzanillo",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "celaya",
+          "canonical": "Celaya",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "irapuato",
+          "canonical": "Irapuato",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "pachuca",
+          "canonical": "Pachuca",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "tlaxcala",
+          "canonical": "Tlaxcala",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "xalapa",
+          "canonical": "Xalapa",
+          "aliases": [
+            "Jalapa"
+          ],
+          "popularity": 2817
+        },
+        {
+          "id": "coatzacoalcos",
+          "canonical": "Coatzacoalcos",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "torreon",
+          "canonical": "Torreón",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "gomez-palacio",
+          "canonical": "Gómez Palacio",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "ciudad-obregon",
+          "canonical": "Ciudad Obregón",
+          "aliases": [
+            "Obregon"
+          ],
+          "popularity": 2805
+        },
+        {
+          "id": "los-mochis",
+          "canonical": "Los Mochis",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "guaymas",
+          "canonical": "Guaymas",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "san-felipe",
+          "canonical": "San Felipe",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "todos-santos",
+          "canonical": "Todos Santos",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "loreto",
+          "canonical": "Loreto",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "bacalar",
+          "canonical": "Bacalar",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "holbox",
+          "canonical": "Holbox",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "palenque",
+          "canonical": "Palenque",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "real-de-catorce",
+          "canonical": "Real de Catorce",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "uruapan",
+          "canonical": "Uruapan",
+          "aliases": [],
+          "popularity": 925
+        },
+        {
+          "id": "zamora",
+          "canonical": "Zamora",
+          "aliases": [],
+          "popularity": 924
+        },
+        {
+          "id": "tehuacan",
+          "canonical": "Tehuacán",
+          "aliases": [],
+          "popularity": 923
+        },
+        {
+          "id": "ciudad-victoria",
+          "canonical": "Ciudad Victoria",
+          "aliases": [],
+          "popularity": 922
+        },
+        {
+          "id": "ixtlan",
+          "canonical": "Ixtlán",
+          "aliases": [],
+          "popularity": 921
+        },
+        {
+          "id": "patzcuaro",
+          "canonical": "Pátzcuaro",
+          "aliases": [],
+          "popularity": 920,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "patzcuaro",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-city-in-australia",
+      "prompt": "Name a city in Australia.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of cities in Australia\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "sydney",
+          "canonical": "Sydney",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "melbourne",
+          "canonical": "Melbourne",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "brisbane",
+          "canonical": "Brisbane",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "perth",
+          "canonical": "Perth",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "adelaide",
+          "canonical": "Adelaide",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "canberra",
+          "canonical": "Canberra",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "gold-coast",
+          "canonical": "Gold Coast",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "cairns",
+          "canonical": "Cairns",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "darwin",
+          "canonical": "Darwin",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "hobart",
+          "canonical": "Hobart",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "newcastle",
+          "canonical": "Newcastle",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "byron-bay",
+          "canonical": "Byron Bay",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "alice-springs",
+          "canonical": "Alice Springs",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "townsville",
+          "canonical": "Townsville",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "sunshine-coast",
+          "canonical": "Sunshine Coast",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "geelong",
+          "canonical": "Geelong",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "wollongong",
+          "canonical": "Wollongong",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "toowoomba",
+          "canonical": "Toowoomba",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "ballarat",
+          "canonical": "Ballarat",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "bendigo",
+          "canonical": "Bendigo",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "launceston",
+          "canonical": "Launceston",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "mackay",
+          "canonical": "Mackay",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "rockhampton",
+          "canonical": "Rockhampton",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "bundaberg",
+          "canonical": "Bundaberg",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "hervey-bay",
+          "canonical": "Hervey Bay",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "port-macquarie",
+          "canonical": "Port Macquarie",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "coffs-harbour",
+          "canonical": "Coffs Harbour",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "albury",
+          "canonical": "Albury",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "wagga-wagga",
+          "canonical": "Wagga Wagga",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "mildura",
+          "canonical": "Mildura",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "shepparton",
+          "canonical": "Shepparton",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "bunbury",
+          "canonical": "Bunbury",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "fremantle",
+          "canonical": "Fremantle",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "broome",
+          "canonical": "Broome",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "kalgoorlie",
+          "canonical": "Kalgoorlie",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "mount-isa",
+          "canonical": "Mount Isa",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "noosa",
+          "canonical": "Noosa",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "surfers-paradise",
+          "canonical": "Surfers Paradise",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "orange",
+          "canonical": "Orange",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "dubbo",
+          "canonical": "Dubbo",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "tamworth",
+          "canonical": "Tamworth",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "bathurst",
+          "canonical": "Bathurst",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "armidale",
+          "canonical": "Armidale",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "lismore",
+          "canonical": "Lismore",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "gladstone",
+          "canonical": "Gladstone",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "maryborough",
+          "canonical": "Maryborough",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "gympie",
+          "canonical": "Gympie",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "warrnambool",
+          "canonical": "Warrnambool",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "devonport",
+          "canonical": "Devonport",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "burnie",
+          "canonical": "Burnie",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "whyalla",
+          "canonical": "Whyalla",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "mount-gambier",
+          "canonical": "Mount Gambier",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "port-augusta",
+          "canonical": "Port Augusta",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "port-lincoln",
+          "canonical": "Port Lincoln",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "geraldton",
+          "canonical": "Geraldton",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "albany",
+          "canonical": "Albany",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "karratha",
+          "canonical": "Karratha",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "port-hedland",
+          "canonical": "Port Hedland",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "katherine",
+          "canonical": "Katherine",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "tennant-creek",
+          "canonical": "Tennant Creek",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "cooktown",
+          "canonical": "Cooktown",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "coober-pedy",
+          "canonical": "Coober Pedy",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "echuca",
+          "canonical": "Echuca",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "wangaratta",
+          "canonical": "Wangaratta",
+          "aliases": [],
+          "popularity": 937
+        },
+        {
+          "id": "goulburn",
+          "canonical": "Goulburn",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "queanbeyan",
+          "canonical": "Queanbeyan",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "nowra",
+          "canonical": "Nowra",
+          "aliases": [],
+          "popularity": 934
+        },
+        {
+          "id": "broken-hill",
+          "canonical": "Broken Hill",
+          "aliases": [],
+          "popularity": 933
+        },
+        {
+          "id": "wodonga",
+          "canonical": "Wodonga",
+          "aliases": [],
+          "popularity": 932,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "wodonga",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-city-in-germany",
+      "prompt": "Name a city in Germany.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of cities in Germany by population\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "berlin",
+          "canonical": "Berlin",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "munich",
+          "canonical": "Munich",
+          "aliases": [
+            "München"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "hamburg",
+          "canonical": "Hamburg",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "frankfurt",
+          "canonical": "Frankfurt",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "cologne",
+          "canonical": "Cologne",
+          "aliases": [
+            "Köln"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "dusseldorf",
+          "canonical": "Düsseldorf",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "stuttgart",
+          "canonical": "Stuttgart",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "dortmund",
+          "canonical": "Dortmund",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "leipzig",
+          "canonical": "Leipzig",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "dresden",
+          "canonical": "Dresden",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "bremen",
+          "canonical": "Bremen",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "hanover",
+          "canonical": "Hanover",
+          "aliases": [
+            "Hannover"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "nuremberg",
+          "canonical": "Nuremberg",
+          "aliases": [
+            "Nürnberg"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "heidelberg",
+          "canonical": "Heidelberg",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "bonn",
+          "canonical": "Bonn",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "essen",
+          "canonical": "Essen",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "duisburg",
+          "canonical": "Duisburg",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "bochum",
+          "canonical": "Bochum",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "wuppertal",
+          "canonical": "Wuppertal",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "bielefeld",
+          "canonical": "Bielefeld",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "mannheim",
+          "canonical": "Mannheim",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "karlsruhe",
+          "canonical": "Karlsruhe",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "munster",
+          "canonical": "Münster",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "augsburg",
+          "canonical": "Augsburg",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "wiesbaden",
+          "canonical": "Wiesbaden",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "monchengladbach",
+          "canonical": "Mönchengladbach",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "gelsenkirchen",
+          "canonical": "Gelsenkirchen",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "aachen",
+          "canonical": "Aachen",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "kiel",
+          "canonical": "Kiel",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "freiburg",
+          "canonical": "Freiburg",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "lubeck",
+          "canonical": "Lübeck",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "rostock",
+          "canonical": "Rostock",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "potsdam",
+          "canonical": "Potsdam",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "mainz",
+          "canonical": "Mainz",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "erfurt",
+          "canonical": "Erfurt",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "regensburg",
+          "canonical": "Regensburg",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "wurzburg",
+          "canonical": "Würzburg",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "wolfsburg",
+          "canonical": "Wolfsburg",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "ingolstadt",
+          "canonical": "Ingolstadt",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "rothenburg-ob-der-tauber",
+          "canonical": "Rothenburg ob der Tauber",
+          "aliases": [
+            "Rothenburg"
+          ],
+          "popularity": 9610
+        },
+        {
+          "id": "garmisch-partenkirchen",
+          "canonical": "Garmisch-Partenkirchen",
+          "aliases": [
+            "Garmisch"
+          ],
+          "popularity": 9600
+        },
+        {
+          "id": "baden-baden",
+          "canonical": "Baden-Baden",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "trier",
+          "canonical": "Trier",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "bamberg",
+          "canonical": "Bamberg",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "weimar",
+          "canonical": "Weimar",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "braunschweig",
+          "canonical": "Braunschweig",
+          "aliases": [
+            "Brunswick"
+          ],
+          "popularity": 2865
+        },
+        {
+          "id": "chemnitz",
+          "canonical": "Chemnitz",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "halle",
+          "canonical": "Halle",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "magdeburg",
+          "canonical": "Magdeburg",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "oberhausen",
+          "canonical": "Oberhausen",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "krefeld",
+          "canonical": "Krefeld",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "kassel",
+          "canonical": "Kassel",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "hagen",
+          "canonical": "Hagen",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "hamm",
+          "canonical": "Hamm",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "saarbrucken",
+          "canonical": "Saarbrücken",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "mulheim",
+          "canonical": "Mülheim",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "ludwigshafen",
+          "canonical": "Ludwigshafen",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "leverkusen",
+          "canonical": "Leverkusen",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "oldenburg",
+          "canonical": "Oldenburg",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "osnabruck",
+          "canonical": "Osnabrück",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "solingen",
+          "canonical": "Solingen",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "heilbronn",
+          "canonical": "Heilbronn",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "ulm",
+          "canonical": "Ulm",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "pforzheim",
+          "canonical": "Pforzheim",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "gottingen",
+          "canonical": "Göttingen",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "darmstadt",
+          "canonical": "Darmstadt",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "jena",
+          "canonical": "Jena",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "koblenz",
+          "canonical": "Koblenz",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "passau",
+          "canonical": "Passau",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "konstanz",
+          "canonical": "Konstanz",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "fussen",
+          "canonical": "Füssen",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "luneburg",
+          "canonical": "Lüneburg",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "paderborn",
+          "canonical": "Paderborn",
+          "aliases": [],
+          "popularity": 928
+        },
+        {
+          "id": "bottrop",
+          "canonical": "Bottrop",
+          "aliases": [],
+          "popularity": 927
+        },
+        {
+          "id": "recklinghausen",
+          "canonical": "Recklinghausen",
+          "aliases": [],
+          "popularity": 926
+        },
+        {
+          "id": "bremerhaven",
+          "canonical": "Bremerhaven",
+          "aliases": [],
+          "popularity": 925
+        },
+        {
+          "id": "furth",
+          "canonical": "Fürth",
+          "aliases": [],
+          "popularity": 924
+        },
+        {
+          "id": "hildesheim",
+          "canonical": "Hildesheim",
+          "aliases": [],
+          "popularity": 923,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "hildesheim",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-roman-god-or-goddess",
+      "prompt": "Name a Roman god or goddess.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of Roman deities\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "jupiter",
+          "canonical": "Jupiter",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "mars",
+          "canonical": "Mars",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "venus",
+          "canonical": "Venus",
+          "aliases": [],
+          "popularity": 1996000
+        },
+        {
+          "id": "neptune",
+          "canonical": "Neptune",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "mercury",
+          "canonical": "Mercury",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "pluto",
+          "canonical": "Pluto",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "cupid",
+          "canonical": "Cupid",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "apollo",
+          "canonical": "Apollo",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "juno",
+          "canonical": "Juno",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "minerva",
+          "canonical": "Minerva",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "diana",
+          "canonical": "Diana",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "saturn",
+          "canonical": "Saturn",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "vulcan",
+          "canonical": "Vulcan",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "bacchus",
+          "canonical": "Bacchus",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "janus",
+          "canonical": "Janus",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "ceres",
+          "canonical": "Ceres",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "vesta",
+          "canonical": "Vesta",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "aurora",
+          "canonical": "Aurora",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "fortuna",
+          "canonical": "Fortuna",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "luna",
+          "canonical": "Luna",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "sol",
+          "canonical": "Sol",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "terra",
+          "canonical": "Terra",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "faunus",
+          "canonical": "Faunus",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "proserpina",
+          "canonical": "Proserpina",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "uranus",
+          "canonical": "Uranus",
+          "aliases": [
+            "Caelus"
+          ],
+          "popularity": 9760
+        },
+        {
+          "id": "mithras",
+          "canonical": "Mithras",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "bellona",
+          "canonical": "Bellona",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "victoria",
+          "canonical": "Victoria",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "flora",
+          "canonical": "Flora",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "somnus",
+          "canonical": "Somnus",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "orcus",
+          "canonical": "Orcus",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "dis-pater",
+          "canonical": "Dis Pater",
+          "aliases": [
+            "Dis"
+          ],
+          "popularity": 9690
+        },
+        {
+          "id": "liber",
+          "canonical": "Liber",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "quirinus",
+          "canonical": "Quirinus",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "pomona",
+          "canonical": "Pomona",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "hercules",
+          "canonical": "Hercules",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "castor",
+          "canonical": "Castor",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "pollux",
+          "canonical": "Pollux",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "fides",
+          "canonical": "Fides",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "concordia",
+          "canonical": "Concordia",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "pax",
+          "canonical": "Pax",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "spes",
+          "canonical": "Spes",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "salus",
+          "canonical": "Salus",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "libertas",
+          "canonical": "Libertas",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "nox",
+          "canonical": "Nox",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "mors",
+          "canonical": "Mors",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "tellus",
+          "canonical": "Tellus",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "ops",
+          "canonical": "Ops",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "portunus",
+          "canonical": "Portunus",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "silvanus",
+          "canonical": "Silvanus",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "vertumnus",
+          "canonical": "Vertumnus",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "fauna",
+          "canonical": "Fauna",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "bona-dea",
+          "canonical": "Bona Dea",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "lares",
+          "canonical": "Lares",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "penates",
+          "canonical": "Penates",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "genius",
+          "canonical": "Genius",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "terminus",
+          "canonical": "Terminus",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "consus",
+          "canonical": "Consus",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "volturnus",
+          "canonical": "Volturnus",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "pales",
+          "canonical": "Pales",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "cybele",
+          "canonical": "Cybele",
+          "aliases": [
+            "Magna Mater"
+          ],
+          "popularity": 2820
+        },
+        {
+          "id": "sol-invictus",
+          "canonical": "Sol Invictus",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "robigus",
+          "canonical": "Robigus",
+          "aliases": [],
+          "popularity": 938
+        },
+        {
+          "id": "cloacina",
+          "canonical": "Cloacina",
+          "aliases": [],
+          "popularity": 937
+        },
+        {
+          "id": "furrina",
+          "canonical": "Furrina",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "carmenta",
+          "canonical": "Carmenta",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "laverna",
+          "canonical": "Laverna",
+          "aliases": [],
+          "popularity": 934
+        },
+        {
+          "id": "mefitis",
+          "canonical": "Mefitis",
+          "aliases": [],
+          "popularity": 933,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "mefitis",
+      "dailyFrom": "2026-12-10"
+    },
+    {
+      "id": "world-roman-emperor",
+      "prompt": "Name a Roman emperor.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of Roman emperors\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "julius-caesar",
+          "canonical": "Julius Caesar",
+          "aliases": [
+            "Caesar"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "augustus",
+          "canonical": "Augustus",
+          "aliases": [
+            "Octavian"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "nero",
+          "canonical": "Nero",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "caligula",
+          "canonical": "Caligula",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "marcus-aurelius",
+          "canonical": "Marcus Aurelius",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "constantine",
+          "canonical": "Constantine",
+          "aliases": [
+            "Constantine the Great"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "commodus",
+          "canonical": "Commodus",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "hadrian",
+          "canonical": "Hadrian",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "trajan",
+          "canonical": "Trajan",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "claudius",
+          "canonical": "Claudius",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "tiberius",
+          "canonical": "Tiberius",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "vespasian",
+          "canonical": "Vespasian",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "titus",
+          "canonical": "Titus",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "diocletian",
+          "canonical": "Diocletian",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "caracalla",
+          "canonical": "Caracalla",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "domitian",
+          "canonical": "Domitian",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "nerva",
+          "canonical": "Nerva",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "antoninus-pius",
+          "canonical": "Antoninus Pius",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "lucius-verus",
+          "canonical": "Lucius Verus",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "septimius-severus",
+          "canonical": "Septimius Severus",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "elagabalus",
+          "canonical": "Elagabalus",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "severus-alexander",
+          "canonical": "Severus Alexander",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "galba",
+          "canonical": "Galba",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "otho",
+          "canonical": "Otho",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "vitellius",
+          "canonical": "Vitellius",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "theodosius",
+          "canonical": "Theodosius",
+          "aliases": [
+            "Theodosius the Great"
+          ],
+          "popularity": 9750
+        },
+        {
+          "id": "justinian",
+          "canonical": "Justinian",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "valerian",
+          "canonical": "Valerian",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "aurelian",
+          "canonical": "Aurelian",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "romulus-augustulus",
+          "canonical": "Romulus Augustulus",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "maximian",
+          "canonical": "Maximian",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "galerius",
+          "canonical": "Galerius",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "julian",
+          "canonical": "Julian",
+          "aliases": [
+            "Julian the Apostate"
+          ],
+          "popularity": 9680
+        },
+        {
+          "id": "geta",
+          "canonical": "Geta",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "pertinax",
+          "canonical": "Pertinax",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "didius-julianus",
+          "canonical": "Didius Julianus",
+          "aliases": [],
+          "popularity": 2895
+        },
+        {
+          "id": "macrinus",
+          "canonical": "Macrinus",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "maximinus-thrax",
+          "canonical": "Maximinus Thrax",
+          "aliases": [],
+          "popularity": 2889
+        },
+        {
+          "id": "gordian-iii",
+          "canonical": "Gordian III",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "gordian-i",
+          "canonical": "Gordian I",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "philip-the-arab",
+          "canonical": "Philip the Arab",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "decius",
+          "canonical": "Decius",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "gallienus",
+          "canonical": "Gallienus",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "claudius-gothicus",
+          "canonical": "Claudius Gothicus",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "probus",
+          "canonical": "Probus",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "carus",
+          "canonical": "Carus",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "numerian",
+          "canonical": "Numerian",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "carinus",
+          "canonical": "Carinus",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "constantius-ii",
+          "canonical": "Constantius II",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "constantius-chlorus",
+          "canonical": "Constantius Chlorus",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "licinius",
+          "canonical": "Licinius",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "constans",
+          "canonical": "Constans",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "valentinian-i",
+          "canonical": "Valentinian I",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "valens",
+          "canonical": "Valens",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "gratian",
+          "canonical": "Gratian",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "honorius",
+          "canonical": "Honorius",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "arcadius",
+          "canonical": "Arcadius",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "valentinian-iii",
+          "canonical": "Valentinian III",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "majorian",
+          "canonical": "Majorian",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "anthemius",
+          "canonical": "Anthemius",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "heraclius",
+          "canonical": "Heraclius",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "basil-ii",
+          "canonical": "Basil II",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "constantine-xi",
+          "canonical": "Constantine XI",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "jovian",
+          "canonical": "Jovian",
+          "aliases": [],
+          "popularity": 937
+        },
+        {
+          "id": "tacitus",
+          "canonical": "Tacitus",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "florianus",
+          "canonical": "Florianus",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "pupienus",
+          "canonical": "Pupienus",
+          "aliases": [],
+          "popularity": 934
+        },
+        {
+          "id": "balbinus",
+          "canonical": "Balbinus",
+          "aliases": [],
+          "popularity": 933
+        },
+        {
+          "id": "aemilian",
+          "canonical": "Aemilian",
+          "aliases": [],
+          "popularity": 932,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "aemilian",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-country-that-uses-the-euro",
+      "prompt": "Name a country that uses the euro.",
+      "tags": [
+        "genre:world",
+        "source:Eurozone member states plus euro users outside the EU"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "france",
+          "canonical": "France",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "germany",
+          "canonical": "Germany",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "italy",
+          "canonical": "Italy",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "spain",
+          "canonical": "Spain",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "greece",
+          "canonical": "Greece",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "portugal",
+          "canonical": "Portugal",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "netherlands",
+          "canonical": "Netherlands",
+          "aliases": [
+            "Holland"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "ireland",
+          "canonical": "Ireland",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "belgium",
+          "canonical": "Belgium",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "austria",
+          "canonical": "Austria",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "finland",
+          "canonical": "Finland",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "croatia",
+          "canonical": "Croatia",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "luxembourg",
+          "canonical": "Luxembourg",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "monaco",
+          "canonical": "Monaco",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "vatican-city",
+          "canonical": "Vatican City",
+          "aliases": [
+            "Vatican"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "slovakia",
+          "canonical": "Slovakia",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "slovenia",
+          "canonical": "Slovenia",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "estonia",
+          "canonical": "Estonia",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "latvia",
+          "canonical": "Latvia",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "lithuania",
+          "canonical": "Lithuania",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "malta",
+          "canonical": "Malta",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "cyprus",
+          "canonical": "Cyprus",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "san-marino",
+          "canonical": "San Marino",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "andorra",
+          "canonical": "Andorra",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "montenegro",
+          "canonical": "Montenegro",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "bulgaria",
+          "canonical": "Bulgaria",
+          "aliases": [],
+          "popularity": 2925
+        },
+        {
+          "id": "kosovo",
+          "canonical": "Kosovo",
+          "aliases": [],
+          "popularity": 974,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "kosovo",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-mountain-range",
+      "prompt": "Name a mountain range.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of mountain ranges\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "rocky-mountains",
+          "canonical": "Rocky Mountains",
+          "aliases": [
+            "Rockies"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "himalayas",
+          "canonical": "Himalayas",
+          "aliases": [
+            "Himalaya"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "andes",
+          "canonical": "Andes",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "alps",
+          "canonical": "Alps",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "appalachian-mountains",
+          "canonical": "Appalachian Mountains",
+          "aliases": [
+            "Appalachians"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "sierra-nevada",
+          "canonical": "Sierra Nevada",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "ural-mountains",
+          "canonical": "Ural Mountains",
+          "aliases": [
+            "Urals"
+          ],
+          "popularity": 29820
+        },
+        {
+          "id": "pyrenees",
+          "canonical": "Pyrenees",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "cascades",
+          "canonical": "Cascades",
+          "aliases": [
+            "Cascade Range"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "ko-olau-range",
+          "canonical": "Koʻolau Range",
+          "aliases": [
+            "Koolau",
+            "Koolaus"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "smoky-mountains",
+          "canonical": "Smoky Mountains",
+          "aliases": [
+            "Great Smoky Mountains",
+            "Smokies"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "atlas-mountains",
+          "canonical": "Atlas Mountains",
+          "aliases": [
+            "Atlas"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "carpathian-mountains",
+          "canonical": "Carpathian Mountains",
+          "aliases": [
+            "Carpathians"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "wai-anae-range",
+          "canonical": "Wai'anae Range",
+          "aliases": [
+            "Waianae"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "karakoram",
+          "canonical": "Karakoram",
+          "aliases": [],
+          "popularity": 9860
+        },
+        {
+          "id": "hindu-kush",
+          "canonical": "Hindu Kush",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "caucasus",
+          "canonical": "Caucasus",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "apennines",
+          "canonical": "Apennines",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "dolomites",
+          "canonical": "Dolomites",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "scottish-highlands",
+          "canonical": "Scottish Highlands",
+          "aliases": [
+            "Highlands"
+          ],
+          "popularity": 9810
+        },
+        {
+          "id": "blue-ridge-mountains",
+          "canonical": "Blue Ridge Mountains",
+          "aliases": [
+            "Blue Ridge"
+          ],
+          "popularity": 9800
+        },
+        {
+          "id": "adirondacks",
+          "canonical": "Adirondacks",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "white-mountains",
+          "canonical": "White Mountains",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "green-mountains",
+          "canonical": "Green Mountains",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "ozarks",
+          "canonical": "Ozarks",
+          "aliases": [
+            "Ozark Mountains"
+          ],
+          "popularity": 9760
+        },
+        {
+          "id": "black-hills",
+          "canonical": "Black Hills",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "brooks-range",
+          "canonical": "Brooks Range",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "alaska-range",
+          "canonical": "Alaska Range",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "coast-mountains",
+          "canonical": "Coast Mountains",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "olympic-mountains",
+          "canonical": "Olympic Mountains",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "tetons",
+          "canonical": "Tetons",
+          "aliases": [
+            "Teton Range"
+          ],
+          "popularity": 9700
+        },
+        {
+          "id": "wasatch",
+          "canonical": "Wasatch",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "sierra-madre",
+          "canonical": "Sierra Madre",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "great-dividing-range",
+          "canonical": "Great Dividing Range",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "southern-alps",
+          "canonical": "Southern Alps",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "drakensberg",
+          "canonical": "Drakensberg",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "zagros",
+          "canonical": "Zagros",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "altai",
+          "canonical": "Altai",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "tian-shan",
+          "canonical": "Tian Shan",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "pamirs",
+          "canonical": "Pamirs",
+          "aliases": [
+            "Pamir Mountains"
+          ],
+          "popularity": 9610
+        },
+        {
+          "id": "kunlun",
+          "canonical": "Kunlun",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "japanese-alps",
+          "canonical": "Japanese Alps",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "taurus-mountains",
+          "canonical": "Taurus Mountains",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "balkan-mountains",
+          "canonical": "Balkan Mountains",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "dinaric-alps",
+          "canonical": "Dinaric Alps",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "sudetes",
+          "canonical": "Sudetes",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "tatra-mountains",
+          "canonical": "Tatra Mountains",
+          "aliases": [
+            "Tatras"
+          ],
+          "popularity": 2862
+        },
+        {
+          "id": "jura-mountains",
+          "canonical": "Jura Mountains",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "vosges",
+          "canonical": "Vosges",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "harz",
+          "canonical": "Harz",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "massif-central",
+          "canonical": "Massif Central",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "cantabrian-mountains",
+          "canonical": "Cantabrian Mountains",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "sierra-morena",
+          "canonical": "Sierra Morena",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "brecon-beacons",
+          "canonical": "Brecon Beacons",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "pennines",
+          "canonical": "Pennines",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "snowdonia",
+          "canonical": "Snowdonia",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "grampians",
+          "canonical": "Grampians",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "western-ghats",
+          "canonical": "Western Ghats",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "eastern-ghats",
+          "canonical": "Eastern Ghats",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "aravalli-range",
+          "canonical": "Aravalli Range",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "vindhya-range",
+          "canonical": "Vindhya Range",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "annamite-range",
+          "canonical": "Annamite Range",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "barisan-mountains",
+          "canonical": "Barisan Mountains",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "ruwenzori",
+          "canonical": "Ruwenzori",
+          "aliases": [
+            "Rwenzori"
+          ],
+          "popularity": 2811
+        },
+        {
+          "id": "ethiopian-highlands",
+          "canonical": "Ethiopian Highlands",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "transantarctic-mountains",
+          "canonical": "Transantarctic Mountains",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "ellsworth-mountains",
+          "canonical": "Ellsworth Mountains",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "mackenzie-mountains",
+          "canonical": "Mackenzie Mountains",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "sangre-de-cristo",
+          "canonical": "Sangre de Cristo",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "san-juan-mountains",
+          "canonical": "San Juan Mountains",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "bighorn-mountains",
+          "canonical": "Bighorn Mountains",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "chugach-mountains",
+          "canonical": "Chugach Mountains",
+          "aliases": [],
+          "popularity": 929
+        },
+        {
+          "id": "wind-river-range",
+          "canonical": "Wind River Range",
+          "aliases": [],
+          "popularity": 928
+        },
+        {
+          "id": "kopet-dag",
+          "canonical": "Kopet Dag",
+          "aliases": [],
+          "popularity": 927
+        },
+        {
+          "id": "sayan-mountains",
+          "canonical": "Sayan Mountains",
+          "aliases": [],
+          "popularity": 926
+        },
+        {
+          "id": "verkhoyansk-range",
+          "canonical": "Verkhoyansk Range",
+          "aliases": [],
+          "popularity": 925
+        },
+        {
+          "id": "hijaz-mountains",
+          "canonical": "Hijaz Mountains",
+          "aliases": [],
+          "popularity": 924,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "hijaz-mountains",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-language-spoken-in-europe",
+      "prompt": "Name a language spoken in Europe.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"Languages of Europe\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "english",
+          "canonical": "English",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "spanish",
+          "canonical": "Spanish",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "french",
+          "canonical": "French",
+          "aliases": [],
+          "popularity": 1996000
+        },
+        {
+          "id": "german",
+          "canonical": "German",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "italian",
+          "canonical": "Italian",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "portuguese",
+          "canonical": "Portuguese",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "russian",
+          "canonical": "Russian",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "greek",
+          "canonical": "Greek",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "dutch",
+          "canonical": "Dutch",
+          "aliases": [],
+          "popularity": 99200
+        },
+        {
+          "id": "polish",
+          "canonical": "Polish",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "swedish",
+          "canonical": "Swedish",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "norwegian",
+          "canonical": "Norwegian",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "danish",
+          "canonical": "Danish",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "ukrainian",
+          "canonical": "Ukrainian",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "turkish",
+          "canonical": "Turkish",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "irish",
+          "canonical": "Irish",
+          "aliases": [
+            "Irish Gaelic",
+            "Gaelic"
+          ],
+          "popularity": 29550
+        },
+        {
+          "id": "finnish",
+          "canonical": "Finnish",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "czech",
+          "canonical": "Czech",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "hungarian",
+          "canonical": "Hungarian",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "romanian",
+          "canonical": "Romanian",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "croatian",
+          "canonical": "Croatian",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "serbian",
+          "canonical": "Serbian",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "welsh",
+          "canonical": "Welsh",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "scottish-gaelic",
+          "canonical": "Scottish Gaelic",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "icelandic",
+          "canonical": "Icelandic",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "catalan",
+          "canonical": "Catalan",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "basque",
+          "canonical": "Basque",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "bulgarian",
+          "canonical": "Bulgarian",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "slovak",
+          "canonical": "Slovak",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "slovenian",
+          "canonical": "Slovenian",
+          "aliases": [
+            "Slovene"
+          ],
+          "popularity": 9710
+        },
+        {
+          "id": "lithuanian",
+          "canonical": "Lithuanian",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "latvian",
+          "canonical": "Latvian",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "estonian",
+          "canonical": "Estonian",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "albanian",
+          "canonical": "Albanian",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "bosnian",
+          "canonical": "Bosnian",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "macedonian",
+          "canonical": "Macedonian",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "belarusian",
+          "canonical": "Belarusian",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "maltese",
+          "canonical": "Maltese",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "luxembourgish",
+          "canonical": "Luxembourgish",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "romani",
+          "canonical": "Romani",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "yiddish",
+          "canonical": "Yiddish",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "latin",
+          "canonical": "Latin",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "armenian",
+          "canonical": "Armenian",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "georgian",
+          "canonical": "Georgian",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "galician",
+          "canonical": "Galician",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "breton",
+          "canonical": "Breton",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "corsican",
+          "canonical": "Corsican",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "sardinian",
+          "canonical": "Sardinian",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "sicilian",
+          "canonical": "Sicilian",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "neapolitan",
+          "canonical": "Neapolitan",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "venetian",
+          "canonical": "Venetian",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "occitan",
+          "canonical": "Occitan",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "frisian",
+          "canonical": "Frisian",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "faroese",
+          "canonical": "Faroese",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "sami",
+          "canonical": "Sami",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "cornish",
+          "canonical": "Cornish",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "manx",
+          "canonical": "Manx",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "romansh",
+          "canonical": "Romansh",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "ladino",
+          "canonical": "Ladino",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "flemish",
+          "canonical": "Flemish",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "walloon",
+          "canonical": "Walloon",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "low-german",
+          "canonical": "Low German",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "swiss-german",
+          "canonical": "Swiss German",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "kashubian",
+          "canonical": "Kashubian",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "sorbian",
+          "canonical": "Sorbian",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "karelian",
+          "canonical": "Karelian",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "tatar",
+          "canonical": "Tatar",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "chechen",
+          "canonical": "Chechen",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "aromanian",
+          "canonical": "Aromanian",
+          "aliases": [],
+          "popularity": 932
+        },
+        {
+          "id": "gagauz",
+          "canonical": "Gagauz",
+          "aliases": [],
+          "popularity": 931
+        },
+        {
+          "id": "livonian",
+          "canonical": "Livonian",
+          "aliases": [],
+          "popularity": 930
+        },
+        {
+          "id": "ladin",
+          "canonical": "Ladin",
+          "aliases": [],
+          "popularity": 929
+        },
+        {
+          "id": "friulian",
+          "canonical": "Friulian",
+          "aliases": [],
+          "popularity": 928
+        },
+        {
+          "id": "voro",
+          "canonical": "Võro",
+          "aliases": [],
+          "popularity": 927,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "voro",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-founding-father-of-the-united-states",
+      "prompt": "Name a Founding Father of the United States.",
+      "tags": [
+        "genre:world",
+        "source:Founding Fathers (Declaration, Constitution and Revolution leaders), Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "george-washington",
+          "canonical": "George Washington",
+          "aliases": [
+            "Washington"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "benjamin-franklin",
+          "canonical": "Benjamin Franklin",
+          "aliases": [
+            "Ben Franklin",
+            "Franklin"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "thomas-jefferson",
+          "canonical": "Thomas Jefferson",
+          "aliases": [
+            "Jefferson"
+          ],
+          "popularity": 1996000
+        },
+        {
+          "id": "john-adams",
+          "canonical": "John Adams",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "alexander-hamilton",
+          "canonical": "Alexander Hamilton",
+          "aliases": [
+            "Hamilton"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "james-madison",
+          "canonical": "James Madison",
+          "aliases": [
+            "Madison"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "john-hancock",
+          "canonical": "John Hancock",
+          "aliases": [
+            "Hancock"
+          ],
+          "popularity": 29820
+        },
+        {
+          "id": "john-jay",
+          "canonical": "John Jay",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "samuel-adams",
+          "canonical": "Samuel Adams",
+          "aliases": [
+            "Sam Adams"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "patrick-henry",
+          "canonical": "Patrick Henry",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "paul-revere",
+          "canonical": "Paul Revere",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "james-monroe",
+          "canonical": "James Monroe",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "aaron-burr",
+          "canonical": "Aaron Burr",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "thomas-paine",
+          "canonical": "Thomas Paine",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "gouverneur-morris",
+          "canonical": "Gouverneur Morris",
+          "aliases": [],
+          "popularity": 9860
+        },
+        {
+          "id": "robert-morris",
+          "canonical": "Robert Morris",
+          "aliases": [],
+          "popularity": 9850
+        },
+        {
+          "id": "george-mason",
+          "canonical": "George Mason",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "roger-sherman",
+          "canonical": "Roger Sherman",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "john-dickinson",
+          "canonical": "John Dickinson",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "charles-carroll",
+          "canonical": "Charles Carroll",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "benjamin-rush",
+          "canonical": "Benjamin Rush",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "richard-henry-lee",
+          "canonical": "Richard Henry Lee",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "elbridge-gerry",
+          "canonical": "Elbridge Gerry",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "nathanael-greene",
+          "canonical": "Nathanael Greene",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "henry-knox",
+          "canonical": "Henry Knox",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "rufus-king",
+          "canonical": "Rufus King",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "caesar-rodney",
+          "canonical": "Caesar Rodney",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "james-wilson",
+          "canonical": "James Wilson",
+          "aliases": [],
+          "popularity": 2919
+        },
+        {
+          "id": "edmund-randolph",
+          "canonical": "Edmund Randolph",
+          "aliases": [],
+          "popularity": 2916
+        },
+        {
+          "id": "charles-pinckney",
+          "canonical": "Charles Pinckney",
+          "aliases": [],
+          "popularity": 2913
+        },
+        {
+          "id": "charles-cotesworth-pinckney",
+          "canonical": "Charles Cotesworth Pinckney",
+          "aliases": [],
+          "popularity": 2910
+        },
+        {
+          "id": "oliver-ellsworth",
+          "canonical": "Oliver Ellsworth",
+          "aliases": [],
+          "popularity": 2907
+        },
+        {
+          "id": "william-paterson",
+          "canonical": "William Paterson",
+          "aliases": [],
+          "popularity": 2904
+        },
+        {
+          "id": "luther-martin",
+          "canonical": "Luther Martin",
+          "aliases": [],
+          "popularity": 2901
+        },
+        {
+          "id": "robert-r-livingston",
+          "canonical": "Robert R. Livingston",
+          "aliases": [
+            "Robert Livingston"
+          ],
+          "popularity": 2898
+        },
+        {
+          "id": "josiah-bartlett",
+          "canonical": "Josiah Bartlett",
+          "aliases": [],
+          "popularity": 2895
+        },
+        {
+          "id": "button-gwinnett",
+          "canonical": "Button Gwinnett",
+          "aliases": [],
+          "popularity": 2892
+        },
+        {
+          "id": "francis-hopkinson",
+          "canonical": "Francis Hopkinson",
+          "aliases": [],
+          "popularity": 2889
+        },
+        {
+          "id": "john-witherspoon",
+          "canonical": "John Witherspoon",
+          "aliases": [],
+          "popularity": 2886
+        },
+        {
+          "id": "george-wythe",
+          "canonical": "George Wythe",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "stephen-hopkins",
+          "canonical": "Stephen Hopkins",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "william-ellery",
+          "canonical": "William Ellery",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "thomas-mckean",
+          "canonical": "Thomas McKean",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "carter-braxton",
+          "canonical": "Carter Braxton",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "lyman-hall",
+          "canonical": "Lyman Hall",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "thomas-heyward-jr",
+          "canonical": "Thomas Heyward Jr.",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "arthur-middleton",
+          "canonical": "Arthur Middleton",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "abraham-baldwin",
+          "canonical": "Abraham Baldwin",
+          "aliases": [],
+          "popularity": 953
+        },
+        {
+          "id": "pierce-butler",
+          "canonical": "Pierce Butler",
+          "aliases": [],
+          "popularity": 952
+        },
+        {
+          "id": "jared-ingersoll",
+          "canonical": "Jared Ingersoll",
+          "aliases": [],
+          "popularity": 951
+        },
+        {
+          "id": "hugh-williamson",
+          "canonical": "Hugh Williamson",
+          "aliases": [],
+          "popularity": 950
+        },
+        {
+          "id": "nicholas-gilman",
+          "canonical": "Nicholas Gilman",
+          "aliases": [],
+          "popularity": 949
+        },
+        {
+          "id": "daniel-of-st-thomas-jenifer",
+          "canonical": "Daniel of St. Thomas Jenifer",
+          "aliases": [],
+          "popularity": 948,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "daniel-of-st-thomas-jenifer",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-pacific-island-nation-or-territory",
+      "prompt": "Name a Pacific island nation or territory.",
+      "tags": [
+        "genre:world",
+        "source:Pacific island countries and territories (Oceania), Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "hawai-i",
+          "canonical": "Hawaiʻi",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "fiji",
+          "canonical": "Fiji",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "samoa",
+          "canonical": "Samoa",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "tonga",
+          "canonical": "Tonga",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "guam",
+          "canonical": "Guam",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "tahiti",
+          "canonical": "Tahiti",
+          "aliases": [
+            "French Polynesia"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "new-zealand",
+          "canonical": "New Zealand",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "papua-new-guinea",
+          "canonical": "Papua New Guinea",
+          "aliases": [
+            "PNG"
+          ],
+          "popularity": 99300
+        },
+        {
+          "id": "marshall-islands",
+          "canonical": "Marshall Islands",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "micronesia",
+          "canonical": "Micronesia",
+          "aliases": [
+            "Federated States of Micronesia",
+            "FSM"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "palau",
+          "canonical": "Palau",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "solomon-islands",
+          "canonical": "Solomon Islands",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "vanuatu",
+          "canonical": "Vanuatu",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "american-samoa",
+          "canonical": "American Samoa",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "new-caledonia",
+          "canonical": "New Caledonia",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "cook-islands",
+          "canonical": "Cook Islands",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "saipan",
+          "canonical": "Saipan",
+          "aliases": [
+            "Northern Mariana Islands",
+            "CNMI"
+          ],
+          "popularity": 29520
+        },
+        {
+          "id": "kiribati",
+          "canonical": "Kiribati",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "tuvalu",
+          "canonical": "Tuvalu",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "easter-island",
+          "canonical": "Easter Island",
+          "aliases": [
+            "Rapa Nui"
+          ],
+          "popularity": 29430
+        },
+        {
+          "id": "nauru",
+          "canonical": "Nauru",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "niue",
+          "canonical": "Niue",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "tokelau",
+          "canonical": "Tokelau",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "wallis-and-futuna",
+          "canonical": "Wallis and Futuna",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "pitcairn-islands",
+          "canonical": "Pitcairn Islands",
+          "aliases": [
+            "Pitcairn"
+          ],
+          "popularity": 9760
+        },
+        {
+          "id": "norfolk-island",
+          "canonical": "Norfolk Island",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "chuuk",
+          "canonical": "Chuuk",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "pohnpei",
+          "canonical": "Pohnpei",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "yap",
+          "canonical": "Yap",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "kosrae",
+          "canonical": "Kosrae",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "tinian",
+          "canonical": "Tinian",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "rota",
+          "canonical": "Rota",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "bora-bora",
+          "canonical": "Bora Bora",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "moorea",
+          "canonical": "Moorea",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "marquesas-islands",
+          "canonical": "Marquesas Islands",
+          "aliases": [
+            "Marquesas"
+          ],
+          "popularity": 9660
+        },
+        {
+          "id": "rarotonga",
+          "canonical": "Rarotonga",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "majuro",
+          "canonical": "Majuro",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "kwajalein",
+          "canonical": "Kwajalein",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "bikini-atoll",
+          "canonical": "Bikini Atoll",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "tonga-tapu",
+          "canonical": "Tonga Tapu",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "vava-u",
+          "canonical": "Vava'u",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "upolu",
+          "canonical": "Upolu",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "savai-i",
+          "canonical": "Savai'i",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "tutuila",
+          "canonical": "Tutuila",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "manu-a",
+          "canonical": "Manu'a",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "viti-levu",
+          "canonical": "Viti Levu",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "vanua-levu",
+          "canonical": "Vanua Levu",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "guadalcanal",
+          "canonical": "Guadalcanal",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "bougainville",
+          "canonical": "Bougainville",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "efate",
+          "canonical": "Efate",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "espiritu-santo",
+          "canonical": "Espiritu Santo",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "tarawa",
+          "canonical": "Tarawa",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "funafuti",
+          "canonical": "Funafuti",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "wake-island",
+          "canonical": "Wake Island",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "midway-atoll",
+          "canonical": "Midway Atoll",
+          "aliases": [
+            "Midway"
+          ],
+          "popularity": 2838
+        },
+        {
+          "id": "johnston-atoll",
+          "canonical": "Johnston Atoll",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "palmyra-atoll",
+          "canonical": "Palmyra Atoll",
+          "aliases": [
+            "Palmyra"
+          ],
+          "popularity": 2832
+        },
+        {
+          "id": "howland-island",
+          "canonical": "Howland Island",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "baker-island",
+          "canonical": "Baker Island",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "kingman-reef",
+          "canonical": "Kingman Reef",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "jarvis-island",
+          "canonical": "Jarvis Island",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "tuamotu",
+          "canonical": "Tuamotu",
+          "aliases": [],
+          "popularity": 939
+        },
+        {
+          "id": "austral-islands",
+          "canonical": "Austral Islands",
+          "aliases": [],
+          "popularity": 938
+        },
+        {
+          "id": "gambier-islands",
+          "canonical": "Gambier Islands",
+          "aliases": [],
+          "popularity": 937
+        },
+        {
+          "id": "clipperton-island",
+          "canonical": "Clipperton Island",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "lord-howe-island",
+          "canonical": "Lord Howe Island",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "rotuma",
+          "canonical": "Rotuma",
+          "aliases": [],
+          "popularity": 934,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "rotuma",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-city-in-spain",
+      "prompt": "Name a city in Spain.",
+      "tags": [
+        "genre:world",
+        "source:Wikipedia \"List of municipalities of Spain\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "madrid",
+          "canonical": "Madrid",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "barcelona",
+          "canonical": "Barcelona",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "seville",
+          "canonical": "Seville",
+          "aliases": [
+            "Sevilla"
+          ],
+          "popularity": 99800
+        },
+        {
+          "id": "valencia",
+          "canonical": "Valencia",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "ibiza",
+          "canonical": "Ibiza",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "malaga",
+          "canonical": "Málaga",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "bilbao",
+          "canonical": "Bilbao",
+          "aliases": [],
+          "popularity": 29820
+        },
+        {
+          "id": "granada",
+          "canonical": "Granada",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "pamplona",
+          "canonical": "Pamplona",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "toledo",
+          "canonical": "Toledo",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "san-sebastian",
+          "canonical": "San Sebastián",
+          "aliases": [
+            "Donostia"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "salamanca",
+          "canonical": "Salamanca",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "cordoba",
+          "canonical": "Córdoba",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "marbella",
+          "canonical": "Marbella",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "palma",
+          "canonical": "Palma",
+          "aliases": [
+            "Palma de Mallorca",
+            "Mallorca"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "zaragoza",
+          "canonical": "Zaragoza",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "alicante",
+          "canonical": "Alicante",
+          "aliases": [],
+          "popularity": 9840
+        },
+        {
+          "id": "cadiz",
+          "canonical": "Cádiz",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "murcia",
+          "canonical": "Murcia",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "valladolid",
+          "canonical": "Valladolid",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "santiago-de-compostela",
+          "canonical": "Santiago de Compostela",
+          "aliases": [
+            "Santiago"
+          ],
+          "popularity": 9800
+        },
+        {
+          "id": "segovia",
+          "canonical": "Segovia",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "avila",
+          "canonical": "Ávila",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "girona",
+          "canonical": "Girona",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "tarragona",
+          "canonical": "Tarragona",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "benidorm",
+          "canonical": "Benidorm",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "torremolinos",
+          "canonical": "Torremolinos",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "ronda",
+          "canonical": "Ronda",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "gijon",
+          "canonical": "Gijón",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "oviedo",
+          "canonical": "Oviedo",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "santander",
+          "canonical": "Santander",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "vigo",
+          "canonical": "Vigo",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "a-coruna",
+          "canonical": "A Coruña",
+          "aliases": [
+            "La Coruña"
+          ],
+          "popularity": 9680
+        },
+        {
+          "id": "leon",
+          "canonical": "León",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "burgos",
+          "canonical": "Burgos",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "logrono",
+          "canonical": "Logroño",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "las-palmas",
+          "canonical": "Las Palmas",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "santa-cruz-de-tenerife",
+          "canonical": "Santa Cruz de Tenerife",
+          "aliases": [
+            "Tenerife"
+          ],
+          "popularity": 9630
+        },
+        {
+          "id": "menorca",
+          "canonical": "Menorca",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "vitoria-gasteiz",
+          "canonical": "Vitoria-Gasteiz",
+          "aliases": [
+            "Vitoria"
+          ],
+          "popularity": 2883
+        },
+        {
+          "id": "badajoz",
+          "canonical": "Badajoz",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "caceres",
+          "canonical": "Cáceres",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "merida",
+          "canonical": "Mérida",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "albacete",
+          "canonical": "Albacete",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "almeria",
+          "canonical": "Almería",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "huelva",
+          "canonical": "Huelva",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "jaen",
+          "canonical": "Jaén",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "jerez",
+          "canonical": "Jerez",
+          "aliases": [
+            "Jerez de la Frontera"
+          ],
+          "popularity": 2859
+        },
+        {
+          "id": "algeciras",
+          "canonical": "Algeciras",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "cartagena",
+          "canonical": "Cartagena",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "elche",
+          "canonical": "Elche",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "castellon",
+          "canonical": "Castellón",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "lleida",
+          "canonical": "Lleida",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "huesca",
+          "canonical": "Huesca",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "teruel",
+          "canonical": "Teruel",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "cuenca",
+          "canonical": "Cuenca",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "guadalajara",
+          "canonical": "Guadalajara",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "soria",
+          "canonical": "Soria",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "zamora",
+          "canonical": "Zamora",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "lugo",
+          "canonical": "Lugo",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "ourense",
+          "canonical": "Ourense",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "pontevedra",
+          "canonical": "Pontevedra",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "ceuta",
+          "canonical": "Ceuta",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "melilla",
+          "canonical": "Melilla",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "sitges",
+          "canonical": "Sitges",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "figueres",
+          "canonical": "Figueres",
+          "aliases": [],
+          "popularity": 935
+        },
+        {
+          "id": "reus",
+          "canonical": "Reus",
+          "aliases": [],
+          "popularity": 934
+        },
+        {
+          "id": "sabadell",
+          "canonical": "Sabadell",
+          "aliases": [],
+          "popularity": 933
+        },
+        {
+          "id": "terrassa",
+          "canonical": "Terrassa",
+          "aliases": [],
+          "popularity": 932
+        },
+        {
+          "id": "ubeda",
+          "canonical": "Úbeda",
+          "aliases": [],
+          "popularity": 931,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "ubeda",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "world-civil-rights-leader",
+      "prompt": "Name a civil rights leader.",
+      "tags": [
+        "genre:world",
+        "source:Claude-rated (US and world civil rights figures)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "martin-luther-king-jr",
+          "canonical": "Martin Luther King Jr.",
+          "aliases": [
+            "MLK",
+            "Martin Luther King"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "rosa-parks",
+          "canonical": "Rosa Parks",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "malcolm-x",
+          "canonical": "Malcolm X",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "nelson-mandela",
+          "canonical": "Nelson Mandela",
+          "aliases": [
+            "Mandela"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "harriet-tubman",
+          "canonical": "Harriet Tubman",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "frederick-douglass",
+          "canonical": "Frederick Douglass",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "mahatma-gandhi",
+          "canonical": "Mahatma Gandhi",
+          "aliases": [
+            "Gandhi"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "cesar-chavez",
+          "canonical": "Cesar Chavez",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "john-lewis",
+          "canonical": "John Lewis",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "sojourner-truth",
+          "canonical": "Sojourner Truth",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "susan-b-anthony",
+          "canonical": "Susan B. Anthony",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "booker-t-washington",
+          "canonical": "Booker T. Washington",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "w-e-b-du-bois",
+          "canonical": "W. E. B. Du Bois",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "ruby-bridges",
+          "canonical": "Ruby Bridges",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "thurgood-marshall",
+          "canonical": "Thurgood Marshall",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "medgar-evers",
+          "canonical": "Medgar Evers",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "harvey-milk",
+          "canonical": "Harvey Milk",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "jackie-robinson",
+          "canonical": "Jackie Robinson",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "dolores-huerta",
+          "canonical": "Dolores Huerta",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "coretta-scott-king",
+          "canonical": "Coretta Scott King",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "elizabeth-cady-stanton",
+          "canonical": "Elizabeth Cady Stanton",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "bayard-rustin",
+          "canonical": "Bayard Rustin",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "fannie-lou-hamer",
+          "canonical": "Fannie Lou Hamer",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "ella-baker",
+          "canonical": "Ella Baker",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "ida-b-wells",
+          "canonical": "Ida B. Wells",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "mary-mcleod-bethune",
+          "canonical": "Mary McLeod Bethune",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "a-philip-randolph",
+          "canonical": "A. Philip Randolph",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "stokely-carmichael",
+          "canonical": "Stokely Carmichael",
+          "aliases": [
+            "Kwame Ture"
+          ],
+          "popularity": 9730
+        },
+        {
+          "id": "huey-p-newton",
+          "canonical": "Huey P. Newton",
+          "aliases": [
+            "Huey Newton"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "angela-davis",
+          "canonical": "Angela Davis",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "jesse-jackson",
+          "canonical": "Jesse Jackson",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "al-sharpton",
+          "canonical": "Al Sharpton",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "ralph-abernathy",
+          "canonical": "Ralph Abernathy",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "claudette-colvin",
+          "canonical": "Claudette Colvin",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "james-baldwin",
+          "canonical": "James Baldwin",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "maya-angelou",
+          "canonical": "Maya Angelou",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "fred-hampton",
+          "canonical": "Fred Hampton",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "shirley-chisholm",
+          "canonical": "Shirley Chisholm",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "desmond-tutu",
+          "canonical": "Desmond Tutu",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "steve-biko",
+          "canonical": "Steve Biko",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "gloria-steinem",
+          "canonical": "Gloria Steinem",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "marsha-p-johnson",
+          "canonical": "Marsha P. Johnson",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "fred-korematsu",
+          "canonical": "Fred Korematsu",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "patsy-mink",
+          "canonical": "Patsy Mink",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "diane-nash",
+          "canonical": "Diane Nash",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "andrew-young",
+          "canonical": "Andrew Young",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "julian-bond",
+          "canonical": "Julian Bond",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "james-farmer",
+          "canonical": "James Farmer",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "whitney-young",
+          "canonical": "Whitney Young",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "roy-wilkins",
+          "canonical": "Roy Wilkins",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "dorothy-height",
+          "canonical": "Dorothy Height",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "bobby-seale",
+          "canonical": "Bobby Seale",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "marcus-garvey",
+          "canonical": "Marcus Garvey",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "mary-church-terrell",
+          "canonical": "Mary Church Terrell",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "septima-clark",
+          "canonical": "Septima Clark",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "yuri-kochiyama",
+          "canonical": "Yuri Kochiyama",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "larry-itliong",
+          "canonical": "Larry Itliong",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "philip-vera-cruz",
+          "canonical": "Philip Vera Cruz",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "grace-lee-boggs",
+          "canonical": "Grace Lee Boggs",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "wilma-mankiller",
+          "canonical": "Wilma Mankiller",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "russell-means",
+          "canonical": "Russell Means",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "dennis-banks",
+          "canonical": "Dennis Banks",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "haunani-kay-trask",
+          "canonical": "Haunani-Kay Trask",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "george-helm",
+          "canonical": "George Helm",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "sylvia-rivera",
+          "canonical": "Sylvia Rivera",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "malala-yousafzai",
+          "canonical": "Malala Yousafzai",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "corazon-aquino",
+          "canonical": "Corazon Aquino",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "bob-moses",
+          "canonical": "Bob Moses",
+          "aliases": [],
+          "popularity": 933
+        },
+        {
+          "id": "amelia-boynton-robinson",
+          "canonical": "Amelia Boynton Robinson",
+          "aliases": [],
+          "popularity": 932
+        },
+        {
+          "id": "daisy-bates",
+          "canonical": "Daisy Bates",
+          "aliases": [],
+          "popularity": 931
+        },
+        {
+          "id": "constance-baker-motley",
+          "canonical": "Constance Baker Motley",
+          "aliases": [],
+          "popularity": 930
+        },
+        {
+          "id": "james-meredith",
+          "canonical": "James Meredith",
+          "aliases": [],
+          "popularity": 929
+        },
+        {
+          "id": "viola-liuzzo",
+          "canonical": "Viola Liuzzo",
+          "aliases": [],
+          "popularity": 928,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "viola-liuzzo",
+      "dailyFrom": "2026-12-11"
     }
   ]
 }

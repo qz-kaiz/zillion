@@ -29674,6 +29674,7061 @@
       ],
       "plutoAnswerId": "ann-demeulemeester",
       "dailyFrom": "2026-12-09"
+    },
+    {
+      "id": "entertainment-song-by-justin-bieber",
+      "prompt": "Name a song by Justin Bieber.",
+      "tags": [
+        "genre:entertainment",
+        "source:Justin Bieber discography, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "baby",
+          "canonical": "Baby",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "sorry",
+          "canonical": "Sorry",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "peaches",
+          "canonical": "Peaches",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "love-yourself",
+          "canonical": "Love Yourself",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "stay",
+          "canonical": "Stay",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "ghost",
+          "canonical": "Ghost",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "what-do-you-mean",
+          "canonical": "What Do You Mean?",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "yummy",
+          "canonical": "Yummy",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "intentions",
+          "canonical": "Intentions",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "boyfriend",
+          "canonical": "Boyfriend",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "never-say-never",
+          "canonical": "Never Say Never",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "one-time",
+          "canonical": "One Time",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "beauty-and-a-beat",
+          "canonical": "Beauty and a Beat",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "holy",
+          "canonical": "Holy",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "lonely",
+          "canonical": "Lonely",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "despacito",
+          "canonical": "Despacito",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "i-m-the-one",
+          "canonical": "I'm the One",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "let-me-love-you",
+          "canonical": "Let Me Love You",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "cold-water",
+          "canonical": "Cold Water",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "where-are-u-now",
+          "canonical": "Where Are Ü Now",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "i-don-t-care",
+          "canonical": "I Don't Care",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "10-000-hours",
+          "canonical": "10,000 Hours",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "anyone",
+          "canonical": "Anyone",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "as-long-as-you-love-me",
+          "canonical": "As Long As You Love Me",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "mistletoe",
+          "canonical": "Mistletoe",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "company",
+          "canonical": "Company",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "purpose",
+          "canonical": "Purpose",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "somebody-to-love",
+          "canonical": "Somebody to Love",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "eenie-meenie",
+          "canonical": "Eenie Meenie",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "u-smile",
+          "canonical": "U Smile",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "confident",
+          "canonical": "Confident",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "hold-on",
+          "canonical": "Hold On",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "off-my-face",
+          "canonical": "Off My Face",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "down-to-earth",
+          "canonical": "Down to Earth",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "one-less-lonely-girl",
+          "canonical": "One Less Lonely Girl",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "favorite-girl",
+          "canonical": "Favorite Girl",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "pray",
+          "canonical": "Pray",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "changes",
+          "canonical": "Changes",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "hold-tight",
+          "canonical": "Hold Tight",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "never-let-you-go",
+          "canonical": "Never Let You Go",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "daisies",
+          "canonical": "Daisies",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "yukon",
+          "canonical": "Yukon",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "friends",
+          "canonical": "Friends",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "2-much",
+          "canonical": "2 Much",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "all-that-matters",
+          "canonical": "All That Matters",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "bad-day",
+          "canonical": "Bad Day",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "heartbreaker",
+          "canonical": "Heartbreaker",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "love-me",
+          "canonical": "Love Me",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "up",
+          "canonical": "Up",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "mark-my-words",
+          "canonical": "Mark My Words",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "life-is-worth-living",
+          "canonical": "Life Is Worth Living",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "get-me",
+          "canonical": "Get Me",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "forever",
+          "canonical": "Forever",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "habitual",
+          "canonical": "Habitual",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "unstable",
+          "canonical": "Unstable",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "die-for-you",
+          "canonical": "Die for You",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "somebody",
+          "canonical": "Somebody",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "swag",
+          "canonical": "Swag",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "all-around-the-world",
+          "canonical": "All Around the World",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "recovery",
+          "canonical": "Recovery",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "roller-coaster",
+          "canonical": "Roller Coaster",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "thought-of-you",
+          "canonical": "Thought of You",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "fall",
+          "canonical": "Fall",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "be-alright",
+          "canonical": "Be Alright",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "first-dance",
+          "canonical": "First Dance",
+          "aliases": [],
+          "popularity": 936
+        },
+        {
+          "id": "overboard",
+          "canonical": "Overboard",
+          "aliases": [],
+          "popularity": 935,
+          "planet": "pluto"
+        },
+        {
+          "id": "kiss-and-tell",
+          "canonical": "Kiss and Tell",
+          "aliases": [],
+          "popularity": 934
+        },
+        {
+          "id": "christmas-eve",
+          "canonical": "Christmas Eve",
+          "aliases": [],
+          "popularity": 933
+        },
+        {
+          "id": "fa-la-la",
+          "canonical": "Fa La La",
+          "aliases": [],
+          "popularity": 932
+        }
+      ],
+      "plutoAnswerId": "overboard",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-song-by-the-weeknd",
+      "prompt": "Name a song by The Weeknd.",
+      "tags": [
+        "genre:entertainment",
+        "source:The Weeknd discography, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "blinding-lights",
+          "canonical": "Blinding Lights",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "starboy",
+          "canonical": "Starboy",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "save-your-tears",
+          "canonical": "Save Your Tears",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "can-t-feel-my-face",
+          "canonical": "Can't Feel My Face",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "the-hills",
+          "canonical": "The Hills",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "die-for-you",
+          "canonical": "Die for You",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "i-feel-it-coming",
+          "canonical": "I Feel It Coming",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "earned-it",
+          "canonical": "Earned It",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "call-out-my-name",
+          "canonical": "Call Out My Name",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "after-hours",
+          "canonical": "After Hours",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "in-your-eyes",
+          "canonical": "In Your Eyes",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "heartless",
+          "canonical": "Heartless",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "popular",
+          "canonical": "Popular",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "often",
+          "canonical": "Often",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "is-there-someone-else",
+          "canonical": "Is There Someone Else?",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "out-of-time",
+          "canonical": "Out of Time",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "moth-to-a-flame",
+          "canonical": "Moth to a Flame",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "creepin",
+          "canonical": "Creepin'",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "pray-for-me",
+          "canonical": "Pray for Me",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "reminder",
+          "canonical": "Reminder",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "party-monster",
+          "canonical": "Party Monster",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "sacrifice",
+          "canonical": "Sacrifice",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "less-than-zero",
+          "canonical": "Less Than Zero",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "wicked-games",
+          "canonical": "Wicked Games",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "take-my-breath",
+          "canonical": "Take My Breath",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "snowchild",
+          "canonical": "Snowchild",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "alone-again",
+          "canonical": "Alone Again",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "faith",
+          "canonical": "Faith",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "too-late",
+          "canonical": "Too Late",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "hardest-to-love",
+          "canonical": "Hardest to Love",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "scared-to-live",
+          "canonical": "Scared to Live",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "escape-from-la",
+          "canonical": "Escape from LA",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "until-i-bleed-out",
+          "canonical": "Until I Bleed Out",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "gasoline",
+          "canonical": "Gasoline",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "how-do-i-make-you-love-me",
+          "canonical": "How Do I Make You Love Me?",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "rolling-stone",
+          "canonical": "Rolling Stone",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "twenty-eight",
+          "canonical": "Twenty Eight",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "high-for-this",
+          "canonical": "High for This",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "house-of-balloons",
+          "canonical": "House of Balloons",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "the-morning",
+          "canonical": "The Morning",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "montreal",
+          "canonical": "Montreal",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "acquainted",
+          "canonical": "Acquainted",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "tell-your-friends",
+          "canonical": "Tell Your Friends",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "shameless",
+          "canonical": "Shameless",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "real-life",
+          "canonical": "Real Life",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "love-me-harder",
+          "canonical": "Love Me Harder",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "secrets",
+          "canonical": "Secrets",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "six-feet-under",
+          "canonical": "Six Feet Under",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "rockin",
+          "canonical": "Rockin'",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "true-colors",
+          "canonical": "True Colors",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "nothing-without-you",
+          "canonical": "Nothing Without You",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "belong-to-the-world",
+          "canonical": "Belong to the World",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "losers",
+          "canonical": "Losers",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "angel",
+          "canonical": "Angel",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "wanderlust",
+          "canonical": "Wanderlust",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "kiss-land",
+          "canonical": "Kiss Land",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "adaptation",
+          "canonical": "Adaptation",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "professional",
+          "canonical": "Professional",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "live-for",
+          "canonical": "Live For",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "pretty",
+          "canonical": "Pretty",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "love-in-the-sky",
+          "canonical": "Love in the Sky",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "initiation",
+          "canonical": "Initiation",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "coming-down",
+          "canonical": "Coming Down",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "loft-music",
+          "canonical": "Loft Music",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "d-d",
+          "canonical": "D.D.",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "prisoner",
+          "canonical": "Prisoner",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "attention",
+          "canonical": "Attention",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "stargirl-interlude",
+          "canonical": "Stargirl Interlude",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "sidewalks",
+          "canonical": "Sidewalks",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "ordinary-life",
+          "canonical": "Ordinary Life",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "repeat-after-me",
+          "canonical": "Repeat After Me",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "here-we-go-again",
+          "canonical": "Here We Go... Again",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "best-friends",
+          "canonical": "Best Friends",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "phantom-regret-by-jim",
+          "canonical": "Phantom Regret by Jim",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "sao-paulo",
+          "canonical": "Sao Paulo",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "dancing-in-the-flames",
+          "canonical": "Dancing in the Flames",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "timeless",
+          "canonical": "Timeless",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "cry-for-me",
+          "canonical": "Cry for Me",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "lonely-star",
+          "canonical": "Lonely Star",
+          "aliases": [],
+          "popularity": 922
+        },
+        {
+          "id": "the-knowing",
+          "canonical": "The Knowing",
+          "aliases": [],
+          "popularity": 921
+        },
+        {
+          "id": "gone",
+          "canonical": "Gone",
+          "aliases": [],
+          "popularity": 920
+        },
+        {
+          "id": "valerie",
+          "canonical": "Valerie",
+          "aliases": [],
+          "popularity": 919
+        },
+        {
+          "id": "next",
+          "canonical": "Next",
+          "aliases": [],
+          "popularity": 918
+        },
+        {
+          "id": "xo-the-host",
+          "canonical": "XO / The Host",
+          "aliases": [],
+          "popularity": 917,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "xo-the-host",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-song-by-billie-eilish",
+      "prompt": "Name a song by Billie Eilish.",
+      "tags": [
+        "genre:entertainment",
+        "source:Billie Eilish discography, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "bad-guy",
+          "canonical": "Bad Guy",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "birds-of-a-feather",
+          "canonical": "Birds of a Feather",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "lovely",
+          "canonical": "Lovely",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "ocean-eyes",
+          "canonical": "Ocean Eyes",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "happier-than-ever",
+          "canonical": "Happier Than Ever",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "what-was-i-made-for",
+          "canonical": "What Was I Made For?",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "lunch",
+          "canonical": "Lunch",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "when-the-party-s-over",
+          "canonical": "When the Party's Over",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "everything-i-wanted",
+          "canonical": "Everything I Wanted",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "bellyache",
+          "canonical": "Bellyache",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "idontwannabeyouanymore",
+          "canonical": "Idontwannabeyouanymore",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "wildflower",
+          "canonical": "Wildflower",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "no-time-to-die",
+          "canonical": "No Time to Die",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "therefore-i-am",
+          "canonical": "Therefore I Am",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "you-should-see-me-in-a-crown",
+          "canonical": "You Should See Me in a Crown",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "bury-a-friend",
+          "canonical": "Bury a Friend",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "chihiro",
+          "canonical": "Chihiro",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "six-feet-under",
+          "canonical": "Six Feet Under",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "copycat",
+          "canonical": "Copycat",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "lost-cause",
+          "canonical": "Lost Cause",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "my-future",
+          "canonical": "My Future",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "your-power",
+          "canonical": "Your Power",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "nda",
+          "canonical": "NDA",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "oxytocin",
+          "canonical": "Oxytocin",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "getting-older",
+          "canonical": "Getting Older",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "billie-bossa-nova",
+          "canonical": "Billie Bossa Nova",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "male-fantasy",
+          "canonical": "Male Fantasy",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "halley-s-comet",
+          "canonical": "Halley's Comet",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "i-love-you",
+          "canonical": "I Love You",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "wish-you-were-gay",
+          "canonical": "Wish You Were Gay",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "xanny",
+          "canonical": "Xanny",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "listen-before-i-go",
+          "canonical": "Listen Before I Go",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "my-strange-addiction",
+          "canonical": "My Strange Addiction",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "all-the-good-girls-go-to-hell",
+          "canonical": "All the Good Girls Go to Hell",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "ilomilo",
+          "canonical": "Ilomilo",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "bitches-broken-hearts",
+          "canonical": "Bitches Broken Hearts",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "watch",
+          "canonical": "Watch",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "party-favor",
+          "canonical": "Party Favor",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "hostage",
+          "canonical": "Hostage",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "the-greatest",
+          "canonical": "The Greatest",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "l-amour-de-ma-vie",
+          "canonical": "L'Amour de Ma Vie",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "skinny",
+          "canonical": "Skinny",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "tv",
+          "canonical": "TV",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "the-30th",
+          "canonical": "The 30th",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "blue",
+          "canonical": "Blue",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "goodbye",
+          "canonical": "Goodbye",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "8",
+          "canonical": "8",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "not-my-responsibility",
+          "canonical": "Not My Responsibility",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "overheated",
+          "canonical": "Overheated",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "everybody-dies",
+          "canonical": "Everybody Dies",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "goldwing",
+          "canonical": "Goldwing",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "bored",
+          "canonical": "Bored",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "come-out-and-play",
+          "canonical": "Come Out and Play",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "fingers-crossed",
+          "canonical": "Fingers Crossed",
+          "aliases": [],
+          "popularity": 947,
+          "planet": "pluto"
+        },
+        {
+          "id": "when-i-was-older",
+          "canonical": "When I Was Older",
+          "aliases": [],
+          "popularity": 946
+        }
+      ],
+      "plutoAnswerId": "fingers-crossed",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-dreamworks-animated-movie",
+      "prompt": "Name a DreamWorks animated movie.",
+      "tags": [
+        "genre:entertainment",
+        "source:Wikipedia \"List of DreamWorks Animation productions\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "shrek",
+          "canonical": "Shrek",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "kung-fu-panda",
+          "canonical": "Kung Fu Panda",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "how-to-train-your-dragon",
+          "canonical": "How to Train Your Dragon",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "madagascar",
+          "canonical": "Madagascar",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "megamind",
+          "canonical": "Megamind",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "trolls",
+          "canonical": "Trolls",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "the-boss-baby",
+          "canonical": "The Boss Baby",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "shrek-2",
+          "canonical": "Shrek 2",
+          "aliases": [],
+          "popularity": 29790
+        },
+        {
+          "id": "puss-in-boots",
+          "canonical": "Puss in Boots",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "puss-in-boots-the-last-wish",
+          "canonical": "Puss in Boots: The Last Wish",
+          "aliases": [
+            "The Last Wish"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "the-bad-guys",
+          "canonical": "The Bad Guys",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "monsters-vs-aliens",
+          "canonical": "Monsters vs. Aliens",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "over-the-hedge",
+          "canonical": "Over the Hedge",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "bee-movie",
+          "canonical": "Bee Movie",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "shark-tale",
+          "canonical": "Shark Tale",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "kung-fu-panda-2",
+          "canonical": "Kung Fu Panda 2",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "kung-fu-panda-4",
+          "canonical": "Kung Fu Panda 4",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "how-to-train-your-dragon-2",
+          "canonical": "How to Train Your Dragon 2",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "the-croods",
+          "canonical": "The Croods",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "the-wild-robot",
+          "canonical": "The Wild Robot",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "home",
+          "canonical": "Home",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "spirit-stallion-of-the-cimarron",
+          "canonical": "Spirit: Stallion of the Cimarron",
+          "aliases": [
+            "Spirit"
+          ],
+          "popularity": 29370
+        },
+        {
+          "id": "shrek-the-third",
+          "canonical": "Shrek the Third",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "shrek-forever-after",
+          "canonical": "Shrek Forever After",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "madagascar-escape-2-africa",
+          "canonical": "Madagascar: Escape 2 Africa",
+          "aliases": [
+            "Madagascar 2"
+          ],
+          "popularity": 9760
+        },
+        {
+          "id": "madagascar-3-europe-s-most-wanted",
+          "canonical": "Madagascar 3: Europe's Most Wanted",
+          "aliases": [
+            "Madagascar 3"
+          ],
+          "popularity": 9750
+        },
+        {
+          "id": "kung-fu-panda-3",
+          "canonical": "Kung Fu Panda 3",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "how-to-train-your-dragon-the-hidden-world",
+          "canonical": "How to Train Your Dragon: The Hidden World",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "the-croods-a-new-age",
+          "canonical": "The Croods: A New Age",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "trolls-world-tour",
+          "canonical": "Trolls World Tour",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "trolls-band-together",
+          "canonical": "Trolls Band Together",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "the-boss-baby-family-business",
+          "canonical": "The Boss Baby: Family Business",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "penguins-of-madagascar",
+          "canonical": "Penguins of Madagascar",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "rise-of-the-guardians",
+          "canonical": "Rise of the Guardians",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "turbo",
+          "canonical": "Turbo",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "captain-underpants",
+          "canonical": "Captain Underpants",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "abominable",
+          "canonical": "Abominable",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "ruby-gillman-teenage-kraken",
+          "canonical": "Ruby Gillman, Teenage Kraken",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "the-prince-of-egypt",
+          "canonical": "The Prince of Egypt",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "flushed-away",
+          "canonical": "Flushed Away",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "chicken-run",
+          "canonical": "Chicken Run",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "antz",
+          "canonical": "Antz",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "the-road-to-el-dorado",
+          "canonical": "The Road to El Dorado",
+          "aliases": [
+            "El Dorado"
+          ],
+          "popularity": 9580
+        },
+        {
+          "id": "mr-peabody-and-sherman",
+          "canonical": "Mr. Peabody & Sherman",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "spirit-untamed",
+          "canonical": "Spirit Untamed",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "wallace-and-gromit-the-curse-of-the-were-rabbit",
+          "canonical": "Wallace & Gromit: The Curse of the Were-Rabbit",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "sinbad-legend-of-the-seven-seas",
+          "canonical": "Sinbad: Legend of the Seven Seas",
+          "aliases": [
+            "Sinbad"
+          ],
+          "popularity": 2862
+        },
+        {
+          "id": "joseph-king-of-dreams",
+          "canonical": "Joseph: King of Dreams",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "the-bad-guys-2",
+          "canonical": "The Bad Guys 2",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "gabby-s-dollhouse-the-movie",
+          "canonical": "Gabby's Dollhouse: The Movie",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "orion-and-the-dark",
+          "canonical": "Orion and the Dark",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "dog-man",
+          "canonical": "Dog Man",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "shrek-the-halls",
+          "canonical": "Shrek the Halls",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "merry-madagascar",
+          "canonical": "Merry Madagascar",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "kung-fu-panda-holiday",
+          "canonical": "Kung Fu Panda Holiday",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "scared-shrekless",
+          "canonical": "Scared Shrekless",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "puss-in-book",
+          "canonical": "Puss in Book",
+          "aliases": [],
+          "popularity": 944
+        },
+        {
+          "id": "bilby",
+          "canonical": "Bilby",
+          "aliases": [],
+          "popularity": 943
+        },
+        {
+          "id": "marooned",
+          "canonical": "Marooned",
+          "aliases": [],
+          "popularity": 942
+        },
+        {
+          "id": "shrek-4-d",
+          "canonical": "Shrek 4-D",
+          "aliases": [],
+          "popularity": 941
+        },
+        {
+          "id": "bird-karma",
+          "canonical": "Bird Karma",
+          "aliases": [],
+          "popularity": 940,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "bird-karma",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-character-from-stranger-things",
+      "prompt": "Name a character from Stranger Things.",
+      "tags": [
+        "genre:entertainment",
+        "source:Stranger Things cast list, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "eleven",
+          "canonical": "Eleven",
+          "aliases": [
+            "El",
+            "Jane Hopper"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "steve",
+          "canonical": "Steve",
+          "aliases": [
+            "Steve Harrington"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "dustin",
+          "canonical": "Dustin",
+          "aliases": [
+            "Dustin Henderson"
+          ],
+          "popularity": 99800
+        },
+        {
+          "id": "mike",
+          "canonical": "Mike",
+          "aliases": [
+            "Mike Wheeler"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "will",
+          "canonical": "Will",
+          "aliases": [
+            "Will Byers"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "lucas",
+          "canonical": "Lucas",
+          "aliases": [
+            "Lucas Sinclair"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "max",
+          "canonical": "Max",
+          "aliases": [
+            "Max Mayfield"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "hopper",
+          "canonical": "Hopper",
+          "aliases": [
+            "Jim Hopper",
+            "Chief Hopper"
+          ],
+          "popularity": 99300
+        },
+        {
+          "id": "vecna",
+          "canonical": "Vecna",
+          "aliases": [
+            "Henry Creel",
+            "One"
+          ],
+          "popularity": 99200
+        },
+        {
+          "id": "eddie",
+          "canonical": "Eddie",
+          "aliases": [
+            "Eddie Munson"
+          ],
+          "popularity": 99100
+        },
+        {
+          "id": "nancy",
+          "canonical": "Nancy",
+          "aliases": [
+            "Nancy Wheeler"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "jonathan",
+          "canonical": "Jonathan",
+          "aliases": [
+            "Jonathan Byers"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "joyce",
+          "canonical": "Joyce",
+          "aliases": [
+            "Joyce Byers"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "robin",
+          "canonical": "Robin",
+          "aliases": [
+            "Robin Buckley"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "erica",
+          "canonical": "Erica",
+          "aliases": [
+            "Erica Sinclair"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "billy",
+          "canonical": "Billy",
+          "aliases": [
+            "Billy Hargrove"
+          ],
+          "popularity": 29550
+        },
+        {
+          "id": "demogorgon",
+          "canonical": "Demogorgon",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "mind-flayer",
+          "canonical": "Mind Flayer",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "barb",
+          "canonical": "Barb",
+          "aliases": [
+            "Barbara Holland"
+          ],
+          "popularity": 29460
+        },
+        {
+          "id": "dr-brenner",
+          "canonical": "Dr. Brenner",
+          "aliases": [
+            "Brenner",
+            "Papa"
+          ],
+          "popularity": 29430
+        },
+        {
+          "id": "murray",
+          "canonical": "Murray",
+          "aliases": [
+            "Murray Bauman"
+          ],
+          "popularity": 29400
+        },
+        {
+          "id": "argyle",
+          "canonical": "Argyle",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "holly",
+          "canonical": "Holly",
+          "aliases": [
+            "Holly Wheeler"
+          ],
+          "popularity": 9780
+        },
+        {
+          "id": "karen",
+          "canonical": "Karen",
+          "aliases": [
+            "Karen Wheeler"
+          ],
+          "popularity": 9770
+        },
+        {
+          "id": "ted-wheeler",
+          "canonical": "Ted Wheeler",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "bob",
+          "canonical": "Bob",
+          "aliases": [
+            "Bob Newby"
+          ],
+          "popularity": 9750
+        },
+        {
+          "id": "kali",
+          "canonical": "Kali",
+          "aliases": [
+            "Eight"
+          ],
+          "popularity": 9740
+        },
+        {
+          "id": "chrissy",
+          "canonical": "Chrissy",
+          "aliases": [
+            "Chrissy Cunningham"
+          ],
+          "popularity": 9730
+        },
+        {
+          "id": "jason",
+          "canonical": "Jason",
+          "aliases": [
+            "Jason Carver"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "suzie",
+          "canonical": "Suzie",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "dmitri",
+          "canonical": "Dmitri",
+          "aliases": [
+            "Enzo"
+          ],
+          "popularity": 9700
+        },
+        {
+          "id": "yuri",
+          "canonical": "Yuri",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "alexei",
+          "canonical": "Alexei",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "dr-owens",
+          "canonical": "Dr. Owens",
+          "aliases": [
+            "Owens"
+          ],
+          "popularity": 9670
+        },
+        {
+          "id": "mr-clarke",
+          "canonical": "Mr. Clarke",
+          "aliases": [
+            "Scott Clarke"
+          ],
+          "popularity": 9660
+        },
+        {
+          "id": "dart",
+          "canonical": "Dart",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "demodogs",
+          "canonical": "Demodogs",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "tommy-h",
+          "canonical": "Tommy H.",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "carol",
+          "canonical": "Carol",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "keith",
+          "canonical": "Keith",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "benny",
+          "canonical": "Benny",
+          "aliases": [
+            "Benny Hammond"
+          ],
+          "popularity": 2880
+        },
+        {
+          "id": "heather-holloway",
+          "canonical": "Heather Holloway",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "larry-kline",
+          "canonical": "Larry Kline",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "grigori",
+          "canonical": "Grigori",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "patrick",
+          "canonical": "Patrick",
+          "aliases": [
+            "Patrick McKinney"
+          ],
+          "popularity": 2868
+        },
+        {
+          "id": "fred",
+          "canonical": "Fred",
+          "aliases": [
+            "Fred Benson"
+          ],
+          "popularity": 2865
+        },
+        {
+          "id": "victor-creel",
+          "canonical": "Victor Creel",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "angela",
+          "canonical": "Angela",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "lonnie-byers",
+          "canonical": "Lonnie Byers",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "neil-hargrove",
+          "canonical": "Neil Hargrove",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "susan-hargrove",
+          "canonical": "Susan Hargrove",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "vickie",
+          "canonical": "Vickie",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "bruce-lowe",
+          "canonical": "Bruce Lowe",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "tom-holloway",
+          "canonical": "Tom Holloway",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "dr-kay",
+          "canonical": "Dr. Kay",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "two",
+          "canonical": "Two",
+          "aliases": [],
+          "popularity": 945
+        },
+        {
+          "id": "sue-sinclair",
+          "canonical": "Sue Sinclair",
+          "aliases": [
+            "Mrs. Sinclair"
+          ],
+          "popularity": 944,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "sue-sinclair",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-character-from-family-guy",
+      "prompt": "Name a character from Family Guy.",
+      "tags": [
+        "genre:entertainment",
+        "source:Family Guy characters, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "peter",
+          "canonical": "Peter",
+          "aliases": [
+            "Peter Griffin"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "stewie",
+          "canonical": "Stewie",
+          "aliases": [
+            "Stewie Griffin"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "brian",
+          "canonical": "Brian",
+          "aliases": [
+            "Brian Griffin"
+          ],
+          "popularity": 99800
+        },
+        {
+          "id": "lois",
+          "canonical": "Lois",
+          "aliases": [
+            "Lois Griffin"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "meg",
+          "canonical": "Meg",
+          "aliases": [
+            "Meg Griffin"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "chris",
+          "canonical": "Chris",
+          "aliases": [
+            "Chris Griffin"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "quagmire",
+          "canonical": "Quagmire",
+          "aliases": [
+            "Glenn Quagmire"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "cleveland",
+          "canonical": "Cleveland",
+          "aliases": [
+            "Cleveland Brown"
+          ],
+          "popularity": 29790
+        },
+        {
+          "id": "joe",
+          "canonical": "Joe",
+          "aliases": [
+            "Joe Swanson"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "herbert",
+          "canonical": "Herbert",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "mort",
+          "canonical": "Mort",
+          "aliases": [
+            "Mort Goldman"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "consuela",
+          "canonical": "Consuela",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "mayor-adam-west",
+          "canonical": "Mayor Adam West",
+          "aliases": [
+            "Adam West"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "carter",
+          "canonical": "Carter",
+          "aliases": [
+            "Carter Pewterschmidt"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "the-giant-chicken",
+          "canonical": "The Giant Chicken",
+          "aliases": [
+            "Ernie the Giant Chicken"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "death",
+          "canonical": "Death",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "seamus",
+          "canonical": "Seamus",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "tom-tucker",
+          "canonical": "Tom Tucker",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "bonnie",
+          "canonical": "Bonnie",
+          "aliases": [
+            "Bonnie Swanson"
+          ],
+          "popularity": 29460
+        },
+        {
+          "id": "rupert",
+          "canonical": "Rupert",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "barbara-pewterschmidt",
+          "canonical": "Barbara Pewterschmidt",
+          "aliases": [
+            "Babs"
+          ],
+          "popularity": 9800
+        },
+        {
+          "id": "tricia-takanawa",
+          "canonical": "Tricia Takanawa",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "neil-goldman",
+          "canonical": "Neil Goldman",
+          "aliases": [],
+          "popularity": 9780
+        },
+        {
+          "id": "jerome",
+          "canonical": "Jerome",
+          "aliases": [],
+          "popularity": 9770
+        },
+        {
+          "id": "bruce",
+          "canonical": "Bruce",
+          "aliases": [],
+          "popularity": 9760
+        },
+        {
+          "id": "ollie-williams",
+          "canonical": "Ollie Williams",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "joyce-kinney",
+          "canonical": "Joyce Kinney",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "donna-tubbs",
+          "canonical": "Donna Tubbs",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "loretta-brown",
+          "canonical": "Loretta Brown",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "kevin-swanson",
+          "canonical": "Kevin Swanson",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "susie-swanson",
+          "canonical": "Susie Swanson",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "jillian",
+          "canonical": "Jillian",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "evil-monkey",
+          "canonical": "Evil Monkey",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "jesus",
+          "canonical": "Jesus",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "vinny",
+          "canonical": "Vinny",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "ida",
+          "canonical": "Ida",
+          "aliases": [
+            "Ida Quagmire"
+          ],
+          "popularity": 9650
+        },
+        {
+          "id": "james-woods",
+          "canonical": "James Woods",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "dr-hartman",
+          "canonical": "Dr. Hartman",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "principal-shepherd",
+          "canonical": "Principal Shepherd",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "opie",
+          "canonical": "Opie",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "mr-washee-washee",
+          "canonical": "Mr. Washee Washee",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "francis-griffin",
+          "canonical": "Francis Griffin",
+          "aliases": [],
+          "popularity": 2877
+        },
+        {
+          "id": "thelma-griffin",
+          "canonical": "Thelma Griffin",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "mickey-mcfinnigan",
+          "canonical": "Mickey McFinnigan",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "jasper",
+          "canonical": "Jasper",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "muriel-goldman",
+          "canonical": "Muriel Goldman",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "angela",
+          "canonical": "Angela",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "bertram",
+          "canonical": "Bertram",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "rallo",
+          "canonical": "Rallo",
+          "aliases": [
+            "Rallo Tubbs"
+          ],
+          "popularity": 2856
+        },
+        {
+          "id": "cleveland-jr",
+          "canonical": "Cleveland Jr.",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "roberta-tubbs",
+          "canonical": "Roberta Tubbs",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "dylan-flannigan",
+          "canonical": "Dylan Flannigan",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "horace",
+          "canonical": "Horace",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "greased-up-deaf-guy",
+          "canonical": "Greased-Up Deaf Guy",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "carl",
+          "canonical": "Carl",
+          "aliases": [],
+          "popularity": 946
+        },
+        {
+          "id": "jesse",
+          "canonical": "Jesse",
+          "aliases": [
+            "Herbert's dog"
+          ],
+          "popularity": 945,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "jesse",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-roblox-game",
+      "prompt": "Name a Roblox game.",
+      "tags": [
+        "genre:entertainment",
+        "source:Roblox most-visited experiences, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "adopt-me",
+          "canonical": "Adopt Me!",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "brookhaven",
+          "canonical": "Brookhaven",
+          "aliases": [
+            "Brookhaven RP"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "blox-fruits",
+          "canonical": "Blox Fruits",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "grow-a-garden",
+          "canonical": "Grow a Garden",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "murder-mystery-2",
+          "canonical": "Murder Mystery 2",
+          "aliases": [
+            "MM2"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "dress-to-impress",
+          "canonical": "Dress to Impress",
+          "aliases": [
+            "DTI"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "doors",
+          "canonical": "Doors",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "steal-a-brainrot",
+          "canonical": "Steal a Brainrot",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "tower-of-hell",
+          "canonical": "Tower of Hell",
+          "aliases": [
+            "TOH"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "jailbreak",
+          "canonical": "Jailbreak",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "arsenal",
+          "canonical": "Arsenal",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "natural-disaster-survival",
+          "canonical": "Natural Disaster Survival",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "pet-simulator-99",
+          "canonical": "Pet Simulator 99",
+          "aliases": [
+            "Pet Simulator",
+            "Pet Sim"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "royale-high",
+          "canonical": "Royale High",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "piggy",
+          "canonical": "Piggy",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "bloxburg",
+          "canonical": "Bloxburg",
+          "aliases": [
+            "Welcome to Bloxburg"
+          ],
+          "popularity": 29550
+        },
+        {
+          "id": "99-nights-in-the-forest",
+          "canonical": "99 Nights in the Forest",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "bedwars",
+          "canonical": "Bedwars",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "rivals",
+          "canonical": "Rivals",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "blade-ball",
+          "canonical": "Blade Ball",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "the-strongest-battlegrounds",
+          "canonical": "The Strongest Battlegrounds",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "da-hood",
+          "canonical": "Da Hood",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "funky-friday",
+          "canonical": "Funky Friday",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "dead-rails",
+          "canonical": "Dead Rails",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "fisch",
+          "canonical": "Fisch",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "work-at-a-pizza-place",
+          "canonical": "Work at a Pizza Place",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "bee-swarm-simulator",
+          "canonical": "Bee Swarm Simulator",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "phantom-forces",
+          "canonical": "Phantom Forces",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "theme-park-tycoon-2",
+          "canonical": "Theme Park Tycoon 2",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "shindo-life",
+          "canonical": "Shindo Life",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "mad-city",
+          "canonical": "Mad City",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "meepcity",
+          "canonical": "MeepCity",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "lumber-tycoon-2",
+          "canonical": "Lumber Tycoon 2",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "flee-the-facility",
+          "canonical": "Flee the Facility",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "ninja-legends",
+          "canonical": "Ninja Legends",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "speed-run-4",
+          "canonical": "Speed Run 4",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "epic-minigames",
+          "canonical": "Epic Minigames",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "islands",
+          "canonical": "Islands",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "slap-battles",
+          "canonical": "Slap Battles",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "arm-wrestle-simulator",
+          "canonical": "Arm Wrestle Simulator",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "pressure",
+          "canonical": "Pressure",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "evade",
+          "canonical": "Evade",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "anime-defenders",
+          "canonical": "Anime Defenders",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "toilet-tower-defense",
+          "canonical": "Toilet Tower Defense",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "tower-defense-simulator",
+          "canonical": "Tower Defense Simulator",
+          "aliases": [
+            "TDS"
+          ],
+          "popularity": 9560
+        },
+        {
+          "id": "bubble-gum-simulator",
+          "canonical": "Bubble Gum Simulator",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "car-dealership-tycoon",
+          "canonical": "Car Dealership Tycoon",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "greenville",
+          "canonical": "Greenville",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "berry-avenue",
+          "canonical": "Berry Avenue",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "livetopia",
+          "canonical": "Livetopia",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "combat-warriors",
+          "canonical": "Combat Warriors",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "break-in",
+          "canonical": "Break In",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "field-trip-z",
+          "canonical": "Field Trip Z",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "restaurant-tycoon-2",
+          "canonical": "Restaurant Tycoon 2",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "hide-and-seek-extreme",
+          "canonical": "Hide and Seek Extreme",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "ink-game",
+          "canonical": "Ink Game",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "forsaken",
+          "canonical": "Forsaken",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "super-golf",
+          "canonical": "Super Golf",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "survive-the-killer",
+          "canonical": "Survive the Killer",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "zombie-uprising",
+          "canonical": "Zombie Uprising",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "vehicle-simulator",
+          "canonical": "Vehicle Simulator",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "dungeon-quest",
+          "canonical": "Dungeon Quest",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "booga-booga",
+          "canonical": "Booga Booga",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "apocalypse-rising",
+          "canonical": "Apocalypse Rising",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "loomian-legacy",
+          "canonical": "Loomian Legacy",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "deepwoken",
+          "canonical": "Deepwoken",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "king-legacy",
+          "canonical": "King Legacy",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "grand-piece-online",
+          "canonical": "Grand Piece Online",
+          "aliases": [
+            "GPO"
+          ],
+          "popularity": 2799
+        },
+        {
+          "id": "a-one-piece-game",
+          "canonical": "A One Piece Game",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "project-slayers",
+          "canonical": "Project Slayers",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "anime-fighters-simulator",
+          "canonical": "Anime Fighters Simulator",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "mining-simulator",
+          "canonical": "Mining Simulator",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "ultimate-driving",
+          "canonical": "Ultimate Driving",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "prison-life",
+          "canonical": "Prison Life",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "life-in-paradise",
+          "canonical": "Life in Paradise",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "catalog-avatar-creator",
+          "canonical": "Catalog Avatar Creator",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "pls-donate",
+          "canonical": "Pls Donate",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "bad-business",
+          "canonical": "Bad Business",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "crossroads",
+          "canonical": "Crossroads",
+          "aliases": [],
+          "popularity": 922
+        },
+        {
+          "id": "sword-fights-on-the-heights",
+          "canonical": "Sword Fights on the Heights",
+          "aliases": [],
+          "popularity": 921
+        },
+        {
+          "id": "happy-home-in-robloxia",
+          "canonical": "Happy Home in Robloxia",
+          "aliases": [],
+          "popularity": 920
+        },
+        {
+          "id": "build-a-boat-for-treasure",
+          "canonical": "Build a Boat for Treasure",
+          "aliases": [],
+          "popularity": 919
+        },
+        {
+          "id": "stop-it-slender",
+          "canonical": "Stop it, Slender!",
+          "aliases": [],
+          "popularity": 918,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "stop-it-slender",
+      "dailyFrom": "2026-12-10"
+    },
+    {
+      "id": "entertainment-video-game-franchise",
+      "prompt": "Name a video game franchise.",
+      "tags": [
+        "genre:entertainment",
+        "source:Wikipedia \"List of best-selling video game franchises\", Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "mario",
+          "canonical": "Mario",
+          "aliases": [
+            "Super Mario"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "call-of-duty",
+          "canonical": "Call of Duty",
+          "aliases": [
+            "COD"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "pokemon",
+          "canonical": "Pokémon",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "minecraft",
+          "canonical": "Minecraft",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "grand-theft-auto",
+          "canonical": "Grand Theft Auto",
+          "aliases": [
+            "GTA"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "fortnite",
+          "canonical": "Fortnite",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "the-legend-of-zelda",
+          "canonical": "The Legend of Zelda",
+          "aliases": [
+            "Zelda"
+          ],
+          "popularity": 99400
+        },
+        {
+          "id": "fifa",
+          "canonical": "FIFA",
+          "aliases": [
+            "EA Sports FC"
+          ],
+          "popularity": 99300
+        },
+        {
+          "id": "madden",
+          "canonical": "Madden",
+          "aliases": [
+            "Madden NFL"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "nba-2k",
+          "canonical": "NBA 2K",
+          "aliases": [
+            "2K"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "halo",
+          "canonical": "Halo",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "mario-kart",
+          "canonical": "Mario Kart",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "super-smash-bros",
+          "canonical": "Super Smash Bros.",
+          "aliases": [
+            "Smash Bros",
+            "Smash"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "sonic",
+          "canonical": "Sonic",
+          "aliases": [
+            "Sonic the Hedgehog"
+          ],
+          "popularity": 29610
+        },
+        {
+          "id": "animal-crossing",
+          "canonical": "Animal Crossing",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "assassin-s-creed",
+          "canonical": "Assassin's Creed",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "overwatch",
+          "canonical": "Overwatch",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "apex-legends",
+          "canonical": "Apex Legends",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "battlefield",
+          "canonical": "Battlefield",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "need-for-speed",
+          "canonical": "Need for Speed",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "the-sims",
+          "canonical": "The Sims",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "kirby",
+          "canonical": "Kirby",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "street-fighter",
+          "canonical": "Street Fighter",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "mortal-kombat",
+          "canonical": "Mortal Kombat",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "tetris",
+          "canonical": "Tetris",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "pac-man",
+          "canonical": "Pac-Man",
+          "aliases": [],
+          "popularity": 29250
+        },
+        {
+          "id": "god-of-war",
+          "canonical": "God of War",
+          "aliases": [],
+          "popularity": 29220
+        },
+        {
+          "id": "spider-man",
+          "canonical": "Spider-Man",
+          "aliases": [
+            "Marvel's Spider-Man"
+          ],
+          "popularity": 29190
+        },
+        {
+          "id": "splatoon",
+          "canonical": "Splatoon",
+          "aliases": [],
+          "popularity": 29160
+        },
+        {
+          "id": "resident-evil",
+          "canonical": "Resident Evil",
+          "aliases": [],
+          "popularity": 29130
+        },
+        {
+          "id": "red-dead-redemption",
+          "canonical": "Red Dead Redemption",
+          "aliases": [
+            "Red Dead"
+          ],
+          "popularity": 29100
+        },
+        {
+          "id": "final-fantasy",
+          "canonical": "Final Fantasy",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "kingdom-hearts",
+          "canonical": "Kingdom Hearts",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "dark-souls",
+          "canonical": "Dark Souls",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "elden-ring",
+          "canonical": "Elden Ring",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "the-elder-scrolls",
+          "canonical": "The Elder Scrolls",
+          "aliases": [
+            "Skyrim"
+          ],
+          "popularity": 9650
+        },
+        {
+          "id": "fallout",
+          "canonical": "Fallout",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "gears-of-war",
+          "canonical": "Gears of War",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "uncharted",
+          "canonical": "Uncharted",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "the-last-of-us",
+          "canonical": "The Last of Us",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "donkey-kong",
+          "canonical": "Donkey Kong",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "metroid",
+          "canonical": "Metroid",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "fire-emblem",
+          "canonical": "Fire Emblem",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "tekken",
+          "canonical": "Tekken",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "just-dance",
+          "canonical": "Just Dance",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "guitar-hero",
+          "canonical": "Guitar Hero",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "rock-band",
+          "canonical": "Rock Band",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "crash-bandicoot",
+          "canonical": "Crash Bandicoot",
+          "aliases": [
+            "Crash"
+          ],
+          "popularity": 9530
+        },
+        {
+          "id": "spyro",
+          "canonical": "Spyro",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "lego-games",
+          "canonical": "Lego games",
+          "aliases": [
+            "Lego Star Wars"
+          ],
+          "popularity": 9510
+        },
+        {
+          "id": "star-wars-battlefront",
+          "canonical": "Star Wars Battlefront",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "destiny",
+          "canonical": "Destiny",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "borderlands",
+          "canonical": "Borderlands",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "bioshock",
+          "canonical": "BioShock",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "far-cry",
+          "canonical": "Far Cry",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "tom-clancy-s-rainbow-six",
+          "canonical": "Tom Clancy's Rainbow Six",
+          "aliases": [
+            "Rainbow Six"
+          ],
+          "popularity": 9450
+        },
+        {
+          "id": "ghost-of-tsushima",
+          "canonical": "Ghost of Tsushima",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "five-nights-at-freddy-s",
+          "canonical": "Five Nights at Freddy's",
+          "aliases": [
+            "FNAF"
+          ],
+          "popularity": 9430
+        },
+        {
+          "id": "diablo",
+          "canonical": "Diablo",
+          "aliases": [],
+          "popularity": 9420
+        },
+        {
+          "id": "world-of-warcraft",
+          "canonical": "World of Warcraft",
+          "aliases": [
+            "Warcraft"
+          ],
+          "popularity": 9410
+        },
+        {
+          "id": "starcraft",
+          "canonical": "StarCraft",
+          "aliases": [],
+          "popularity": 9400
+        },
+        {
+          "id": "league-of-legends",
+          "canonical": "League of Legends",
+          "aliases": [],
+          "popularity": 9390
+        },
+        {
+          "id": "valorant",
+          "canonical": "Valorant",
+          "aliases": [],
+          "popularity": 9380
+        },
+        {
+          "id": "counter-strike",
+          "canonical": "Counter-Strike",
+          "aliases": [
+            "CS:GO",
+            "CS2"
+          ],
+          "popularity": 9370
+        },
+        {
+          "id": "rocket-league",
+          "canonical": "Rocket League",
+          "aliases": [],
+          "popularity": 9360
+        },
+        {
+          "id": "tony-hawk-s-pro-skater",
+          "canonical": "Tony Hawk's Pro Skater",
+          "aliases": [
+            "Tony Hawk"
+          ],
+          "popularity": 9350
+        },
+        {
+          "id": "gran-turismo",
+          "canonical": "Gran Turismo",
+          "aliases": [],
+          "popularity": 9340
+        },
+        {
+          "id": "forza",
+          "canonical": "Forza",
+          "aliases": [],
+          "popularity": 9330
+        },
+        {
+          "id": "persona",
+          "canonical": "Persona",
+          "aliases": [],
+          "popularity": 9320
+        },
+        {
+          "id": "dragon-ball",
+          "canonical": "Dragon Ball",
+          "aliases": [],
+          "popularity": 9310
+        },
+        {
+          "id": "mega-man",
+          "canonical": "Mega Man",
+          "aliases": [],
+          "popularity": 9300
+        },
+        {
+          "id": "castlevania",
+          "canonical": "Castlevania",
+          "aliases": [],
+          "popularity": 9290
+        },
+        {
+          "id": "ratchet-and-clank",
+          "canonical": "Ratchet & Clank",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "sly-cooper",
+          "canonical": "Sly Cooper",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "jak-and-daxter",
+          "canonical": "Jak and Daxter",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "metal-gear",
+          "canonical": "Metal Gear",
+          "aliases": [
+            "Metal Gear Solid"
+          ],
+          "popularity": 2775
+        },
+        {
+          "id": "silent-hill",
+          "canonical": "Silent Hill",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "doom",
+          "canonical": "Doom",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "wolfenstein",
+          "canonical": "Wolfenstein",
+          "aliases": [],
+          "popularity": 2766
+        },
+        {
+          "id": "hitman",
+          "canonical": "Hitman",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "dead-space",
+          "canonical": "Dead Space",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "mass-effect",
+          "canonical": "Mass Effect",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "dragon-age",
+          "canonical": "Dragon Age",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "the-witcher",
+          "canonical": "The Witcher",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "monster-hunter",
+          "canonical": "Monster Hunter",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "yakuza",
+          "canonical": "Yakuza",
+          "aliases": [
+            "Like a Dragon"
+          ],
+          "popularity": 2745
+        },
+        {
+          "id": "dragon-quest",
+          "canonical": "Dragon Quest",
+          "aliases": [],
+          "popularity": 2742
+        },
+        {
+          "id": "xenoblade",
+          "canonical": "Xenoblade",
+          "aliases": [],
+          "popularity": 2739
+        },
+        {
+          "id": "pikmin",
+          "canonical": "Pikmin",
+          "aliases": [],
+          "popularity": 2736
+        },
+        {
+          "id": "banjo-kazooie",
+          "canonical": "Banjo-Kazooie",
+          "aliases": [],
+          "popularity": 2733
+        },
+        {
+          "id": "earthbound",
+          "canonical": "Earthbound",
+          "aliases": [
+            "Mother"
+          ],
+          "popularity": 2730
+        },
+        {
+          "id": "professor-layton",
+          "canonical": "Professor Layton",
+          "aliases": [],
+          "popularity": 2727
+        },
+        {
+          "id": "danganronpa",
+          "canonical": "Danganronpa",
+          "aliases": [],
+          "popularity": 2724
+        },
+        {
+          "id": "ace-attorney",
+          "canonical": "Ace Attorney",
+          "aliases": [],
+          "popularity": 2721
+        },
+        {
+          "id": "bloons",
+          "canonical": "Bloons",
+          "aliases": [
+            "Bloons TD"
+          ],
+          "popularity": 2718
+        },
+        {
+          "id": "plants-vs-zombies",
+          "canonical": "Plants vs. Zombies",
+          "aliases": [],
+          "popularity": 2715
+        },
+        {
+          "id": "angry-birds",
+          "canonical": "Angry Birds",
+          "aliases": [],
+          "popularity": 2712
+        },
+        {
+          "id": "saints-row",
+          "canonical": "Saints Row",
+          "aliases": [],
+          "popularity": 2709
+        },
+        {
+          "id": "burnout",
+          "canonical": "Burnout",
+          "aliases": [],
+          "popularity": 2706
+        },
+        {
+          "id": "dynasty-warriors",
+          "canonical": "Dynasty Warriors",
+          "aliases": [],
+          "popularity": 2703
+        },
+        {
+          "id": "shin-megami-tensei",
+          "canonical": "Shin Megami Tensei",
+          "aliases": [],
+          "popularity": 2700
+        },
+        {
+          "id": "wild-arms",
+          "canonical": "Wild Arms",
+          "aliases": [],
+          "popularity": 899,
+          "planet": "pluto"
+        },
+        {
+          "id": "suikoden",
+          "canonical": "Suikoden",
+          "aliases": [],
+          "popularity": 898
+        },
+        {
+          "id": "chrono",
+          "canonical": "Chrono",
+          "aliases": [
+            "Chrono Trigger"
+          ],
+          "popularity": 897
+        },
+        {
+          "id": "star-fox",
+          "canonical": "Star Fox",
+          "aliases": [],
+          "popularity": 896
+        },
+        {
+          "id": "f-zero",
+          "canonical": "F-Zero",
+          "aliases": [],
+          "popularity": 895
+        }
+      ],
+      "plutoAnswerId": "wild-arms",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-nfl-quarterback",
+      "prompt": "Name an NFL quarterback.",
+      "tags": [
+        "genre:entertainment",
+        "source:Claude-rated (current and famous retired NFL quarterbacks)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "patrick-mahomes",
+          "canonical": "Patrick Mahomes",
+          "aliases": [
+            "Mahomes"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "tom-brady",
+          "canonical": "Tom Brady",
+          "aliases": [
+            "Brady"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "josh-allen",
+          "canonical": "Josh Allen",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "lamar-jackson",
+          "canonical": "Lamar Jackson",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "joe-burrow",
+          "canonical": "Joe Burrow",
+          "aliases": [
+            "Burrow"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "aaron-rodgers",
+          "canonical": "Aaron Rodgers",
+          "aliases": [
+            "Rodgers"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "peyton-manning",
+          "canonical": "Peyton Manning",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "tua-tagovailoa",
+          "canonical": "Tua Tagovailoa",
+          "aliases": [
+            "Tua"
+          ],
+          "popularity": 99300
+        },
+        {
+          "id": "jalen-hurts",
+          "canonical": "Jalen Hurts",
+          "aliases": [],
+          "popularity": 99200
+        },
+        {
+          "id": "justin-herbert",
+          "canonical": "Justin Herbert",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "c-j-stroud",
+          "canonical": "C.J. Stroud",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "dak-prescott",
+          "canonical": "Dak Prescott",
+          "aliases": [
+            "Dak"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "jayden-daniels",
+          "canonical": "Jayden Daniels",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "caleb-williams",
+          "canonical": "Caleb Williams",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "brock-purdy",
+          "canonical": "Brock Purdy",
+          "aliases": [
+            "Purdy"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "russell-wilson",
+          "canonical": "Russell Wilson",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "kyler-murray",
+          "canonical": "Kyler Murray",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "trevor-lawrence",
+          "canonical": "Trevor Lawrence",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "jared-goff",
+          "canonical": "Jared Goff",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "joe-montana",
+          "canonical": "Joe Montana",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "drew-brees",
+          "canonical": "Drew Brees",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "marcus-mariota",
+          "canonical": "Marcus Mariota",
+          "aliases": [
+            "Mariota"
+          ],
+          "popularity": 29370
+        },
+        {
+          "id": "matthew-stafford",
+          "canonical": "Matthew Stafford",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "bo-nix",
+          "canonical": "Bo Nix",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "baker-mayfield",
+          "canonical": "Baker Mayfield",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "jordan-love",
+          "canonical": "Jordan Love",
+          "aliases": [],
+          "popularity": 29250
+        },
+        {
+          "id": "kirk-cousins",
+          "canonical": "Kirk Cousins",
+          "aliases": [],
+          "popularity": 29220
+        },
+        {
+          "id": "eli-manning",
+          "canonical": "Eli Manning",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "ben-roethlisberger",
+          "canonical": "Ben Roethlisberger",
+          "aliases": [
+            "Big Ben"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "brett-favre",
+          "canonical": "Brett Favre",
+          "aliases": [
+            "Favre"
+          ],
+          "popularity": 9710
+        },
+        {
+          "id": "dan-marino",
+          "canonical": "Dan Marino",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "john-elway",
+          "canonical": "John Elway",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "cam-newton",
+          "canonical": "Cam Newton",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "philip-rivers",
+          "canonical": "Philip Rivers",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "michael-vick",
+          "canonical": "Michael Vick",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "joe-namath",
+          "canonical": "Joe Namath",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "terry-bradshaw",
+          "canonical": "Terry Bradshaw",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "troy-aikman",
+          "canonical": "Troy Aikman",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "steve-young",
+          "canonical": "Steve Young",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "kurt-warner",
+          "canonical": "Kurt Warner",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "deshaun-watson",
+          "canonical": "Deshaun Watson",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "anthony-richardson",
+          "canonical": "Anthony Richardson",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "bryce-young",
+          "canonical": "Bryce Young",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "drake-maye",
+          "canonical": "Drake Maye",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "daniel-jones",
+          "canonical": "Daniel Jones",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "geno-smith",
+          "canonical": "Geno Smith",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "sam-darnold",
+          "canonical": "Sam Darnold",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "justin-fields",
+          "canonical": "Justin Fields",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "derek-carr",
+          "canonical": "Derek Carr",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "kenny-pickett",
+          "canonical": "Kenny Pickett",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "mac-jones",
+          "canonical": "Mac Jones",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "zach-wilson",
+          "canonical": "Zach Wilson",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "johnny-manziel",
+          "canonical": "Johnny Manziel",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "tim-tebow",
+          "canonical": "Tim Tebow",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "colin-kaepernick",
+          "canonical": "Colin Kaepernick",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "shedeur-sanders",
+          "canonical": "Shedeur Sanders",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "cam-ward",
+          "canonical": "Cam Ward",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "j-j-mccarthy",
+          "canonical": "J.J. McCarthy",
+          "aliases": [],
+          "popularity": 9430
+        },
+        {
+          "id": "michael-penix-jr",
+          "canonical": "Michael Penix Jr.",
+          "aliases": [
+            "Michael Penix"
+          ],
+          "popularity": 9420
+        },
+        {
+          "id": "johnny-unitas",
+          "canonical": "Johnny Unitas",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "fran-tarkenton",
+          "canonical": "Fran Tarkenton",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "roger-staubach",
+          "canonical": "Roger Staubach",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "warren-moon",
+          "canonical": "Warren Moon",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "jim-kelly",
+          "canonical": "Jim Kelly",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "bart-starr",
+          "canonical": "Bart Starr",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "dan-fouts",
+          "canonical": "Dan Fouts",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "ken-stabler",
+          "canonical": "Ken Stabler",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "andrew-luck",
+          "canonical": "Andrew Luck",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "matt-ryan",
+          "canonical": "Matt Ryan",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "tony-romo",
+          "canonical": "Tony Romo",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "carson-wentz",
+          "canonical": "Carson Wentz",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "jameis-winston",
+          "canonical": "Jameis Winston",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "ryan-fitzpatrick",
+          "canonical": "Ryan Fitzpatrick",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "joe-flacco",
+          "canonical": "Joe Flacco",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "andy-dalton",
+          "canonical": "Andy Dalton",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "mitchell-trubisky",
+          "canonical": "Mitchell Trubisky",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "teddy-bridgewater",
+          "canonical": "Teddy Bridgewater",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "jimmy-garoppolo",
+          "canonical": "Jimmy Garoppolo",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "gardner-minshew",
+          "canonical": "Gardner Minshew",
+          "aliases": [],
+          "popularity": 2766
+        },
+        {
+          "id": "mason-rudolph",
+          "canonical": "Mason Rudolph",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "will-levis",
+          "canonical": "Will Levis",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "jacoby-brissett",
+          "canonical": "Jacoby Brissett",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "tyrod-taylor",
+          "canonical": "Tyrod Taylor",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "jim-plunkett",
+          "canonical": "Jim Plunkett",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "timmy-chang",
+          "canonical": "Timmy Chang",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "colt-brennan",
+          "canonical": "Colt Brennan",
+          "aliases": [],
+          "popularity": 2745
+        },
+        {
+          "id": "sid-luckman",
+          "canonical": "Sid Luckman",
+          "aliases": [],
+          "popularity": 914
+        },
+        {
+          "id": "sammy-baugh",
+          "canonical": "Sammy Baugh",
+          "aliases": [],
+          "popularity": 913
+        },
+        {
+          "id": "y-a-tittle",
+          "canonical": "Y. A. Tittle",
+          "aliases": [],
+          "popularity": 912
+        },
+        {
+          "id": "norm-van-brocklin",
+          "canonical": "Norm Van Brocklin",
+          "aliases": [],
+          "popularity": 911
+        },
+        {
+          "id": "otto-graham",
+          "canonical": "Otto Graham",
+          "aliases": [],
+          "popularity": 910
+        },
+        {
+          "id": "bob-waterfield",
+          "canonical": "Bob Waterfield",
+          "aliases": [],
+          "popularity": 909,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "bob-waterfield",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-famous-soccer-player",
+      "prompt": "Name a famous soccer player.",
+      "tags": [
+        "genre:entertainment",
+        "source:Claude-rated (current and all-time soccer stars)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "lionel-messi",
+          "canonical": "Lionel Messi",
+          "aliases": [
+            "Messi"
+          ],
+          "popularity": 2000000
+        },
+        {
+          "id": "cristiano-ronaldo",
+          "canonical": "Cristiano Ronaldo",
+          "aliases": [
+            "Ronaldo",
+            "CR7"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "neymar",
+          "canonical": "Neymar",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "kylian-mbappe",
+          "canonical": "Kylian Mbappé",
+          "aliases": [
+            "Mbappe"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "erling-haaland",
+          "canonical": "Erling Haaland",
+          "aliases": [
+            "Haaland"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "pele",
+          "canonical": "Pelé",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "lamine-yamal",
+          "canonical": "Lamine Yamal",
+          "aliases": [
+            "Yamal"
+          ],
+          "popularity": 29820
+        },
+        {
+          "id": "jude-bellingham",
+          "canonical": "Jude Bellingham",
+          "aliases": [
+            "Bellingham"
+          ],
+          "popularity": 29790
+        },
+        {
+          "id": "vinicius-junior",
+          "canonical": "Vinícius Júnior",
+          "aliases": [
+            "Vini Jr"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "mohamed-salah",
+          "canonical": "Mohamed Salah",
+          "aliases": [
+            "Salah"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "david-beckham",
+          "canonical": "David Beckham",
+          "aliases": [
+            "Beckham"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "diego-maradona",
+          "canonical": "Diego Maradona",
+          "aliases": [
+            "Maradona"
+          ],
+          "popularity": 29670
+        },
+        {
+          "id": "zlatan-ibrahimovic",
+          "canonical": "Zlatan Ibrahimović",
+          "aliases": [
+            "Zlatan",
+            "Ibrahimovic"
+          ],
+          "popularity": 29640
+        },
+        {
+          "id": "ronaldinho",
+          "canonical": "Ronaldinho",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "kevin-de-bruyne",
+          "canonical": "Kevin De Bruyne",
+          "aliases": [
+            "De Bruyne"
+          ],
+          "popularity": 29580
+        },
+        {
+          "id": "harry-kane",
+          "canonical": "Harry Kane",
+          "aliases": [
+            "Kane"
+          ],
+          "popularity": 29550
+        },
+        {
+          "id": "robert-lewandowski",
+          "canonical": "Robert Lewandowski",
+          "aliases": [
+            "Lewandowski"
+          ],
+          "popularity": 29520
+        },
+        {
+          "id": "luka-modric",
+          "canonical": "Luka Modrić",
+          "aliases": [
+            "Modric"
+          ],
+          "popularity": 29490
+        },
+        {
+          "id": "zinedine-zidane",
+          "canonical": "Zinedine Zidane",
+          "aliases": [
+            "Zidane"
+          ],
+          "popularity": 29460
+        },
+        {
+          "id": "christian-pulisic",
+          "canonical": "Christian Pulisic",
+          "aliases": [
+            "Pulisic"
+          ],
+          "popularity": 29430
+        },
+        {
+          "id": "alex-morgan",
+          "canonical": "Alex Morgan",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "megan-rapinoe",
+          "canonical": "Megan Rapinoe",
+          "aliases": [
+            "Rapinoe"
+          ],
+          "popularity": 29370
+        },
+        {
+          "id": "ronaldo-nazario",
+          "canonical": "Ronaldo Nazário",
+          "aliases": [
+            "R9"
+          ],
+          "popularity": 9780
+        },
+        {
+          "id": "thierry-henry",
+          "canonical": "Thierry Henry",
+          "aliases": [
+            "Henry"
+          ],
+          "popularity": 9770
+        },
+        {
+          "id": "wayne-rooney",
+          "canonical": "Wayne Rooney",
+          "aliases": [
+            "Rooney"
+          ],
+          "popularity": 9760
+        },
+        {
+          "id": "sergio-ramos",
+          "canonical": "Sergio Ramos",
+          "aliases": [
+            "Ramos"
+          ],
+          "popularity": 9750
+        },
+        {
+          "id": "karim-benzema",
+          "canonical": "Karim Benzema",
+          "aliases": [
+            "Benzema"
+          ],
+          "popularity": 9740
+        },
+        {
+          "id": "luis-suarez",
+          "canonical": "Luis Suárez",
+          "aliases": [
+            "Suarez"
+          ],
+          "popularity": 9730
+        },
+        {
+          "id": "son-heung-min",
+          "canonical": "Son Heung-min",
+          "aliases": [
+            "Sonny",
+            "Son"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "antoine-griezmann",
+          "canonical": "Antoine Griezmann",
+          "aliases": [
+            "Griezmann"
+          ],
+          "popularity": 9710
+        },
+        {
+          "id": "bukayo-saka",
+          "canonical": "Bukayo Saka",
+          "aliases": [
+            "Saka"
+          ],
+          "popularity": 9700
+        },
+        {
+          "id": "phil-foden",
+          "canonical": "Phil Foden",
+          "aliases": [
+            "Foden"
+          ],
+          "popularity": 9690
+        },
+        {
+          "id": "virgil-van-dijk",
+          "canonical": "Virgil van Dijk",
+          "aliases": [
+            "Van Dijk"
+          ],
+          "popularity": 9680
+        },
+        {
+          "id": "manuel-neuer",
+          "canonical": "Manuel Neuer",
+          "aliases": [
+            "Neuer"
+          ],
+          "popularity": 9670
+        },
+        {
+          "id": "gianluigi-buffon",
+          "canonical": "Gianluigi Buffon",
+          "aliases": [
+            "Buffon"
+          ],
+          "popularity": 9660
+        },
+        {
+          "id": "andres-iniesta",
+          "canonical": "Andrés Iniesta",
+          "aliases": [
+            "Iniesta"
+          ],
+          "popularity": 9650
+        },
+        {
+          "id": "xavi",
+          "canonical": "Xavi",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "johan-cruyff",
+          "canonical": "Johan Cruyff",
+          "aliases": [
+            "Cruyff"
+          ],
+          "popularity": 9630
+        },
+        {
+          "id": "franz-beckenbauer",
+          "canonical": "Franz Beckenbauer",
+          "aliases": [
+            "Beckenbauer"
+          ],
+          "popularity": 9620
+        },
+        {
+          "id": "mia-hamm",
+          "canonical": "Mia Hamm",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "landon-donovan",
+          "canonical": "Landon Donovan",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "paul-pogba",
+          "canonical": "Paul Pogba",
+          "aliases": [
+            "Pogba"
+          ],
+          "popularity": 9590
+        },
+        {
+          "id": "eden-hazard",
+          "canonical": "Eden Hazard",
+          "aliases": [
+            "Hazard"
+          ],
+          "popularity": 9580
+        },
+        {
+          "id": "gareth-bale",
+          "canonical": "Gareth Bale",
+          "aliases": [
+            "Bale"
+          ],
+          "popularity": 9570
+        },
+        {
+          "id": "kaka",
+          "canonical": "Kaká",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "steven-gerrard",
+          "canonical": "Steven Gerrard",
+          "aliases": [
+            "Gerrard"
+          ],
+          "popularity": 9550
+        },
+        {
+          "id": "frank-lampard",
+          "canonical": "Frank Lampard",
+          "aliases": [
+            "Lampard"
+          ],
+          "popularity": 9540
+        },
+        {
+          "id": "rodri",
+          "canonical": "Rodri",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "pedri",
+          "canonical": "Pedri",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "gavi",
+          "canonical": "Gavi",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "jamal-musiala",
+          "canonical": "Jamal Musiala",
+          "aliases": [
+            "Musiala"
+          ],
+          "popularity": 9500
+        },
+        {
+          "id": "florian-wirtz",
+          "canonical": "Florian Wirtz",
+          "aliases": [
+            "Wirtz"
+          ],
+          "popularity": 9490
+        },
+        {
+          "id": "cole-palmer",
+          "canonical": "Cole Palmer",
+          "aliases": [
+            "Palmer"
+          ],
+          "popularity": 9480
+        },
+        {
+          "id": "trinity-rodman",
+          "canonical": "Trinity Rodman",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "alexia-putellas",
+          "canonical": "Alexia Putellas",
+          "aliases": [
+            "Putellas"
+          ],
+          "popularity": 9460
+        },
+        {
+          "id": "aitana-bonmati",
+          "canonical": "Aitana Bonmatí",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "bobby-charlton",
+          "canonical": "Bobby Charlton",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "george-best",
+          "canonical": "George Best",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "eusebio",
+          "canonical": "Eusébio",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "alfredo-di-stefano",
+          "canonical": "Alfredo Di Stéfano",
+          "aliases": [
+            "Di Stefano"
+          ],
+          "popularity": 2823
+        },
+        {
+          "id": "ferenc-puskas",
+          "canonical": "Ferenc Puskás",
+          "aliases": [
+            "Puskas"
+          ],
+          "popularity": 2820
+        },
+        {
+          "id": "lev-yashin",
+          "canonical": "Lev Yashin",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "michel-platini",
+          "canonical": "Michel Platini",
+          "aliases": [
+            "Platini"
+          ],
+          "popularity": 2814
+        },
+        {
+          "id": "marco-van-basten",
+          "canonical": "Marco van Basten",
+          "aliases": [
+            "Van Basten"
+          ],
+          "popularity": 2811
+        },
+        {
+          "id": "paolo-maldini",
+          "canonical": "Paolo Maldini",
+          "aliases": [
+            "Maldini"
+          ],
+          "popularity": 2808
+        },
+        {
+          "id": "roberto-baggio",
+          "canonical": "Roberto Baggio",
+          "aliases": [
+            "Baggio"
+          ],
+          "popularity": 2805
+        },
+        {
+          "id": "andrea-pirlo",
+          "canonical": "Andrea Pirlo",
+          "aliases": [
+            "Pirlo"
+          ],
+          "popularity": 2802
+        },
+        {
+          "id": "francesco-totti",
+          "canonical": "Francesco Totti",
+          "aliases": [
+            "Totti"
+          ],
+          "popularity": 2799
+        },
+        {
+          "id": "ruud-gullit",
+          "canonical": "Ruud Gullit",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "didier-drogba",
+          "canonical": "Didier Drogba",
+          "aliases": [
+            "Drogba"
+          ],
+          "popularity": 2793
+        },
+        {
+          "id": "samuel-eto-o",
+          "canonical": "Samuel Eto'o",
+          "aliases": [
+            "Eto'o"
+          ],
+          "popularity": 2790
+        },
+        {
+          "id": "rio-ferdinand",
+          "canonical": "Rio Ferdinand",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "carles-puyol",
+          "canonical": "Carles Puyol",
+          "aliases": [
+            "Puyol"
+          ],
+          "popularity": 2784
+        },
+        {
+          "id": "iker-casillas",
+          "canonical": "Iker Casillas",
+          "aliases": [
+            "Casillas"
+          ],
+          "popularity": 2781
+        },
+        {
+          "id": "arjen-robben",
+          "canonical": "Arjen Robben",
+          "aliases": [
+            "Robben"
+          ],
+          "popularity": 2778
+        },
+        {
+          "id": "kaoru-mitoma",
+          "canonical": "Kaoru Mitoma",
+          "aliases": [
+            "Mitoma"
+          ],
+          "popularity": 2775
+        },
+        {
+          "id": "takefusa-kubo",
+          "canonical": "Takefusa Kubo",
+          "aliases": [
+            "Kubo"
+          ],
+          "popularity": 2772
+        },
+        {
+          "id": "hidetoshi-nakata",
+          "canonical": "Hidetoshi Nakata",
+          "aliases": [
+            "Nakata"
+          ],
+          "popularity": 2769
+        },
+        {
+          "id": "clint-dempsey",
+          "canonical": "Clint Dempsey",
+          "aliases": [
+            "Dempsey"
+          ],
+          "popularity": 2766
+        },
+        {
+          "id": "tim-howard",
+          "canonical": "Tim Howard",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "abby-wambach",
+          "canonical": "Abby Wambach",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "carli-lloyd",
+          "canonical": "Carli Lloyd",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "sophia-smith",
+          "canonical": "Sophia Smith",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "alex-greenwood",
+          "canonical": "Alex Greenwood",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "sam-kerr",
+          "canonical": "Sam Kerr",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "garrincha",
+          "canonical": "Garrincha",
+          "aliases": [],
+          "popularity": 915
+        },
+        {
+          "id": "gerd-muller",
+          "canonical": "Gerd Müller",
+          "aliases": [],
+          "popularity": 914
+        },
+        {
+          "id": "bobby-moore",
+          "canonical": "Bobby Moore",
+          "aliases": [],
+          "popularity": 913
+        },
+        {
+          "id": "socrates",
+          "canonical": "Socrates",
+          "aliases": [],
+          "popularity": 912
+        },
+        {
+          "id": "hristo-stoichkov",
+          "canonical": "Hristo Stoichkov",
+          "aliases": [],
+          "popularity": 911
+        },
+        {
+          "id": "george-weah",
+          "canonical": "George Weah",
+          "aliases": [],
+          "popularity": 910,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "george-weah",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-reality-tv-show",
+      "prompt": "Name a reality TV show.",
+      "tags": [
+        "genre:entertainment",
+        "source:Claude-rated (US reality TV)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "survivor",
+          "canonical": "Survivor",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "the-bachelor",
+          "canonical": "The Bachelor",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "love-island",
+          "canonical": "Love Island",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "keeping-up-with-the-kardashians",
+          "canonical": "Keeping Up with the Kardashians",
+          "aliases": [
+            "The Kardashians"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "the-voice",
+          "canonical": "The Voice",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "american-idol",
+          "canonical": "American Idol",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "shark-tank",
+          "canonical": "Shark Tank",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "big-brother",
+          "canonical": "Big Brother",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "the-amazing-race",
+          "canonical": "The Amazing Race",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "america-s-got-talent",
+          "canonical": "America's Got Talent",
+          "aliases": [
+            "AGT"
+          ],
+          "popularity": 29730
+        },
+        {
+          "id": "dancing-with-the-stars",
+          "canonical": "Dancing with the Stars",
+          "aliases": [
+            "DWTS"
+          ],
+          "popularity": 29700
+        },
+        {
+          "id": "the-bachelorette",
+          "canonical": "The Bachelorette",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "jersey-shore",
+          "canonical": "Jersey Shore",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "too-hot-to-handle",
+          "canonical": "Too Hot to Handle",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "love-is-blind",
+          "canonical": "Love Is Blind",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "hell-s-kitchen",
+          "canonical": "Hell's Kitchen",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "masterchef",
+          "canonical": "MasterChef",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "selling-sunset",
+          "canonical": "Selling Sunset",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "the-real-housewives",
+          "canonical": "The Real Housewives",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "bachelor-in-paradise",
+          "canonical": "Bachelor in Paradise",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "squid-game-the-challenge",
+          "canonical": "Squid Game: The Challenge",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "beast-games",
+          "canonical": "Beast Games",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "kitchen-nightmares",
+          "canonical": "Kitchen Nightmares",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "cake-boss",
+          "canonical": "Cake Boss",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "teen-mom",
+          "canonical": "Teen Mom",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "16-and-pregnant",
+          "canonical": "16 and Pregnant",
+          "aliases": [],
+          "popularity": 29250
+        },
+        {
+          "id": "the-masked-singer",
+          "canonical": "The Masked Singer",
+          "aliases": [],
+          "popularity": 29220
+        },
+        {
+          "id": "deadliest-catch",
+          "canonical": "Deadliest Catch",
+          "aliases": [],
+          "popularity": 29190
+        },
+        {
+          "id": "naked-and-afraid",
+          "canonical": "Naked and Afraid",
+          "aliases": [],
+          "popularity": 29160
+        },
+        {
+          "id": "rupaul-s-drag-race",
+          "canonical": "RuPaul's Drag Race",
+          "aliases": [
+            "Drag Race"
+          ],
+          "popularity": 9710
+        },
+        {
+          "id": "queer-eye",
+          "canonical": "Queer Eye",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "project-runway",
+          "canonical": "Project Runway",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "top-chef",
+          "canonical": "Top Chef",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "chopped",
+          "canonical": "Chopped",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "the-great-british-bake-off",
+          "canonical": "The Great British Bake Off",
+          "aliases": [
+            "Bake Off",
+            "Great British Baking Show"
+          ],
+          "popularity": 9660
+        },
+        {
+          "id": "nailed-it",
+          "canonical": "Nailed It!",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "vanderpump-rules",
+          "canonical": "Vanderpump Rules",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "the-challenge",
+          "canonical": "The Challenge",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "fear-factor",
+          "canonical": "Fear Factor",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "wipeout",
+          "canonical": "Wipeout",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "ninja-warrior",
+          "canonical": "Ninja Warrior",
+          "aliases": [
+            "American Ninja Warrior"
+          ],
+          "popularity": 9600
+        },
+        {
+          "id": "catfish",
+          "canonical": "Catfish",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "dance-moms",
+          "canonical": "Dance Moms",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "toddlers-and-tiaras",
+          "canonical": "Toddlers & Tiaras",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "hoarders",
+          "canonical": "Hoarders",
+          "aliases": [],
+          "popularity": 9560
+        },
+        {
+          "id": "intervention",
+          "canonical": "Intervention",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "duck-dynasty",
+          "canonical": "Duck Dynasty",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "pawn-stars",
+          "canonical": "Pawn Stars",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "storage-wars",
+          "canonical": "Storage Wars",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "love-after-lockup",
+          "canonical": "Love After Lockup",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "90-day-fiance",
+          "canonical": "90 Day Fiancé",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "married-at-first-sight",
+          "canonical": "Married at First Sight",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "below-deck",
+          "canonical": "Below Deck",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "the-ultimatum",
+          "canonical": "The Ultimatum",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "perfect-match",
+          "canonical": "Perfect Match",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "physical-100",
+          "canonical": "Physical: 100",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "the-circle",
+          "canonical": "The Circle",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "floor-is-lava",
+          "canonical": "Floor Is Lava",
+          "aliases": [],
+          "popularity": 9430
+        },
+        {
+          "id": "ridiculousness",
+          "canonical": "Ridiculousness",
+          "aliases": [],
+          "popularity": 9420
+        },
+        {
+          "id": "the-hills",
+          "canonical": "The Hills",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "laguna-beach",
+          "canonical": "Laguna Beach",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "the-real-world",
+          "canonical": "The Real World",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "the-osbournes",
+          "canonical": "The Osbournes",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "the-simple-life",
+          "canonical": "The Simple Life",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "newlyweds",
+          "canonical": "Newlyweds",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "flavor-of-love",
+          "canonical": "Flavor of Love",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "rock-of-love",
+          "canonical": "Rock of Love",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "temptation-island",
+          "canonical": "Temptation Island",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "are-you-the-one",
+          "canonical": "Are You the One?",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "ex-on-the-beach",
+          "canonical": "Ex on the Beach",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "vanderpump-villa",
+          "canonical": "Vanderpump Villa",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "southern-charm",
+          "canonical": "Southern Charm",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "summer-house",
+          "canonical": "Summer House",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "dog-the-bounty-hunter",
+          "canonical": "Dog the Bounty Hunter",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "extreme-makeover-home-edition",
+          "canonical": "Extreme Makeover: Home Edition",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "supernanny",
+          "canonical": "Supernanny",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "wife-swap",
+          "canonical": "Wife Swap",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "trading-spaces",
+          "canonical": "Trading Spaces",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "fixer-upper",
+          "canonical": "Fixer Upper",
+          "aliases": [],
+          "popularity": 2766
+        },
+        {
+          "id": "property-brothers",
+          "canonical": "Property Brothers",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "bar-rescue",
+          "canonical": "Bar Rescue",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "restaurant-impossible",
+          "canonical": "Restaurant: Impossible",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "undercover-boss",
+          "canonical": "Undercover Boss",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "ink-master",
+          "canonical": "Ink Master",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "american-chopper",
+          "canonical": "American Chopper",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "joe-millionaire",
+          "canonical": "Joe Millionaire",
+          "aliases": [],
+          "popularity": 915
+        },
+        {
+          "id": "the-swan",
+          "canonical": "The Swan",
+          "aliases": [],
+          "popularity": 914
+        },
+        {
+          "id": "average-joe",
+          "canonical": "Average Joe",
+          "aliases": [],
+          "popularity": 913
+        },
+        {
+          "id": "paradise-hotel",
+          "canonical": "Paradise Hotel",
+          "aliases": [],
+          "popularity": 912
+        },
+        {
+          "id": "kid-nation",
+          "canonical": "Kid Nation",
+          "aliases": [],
+          "popularity": 911,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "kid-nation",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-horror-movie",
+      "prompt": "Name a horror movie.",
+      "tags": [
+        "genre:entertainment",
+        "source:Claude-rated (well-known horror films)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "the-conjuring",
+          "canonical": "The Conjuring",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "it",
+          "canonical": "It",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "scream",
+          "canonical": "Scream",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "halloween",
+          "canonical": "Halloween",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "five-nights-at-freddy-s",
+          "canonical": "Five Nights at Freddy's",
+          "aliases": [
+            "FNAF"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "saw",
+          "canonical": "Saw",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "a-nightmare-on-elm-street",
+          "canonical": "A Nightmare on Elm Street",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "annabelle",
+          "canonical": "Annabelle",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "the-exorcist",
+          "canonical": "The Exorcist",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "friday-the-13th",
+          "canonical": "Friday the 13th",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "the-nun",
+          "canonical": "The Nun",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "insidious",
+          "canonical": "Insidious",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "get-out",
+          "canonical": "Get Out",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "us",
+          "canonical": "Us",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "the-shining",
+          "canonical": "The Shining",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "smile",
+          "canonical": "Smile",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "terrifier",
+          "canonical": "Terrifier",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "m3gan",
+          "canonical": "M3GAN",
+          "aliases": [
+            "Megan"
+          ],
+          "popularity": 29490
+        },
+        {
+          "id": "the-ring",
+          "canonical": "The Ring",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "child-s-play",
+          "canonical": "Child's Play",
+          "aliases": [
+            "Chucky"
+          ],
+          "popularity": 29430
+        },
+        {
+          "id": "paranormal-activity",
+          "canonical": "Paranormal Activity",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "the-purge",
+          "canonical": "The Purge",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "a-quiet-place",
+          "canonical": "A Quiet Place",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "the-black-phone",
+          "canonical": "The Black Phone",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "final-destination",
+          "canonical": "Final Destination",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "texas-chainsaw-massacre",
+          "canonical": "Texas Chainsaw Massacre",
+          "aliases": [],
+          "popularity": 29250
+        },
+        {
+          "id": "jaws",
+          "canonical": "Jaws",
+          "aliases": [],
+          "popularity": 29220
+        },
+        {
+          "id": "sinners",
+          "canonical": "Sinners",
+          "aliases": [],
+          "popularity": 29190
+        },
+        {
+          "id": "weapons",
+          "canonical": "Weapons",
+          "aliases": [],
+          "popularity": 29160
+        },
+        {
+          "id": "hereditary",
+          "canonical": "Hereditary",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "midsommar",
+          "canonical": "Midsommar",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "sinister",
+          "canonical": "Sinister",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "psycho",
+          "canonical": "Psycho",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "the-grudge",
+          "canonical": "The Grudge",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "the-babadook",
+          "canonical": "The Babadook",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "talk-to-me",
+          "canonical": "Talk to Me",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "barbarian",
+          "canonical": "Barbarian",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "nope",
+          "canonical": "Nope",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "x",
+          "canonical": "X",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "pearl",
+          "canonical": "Pearl",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "evil-dead",
+          "canonical": "Evil Dead",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "coraline",
+          "canonical": "Coraline",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "longlegs",
+          "canonical": "Longlegs",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "fear-street",
+          "canonical": "Fear Street",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "the-blair-witch-project",
+          "canonical": "The Blair Witch Project",
+          "aliases": [
+            "Blair Witch"
+          ],
+          "popularity": 9560
+        },
+        {
+          "id": "carrie",
+          "canonical": "Carrie",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "poltergeist",
+          "canonical": "Poltergeist",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "the-witch",
+          "canonical": "The Witch",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "it-follows",
+          "canonical": "It Follows",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "don-t-breathe",
+          "canonical": "Don't Breathe",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "the-strangers",
+          "canonical": "The Strangers",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "the-hills-have-eyes",
+          "canonical": "The Hills Have Eyes",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "jeepers-creepers",
+          "canonical": "Jeepers Creepers",
+          "aliases": [],
+          "popularity": 9480
+        },
+        {
+          "id": "the-cabin-in-the-woods",
+          "canonical": "The Cabin in the Woods",
+          "aliases": [],
+          "popularity": 9470
+        },
+        {
+          "id": "happy-death-day",
+          "canonical": "Happy Death Day",
+          "aliases": [],
+          "popularity": 9460
+        },
+        {
+          "id": "ma",
+          "canonical": "Ma",
+          "aliases": [],
+          "popularity": 9450
+        },
+        {
+          "id": "truth-or-dare",
+          "canonical": "Truth or Dare",
+          "aliases": [],
+          "popularity": 9440
+        },
+        {
+          "id": "lights-out",
+          "canonical": "Lights Out",
+          "aliases": [],
+          "popularity": 9430
+        },
+        {
+          "id": "signs",
+          "canonical": "Signs",
+          "aliases": [],
+          "popularity": 9420
+        },
+        {
+          "id": "alien",
+          "canonical": "Alien",
+          "aliases": [],
+          "popularity": 9410
+        },
+        {
+          "id": "the-thing",
+          "canonical": "The Thing",
+          "aliases": [],
+          "popularity": 9400
+        },
+        {
+          "id": "dawn-of-the-dead",
+          "canonical": "Dawn of the Dead",
+          "aliases": [],
+          "popularity": 9390
+        },
+        {
+          "id": "28-days-later",
+          "canonical": "28 Days Later",
+          "aliases": [],
+          "popularity": 9380
+        },
+        {
+          "id": "world-war-z",
+          "canonical": "World War Z",
+          "aliases": [],
+          "popularity": 9370
+        },
+        {
+          "id": "train-to-busan",
+          "canonical": "Train to Busan",
+          "aliases": [],
+          "popularity": 9360
+        },
+        {
+          "id": "nosferatu",
+          "canonical": "Nosferatu",
+          "aliases": [],
+          "popularity": 9350
+        },
+        {
+          "id": "abigail",
+          "canonical": "Abigail",
+          "aliases": [],
+          "popularity": 9340
+        },
+        {
+          "id": "rosemary-s-baby",
+          "canonical": "Rosemary's Baby",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "night-of-the-living-dead",
+          "canonical": "Night of the Living Dead",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "hellraiser",
+          "canonical": "Hellraiser",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "candyman",
+          "canonical": "Candyman",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "the-omen",
+          "canonical": "The Omen",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "the-amityville-horror",
+          "canonical": "The Amityville Horror",
+          "aliases": [],
+          "popularity": 2784
+        },
+        {
+          "id": "the-fly",
+          "canonical": "The Fly",
+          "aliases": [],
+          "popularity": 2781
+        },
+        {
+          "id": "an-american-werewolf-in-london",
+          "canonical": "An American Werewolf in London",
+          "aliases": [],
+          "popularity": 2778
+        },
+        {
+          "id": "suspiria",
+          "canonical": "Suspiria",
+          "aliases": [],
+          "popularity": 2775
+        },
+        {
+          "id": "the-descent",
+          "canonical": "The Descent",
+          "aliases": [],
+          "popularity": 2772
+        },
+        {
+          "id": "the-others",
+          "canonical": "The Others",
+          "aliases": [],
+          "popularity": 2769
+        },
+        {
+          "id": "the-orphanage",
+          "canonical": "The Orphanage",
+          "aliases": [],
+          "popularity": 2766
+        },
+        {
+          "id": "ju-on",
+          "canonical": "Ju-On",
+          "aliases": [],
+          "popularity": 2763
+        },
+        {
+          "id": "audition",
+          "canonical": "Audition",
+          "aliases": [],
+          "popularity": 2760
+        },
+        {
+          "id": "ringu",
+          "canonical": "Ringu",
+          "aliases": [],
+          "popularity": 2757
+        },
+        {
+          "id": "pulse",
+          "canonical": "Pulse",
+          "aliases": [],
+          "popularity": 2754
+        },
+        {
+          "id": "shutter",
+          "canonical": "Shutter",
+          "aliases": [],
+          "popularity": 2751
+        },
+        {
+          "id": "oculus",
+          "canonical": "Oculus",
+          "aliases": [],
+          "popularity": 2748
+        },
+        {
+          "id": "mama",
+          "canonical": "Mama",
+          "aliases": [],
+          "popularity": 2745
+        },
+        {
+          "id": "crimson-peak",
+          "canonical": "Crimson Peak",
+          "aliases": [],
+          "popularity": 2742
+        },
+        {
+          "id": "hush",
+          "canonical": "Hush",
+          "aliases": [],
+          "popularity": 2739
+        },
+        {
+          "id": "the-invisible-man",
+          "canonical": "The Invisible Man",
+          "aliases": [],
+          "popularity": 2736
+        },
+        {
+          "id": "totally-killer",
+          "canonical": "Totally Killer",
+          "aliases": [],
+          "popularity": 2733
+        },
+        {
+          "id": "late-night-with-the-devil",
+          "canonical": "Late Night with the Devil",
+          "aliases": [],
+          "popularity": 2730
+        },
+        {
+          "id": "the-substance",
+          "canonical": "The Substance",
+          "aliases": [],
+          "popularity": 2727
+        },
+        {
+          "id": "session-9",
+          "canonical": "Session 9",
+          "aliases": [],
+          "popularity": 908
+        },
+        {
+          "id": "lake-mungo",
+          "canonical": "Lake Mungo",
+          "aliases": [],
+          "popularity": 907
+        },
+        {
+          "id": "possession",
+          "canonical": "Possession",
+          "aliases": [],
+          "popularity": 906
+        },
+        {
+          "id": "kwaidan",
+          "canonical": "Kwaidan",
+          "aliases": [],
+          "popularity": 905
+        },
+        {
+          "id": "onibaba",
+          "canonical": "Onibaba",
+          "aliases": [],
+          "popularity": 904
+        },
+        {
+          "id": "the-changeling",
+          "canonical": "The Changeling",
+          "aliases": [],
+          "popularity": 903,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "the-changeling",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-streaming-service",
+      "prompt": "Name a streaming service.",
+      "tags": [
+        "genre:entertainment",
+        "source:Claude-rated (streaming services in the US)"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "netflix",
+          "canonical": "Netflix",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "disney",
+          "canonical": "Disney+",
+          "aliases": [
+            "Disney Plus"
+          ],
+          "popularity": 1998000
+        },
+        {
+          "id": "hulu",
+          "canonical": "Hulu",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "youtube",
+          "canonical": "YouTube",
+          "aliases": [],
+          "popularity": 99700
+        },
+        {
+          "id": "amazon-prime-video",
+          "canonical": "Amazon Prime Video",
+          "aliases": [
+            "Prime Video",
+            "Amazon Prime"
+          ],
+          "popularity": 99600
+        },
+        {
+          "id": "hbo-max",
+          "canonical": "HBO Max",
+          "aliases": [
+            "Max",
+            "HBO"
+          ],
+          "popularity": 99500
+        },
+        {
+          "id": "spotify",
+          "canonical": "Spotify",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "apple-tv",
+          "canonical": "Apple TV+",
+          "aliases": [
+            "Apple TV Plus"
+          ],
+          "popularity": 29790
+        },
+        {
+          "id": "paramount",
+          "canonical": "Paramount+",
+          "aliases": [
+            "Paramount Plus"
+          ],
+          "popularity": 29760
+        },
+        {
+          "id": "peacock",
+          "canonical": "Peacock",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "crunchyroll",
+          "canonical": "Crunchyroll",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "twitch",
+          "canonical": "Twitch",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "apple-music",
+          "canonical": "Apple Music",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "youtube-tv",
+          "canonical": "YouTube TV",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "tubi",
+          "canonical": "Tubi",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "pluto-tv",
+          "canonical": "Pluto TV",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "espn",
+          "canonical": "ESPN+",
+          "aliases": [
+            "ESPN Plus"
+          ],
+          "popularity": 29520
+        },
+        {
+          "id": "youtube-music",
+          "canonical": "YouTube Music",
+          "aliases": [],
+          "popularity": 9830
+        },
+        {
+          "id": "amazon-music",
+          "canonical": "Amazon Music",
+          "aliases": [],
+          "popularity": 9820
+        },
+        {
+          "id": "soundcloud",
+          "canonical": "SoundCloud",
+          "aliases": [],
+          "popularity": 9810
+        },
+        {
+          "id": "pandora",
+          "canonical": "Pandora",
+          "aliases": [],
+          "popularity": 9800
+        },
+        {
+          "id": "tidal",
+          "canonical": "Tidal",
+          "aliases": [],
+          "popularity": 9790
+        },
+        {
+          "id": "sling-tv",
+          "canonical": "Sling TV",
+          "aliases": [
+            "Sling"
+          ],
+          "popularity": 9780
+        },
+        {
+          "id": "fubo",
+          "canonical": "Fubo",
+          "aliases": [
+            "FuboTV"
+          ],
+          "popularity": 9770
+        },
+        {
+          "id": "discovery",
+          "canonical": "Discovery+",
+          "aliases": [
+            "Discovery Plus"
+          ],
+          "popularity": 9760
+        },
+        {
+          "id": "starz",
+          "canonical": "Starz",
+          "aliases": [],
+          "popularity": 9750
+        },
+        {
+          "id": "showtime",
+          "canonical": "Showtime",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "roku-channel",
+          "canonical": "Roku Channel",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "freevee",
+          "canonical": "Freevee",
+          "aliases": [],
+          "popularity": 9720
+        },
+        {
+          "id": "bet",
+          "canonical": "BET+",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "amc",
+          "canonical": "AMC+",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "shudder",
+          "canonical": "Shudder",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "criterion-channel",
+          "canonical": "Criterion Channel",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "funimation",
+          "canonical": "Funimation",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "dazn",
+          "canonical": "DAZN",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "nba-league-pass",
+          "canonical": "NBA League Pass",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "kick",
+          "canonical": "Kick",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "vudu",
+          "canonical": "Vudu",
+          "aliases": [
+            "Fandango at Home"
+          ],
+          "popularity": 9630
+        },
+        {
+          "id": "plex",
+          "canonical": "Plex",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "mubi",
+          "canonical": "Mubi",
+          "aliases": [],
+          "popularity": 2883
+        },
+        {
+          "id": "philo",
+          "canonical": "Philo",
+          "aliases": [],
+          "popularity": 2880
+        },
+        {
+          "id": "hallmark",
+          "canonical": "Hallmark+",
+          "aliases": [
+            "Hallmark Movies Now"
+          ],
+          "popularity": 2877
+        },
+        {
+          "id": "britbox",
+          "canonical": "BritBox",
+          "aliases": [],
+          "popularity": 2874
+        },
+        {
+          "id": "acorn-tv",
+          "canonical": "Acorn TV",
+          "aliases": [],
+          "popularity": 2871
+        },
+        {
+          "id": "curiosity-stream",
+          "canonical": "Curiosity Stream",
+          "aliases": [],
+          "popularity": 2868
+        },
+        {
+          "id": "hoopla",
+          "canonical": "Hoopla",
+          "aliases": [],
+          "popularity": 2865
+        },
+        {
+          "id": "kanopy",
+          "canonical": "Kanopy",
+          "aliases": [],
+          "popularity": 2862
+        },
+        {
+          "id": "crackle",
+          "canonical": "Crackle",
+          "aliases": [],
+          "popularity": 2859
+        },
+        {
+          "id": "deezer",
+          "canonical": "Deezer",
+          "aliases": [],
+          "popularity": 2856
+        },
+        {
+          "id": "audible",
+          "canonical": "Audible",
+          "aliases": [],
+          "popularity": 2853
+        },
+        {
+          "id": "frndly-tv",
+          "canonical": "Frndly TV",
+          "aliases": [],
+          "popularity": 2850
+        },
+        {
+          "id": "sundance-now",
+          "canonical": "Sundance Now",
+          "aliases": [],
+          "popularity": 2847
+        },
+        {
+          "id": "midnight-pulp",
+          "canonical": "Midnight Pulp",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "hidive",
+          "canonical": "Hidive",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "viki",
+          "canonical": "Viki",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "vrv",
+          "canonical": "VRV",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "quibi",
+          "canonical": "Quibi",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "cnn",
+          "canonical": "CNN+",
+          "aliases": [],
+          "popularity": 943
+        },
+        {
+          "id": "filmstruck",
+          "canonical": "FilmStruck",
+          "aliases": [],
+          "popularity": 942
+        },
+        {
+          "id": "mixer",
+          "canonical": "Mixer",
+          "aliases": [],
+          "popularity": 941
+        },
+        {
+          "id": "seeso",
+          "canonical": "Seeso",
+          "aliases": [],
+          "popularity": 940,
+          "planet": "pluto"
+        }
+      ],
+      "plutoAnswerId": "seeso",
+      "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "entertainment-disney-channel-show",
+      "prompt": "Name a Disney Channel show.",
+      "tags": [
+        "genre:entertainment",
+        "source:Disney Channel original series, Claude-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "hannah-montana",
+          "canonical": "Hannah Montana",
+          "aliases": [],
+          "popularity": 2000000
+        },
+        {
+          "id": "wizards-of-waverly-place",
+          "canonical": "Wizards of Waverly Place",
+          "aliases": [],
+          "popularity": 1998000
+        },
+        {
+          "id": "that-s-so-raven",
+          "canonical": "That's So Raven",
+          "aliases": [],
+          "popularity": 99800
+        },
+        {
+          "id": "the-suite-life-of-zack-and-cody",
+          "canonical": "The Suite Life of Zack & Cody",
+          "aliases": [
+            "Suite Life"
+          ],
+          "popularity": 99700
+        },
+        {
+          "id": "phineas-and-ferb",
+          "canonical": "Phineas and Ferb",
+          "aliases": [],
+          "popularity": 99600
+        },
+        {
+          "id": "good-luck-charlie",
+          "canonical": "Good Luck Charlie",
+          "aliases": [],
+          "popularity": 99500
+        },
+        {
+          "id": "jessie",
+          "canonical": "Jessie",
+          "aliases": [],
+          "popularity": 99400
+        },
+        {
+          "id": "lizzie-mcguire",
+          "canonical": "Lizzie McGuire",
+          "aliases": [],
+          "popularity": 99300
+        },
+        {
+          "id": "austin-and-ally",
+          "canonical": "Austin & Ally",
+          "aliases": [],
+          "popularity": 29760
+        },
+        {
+          "id": "liv-and-maddie",
+          "canonical": "Liv and Maddie",
+          "aliases": [],
+          "popularity": 29730
+        },
+        {
+          "id": "girl-meets-world",
+          "canonical": "Girl Meets World",
+          "aliases": [],
+          "popularity": 29700
+        },
+        {
+          "id": "sonny-with-a-chance",
+          "canonical": "Sonny with a Chance",
+          "aliases": [],
+          "popularity": 29670
+        },
+        {
+          "id": "kim-possible",
+          "canonical": "Kim Possible",
+          "aliases": [],
+          "popularity": 29640
+        },
+        {
+          "id": "gravity-falls",
+          "canonical": "Gravity Falls",
+          "aliases": [],
+          "popularity": 29610
+        },
+        {
+          "id": "bunk-d",
+          "canonical": "Bunk'd",
+          "aliases": [],
+          "popularity": 29580
+        },
+        {
+          "id": "shake-it-up",
+          "canonical": "Shake It Up",
+          "aliases": [],
+          "popularity": 29550
+        },
+        {
+          "id": "the-suite-life-on-deck",
+          "canonical": "The Suite Life on Deck",
+          "aliases": [],
+          "popularity": 29520
+        },
+        {
+          "id": "raven-s-home",
+          "canonical": "Raven's Home",
+          "aliases": [],
+          "popularity": 29490
+        },
+        {
+          "id": "k-c-undercover",
+          "canonical": "K.C. Undercover",
+          "aliases": [],
+          "popularity": 29460
+        },
+        {
+          "id": "andi-mack",
+          "canonical": "Andi Mack",
+          "aliases": [],
+          "popularity": 29430
+        },
+        {
+          "id": "even-stevens",
+          "canonical": "Even Stevens",
+          "aliases": [],
+          "popularity": 29400
+        },
+        {
+          "id": "bluey",
+          "canonical": "Bluey",
+          "aliases": [],
+          "popularity": 29370
+        },
+        {
+          "id": "mickey-mouse-clubhouse",
+          "canonical": "Mickey Mouse Clubhouse",
+          "aliases": [],
+          "popularity": 29340
+        },
+        {
+          "id": "dog-with-a-blog",
+          "canonical": "Dog with a Blog",
+          "aliases": [],
+          "popularity": 29310
+        },
+        {
+          "id": "descendants",
+          "canonical": "Descendants",
+          "aliases": [],
+          "popularity": 29280
+        },
+        {
+          "id": "high-school-musical",
+          "canonical": "High School Musical",
+          "aliases": [],
+          "popularity": 29250
+        },
+        {
+          "id": "cory-in-the-house",
+          "canonical": "Cory in the House",
+          "aliases": [],
+          "popularity": 9740
+        },
+        {
+          "id": "jonas",
+          "canonical": "Jonas",
+          "aliases": [],
+          "popularity": 9730
+        },
+        {
+          "id": "a-n-t-farm",
+          "canonical": "A.N.T. Farm",
+          "aliases": [
+            "Ant Farm"
+          ],
+          "popularity": 9720
+        },
+        {
+          "id": "lab-rats",
+          "canonical": "Lab Rats",
+          "aliases": [],
+          "popularity": 9710
+        },
+        {
+          "id": "best-friends-whenever",
+          "canonical": "Best Friends Whenever",
+          "aliases": [],
+          "popularity": 9700
+        },
+        {
+          "id": "stuck-in-the-middle",
+          "canonical": "Stuck in the Middle",
+          "aliases": [],
+          "popularity": 9690
+        },
+        {
+          "id": "coop-and-cami-ask-the-world",
+          "canonical": "Coop & Cami Ask the World",
+          "aliases": [],
+          "popularity": 9680
+        },
+        {
+          "id": "sydney-to-the-max",
+          "canonical": "Sydney to the Max",
+          "aliases": [],
+          "popularity": 9670
+        },
+        {
+          "id": "big-city-greens",
+          "canonical": "Big City Greens",
+          "aliases": [],
+          "popularity": 9660
+        },
+        {
+          "id": "amphibia",
+          "canonical": "Amphibia",
+          "aliases": [],
+          "popularity": 9650
+        },
+        {
+          "id": "the-owl-house",
+          "canonical": "The Owl House",
+          "aliases": [],
+          "popularity": 9640
+        },
+        {
+          "id": "star-vs-the-forces-of-evil",
+          "canonical": "Star vs. the Forces of Evil",
+          "aliases": [],
+          "popularity": 9630
+        },
+        {
+          "id": "kiff",
+          "canonical": "Kiff",
+          "aliases": [],
+          "popularity": 9620
+        },
+        {
+          "id": "hailey-s-on-it",
+          "canonical": "Hailey's On It!",
+          "aliases": [],
+          "popularity": 9610
+        },
+        {
+          "id": "zombies",
+          "canonical": "Zombies",
+          "aliases": [],
+          "popularity": 9600
+        },
+        {
+          "id": "camp-rock",
+          "canonical": "Camp Rock",
+          "aliases": [],
+          "popularity": 9590
+        },
+        {
+          "id": "lilo-and-stitch-the-series",
+          "canonical": "Lilo & Stitch: The Series",
+          "aliases": [],
+          "popularity": 9580
+        },
+        {
+          "id": "the-proud-family",
+          "canonical": "The Proud Family",
+          "aliases": [],
+          "popularity": 9570
+        },
+        {
+          "id": "american-dragon-jake-long",
+          "canonical": "American Dragon: Jake Long",
+          "aliases": [
+            "American Dragon"
+          ],
+          "popularity": 9560
+        },
+        {
+          "id": "recess",
+          "canonical": "Recess",
+          "aliases": [],
+          "popularity": 9550
+        },
+        {
+          "id": "doc-mcstuffins",
+          "canonical": "Doc McStuffins",
+          "aliases": [],
+          "popularity": 9540
+        },
+        {
+          "id": "sofia-the-first",
+          "canonical": "Sofia the First",
+          "aliases": [],
+          "popularity": 9530
+        },
+        {
+          "id": "jake-and-the-never-land-pirates",
+          "canonical": "Jake and the Never Land Pirates",
+          "aliases": [],
+          "popularity": 9520
+        },
+        {
+          "id": "elena-of-avalor",
+          "canonical": "Elena of Avalor",
+          "aliases": [],
+          "popularity": 9510
+        },
+        {
+          "id": "handy-manny",
+          "canonical": "Handy Manny",
+          "aliases": [],
+          "popularity": 9500
+        },
+        {
+          "id": "little-einsteins",
+          "canonical": "Little Einsteins",
+          "aliases": [],
+          "popularity": 9490
+        },
+        {
+          "id": "boy-meets-world",
+          "canonical": "Boy Meets World",
+          "aliases": [],
+          "popularity": 2844
+        },
+        {
+          "id": "smart-guy",
+          "canonical": "Smart Guy",
+          "aliases": [],
+          "popularity": 2841
+        },
+        {
+          "id": "so-weird",
+          "canonical": "So Weird",
+          "aliases": [],
+          "popularity": 2838
+        },
+        {
+          "id": "phil-of-the-future",
+          "canonical": "Phil of the Future",
+          "aliases": [],
+          "popularity": 2835
+        },
+        {
+          "id": "life-with-derek",
+          "canonical": "Life with Derek",
+          "aliases": [],
+          "popularity": 2832
+        },
+        {
+          "id": "pair-of-kings",
+          "canonical": "Pair of Kings",
+          "aliases": [],
+          "popularity": 2829
+        },
+        {
+          "id": "kickin-it",
+          "canonical": "Kickin' It",
+          "aliases": [],
+          "popularity": 2826
+        },
+        {
+          "id": "i-didn-t-do-it",
+          "canonical": "I Didn't Do It",
+          "aliases": [],
+          "popularity": 2823
+        },
+        {
+          "id": "bizaardvark",
+          "canonical": "Bizaardvark",
+          "aliases": [],
+          "popularity": 2820
+        },
+        {
+          "id": "mighty-med",
+          "canonical": "Mighty Med",
+          "aliases": [],
+          "popularity": 2817
+        },
+        {
+          "id": "gabby-duran-and-the-unsittables",
+          "canonical": "Gabby Duran & the Unsittables",
+          "aliases": [],
+          "popularity": 2814
+        },
+        {
+          "id": "secrets-of-sulphur-springs",
+          "canonical": "Secrets of Sulphur Springs",
+          "aliases": [],
+          "popularity": 2811
+        },
+        {
+          "id": "saturdays",
+          "canonical": "Saturdays",
+          "aliases": [],
+          "popularity": 2808
+        },
+        {
+          "id": "fish-hooks",
+          "canonical": "Fish Hooks",
+          "aliases": [],
+          "popularity": 2805
+        },
+        {
+          "id": "milo-murphy-s-law",
+          "canonical": "Milo Murphy's Law",
+          "aliases": [],
+          "popularity": 2802
+        },
+        {
+          "id": "moon-girl-and-devil-dinosaur",
+          "canonical": "Moon Girl and Devil Dinosaur",
+          "aliases": [],
+          "popularity": 2799
+        },
+        {
+          "id": "the-replacements",
+          "canonical": "The Replacements",
+          "aliases": [],
+          "popularity": 2796
+        },
+        {
+          "id": "dave-the-barbarian",
+          "canonical": "Dave the Barbarian",
+          "aliases": [],
+          "popularity": 2793
+        },
+        {
+          "id": "brandy-and-mr-whiskers",
+          "canonical": "Brandy & Mr. Whiskers",
+          "aliases": [],
+          "popularity": 2790
+        },
+        {
+          "id": "the-buzz-on-maggie",
+          "canonical": "The Buzz on Maggie",
+          "aliases": [],
+          "popularity": 2787
+        },
+        {
+          "id": "the-famous-jett-jackson",
+          "canonical": "The Famous Jett Jackson",
+          "aliases": [],
+          "popularity": 928,
+          "planet": "pluto"
+        },
+        {
+          "id": "flash-forward",
+          "canonical": "Flash Forward",
+          "aliases": [],
+          "popularity": 927
+        },
+        {
+          "id": "bug-juice",
+          "canonical": "Bug Juice",
+          "aliases": [],
+          "popularity": 926
+        },
+        {
+          "id": "out-of-the-box",
+          "canonical": "Out of the Box",
+          "aliases": [],
+          "popularity": 925
+        },
+        {
+          "id": "bear-in-the-big-blue-house",
+          "canonical": "Bear in the Big Blue House",
+          "aliases": [],
+          "popularity": 924
+        }
+      ],
+      "plutoAnswerId": "the-famous-jett-jackson",
+      "dailyFrom": "2026-12-11"
     }
   ]
 }

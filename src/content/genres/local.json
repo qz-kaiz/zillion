@@ -24279,8 +24279,14 @@
         {
           "id": "masen-makinano",
           "canonical": "Masen Makinano",
-          "aliases": [],
-          "popularity": 1
+          "aliases": [
+            "masen",
+            "maks",
+            "mase",
+            "maki"
+          ],
+          "popularity": 1,
+          "planet": "pluto"
         },
         {
           "id": "cole-henriques",
@@ -24297,7 +24303,10 @@
         {
           "id": "alex-kan",
           "canonical": "Alex Kan",
-          "aliases": [],
+          "aliases": [
+            "kan",
+            "alexander kan"
+          ],
           "popularity": 1
         },
         {
@@ -24561,7 +24570,7 @@
           "popularity": 1
         }
       ],
-      "plutoAnswerId": "kian-lim",
+      "plutoAnswerId": "masen-makinano",
       "strictMatch": true,
       "spread": "deep",
       "dailyFrom": "2026-12-11"

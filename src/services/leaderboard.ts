@@ -1,5 +1,6 @@
-// Daily Zillion scores and leaderboards. Talks to the functions in
-// supabase/migrations/003_daily.sql over plain HTTP, like supabaseRarity.ts.
+// Daily Zillion scores, Unlimited flights and the leaderboards. Talks to the
+// functions in supabase/migrations/003_daily.sql and 007_unlimited_scores.sql
+// over plain HTTP, like supabaseRarity.ts.
 
 import type { PlayerId } from '../core/model';
 
@@ -36,8 +37,25 @@ export interface SubmitOutcome {
   accepted: boolean;
 }
 
+/** One finished Unlimited flight, banked toward the all-time board. */
+export interface UnlimitedResult {
+  /** Made once per flight, so a retried send never counts twice. */
+  flightId: string;
+  name: string;
+  score: number;
+  plutos: number;
+}
+
+export interface UnlimitedOutcome {
+  /** False for a repeat send, or a flight banked too soon after the last one. */
+  accepted: boolean;
+  /** The player's all-time score after this flight. */
+  total: number;
+}
+
 export interface LeaderboardService {
   submit(playerId: PlayerId, result: DailyResult): Promise<SubmitOutcome>;
+  submitUnlimited(playerId: PlayerId, result: UnlimitedResult): Promise<UnlimitedOutcome>;
   played(playerId: PlayerId, key: string): Promise<Omit<DailyResult, 'key' | 'name'> | null>;
   today(key: string, playerId: PlayerId, limit?: number): Promise<BoardRow[]>;
   allTime(playerId: PlayerId, limit?: number): Promise<BoardRow[]>;
@@ -95,6 +113,16 @@ export function createSupabaseLeaderboard(config: LeaderboardConfig): Leaderboar
         p_answers: r.answers,
       });
       return { rank: Number(out?.rank) || 0, players: Number(out?.players) || 0, accepted: out?.accepted === true };
+    },
+    async submitUnlimited(playerId, r) {
+      const out = await rpc<UnlimitedOutcome>('submit_unlimited_score', {
+        p_player_id: playerId,
+        p_flight_id: r.flightId,
+        p_name: r.name,
+        p_score: r.score,
+        p_plutos: r.plutos,
+      });
+      return { accepted: out?.accepted === true, total: Number(out?.total) || 0 };
     },
     async played(playerId, k) {
       const out = await rpc<{ score: number; plutos: number; answers: DailyAnswerSummary[] } | null>('daily_played', {

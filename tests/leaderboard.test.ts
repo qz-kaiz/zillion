@@ -44,3 +44,23 @@ describe('supabase leaderboard', () => {
     await expect(lb.allTime('p1')).rejects.toThrow();
   });
 });
+
+describe('unlimited flights', () => {
+  it('bank a flight through submit_unlimited_score and read back the total', async () => {
+    const calls: [string, unknown][] = [];
+    const fetchFn = (async (url: string, init: RequestInit) => {
+      calls.push([url.split('/rpc/')[1]!, JSON.parse(String(init.body))]);
+      return new Response(JSON.stringify({ accepted: true, total: 1234 }), { status: 200 });
+    }) as unknown as typeof fetch;
+    const lb = createSupabaseLeaderboard({ url: 'https://x', key: 'k', fetchFn });
+    const out = await lb.submitUnlimited('p1', { flightId: 'f1', name: 'Kaiz', score: 310, plutos: 1 });
+    expect(out).toEqual({ accepted: true, total: 1234 });
+    expect(calls[0]).toEqual(['submit_unlimited_score', { p_player_id: 'p1', p_flight_id: 'f1', p_name: 'Kaiz', p_score: 310, p_plutos: 1 }]);
+  });
+
+  it('read a refused flight as not accepted', async () => {
+    const fetchFn = (async () => new Response(JSON.stringify({ accepted: false, total: 900 }), { status: 200 })) as unknown as typeof fetch;
+    const lb = createSupabaseLeaderboard({ url: 'https://x', key: 'k', fetchFn });
+    expect(await lb.submitUnlimited('p1', { flightId: 'f1', name: 'Kaiz', score: 310, plutos: 0 })).toEqual({ accepted: false, total: 900 });
+  });
+});

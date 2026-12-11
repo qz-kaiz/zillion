@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { cleanDays, streakOn, withDay } from '../src/core/streak';
 import { emojiRow, shareText } from '../src/core/share';
-import { rarestAnswers } from '../src/core/reveal';
+import { zillionAnswers } from '../src/core/reveal';
 import { createDailyReveal } from '../src/services/dailyReveal';
 import { currentStreak, recordPlayedDay } from '../src/services/streak';
 import type { Question } from '../src/core/model';
@@ -71,20 +71,21 @@ const q = (id: string, answers: [string, number?][]): Question => ({
   validAnswers: answers.map(([a, popularity]) => ({ id: a, canonical: a.toUpperCase(), aliases: [], popularity })),
 });
 
-describe('rarest answers', () => {
-  const qs = [q('a', [['x', 9], ['y', 5], ['z', 1]]), q('b', [['m'], ['n']]), q('c', [['p']])];
-  it('picks the least-said answer per prompt, in order', () => {
-    const rows = rarestAnswers(qs, ['b', 'a', 'c'], { a: { x: 5, y: 1, z: 2 }, b: { m: 2, n: 3 } });
-    expect(rows.map((r) => [r.questionId, r.answerId, r.count, r.answered])).toEqual([
-      ['b', 'm', 2, 5],
-      ['a', 'y', 1, 8],
+describe('yesterday’s one in a zillions', () => {
+  const qs = [q('a', [['x', 9], ['y', 5], ['z', 1]]), { ...q('b', [['m', 3], ['n', 2]]), plutoAnswerId: 'm' }, q('c', [['p', 4]])];
+  it('lists each prompt’s Pluto answer, in order, with how often it was found', () => {
+    const rows = zillionAnswers(qs, ['b', 'a', 'c'], { a: { x: 5, y: 1, z: 2 }, b: { m: 2, n: 3 } });
+    expect(rows.map((r) => [r.questionId, r.answerId, r.canonical, r.found, r.answered])).toEqual([
+      ['b', 'm', 'M', 2, 5],
+      ['a', 'z', 'Z', 2, 8],
+      ['c', 'p', 'P', 0, 0],
     ]);
   });
-  it('breaks a tie with the less popular answer', () => {
-    expect(rarestAnswers(qs, ['a'], { a: { x: 1, y: 1, z: 1 } })[0]!.answerId).toBe('z');
+  it('still lists the Pluto answers with no counts at all', () => {
+    expect(zillionAnswers(qs, ['a'], {}).map((r) => [r.answerId, r.found])).toEqual([['z', 0]]);
   });
   it('skips prompts that are in today’s set', () => {
-    expect(rarestAnswers(qs, ['a', 'b'], { a: { x: 1 }, b: { m: 1 } }, ['a']).map((r) => r.questionId)).toEqual(['b']);
+    expect(zillionAnswers(qs, ['a', 'b'], {}, ['a']).map((r) => r.questionId)).toEqual(['b']);
   });
 });
 

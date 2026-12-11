@@ -14,7 +14,7 @@ import { fetchAnswerAdditions } from './services/answerAdditions';
 import { applyAdditions } from './core/additions';
 import { mountApp, type SoloApp } from './ui/app';
 import { dailyKey, dailyQuestions, msUntilNextDaily, shiftKey } from './core/daily';
-import { rarestAnswers } from './core/reveal';
+import { zillionAnswers } from './core/reveal';
 import { createDailyReveal } from './services/dailyReveal';
 import { currentStreak, recordPlayedDay } from './services/streak';
 import { createSupabaseLeaderboard, saveDaily, savedDaily } from './services/leaderboard';
@@ -80,14 +80,20 @@ const reveal = createDailyReveal({ url: SUPABASE_URL, key: SUPABASE_KEY, stats: 
   for (const k of [shiftKey(today, -1), today]) if (savedDaily(k)) recordPlayedDay(k);
 }
 
-async function yesterdayRarest() {
+async function yesterdayZillions() {
   const { questions } = await content;
   const today = dailyKey(Date.now());
   const key = shiftKey(today, -1);
   const ids = dailyQuestions(questions, key);
-  const day = await reveal.counts(key, ids);
+  // The Pluto answers come from the bank, so show them even if counts fail.
+  const day = await reveal.counts(key, ids).catch(() => null);
   // A prompt that is also in today's set is left out: no spoilers.
-  return { key, source: day.source, players: day.players, rows: rarestAnswers(questions, ids, day.counts, dailyQuestions(questions, today)) };
+  return {
+    key,
+    source: day?.source ?? null,
+    players: day?.players,
+    rows: zillionAnswers(questions, ids, day?.counts ?? {}, dailyQuestions(questions, today)),
+  };
 }
 
 const root = document.querySelector<HTMLElement>('#app')!;
@@ -172,7 +178,7 @@ function solo() {
         playerId: player.id,
         streak: () => currentStreak(dailyKey(Date.now())),
         yesterday: () =>
-          yesterdayRarest().catch((err) => {
+          yesterdayZillions().catch((err) => {
             tracker.track('backend_error', { op: 'reveal', msg: cleanMessage(err) });
             return null;
           }),

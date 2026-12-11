@@ -52,7 +52,7 @@ export interface DailyHooks {
   playerId: string;
   /** This device's play streak as of today. */
   streak?(): Streak;
-  /** Yesterday's rarest answer per prompt, for the home screen. */
+  /** Yesterday's one in a zillion (Pluto) answer per prompt, for the home screen. */
   yesterday?(): Promise<YesterdayData | null>;
 }
 
@@ -180,7 +180,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     const daily = opts.daily;
     const dailyDone = daily ? !!daily.saved(daily.key()) : true;
     const status = h('p', { class: 'form-error', role: 'status' });
-    const blast = h('button', { class: `btn btn-primary btn-blast${dailyDone ? '' : ' btn-daily'}`, autofocus: true }, 'Blast off');
+    const blast = h('button', { class: `btn btn-primary btn-blast${dailyDone ? '' : ' btn-daily'}`, autofocus: true }, dailyDone ? 'Blast off' : 'Blast off (Daily)');
     let starting = false;
     // Everyone's first flight of the day is today's Daily Zillion; after
     // that, Blast off goes to Unlimited (endless Solo flights).

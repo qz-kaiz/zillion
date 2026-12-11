@@ -29,7 +29,7 @@ import { genreSummary, missionControl, retro3d, type MissionTab } from './missio
 export interface PartyAppDeps {
   controller: () => PartyController;
   onExit: () => void;
-  /** The name picked on the entrance screen for this visit. */
+  /** The name picked on the entrance screen (remembered on this device). */
   name: () => string | null;
   /** Go back to the entrance screen to pick another name. */
   onChangeName?: () => void;

@@ -27,4 +27,4 @@ Run `supabase/migrations/005_daily_reveal.sql` in the Supabase SQL editor (Dashb
 
 ### One-time Supabase setup for Unlimited on the all-time board
 
-Run `supabase/migrations/006_unlimited_scores.sql` in the Supabase SQL editor (Dashboard → SQL Editor → New query → paste → Run). Safe to run again. Until it is run, Unlimited flights don't count, the results screen says the leaderboard is offline, and All time stays Daily-only. Run it before merging the code that sends Unlimited scores.
+Run `supabase/migrations/007_unlimited_scores.sql` in the Supabase SQL editor (Dashboard → SQL Editor → New query → paste → Run). Safe to run again. Until it is run, Unlimited flights don't count, the results screen says the leaderboard is offline, and All time stays Daily-only. Run it before merging the code that sends Unlimited scores.

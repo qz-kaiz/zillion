@@ -1,5 +1,5 @@
 // Daily Zillion scores, Unlimited flights and the leaderboards. Talks to the
-// functions in supabase/migrations/003_daily.sql and 006_unlimited_scores.sql
+// functions in supabase/migrations/003_daily.sql and 007_unlimited_scores.sql
 // over plain HTTP, like supabaseRarity.ts.
 
 import type { PlayerId } from '../core/model';

@@ -53,6 +53,8 @@ export function mountQzGallery(photos: readonly string[] = QZ_PHOTOS): void {
       : h('p', { class: 'qz-empty' }, 'Photos coming soon ✦'),
   );
   if (many) dialog.append(count);
+  // Credit line, always at the bottom of the window.
+  dialog.append(h('p', { class: 'qz-credit' }, '★ made by kaizen ★'));
 
   mark.addEventListener('click', () => {
     if (photos.length) showPhoto(at);

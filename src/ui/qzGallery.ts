@@ -1,4 +1,4 @@
-// Easter egg: tapping the QZ mark in the bottom-left corner opens a photo
+// Easter egg: tapping the QZ mark in the top-left corner opens a photo
 // gallery in the middle of the screen. The photos are whatever image files
 // sit in src/assets/qz-photos, shown in filename order.
 

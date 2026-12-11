@@ -32,7 +32,7 @@ const dayLabel = (key: string) =>
 
 export interface NameStore {
   get(): string | null;
-  /** Save a name for this visit; returns the cleaned name or null when blank. */
+  /** Save the name on this device; returns the cleaned name or null when blank. */
   set(raw: string): string | null;
 }
 
@@ -61,7 +61,7 @@ export interface AppOptions {
   /** The ZILLION logo in the corner was clicked: head back to the home screen. */
   onHome?: () => void;
   daily?: DailyHooks;
-  /** The player's name for this visit. With it, the first screen asks for a name. */
+  /** The player's saved name. With it, the first screen asks for a name. */
   name?: NameStore;
 }
 
@@ -107,7 +107,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
     h('img', { class: cls, src: bodyDataUrl(id, r), alt: '' });
 
   // ---------- Entrance ----------
-  // Pick a name once per visit. Solo, Daily and Rocket Party all use it.
+  // Pick a name once per device (or after "change"). Solo, Daily and Rocket Party all use it.
   function entranceScreen(): HTMLElement {
     place = 'home';
     scene.setDrift();

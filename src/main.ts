@@ -14,7 +14,7 @@ import { fetchAnswerAdditions } from './services/answerAdditions';
 import { applyAdditions } from './core/additions';
 import { mountApp, type SoloApp } from './ui/app';
 import { dailyKey, dailyQuestions, msUntilNextDaily, shiftKey } from './core/daily';
-import { rarestAnswers } from './core/reveal';
+import { zillionAnswers } from './core/reveal';
 import { createDailyReveal } from './services/dailyReveal';
 import { currentStreak, recordPlayedDay } from './services/streak';
 import { createSupabaseLeaderboard, saveDaily, savedDaily } from './services/leaderboard';
@@ -28,6 +28,7 @@ import { unlockAudioOnGesture } from './ui/sound';
 import { installGlobalSounds } from './ui/audio/globalSounds';
 import { cleanMessage } from './services/analytics/describe';
 import { installAnalytics } from './services/analytics/install';
+import { createNameReporter, supabaseNameSender } from './services/analytics/names';
 import { GameEvents } from './services/analytics/gameEvents';
 import './ui/styles.css';
 
@@ -37,6 +38,9 @@ let game: GameEvents | null = null;
 const tracker = installAnalytics({ url: SUPABASE_URL, key: SUPABASE_KEY, currentMode: () => game?.currentMode() });
 game = new GameEvents(tracker);
 const events = game;
+// The entrance-screen name, for the dashboard's Pilots list (tracked visitors only).
+const reportName = createNameReporter(tracker, supabaseNameSender(SUPABASE_URL, SUPABASE_KEY));
+reportName(sessionName());
 addEventListener('pagehide', () => {
   events.quitOpenRound();
   void tracker.flush(true);
@@ -77,14 +81,20 @@ const reveal = createDailyReveal({ url: SUPABASE_URL, key: SUPABASE_KEY, stats: 
   for (const k of [shiftKey(today, -1), today]) if (savedDaily(k)) recordPlayedDay(k);
 }
 
-async function yesterdayRarest() {
+async function yesterdayZillions() {
   const { questions } = await content;
   const today = dailyKey(Date.now());
   const key = shiftKey(today, -1);
   const ids = dailyQuestions(questions, key);
-  const day = await reveal.counts(key, ids);
+  // The Pluto answers come from the bank, so show them even if counts fail.
+  const day = await reveal.counts(key, ids).catch(() => null);
   // A prompt that is also in today's set is left out: no spoilers.
-  return { key, source: day.source, players: day.players, rows: rarestAnswers(questions, ids, day.counts, dailyQuestions(questions, today)) };
+  return {
+    key,
+    source: day?.source ?? null,
+    players: day?.players,
+    rows: zillionAnswers(questions, ids, day?.counts ?? {}, dailyQuestions(questions, today)),
+  };
 }
 
 const root = document.querySelector<HTMLElement>('#app')!;
@@ -127,7 +137,14 @@ function solo() {
     {
       onParty: () => void party(),
       onHome: () => settings.goHome(),
-      name: { get: () => sessionName(), set: (raw) => setSessionName(raw) },
+      name: {
+        get: () => sessionName(),
+        set: (raw) => {
+          const n = setSessionName(raw);
+          reportName(n);
+          return n;
+        },
+      },
       daily: {
         key: () => dailyKey(Date.now()),
         msUntilNext: () => msUntilNextDaily(Date.now()),
@@ -151,11 +168,19 @@ function solo() {
             return null;
           }
         },
+        finishUnlimited: async (result) => {
+          try {
+            return await board.submitUnlimited(player.id, { ...result, flightId: crypto.randomUUID() });
+          } catch (err) {
+            tracker.track('backend_error', { op: 'unlimited', msg: cleanMessage(err) });
+            return null;
+          }
+        },
         board,
         playerId: player.id,
         streak: () => currentStreak(dailyKey(Date.now())),
         yesterday: () =>
-          yesterdayRarest().catch((err) => {
+          yesterdayZillions().catch((err) => {
             tracker.track('backend_error', { op: 'reveal', msg: cleanMessage(err) });
             return null;
           }),

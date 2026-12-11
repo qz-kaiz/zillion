@@ -256,3 +256,18 @@ table.errors code { color: var(--ink); white-space: normal; word-break: break-wo
   .review-table td.actions .chip { margin: 4px 6px 0 0; }
   .review-table tr.form-row td { flex-basis: 100%; padding: 6px; }
 }
+
+/* Pilots: names typed on the entrance screen */
+.pilots-now { margin: 0 0 10px; }
+.pilot-name { white-space: nowrap; }
+.pilot-name small { color: var(--ink-soft); font-weight: normal; }
+.live-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--status-good);
+  margin-right: 6px;
+  animation: pulse 2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }

@@ -1,11 +1,11 @@
 // Daily Zillion extras: streak badge, share card, and the home screen's
-// "Yesterday's rarest answers". Only builds DOM from data it is given.
+// "Yesterday's one in a zillions". Only builds DOM from data it is given.
 
 import { h } from './dom';
 import { bodyDataUrl, type BodyId } from './space/pixels';
 import { shareText, type ShareInput } from '../core/share';
 import type { Streak } from '../core/streak';
-import type { RarestRow } from '../core/reveal';
+import type { ZillionRow } from '../core/reveal';
 import { DESTINATIONS } from '../core/scoring';
 import { retro3d } from './retro';
 import { playSound } from './sound';
@@ -135,28 +135,31 @@ export function shareCard(input: () => ShareInput): HTMLElement {
   );
 }
 
-// ---------- Yesterday's rarest ----------
+// ---------- Yesterday's one in a zillions ----------
 export interface YesterdayData {
   key: string;
-  source: 'day' | 'all';
+  /** 'day': that day's players. 'all': every play ever. null: counts didn't load. */
+  source: 'day' | 'all' | null;
   players?: number;
-  rows: RarestRow[];
+  rows: ZillionRow[];
 }
 
 /** 'Tue, Dec 8' */
 const dayName = (key: string) =>
   new Date(`${key}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
 
-function countText(r: RarestRow, d: YesterdayData): string {
-  if (d.source === 'all') return r.count === 1 ? 'Said once, ever' : `Said ${r.count} times, ever`;
+function countText(r: ZillionRow, d: YesterdayData): string | null {
+  if (d.source === 'all') return r.found === 0 ? 'Never found yet' : r.found === 1 ? 'Found once, ever' : `Found ${r.found} times, ever`;
+  if (d.source !== 'day') return null;
   const of = Math.max(d.players ?? 0, r.answered);
-  if (r.count === 1) return of > 1 ? `Only 1 of ${of} players` : 'Only 1 player';
-  return `${r.count} of ${of} players`;
+  if (r.found === 0) return of > 0 ? `Nobody found it (${of} ${of === 1 ? 'player' : 'players'})` : 'Nobody found it';
+  return `Found by ${r.found} of ${of} ${of === 1 ? 'player' : 'players'}`;
 }
 
 /**
- * A closed panel that reveals yesterday's rarest answer per prompt when tapped.
- * Fills itself when `load` resolves; removes itself when there is nothing to show.
+ * A closed panel that reveals yesterday's one in a zillion (Pluto) answer per
+ * prompt when tapped. Fills itself when `load` resolves; removes itself when
+ * there is nothing to show.
  */
 export function yesterdayPanel(load: Promise<YesterdayData | null>): HTMLElement {
   const list = h('ol', { class: 'rare-list' });
@@ -182,15 +185,15 @@ export function yesterdayPanel(load: Promise<YesterdayData | null>): HTMLElement
         return;
       }
       panel.classList.remove('loading');
-      sub.textContent = d.source === 'day' ? `${dayName(d.key)} · tap to reveal` : `${dayName(d.key)}’s prompts · tap to reveal`;
+      sub.textContent = `${dayName(d.key)} · tap to reveal`;
       list.replaceChildren(
         ...d.rows.map((r, i) =>
           h(
             'li',
-            { class: `rare-row${r.count === 1 ? ' solo' : ''}`, style: `--i:${i}` },
+            { class: `rare-row${r.found > 0 ? ' found' : ''}`, style: `--i:${i}` },
             h('p', { class: 'rare-prompt' }, r.prompt),
-            h('p', { class: 'rare-answer' }, r.count === 1 ? h('img', { class: 'planet-dot', src: bodyDataUrl('pluto', 5), alt: '' }) : null, r.canonical),
-            h('p', { class: 'rare-count' }, countText(r, d)),
+            h('p', { class: 'rare-answer' }, h('img', { class: 'planet-dot', src: bodyDataUrl('pluto', 5), alt: '' }), r.canonical),
+            countText(r, d) ? h('p', { class: 'rare-count' }, countText(r, d)) : null,
           ),
         ),
       );

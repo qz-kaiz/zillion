@@ -1,0 +1,1250 @@
+#! Local: 14 new prompts (Dec 10 Daily batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a shave ice flavor.
+source: Claude-rated (flavors at Hawaii shave ice shops)
+=6
+Strawberry
+Li hing mui | Li hing
+=5
+Blue Hawaii | Blue raspberry
+Lilikoi | Passion fruit, Lilikoʻi
+Lychee
+Rainbow
+Cherry
+Grape
+=4
+Mango
+Lemon lime
+Root beer
+Coconut
+Pineapple
+Banana
+Watermelon
+Guava
+Cotton candy
+Green apple
+Orange
+Vanilla
+Haupia
+Pickled mango
+Ume
+=3
+Tiger's blood | Tigers blood
+Bubblegum
+Melon | Honeydew
+Lemon
+Lime
+Peach
+Kiwi
+Raspberry
+Blackberry
+Blueberry
+Fruit punch
+Strawberry guava
+POG | Passion orange guava
+Calpico | Calpis
+Matcha | Green tea
+Azuki | Adzuki, Red bean
+Kakigori
+Leche
+Pina colada
+Dreamsicle
+Sour apple
+Coffee
+Ube
+Taro
+Mochi balls | Mochi
+Condensed milk | Snow cap
+Ice cream on the bottom | Ice cream
+=2
+Margarita
+Cream soda
+Tamarind
+Jackfruit
+Starfruit
+Papaya
+Plum
+Pink lemonade
+Sangria
+Wedding cake
+Bubble tea
+Root beer float
+Sour lemon
+Rose
+Lavender
+Sea salt caramel
+Kona coffee
+Mai tai
+Hibiscus
+Lilikoi cream
+=1
+Pickle juice
+Pikake
+Salted plum
+Sweet potato
+Kalamansi | Calamansi
+!Shiso
+
+## Name a Hawaiian word.
+source: Hawaiian words commonly used in Hawaii English (Pukui-Elbert), Claude-rated
+=6
+Aloha
+Mahalo
+=5
+Ohana | ʻOhana
+Keiki
+Kokua | Kōkua
+Pau
+Wahine
+Kane | Kāne
+Haole
+Hale
+Pono
+Ono | ʻOno
+=4
+Mauka
+Makai
+Lanai | Lānai
+Puka
+Kapu
+Lei
+Hula
+Luau | Lūʻau
+Honu
+Mele
+Moana
+Wiki wiki | Wikiwiki
+Pupu | Pūpū
+Kuleana
+Pilikia
+Akamai
+Kamaaina | Kamaʻāina
+Malihini
+Holoholo
+Hana hou
+Aina | ʻĀina
+Kai
+Kahuna
+Kumu
+Mana
+Nani
+Pua
+Ewa | ʻEwa
+=3
+Ahi | ʻAhi
+Ukulele | ʻUkulele
+Lolo
+Hapa
+Hui
+Imu
+Kupuna | Kūpuna
+Tutu | Tūtū
+Makua
+Keikikane
+Hanai | Hānai
+Mahina
+Hoku | Hōkū
+Lani
+Nalu
+Ua
+Pali
+Wai
+Aikane | Aikāne
+Kala
+Hoʻoponopono | Hooponopono
+Kaukau
+Opu | ʻŌpū
+Lua
+Muumuu | Muʻumuʻu
+Mahalo nui loa
+Mele Kalikimaka
+Hauoli Makahiki Hou | Hauʻoli Makahiki Hou
+Aloha au ia ʻoe | Aloha au ia oe
+=2
+Kolohe
+Huhu | Huhū
+Momona
+Maikaʻi | Maikai
+Pehea
+Hoʻomaikaʻi | Hoomaikai
+Kipuka | Kīpuka
+Kuʻuipo | Kuuipo
+Makana
+Hoʻokipa | Hookipa
+Lokahi | Lōkahi
+Laulima
+Mālama | Malama
+Hoʻohiki
+Oli
+Pule
+Halau | Hālau
+Wahi
+Ike | ʻIke
+Ola
+Pōhaku | Pohaku
+Lāʻau | Laau
+Kauhale
+Pepeiao
+Maka
+Lima
+Wawae | Wāwae
+Poʻo | Poo
+=1
+Kaona
+Moʻolelo | Moolelo
+Aumakua | ʻAumakua
+Kahiko
+Paniolo
+!Hoʻokuʻikahi
+
+## Name a pidgin word or phrase.
+source: Hawaii Pidgin (Hawaiʻi Creole English), Claude-rated
+=6
+Da kine
+Brah | Bra, Bruddah, Brudda
+=5
+Shoots
+Howzit
+Grindz | Grinds
+Broke da mouth
+Chicken skin
+Choke
+Bumbye | Bumbai
+Like beef? | Like beef
+Pau
+Stink eye
+=4
+Shaka
+Rubbah slippahs | Rubber slippers, Slippahs
+Junk
+Hamajang
+Mo bettah | Mo betta
+Talk story
+Ho brah | Ho bra
+Chee hoo | Cheehoo
+No act
+Sistah | Sista
+Cuz
+Small kid time
+Garans | Garanz, Guarantee
+Laters | Latahs, Laydahs
+Eh
+Lolo
+Fo real | Fo reals
+Shishi | Shi shi
+Shishi pants
+Make A | Make ass
+=3
+Ainokea
+Bocha
+Buggah | Bugga
+Cockaroach | Cockroach
+Hana hou
+Kay den | K den
+Moke
+Pakalolo
+Pilau
+Rajah | Rajah dat
+Stay
+Try wait
+Wat | Whatchu
+Wassup | Whaddup
+Ono kine
+Uji | Ugi
+Bachi
+Chicken fight
+Geev um | Give um
+Kine
+Bolo head
+Buss up
+Lua
+Pupule
+Haole
+No can
+Can
+Akamai
+=2
+Hemo
+Hele on | Hele
+Mahalos
+Kaukau
+Kolohe
+Waddascoops | Wat's da scoops
+Plenny
+Bodda you?
+Nuff already
+Lickens | Lickins
+Fut | Fut nao
+Bambucha | Bambucha size
+Hapai
+Kuleana
+Pau hana
+Spock
+=1
+Ass why
+Choke kine
+!Jalike
+Fo'eva
+Bumbai you cry
+
+## Name a restaurant or food spot in Hawaiʻi.
+source: Claude-rated (local chains and famous spots)
+=6
+Zippy's
+L&L | L&L Hawaiian Barbecue, L and L
+=5
+Rainbow Drive-In | Rainbow Drive In
+Leonard's | Leonard's Bakery
+Helena's Hawaiian Food | Helena's
+Matsumoto Shave Ice | Matsumoto's
+Marukame Udon | Marukame
+Ono Seafood
+Side Street Inn
+=4
+Liliha Bakery
+Musubi Cafe Iyasume | Iyasume
+Giovanni's Shrimp Truck | Giovanni's
+Kono's | Kono's North Shore
+Ted's Bakery
+Waiahole Poi Factory
+Highway Inn
+Teddy's Bigger Burgers | Teddy's
+Kua Aina | Kua ʻĀina
+Cinnamon's
+Koko Head Cafe
+Duke's | Duke's Waikiki
+Yard House
+Raising Cane's
+Shirokiya
+Island Vintage Coffee | Island Vintage
+Kahai Street Kitchen
+Ramen Nakamura
+Ahi Assassins
+Pioneer Saloon
+=3
+Yummy Korean BBQ | Yummy's
+Gyu-Kaku
+Shabu Shabu House
+Big City Diner
+Like Like Drive Inn
+Kaka'ako Kitchen | Kakaako Kitchen
+Tanioka's
+Fort Ruger Market
+Foodland
+Poke Stop
+Gyotaku
+Chun Wah Kam
+Nico's Pier 38 | Nico's
+Uncle's Fish Market
+Murphy's Bar & Grill
+Hy's Steak House
+Roy's
+Alan Wong's
+Mitsu-Ken
+Waiola Shave Ice
+Island Snow
+Uncle Clay's House of Pure Aloha
+Bubbie's
+Waikiki Yokocho
+Pieology
+Pho To Chau
+Sushi Ii
+=2
+Hale Vietnam
+Ono Hawaiian Foods
+Young's Fish Market
+Waiʻoli Kitchen | Waioli Kitchen
+Hank's Haute Dogs
+Lucky Belly
+The Pig and the Lady
+Mud Hen Water
+Fete
+Tonkatsu Tamafuji
+Morning Glass Coffee
+Mitch's Fish Market
+Kim Chee II
+Sweet Home Waimanalo
+Kalapawai Market
+Uahi Island Grill
+Waimanalo Market Co-op
+Diamond Head Market & Grill
+Arancino
+=1
+Ethel's Grill
+Fukuya Delicatessen
+Masa & Joyce
+!Kanak Attack
+
+## Name something you'd order at a plate lunch place.
+source: Claude-rated (Hawaii plate lunch menus)
+=6
+Chicken katsu | Katsu
+Loco moco
+=5
+Kalua pig | Kalua pork
+Teriyaki beef | Teri beef
+Mac salad | Macaroni salad
+Garlic shrimp
+Shoyu chicken
+BBQ chicken | Barbecue chicken
+Mix plate
+=4
+Hamburger steak
+Fried rice
+Beef stew
+Spam musubi | Musubi
+Lau lau | Laulau
+Kalbi | Kalbi short ribs, Short ribs
+Mochiko chicken
+Chili frank
+Chicken long rice
+Garlic chicken
+Teriyaki chicken | Teri chicken
+Saimin
+Fish plate | Mahi mahi plate, Mahimahi
+Shrimp plate
+Pork adobo | Adobo
+Cabbage and pork | Pork and cabbage
+=3
+Curry stew | Curry
+Korean chicken
+Meat jun
+Lomi salmon
+Poke bowl
+Chicken cutlet
+Chili | Chili rice
+Ahi plate
+Chop steak
+Oxtail soup
+Pork chops
+Beef curry
+Pipikaula
+Tonkatsu | Pork katsu
+Fried chicken
+Breakfast plate
+Two scoop rice | Rice
+Kim chee | Kimchi
+Furikake fries
+Chicken katsu curry | Katsu curry
+Shoyu pork
+Beef broccoli
+Chicken adobo
+=2
+Pancit
+Lumpia
+Pinakbet
+Lechon kawali
+Fried noodles | Chow fun
+Pork tofu
+Nishime
+Shrimp tempura
+Butterfish
+Squid luau
+Poi
+Haupia
+Green salad | Tossed salad
+Ahi katsu
+Spam and eggs
+Corned beef hash
+Tripe stew
+Pork guisantes
+Chicken papaya
+=1
+Beef tomato
+Pork hash
+Okazu
+!Oxtail stew
+
+## Name a town on the Big Island.
+source: Wikipedia "List of places in Hawaii County", Claude-rated
+=6
+Hilo
+Kona | Kailua-Kona
+=5
+Waimea | Kamuela
+Volcano
+Pahoa | Pāhoa
+Captain Cook
+Waikoloa | Waikoloa Village
+=4
+Honokaa | Honokaʻa
+Hawi | Hāwī
+Kapaau | Kapaʻau
+Keaau | Keaʻau
+Naalehu | Nāʻālehu
+Kealakekua
+Holualoa | Hōlualoa
+Kawaihae
+Pahala | Pāhala
+Ocean View
+Mountain View
+Laupahoehoe | Laupāhoehoe
+Kurtistown
+=3
+Kohala
+Puna
+Kau | Kaʻū
+Hamakua | Hāmākua
+Papaikou | Pāpaʻikou
+Pepeekeo | Pepeʻekeo
+Honomu | Honomū
+Hakalau
+Paauilo | Pāʻauilo
+Kukuihaele
+Keauhou
+Kailua
+Kainaliu
+Honaunau | Hōnaunau
+Milolii | Miloliʻi
+Waikii
+Puako | Puakō
+Mauna Lani
+Kalapana
+Hawaiian Paradise Park
+Hawaiian Acres
+Orchidland
+Kapoho
+=2
+Ninole
+Wood Valley
+Discovery Harbour
+Kahaluu | Kahaluʻu
+Kalaoa
+Kaloko
+Niulii
+Waipio | Waipiʻo
+Ahualoa
+Paʻauhau | Paauhau
+Kaumana
+Wainaku
+Keaukaha
+Panaewa | Pana'ewa
+Leilani Estates
+Fern Forest
+Eden Roc
+Glenwood
+=1
+Napoopoo | Nāpoʻopoʻo
+Kaapahu
+Ookala | ʻŌʻōkala
+Honohina
+!Kaohe
+
+## Name a town on Maui.
+source: Wikipedia "List of places in Maui County" (Maui island), Claude-rated
+=6
+Lahaina
+Kihei | Kīhei
+=5
+Kahului
+Wailuku
+Paia | Pāʻia
+Hana | Hāna
+Kaanapali | Kāʻanapali
+Wailea
+Makawao
+Kula
+=4
+Kapalua
+Napili | Nāpili
+Haiku | Haʻikū
+Pukalani
+Kahana
+Upcountry
+Makena | Mākena
+Spreckelsville
+Maalaea | Māʻalaea
+=3
+Waihee | Waiheʻe
+Waikapu | Waikapū
+Honokowai | Honokōwai
+Olowalu
+Keokea | Kēōkea
+Ulupalakua | ʻUlupalakua
+Kipahulu | Kīpahulu
+Kaupo | Kaupō
+Keanae | Keʻanae
+Nahiku | Nāhiku
+Huelo
+Puunene | Puʻunēnē
+Kuau | Kūʻau
+Kahakuloa
+Launiupoko
+Ukumehame
+Wailuku Heights
+Pulehu
+Olinda
+=2
+Kokomo
+Haliimaile | Hāliʻimaile
+Pauwela
+Peahi | Peʻahi
+Waiehu
+Honokohau
+Kaeleku
+Kaupakalua
+Omaopio
+Kealahou
+=1
+Mahinahina
+Honolua
+Kanaio
+Kamaole
+!Keawakapu
+
+## Name a hike on Oʻahu.
+source: Claude-rated (popular Oahu hiking trails)
+=6
+Diamond Head | Leahi, Lēʻahi
+Koko Head | Koko Crater Stairs, Koko Head Stairs
+=5
+Manoa Falls | Mānoa Falls
+Lanikai Pillbox | Kaiwa Ridge, Pillbox
+Makapuu Lighthouse | Makapuʻu Lighthouse, Makapuu
+Stairway to Heaven | Haiku Stairs
+Olomana | Three Peaks
+=4
+Ka'ena Point | Kaena Point
+Maunawili Falls
+Wiliwilinui
+Kuliouou Ridge | Kuliʻouʻou Ridge
+Crouching Lion | Kauhiimakaokalani
+Ehukai Pillbox | Ehukai
+Waimea Falls | Waimea Valley
+Aiea Loop | ʻAiea Loop
+Lulumahu Falls
+Pu'u Ma'eli'eli | Puu Maelieli
+Pink Pillbox | Puu O Hulu
+Hawaii Loa Ridge | Hawaiʻi Loa Ridge
+Tantalus
+Manoa Cliffs
+Judd Trail
+=3
+Mariner's Ridge
+Kuliouou Valley
+Kaau Crater | Kaʻau Crater
+Moanalua Valley | Kamananui Valley
+Likeke Falls
+Waimano Falls
+Kaunala
+Hauula Loop | Hauʻula Loop
+Maakua Ridge
+Kealia Trail
+Mokuleia | Mokulēʻia
+Puu Ohia | Puʻu ʻŌhiʻa
+Ualakaa | Puʻu ʻUalakaʻa
+Makiki Valley
+Lyon Arboretum
+Kolowalu
+Puu Pia | Puʻu Pia
+Pali Notches
+Kamehame Ridge
+Bowman Trail
+Waahila Ridge | Waʻahila Ridge
+Kahana Valley
+=2
+Mount Kaala | Kaʻala
+Kalena
+Pauoa Flats
+Aihualama
+Kanealole
+Maunalaha
+Ka Iwi Shoreline | Ka Iwi
+Kuaokala
+Manana Ridge
+Waimalu Ditch
+Konahuanui
+Lanipo
+Wailupe
+Mount Olympus
+Sacred Falls
+Dead Man's Catwalk
+Pupukea Summit
+=1
+Kalawahine
+Keaiwa Heiau
+Puu Manamana
+Kipapa Ridge
+!Waiahole Ditch
+
+## Name a surf spot in Hawaiʻi.
+source: Claude-rated (famous Hawaii surf breaks)
+=6
+Pipeline | Banzai Pipeline, Pipe
+Waikiki | Waikīkī
+=5
+Sunset Beach | Sunset
+Waimea Bay | Waimea
+Jaws | Peʻahi, Peahi
+Haleiwa | Haleʻiwa
+Ala Moana Bowls | Bowls
+=4
+Queens
+Canoes
+Makaha | Mākaha
+Sandy Beach | Sandys, Sandy's
+Backdoor
+Velzyland | V-Land
+Rocky Point
+Laniakea | Laniākea
+Chun's Reef | Chuns
+Off the Wall
+Log Cabins
+Ehukai | ʻEhukai
+Point Panic
+Diamond Head
+Makapuu | Makapuʻu
+Kewalos
+Honolua Bay | Honolua
+Hanalei Bay | Hanalei
+=3
+Pua'ena Point | Puaena Point
+Avalanche
+Freshwater
+Gas Chambers
+Pupukea | Pūpūkea
+Rockpiles
+Ali'i Beach | Alii Beach
+Kaiser's | Kaisers
+Publics
+Populars | Pops
+Threes
+Fours
+Tennis Courts
+Concessions
+Bellows
+Cromwell's
+Lanai Lookout
+China Walls
+Kaena Point | Kaʻena Point
+Turtle Bay
+Sharks Cove | Shark's Cove
+Hookipa | Hoʻokipa
+Lahaina Harbor
+Polihale
+Pakalas
+Banyans
+Honolii | Honoliʻi
+Kahaluu | Kahaluʻu
+=2
+Monster Mush
+Leftovers
+Phantoms
+Himalayas
+Pinballs
+Old Man's
+Inbetweens
+Suicides
+Maili Point | Māʻili Point
+Tracks
+Yokohama | Yokes
+Ma'alaea | Maʻalaea
+Lahaina Breakwall | Breakwall
+Tunnels
+=1
+Ewa Beach
+!Sand Island
+
+## Name a famous person from Hawaiʻi.
+source: Claude-rated (famous people born or raised in Hawaii)
+=6
+Barack Obama | Obama
+Bruno Mars
+Jason Momoa | Momoa
+=5
+Duke Kahanamoku | Duke
+Dwayne Johnson | The Rock
+Marcus Mariota | Mariota
+Tua Tagovailoa | Tua
+Nicole Scherzinger
+Bethany Hamilton
+Israel Kamakawiwoʻole | Iz, Bruddah Iz, Israel Kamakawiwoole
+Jack Johnson
+=4
+Michelle Wie | Michelle Wie West
+Carissa Moore
+Bette Midler
+Auliʻi Cravalho | Auli'i Cravalho
+Daniel Inouye
+King Kamehameha | Kamehameha
+Queen Liliʻuokalani | Liliuokalani
+Kurt Suzuki
+Shane Victorino
+Jordan Yamamoto
+Troy Polamalu
+Mark Tuinei
+Taylor Wily
+Akebono
+Konishiki
+Musashimaru
+=3
+Don Ho
+Brother Noland
+Kimie Miner
+Jake Shimabukuro
+Henry Kapono
+Keali'i Reichel | Kealii Reichel
+Tia Carrere
+Kelly Hu
+Kawika Shoji
+Erik Shoji
+Ryan Higa | NigaHiga
+Dustin Kimura
+Max Holloway
+B.J. Penn | BJ Penn
+Brian Viloria
+Rell Sunn
+Eddie Aikau | Eddie
+Garrett McNamara
+John John Florence
+Sebastian Zietz
+Ezekiel Lau
+Keala Kennelly
+Kai Lenny
+Benny Agbayani
+Kolten Wong
+=2
+Patsy Mink
+Tulsi Gabbard
+Mazie Hirono
+Brian Schatz
+Daniel Akaka
+Neil Abercrombie
+Josh Green
+David Ige
+Ben Cayetano
+George Ariyoshi
+Prince Kuhio | Kuhio
+Princess Kaʻiulani | Kaiulani
+Queen Kaʻahumanu | Kaahumanu
+King Kalākaua | Kalakaua
+Bernice Pauahi Bishop | Pauahi
+Father Damien | Damien
+Sun Yat-sen
+Kealoha
+Hoku
+Willie K
+Ka'au Crater Boys
+Makana
+=1
+!Clyde Aikau
+
+## Name a store at Ala Moana Center.
+source: Ala Moana Center directory, Claude-rated
+=6
+Target
+Nordstrom
+=5
+Macy's
+Apple | Apple Store
+Neiman Marcus
+Louis Vuitton
+Shirokiya | Shirokiya Japan Village Walk
+Foodland Farms
+=4
+Nike
+Lululemon
+Victoria's Secret
+H&M
+Old Navy
+Zara
+Sephora
+Bath & Body Works
+Hollister
+American Eagle
+Pandora
+Tiffany & Co. | Tiffany
+Gucci
+Chanel
+Hermès | Hermes
+Dior
+Prada
+Cartier
+Rolex
+Bloomingdale's
+Barnes & Noble
+Hello Kitty | Sanrio
+Uniqlo
+Foot Locker
+Lush
+=3
+Champs Sports | Champs
+Journeys
+Zumiez
+Pacific Sunwear | PacSun
+Express
+Gap
+Banana Republic
+Urban Outfitters
+Free People
+Anthropologie
+Aritzia
+Coach
+Kate Spade
+Michael Kors
+Tory Burch
+Fendi
+Balenciaga
+Saint Laurent | YSL
+Bottega Veneta
+Burberry
+Valentino
+Versace
+Moncler
+Tumi
+Rimowa
+Swarovski
+Kay Jewelers
+Zales
+Lids
+GameStop
+Disney Store
+Lego Store | LEGO
+Build-A-Bear | Build-A-Bear Workshop
+Claire's
+Crocs
+Vans
+Converse
+Adidas
+Puma
+Under Armour
+Skechers
+Hurley
+Quiksilver
+Billabong
+Crazy Shirts
+Reyn Spooner
+Tori Richard
+Hawaiian Island Creations | HIC
+Longs | Longs Drugs, CVS
+Mahina
+Kinokuniya
+Daiso
+Muji
+=2
+Pomegranate
+Honolulu Cookie Company
+Big Island Candies
+Lilly Pulitzer
+Brandy Melville
+Hot Topic
+Torrid
+Lovisa
+Sunglass Hut
+Pottery Barn
+Williams-Sonoma
+Samsung
+T-Mobile
+Verizon
+AT&T
+Kiehl's
+MAC Cosmetics | MAC
+Aesop
+Jo Malone
+Diptyque
+Le Labo
+=1
+Lanvin
+Loewe
+Celine
+Goyard
+Bvlgari
+!Miu Miu
+
+## Name a street in Honolulu.
+source: Claude-rated (Honolulu streets)
+=6
+Kalakaua Avenue | Kalākaua, Kalakaua
+Kapiolani Boulevard | Kapiʻolani, Kapiolani
+=5
+King Street | South King Street
+Beretania Street | Beretania
+Ala Moana Boulevard | Ala Moana
+Kuhio Avenue | Kūhiō
+Nimitz Highway | Nimitz
+University Avenue
+=4
+Kapahulu Avenue | Kapahulu
+Waialae Avenue | Waiʻalae
+Keeaumoku Street | Keʻeaumoku
+Piikoi Street | Piʻikoi
+Punahou Street
+Pali Highway | Pali
+Likelike Highway | Likelike
+H-1 | H1
+Dole Street
+Wilder Avenue
+Kalanianaole Highway | Kalanianaʻole, Kal Hwy
+Ward Avenue
+Atkinson Drive
+Kamehameha Highway | Kam Highway
+Kaheka Street
+Lewers Street
+Saratoga Road
+Monsarrat Avenue
+Makiki Street
+Nuuanu Avenue | Nuʻuanu
+Bishop Street
+Fort Street | Fort Street Mall
+Hotel Street
+Kalihi Street
+School Street
+Vineyard Boulevard
+=3
+Kinau Street | Kīnaʻu
+Pensacola Street
+Kewalo Street
+Keawe Street
+Smith Street
+Maunakea Street
+River Street
+Queen Street
+Merchant Street
+Richards Street
+Punchbowl Street
+Alakea Street
+Mililani Street
+Halekauwila Street
+Pohukaina Street
+Auahi Street
+Cooke Street
+Kamakee Street
+Kona Street
+Rycroft Street
+Date Street
+Kaimuki Avenue
+Koko Head Avenue
+Harding Avenue
+Kilauea Avenue
+Paki Avenue
+Diamond Head Road
+Tantalus Drive
+Round Top Drive
+Manoa Road
+East Manoa Road
+Oahu Avenue
+Lusitana Street
+Prospect Street
+Wyllie Street
+Liliha Street
+Kuakini Street
+North King Street
+Dillingham Boulevard
+Middle Street
+Puuloa Road
+Moanalua Road
+Salt Lake Boulevard
+Kamehameha IV Road
+=2
+Seaside Avenue
+Royal Hawaiian Avenue
+Beachwalk
+Kaiulani Avenue
+Uluniu Avenue
+Paoakalani Avenue
+Ohua Avenue
+Kanekapolei Street
+Namahana Street
+Hobron Lane
+Ena Road
+Kalia Road
+Hausten Street
+Isenberg Street
+Coyne Street
+Kahala Avenue
+Hunakai Street
+Aina Koa Avenue
+Halekoa Drive
+Maunalani Circle
+Sierra Drive
+Palolo Avenue
+Waiomao Road
+St. Louis Drive
+Alewa Drive
+Judd Street
+Pauoa Road
+Kamaile Street
+Hassinger Street
+=1
+Lunalilo Street
+Mott-Smith Drive
+Nehoa Street
+Spencer Street
+!Pualei Circle
+
+## Name a fish or sea creature you'd see in Hawaiʻi.
+source: Claude-rated (Hawaii reef and ocean life)
+=6
+Honu | Green sea turtle, Sea turtle, Turtle
+Humuhumunukunukuapuaʻa | Humuhumu, Humuhumunukunukuapuaa, Reef triggerfish
+=5
+Monk seal | Hawaiian monk seal, ʻĪlio holo i ka uaua
+Shark
+Dolphin | Spinner dolphin
+Humpback whale | Whale, Koholā
+Manta ray | Manta
+Ahi | Yellowfin tuna
+Mahi mahi | Mahimahi
+Octopus | Tako, Heʻe
+Eel | Moray eel, Puhi
+=4
+Yellow tang | Lauʻīpala
+Parrotfish | Uhu
+Butterflyfish
+Moorish idol | Kihikihi
+Sea urchin | Wana, Hāʻukeʻuke
+Ono | Wahoo
+Opihi | ʻOpihi, Limpet
+Tiger shark
+Box jellyfish | Jellyfish
+Portuguese man o' war | Man of war, Blue bottle
+Squid
+Crab
+Lobster | Spiny lobster
+Sea cucumber | Loli
+Coral
+Eagle ray | Spotted eagle ray, Hīhīmanu
+Needlefish
+Trumpetfish
+Pufferfish | Puffer, ʻOʻopu hue
+Goatfish | Weke, Kūmū
+=3
+Raccoon butterflyfish
+Saddle wrasse | Hīnālea lauwili
+Convict tang | Manini
+Achilles tang | Pākuʻikuʻi
+Unicornfish | Kala
+Surgeonfish
+Damselfish
+Sergeant major | Mamo
+Bluestripe snapper | Taʻape
+Opakapaka | ʻŌpakapaka
+Onaga
+Uku | Gray snapper
+Ulua | Giant trevally, GT
+Papio
+Akule
+Opelu | ʻŌpelu
+Aholehole | Āholehole
+Moi | Pacific threadfin
+Mullet | ʻAmaʻama
+Milkfish | Awa
+Whitetip reef shark
+Hammerhead shark | Hammerhead
+Galapagos shark
+Sandbar shark
+Bottlenose dolphin
+False killer whale
+Pilot whale
+Frogfish
+Lionfish
+Scorpionfish | Nohu
+Cornetfish
+Boxfish
+Triggerfish
+Hermit crab
+Slipper lobster
+Ghost crab | ʻŌhiki
+Sea star | Starfish
+Feather duster worm
+Nudibranch
+=2
+Pennantfish
+Bandit angelfish
+Flame angelfish
+Potter's angelfish
+Fourspot butterflyfish
+Ornate wrasse
+Christmas wrasse
+Yellowtail coris
+Bird wrasse | Hīnālea ʻiʻiwi
+Blackside hawkfish
+Arc-eye hawkfish
+Stocky hawkfish
+Spectacled parrotfish
+Bullethead parrotfish
+Orangespine unicornfish
+Brown surgeonfish
+Goldring surgeonfish | Kole
+Sailfin tang
+Hawaiian cleaner wrasse
+Peacock grouper | Roi
+Pinktail triggerfish
+Lagoon triggerfish
+Picasso triggerfish
+Bigeye | ʻAweoweo
+Squirrelfish | ʻŪʻū, Menpachi
+Hawaiian dascyllus
+Shortnose wrasse
+Black durgon
+=1
+Hawaiian turkeyfish
+Dragon moray
+!Spanish dancer
+Hawaiian bobtail squid
+Leaf scorpionfish
+
+## Name a Hawaiian aliʻi (king, queen or royal).
+source: Kingdom of Hawaii monarchs and royals, Claude-rated
+=6
+King Kamehameha | Kamehameha I, Kamehameha the Great, Kamehameha
+Queen Liliʻuokalani | Liliuokalani
+=5
+King Kalākaua | Kalakaua, The Merrie Monarch
+Princess Kaʻiulani | Kaiulani
+Queen Kaʻahumanu | Kaahumanu
+Prince Kūhiō | Kuhio, Jonah Kuhio Kalanianaole
+Kamehameha III | Kauikeaouli
+=4
+Kamehameha II | Liholiho
+Kamehameha IV | Alexander Liholiho
+Kamehameha V | Lot Kapuāiwa
+Queen Emma | Emma
+King Lunalilo | Lunalilo
+Bernice Pauahi Bishop | Pauahi, Princess Pauahi
+Queen Kapiʻolani | Kapiolani
+Princess Ruth | Ruth Keʻelikōlani, Ruth Keelikolani
+Keōpūolani | Keopuolani
+Kekāuluohi | Kekauluohi
+Kaumualiʻi | Kaumualii
+Kahekili
+Kalaniʻōpuʻu | Kalaniopuu
+=3
+Kiwalaʻō | Kiwalao
+Keōua | Keoua
+Kekuaokalani
+Kīnaʻu | Kinau
+Kamāmalu
+Victoria Kamāmalu
+Likelike | Princess Likelike
+Leleiōhoku | Leleiohoku
+Prince Albert Kamehameha | Albert Kamehameha
+Kekuanaoa
+Boki
+Liliha
+Kalanimoku
+Keʻeaumoku | Keeaumoku
+Kamakahelei
+Kapule | Deborah Kapule
+Kanaʻina
+David Kawānanakoa | Kawananakoa
+Abigail Kawānanakoa
+=2
+Umi-a-Liloa | ʻUmi
+Liloa
+Hākau
+Keawe
+Alapaʻi | Alapai
+Peleiōhōlani
+Kamehamehanui
+Kahahana
+Kaʻeokūlani | Kaeokulani
+Kalanikūpule | Kalanikupule
+Kaneoneo
+Kalola
+Kekaulike
+=1
+!Kuakini
+Hoapili
+Keliʻimaikaʻi
+Kaʻiana | Kaiana

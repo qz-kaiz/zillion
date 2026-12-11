@@ -3,7 +3,8 @@
 // them like any other sheet rows. Prompts already in the sheet are skipped.
 //   npx tsx scripts/questions/new-prompts.ts [--check]
 //
-// File format (one file per genre, the file name is the genre id):
+// File format (the file name is the genre id, optionally followed by a batch
+// name: food.txt, or food.2026-12-09.txt for a later batch):
 //   ## Name a capital city in Europe.        <- a new prompt
 //   source: Wikipedia "List of national capitals"
 //   family: World letter                     <- optional template family
@@ -84,7 +85,7 @@ function main() {
   let added = 0;
   const problems: string[] = [];
   for (const file of readdirSync(dir).filter((f) => f.endsWith('.txt')).sort()) {
-    const genre = file.replace(/\.txt$/, '');
+    const [genre = '', batch] = file.replace(/\.txt$/, '').split('.');
     if (!isGenreId(genre)) throw new Error(`${file}: unknown genre`);
     for (const d of parseDrafts(genre, readFileSync(`${dir}/${file}`, 'utf8'))) {
       const id = questionId(genre, d.prompt);
@@ -105,7 +106,7 @@ function main() {
         Status: 'Live',
         'Time (sec)': '25',
         Source: d.source,
-        Notes: 'Claude estimate (Dec 8 overnight batch)',
+        Notes: `Claude estimate (${batch ? `${batch} batch` : 'Dec 8 overnight batch'})`,
         Family: d.family,
       };
       sheet.questions.push(q);

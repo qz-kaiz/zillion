@@ -1878,8 +1878,8 @@ body:has(.mission) .rocket-tags, body:has(.mission) .settings-gear { opacity: 0;
 .rare-prompt { margin: 0; font-size: 0.75rem; line-height: 1.3; color: var(--ink-dim); }
 .rare-answer { margin: 3px 0 0; display: flex; align-items: center; gap: 6px; font-size: 1.05rem; color: var(--gold); overflow-wrap: anywhere; }
 .rare-count { margin: 2px 0 0; font-size: 0.72rem; color: var(--ink-soft); }
-.rare-row.solo { box-shadow: inset 0 0 0 2px #cdb197, 0 0 10px rgb(205 177 151 / 0.25); }
-.rare-row.solo .rare-count { color: #e8d4bd; }
+.rare-row.found { box-shadow: inset 0 0 0 2px #cdb197, 0 0 10px rgb(205 177 151 / 0.25); }
+.rare-row.found .rare-count { color: #e8d4bd; }
 
 @media (min-width: 1000px) {
   .rare-board {

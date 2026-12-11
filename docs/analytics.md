@@ -43,9 +43,21 @@ device, visit the game once with `?notrack` added to the address to do the same
 
 Each device gets a random visitor id (separate from the player id used for
 answers) and a session id that resets after 30 quiet minutes. **Not stored:**
-IP address, user agent string, names, emails, typed answers, exact location.
+IP address, user agent string, emails, typed answers, exact location.
 Visitors with Global Privacy Control or Do Not Track turned on, bots and
 automated browsers are not tracked at all.
+
+## Player names (Pilots)
+
+The dashboard's **Pilots** list shows the names players type on the entrance
+screen, who is playing right now and in which mode, and each named player's
+rounds, party games and visits. It needs
+`supabase/migrations/006_player_names.sql` (run it once in the SQL editor);
+names are kept from then on. A name is stored with the same random visitor and
+session ids as the events above (table `analytics_names`), sent through
+`track_name`, which is write-only and rate limited. Only `analytics_players`
+reads it, for admins only. Visitors who aren't tracked never send a name.
+`analytics_purge` clears old names along with old events.
 
 ## Answers that didn't count
 

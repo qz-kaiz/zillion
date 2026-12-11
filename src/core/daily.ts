@@ -51,29 +51,75 @@ export function dailyPool(questions: readonly Question[], key: string): Question
 }
 
 /**
- * A prompt chosen by hand to open a day's Daily, by day key. It is played
- * first and the other 6 are drawn as usual from the rest of the pool. A pin
- * whose prompt is missing or not yet eligible is ignored.
+ * Days whose Daily was reopened for everyone, by day key: the reset number.
+ * A result this device saved before the reset no longer counts as played,
+ * so Blast off starts the Daily again. The server side of a reset is a
+ * one-off script in supabase/oneoff/ that moves that day's scores aside.
  */
-export const DAILY_PINS: Readonly<Record<string, QuestionId>> = {
-  '2026-12-09': 'local-highschool-football-player-hawaii',
+export const DAILY_RESETS: Readonly<Record<string, number>> = {
+  // Kaiz reopened Dec 11 so friends who missed the soccer prompt can play it.
+  '2026-12-11': 1,
 };
+
+/** The reset number in force for a day (0 = never reset). */
+export function dailyRound(key: string, resets: Readonly<Record<string, number>> = DAILY_RESETS): number {
+  return resets[key] ?? 0;
+}
+
+/**
+ * Prompts chosen by hand for a day's Daily, by day key: one id or a list.
+ * They are played first, in the order listed, and the rest are drawn as
+ * usual from the remaining pool. A pin whose prompt is missing or not yet
+ * eligible is ignored.
+ */
+export const DAILY_PINS: Readonly<Record<string, QuestionId | readonly QuestionId[]>> = {
+  '2026-12-09': 'local-highschool-football-player-hawaii',
+  // Kaiz asked for the first two in the Dec 10 Daily; famous island was already in
+  // that morning's Daily; the other four show off the Dec 10 prompt batch.
+  '2026-12-10': [
+    'local-kendama-trick',
+    'local-building-on-campus',
+    'food-starbucks-drink',
+    'entertainment-roblox-game',
+    'world-roman-god-or-goddess',
+    'landmarks-famous-island',
+    'science-math-snake',
+  ],
+  // Kaiz asked for the HS soccer prompt to open the Dec 11 Daily.
+  '2026-12-11': 'local-highschool-soccer-player-hawaii',
+};
+
+/** The pinned ids for a day, as a list. */
+export function pinsFor(
+  pins: Readonly<Record<string, QuestionId | readonly QuestionId[]>>,
+  key: string,
+): QuestionId[] {
+  const p = pins[key];
+  return p === undefined ? [] : typeof p === 'string' ? [p] : [...p];
+}
 
 /** The 7 prompts for a day. */
 export function dailyQuestions(
   questions: readonly Question[],
   key: string,
-  pins: Readonly<Record<string, QuestionId>> = DAILY_PINS,
+  pins: Readonly<Record<string, QuestionId | readonly QuestionId[]>> = DAILY_PINS,
 ): QuestionId[] {
   // Sorted by id so the bank's file order can't change the pick.
   const pool = dailyPool(questions, key).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-  const pinned = pool.find((q) => q.id === pins[key]);
-  if (!pinned) return pickQuestions(pool, `daily:${key}`);
-  // The pin fills its genre's slot, so the other 6 come from the other genres
+  const pinned: Question[] = [];
+  for (const id of pinsFor(pins, key)) {
+    const q = pool.find((x) => x.id === id);
+    if (q && !pinned.includes(q) && pinned.length < QUESTIONS_PER_DAY) pinned.push(q);
+  }
+  if (pinned.length === 0) return pickQuestions(pool, `daily:${key}`);
+  const left = QUESTIONS_PER_DAY - pinned.length;
+  if (left === 0) return pinned.map((q) => q.id);
+  // Pins fill their genres' slots, so the rest come from the other genres
   // (as on any other day), unless that leaves too few prompts to draw from.
-  const others = pool.filter((q) => q !== pinned);
-  const otherGenres = others.filter((q) => genreOf(q) !== genreOf(pinned));
-  const from = otherGenres.length >= QUESTIONS_PER_DAY * 2 ? otherGenres : others;
-  const rest = pickQuestions(from, `daily:${key}`, QUESTIONS_PER_DAY - 1);
-  return [pinned.id, ...rest];
+  const pinnedGenres = new Set(pinned.map(genreOf));
+  const others = pool.filter((q) => !pinned.includes(q));
+  const otherGenres = others.filter((q) => !pinnedGenres.has(genreOf(q)));
+  const from = otherGenres.length >= left * 2 ? otherGenres : others;
+  const rest = pickQuestions(from, `daily:${key}`, left);
+  return [...pinned.map((q) => q.id), ...rest];
 }

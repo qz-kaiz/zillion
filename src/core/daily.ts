@@ -69,6 +69,8 @@ export const DAILY_PINS: Readonly<Record<string, QuestionId | readonly QuestionI
     'landmarks-famous-island',
     'science-math-snake',
   ],
+  // Kaiz asked for the HS soccer prompt to open the Dec 11 Daily.
+  '2026-12-11': 'local-highschool-soccer-player-hawaii',
 };
 
 /** The pinned ids for a day, as a list. */

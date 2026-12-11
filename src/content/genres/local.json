@@ -23169,6 +23169,1402 @@
       ],
       "plutoAnswerId": "kuakini",
       "dailyFrom": "2026-12-11"
+    },
+    {
+      "id": "local-highschool-soccer-player-hawaii",
+      "prompt": "Name a current high school soccer player (Hawai'i).",
+      "tags": [
+        "genre:local",
+        "source:hand-rated"
+      ],
+      "timeLimitSec": 25,
+      "validAnswers": [
+        {
+          "id": "asa-hironaka",
+          "canonical": "Asa Hironaka",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "josiah-ishizaka",
+          "canonical": "Josiah Ishizaka",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "rylan-sergent",
+          "canonical": "Rylan Sergent",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "aina-nakamura",
+          "canonical": "Aina Nakamura",
+          "aliases": [],
+          "popularity": 100
+        },
+        {
+          "id": "jerimiah-antonio-makinano",
+          "canonical": "Jerimiah Antonio-Makinano",
+          "aliases": [
+            "Jerimiah Antonio"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "chase-yamashita",
+          "canonical": "Chase Yamashita",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "mikah-sampaga",
+          "canonical": "Mikah Sampaga",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "liam-takara-haraki",
+          "canonical": "Liam Takara-Haraki",
+          "aliases": [
+            "Liam Takara"
+          ],
+          "popularity": 30
+        },
+        {
+          "id": "thompson-cheever",
+          "canonical": "Thompson Cheever",
+          "aliases": [],
+          "popularity": 30
+        },
+        {
+          "id": "jonah-horsman",
+          "canonical": "Jonah Horsman",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kainoa-salgado",
+          "canonical": "Kainoa Salgado",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "logan-atamian",
+          "canonical": "Logan Atamian",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "paulo-pinelo-landarte",
+          "canonical": "Paulo Pinelo Landarte",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "aito-sameshima",
+          "canonical": "Aito Sameshima",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "carlos-barlos",
+          "canonical": "Carlos Barlos",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "davian-fox-mcelfresh",
+          "canonical": "Davian-Fox McElfresh",
+          "aliases": [
+            "Davian McElfresh"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "dezmond-rolek",
+          "canonical": "Dezmond Rolek",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "luciano-barrigan",
+          "canonical": "Luciano Barrigan",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "miles-fernandez",
+          "canonical": "Miles Fernandez",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "wilson-kuong",
+          "canonical": "Wilson Kuong",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "yuto-sawada",
+          "canonical": "Yuto Sawada",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "yuzuki-faso",
+          "canonical": "Yuzuki Faso",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "brennan-kamakahi",
+          "canonical": "Brennan Kamakahi",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "damien-fernandez",
+          "canonical": "Damien Fernandez",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "duke-scobie",
+          "canonical": "Duke Scobie",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "emmett-brown",
+          "canonical": "Emmett Brown",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ian-beauchemin",
+          "canonical": "Ian Beauchemin",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "isaiah-aiu",
+          "canonical": "Isaiah Aiu",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "jaysten-burgos",
+          "canonical": "Jaysten Burgos",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kaena-aoki",
+          "canonical": "Kaena Aoki",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kaleb-santos",
+          "canonical": "Kaleb Santos",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kamakaala-apana",
+          "canonical": "Kamakaala Apana",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kamaluhia-anderson",
+          "canonical": "Kamaluhia Anderson",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kannon-cidade",
+          "canonical": "Kannon Cidade",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kingston-souza",
+          "canonical": "Kingston Souza",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "matix-vega",
+          "canonical": "Matix Vega",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "talon-fong",
+          "canonical": "Talon Fong",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "elliott-coleman",
+          "canonical": "Elliott Coleman",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "fernando-villamil-robles",
+          "canonical": "Fernando Villamil-Robles",
+          "aliases": [
+            "Fernando Villamil"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "harrison-kaneko",
+          "canonical": "Harrison Kaneko",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "isaiah-lo",
+          "canonical": "Isaiah Lo",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "keanu-lemen",
+          "canonical": "Keanu Lemen",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ryder-pedro",
+          "canonical": "Ryder Pedro",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "steven-parker",
+          "canonical": "Steven Parker",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "tavian-ramirez-wong",
+          "canonical": "Tavian Ramirez-Wong",
+          "aliases": [
+            "Tavian Ramirez"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "brennyn-yoshida",
+          "canonical": "Brennyn Yoshida",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kanoa-redoble",
+          "canonical": "Kanoa Redoble",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kaulana-soo",
+          "canonical": "Kaulana Soo",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kymani-farrow",
+          "canonical": "Kymani Farrow",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "lincoln-uiagalelei",
+          "canonical": "Lincoln Uiagalelei",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "bodhi-binns",
+          "canonical": "Bodhi Binns",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "braden-okasaki",
+          "canonical": "Braden Okasaki",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "brody-kaahanui",
+          "canonical": "Brody Kaahanui",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "charlie-yan",
+          "canonical": "Charlie Yan",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "cooper-littenberg",
+          "canonical": "Cooper Littenberg",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ethan-eagle",
+          "canonical": "Ethan Eagle",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "evan-elicker",
+          "canonical": "Evan Elicker",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "jack-uemura",
+          "canonical": "Jack Uemura",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "keano-beale",
+          "canonical": "Keano Beale",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "morgan-kominek",
+          "canonical": "Morgan Kominek",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "saul-scheuer",
+          "canonical": "Saul Scheuer",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "sean-markham",
+          "canonical": "Sean Markham",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "zane-mapes",
+          "canonical": "Zane Mapes",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "samantha-shiroma",
+          "canonical": "Samantha Shiroma",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "avery-teraoka",
+          "canonical": "Avery Teraoka",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "brooke-proctor",
+          "canonical": "Brooke Proctor",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "callie-silva",
+          "canonical": "Callie Silva",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "ryah-wong",
+          "canonical": "Ryah Wong",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "taylor-ann-reis",
+          "canonical": "Taylor-Ann Reis",
+          "aliases": [
+            "Taylor Reis"
+          ],
+          "popularity": 10
+        },
+        {
+          "id": "anson-lo",
+          "canonical": "Anson Lo",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "carl-mair",
+          "canonical": "Carl Mair",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kai-quisote",
+          "canonical": "Kai Quisote",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "kaleo-benton",
+          "canonical": "Kaleo Benton",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "makia-oquendo",
+          "canonical": "Makia Oquendo",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "raydrick-rodrigues",
+          "canonical": "Raydrick Rodrigues",
+          "aliases": [],
+          "popularity": 10
+        },
+        {
+          "id": "caleb-shy",
+          "canonical": "Caleb Shy",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "devin-pinto",
+          "canonical": "Devin Pinto",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "aaron-kinuhata",
+          "canonical": "Aaron Kinuhata",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "eita-tanaka",
+          "canonical": "Eita Tanaka",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "eli-chung",
+          "canonical": "Eli Chung",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "hiroki-gannon",
+          "canonical": "Hiroki Gannon",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "jacob-wada",
+          "canonical": "Jacob Wada",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kaito-kannari",
+          "canonical": "Kaito Kannari",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "keola-hirayama",
+          "canonical": "Keola Hirayama",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "lucas-anub",
+          "canonical": "Lucas Anub",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "max-peters",
+          "canonical": "Max Peters",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sage-goo",
+          "canonical": "Sage Goo",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sena-sekine",
+          "canonical": "Sena Sekine",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "taiga-fujita",
+          "canonical": "Taiga Fujita",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "tyson-miranda",
+          "canonical": "Tyson Miranda",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "aaron-lovell",
+          "canonical": "Aaron Lovell",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ace-medrano-byard",
+          "canonical": "Ace Medrano-Byard",
+          "aliases": [
+            "Ace Medrano"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "alex-navares",
+          "canonical": "Alex Navares",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "dallin-lehano",
+          "canonical": "Dallin Lehano",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "eldon-tanabe",
+          "canonical": "Eldon Tanabe",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "emery-padeken",
+          "canonical": "Emery Padeken",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "logan-lee-gustilo",
+          "canonical": "Logan Lee-Gustilo",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "madden-chung",
+          "canonical": "Madden Chung",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "makai-gibson",
+          "canonical": "Makai Gibson",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "owen-holt",
+          "canonical": "Owen Holt",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "teagan-chee",
+          "canonical": "Teagan Chee",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "vaden-barron",
+          "canonical": "Vaden Barron",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "feddi-szasz",
+          "canonical": "Feddi Szasz",
+          "aliases": [
+            "Ferenc Szasz"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "jahfari-sisley",
+          "canonical": "Jahfari Sisley",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kamahao-huihui",
+          "canonical": "Kamahao Huihui",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "mason-pi",
+          "canonical": "Mason Pi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "brennan-uehara",
+          "canonical": "Brennan Uehara",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "bryson-yonemori",
+          "canonical": "Bryson Yonemori",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "cayd-fukunaga",
+          "canonical": "Cayd Fukunaga",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "colten-conner",
+          "canonical": "Colten Conner",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "dylan-vivar",
+          "canonical": "Dylan Vivar",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "keahi-villalobos",
+          "canonical": "Keahi Villalobos",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "keanu-reyes",
+          "canonical": "Keanu Reyes",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kolt-higaki",
+          "canonical": "Kolt Higaki",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kyler-kiyoi",
+          "canonical": "Kyler Kiyoi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kysenkeola-shiraishi",
+          "canonical": "Kysenkeola Shiraishi",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "caleb-kuroiwa",
+          "canonical": "Caleb Kuroiwa",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "david-king",
+          "canonical": "David King",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ryce-nakaoka",
+          "canonical": "Ryce Nakaoka",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "ty-yoshizawa",
+          "canonical": "Ty Yoshizawa",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "tyler-shimozono",
+          "canonical": "Tyler Shimozono",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "braelynn-respicio-riturban",
+          "canonical": "Braelynn Respicio-Riturban",
+          "aliases": [
+            "Braelynn Respicio"
+          ],
+          "popularity": 3
+        },
+        {
+          "id": "cara-gouveia",
+          "canonical": "Cara Gouveia",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "emma-chochol",
+          "canonical": "Emma Chochol",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kaia-maloian",
+          "canonical": "Kaia Maloian",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kylie-tang",
+          "canonical": "Kylie Tang",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "leah-miyasato",
+          "canonical": "Leah Miyasato",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "mia-ruhaak",
+          "canonical": "Mia Ruhaak",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "shayla-d-olier",
+          "canonical": "Shayla D'Olier",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "brayden-au",
+          "canonical": "Brayden Au",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "dante-vega",
+          "canonical": "Dante Vega",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "jose-maratita",
+          "canonical": "Jose Maratita",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "koi-mow",
+          "canonical": "Koi Mow",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "luke-rosa",
+          "canonical": "Luke Rosa",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "nathan-he",
+          "canonical": "Nathan He",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "sean-kanemaru",
+          "canonical": "Sean Kanemaru",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "taj-feary",
+          "canonical": "Taj Feary",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "tayzer-shimabukuro",
+          "canonical": "Tayzer Shimabukuro",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "wes-yamagata",
+          "canonical": "Wes Yamagata",
+          "aliases": [],
+          "popularity": 3
+        },
+        {
+          "id": "kian-lim",
+          "canonical": "Kian Lim",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "beni-harms",
+          "canonical": "Beni Harms",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "cisco-stiles",
+          "canonical": "Cisco Stiles",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "keahi-mo-okini-johnson",
+          "canonical": "Keahi Mo'okini Johnson",
+          "aliases": [
+            "Keahi Johnson",
+            "Keahi Mo'okini"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "micah-leuenberger",
+          "canonical": "Micah Leuenberger",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "blaze-lee",
+          "canonical": "Blaze Lee",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "hakuma-kira",
+          "canonical": "Hakuma Kira",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kaleo-ke-a",
+          "canonical": "Kaleo Ke-A",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "luke-neuman",
+          "canonical": "Luke Neuman",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ryder-anzaldo",
+          "canonical": "Ryder Anzaldo",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "andy-nakamura",
+          "canonical": "Andy Nakamura",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kai-kobayashi",
+          "canonical": "Kai Kobayashi",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "brady-ciano",
+          "canonical": "Brady Ciano",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "brayden-yamada",
+          "canonical": "Brayden Yamada",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "brody-lee-gustilo",
+          "canonical": "Brody Lee-Gustilo",
+          "aliases": [
+            "Brody Lee"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "eitaro-yasuhara",
+          "canonical": "Eitaro Yasuhara",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "hugo-shintani",
+          "canonical": "Hugo Shintani",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kai-erickson",
+          "canonical": "Kai Erickson",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "reece-inouye",
+          "canonical": "Reece Inouye",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "brennan-bailey",
+          "canonical": "Brennan Bailey",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jason-asano",
+          "canonical": "Jason Asano",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "brody-asato",
+          "canonical": "Brody Asato",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ethan-karamatsu",
+          "canonical": "Ethan Karamatsu",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "gordon-foster",
+          "canonical": "Gordon Foster",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ledson-lee",
+          "canonical": "Ledson Lee",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "makana-archambault",
+          "canonical": "Makana Archambault",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "nicholas-kunisaki",
+          "canonical": "Nicholas Kunisaki",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "david-lau",
+          "canonical": "David Lau",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "isaiah-dionicio",
+          "canonical": "Isaiah Dionicio",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jagger-nicolai",
+          "canonical": "Jagger Nicolai",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "james-lock",
+          "canonical": "James Lock",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "james-miller",
+          "canonical": "James Miller",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kyle-miller",
+          "canonical": "Kyle Miller",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "logan-miyasaki",
+          "canonical": "Logan Miyasaki",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "max-oshiro",
+          "canonical": "Max Oshiro",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "rayder-pang",
+          "canonical": "Rayder Pang",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ryan-gershman",
+          "canonical": "Ryan Gershman",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "travis-tanaka",
+          "canonical": "Travis Tanaka",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "brody-stay",
+          "canonical": "Brody Stay",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jack-reppun",
+          "canonical": "Jack Reppun",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "masen-makinano",
+          "canonical": "Masen Makinano",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "cole-henriques",
+          "canonical": "Cole Henriques",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jacob-hirota",
+          "canonical": "Jacob Hirota",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "alex-kan",
+          "canonical": "Alex Kan",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "declan-iseke",
+          "canonical": "Declan Iseke",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kaikea-higa",
+          "canonical": "Kaikea Higa",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "keita-ishikawa",
+          "canonical": "Keita Ishikawa",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "lucas-mccollum",
+          "canonical": "Lucas McCollum",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "alea-atud",
+          "canonical": "Alea Atud",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "hilinai-reis",
+          "canonical": "Hilinai Reis",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "joley-chang",
+          "canonical": "Joley Chang",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "leicey-utu",
+          "canonical": "Leicey Utu",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sarah-padilla",
+          "canonical": "Sarah Padilla",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kyani-eveland",
+          "canonical": "Kyani Eveland",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "lexi-tu",
+          "canonical": "Lexi Tu",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "mahealani-calibraro",
+          "canonical": "Mahealani Calibraro",
+          "aliases": [
+            "Mahea Calibraro"
+          ],
+          "popularity": 1
+        },
+        {
+          "id": "reece-yoshimura",
+          "canonical": "Reece Yoshimura",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "taliyah-ta-aga",
+          "canonical": "Taliyah Ta'aga",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "whitley-waki",
+          "canonical": "Whitley Waki",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ali-yamamoto",
+          "canonical": "Ali Yamamoto",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kiara-medalla",
+          "canonical": "Kiara Medalla",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kyla-morimoto",
+          "canonical": "Kyla Morimoto",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "kyrie-strawser",
+          "canonical": "Kyrie Strawser",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "lexi-adaro",
+          "canonical": "Lexi Adaro",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "milan-okino",
+          "canonical": "Milan Okino",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ryann-murai",
+          "canonical": "Ryann Murai",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "yuzu-morita",
+          "canonical": "Yuzu Morita",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "analei-higgins",
+          "canonical": "Analei Higgins",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ava-craig",
+          "canonical": "Ava Craig",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ava-miyasato",
+          "canonical": "Ava Miyasato",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "ava-soria",
+          "canonical": "Ava Soria",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "chloe-toyama",
+          "canonical": "Chloe Toyama",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "emma-nekoba",
+          "canonical": "Emma Nekoba",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "erin-lee",
+          "canonical": "Erin Lee",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "iris-ahumada",
+          "canonical": "Iris Ahumada",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jada-oshiro",
+          "canonical": "Jada Oshiro",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jade-pak",
+          "canonical": "Jade Pak",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jayda-oliver",
+          "canonical": "Jayda Oliver",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "lindsey-kouchi",
+          "canonical": "Lindsey Kouchi",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "logan-lee",
+          "canonical": "Logan Lee",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "malia-chadwick",
+          "canonical": "Malia Chadwick",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "skye-silva",
+          "canonical": "Skye Silva",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "sage-yokomura",
+          "canonical": "Sage Yokomura",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "derek-shintaku",
+          "canonical": "Derek Shintaku",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "jake-miyasaki",
+          "canonical": "Jake Miyasaki",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "judah-althof",
+          "canonical": "Judah Althof",
+          "aliases": [],
+          "popularity": 1
+        },
+        {
+          "id": "riley-horita",
+          "canonical": "Riley Horita",
+          "aliases": [],
+          "popularity": 1
+        }
+      ],
+      "plutoAnswerId": "kian-lim",
+      "strictMatch": true,
+      "spread": "deep",
+      "dailyFrom": "2026-12-11"
     }
   ]
 }

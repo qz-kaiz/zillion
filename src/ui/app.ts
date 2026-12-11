@@ -146,7 +146,7 @@ export function mountApp(root: HTMLElement, newSession: SessionFactory, opts: Ap
           Object.assign(input, { id: 'entrance-name' }),
           err,
           h('button', { class: 'btn btn-primary', type: 'submit' }, 'Enter'),
-          h('p', { class: 'entrance-note' }, 'Just for this visit. Nothing is saved.'),
+          h('p', { class: 'entrance-note' }, 'Only your name is saved: no email, no sign-in.'),
         ),
       ),
       h('p', { class: 'start-foot' }, '★ one in a zillion ★'),

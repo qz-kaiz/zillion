@@ -6,7 +6,7 @@ import { SUPABASE_KEY, SUPABASE_URL } from '../config';
 import { optOut } from '../services/analytics/install';
 import { h } from '../ui/dom';
 import { barList, columnChart } from './charts';
-import { sampleDashboard, sampleReviewBackend } from './demo';
+import { sampleDashboard, samplePlayers, sampleReviewBackend } from './demo';
 import { createReviewPanel, supabaseReviewBackend, type ReviewPanel } from './reviewPanel';
 import {
   agoLabel,
@@ -14,11 +14,13 @@ import {
   dayLabel,
   msLabel,
   normalizeDashboard,
+  normalizePlayers,
   percent,
   percentLabel,
   roundFunnel,
   weekOverWeek,
   type Dashboard,
+  type PlayerRow,
 } from './summary';
 import './admin.css';
 
@@ -101,7 +103,7 @@ function loginScreen(sb: Client, message = '') {
 async function load(sb: Client | null) {
   window.clearTimeout(refreshTimer);
   if (demo || !sb) {
-    render(sampleDashboard(days === 1 ? 1 : days), sb, true);
+    render(sampleDashboard(days === 1 ? 1 : days), sb, true, samplePlayers());
     return;
   }
   const { data: session } = await sb.auth.getSession();
@@ -109,7 +111,10 @@ async function load(sb: Client | null) {
     loginScreen(sb);
     return;
   }
-  const { data, error } = await sb.rpc('analytics_dashboard', { p_days: days, p_tz: tz });
+  const [{ data, error }, named] = await Promise.all([
+    sb.rpc('analytics_dashboard', { p_days: days, p_tz: tz }),
+    sb.rpc('analytics_players', { p_days: days, p_tz: tz }),
+  ]);
   if (error) {
     if (error.code === '42501' || /not authorized/i.test(error.message)) {
       shell(
@@ -135,7 +140,10 @@ async function load(sb: Client | null) {
     }
     return;
   }
-  render(normalizeDashboard(data), sb, false);
+  // null: 006_player_names.sql isn't installed yet.
+  const players = named.error ? null : normalizePlayers(named.data);
+  if (named.error && named.error.code !== 'PGRST202') console.warn('[admin] analytics_players', named.error.message);
+  render(normalizeDashboard(data), sb, false, players);
   refreshTimer = window.setTimeout(() => void load(sb), 60_000);
 }
 
@@ -167,7 +175,55 @@ function table(head: string[], rows: (string | Node)[][], cls = '') {
   );
 }
 
-function render(d: Dashboard, sb: Client | null, sample: boolean) {
+const MODE_LABEL: Record<string, string> = { solo: 'Solo', daily: 'Daily', party: 'Rocket Party' };
+const PILOTS_SHOWN = 25;
+
+/** Who typed a name on the entrance screen, playing-now first. */
+function pilotsSection(players: PlayerRow[] | null): HTMLElement {
+  if (players === null) {
+    return section(
+      'Pilots',
+      h('p', { class: 'empty' }, 'Player names aren’t being collected yet. Run supabase/migrations/006_player_names.sql in the Supabase SQL editor, then reload.'),
+    );
+  }
+  const live = players.filter((p) => p.active);
+  const nameCell = (p: PlayerRow) =>
+    h(
+      'span',
+      { class: 'pilot-name' },
+      p.active ? h('i', { class: 'live-dot', 'aria-hidden': 'true' }) : null,
+      h('b', {}, p.name),
+      p.other_names.length ? h('small', {}, ` also ${p.other_names.join(', ')}`) : null,
+    );
+  const status = (p: PlayerRow) =>
+    p.active ? `Playing now${p.mode_now ? ` · ${MODE_LABEL[p.mode_now] ?? p.mode_now}` : ''}` : agoLabel(p.last_seen);
+  const rows = (list: PlayerRow[]) =>
+    list.map((p) => [
+      nameCell(p),
+      status(p),
+      p.first_seen ? agoLabel(p.first_seen) : '–',
+      p.rounds_started ? `${compact(p.rounds_finished)} / ${compact(p.rounds_started)}` : '–',
+      p.party_games ? compact(p.party_games) : '–',
+      compact(p.visits),
+    ]);
+  const head = ['Name', 'Last seen', 'First seen', 'Rounds finished', 'Party games', 'Visits'];
+  const rest = players.slice(PILOTS_SHOWN);
+  return section(
+    'Pilots',
+    live.length
+      ? h('p', { class: 'pilots-now' }, `${live.length} playing now: `, ...live.flatMap((p, i) => [i ? ', ' : '', h('b', {}, p.name)]))
+      : h('p', { class: 'pilots-now empty' }, 'Nobody with a name is playing right now.'),
+    players.length
+      ? table(head, rows(players.slice(0, PILOTS_SHOWN)), 'pilots')
+      : h('p', { class: 'empty' }, 'No names in this range yet. Names are kept from the day 006_player_names.sql was run.'),
+    rest.length
+      ? h('details', { class: 'table-view' }, h('summary', {}, `Show ${rest.length} more`), table(head, rows(rest), 'pilots'))
+      : null,
+    h('p', { class: 'tile-note' }, `${compact(players.length)} named ${players.length === 1 ? 'player' : 'players'} in this range. Visitors with tracking turned off aren’t listed.`),
+  );
+}
+
+function render(d: Dashboard, sb: Client | null, sample: boolean, players: PlayerRow[] | null) {
   const width = Math.round(Math.min(640, Math.max(300, root.clientWidth - 30)));
   const labels = d.daily.map((r) => dayLabel(r.day));
   const funnel = roundFunnel(d.modes);
@@ -217,6 +273,7 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
       tile('Rounds finished', compact(funnel.completed), `of ${compact(funnel.started)} started · ${percentLabel(funnel.rate)}`),
       tile('Errors', compact(t.errors), t.errors ? 'see Diagnostics below' : 'all clear', t.errors ? 'warn' : ''),
     ),
+    pilotsSection(players),
     section(
       'Visitors per day',
       columnChart(labels, [{ name: 'Visitors', color: 'var(--series-1)', values: d.daily.map((r) => r.visitors) }], { width }),
@@ -308,7 +365,7 @@ function render(d: Dashboard, sb: Client | null, sample: boolean) {
       'p',
       { class: 'foot' },
       `Updated ${new Date(d.generated_at).toLocaleTimeString()} · days in ${d.tz} · ${compact(t.all_time_visitors)} visitors all time. `,
-      'Visitors are counted by a random id on each device; no names, emails or IP addresses are stored. Visitors with Do Not Track or Global Privacy Control on are not counted.',
+      'Visitors are counted by a random id on each device. The only name stored is the one a player types on the entrance screen; no emails or IP addresses are stored. Visitors with Do Not Track or Global Privacy Control on are not counted.',
     ),
   );
 }

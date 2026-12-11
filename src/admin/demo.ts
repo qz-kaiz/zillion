@@ -3,7 +3,7 @@
 
 import type { Question } from '../core/model';
 import type { Decision, ReviewBackend, Unmatched } from './review';
-import type { Dashboard } from './summary';
+import type { Dashboard, PlayerRow } from './summary';
 
 export function sampleDashboard(days = 30, seed = 7): Dashboard {
   let x = seed;
@@ -63,6 +63,35 @@ export function sampleDashboard(days = 30, seed = 7): Dashboard {
     ],
     answers: { stored_range: Math.round(completed * 7.3), invalid_range: Math.round(completed * 1.1), stored_all: Math.round(completed * 9) },
   };
+}
+
+// ---------------------------------------------------------------- pilots
+
+/** Made-up named players for the Pilots list. */
+export function samplePlayers(): PlayerRow[] {
+  const ago = (min: number) => new Date(Date.now() - min * 60e3).toISOString();
+  const row = (name: string, seenMin: number, firstMin: number, extra: Partial<PlayerRow> = {}): PlayerRow => ({
+    name,
+    other_names: [],
+    first_seen: ago(firstMin),
+    last_seen: ago(seenMin),
+    active: seenMin < 5,
+    mode_now: null,
+    rounds_started: 0,
+    rounds_finished: 0,
+    party_games: 0,
+    visits: 1,
+    ...extra,
+  });
+  return [
+    row('Kaiz', 0, 40, { mode_now: 'party', rounds_started: 3, rounds_finished: 3, party_games: 2 }),
+    row('Leilani', 1, 25, { mode_now: 'party', rounds_started: 1, rounds_finished: 1, party_games: 2 }),
+    row('Mako', 2, 12, { mode_now: 'solo', rounds_started: 4, rounds_finished: 2 }),
+    row('Noe', 3, 9, { mode_now: 'daily', rounds_started: 1 }),
+    row('JT', 45, 60 * 26, { other_names: ['Jayden'], rounds_started: 9, rounds_finished: 7, visits: 3 }),
+    row('pualani', 60 * 5, 60 * 5 + 20, { rounds_started: 2, rounds_finished: 2 }),
+    row('Big Kahuna', 60 * 30, 60 * 30 + 15, { party_games: 1 }),
+  ];
 }
 
 // ---------------------------------------------------------------- review panel

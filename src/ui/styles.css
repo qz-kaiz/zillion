@@ -983,8 +983,9 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
    Tapping it opens the QZ photo gallery (qzGallery.ts); the padding is a bigger tap target. */
 .qz-mark {
   position: fixed;
-  left: calc(4px + env(safe-area-inset-left));
-  bottom: calc(2px + env(safe-area-inset-bottom));
+  /* Top-left, mirroring the settings gear on the right (narrow screens keep 58px clear up there). */
+  top: max(12px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
   z-index: 4;
   margin: 0;
   padding: 8px;
@@ -994,15 +995,15 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
   -webkit-tap-highlight-color: transparent;
   user-select: none;
   font-family: var(--font-num);
-  font-size: 12px;
+  font-size: 24px;
   line-height: 1;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   color: transparent;
   background: linear-gradient(105deg, transparent 40%, rgb(255 255 255 / 0.95) 50%, transparent 60%) -200% 0 / 300% 100% no-repeat,
     linear-gradient(180deg, #fff 0%, #ffd6f0 30%, var(--magenta) 58%, var(--violet) 100%);
   -webkit-background-clip: text;
   background-clip: text;
-  filter: drop-shadow(0 2px 0 #2a1f6b) drop-shadow(0 0 8px rgb(255 79 154 / 0.35));
+  filter: drop-shadow(0 3px 0 #2a1f6b) drop-shadow(0 0 10px rgb(255 79 154 / 0.35));
   opacity: 0.82;
   animation: qzGlint 9s ease-in-out 3s infinite;
 }

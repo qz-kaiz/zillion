@@ -23,6 +23,7 @@ import { PartyController, promptsAvailable } from './services/partyController';
 import { createLocalTransport } from './services/room';
 import { createSupabaseTransport } from './services/supabaseRoom';
 import { mountSettings } from './ui/settingsPanel';
+import { mountQzGallery } from './ui/qzGallery';
 import { unlockAudioOnGesture } from './ui/sound';
 import { installGlobalSounds } from './ui/audio/globalSounds';
 import { cleanMessage } from './services/analytics/describe';
@@ -105,6 +106,7 @@ let partyApp: PartyApp | null = null;
 
 // Settings' Home button and the ZILLION logo both come here. Solo restarts
 // fresh on its home screen; Rocket Party leaves the room, which lands on Solo's home.
+mountQzGallery();
 const settings = mountSettings({
   go: () => {
     if (partyApp) {

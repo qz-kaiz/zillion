@@ -979,13 +979,19 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
 .finale-name.show { opacity: 1; }
 
 /* ---------- QZ trademark ---------- */
-/* A small studio mark: same pink-to-violet as the logo, with a glint that passes every few seconds. */
+/* A small studio mark: same pink-to-violet as the logo, with a glint that passes every few seconds.
+   Tapping it opens the QZ photo gallery (qzGallery.ts); the padding is a bigger tap target. */
 .qz-mark {
   position: fixed;
-  left: calc(12px + env(safe-area-inset-left));
-  bottom: calc(10px + env(safe-area-inset-bottom));
+  left: calc(4px + env(safe-area-inset-left));
+  bottom: calc(2px + env(safe-area-inset-bottom));
   z-index: 4;
-  pointer-events: none;
+  margin: 0;
+  padding: 8px;
+  border: 0;
+  border-radius: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
   user-select: none;
   font-family: var(--font-num);
   font-size: 12px;
@@ -1005,6 +1011,69 @@ body:has(.settings-box[open]) .rocket-tags { opacity: 0; }
   100% { background-position: 200% 0, 0 0; }
 }
 @media (prefers-reduced-motion: reduce) { .qz-mark { animation: none; } }
+.qz-mark:hover { opacity: 1; }
+.qz-mark:focus-visible { outline: 2px solid var(--cyan); outline-offset: 0; }
+
+/* The QZ photo gallery: one photo at a time, centred, with arrows. */
+.qz-gallery {
+  color: var(--ink);
+  border: 0;
+  width: min(560px, 94vw);
+  max-height: 92vh;
+  padding: 44px 14px 14px;
+  overflow: hidden;
+}
+.qz-gallery::backdrop { background: rgb(4 3 15 / 0.75); backdrop-filter: blur(4px); }
+.qz-gallery[open] { animation: enter 320ms cubic-bezier(0.16, 1, 0.3, 1); }
+.qz-stage { position: relative; display: grid; place-items: center; }
+.qz-photo {
+  display: block;
+  max-width: 100%;
+  max-height: calc(92vh - 140px);
+  object-fit: contain;
+  image-rendering: auto;
+  box-shadow: 0 0 0 2px #1a1442, 0 8px 24px rgb(0 0 0 / 0.5);
+}
+.qz-nav {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 40px;
+  height: 56px;
+  border: 0;
+  background: rgb(7 6 26 / 0.6);
+  color: var(--ink);
+  font: 700 2rem/1 var(--font-pixel);
+  cursor: pointer;
+}
+.qz-nav:hover { background: rgb(7 6 26 / 0.85); color: var(--gold); }
+.qz-prev { left: 0; }
+.qz-next { right: 0; }
+.qz-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font: 700 1.1rem/1 var(--font-pixel);
+  cursor: pointer;
+}
+.qz-close:hover { color: var(--ink); }
+.qz-nav:focus-visible, .qz-close:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+.qz-count { margin: 10px 0 0; text-align: center; font-family: var(--font-num); font-size: 0.6rem; color: var(--ink-dim); }
+.qz-credit {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  opacity: 0.7;
+}
+.qz-empty { margin: 8px 0 22px; text-align: center; color: var(--ink-soft); }
 
 /* ---------- "One in a zillion" Pluto stamp ---------- */
 .zillion-fx {

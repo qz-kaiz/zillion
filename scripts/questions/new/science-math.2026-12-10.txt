@@ -1,0 +1,1090 @@
+#! Science & Math: 14 new prompts (Dec 10 Daily batch). Popularity is Claude's judgment for players in Hawaii.
+
+## Name a multiple of 4 under 100.
+source: math (4, 8, ... 96), Claude-rated for how often people pick each
+family: Math number pick
+=6
+4
+8
+=5
+12
+16
+20
+40
+=4
+24
+32
+48
+80
+=3
+28
+36
+44
+60
+64
+=2
+52
+56
+72
+76
+84
+88
+96
+=1
+68
+!92
+
+## Name an even number between 20 and 60.
+source: math (22, 24, ... 58), Claude-rated for how often people pick each
+family: Math number pick
+=6
+22
+50
+=5
+24
+30
+40
+42
+=4
+26
+28
+32
+36
+44
+48
+=3
+34
+38
+46
+52
+54
+56
+=1
+!58
+
+## Name a type of cloud.
+source: World Meteorological Organization cloud types, Claude-rated
+=6
+Cumulus
+Cirrus
+=5
+Stratus
+Cumulonimbus
+Nimbus
+=4
+Altocumulus
+Altostratus
+Cirrostratus
+Cirrocumulus
+Nimbostratus
+Stratocumulus
+Storm cloud | Thundercloud
+Rain cloud
+Funnel cloud
+=3
+Fog
+Mammatus
+Lenticular
+Shelf cloud
+Wall cloud
+Roll cloud
+Contrail
+Mushroom cloud
+Cumulus congestus
+Anvil cloud | Incus
+Fair-weather cloud
+Pyrocumulus | Fire cloud
+=2
+Noctilucent
+Nacreous | Polar stratospheric cloud, Mother-of-pearl cloud
+Asperitas
+Kelvin-Helmholtz | Fluctus
+Pileus | Cap cloud
+Arcus
+Virga
+Undulatus
+Castellanus
+Fractus
+Velum
+Pannus
+Tuba
+Lacunosus
+Morning Glory cloud
+Hole-punch cloud | Fallstreak hole
+Banner cloud
+=1
+Flammagenitus
+Homogenitus
+Cataractagenitus
+Silvagenitus
+Murus
+!Cauda
+
+## Name a part of a cell.
+source: cell biology (organelles and structures), Claude-rated
+=6
+Nucleus
+Mitochondria | Mitochondrion, Powerhouse of the cell
+=5
+Cell membrane | Plasma membrane
+Cytoplasm
+Ribosome | Ribosomes
+Cell wall
+Chloroplast | Chloroplasts
+=4
+Golgi apparatus | Golgi body, Golgi
+Endoplasmic reticulum | ER
+Vacuole
+Lysosome
+DNA
+Nucleolus
+Chromosome | Chromosomes
+Nuclear membrane | Nuclear envelope
+Rough ER | Rough endoplasmic reticulum
+Smooth ER | Smooth endoplasmic reticulum
+Cytoskeleton
+=3
+Centriole
+Centrosome
+Vesicle
+Peroxisome
+Flagellum | Flagella
+Cilia | Cilium
+Microtubule
+Microfilament
+Plasmid
+Chromatin
+Nuclear pore
+Cytosol
+Central vacuole
+Pili
+Capsule
+Genes
+RNA
+Organelle
+=2
+Intermediate filament
+Thylakoid
+Stroma
+Grana
+Cristae
+Matrix
+Amyloplast
+Chromoplast
+Leucoplast
+Glyoxysome
+Plasmodesmata
+Desmosome
+Tight junction
+Gap junction
+Microvilli
+Glycocalyx
+Proteasome
+Spliceosome
+Nucleoid
+=1
+Endosome
+Phagosome
+Contractile vacuole
+Eyespot
+Pellicle
+!Mesosome
+
+## Name a disease or illness.
+source: Claude-rated (common and well-known diseases)
+=6
+Cancer
+Flu | Influenza
+=5
+COVID-19 | COVID, Coronavirus
+Cold | Common cold
+Diabetes
+Chickenpox
+Measles
+Asthma
+=4
+Strep throat
+Pneumonia
+Malaria
+Tuberculosis | TB
+HIV | AIDS
+Alzheimer's | Alzheimer's disease
+Heart disease
+Polio
+Ebola
+Mumps
+Bronchitis
+Leukemia
+Stomach flu | Gastroenteritis
+Pink eye | Conjunctivitis
+Food poisoning
+Ear infection
+Smallpox
+Plague | Black Death, Bubonic plague
+Rabies
+Arthritis
+=3
+Dengue | Dengue fever
+Cholera
+Typhoid
+Hepatitis
+Lyme disease
+Parkinson's | Parkinson's disease
+Depression
+Anxiety
+Scurvy
+Leprosy | Hansen's disease
+Tetanus
+Whooping cough | Pertussis
+Mononucleosis | Mono
+Shingles
+Sinus infection | Sinusitis
+Appendicitis
+Migraine
+Stroke
+Lupus
+Celiac disease
+Crohn's disease
+Cystic fibrosis
+Sickle cell | Sickle cell anemia
+Anemia
+Hypertension | High blood pressure
+Obesity
+Epilepsy
+Multiple sclerosis | MS
+ALS | Lou Gehrig's disease
+Mad cow disease
+Hand, foot and mouth disease
+Zika
+Rheumatic fever
+Scarlet fever
+Yellow fever
+Bird flu | Avian flu
+Swine flu | H1N1
+=2
+Leptospirosis
+Rat lungworm
+Diphtheria
+Rubella | German measles
+Encephalitis
+Meningitis
+Sepsis
+Gout
+Osteoporosis
+Glaucoma
+Cataracts
+Psoriasis
+Eczema
+Huntington's disease
+Muscular dystrophy
+Hemophilia
+Tay-Sachs
+Narcolepsy
+Vertigo
+Tinnitus
+Ringworm
+Athlete's foot
+Lice
+Scabies
+Pinworm
+Giardia
+Botulism
+Salmonella
+E. coli
+Listeria
+Norovirus
+MRSA
+Kawasaki disease
+=1
+Kuru
+Chagas disease
+Sleeping sickness
+Elephantiasis
+Ergotism
+!Fatal familial insomnia
+
+## Name a snake.
+source: Claude-rated (snake species and kinds)
+=6
+Python
+Cobra
+=5
+Rattlesnake
+Anaconda
+Boa constrictor | Boa
+Garter snake
+King cobra
+Black mamba
+=4
+Viper
+Copperhead
+Cottonmouth | Water moccasin
+Coral snake
+Corn snake
+King snake | Kingsnake
+Ball python
+Green mamba
+Sea snake
+Brown tree snake
+Taipan | Inland taipan
+Milk snake
+Rat snake
+Burmese python
+Reticulated python
+Grass snake
+=3
+Adder
+Asp
+Krait
+Bushmaster
+Fer-de-lance
+Gaboon viper
+Puff adder
+Pit viper
+Sidewinder
+Diamondback | Eastern diamondback
+Mojave rattlesnake
+Timber rattlesnake
+Hognose snake
+Gopher snake
+Bull snake
+Black racer | Racer
+Coachwhip
+Indigo snake
+Green tree python
+Emerald tree boa
+Rubber boa
+Rosy boa
+Sand boa
+Eastern brown snake | Brown snake
+Tiger snake
+Death adder
+Boomslang
+Mangrove snake
+Flying snake
+Blind snake | Brahminy blind snake
+Yellow-bellied sea snake
+Titanoboa
+Basilisk
+Nagini
+=2
+Saw-scaled viper
+Russell's viper
+Horned viper
+Rhinoceros viper
+Bush viper
+Eyelash viper
+Massasauga
+Water snake
+Ribbon snake
+Ring-necked snake
+Worm snake
+Mud snake
+Rainbow snake
+Pine snake
+Vine snake
+Twig snake
+Wolf snake
+Cat snake
+Egg-eating snake
+Spitting cobra
+Monocled cobra
+Banded krait
+Sea krait
+Olive python
+Carpet python
+Blood python
+Children's python
+Amethystine python
+=1
+Barbados threadsnake
+Sunbeam snake
+Wart snake
+Kukri snake
+Shieldtail
+!Calabar python
+
+## Name a monkey or ape.
+source: Claude-rated (primates)
+=6
+Gorilla
+Chimpanzee | Chimp
+=5
+Orangutan
+Baboon
+Bonobo
+Capuchin
+Spider monkey
+Gibbon
+=4
+Howler monkey
+Mandrill
+Macaque
+Squirrel monkey
+Snow monkey | Japanese macaque
+Marmoset
+Tamarin
+Rhesus monkey
+Proboscis monkey
+Silverback
+Human
+=3
+Golden lion tamarin
+Colobus
+Vervet monkey
+Langur
+Gelada
+Titi monkey
+Uakari
+Saki monkey
+Woolly monkey
+Owl monkey | Night monkey
+Siamang
+Golden snub-nosed monkey | Snub-nosed monkey
+Barbary macaque
+Pygmy marmoset
+Cotton-top tamarin
+Emperor tamarin
+Drill
+Patas monkey
+Mangabey
+Guenon
+Hanuman langur
+=2
+Muriqui
+Douc
+Talapoin
+Allen's swamp monkey
+De Brazza's monkey
+Diana monkey
+Mona monkey
+Red colobus
+Black-and-white colobus
+Hamadryas baboon
+Olive baboon
+Chacma baboon
+Lion-tailed macaque
+Crab-eating macaque
+Bonnet macaque
+Toque macaque
+Hoolock gibbon
+Lar gibbon
+Bornean orangutan
+Sumatran orangutan
+Tapanuli orangutan
+Mountain gorilla
+Lowland gorilla
+=1
+Gigantopithecus
+Kipunji
+Bald uakari
+Tonkin snub-nosed monkey
+Sclater's guenon
+!Golden-mantled tamarin
+
+## Name a horse breed.
+source: Claude-rated (horse breeds)
+=6
+Arabian
+Thoroughbred
+=5
+Mustang
+Clydesdale
+Quarter Horse | American Quarter Horse
+Pony
+Shetland pony | Shetland
+Appaloosa
+=4
+Paint horse | Paint, Pinto
+Palomino
+Friesian
+Morgan
+Tennessee Walker | Tennessee Walking Horse
+Percheron
+Shire
+Belgian
+Andalusian
+Lipizzaner
+Miniature horse | Mini horse
+Icelandic horse
+Welsh pony
+Draft horse
+=3
+Haflinger
+Hanoverian
+Akhal-Teke
+Standardbred
+Saddlebred | American Saddlebred
+Paso Fino
+Peruvian Paso
+Lusitano
+Marwari
+Mongolian horse
+Przewalski's horse
+Gypsy Vanner | Gypsy horse
+Connemara pony
+Dartmouth pony | Dartmoor pony
+Exmoor pony
+Fjord horse | Norwegian Fjord
+Holsteiner
+Trakehner
+Oldenburg
+Warmblood
+Dutch Warmblood
+Missouri Fox Trotter
+Rocky Mountain Horse
+Chincoteague pony
+Brumby
+Criollo
+Mangalarga Marchador
+Falabella
+Suffolk Punch
+Cob | Welsh cob
+=2
+Selle Français
+Knabstrupper
+Kladruber
+Furioso
+Camargue
+Barb
+Boulonnais
+Ardennes
+Comtois
+Breton
+Noriker
+Kathiawari
+Karabakh
+Turkmen
+Yakutian horse
+Kiso horse
+Dosanko
+Misaki horse
+Sable Island horse
+Banker horse
+Kiger Mustang
+Spanish Mustang
+Florida Cracker
+Canadian horse
+=1
+Nokota
+Banei
+Galiceno
+Waler
+Dales pony
+!Hackney
+
+## Name a famous female scientist.
+source: Claude-rated (famous women in science)
+=6
+Marie Curie
+=5
+Rosalind Franklin
+Jane Goodall
+Ada Lovelace
+Katherine Johnson
+Sally Ride
+=4
+Mae Jemison
+Rachel Carson
+Florence Nightingale
+Grace Hopper
+Dorothy Vaughan
+Mary Jackson
+Hedy Lamarr
+Lise Meitner
+Dian Fossey
+Barbara McClintock
+Jennifer Doudna
+Emmanuelle Charpentier
+=3
+Dorothy Hodgkin
+Irène Joliot-Curie | Irene Joliot-Curie
+Chien-Shiung Wu
+Vera Rubin
+Henrietta Leavitt
+Annie Jump Cannon
+Cecilia Payne-Gaposchkin
+Jocelyn Bell Burnell
+Margaret Hamilton
+Katalin Karikó | Katalin Kariko
+Tu Youyou
+Gertrude Elion
+Rita Levi-Montalcini
+Emmy Noether
+Sophie Germain
+Hypatia
+Mary Anning
+Caroline Herschel
+Maria Mitchell
+Gerty Cori
+Rosalyn Yalow
+Elizabeth Blackwell
+Temple Grandin
+Sylvia Earle
+Jane Cooke Wright
+Alice Ball
+Shirley Ann Jackson
+Maryam Mirzakhani
+Donna Strickland
+Andrea Ghez
+=2
+Mary Somerville
+Émilie du Châtelet | Emilie du Chatelet
+Ellen Ochoa
+Valentina Tereshkova
+Kalpana Chawla
+Eugenie Clark
+Biruté Galdikas
+Rachel Fuller Brown
+Elizabeth Fulhame
+Inge Lehmann
+Marie Tharp
+Katharine Burr Blodgett
+Stephanie Kwolek
+Patricia Bath
+Frances Arnold
+May-Britt Moser
+Ada Yonath
+Carolyn Bertozzi
+Anne L'Huillier
+Fei-Fei Li
+Kizzmekia Corbett
+=1
+Nettie Stevens
+Hertha Ayrton
+Williamina Fleming
+Harriet Brooks
+!Ynes Mexia
+
+## Name a phone brand.
+source: Claude-rated (smartphone and phone makers)
+=6
+Apple | iPhone
+Samsung
+=5
+Google | Pixel, Google Pixel
+Motorola
+LG
+Nokia
+OnePlus
+=4
+Huawei
+Xiaomi
+Sony | Sony Xperia
+BlackBerry
+HTC
+Oppo
+Vivo
+Nothing | Nothing Phone
+Alcatel
+ZTE
+Realme
+=3
+Honor
+Asus
+Lenovo
+Tecno
+Infinix
+Poco
+Redmi
+Fairphone
+Kyocera
+Sharp
+Panasonic
+Palm
+Ericsson
+Sony Ericsson
+Siemens
+Microsoft Lumia | Lumia
+TCL
+Blu
+Cat phone | CAT
+Doro
+Jitterbug
+=2
+Meizu
+Itel
+Micromax
+Lava
+Karbonn
+Gionee
+Coolpad
+Sagem
+Vertu
+Essential
+Light Phone
+Punkt
+Fujitsu
+NEC
+Casio
+Danger | Sidekick
+Handspring
+Kodak
+Yezz
+Ulefone
+Doogee
+Oukitel
+=1
+Benefon
+Mitsubishi
+Sendo
+Qtek
+i-mate
+!Wiko
+
+## Name a website.
+source: Claude-rated (popular websites)
+=6
+Google
+YouTube
+=5
+Amazon
+Instagram
+TikTok
+Netflix
+Wikipedia
+Facebook
+=4
+Reddit
+Twitter | X
+ChatGPT
+Pinterest
+Roblox
+Spotify
+Snapchat
+Twitch
+Discord
+eBay
+Walmart
+Target
+Yahoo
+Bing
+Gmail
+LinkedIn
+Zillow
+Quizlet
+Canva
+Google Classroom
+Coolmath Games | Cool Math Games
+Khan Academy
+=3
+Craigslist
+Etsy
+Shein
+Temu
+Nike
+Apple
+Microsoft
+Outlook
+Hulu
+Disney+
+Duolingo
+Kahoot
+Blooket
+Gimkit
+IXL
+Desmos
+Wolfram Alpha
+Chegg
+Course Hero
+Grammarly
+Turnitin
+Schoology
+Canvas
+PowerSchool
+Common App
+College Board
+Yelp
+TripAdvisor
+Airbnb
+Expedia
+Booking.com
+Uber Eats
+DoorDash
+GrubHub
+Imgur
+Tumblr
+Quora
+Stack Overflow
+GitHub
+Medium
+Substack
+Weather.com
+ESPN
+CNN
+Fox News
+New York Times | NYT
+Honolulu Civil Beat | Civil Beat
+Star-Advertiser | Honolulu Star-Advertiser
+Hawaii News Now
+=2
+Slither.io
+Agar.io
+Krunker
+Poki
+CrazyGames
+Friv
+Neal.fun
+Wordle
+Sporcle
+GeoGuessr
+Letterboxd
+Goodreads
+Genius
+Urban Dictionary
+Know Your Meme
+Fandom
+IMDb
+Rotten Tomatoes
+Steam
+Epic Games
+Nexus Mods
+Archive.org | Internet Archive
+Wayback Machine
+Pastebin
+Hacker News
+Product Hunt
+Behance
+Dribbble
+DeviantArt
+Archive of Our Own | AO3
+Wattpad
+Webtoon
+Crunchyroll
+Bandcamp
+SoundCloud
+=1
+Neopets
+Club Penguin
+Webkinz
+Miniclip
+Addicting Games
+!Ask Jeeves
+
+## Name a 3D shape.
+source: geometry (solids), Claude-rated
+=6
+Cube
+Sphere
+=5
+Pyramid
+Cylinder
+Cone
+Rectangular prism
+=4
+Triangular prism
+Prism
+Cuboid
+Square pyramid
+Tetrahedron
+Octahedron
+Dodecahedron
+Icosahedron
+Hexagonal prism
+Torus | Donut
+Hemisphere
+=3
+Pentagonal prism
+Triangular pyramid
+Pentagonal pyramid
+Hexagonal pyramid
+Ellipsoid
+Spheroid
+Polyhedron
+Platonic solid
+Frustum
+Octagonal prism
+Cuboctahedron
+Parallelepiped
+Trapezoidal prism
+Rhombohedron
+Capsule
+Ovoid
+=2
+Truncated icosahedron | Soccer ball shape
+Truncated tetrahedron
+Truncated octahedron
+Truncated cube
+Rhombicuboctahedron
+Icosidodecahedron
+Stellated octahedron
+Great dodecahedron
+Small stellated dodecahedron
+Antiprism
+Bipyramid | Dipyramid
+Trapezohedron
+Deltahedron
+Wedge
+Paraboloid
+Hyperboloid
+Klein bottle
+Möbius strip | Mobius strip
+Oloid
+Sphericon
+Gömböc | Gomboc
+=1
+Rhombic dodecahedron
+Snub cube
+Disdyakis triacontahedron
+Pentakis dodecahedron
+Johnson solid
+!Szilassi polyhedron
+
+## Name a star other than the Sun.
+source: Claude-rated (named stars)
+=6
+North Star | Polaris
+Sirius
+=5
+Betelgeuse
+Rigel
+Vega
+Alpha Centauri
+Proxima Centauri
+=4
+Aldebaran
+Antares
+Arcturus | Hōkūleʻa, Hokulea
+Canopus
+Capella
+Deneb
+Altair
+Spica
+Pollux
+Castor
+Regulus
+=3
+Procyon
+Fomalhaut
+Bellatrix
+Alnitak
+Alnilam
+Mintaka
+Mizar
+Alcor
+Dubhe
+Merak
+Algol
+Achernar
+Hadar
+Shaula
+Acrux
+Mimosa
+Barnard's Star
+Wolf 359
+Tau Ceti
+Epsilon Eridani
+TRAPPIST-1
+Kepler-22
+UY Scuti
+VY Canis Majoris
+Eta Carinae
+Saiph
+=2
+Alhena
+Alphard
+Alpheratz
+Alkaid
+Alioth
+Almach
+Ankaa
+Atria
+Avior
+Diphda
+Elnath
+Enif
+Gacrux
+Hamal
+Kaus Australis
+Kochab
+Markab
+Menkar
+Menkent
+Mirach
+Mirfak
+Nunki
+Peacock
+Rasalhague
+Sadr
+Schedar
+Suhail
+Thuban
+Unukalhai
+Vindemiatrix
+Zubenelgenubi
+=1
+Tabby's Star
+Przybylski's Star
+Methuselah star
+Gliese 581
+Luyten's Star
+!Sualocin
+
+## Name a unit of time.
+source: Claude-rated (units of time)
+=6
+Second
+Minute
+Hour
+=5
+Day
+Week
+Month
+Year
+=4
+Decade
+Century
+Millisecond
+Millennium
+Fortnight
+Season
+Quarter
+Semester
+Lifetime
+=3
+Microsecond
+Nanosecond
+Picosecond
+Eon
+Era
+Epoch
+Age
+Period
+Leap year
+Leap second
+Weekend
+Half hour
+Quarter hour
+Trimester
+Generation
+Score
+Moment
+Instant
+Jiffy
+=2
+Femtosecond
+Attosecond
+Zeptosecond
+Yoctosecond
+Planck time
+Shake
+Sidereal day
+Solar day
+Lunar month
+Olympiad
+Lustrum
+Indiction
+Saeculum
+Kalpa
+Megaannum | Ma
+Gigaannum | Ga
+Sol
+Watch
+Bell
+Nychthemeron
+=1
+Helek
+Ke
+Svedberg
+Galactic year
+!Triennium

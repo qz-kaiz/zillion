@@ -30,7 +30,7 @@ describe('daily questions', () => {
     const before = dailyQuestions(qs, '2026-12-08');
     const added = qs.slice(0, 30).map((q) => ({ ...q, id: `${q.id}-new`, dailyFrom: '2026-12-09' }));
     expect(dailyQuestions([...qs, ...added], '2026-12-08')).toEqual(before);
-    expect(dailyPool([...qs, ...added], '2026-12-09')).toHaveLength(qs.length + 30);
+    expect(dailyPool([...qs, ...added], '2026-12-09')).toHaveLength(dailyPool(qs, '2026-12-09').length + 30);
   });
 });
 

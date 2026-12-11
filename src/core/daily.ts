@@ -58,8 +58,17 @@ export function dailyPool(questions: readonly Question[], key: string): Question
  */
 export const DAILY_PINS: Readonly<Record<string, QuestionId | readonly QuestionId[]>> = {
   '2026-12-09': 'local-highschool-football-player-hawaii',
-  // Kaiz asked for these two in the Dec 10 Daily.
-  '2026-12-10': ['local-kendama-trick', 'local-building-on-campus'],
+  // Kaiz asked for the first two in the Dec 10 Daily; famous island was already in
+  // that morning's Daily; the other four show off the Dec 10 prompt batch.
+  '2026-12-10': [
+    'local-kendama-trick',
+    'local-building-on-campus',
+    'food-starbucks-drink',
+    'entertainment-roblox-game',
+    'world-roman-god-or-goddess',
+    'landmarks-famous-island',
+    'science-math-snake',
+  ],
 };
 
 /** The pinned ids for a day, as a list. */

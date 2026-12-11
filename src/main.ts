@@ -27,6 +27,7 @@ import { unlockAudioOnGesture } from './ui/sound';
 import { installGlobalSounds } from './ui/audio/globalSounds';
 import { cleanMessage } from './services/analytics/describe';
 import { installAnalytics } from './services/analytics/install';
+import { createNameReporter, supabaseNameSender } from './services/analytics/names';
 import { GameEvents } from './services/analytics/gameEvents';
 import './ui/styles.css';
 
@@ -36,6 +37,9 @@ let game: GameEvents | null = null;
 const tracker = installAnalytics({ url: SUPABASE_URL, key: SUPABASE_KEY, currentMode: () => game?.currentMode() });
 game = new GameEvents(tracker);
 const events = game;
+// The entrance-screen name, for the dashboard's Pilots list (tracked visitors only).
+const reportName = createNameReporter(tracker, supabaseNameSender(SUPABASE_URL, SUPABASE_KEY));
+reportName(sessionName());
 addEventListener('pagehide', () => {
   events.quitOpenRound();
   void tracker.flush(true);
@@ -125,7 +129,14 @@ function solo() {
     {
       onParty: () => void party(),
       onHome: () => settings.goHome(),
-      name: { get: () => sessionName(), set: (raw) => setSessionName(raw) },
+      name: {
+        get: () => sessionName(),
+        set: (raw) => {
+          const n = setSessionName(raw);
+          reportName(n);
+          return n;
+        },
+      },
       daily: {
         key: () => dailyKey(Date.now()),
         msUntilNext: () => msUntilNextDaily(Date.now()),

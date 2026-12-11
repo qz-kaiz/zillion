@@ -1,0 +1,1434 @@
+#! Wordplay: 14 new prompts (Dec 10 Daily batch). Ratings: everyday words near the Moon, long or unusual words farther out.
+
+## Name a word that rhymes with "tree".
+source: rhyming dictionary, Claude-rated frequency
+family: Wordplay rhyme
+=6
+Bee
+Free
+See
+=5
+Me
+Three
+Sea
+Key
+Knee
+Tea
+=4
+We
+He
+She
+Be
+Flee
+Glee
+Spree
+Agree
+Degree
+Ski
+Pea
+Fee
+Tee
+Plea
+=3
+Guarantee
+Referee
+Employee
+Jubilee
+Chimpanzee
+Pedigree
+Debris
+Decree
+Disagree
+Absentee
+Bumblebee
+Honeybee
+Banshee
+Marquee
+Trainee
+Nominee
+Refugee
+Trustee
+Emcee
+Lychee
+Chickadee
+Puree
+Wee
+Gee
+Brie
+Thee
+=2
+Filigree
+Jamboree
+Repartee
+Dungaree
+Fricassee
+Potpourri
+Addressee
+Devotee
+Licensee
+Payee
+Escapee
+Retiree
+Draftee
+Amputee
+Detainee
+Divorcee
+Goatee
+Manatee
+Sightsee
+Carefree
+Teepee
+Jaycee
+Esprit
+Oui
+=1
+Bourgeoisie
+Fiddle-de-dee
+Twenty-three
+!Ennui
+
+## Name a word that rhymes with "rain".
+source: rhyming dictionary, Claude-rated frequency
+family: Wordplay rhyme
+=6
+Train
+Pain
+Brain
+=5
+Plane
+Main
+Chain
+Cane
+Lane
+Gain
+Drain
+Stain
+=4
+Grain
+Vein
+Mane
+Sane
+Crane
+Pane
+Vain
+Spain
+Plain
+Strain
+Sprain
+Insane
+Remain
+Explain
+Again
+Contain
+Complain
+Obtain
+=3
+Campaign
+Champagne
+Hurricane
+Airplane
+Domain
+Terrain
+Refrain
+Retain
+Detain
+Sustain
+Entertain
+Maintain
+Attain
+Ascertain
+Cocaine
+Membrane
+Migraine
+Arcane
+Mundane
+Profane
+Humane
+Urbane
+Germane
+Jane
+Wayne
+Shane
+Elaine
+Lorraine
+Maine
+Bane
+Feign
+Reign
+Rein
+Deign
+Slain
+Wane
+Thane
+=2
+Novocaine
+Ordain
+Disdain
+Abstain
+Pertain
+Constrain
+Restrain
+Chilblain
+Weathervane
+Windowpane
+Candy cane
+Hydroplane
+Biplane
+Seaplane
+Chicane
+Inhumane
+Moraine
+Quatrain
+Inane
+Arraign
+Chatelaine
+Cellophane
+Methane
+Propane
+Butane
+=1
+Legerdemain
+Counterpane
+Sugarcane
+!Ptomaine
+
+## Name a word that rhymes with "fly".
+source: rhyming dictionary, Claude-rated frequency
+family: Wordplay rhyme
+=6
+Sky
+Pie
+Eye
+Bye
+=5
+Cry
+Why
+High
+Try
+Die
+Lie
+Tie
+Buy
+Guy
+=4
+My
+Shy
+Dry
+Fry
+Sigh
+Spy
+Thigh
+Pry
+Rye
+Dye
+Hi
+Sly
+Ply
+Nigh
+Apply
+Reply
+Supply
+Deny
+Rely
+Goodbye
+Butterfly
+July
+=3
+Imply
+Comply
+Defy
+Ally
+Magnify
+Identify
+Classify
+Simplify
+Satisfy
+Terrify
+Horrify
+Multiply
+Qualify
+Modify
+Justify
+Testify
+Notify
+Verify
+Clarify
+Glorify
+Purify
+Amplify
+Dragonfly
+Firefly
+Lullaby
+Alibi
+Samurai
+Bonsai
+Thai
+Pi
+Wi-Fi | Wifi
+Sci-fi
+Awry
+Standby
+Passerby
+Apple pie
+=2
+Occupy
+Prophesy
+Personify
+Exemplify
+Diversify
+Intensify
+Electrify
+Solidify
+Mystify
+Gratify
+Petrify
+Pacify
+Ratify
+Stupefy
+Mollify
+Nullify
+Quantify
+Sanctify
+Mortify
+Vilify
+Edify
+Deify
+Rarefy
+Underlie
+Outcry
+Decry
+Espy
+Hereby
+Thereby
+Whereby
+=1
+Fortify
+Codify
+Ossify
+Calcify
+Lignify
+!Objectify
+
+## Name a word that starts with "under".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Underwear
+Understand
+Underwater
+=5
+Underground
+Underdog
+Underneath
+Underline
+Undercover
+=4
+Understood
+Undertake
+Underage
+Underarm
+Underpants
+Underestimate
+Underworld
+Underpass
+Underrated
+Undershirt
+Undergo
+Undergraduate
+Underweight
+Underpaid
+Undercooked
+Underlying
+Undergrowth
+Underside
+=3
+Underbelly
+Underbrush
+Undercut
+Underdeveloped
+Underdone
+Underfoot
+Underhand
+Undermine
+Underscore
+Undersea
+Undersized
+Underskirt
+Understaffed
+Understatement
+Understudy
+Undertaker
+Undertone
+Undertow
+Undervalue
+Underwhelming
+Underwrite
+Underachiever
+Undercarriage
+Underclass
+Undercurrent
+Underexposed
+Underfunded
+Underlay
+Underling
+Underlie
+Underlit
+Underpin
+Underplay
+Underpriced
+Underprivileged
+Undersell
+Undershoot
+Undersigned
+Understate
+Undertaking
+Underused
+Underwired
+=2
+Underbid
+Underbody
+Undercharge
+Undercoat
+Underemployed
+Underfed
+Underglaze
+Underinsured
+Underlease
+Underlip
+Undermentioned
+Underpinning
+Underpopulated
+Underproduction
+Underrepresented
+Underripe
+Undersecretary
+Undershot
+Underspend
+Undersurface
+Undertrick
+Underwing
+=1
+Underwhelm
+!Undergird
+Underlet
+Undernourished
+Underslung
+
+## Name a word that starts with "super".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Superman
+Superhero
+Supermarket
+=5
+Superstar
+Super Bowl | Superbowl
+Superpower
+Superb
+Superior
+Superstition | Superstitious
+=4
+Supervisor
+Supervise
+Supersonic
+Supernatural
+Superintendent
+Supermodel
+Supernova
+Supercar
+Superfood
+Superglue
+Supergirl
+Superficial
+Superfluous
+Superlative
+Supercomputer
+Superfan
+=3
+Supercharge
+Supercell
+Superconductor
+Superego
+Superimpose
+Supersede
+Superstructure
+Superheat
+Superhuman
+Superpose
+Superscript
+Supersize
+Supervillain
+Supercontinent
+Superdelegate
+Superfund
+Supergiant
+Superhighway
+Superintend
+Superstore
+Supertanker
+Superweapon
+Superyacht
+Supersaturated
+Supermajority
+Supermom
+Supercool
+Superheavyweight
+=2
+Superabundant
+Superannuated
+Supercilious
+Supererogatory
+Superfamily
+Superfine
+Superfluity
+Supergroup
+Superincumbent
+Superjacent
+Superliner
+Supernal
+Supernumerary
+Superorder
+Superphosphate
+Superpredator
+Superscription
+Supersensory
+Supersymmetry
+Supertitle
+Supervene
+Supervisory
+=1
+Superalloy
+Supercargo
+Superlunary
+Supermini
+Supertonic
+!Superfetation
+
+## Name a word that starts with "over".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay prefix
+=6
+Overtime
+Overall | Overalls
+=5
+Overcome
+Overboard
+Overdose
+Overload
+Overreact
+Overthink
+Overwatch
+=4
+Overflow
+Overhead
+Overlook
+Overnight
+Overpass
+Overrated
+Oversized
+Overslept | Oversleep
+Overtake
+Overweight
+Overwhelm | Overwhelming
+Overjoyed
+Overprotective
+Overcooked
+Overcoat
+Overcast
+Overdue
+Overdrive
+Overheat
+Overkill
+Overland
+Overseas
+=3
+Overachiever
+Overact
+Overarching
+Overbearing
+Overbook
+Overcharge
+Overconfident
+Overcrowded
+Overdraft
+Overdressed
+Overeat
+Overestimate
+Overexposed
+Overgrown
+Overhang
+Overhaul
+Overhear
+Overlap
+Overlay
+Overlord
+Overpay
+Overpopulation
+Overpower
+Overpriced
+Overrule
+Overrun
+Oversee
+Overshadow
+Overshoot
+Oversight
+Oversimplify
+Overstate
+Overstay
+Overstep
+Overstock
+Overthrow
+Overtone
+Overture
+Overturn
+Overuse
+Overview
+Overwork
+=2
+Overawe
+Overbalance
+Overbid
+Overbite
+Overblown
+Overcapacity
+Overcompensate
+Overdetermined
+Overemphasize
+Overextend
+Overfish
+Overfly
+Overgeneralize
+Overglaze
+Overindulge
+Overlie
+Overmatch
+Overmuch
+Overplay
+Overproduce
+Overreach
+Override
+Overripe
+Oversell
+Oversensitive
+Overspend
+Overspill
+Overstrung
+Overtax
+Overvalue
+Overwinter
+Overwrought
+=1
+Overlong
+Overleaf
+Overnice
+Overweening
+Overslaugh
+!Overmantel
+
+## Name a compound word that starts with "water".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay compound
+=6
+Waterfall
+Watermelon
+=5
+Waterproof
+Water bottle
+Water park | Waterpark
+Water slide | Waterslide
+Water gun
+=4
+Waterfront
+Watercolor
+Watercraft
+Waterbed
+Water balloon
+Water polo
+Water fountain
+Water heater
+Water tower
+Water lily
+Waterline
+Watermark
+Waterway
+Water ski | Waterski, Water skiing
+Watershed
+Water buffalo
+Water cooler
+Water pistol
+Waterlogged
+=3
+Watercress
+Water moccasin
+Waterboarding
+Waterborne
+Watercourse
+Waterfowl
+Waterhole | Water hole
+Waterside
+Waterspout
+Watertight
+Waterwheel
+Waterworks
+Water main
+Water table
+Water vapor
+Water cycle
+Water snake
+Water lettuce
+Water chestnut
+Water wings
+Water torture
+Water rights
+Water level
+Water pump
+Water filter
+Water tank
+Water bug
+Water hyacinth
+Water spinach
+=2
+Waterman
+Watermill
+Waterscape
+Waterbuck
+Water closet
+Water glass
+Water ouzel
+Water rail
+Water shrew
+Water vole
+Water strider
+Water boatman
+Water flea
+Water bear
+Water clock
+Water meter
+Water softener
+Water gate | Watergate
+Waterjet
+Water taxi
+=1
+Waterbrash
+Waterleaf
+Water nymph
+Water caltrop
+Water parting
+!Water ice
+
+## Name a compound word that starts with "foot".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+family: Wordplay compound
+=6
+Football
+Footprint
+=5
+Footstep
+Footnote
+Footage
+Foothill
+Foot Locker
+=4
+Footwear
+Footpath
+Footrest
+Footstool
+Footbridge
+Foothold
+Footing
+Footman
+Footsie
+Footlong
+Footloose
+Footwork
+Footbath
+Foot soldier
+Foot traffic
+Foot fault
+=3
+Footboard
+Footbrake
+Footfall
+Footgear
+Footless
+Footlights
+Footling
+Footmark
+Footpad
+Footplate
+Footrace
+Footslog
+Footsore
+Footstalk
+Footway
+Foot-candle
+Foot massage
+Foot spa
+Foot pedal
+Foot powder
+Foot doctor
+Footbag
+Footgolf
+Footpump
+=2
+Footcloth
+Footle
+Footpace
+Footrope
+Footslogger
+Footwall
+Footwell
+Foot-pound
+Foot-dragging
+Foot-and-mouth
+Foot rot
+Foot passenger
+=1
+!Footstone
+Footmuff
+Footscraper
+Footstall
+
+## Name a synonym for "smart".
+source: thesaurus (Merriam-Webster), Claude-rated frequency
+=6
+Intelligent
+Clever
+=5
+Genius
+Brainy
+Bright
+Wise
+Brilliant
+=4
+Sharp
+Gifted
+Knowledgeable
+Quick
+Witty
+Educated
+Talented
+Nerdy | Nerd
+Bookish
+Learned
+Savvy
+Akamai
+=3
+Astute
+Shrewd
+Intellectual
+Quick-witted
+Sharp-witted
+Ingenious
+Perceptive
+Insightful
+Canny
+Smart-alecky
+Scholarly
+Erudite
+Rational
+Logical
+Big-brained
+Street smart
+Book smart
+Whiz | Whiz kid
+Prodigy
+Mastermind
+Egghead
+Smarty-pants
+Cunning
+Crafty
+Resourceful
+Discerning
+=2
+Sagacious
+Perspicacious
+Judicious
+Sapient
+Cerebral
+Penetrating
+Acute
+Keen
+Nimble
+Adroit
+Apt
+Alert
+Calculating
+Enlightened
+Informed
+Literate
+Lettered
+Precocious
+Sophisticated
+Well-read
+=1
+Brainiac
+!Polymath
+Sage
+Savant
+
+## Name a synonym for "sad".
+source: thesaurus (Merriam-Webster), Claude-rated frequency
+=6
+Unhappy
+Depressed
+Upset
+=5
+Down
+Blue
+Gloomy
+Miserable
+Heartbroken
+=4
+Sorrowful
+Lonely
+Hurt
+Crushed
+Bummed
+Disappointed
+Melancholy
+Mournful
+Low
+Glum
+Tearful
+Grieving
+Hopeless
+Emo
+=3
+Dejected
+Despondent
+Downcast
+Forlorn
+Woeful
+Somber
+Sullen
+Morose
+Moody
+Pensive
+Wistful
+Heavy-hearted
+Broken-hearted
+Down in the dumps
+Disheartened
+Discouraged
+Distressed
+Troubled
+Pained
+Teary
+Weepy
+Mopey
+Sulky
+Defeated
+Bleak
+Dismal
+Grim
+=2
+Crestfallen
+Dispirited
+Doleful
+Lugubrious
+Plaintive
+Rueful
+Saturnine
+Desolate
+Disconsolate
+Inconsolable
+Funereal
+Lachrymose
+Lamenting
+Regretful
+Remorseful
+Sorry
+Woebegone
+Joyless
+Cheerless
+Dolorous
+=1
+Downhearted
+Long-faced
+Low-spirited
+Chapfallen
+Atrabilious
+!Mumpish
+
+## Name a word that ends in "-tion".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+=6
+Nation
+Station
+Vacation
+=5
+Action
+Question
+Education
+Information
+Attention
+Motion
+Emotion
+Lotion
+Potion
+=4
+Addition
+Subtraction
+Multiplication
+Fraction
+Solution
+Pollution
+Population
+Competition
+Celebration
+Imagination
+Location
+Situation
+Relation
+Direction
+Condition
+Position
+Tradition
+Generation
+Graduation
+Invention
+Election
+Section
+Collection
+Conversation
+Explanation
+Operation
+Organization
+Communication
+Transportation
+Constitution
+Revolution
+Evolution
+Nutrition
+Definition
+Instruction
+Protection
+Destination
+Description
+Introduction
+Exception
+=3
+Abbreviation
+Accommodation
+Administration
+Appreciation
+Association
+Calculation
+Cancellation
+Civilization
+Combination
+Compensation
+Concentration
+Consideration
+Contribution
+Cooperation
+Corporation
+Declaration
+Demonstration
+Determination
+Discrimination
+Documentation
+Exaggeration
+Examination
+Expectation
+Hesitation
+Illustration
+Immigration
+Infection
+Inflation
+Inspiration
+Interruption
+Investigation
+Irrigation
+Jurisdiction
+Legislation
+Limitation
+Medication
+Meditation
+Migration
+Motivation
+Negotiation
+Notification
+Observation
+Occupation
+Participation
+Perfection
+Precaution
+Preparation
+Presentation
+Procrastination
+Pronunciation
+Qualification
+Recognition
+Recommendation
+Registration
+Reservation
+Resolution
+Satisfaction
+Sensation
+Separation
+Starvation
+Suggestion
+Temptation
+Translation
+Variation
+Vegetation
+=2
+Abolition
+Ablution
+Accretion
+Adulation
+Ambition
+Ammunition
+Annexation
+Apparition
+Approbation
+Attrition
+Benediction
+Circumlocution
+Contrition
+Deforestation
+Desalination
+Dilution
+Disposition
+Elocution
+Emancipation
+Equivocation
+Erudition
+Extradition
+Fabrication
+Fermentation
+Fortification
+Germination
+Hibernation
+Incarnation
+Insurrection
+Intuition
+Lamentation
+Malnutrition
+Manifestation
+Ostentation
+Perforation
+Precipitation
+Propagation
+Ramification
+Retribution
+Salutation
+Sedation
+Superstition
+Trepidation
+Valuation
+=1
+Supererogation
+Tergiversation
+Prestidigitation
+!Absquatulation
+
+## Name a word that can come before "house".
+source: compound words and phrases (Merriam-Webster), Claude-rated frequency
+=6
+Treehouse | Tree house
+Greenhouse
+White House
+=5
+Lighthouse
+Dollhouse
+Clubhouse
+Firehouse
+Warehouse
+Farmhouse
+Haunted house
+=4
+Bathhouse
+Boathouse
+Doghouse
+Birdhouse
+Courthouse
+Guesthouse | Guest house
+Penthouse
+Playhouse
+Powerhouse
+Schoolhouse
+Steakhouse
+Townhouse
+Outhouse
+Roadhouse
+Henhouse
+Coffeehouse
+Bounce house
+Gingerbread house
+Open house
+Full house
+Fun house | Funhouse
+Glass house
+Opera house
+Beach house
+Lake house
+Safe house
+Frat house
+=3
+Alehouse
+Bunkhouse
+Chophouse
+Clearinghouse
+Countinghouse
+Customhouse
+Flophouse
+Gatehouse
+Glasshouse
+Hothouse
+Icehouse
+Jailhouse
+Madhouse
+Meetinghouse
+Packinghouse
+Poorhouse
+Pumphouse
+Roundhouse
+Slaughterhouse
+Smokehouse
+Statehouse
+Storehouse
+Summerhouse
+Teahouse
+Tollhouse
+Wheelhouse
+Workhouse
+Bakehouse
+Pool house
+Row house
+Tiny house
+Big house
+Cookhouse
+Long house | Longhouse
+=2
+Almshouse
+Charnel house
+Coach house
+Deckhouse
+Doss house
+Field house | Fieldhouse
+Gambling house
+Lodging house
+Manor house
+Pesthouse
+Pilothouse
+Public house
+Rest house
+Roughhouse
+Springhouse
+Sugarhouse
+Wash house
+=1
+Chapter house
+!Dower house
+Malt house
+
+## Name an animal with a five-letter name.
+source: animal names, Claude-rated
+=6
+Horse
+Tiger
+Zebra
+=5
+Mouse
+Snake
+Shark
+Whale
+Sheep
+Camel
+Koala
+Panda
+Moose
+Llama
+Eagle
+Puppy
+Bunny
+=4
+Goose
+Hippo
+Hyena
+Lemur
+Otter
+Rhino
+Sloth
+Squid
+Tapir
+Bison
+Skunk
+Raven
+Crane
+Robin
+Finch
+Gecko
+Snail
+Kitty
+Chimp
+Macaw
+Trout
+Cobra
+Gator
+Heron
+Stork
+Viper
+Prawn
+Quail
+=3
+Bongo
+Coati
+Dingo
+Egret
+Eland
+Hyrax
+Krill
+Manta
+Mamba
+Okapi
+Sable
+Shrew
+Smelt
+Swift
+Tetra
+Booby
+Bream
+Dhole
+Guppy
+Hound
+Loris
+Midge
+Moray
+Perch
+Pipit
+Potto
+Saiga
+Skink
+Civet
+Genet
+Grebe
+Eider
+Drake
+Aphid
+Louse
+Bilby
+Quoll
+Fossa
+Ouzel
+=2
+Borer
+Galah
+Goral
+Hobby
+Indri
+Kiang
+Liger
+Saker
+Squab
+Veery
+Zorse
+Nandu
+Pewee
+Capon
+Vireo
+=1
+Sajou
+Zibet
+Urial
+Takin
+!Serow
+
+## Name a word that starts with "ph".
+source: dictionary words (Merriam-Webster), Claude-rated frequency
+=6
+Phone
+Photo
+=5
+Phrase
+Physics
+Phase
+Pharmacy
+Phantom
+Phew
+=4
+Photograph
+Physical
+Phenomenon
+Philosophy
+Phoenix
+Phonics
+Pharaoh
+Pheasant
+Phobia
+Phony
+Phlegm
+Photocopy
+Photosynthesis
+Physician
+Phenomenal
+Philadelphia
+Phillip
+Phil
+Phi
+Phat
+=3
+Pharmacist
+Phosphorus
+Photon
+Phylum
+Physique
+Phalanx
+Philanthropy
+Philharmonic
+Philippines
+Phonetic
+Phonograph
+Phosphate
+Photographer
+Photogenic
+Phrasebook
+Physiology
+Physiotherapy
+Phantasm
+Pheromone
+Philosopher
+Phonology
+Phobic
+Phooey
+Phuket
+Phyllo | Filo
+Photoshop
+Pho
+Phishing
+Pharma
+=2
+Phalanges
+Pharyngitis
+Pharynx
+Philatelist
+Philately
+Philistine
+Phlebotomy
+Phlox
+Phosphorescent
+Photosphere
+Phototropism
+Phrenology
+Phthisis
+Phylogeny
+Physiognomy
+Phytoplankton
+Philodendron
+Phallic
+Phenol
+Phial
+Philology
+Phloem
+Phrygian
+=1
+Phenotype
+Philtrum
+Phlogiston
+Phosphene
+Phreatic
+!Phthalate

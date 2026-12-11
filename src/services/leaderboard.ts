@@ -3,6 +3,7 @@
 // over plain HTTP, like supabaseRarity.ts.
 
 import type { PlayerId } from '../core/model';
+import { dailyRound } from '../core/daily';
 
 export interface DailyAnswerSummary {
   prompt: string;
@@ -20,6 +21,8 @@ export interface DailyResult {
   answers: DailyAnswerSummary[];
   /** Where this score placed, once the board answered (this device only). */
   rank?: { rank: number; players: number };
+  /** The day's reset number when this was saved (see DAILY_RESETS). */
+  round?: number;
 }
 
 export interface BoardRow {
@@ -150,7 +153,8 @@ type Store = Pick<Storage, 'getItem' | 'setItem'>;
 export function savedDaily(key: string, store: Store | null = safeLocal()): DailyResult | null {
   try {
     const r = JSON.parse(store?.getItem(RECORD_KEY) ?? 'null') as DailyResult | null;
-    return r && r.key === key ? r : null;
+    // A play from before the day was reset doesn't count.
+    return r && r.key === key && (r.round ?? 0) >= dailyRound(key) ? r : null;
   } catch {
     return null;
   }
@@ -158,7 +162,7 @@ export function savedDaily(key: string, store: Store | null = safeLocal()): Dail
 
 export function saveDaily(result: DailyResult, store: Store | null = safeLocal()): void {
   try {
-    store?.setItem(RECORD_KEY, JSON.stringify(result));
+    store?.setItem(RECORD_KEY, JSON.stringify({ ...result, round: dailyRound(result.key) }));
   } catch {
     /* storage full or blocked: the server still refuses a second score */
   }

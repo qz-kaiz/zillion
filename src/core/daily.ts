@@ -51,6 +51,22 @@ export function dailyPool(questions: readonly Question[], key: string): Question
 }
 
 /**
+ * Days whose Daily was reopened for everyone, by day key: the reset number.
+ * A result this device saved before the reset no longer counts as played,
+ * so Blast off starts the Daily again. The server side of a reset is a
+ * one-off script in supabase/oneoff/ that moves that day's scores aside.
+ */
+export const DAILY_RESETS: Readonly<Record<string, number>> = {
+  // Kaiz reopened Dec 11 so friends who missed the soccer prompt can play it.
+  '2026-12-11': 1,
+};
+
+/** The reset number in force for a day (0 = never reset). */
+export function dailyRound(key: string, resets: Readonly<Record<string, number>> = DAILY_RESETS): number {
+  return resets[key] ?? 0;
+}
+
+/**
  * Prompts chosen by hand for a day's Daily, by day key: one id or a list.
  * They are played first, in the order listed, and the rest are drawn as
  * usual from the remaining pool. A pin whose prompt is missing or not yet

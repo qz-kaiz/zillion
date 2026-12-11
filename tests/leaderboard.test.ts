@@ -16,6 +16,15 @@ describe('daily record on this device', () => {
     expect(savedDaily('2026-12-08', s)?.score).toBe(420);
     expect(savedDaily('2026-12-09', s)).toBeNull();
   });
+
+  it('forgets a play from before the day was reset', () => {
+    const s = store();
+    const before = { ...result, key: '2026-12-11' };
+    s.setItem('zillion.daily', JSON.stringify(before));
+    expect(savedDaily('2026-12-11', s)).toBeNull();
+    saveDaily(before, s);
+    expect(savedDaily('2026-12-11', s)?.score).toBe(420);
+  });
 });
 
 describe('supabase leaderboard', () => {

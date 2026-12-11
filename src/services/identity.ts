@@ -1,7 +1,8 @@
 // The name a player picks on the entrance screen. It lasts for this visit
 // only: kept in sessionStorage so a reload in the same tab keeps it, gone
-// once the tab closes. Nothing about the player is saved across visits
-// (the anonymous device id in player.ts is separate and only counts answers).
+// once the tab closes. For tracked visitors, main.ts also sends it to the
+// owner's dashboard (analytics/names.ts); the anonymous device id in
+// player.ts is separate and only counts answers.
 
 import { cleanName } from '../core/name';
 

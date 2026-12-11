@@ -185,3 +185,40 @@ export function normalizeDashboard(raw: unknown): Dashboard {
       : null,
   };
 }
+
+// ---------------------------------------------------------------- pilots
+
+/** One named visitor, from analytics_players (006_player_names.sql). */
+export interface PlayerRow {
+  name: string;
+  other_names: string[];
+  first_seen: string;
+  last_seen: string;
+  active: boolean;
+  mode_now: string | null;
+  rounds_started: number;
+  rounds_finished: number;
+  party_games: number;
+  visits: number;
+}
+
+/** Clean up analytics_players' answer: playing-now first, then most recent. */
+export function normalizePlayers(raw: unknown): PlayerRow[] {
+  if (!Array.isArray(raw)) return [];
+  const num = (v: unknown) => Number(v ?? 0) || 0;
+  return raw
+    .filter((r): r is Record<string, unknown> => !!r && typeof r === 'object' && typeof r.name === 'string' && r.name !== '')
+    .map((r) => ({
+      name: String(r.name),
+      other_names: Array.isArray(r.other_names) ? r.other_names.map(String).filter((n) => n && n !== r.name) : [],
+      first_seen: String(r.first_seen ?? ''),
+      last_seen: String(r.last_seen ?? r.first_seen ?? ''),
+      active: r.active === true,
+      mode_now: typeof r.mode_now === 'string' && r.mode_now ? r.mode_now : null,
+      rounds_started: num(r.rounds_started),
+      rounds_finished: num(r.rounds_finished),
+      party_games: num(r.party_games),
+      visits: Math.max(1, num(r.visits)),
+    }))
+    .sort((a, b) => Number(b.active) - Number(a.active) || (Date.parse(b.last_seen) || 0) - (Date.parse(a.last_seen) || 0));
+}
